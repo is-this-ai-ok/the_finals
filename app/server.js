@@ -1,5 +1,6 @@
 // Zero-dependency server for the Ape Squad map marker tool.
-// Serves the UI, the map images, and persists per-map data to data/map-data.json.
+// Serves the UI, the map images, and persists per-map data to data/map-data.json
+// and the drill list to data/drills.json.
 //   node app/server.js            -> http://localhost:5173
 //   PORT=8080 node app/server.js
 
@@ -12,14 +13,21 @@ const APP_DIR = __dirname;
 const PUBLIC_DIR = path.join(APP_DIR, 'public');
 const MAP_DIR = path.join(APP_DIR, '..', 'maps', 'ape_squad_map');
 const DATA_FILE = path.join(APP_DIR, 'data', 'map-data.json');
+// Drills being practiced, in priority order: { version, drills: [{ id: '001', name,
+// description, why, tags, subconscious? }] }. Drill icons on the map point at one by `drillId`.
+const DRILLS_FILE = path.join(APP_DIR, 'data', 'drills.json');
 // Photos attached to POIs / secondary icons (resized in the browser before upload).
 const PHOTO_DIR = path.join(APP_DIR, 'data', 'photos');
 const PHOTO_EXT = new Set(['.jpg', '.jpeg', '.png', '.webp']);
 const MAX_PHOTO_BYTES = 15 * 1024 * 1024;
 // VOD review: videos in vod_review/ are streamed to the browser. Each reviewed
 // video's timestamps live in map-data.json (`vods`) and are also written next to
-// the video as a YouTube-style <video name>.txt.
+// the video as a YouTube-style <video name>.txt. A VOD can also be someone
+// else's YouTube video (`source: 'youtube'`), with "Start" / "Finish" timestamps
+// around each match; its key is "<date added>_yt_<video id>".
 const VOD_DIR = path.join(APP_DIR, '..', 'vod_review');
+// Content creators' logos, <creator id>.png (used by the map-my-vod skill).
+const LOGO_DIR = path.join(VOD_DIR, 'logos');
 const VOD_MIME = {
   '.mp4': 'video/mp4',
   '.m4v': 'video/mp4',
@@ -30,22 +38,31 @@ const VOD_MIME = {
 // POI palette. `icon` is an image in MAP_DIR (excluded from the map list);
 // `appIcon` is a file under public/icons/.
 const POI_TYPES = [
-  { id: 'cash_box', label: 'Cash Box', icon: 'cash_box.png' },
-  { id: 'cashout_station', label: 'Cashout Station', icon: 'cashout_station.png' },
   { id: 'spawn', label: 'Spawn', appIcon: 'spawn.svg' },
+  { id: 'vault', label: 'Vault', icon: 'vault.png' },
+  { id: 'cashout_station', label: 'Cashout Station', icon: 'cashout_station.png' },
 ];
 
 // Secondary icons attached to a POI; only shown while that POI is selected.
 // `textField` adds a multi-line text box (saved as the icon's `text`) with that label.
+// `legacy` types are still drawn (older notes use them) but can't be placed any more.
 const SECONDARY_TYPES = [
-  { id: 'high_ground', label: 'High Ground', appIcon: 'high_ground.svg' },
-  { id: 'duel', label: '1:1 Duel', appIcon: 'duel.svg' },
-  { id: 'window_jump', label: 'Window Jump', appIcon: 'window_jump.svg' },
-  { id: 'question', label: 'Question', appIcon: 'question.svg', textField: 'Question' },
-  { id: 'communication', label: 'Communication', appIcon: 'communication.svg', textField: 'Callout' },
-  { id: 'drill', label: 'Drill', appIcon: 'drill.svg', textField: 'Drill' },
-  { id: 'note_to_self', label: 'Note to Self', appIcon: 'note_to_self.svg', textField: 'Note' },
+  { id: 'drill', label: 'Drill', appIcon: 'drill.svg', textField: 'Comment' },
+  { id: 'enemy', label: 'Enemy', icon: 'enemy.png' },
+  { id: 'new_drill', label: 'New Drill', appIcon: 'new_drill.svg', textField: 'Description' },
+  { id: 'high_ground', label: 'High Ground', appIcon: 'high_ground.svg', legacy: true },
+  { id: 'duel', label: '1:1 Duel', appIcon: 'duel.svg', legacy: true },
+  { id: 'window_jump', label: 'Window Jump', appIcon: 'window_jump.svg', legacy: true },
+  { id: 'question', label: 'Question', appIcon: 'question.svg', textField: 'Question', legacy: true },
+  { id: 'communication', label: 'Communication', appIcon: 'communication.svg', textField: 'Callout', legacy: true },
+  { id: 'note_to_self', label: 'Note to Self', appIcon: 'note_to_self.svg', textField: 'Note', legacy: true },
+  { id: 'specialization', label: 'Specialization', appIcon: 'specialization.svg', textField: 'Specialization', legacy: true },
+  { id: 'weapon', label: 'Weapon', appIcon: 'weapon.svg', textField: 'Weapon', legacy: true },
+  { id: 'gadget', label: 'Gadget', appIcon: 'gadget.svg', textField: 'Gadget', legacy: true },
 ];
+
+// Icons in MAP_DIR that no type uses any more (so they aren't listed as maps).
+const RETIRED_ICONS = ['cash_box.png'];
 
 const typesForClient = (types) =>
   types.map(({ icon, appIcon, ...t }) => ({
@@ -92,6 +109,21 @@ function readData() {
   }
 }
 
+function readDrills() {
+  try {
+    return JSON.parse(fs.readFileSync(DRILLS_FILE, 'utf8'));
+  } catch {
+    return { version: 1, drills: [] };
+  }
+}
+
+function writeJsonAtomic(file, data) {
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  const tmp = file + '.tmp';
+  fs.writeFileSync(tmp, JSON.stringify(data, null, 2));
+  fs.renameSync(tmp, file);
+}
+
 function writeData(data) {
   // Zones are written by tools/zones/build.js, never by the UI: keep the ones on
   // disk so a tab loaded before a rebuild can't wipe them when it autosaves.
@@ -100,10 +132,7 @@ function writeData(data) {
     if (!data.maps[id]) data.maps[id] = m;
     else if (m.zones) data.maps[id].zones = m.zones;
   }
-  fs.mkdirSync(path.dirname(DATA_FILE), { recursive: true });
-  const tmp = DATA_FILE + '.tmp';
-  fs.writeFileSync(tmp, JSON.stringify(data, null, 2));
-  fs.renameSync(tmp, DATA_FILE);
+  writeJsonAtomic(DATA_FILE, data);
   writeVodTxts(data.vods || {});
 }
 
@@ -122,7 +151,9 @@ function writeVodTxts(vods) {
     const lines = [...(v.timestamps || [])]
       .sort((a, b) => a.t - b.t)
       .map((ts) => `${fmtTimestamp(ts.t, v.duration)} ${(ts.text || '').replace(/\s+/g, ' ').trim()}`);
-    const txt = [`${fmtTimestamp(0, v.duration)} Start`, ...lines].join('\n') + '\n';
+    // A YouTube source has its own Start / Finish timestamps.
+    const head = v.source === 'youtube' ? [] : [`${fmtTimestamp(0, v.duration)} Start`];
+    const txt = [...head, ...lines].join('\n') + '\n';
     const out = vodTxtPath(file);
     let current = null;
     try {
@@ -178,12 +209,23 @@ function streamVideo(req, res, file) {
 }
 
 function listMaps() {
-  const icons = new Set([...POI_TYPES, ...SECONDARY_TYPES].map((t) => t.icon).filter(Boolean));
+  const icons = new Set([...POI_TYPES, ...SECONDARY_TYPES].map((t) => t.icon).filter(Boolean).concat(RETIRED_ICONS));
   return fs
     .readdirSync(MAP_DIR)
     .filter((f) => IMAGE_EXT.has(path.extname(f).toLowerCase()) && !icons.has(f))
     .sort((a, b) => a.localeCompare(b))
     .map((file) => ({ id: file, name: path.parse(file).name, file }));
+}
+
+// Creators with a logo in vod_review/logos/: "ape-squad.png" -> { id: 'ape-squad', name: 'Ape Squad' }.
+function listCreators() {
+  if (!fs.existsSync(LOGO_DIR)) return [];
+  return fs
+    .readdirSync(LOGO_DIR)
+    .filter((f) => path.extname(f).toLowerCase() === '.png')
+    .map((f) => path.parse(f).name)
+    .sort()
+    .map((id) => ({ id, name: id.split(/[-_]/).map((w) => w[0].toUpperCase() + w.slice(1)).join(' ') }));
 }
 
 // Also used by build-static.js, which adds `readOnly: true` for GitHub Pages.
@@ -192,7 +234,16 @@ function buildConfig() {
     maps: listMaps(),
     poiTypes: typesForClient(POI_TYPES),
     secondaryTypes: typesForClient(SECONDARY_TYPES),
+    creators: listCreators(),
   };
+}
+
+// Title and channel of a YouTube video, from its public oEmbed endpoint.
+async function youtubeInfo(url) {
+  const res = await fetch('https://www.youtube.com/oembed?format=json&url=' + encodeURIComponent(url));
+  if (!res.ok) throw new Error('YouTube oEmbed: ' + res.status);
+  const j = await res.json();
+  return { title: j.title, author: j.author_name, authorUrl: j.author_url };
 }
 
 const server = http.createServer((req, res) => {
@@ -215,6 +266,26 @@ const server = http.createServer((req, res) => {
         const data = JSON.parse(body);
         if (!data || typeof data.maps !== 'object') throw new Error('missing "maps"');
         writeData(data);
+        send(res, 200, JSON.stringify({ ok: true }));
+      } catch (e) {
+        send(res, 400, JSON.stringify({ error: e.message }));
+      }
+    });
+    return;
+  }
+
+  if (pathname === '/api/drills' && req.method === 'GET') {
+    return send(res, 200, JSON.stringify(readDrills()));
+  }
+
+  if (pathname === '/api/drills' && req.method === 'PUT') {
+    let body = '';
+    req.on('data', (c) => (body += c));
+    req.on('end', () => {
+      try {
+        const data = JSON.parse(body);
+        if (!data || !Array.isArray(data.drills)) throw new Error('missing "drills"');
+        writeJsonAtomic(DRILLS_FILE, data);
         send(res, 200, JSON.stringify({ ok: true }));
       } catch (e) {
         send(res, 400, JSON.stringify({ error: e.message }));
@@ -254,6 +325,13 @@ const server = http.createServer((req, res) => {
     return send(res, 200, JSON.stringify(listVods()));
   }
 
+  if (pathname === '/api/youtube-info' && req.method === 'GET') {
+    youtubeInfo(url.searchParams.get('url') || '')
+      .then((info) => send(res, 200, JSON.stringify(info)))
+      .catch((e) => send(res, 502, JSON.stringify({ error: e.message })));
+    return;
+  }
+
   if (pathname.startsWith('/vods/')) {
     const file = safeJoin(VOD_DIR, pathname.slice('/vods/'.length));
     return file ? streamVideo(req, res, file) : send(res, 403, '{"error":"forbidden"}');
@@ -277,8 +355,9 @@ if (require.main === module) {
   server.listen(PORT, () => {
     console.log(`Ape Squad map tool: http://localhost:${PORT}`);
     console.log(`Data file: ${DATA_FILE}`);
+    console.log(`Drills: ${DRILLS_FILE}`);
     console.log(`VODs: ${VOD_DIR}`);
   });
 }
 
-module.exports = { buildConfig, PUBLIC_DIR, MAP_DIR, DATA_FILE, PHOTO_DIR };
+module.exports = { buildConfig, readDrills, PUBLIC_DIR, MAP_DIR, DATA_FILE, PHOTO_DIR };

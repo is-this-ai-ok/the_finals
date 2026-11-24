@@ -1,0 +1,45 @@
+00:00 Start
+00:28 Spawn
+00:48 Vault
+00:48 Enemy (Trio): Explosion can thrown at me after jumping into second floor
+01:39 Cashout Station
+01:42 Drill 005: Put an oil, smoke, or poison barrel on a mine
+02:00 Enemy (Trio): Breach drill from bottom
+03:14 Enemy (Trio): Passed by proximity sensor. Did not finish last enemy
+03:54 Drill 009: Say "Enemy on Ping"
+04:01 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+04:04 Drill 001: Shoot → Turn → Sprint → Cover
+04:05 Drill 003: Kick melee players
+04:29 Vault
+04:34 Drill 007: Set up goo and mines before the fight, not during it
+04:43 Enemy (Duo): Proximiter sensor
+05:19 Cashout Station
+05:24 Drill 005: Put an oil, smoke, or poison barrel on a mine
+05:42 Enemy (Trio): Shoot from distance
+05:44 Drill 007: Set up goo and mines before the fight, not during it
+06:00 Enemy (Solo): Shooting from roof
+06:12 Drill 002: Take the statue up or down a floor to revive
+07:00 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+07:58 Spawn
+08:18 Vault
+08:22 Enemy (Trio): Sonar grenade detected, approached from the street and roof. Used breach drill
+09:38 Drill 010: Listen to enemy footsteps
+11:26 Spawn
+11:41 Vault
+11:41 Enemy (Trio): Spotted while running to vault, attacked from second floor
+12:59 Spawn
+13:31 Cashout Station
+13:33 Enemy (Trio): 3rd party, enemy falling from the sky
+14:26 Body block for team stealing
+16:28 Cashout Station
+16:28 Enemy (Trio): Our team approached the cashout station from the ceiling. Enemy used jump pad to reach ceiling
+17:43 Enemy (Trio): Walked into mine
+18:03 Drill 012: When defending cashout station, anchor and set up exit route
+18:43 Vault
+19:22 Cashout Station
+19:22 Drill 012: When defending cashout station, anchor and set up exit route
+19:42 Enemy (Trio): Shooting from high ground
+20:01 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+20:41 Drill 002: Take the statue up or down a floor to revive
+21:15 Spawn
+21:27 Drill 008: RPG only to finish someone or hit 2+ grouped enemies

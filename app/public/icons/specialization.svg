@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Specialization: hexagon badge with a lightning bolt -->
+  <path d="M32 4l24 14v28L32 60 8 46V18z" fill="#ff70a6" stroke="#4a0e2b" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M36 13L21 35h10l-4 16 16-23H33z" fill="#fff0f6" stroke="#4a0e2b" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

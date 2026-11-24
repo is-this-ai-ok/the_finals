@@ -2,7 +2,7 @@
 
 > The beautiful high-resolution map images are by [Ape Squad](https://apesquad.org/maps), and all credit for them goes to Ape Squad.
 
-A browser tool for marking up THE FINALS arenas: spawns, cashout stations, cash boxes, high ground, 1:1 duel spots, questions, zones, and distances. You can also review your own VODs: play the video, record YouTube-style timestamps, link each one to an icon on the map, and attach screenshots.
+A browser tool for marking up THE FINALS arenas: spawns, vaults, cashout stations, enemies, zones, and distances. You can also review your own VODs: play the video, record YouTube-style timestamps, link each one to an icon on the map, and keep a prioritised list of drills to practise with clips from your VODs.
 
 You can view it online (read-only) at https://is-this-ai-ok.github.io/the_finals/.
 
@@ -130,17 +130,25 @@ node app\server.js
 
 ## Using the tool
 
+- The **Drills**, **Maps** and **VOD Review** buttons at the top left switch views.
 - Maps: pick an arena on the left. Pick an icon type under *Place POI* (or press **1**, **2** or **3**), then click the map. Drag icons to move them, and press **Delete** to remove the selected one.
-- Secondary icons: select a POI, then add High Ground, 1:1 Duel or Question icons to it. They only show while their POI is selected.
+- Secondary icons: select a POI (Spawn, Vault or Cashout Station), then add a Drill, Enemy or New Drill icon to it. They only show while their POI is selected.
+  - **Drill**: pick a drill from the Drills list and mark it Success, Failure or Meh.
+  - **Enemy**: drag the arrow on the map to show which way they were facing, then set solo/duo/trio and how the fight started.
+  - **New Drill**: an idea for a drill, with a description. Group New Drill icons into a real drill when you create it.
+  - Older icon types (Question, 1:1 Duel and others) still show, but you can't add new ones.
 - Photos: select an icon and drop images on the **+** tile at the bottom.
 - Distance: press **M** and click two icons.
+- Drills: your drill list in priority order. Click a row to see its details and clips, and drag rows to reorder them. **＋ Create new drill** adds one at the bottom. Mark a drill **Subconscious** once it's second nature, which moves it to the Subconscious Drills tab.
 - VOD review: put your video (`.mp4`, `.mov`, `.webm`) in the `vod_review` folder and press **R**.
   - **Space** plays and pauses. **← →** skip 10 s. **Shift ← →** skip 3 s; on a Mac, **⌃⌘← ⌃⌘→** also skip 3 s.
-  - While paused, type a description and press **Enter** to save a `MM:SS` timestamp. Link it to an icon with **Use selected**, or create a new icon from the **New** row. Press **S** to screenshot the frame.
+  - While paused, type a description and press **Enter** to save a `MM:SS` timestamp. Link it to an icon with **Use selected**, or place a new one from the **Primary** / **Secondary** rows. A primary icon's description is filled in for you. New timestamps get a screenshot automatically, and **S** adds another.
+  - A timestamp for a secondary icon is a clip: after saving it, play to where it ends and press **End** on it. **▶** plays the clip.
   - Paste the video's YouTube link in the box under the video picker. The online version then plays it from YouTube, and every timestamp links to the right moment.
   - Timestamps are also written to `vod_review/<video name>.txt`, ready to paste into a YouTube description.
+  - Reviewing someone else's YouTube video: click **＋ YouTube**, paste the link, and pick the content creator (their logo goes in `vod_review/logos/<creator>.png`). Mark each match with the **Start** and **Finish** buttons; a long video can hold several matches.
 
-Everything saves automatically to `app/data/map-data.json` and `app/data/photos/`.
+Everything saves automatically to `app/data/map-data.json`, `app/data/drills.json` and `app/data/photos/`.
 
 If you'd like a video walkthrough of any of this, [open an issue](https://github.com/is-this-ai-ok/the_finals/issues/new?title=Video%20walkthrough%20request) and one will be made.
 

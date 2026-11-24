@@ -9,9 +9,17 @@ Run this after the user has finished reviewing a VOD in the map tool: timestamps
 recorded and linked to POIs / secondary icons. Run it from the repo root. It
 makes three files in `vod_review/youtube/`, kept apart from the original VODs:
 
+A VOD is either a video file in `vod_review/`, or someone else's YouTube video
+(`source: "youtube"`, keyed `<date added>_yt_<video id>`). A YouTube VOD can
+hold several matches, each between a `Start` and a `Finish` timestamp (a new
+`Start` also ends the previous one), one map each. Every match gets its own
+set of files, named `<date>_<creator>_<match no>_<Map>`. Their timestamps are
+shifted so the match's `Start` is `00:00`, and the video is just that match,
+downloaded with yt-dlp into `vod_review/youtube/source/` (a cache, ignored by git).
+
 - `<name>_thumbnail.png`: a 1280×720 YouTube thumbnail. The official
-  "THE FINALS | <MAP>" title, "MAP MY VOD", and a smaller "HIGH-RES MAP MADE BY
-  [Ape Squad logo]" credit are stacked and vertically centred on the left. The
+  "THE FINALS | <MAP>" title, "MAP MY VOD" (for a YouTube VOD, "MAP [creator's
+  logo] VOD"), and a smaller "HIGH-RES MAP MADE BY [Ape Squad logo]" credit are stacked and vertically centred on the left. The
   map, with every POI and secondary icon, fills the right half (640×720). It's
   scaled to cover that area and centred on `view`, so the top and bottom of tall
   maps are clipped, and the sides of near-square ones.
@@ -21,11 +29,17 @@ makes three files in `vod_review/youtube/`, kept apart from the original VODs:
   for 1 s (4 s total). A secondary icon flashes together with its parent POI and
   is drawn on top of it. A timestamp less than 4 s after the previous one cuts it short.
 - `<name>.txt`: the YouTube description. It holds the video title, then
+  (for a YouTube VOD) `original VOD by <channel>: <link at the match's Start>`
+  and `<channel>'s channel: <url>`, then
   `high-res map made by https://apesquad.org/maps` and
   `tool used for mapping https://is-this-ai-ok.github.io/the_finals/`, a blank
   line, and the timestamps, built from `map-data.json` in the same format as
   `vod_review/<name>.txt`. Don't add lines to `vod_review/<name>.txt` itself:
   the app server rewrites that file on every save.
+
+Logos live in `vod_review/logos/<creator id>.png` (transparent PNG): the
+creators' logos and `ape-squad.png`, which is also the map-art credit. A YouTube
+VOD's `creator` is picked in the app's VOD review, next to its link.
 
 Fonts: the title is cropped from the official map image. "MAP MY VOD" and
 captions use Avenir Next Condensed Heavy Italic, uppercase, as a stand-in for
@@ -33,13 +47,22 @@ the official face.
 
 ## Steps
 
-1. **Pick the VOD.** It's the `vod_review/` file name the user reviewed, and the
-   key under `vods` in `app/data/map-data.json`, e.g.
-   `2026-11-13_1_Las-Vegas-Stadium.mp4`. Confirm that it has timestamps linked
-   to icons. If the user is still marking it, wait.
+1. **Pick the VOD.** It's the key under `vods` in `app/data/map-data.json`: the
+   `vod_review/` file name the user reviewed, e.g.
+   `2026-11-13_1_Las-Vegas-Stadium.mp4`, or `<date>_yt_<id>` for a YouTube VOD
+   (match the user's link or map against the entries' `youtube` and `name`).
+   Confirm that it has timestamps linked to icons. If the user is still marking
+   it, wait. For a YouTube VOD, list its matches and pick the one the user
+   means; pass `--match N` to every command below:
+   ```bash
+   node .claude/skills/map-my-vod/scripts/map-my-vod.mjs "<vod>" matches
+   ```
+   It needs `creator` set and a logo for it in `vod_review/logos/`. If either is
+   missing, ask the user.
 
 2. **Check the map's layout entry** in `.claude/skills/map-my-vod/maps.json`,
-   keyed by the map id (`vods[<file>].map`, e.g. `Las Vegas.webp`):
+   keyed by the map id (e.g. `Las Vegas.webp`): the map most of the match's
+   linked icons are on, shown by `matches` (`vods[<file>].map` is only a fallback):
    - `official`: the official overview image in `maps/official/`.
    - `titleCrop`: `{x, y, w, h}` in that image's pixels, around the
      "THE FINALS | <MAP>" title. The crop's edges are feathered into a panel
@@ -54,7 +77,10 @@ the official face.
 3. **Title and description.** Come up with the title yourself; don't ask the
    user for one. Use the form `Map My VOD: <Map Name> | <role> <what happened> – THE FINALS`,
    for example `Map My VOD: Fortune Stadium | Heavy Tournament Win – THE FINALS`.
-   Use the map name from the file name. Take the role and the result from the
+   For a YouTube VOD, replace "My" with the creator's name:
+   `Map <Creator>'s VOD: <Map Name> | ...`, e.g.
+   `Map Ape Squad's VOD: Monaco | Light Cashout Defence – THE FINALS`.
+   Use the map name from the file name (or the match's map). Take the role and the result from the
    notes: gadget names show the class, and "Final Round Spawn" or a winners
    banner shows how far the run went. Only state a result you can see; if
    unsure, use something like "Tournament Run to the Final". Keep it under 100
@@ -68,7 +94,7 @@ the official face.
    node .claude/skills/map-my-vod/scripts/map-my-vod.mjs "<vod file>" thumbnail
    ```
 
-5. **Video** (about 2 min for a 30-min VOD):
+5. **Video** (about 2 min for a 30-min VOD; a YouTube match downloads first):
    ```bash
    node .claude/skills/map-my-vod/scripts/map-my-vod.mjs "<vod file>" video
    ```
@@ -80,9 +106,11 @@ the official face.
    timestamps without an icon, since they get no minimap. Remind the user that
    re-uploading gives a new YouTube ID, so `vods[<file>].youtube` in
    `map-data.json` needs updating for the site's embed. If only the thumbnail
-   changed, they can swap it in YouTube Studio without re-uploading.
+   changed, they can swap it in YouTube Studio without re-uploading. A YouTube
+   VOD's `youtube` is the creator's original, so leave it as it is. Remind the
+   user to get the creator's OK before uploading their footage.
 
 The script reads `map-data.json` through a temporary read-only build of the app,
-so it never writes to it. It needs Google Chrome, ffmpeg, and Node 22+.
+so it never writes to it. It needs Google Chrome, ffmpeg, Node 22+, and yt-dlp for YouTube VODs.
 Timing, minimap size and margin are constants at the top of
 `scripts/map-my-vod.mjs`. Highlight and caption styling are in `scripts/minimap.js`.

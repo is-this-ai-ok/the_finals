@@ -1,11 +1,11 @@
 // Builds a read-only static copy of the map tool for GitHub Pages.
 //   node app/build-static.js            -> _site/
 //   node app/build-static.js out/dir
-// The app falls back to config.json / map-data.json when there's no /api.
+// The app falls back to config.json / map-data.json / drills.json when there's no /api.
 
 const fs = require('fs');
 const path = require('path');
-const { buildConfig, PUBLIC_DIR, MAP_DIR, DATA_FILE, PHOTO_DIR } = require('./server');
+const { buildConfig, readDrills, PUBLIC_DIR, MAP_DIR, DATA_FILE, PHOTO_DIR } = require('./server');
 
 const OUT = path.resolve(process.argv[2] || path.join(__dirname, '..', '_site'));
 
@@ -24,6 +24,7 @@ for (const file of images) fs.copyFileSync(path.join(MAP_DIR, file), path.join(O
 
 fs.writeFileSync(path.join(OUT, 'config.json'), JSON.stringify(config));
 fs.copyFileSync(DATA_FILE, path.join(OUT, 'map-data.json'));
+fs.writeFileSync(path.join(OUT, 'drills.json'), JSON.stringify(readDrills()));
 if (fs.existsSync(PHOTO_DIR)) fs.cpSync(PHOTO_DIR, path.join(OUT, 'photos'), { recursive: true });
 
 console.log(`Built ${config.maps.length} maps, ${images.length} images -> ${OUT}`);

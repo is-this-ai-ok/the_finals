@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "drills": [
+    {
+      "id": "001",
+      "name": "Shoot → Turn → Sprint → Cover",
+      "description": "KS-23 has 80bpm for each round. Between the rounds are time where I don't do damage and exposed to damage from enemy.",
+      "why": "Reduce time body is exposed for damage",
+      "tags": []
+    },
+    {
+      "id": "010",
+      "name": "Listen to enemy footsteps",
+      "description": "Sound cues are important. Begin listening to enemy footsteps to know the location.",
+      "why": "audio cues provide value",
+      "tags": []
+    },
+    {
+      "id": "007",
+      "name": "Set up goo and mines before the fight, not during it",
+      "description": "I panic during fights and use random gadgets. If I have the mindset to set up before the fight, I'll limit myself to KS-23, RPG, and movement as my only tools when a fight starts. I create a new escape route onyo my mines to kite enemy",
+      "why": "makes me kite enemies onto my mines",
+      "tags": []
+    },
+    {
+      "id": "008",
+      "name": "RPG only to finish someone or hit 2+ grouped enemies",
+      "description": "I've noticed that I waste my RPG a lot. I want to hold onto my RPG until the opportunity comes. Practice on direct hits because blast radius is small. Practice on hitting enemy's foot",
+      "why": "more value for RPG",
+      "tags": []
+    },
+    {
+      "id": "003",
+      "name": "Kick melee players",
+      "why": "Create space between me and melee player",
+      "tags": []
+    },
+    {
+      "id": "009",
+      "name": "Say \"Enemy on Ping\"",
+      "description": "Start with just this one phrase first to practice communication. Make sure to ping before you say this.",
+      "why": "provide value to team mate with communication",
+      "tags": []
+    },
+    {
+      "id": "011",
+      "name": "When attacking cashout station, find out enemy location first",
+      "description": "Don't go directly into the cashout station. Scan the building or area where enemy might be and find enemy first before going to cashout station. Footsteps are very useful sound cues. Use crouch to hide your footsteps",
+      "why": "plan to attack cashout station",
+      "tags": []
+    },
+    {
+      "id": "002",
+      "name": "Take the statue up or down a floor to revive",
+      "description": "Statue should not be revived in the open. Your chance of elimination is high and revived teammate too. Safe place is too subjective and hard to register for me. Changing floors is an easier drill to focus on.",
+      "why": "Safer revive lets teammate add more value to fight",
+      "tags": []
+    },
+    {
+      "id": "005",
+      "name": "Put an oil, smoke, or poison barrel on a mine",
+      "description": "Explosion barrels are not great because they will fly away when mines explode.",
+      "why": "Add more value for each mine detonation",
+      "tags": []
+    },
+    {
+      "id": "012",
+      "name": "When defending cashout station, anchor and set up exit route",
+      "description": "Goo gun, mine provide great value to defend cashout station. However, what if the enemy pushes through? Set up exit route by shooting walls with ks-23 but not destroying it. Set it up so that one ks-23 shot will open up the exit route.",
+      "why": "plan when defending cashout station",
+      "tags": []
+    },
+    {
+      "id": "006",
+      "name": "Goo ledge on an outside wall to escape",
+      "description": "Unique escape route for goo gun players. Jump out of a window, create goo ledge on the wall.",
+      "why": "Additional escape route",
+      "tags": []
+    },
+    {
+      "id": "004",
+      "name": "Build goo walls before the fight, to use as cover",
+      "description": "Open spaces like roof are great vertical positions to be in. However, roofs lack any cover if enemy starts shooting. Goo pole, walls, head glitch will be useful once the fight starts.",
+      "why": "Create cover to avoid damage",
+      "tags": []
+    }
+  ]
+}

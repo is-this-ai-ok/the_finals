@@ -28,5 +28,29 @@
       "y0": -2240,
       "y1": 2733
     }
+  },
+  "Nozomi-Citadel.webp": {
+    "official": "maps/official/NozomiCitadel_Overview.png",
+    "titleCrop": {
+      "x": 50,
+      "y": 55,
+      "w": 920,
+      "h": 120
+    },
+    "view": {
+      "x0": -1560,
+      "x1": 1836,
+      "y0": -1700,
+      "y1": 2120
+    }
+  },
+  "Galaxy Estates.webp": {
+    "official": "maps/official/Galaxy_Estates_Map_Overview.png",
+    "titleCrop": {
+      "x": 50,
+      "y": 55,
+      "w": 900,
+      "h": 120
+    }
   }
 }

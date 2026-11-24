@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Weapon: pistol on a steel disc -->
+  <circle cx="32" cy="32" r="27" fill="#ced4da" stroke="#212529" stroke-width="3"/>
+  <path d="M12 22h38v9H33l-3 4h-5l-3 14H13l4-18h-5z" fill="#343a40" stroke="#212529" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M25 35c0 4 3 5 6 4" fill="none" stroke="#343a40" stroke-width="3" stroke-linecap="round"/>
+  <path d="M15 26h33" stroke="#adb5bd" stroke-width="2" stroke-linecap="round"/>
+</svg>

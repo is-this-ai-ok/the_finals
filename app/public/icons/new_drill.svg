@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- New drill (an idea for something to practice): pale target with a plus badge -->
+  <circle cx="28" cy="36" r="24" fill="#fff3e0" stroke="#3d2200" stroke-width="3" stroke-dasharray="7 4"/>
+  <circle cx="28" cy="36" r="14" fill="#ffd8a8" stroke="#3d2200" stroke-width="2.5"/>
+  <circle cx="28" cy="36" r="5" fill="#ff9f1c" stroke="#3d2200" stroke-width="2.5"/>
+  <circle cx="49" cy="15" r="13" fill="#3ccf7a" stroke="#06301a" stroke-width="3"/>
+  <path d="M49 8v14M42 15h14" stroke="#06301a" stroke-width="4" stroke-linecap="round"/>
+</svg>

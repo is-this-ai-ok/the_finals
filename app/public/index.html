@@ -8,65 +8,24 @@
 </head>
 <body>
   <aside id="sidebar">
-    <div id="prototype-banner" role="note">
-      <strong>Prototype</strong>
-      <span>Work in progress: features and map notes may change.</span>
-    </div>
+    <!-- Stays at the top while the sidebar scrolls. -->
+    <header id="sidebar-top">
+      <div id="prototype-banner" role="note">
+        <strong>Prototype</strong>
+        <span>Work in progress: features and map notes may change.</span>
+      </div>
+
+      <!-- Which view is showing: the drill list, the map, or the map + VOD player. -->
+      <nav id="view-nav">
+        <button data-view="drills" title="Drills you're practicing">Drills</button>
+        <button data-view="maps" title="Map markers">Maps</button>
+        <button data-view="vod" title="Review a VOD next to the map (R)">VOD Review</button>
+      </nav>
+    </header>
 
     <section>
-      <h2>Maps</h2>
-      <ul id="map-list"></ul>
-    </section>
-
-    <section>
-      <h2>VOD review</h2>
-      <button id="vod-toggle" class="wide" title="Watch a VOD and its timestamps (R)">🎬 Open VOD review <kbd>R</kbd></button>
-    </section>
-
-    <section class="edit-only">
-      <h2>North <span id="north-state" class="pill"></span></h2>
-      <p class="hint">Rotate until the map's north points up, then lock it.</p>
-      <div class="row">
-        <input id="rot-slider" type="range" min="-180" max="180" step="0.5" value="0" />
-        <input id="rot-input" type="number" min="-180" max="180" step="0.5" value="0" />°
-      </div>
-      <div class="row buttons">
-        <button data-rot="-90" title="Rotate 90° counter-clockwise">⟲ 90</button>
-        <button data-rot="-1">−1°</button>
-        <button data-rot="1">+1°</button>
-        <button data-rot="90" title="Rotate 90° clockwise">90 ⟳</button>
-      </div>
-      <button id="lock-btn" class="primary wide"></button>
-    </section>
-
-    <section>
-      <h2>Grid</h2>
-      <div class="row">
-        <label><input id="grid-toggle" type="checkbox" checked /> Show grid</label>
-        <select id="grid-spacing">
-          <option value="auto">Auto</option>
-          <option value="25">25 px</option>
-          <option value="50">50 px</option>
-          <option value="100">100 px</option>
-          <option value="250">250 px</option>
-          <option value="500">500 px</option>
-          <option value="1000">1000 px</option>
-        </select>
-      </div>
-      <p class="hint" id="grid-info"></p>
-    </section>
-
-    <section>
-      <h2>Display</h2>
-      <div class="row">
-        <label title="Toggle zones (Z)"><input id="zones-toggle" type="checkbox" checked /> Show zones <kbd>Z</kbd></label>
-      </div>
-      <div class="row">
-        <span>Icon size</span>
-        <input id="icon-size" type="range" min="16" max="80" step="1" />
-        <span id="icon-size-val" class="mono"></span>
-      </div>
-      <ul id="type-filters" class="filters"></ul>
+      <h2>Map</h2>
+      <select id="map-select" class="wide"></select>
     </section>
 
     <section class="edit-only">
@@ -88,6 +47,7 @@
       </div>
       <label class="field">Label <input id="sel-label" type="text" placeholder="optional" /></label>
       <label class="field" id="sel-text-field" hidden><span id="sel-text-label"></span> <textarea id="sel-text" rows="3"></textarea></label>
+      <div id="sel-fields" class="icon-fields" hidden></div>
       <button id="sel-delete" class="danger wide edit-only">Delete POI</button>
 
       <h3>Secondary icons <span class="hint">(only shown while this POI is selected)</span></h3>
@@ -119,6 +79,32 @@
       <ul id="ref-list" class="dist-list"></ul>
     </section>
 
+    <section>
+      <h2>Display</h2>
+      <div class="row">
+        <label><input id="grid-toggle" type="checkbox" checked /> Show grid</label>
+        <select id="grid-spacing">
+          <option value="auto">Auto</option>
+          <option value="25">25 px</option>
+          <option value="50">50 px</option>
+          <option value="100">100 px</option>
+          <option value="250">250 px</option>
+          <option value="500">500 px</option>
+          <option value="1000">1000 px</option>
+        </select>
+      </div>
+      <p class="hint" id="grid-info"></p>
+      <div class="row">
+        <label title="Toggle zones (Z)"><input id="zones-toggle" type="checkbox" checked /> Show zones <kbd>Z</kbd></label>
+      </div>
+      <div class="row">
+        <span>Icon size</span>
+        <input id="icon-size" type="range" min="16" max="80" step="1" />
+        <span id="icon-size-val" class="mono"></span>
+      </div>
+      <ul id="type-filters" class="filters"></ul>
+    </section>
+
     <section class="grow">
       <h2>POIs on this map <span id="poi-count" class="pill"></span></h2>
       <ul id="poi-list"></ul>
@@ -127,7 +113,7 @@
 
   <main id="stage">
     <canvas id="canvas"></canvas>
-    <div id="compass" title="North">
+    <div id="compass" class="locked" title="North">
       <div class="needle"></div>
       <span>N</span>
     </div>
@@ -153,6 +139,23 @@
     </footer>
   </main>
 
+  <!-- Drills: the practice list, styled like THE FINALS' end-of-round summary.
+       Each drill's Drill icons on the map / clips in VOD review show when its row is opened. -->
+  <main id="drills-view" hidden>
+    <div class="fx-board">
+      <h1 class="fx-title"><span>Drills</span></h1>
+      <div class="fx-tabs" id="drill-tabs">
+        <button data-tab="active">Drills <span class="fx-count"></span></button>
+        <button data-tab="subconscious">Subconscious Drills <span class="fx-count"></span></button>
+      </div>
+      <div class="fx-table">
+        <div class="fx-row fx-head"><span>Priority</span><span>Name</span><span>Icons</span></div>
+        <div id="drill-rows"></div>
+      </div>
+      <p class="fx-hint" id="drill-hint"></p>
+    </div>
+  </main>
+
   <!-- VOD review: video player + YouTube-style timestamps, each optionally linked
        to a POI / secondary icon on the map. -->
   <aside id="vod-panel" hidden>
@@ -160,10 +163,12 @@
     <div class="vod-head">
       <select id="vod-select"></select>
       <button id="vod-refresh" class="edit-only" title="Rescan vod_review/">↻</button>
+      <button id="vod-add-yt" class="edit-only" title="Review a YouTube video (someone else's VOD)">＋ YouTube</button>
       <button id="vod-close" title="Close (R)">×</button>
     </div>
     <div class="vod-head">
       <input id="vod-youtube" class="edit-only" type="url" placeholder="YouTube link for this video (optional)" />
+      <select id="vod-creator" class="edit-only" title="Content creator: their logo (vod_review/logos/) goes on the thumbnail" hidden></select>
       <a id="vod-youtube-open" class="yt" target="_blank" rel="noopener" title="Open on YouTube" hidden><img src="icons/youtube.png" alt="" /> YouTube</a>
     </div>
     <video id="vod-video" class="edit-only" controls preload="metadata"></video>
@@ -180,7 +185,21 @@
     <div id="vod-draft" hidden>
       <div class="row">
         <button id="draft-time" class="ts" title="Seek to this time"></button>
+        <span id="draft-end-wrap" hidden>→ <button id="draft-end" class="ts" title="Seek to the end"></button></span>
         <input id="draft-text" type="text" placeholder="Description — Enter to save" />
+      </div>
+      <div class="row" id="draft-markers" hidden>
+        <span class="draft-label">Match</span>
+        <button id="draft-start" title="Save a &quot;Start&quot; timestamp: a match begins here">Start</button>
+        <button id="draft-finish" title="Save a &quot;Finish&quot; timestamp: the match ends here">Finish</button>
+      </div>
+      <div class="row">
+        <span class="draft-label">Primary</span>
+        <div id="draft-primary" class="new-icons"></div>
+      </div>
+      <div class="row">
+        <span class="draft-label">Secondary</span>
+        <div id="draft-secondary" class="new-icons"></div>
       </div>
       <div class="row">
         <span class="draft-label">Icon</span>
@@ -188,17 +207,15 @@
         <button id="draft-link-selected" title="Link the icon selected on the map">Use selected</button>
         <button id="draft-unlink" title="Remove link">×</button>
       </div>
-      <div class="row">
-        <span class="draft-label">New</span>
-        <div id="draft-new" class="new-icons"></div>
-      </div>
+      <div id="draft-fields" class="icon-fields" hidden></div>
       <div class="row">
         <button id="draft-shot" title="Save the current frame as a photo (S)">📷 Screenshot <kbd>S</kbd></button>
         <div id="draft-photos" class="draft-photos"></div>
       </div>
       <div class="row">
-        <button id="draft-save" class="primary">Add timestamp</button>
+        <button id="draft-save" class="primary">Create timestamp</button>
         <button id="draft-retime" title="Move this timestamp to the video's current time">Use current time</button>
+        <button id="draft-end-now" title="End this clip at the video's current time">End here</button>
         <button id="draft-cancel">Cancel</button>
       </div>
       <p id="draft-hint" class="hint"></p>

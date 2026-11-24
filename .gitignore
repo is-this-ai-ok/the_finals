@@ -21,6 +21,7 @@ npm-debug.log*
 
 # Full-size source map PNGs (web app uses the WebP copies)
 maps/ape_squad_map/original/
+maps/ape_squad_map/spawn_location/
 
 # Static GitHub Pages build (node app/build-static.js)
 _site/

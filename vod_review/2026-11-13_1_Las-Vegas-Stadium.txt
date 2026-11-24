@@ -1,12 +1,12 @@
 00:00 Start
 00:13 Round 1 Spawn
-00:23 Cash Box Location
+00:23 Vault Location
 00:41 Shoot - Turn - Sprint executed in real fight
 00:58 Should I ADS with KS-23 when enemies are this far?
 02:11 Where should I place proximity sensor in this situation
 02:30 Need to kick away melee players
 02:49 Coin Spawn
-04:19 Cash Box
+04:19 Vault
 04:25 Clean 2 Eliminations
 04:49 Cashout Station
 04:55 Whats the ideal mine placement which will give maximum stall value?
@@ -23,7 +23,7 @@
 10:15 Goo poles to stay safe and give me cover. Probably better to go inside the room on the right
 10:29 What should I be looking for in the team's composition?
 11:23 Round 2 Spawn
-11:43 Cash Box
+11:43 Vault
 11:51 Would closing the door help in this situation?
 11:55 Froze after 2 teammates went down. What should have I done?
 11:56 Should have take the statue and do a window jump behind me
@@ -41,10 +41,10 @@
 16:49 Panic gooing. Place goo on more stable structure
 16:50 Cashout Station
 17:20 Could have used window jump to join team quicker
-18:37 Cash Box
+18:37 Vault
 18:55 Cashout Station
 21:52 Final Round Spawn
-22:10 Cash Box
+22:10 Vault
 22:19 Clean Two Tap
 23:07 Cashout Station
 23:56 Is goo cocoon worth it in this open wall situation?

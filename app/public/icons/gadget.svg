@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Gadget: grenade with its pin -->
+  <circle cx="30" cy="38" r="20" fill="#b5e48c" stroke="#1b3409" stroke-width="3"/>
+  <path d="M18 30h24M16 40h28M20 50h20" stroke="#1b3409" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+  <path d="M23 13h14v8H23z" fill="#6c757d" stroke="#1b3409" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M37 15l14 4v7l-7-3" fill="none" stroke="#1b3409" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="47" cy="10" r="5" fill="none" stroke="#1b3409" stroke-width="2.5"/>
+</svg>

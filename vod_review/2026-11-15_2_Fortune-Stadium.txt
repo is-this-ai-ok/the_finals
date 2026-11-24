@@ -1,12 +1,12 @@
 00:00 Start
 00:39 Round 1 Spawn
-00:50 Cash Box
+00:50 Vault
 02:11 Cashout Station
 02:42 Could have blocked the door with goo so that I can focus on the enemy on the left
 03:21 I tried sliding hop to get behind the enemy sight. failed but tried
 04:00 Spawn after team wipe
 04:10 What's the right amount of b-hop? 1 jump then slide? or 2 jumps?
-04:27 Cash Box
+04:27 Vault
 04:58 Cashout Station
 05:13 Try using anti-gravity to float up the station and goo it on the ceiling
 05:21 I like this goo playground I'm making
@@ -15,15 +15,15 @@
 06:54 Use goo on turret, its quicker
 07:44 Spawn after team wipe
 08:14 Cashout Station
-08:25 Practicing: Take statue and change vertical space to revive
+08:25 Drill 002: Take the statue up or down a floor to revive
 08:59 Place mine quicker if you are cornered and know the enemy is coming
 09:50 I like this off angle position but very open. What could be the better decision in this scenario?
 09:51 When you disengage, completely disengage and wait for your health to be back up
 11:15 Round 2 Spawn
-11:27 Cash Box
+11:27 Vault
 11:42 Bad goo block
 11:58 Practicing: Place mine of statue
-12:07 Practicing: Take statue and change vertical space to revive
+12:07 Drill 002: Take the statue up or down a floor to revive
 12:45 Cashout Station
 13:03 Practicing: Close doors to block line of sight
 13:13 Practicing: Block entrance to funnel enemy into one way
@@ -44,7 +44,7 @@
 22:28 Practicing: Place mine on statue
 22:43 Low health and 1 enemy left. What could I've done to stay alive?
 23:32 Cashout Station
-24:02 Practicing: First kick on enemy in real game
+24:02 Drill 003: Kick melee players
 24:55 Spawn after team wipe
 25:18 Cashout Station
 25:23 Practicing: Close door and place mine

@@ -86,7 +86,7 @@
         },
         {
           "id": "mw8z2n2hpel0x",
-          "type": "cash_box",
+          "type": "vault",
           "imagePos": {
             "x": 3447.4,
             "y": 830.9
@@ -125,7 +125,7 @@
         },
         {
           "id": "mw8zgcdp4ho1c",
-          "type": "cash_box",
+          "type": "vault",
           "imagePos": {
             "x": 1654.2,
             "y": 2366.6
@@ -151,7 +151,7 @@
         },
         {
           "id": "mw8zo8ym9so86",
-          "type": "cash_box",
+          "type": "vault",
           "imagePos": {
             "x": 2267.5,
             "y": 656.4
@@ -966,7 +966,7 @@
           "children": [
             {
               "id": "mwkcta176uwn2",
-              "type": "drill",
+              "type": "new_drill",
               "imagePos": {
                 "x": 2217,
                 "y": 2873.8
@@ -986,7 +986,9 @@
               "gridPos": {
                 "x": 1889.4,
                 "y": 2969.1
-              }
+              },
+              "text": "Practicing: Use 2 goo to create cover",
+              "drillId": "004"
             }
           ],
           "gridPos": {
@@ -1047,7 +1049,7 @@
         },
         {
           "id": "mwkd51mnkm9ac",
-          "type": "cash_box",
+          "type": "vault",
           "imagePos": {
             "x": 3252.3,
             "y": 2431.6
@@ -1118,7 +1120,7 @@
             },
             {
               "id": "mwkdoaozt5fy6",
-              "type": "drill",
+              "type": "new_drill",
               "imagePos": {
                 "x": 2199,
                 "y": 2505.8
@@ -1160,7 +1162,7 @@
         },
         {
           "id": "mwkdw25hya9n6",
-          "type": "cash_box",
+          "type": "vault",
           "imagePos": {
             "x": 2053,
             "y": 2938.9
@@ -1226,7 +1228,9 @@
               "gridPos": {
                 "x": 2231.4,
                 "y": 3471
-              }
+              },
+              "text": "Revive in a safer area",
+              "drillId": "002"
             },
             {
               "id": "mwke4m3o3s5vh",
@@ -1315,7 +1319,9 @@
               "gridPos": {
                 "x": 3764.7,
                 "y": 1539.1
-              }
+              },
+              "text": "Take statue and revive in safe place",
+              "drillId": "002"
             },
             {
               "id": "mwkejsqhi4vpz",
@@ -1353,7 +1359,9 @@
               "gridPos": {
                 "x": 1669.9,
                 "y": 2895.5
-              }
+              },
+              "text": "Practice creating goo cover closer to me",
+              "drillId": "004"
             }
           ],
           "gridPos": {
@@ -2499,7 +2507,7 @@
         },
         {
           "id": "mwjwj4bjm3fvg",
-          "type": "cash_box",
+          "type": "vault",
           "imagePos": {
             "x": 3759.2,
             "y": 1136.4
@@ -2544,7 +2552,7 @@
             },
             {
               "id": "mwk6zppe4xqq9",
-              "type": "drill",
+              "type": "new_drill",
               "imagePos": {
                 "x": 3443.4,
                 "y": 2726
@@ -2580,7 +2588,7 @@
             },
             {
               "id": "mwk755pnk6g6r",
-              "type": "drill",
+              "type": "new_drill",
               "imagePos": {
                 "x": 3201.9,
                 "y": 3078.4
@@ -2592,7 +2600,7 @@
             },
             {
               "id": "mwk76dhbsff4a",
-              "type": "drill",
+              "type": "new_drill",
               "imagePos": {
                 "x": 3130,
                 "y": 3113
@@ -2636,7 +2644,7 @@
         },
         {
           "id": "mwjwv61lo7itb",
-          "type": "cash_box",
+          "type": "vault",
           "imagePos": {
             "x": 1998.7,
             "y": 1996.8
@@ -2752,7 +2760,9 @@
               "gridPos": {
                 "x": 1797.2,
                 "y": 1367.6
-              }
+              },
+              "text": "Practicing: Take statue and change vertical space to revive",
+              "drillId": "002"
             },
             {
               "id": "mwk589v3i9xwr",
@@ -2798,7 +2808,7 @@
         },
         {
           "id": "mwk5h1lch53qg",
-          "type": "cash_box",
+          "type": "vault",
           "imagePos": {
             "x": 3832.4,
             "y": 1757.9
@@ -2818,7 +2828,7 @@
             },
             {
               "id": "mwk5iwp5dmzns",
-              "type": "drill",
+              "type": "new_drill",
               "imagePos": {
                 "x": 3676.3,
                 "y": 2087.6
@@ -2838,7 +2848,9 @@
               "gridPos": {
                 "x": 1566.7,
                 "y": 1632.5
-              }
+              },
+              "text": "Practicing: Take statue and change vertical space to revive",
+              "drillId": "002"
             }
           ],
           "gridPos": {
@@ -2856,7 +2868,7 @@
           "children": [
             {
               "id": "mwk5ns0u2j31o",
-              "type": "drill",
+              "type": "new_drill",
               "imagePos": {
                 "x": 3756.9,
                 "y": 3024.1
@@ -2868,7 +2880,7 @@
             },
             {
               "id": "mwk5oodtsohl2",
-              "type": "drill",
+              "type": "new_drill",
               "imagePos": {
                 "x": 3632.6,
                 "y": 3080.9
@@ -2930,7 +2942,7 @@
           "children": [
             {
               "id": "mwk5y2be66jgm",
-              "type": "drill",
+              "type": "new_drill",
               "imagePos": {
                 "x": 3367.2,
                 "y": 417.9
@@ -2942,7 +2954,7 @@
             },
             {
               "id": "mwk61acyjz30l",
-              "type": "drill",
+              "type": "new_drill",
               "imagePos": {
                 "x": 3146.2,
                 "y": 600.1
@@ -2966,7 +2978,7 @@
             },
             {
               "id": "mwk64zyvmz493",
-              "type": "drill",
+              "type": "new_drill",
               "imagePos": {
                 "x": 3495.7,
                 "y": 712.5
@@ -3016,7 +3028,7 @@
             },
             {
               "id": "mwk6carli26hs",
-              "type": "drill",
+              "type": "new_drill",
               "imagePos": {
                 "x": 3746.5,
                 "y": 2486.2
@@ -3047,7 +3059,7 @@
         },
         {
           "id": "mwk6gsfmjhly6",
-          "type": "cash_box",
+          "type": "vault",
           "imagePos": {
             "x": 3440.7,
             "y": 1883.8
@@ -3067,7 +3079,7 @@
             },
             {
               "id": "mwk6jq4vu8d8g",
-              "type": "drill",
+              "type": "new_drill",
               "imagePos": {
                 "x": 3771.8,
                 "y": 1982.3
@@ -3113,7 +3125,9 @@
               "gridPos": {
                 "x": 1495.8,
                 "y": 3572.2
-              }
+              },
+              "text": "Practicing: First kick on enemy in real game",
+              "drillId": "003"
             }
           ],
           "gridPos": {
@@ -3144,7 +3158,7 @@
           "children": [
             {
               "id": "mwk6wa11rnmmh",
-              "type": "drill",
+              "type": "new_drill",
               "imagePos": {
                 "x": 4145,
                 "y": 1482.9
@@ -3171,6 +3185,95 @@
           "gridPos": {
             "x": 1807.7,
             "y": 1868
+          }
+        },
+        {
+          "id": "mwmlk48vzwazj",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 1133.8,
+            "y": 2196.2
+          },
+          "children": [
+            {
+              "id": "mwmlkim5a2uvt",
+              "type": "gadget",
+              "imagePos": {
+                "x": 1030.4,
+                "y": 2289.8
+              },
+              "gridPos": {
+                "x": 1214.2,
+                "y": 4435.6
+              }
+            },
+            {
+              "id": "mwmllsyx8xfi5",
+              "type": "specialization",
+              "imagePos": {
+                "x": 1026.9,
+                "y": 2008.1
+              },
+              "gridPos": {
+                "x": 1495.9,
+                "y": 4439.1
+              }
+            }
+          ],
+          "gridPos": {
+            "x": 1307.8,
+            "y": 4332.2
+          }
+        },
+        {
+          "id": "mwmlnnnrdgxm8",
+          "type": "spawn",
+          "imagePos": {
+            "x": 1280.3,
+            "y": 1406.1
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2097.9,
+            "y": 4185.7
+          }
+        },
+        {
+          "id": "mwmlshu73gywh",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 4158.3,
+            "y": 1278.4
+          },
+          "children": [
+            {
+              "id": "mwmlt002d4147",
+              "type": "specialization",
+              "imagePos": {
+                "x": 4268.6,
+                "y": 1270.7
+              },
+              "gridPos": {
+                "x": 2233.3,
+                "y": 1197.4
+              }
+            },
+            {
+              "id": "mwmlvbd010inf",
+              "type": "specialization",
+              "imagePos": {
+                "x": 4277.1,
+                "y": 1383.7
+              },
+              "gridPos": {
+                "x": 2120.3,
+                "y": 1188.9
+              }
+            }
+          ],
+          "gridPos": {
+            "x": 2225.6,
+            "y": 1307.7
           }
         }
       ],
@@ -3810,7 +3913,7 @@
         },
         {
           "id": "mwh28wcfunwz9",
-          "type": "cash_box",
+          "type": "vault",
           "imagePos": {
             "x": 2062.9,
             "y": 2258.8
@@ -3861,7 +3964,7 @@
         },
         {
           "id": "mwh2ohlk9pwwb",
-          "type": "cash_box",
+          "type": "vault",
           "imagePos": {
             "x": 2350.5,
             "y": 3082.9
@@ -4096,7 +4199,7 @@
         },
         {
           "id": "mwh41yof173yh",
-          "type": "cash_box",
+          "type": "vault",
           "imagePos": {
             "x": 2366.4,
             "y": 2667.8
@@ -4322,7 +4425,7 @@
         },
         {
           "id": "mwh7eu767mmer",
-          "type": "cash_box",
+          "type": "vault",
           "imagePos": {
             "x": 4279.1,
             "y": 2092.7
@@ -4335,7 +4438,7 @@
         },
         {
           "id": "mwh7niaaa570l",
-          "type": "cash_box",
+          "type": "vault",
           "imagePos": {
             "x": 2558.3,
             "y": 1895.3
@@ -5072,7 +5175,546 @@
       "rotation": 90,
       "northLocked": true,
       "gridSpacing": "auto",
-      "pois": [],
+      "pois": [
+        {
+          "id": "mwmk606xspsg6",
+          "type": "spawn",
+          "imagePos": {
+            "x": 2992.1,
+            "y": 3050.6
+          },
+          "children": [],
+          "gridPos": {
+            "x": 453.4,
+            "y": 2473.9
+          }
+        },
+        {
+          "id": "mwmkanzy6ng7o",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2411.6,
+            "y": 174.1
+          },
+          "children": [
+            {
+              "id": "mwmkbnleiwzth",
+              "type": "new_drill",
+              "imagePos": {
+                "x": 2488.5,
+                "y": 244.8
+              },
+              "gridPos": {
+                "x": 3259.2,
+                "y": 2977.5
+              }
+            },
+            {
+              "id": "mwmkdfp3xrnia",
+              "type": "note_to_self",
+              "imagePos": {
+                "x": 2491.2,
+                "y": 289.2
+              },
+              "gridPos": {
+                "x": 3214.8,
+                "y": 2974.8
+              }
+            },
+            {
+              "id": "mwmkkd3m0c6q4",
+              "type": "gadget",
+              "imagePos": {
+                "x": 2334,
+                "y": 195.5
+              },
+              "gridPos": {
+                "x": 3308.5,
+                "y": 3132
+              }
+            },
+            {
+              "id": "mwmknn9dg8641",
+              "type": "communication",
+              "imagePos": {
+                "x": 2293.3,
+                "y": 239.6
+              },
+              "gridPos": {
+                "x": 3264.4,
+                "y": 3172.7
+              }
+            },
+            {
+              "id": "mwo3pz1x335ws",
+              "type": "question",
+              "imagePos": {
+                "x": 2304,
+                "y": 292.8
+              },
+              "gridPos": {
+                "x": 3211.2,
+                "y": 3162
+              }
+            },
+            {
+              "id": "mwo3r5c7xhhaa",
+              "type": "duel",
+              "imagePos": {
+                "x": 2459.4,
+                "y": 277.3
+              },
+              "gridPos": {
+                "x": 3226.7,
+                "y": 3006.6
+              }
+            },
+            {
+              "id": "mwo3rqy7a31ee",
+              "type": "drill",
+              "imagePos": {
+                "x": 2421.3,
+                "y": 272
+              },
+              "gridPos": {
+                "x": 3232,
+                "y": 3044.7
+              },
+              "text": "I have no cover. Start fight with goo pole first",
+              "drillId": "004"
+            }
+          ],
+          "gridPos": {
+            "x": 3329.9,
+            "y": 3054.4
+          }
+        },
+        {
+          "id": "mwmkqqhhw07ub",
+          "type": "vault",
+          "imagePos": {
+            "x": 3421.8,
+            "y": 413.8
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3090.2,
+            "y": 2044.2
+          }
+        },
+        {
+          "id": "mwmksxftqlpfn",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 1250.7,
+            "y": 2065.6
+          },
+          "children": [
+            {
+              "id": "mwmkviobb18pt",
+              "type": "communication",
+              "imagePos": {
+                "x": 2234.5,
+                "y": 2009.5
+              },
+              "gridPos": {
+                "x": 1494.5,
+                "y": 3231.5
+              }
+            },
+            {
+              "id": "mwmkwp5whfi80",
+              "type": "specialization",
+              "imagePos": {
+                "x": 1818.6,
+                "y": 2087.6
+              },
+              "gridPos": {
+                "x": 1416.4,
+                "y": 3647.4
+              }
+            }
+          ],
+          "gridPos": {
+            "x": 1438.4,
+            "y": 4215.3
+          }
+        },
+        {
+          "id": "mwml2c1ou00ks",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 4295.4,
+            "y": 1473.3
+          },
+          "children": [
+            {
+              "id": "mwml3aaegkel2",
+              "type": "specialization",
+              "imagePos": {
+                "x": 3669.9,
+                "y": 1534.2
+              },
+              "gridPos": {
+                "x": 1969.8,
+                "y": 1796.1
+              }
+            }
+          ],
+          "gridPos": {
+            "x": 2030.7,
+            "y": 1170.6
+          }
+        },
+        {
+          "id": "mwml6x1wktyep",
+          "type": "spawn",
+          "imagePos": {
+            "x": 4631.4,
+            "y": 1234.7
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2269.3,
+            "y": 834.6
+          }
+        },
+        {
+          "id": "mwml837m0poph",
+          "type": "vault",
+          "imagePos": {
+            "x": 4201.4,
+            "y": 2284.4
+          },
+          "children": [
+            {
+              "id": "mwml8bom9nu68",
+              "type": "specialization",
+              "imagePos": {
+                "x": 4241.5,
+                "y": 2134.7
+              },
+              "gridPos": {
+                "x": 1369.3,
+                "y": 1224.5
+              }
+            },
+            {
+              "id": "mwml9ljo21o9d",
+              "type": "communication",
+              "imagePos": {
+                "x": 4096.2,
+                "y": 2412.4
+              },
+              "gridPos": {
+                "x": 1091.6,
+                "y": 1369.8
+              }
+            }
+          ],
+          "gridPos": {
+            "x": 1219.6,
+            "y": 1264.6
+          }
+        },
+        {
+          "id": "mwo3lskrur9qh",
+          "type": "spawn",
+          "imagePos": {
+            "x": 1671.2,
+            "y": 2829.8
+          },
+          "children": [],
+          "gridPos": {
+            "x": 674.2,
+            "y": 3794.8
+          }
+        },
+        {
+          "id": "mwo3mdmw4xt7p",
+          "type": "vault",
+          "imagePos": {
+            "x": 2470.5,
+            "y": 1454
+          },
+          "children": [
+            {
+              "id": "mwo3mynszuh6h",
+              "type": "duel",
+              "imagePos": {
+                "x": 2360,
+                "y": 1376.2
+              },
+              "gridPos": {
+                "x": 2127.8,
+                "y": 3106
+              }
+            }
+          ],
+          "gridPos": {
+            "x": 2050,
+            "y": 2995.5
+          }
+        },
+        {
+          "id": "mwo3odt3udfo9",
+          "type": "spawn",
+          "imagePos": {
+            "x": 1415.8,
+            "y": 1231.4
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2272.6,
+            "y": 4050.2
+          }
+        },
+        {
+          "id": "mwo3tltwv95nf",
+          "type": "spawn",
+          "imagePos": {
+            "x": 4025.6,
+            "y": 1869
+          },
+          "children": [
+            {
+              "id": "mwo3ufhv6fqox",
+              "type": "new_drill",
+              "imagePos": {
+                "x": 3690.5,
+                "y": 2435.5
+              },
+              "gridPos": {
+                "x": 1068.5,
+                "y": 1775.5
+              }
+            }
+          ],
+          "gridPos": {
+            "x": 1635,
+            "y": 1440.4
+          }
+        },
+        {
+          "id": "mwo3vwfnr5oim",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 3406.8,
+            "y": 2853.5
+          },
+          "children": [
+            {
+              "id": "mwo3whprdfgsw",
+              "type": "note_to_self",
+              "imagePos": {
+                "x": 3371.1,
+                "y": 2751.7
+              },
+              "gridPos": {
+                "x": 752.3,
+                "y": 2094.9
+              }
+            },
+            {
+              "id": "mwo3yg16d3cms",
+              "type": "new_drill",
+              "imagePos": {
+                "x": 3427.5,
+                "y": 2691.7
+              },
+              "gridPos": {
+                "x": 812.3,
+                "y": 2038.5
+              }
+            },
+            {
+              "id": "mwo40lxmhthrk",
+              "type": "note_to_self",
+              "imagePos": {
+                "x": 3441.7,
+                "y": 2768.1
+              },
+              "gridPos": {
+                "x": 735.9,
+                "y": 2024.3
+              }
+            }
+          ],
+          "gridPos": {
+            "x": 650.5,
+            "y": 2059.2
+          }
+        },
+        {
+          "id": "mwo4486k5uaz9",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 4448.5,
+            "y": 1950.3
+          },
+          "children": [
+            {
+              "id": "mwo49mj27huns",
+              "type": "drill",
+              "imagePos": {
+                "x": 4350.4,
+                "y": 2238.5
+              },
+              "gridPos": {
+                "x": 1265.5,
+                "y": 1115.6
+              },
+              "text": "Kicked an enemy",
+              "drillId": "003"
+            }
+          ],
+          "gridPos": {
+            "x": 1553.7,
+            "y": 1017.5
+          }
+        },
+        {
+          "id": "mwo4750x9kmr8",
+          "type": "spawn",
+          "imagePos": {
+            "x": 3411.6,
+            "y": 2681.1
+          },
+          "children": [],
+          "gridPos": {
+            "x": 822.9,
+            "y": 2054.4
+          }
+        },
+        {
+          "id": "mwo4bkn21dvzm",
+          "type": "spawn",
+          "imagePos": {
+            "x": 2854.5,
+            "y": 139.3
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3364.7,
+            "y": 2611.5
+          }
+        },
+        {
+          "id": "mwo4c5tr36vru",
+          "type": "vault",
+          "imagePos": {
+            "x": 2585.5,
+            "y": 376.7
+          },
+          "children": [
+            {
+              "id": "mwo4dpt6106ll",
+              "type": "drill",
+              "imagePos": {
+                "x": 2266.1,
+                "y": 736.7
+              },
+              "gridPos": {
+                "x": 2767.3,
+                "y": 3199.9
+              },
+              "text": "Take statue to safer place for revive",
+              "drillId": "002"
+            },
+            {
+              "id": "mwo4endxs79dw",
+              "type": "new_drill",
+              "imagePos": {
+                "x": 2481.6,
+                "y": 657.4
+              },
+              "gridPos": {
+                "x": 2846.6,
+                "y": 2984.4
+              }
+            }
+          ],
+          "gridPos": {
+            "x": 3127.3,
+            "y": 2880.5
+          }
+        },
+        {
+          "id": "mwo4fuvzzwcz5",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 3687.3,
+            "y": 191.5
+          },
+          "children": [
+            {
+              "id": "mwo4gyvr2yygj",
+              "type": "note_to_self",
+              "imagePos": {
+                "x": 3945.1,
+                "y": 214.5
+              },
+              "gridPos": {
+                "x": 3289.5,
+                "y": 1520.9
+              }
+            },
+            {
+              "id": "mwo4hzp04xr3n",
+              "type": "note_to_self",
+              "imagePos": {
+                "x": 3803.1,
+                "y": 161.5
+              },
+              "gridPos": {
+                "x": 3342.5,
+                "y": 1662.9
+              }
+            },
+            {
+              "id": "mwo4ioz9mn062",
+              "type": "gadget",
+              "imagePos": {
+                "x": 3882.8,
+                "y": 183.9
+              },
+              "gridPos": {
+                "x": 3320.1,
+                "y": 1583.2
+              }
+            },
+            {
+              "id": "mwo4ldvkrhppo",
+              "type": "new_drill",
+              "imagePos": {
+                "x": 3877.7,
+                "y": 138.1
+              },
+              "gridPos": {
+                "x": 3365.9,
+                "y": 1588.3
+              }
+            }
+          ],
+          "gridPos": {
+            "x": 3312.5,
+            "y": 1778.7
+          }
+        },
+        {
+          "id": "mwo4jv7frzs07",
+          "type": "spawn",
+          "imagePos": {
+            "x": 2337.5,
+            "y": 276.7
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3227.3,
+            "y": 3128.5
+          }
+        }
+      ],
       "imageSize": {
         "width": 5466,
         "height": 3504
@@ -6028,7 +6670,7 @@
       "pois": [
         {
           "id": "mwb4k0qbgxxjr",
-          "type": "cash_box",
+          "type": "vault",
           "imagePos": {
             "x": 3471.8,
             "y": 407.7
@@ -6269,7 +6911,7 @@
         },
         {
           "id": "mwb7gek5o4pkm",
-          "type": "cash_box",
+          "type": "vault",
           "imagePos": {
             "x": 3992.1,
             "y": 2504.2
@@ -6375,7 +7017,7 @@
         },
         {
           "id": "mwbjf3ea88nh2",
-          "type": "cash_box",
+          "type": "vault",
           "imagePos": {
             "x": 2352.4,
             "y": 889.9
@@ -6486,6 +7128,21 @@
                 "x": 1884.7,
                 "y": 984.5
               }
+            },
+            {
+              "id": "mwr1mhezcz54q",
+              "type": "enemy",
+              "imagePos": {
+                "x": 3302,
+                "y": 767
+              },
+              "gridPos": {
+                "x": 2164,
+                "y": 767
+              },
+              "direction": 112,
+              "count": "duo",
+              "engagement": "Enemy shooting from roof"
             }
           ],
           "gridPos": {
@@ -6541,7 +7198,7 @@
         },
         {
           "id": "mwblczdr8c3th",
-          "type": "cash_box",
+          "type": "vault",
           "imagePos": {
             "x": 3866.2,
             "y": 880.6
@@ -6558,7 +7215,7 @@
                 "x": 1518.5,
                 "y": 1458.4
               },
-              "text": "Was there a better approach to the cash box?"
+              "text": "Was there a better approach to the vault?"
             },
             {
               "id": "mwblf3y39jtld",
@@ -6706,6 +7363,62 @@
           "gridPos": {
             "x": 3618.5,
             "y": 2951.2
+          }
+        },
+        {
+          "id": "mwr18j3ymr16a",
+          "type": "vault",
+          "imagePos": {
+            "x": 3975,
+            "y": 2097.3
+          },
+          "children": [
+            {
+              "id": "mwr19cfin6z5i",
+              "type": "enemy",
+              "imagePos": {
+                "x": 4147.8,
+                "y": 1872.4
+              },
+              "gridPos": {
+                "x": 1318.2,
+                "y": 1872.4
+              },
+              "direction": 32,
+              "count": "duo"
+            },
+            {
+              "id": "mwr1cpflsbal9",
+              "type": "drill",
+              "imagePos": {
+                "x": 3973,
+                "y": 2320.3
+              },
+              "gridPos": {
+                "x": 1493,
+                "y": 2320.3
+              },
+              "drillId": "007",
+              "status": "failure",
+              "text": "Not a bad idea to put mine on the door edge, goo one side, and kite enemy"
+            }
+          ],
+          "gridPos": {
+            "x": 1491,
+            "y": 2097.3
+          }
+        },
+        {
+          "id": "mwr1l42dshnef",
+          "type": "spawn",
+          "imagePos": {
+            "x": 3478.6,
+            "y": 247.1
+          },
+          "children": [],
+          "gridPos": {
+            "x": 1987.4,
+            "y": 247.1
           }
         }
       ],
@@ -7858,7 +8571,797 @@
       "rotation": 0,
       "northLocked": true,
       "gridSpacing": "auto",
-      "pois": [],
+      "pois": [
+        {
+          "id": "mwmm026d6etyn",
+          "type": "spawn",
+          "imagePos": {
+            "x": 3589.9,
+            "y": 3007.5
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3589.9,
+            "y": 408.5
+          }
+        },
+        {
+          "id": "mwmm11vtp33m5",
+          "type": "vault",
+          "imagePos": {
+            "x": 2917,
+            "y": 2040.5
+          },
+          "children": [
+            {
+              "id": "mwmm3mcewwtf7",
+              "type": "note_to_self",
+              "imagePos": {
+                "x": 3023.7,
+                "y": 2029
+              },
+              "gridPos": {
+                "x": 3023.7,
+                "y": 1387
+              }
+            }
+          ],
+          "gridPos": {
+            "x": 2917,
+            "y": 1375.5
+          }
+        },
+        {
+          "id": "mwmm5ve40vtz0",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 4262.3,
+            "y": 1136.9
+          },
+          "children": [
+            {
+              "id": "mwmm6l11nt1cw",
+              "type": "gadget",
+              "imagePos": {
+                "x": 4251.5,
+                "y": 1138.6
+              },
+              "gridPos": {
+                "x": 4251.5,
+                "y": 2277.4
+              }
+            }
+          ],
+          "gridPos": {
+            "x": 4262.3,
+            "y": 2279.1
+          }
+        },
+        {
+          "id": "mwmmbgrsei99k",
+          "type": "vault",
+          "imagePos": {
+            "x": 3048.2,
+            "y": 635.9
+          },
+          "children": [
+            {
+              "id": "mwmmch8wzz91u",
+              "type": "communication",
+              "imagePos": {
+                "x": 2920.5,
+                "y": 584.3
+              },
+              "gridPos": {
+                "x": 2920.5,
+                "y": 2831.7
+              }
+            }
+          ],
+          "gridPos": {
+            "x": 3048.2,
+            "y": 2780.1
+          }
+        },
+        {
+          "id": "mwmmglgld7pw4",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2015.3,
+            "y": 1466.8
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2015.3,
+            "y": 1949.2
+          }
+        },
+        {
+          "id": "mwmmsdj683obf",
+          "type": "spawn",
+          "imagePos": {
+            "x": 2595.5,
+            "y": 3041.5
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2595.5,
+            "y": 374.5
+          }
+        },
+        {
+          "id": "mwmmw3lg4agwm",
+          "type": "vault",
+          "imagePos": {
+            "x": 3643,
+            "y": 3036.5
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3643,
+            "y": 379.5
+          }
+        },
+        {
+          "id": "mwmmxdbidcnvz",
+          "type": "spawn",
+          "imagePos": {
+            "x": 2695.6,
+            "y": 1893.1
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2695.6,
+            "y": 1522.9
+          }
+        },
+        {
+          "id": "mwmmzkmyorxvn",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2402.1,
+            "y": 2676.6
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2402.1,
+            "y": 739.4
+          }
+        },
+        {
+          "id": "mwmn0ltjnnm4d",
+          "type": "spawn",
+          "imagePos": {
+            "x": 3562.2,
+            "y": 2631.8
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3562.2,
+            "y": 784.2
+          }
+        },
+        {
+          "id": "mwr1qlgwxadxr",
+          "type": "vault",
+          "imagePos": {
+            "x": 3447.4,
+            "y": 1823.8
+          },
+          "children": [
+            {
+              "id": "mwr1qvw5wkrza",
+              "type": "enemy",
+              "imagePos": {
+                "x": 3439.9,
+                "y": 1713.2
+              },
+              "gridPos": {
+                "x": 3439.9,
+                "y": 1702.8
+              },
+              "direction": 217,
+              "count": "trio",
+              "engagement": "Explosion can thrown at me after jumping into second floor"
+            }
+          ],
+          "gridPos": {
+            "x": 3447.4,
+            "y": 1592.2
+          }
+        },
+        {
+          "id": "mwr1vruo2xfte",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 4226.9,
+            "y": 1941.4
+          },
+          "children": [
+            {
+              "id": "mwr1wdxpmnhfe",
+              "type": "drill",
+              "imagePos": {
+                "x": 4093.3,
+                "y": 2056.8
+              },
+              "gridPos": {
+                "x": 4093.3,
+                "y": 1359.2
+              },
+              "drillId": "005",
+              "status": "failure"
+            },
+            {
+              "id": "mwr1zjheugwtj",
+              "type": "enemy",
+              "imagePos": {
+                "x": 4172.6,
+                "y": 1936
+              },
+              "gridPos": {
+                "x": 4172.6,
+                "y": 1480
+              },
+              "direction": 170,
+              "count": "trio",
+              "engagement": "Breach drill from bottom"
+            },
+            {
+              "id": "mwr24kp150pvw",
+              "type": "enemy",
+              "imagePos": {
+                "x": 4117,
+                "y": 1781.1
+              },
+              "gridPos": {
+                "x": 4117,
+                "y": 1634.9
+              },
+              "direction": 198,
+              "count": "trio",
+              "engagement": "Passed by proximity sensor. Did not finish last enemy"
+            },
+            {
+              "id": "mwr26lj80rfd3",
+              "type": "drill",
+              "imagePos": {
+                "x": 4125.8,
+                "y": 2120.6
+              },
+              "gridPos": {
+                "x": 4125.8,
+                "y": 1295.4
+              },
+              "drillId": "008",
+              "status": "failure"
+            },
+            {
+              "id": "mwr29v959dk9o",
+              "type": "drill",
+              "imagePos": {
+                "x": 4023.3,
+                "y": 2002.7
+              },
+              "gridPos": {
+                "x": 4023.3,
+                "y": 1413.3
+              },
+              "drillId": "009",
+              "status": "failure",
+              "text": "Ping and say \"Enemy on Ping"
+            },
+            {
+              "id": "mwr2awyjfk5of",
+              "type": "drill",
+              "imagePos": {
+                "x": 4174.5,
+                "y": 2109.2
+              },
+              "gridPos": {
+                "x": 4174.5,
+                "y": 1306.8
+              },
+              "drillId": "003",
+              "status": "success",
+              "text": "Kicked one bar enemy"
+            },
+            {
+              "id": "mwr2c1g6qg650",
+              "type": "drill",
+              "imagePos": {
+                "x": 4105.4,
+                "y": 2103
+              },
+              "gridPos": {
+                "x": 4105.4,
+                "y": 1313
+              },
+              "drillId": "001",
+              "status": "success"
+            }
+          ],
+          "gridPos": {
+            "x": 4226.9,
+            "y": 1474.6
+          }
+        },
+        {
+          "id": "mwr2dlk65gy44",
+          "type": "vault",
+          "imagePos": {
+            "x": 3509.7,
+            "y": 2394.1
+          },
+          "children": [
+            {
+              "id": "mwr2f9itctece",
+              "type": "drill",
+              "imagePos": {
+                "x": 3583.6,
+                "y": 2400.1
+              },
+              "gridPos": {
+                "x": 3583.6,
+                "y": 1015.9
+              },
+              "drillId": "007",
+              "status": "success",
+              "text": "Additional cover for enemy coming from the East"
+            },
+            {
+              "id": "mwr2ggtu5ju47",
+              "type": "enemy",
+              "imagePos": {
+                "x": 3855.1,
+                "y": 2173.5
+              },
+              "gridPos": {
+                "x": 3855.1,
+                "y": 1242.5
+              },
+              "direction": 227,
+              "count": "duo",
+              "engagement": "Proximiter sensor"
+            }
+          ],
+          "gridPos": {
+            "x": 3509.7,
+            "y": 1021.9
+          }
+        },
+        {
+          "id": "mwr2iojyadgmn",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2827.6,
+            "y": 3013.8
+          },
+          "children": [
+            {
+              "id": "mwr2j4k37w8uk",
+              "type": "drill",
+              "imagePos": {
+                "x": 2851.4,
+                "y": 3002.5
+              },
+              "gridPos": {
+                "x": 2851.4,
+                "y": 413.5
+              },
+              "drillId": "005",
+              "status": "failure",
+              "text": "Explosion cans fly around when mine is triggered. Not good to cause damage"
+            },
+            {
+              "id": "mwr2noer47ulh",
+              "type": "enemy",
+              "imagePos": {
+                "x": 3401.3,
+                "y": 3102.8
+              },
+              "gridPos": {
+                "x": 3401.3,
+                "y": 313.2
+              },
+              "direction": 287,
+              "count": "trio",
+              "engagement": "Shoot from distance"
+            },
+            {
+              "id": "mwr2oelt74x6p",
+              "type": "drill",
+              "imagePos": {
+                "x": 2644.8,
+                "y": 2792.1
+              },
+              "gridPos": {
+                "x": 2644.8,
+                "y": 623.9
+              },
+              "drillId": "007",
+              "status": "success",
+              "text": "Set up was done after engagement, but enemy was far enough"
+            },
+            {
+              "id": "mwr2pvxdurg8g",
+              "type": "drill",
+              "imagePos": {
+                "x": 2642,
+                "y": 2695.2
+              },
+              "gridPos": {
+                "x": 2642,
+                "y": 720.8
+              },
+              "drillId": "002",
+              "status": "success"
+            },
+            {
+              "id": "mwr2rkf8pf9d4",
+              "type": "enemy",
+              "imagePos": {
+                "x": 2366.3,
+                "y": 3285.5
+              },
+              "gridPos": {
+                "x": 2366.3,
+                "y": 130.5
+              },
+              "direction": 27,
+              "count": "solo",
+              "engagement": "Shooting from roof"
+            },
+            {
+              "id": "mwr2tvhaf6jbb",
+              "type": "drill",
+              "imagePos": {
+                "x": 2792.4,
+                "y": 2866.5
+              },
+              "gridPos": {
+                "x": 2792.4,
+                "y": 549.5
+              },
+              "drillId": "008",
+              "status": "failure"
+            }
+          ],
+          "gridPos": {
+            "x": 2827.6,
+            "y": 402.2
+          }
+        },
+        {
+          "id": "mwr2yyl76okq2",
+          "type": "spawn",
+          "imagePos": {
+            "x": 3832.4,
+            "y": 2438.9
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3832.4,
+            "y": 977.1
+          }
+        },
+        {
+          "id": "mwr304mp67ipu",
+          "type": "vault",
+          "imagePos": {
+            "x": 3995.1,
+            "y": 1577.1
+          },
+          "children": [
+            {
+              "id": "mwr310slji81h",
+              "type": "enemy",
+              "imagePos": {
+                "x": 3726.4,
+                "y": 1291.9
+              },
+              "gridPos": {
+                "x": 3726.4,
+                "y": 2124.1
+              },
+              "direction": 161,
+              "count": "trio",
+              "engagement": "Sonar grenade detected, approached from the street and roof. Used breach drill"
+            },
+            {
+              "id": "mwr355s0hdydc",
+              "type": "drill",
+              "imagePos": {
+                "x": 3649.8,
+                "y": 1825.3
+              },
+              "gridPos": {
+                "x": 3649.8,
+                "y": 1590.7
+              },
+              "drillId": "010",
+              "status": "failure",
+              "text": "Medium landed on my right"
+            }
+          ],
+          "gridPos": {
+            "x": 3995.1,
+            "y": 1838.9
+          }
+        },
+        {
+          "id": "mwr3a6fhoueio",
+          "type": "spawn",
+          "imagePos": {
+            "x": 2532.5,
+            "y": 175.7
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2532.5,
+            "y": 3240.3
+          }
+        },
+        {
+          "id": "mwr3ba042qa4j",
+          "type": "vault",
+          "imagePos": {
+            "x": 2600.9,
+            "y": 1358.9
+          },
+          "children": [
+            {
+              "id": "mwr3bg7uyzjcj",
+              "type": "enemy",
+              "imagePos": {
+                "x": 2380.5,
+                "y": 1452.3
+              },
+              "gridPos": {
+                "x": 2380.5,
+                "y": 1963.7
+              },
+              "direction": 89,
+              "count": "trio",
+              "engagement": "Spotted while running to vault, attacked from second floor"
+            }
+          ],
+          "gridPos": {
+            "x": 2600.9,
+            "y": 2057.1
+          }
+        },
+        {
+          "id": "mwr3fztia1tx8",
+          "type": "spawn",
+          "imagePos": {
+            "x": 2181.4,
+            "y": 430.5
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2181.4,
+            "y": 2985.5
+          }
+        },
+        {
+          "id": "mwr3iy56f4x8j",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 1725.8,
+            "y": 1553.7
+          },
+          "children": [
+            {
+              "id": "mwr3jng1t5p90",
+              "type": "enemy",
+              "imagePos": {
+                "x": 1759.3,
+                "y": 1458.2
+              },
+              "gridPos": {
+                "x": 1759.3,
+                "y": 1957.8
+              },
+              "direction": 41,
+              "count": "trio",
+              "engagement": "3rd party, enemy falling from the sky"
+            },
+            {
+              "id": "mwr3lsztv8weh",
+              "type": "new_drill",
+              "imagePos": {
+                "x": 1721.3,
+                "y": 1536.9
+              },
+              "gridPos": {
+                "x": 1721.3,
+                "y": 1879.1
+              },
+              "text": "Body block for team stealing"
+            }
+          ],
+          "gridPos": {
+            "x": 1725.8,
+            "y": 1862.3
+          }
+        },
+        {
+          "id": "mwr3qrb50pur0",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2883.1,
+            "y": 311.6
+          },
+          "children": [
+            {
+              "id": "mwr3r1h2t2xei",
+              "type": "enemy",
+              "imagePos": {
+                "x": 2905.7,
+                "y": 162.8
+              },
+              "gridPos": {
+                "x": 2905.7,
+                "y": 3253.2
+              },
+              "direction": 174,
+              "count": "trio",
+              "engagement": "Our team approached the cashout station from the ceiling. Enemy used jump pad to reach ceiling"
+            },
+            {
+              "id": "mwr3wmpixuso8",
+              "type": "enemy",
+              "imagePos": {
+                "x": 2883.5,
+                "y": 451.7
+              },
+              "gridPos": {
+                "x": 2883.5,
+                "y": 2964.3
+              },
+              "direction": 357,
+              "count": "trio",
+              "engagement": "Walked into mine"
+            },
+            {
+              "id": "mwr3xpx7kdey7",
+              "type": "drill",
+              "imagePos": {
+                "x": 2780.7,
+                "y": 270.6
+              },
+              "gridPos": {
+                "x": 2780.7,
+                "y": 3145.4
+              },
+              "drillId": "012",
+              "status": "failure",
+              "text": "Tap floor as exit route and reaching down floor when enemy steals"
+            }
+          ],
+          "gridPos": {
+            "x": 2883.1,
+            "y": 3104.4
+          }
+        },
+        {
+          "id": "mwr41fj3x0ovk",
+          "type": "vault",
+          "imagePos": {
+            "x": 2006,
+            "y": 1116.4
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2006,
+            "y": 2299.6
+          }
+        },
+        {
+          "id": "mwr4496fhygck",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 1753.3,
+            "y": 1982.6
+          },
+          "children": [
+            {
+              "id": "mwr44qh4n8k1l",
+              "type": "drill",
+              "imagePos": {
+                "x": 1868.5,
+                "y": 1920.7
+              },
+              "gridPos": {
+                "x": 1868.5,
+                "y": 1495.3
+              },
+              "drillId": "012",
+              "status": "failure",
+              "text": "Didn't block entrance or set up mine on the station"
+            },
+            {
+              "id": "mwr468wdari5k",
+              "type": "enemy",
+              "imagePos": {
+                "x": 1817.6,
+                "y": 1899.4
+              },
+              "gridPos": {
+                "x": 1817.6,
+                "y": 1516.6
+              },
+              "direction": 239,
+              "count": "trio",
+              "engagement": "Shooting from high ground"
+            },
+            {
+              "id": "mwr47bbpwwwaw",
+              "type": "drill",
+              "imagePos": {
+                "x": 1716.2,
+                "y": 1917.2
+              },
+              "gridPos": {
+                "x": 1716.2,
+                "y": 1498.8
+              },
+              "drillId": "008",
+              "status": "failure",
+              "text": "Grow a habit of checking RPG for reload"
+            },
+            {
+              "id": "mwr49w6jxq2pd",
+              "type": "drill",
+              "imagePos": {
+                "x": 1876.2,
+                "y": 1978.7
+              },
+              "gridPos": {
+                "x": 1876.2,
+                "y": 1437.3
+              },
+              "drillId": "002",
+              "status": "failure",
+              "text": "Did not change level. There was stairs right next to me"
+            }
+          ],
+          "gridPos": {
+            "x": 1753.3,
+            "y": 1433.4
+          }
+        },
+        {
+          "id": "mwr4cz2rd1wgy",
+          "type": "spawn",
+          "imagePos": {
+            "x": 1664.5,
+            "y": 1373.7
+          },
+          "children": [
+            {
+              "id": "mwr4dbx5z09ug",
+              "type": "drill",
+              "imagePos": {
+                "x": 1746.7,
+                "y": 1834.5
+              },
+              "gridPos": {
+                "x": 1746.7,
+                "y": 1581.5
+              },
+              "drillId": "008",
+              "status": "success",
+              "text": "Great value usage"
+            }
+          ],
+          "gridPos": {
+            "x": 1664.5,
+            "y": 2042.3
+          }
+        }
+      ],
       "zones": [
         {
           "name": "Cosmo Physique",
@@ -9122,7 +10625,355 @@
       "rotation": 5.5,
       "northLocked": true,
       "gridSpacing": "auto",
-      "pois": [],
+      "pois": [
+        {
+          "id": "mwqqylr30vmvs",
+          "type": "vault",
+          "imagePos": {
+            "x": 2405.8,
+            "y": 2621.3
+          },
+          "children": [
+            {
+              "id": "mwqqz5mda0grg",
+              "type": "drill",
+              "imagePos": {
+                "x": 2094.5,
+                "y": 2559.9
+              },
+              "gridPos": {
+                "x": 2141.8,
+                "y": 862.1
+              },
+              "drillId": "002",
+              "status": "success"
+            },
+            {
+              "id": "mwqr0t3cpotqe",
+              "type": "drill",
+              "imagePos": {
+                "x": 2086.2,
+                "y": 2352
+              },
+              "gridPos": {
+                "x": 2153.5,
+                "y": 1069.8
+              },
+              "drillId": "002",
+              "status": "failure",
+              "text": "Need to secure space better. Block with more goo or move inside the room on the right"
+            },
+            {
+              "id": "mwqr2jj6p3war",
+              "type": "drill",
+              "imagePos": {
+                "x": 2157.4,
+                "y": 2209.8
+              },
+              "gridPos": {
+                "x": 2238,
+                "y": 1204.5
+              },
+              "drillId": "007",
+              "status": "failure",
+              "text": "Goo did not block LOS"
+            },
+            {
+              "id": "mwqr5470huf5r",
+              "type": "drill",
+              "imagePos": {
+                "x": 2177.2,
+                "y": 2224.3
+              },
+              "gridPos": {
+                "x": 2256.3,
+                "y": 1188.2
+              },
+              "drillId": "010",
+              "status": "failure",
+              "text": "Middle stepped inside the building"
+            },
+            {
+              "id": "mwqrpkdy46nki",
+              "type": "enemy",
+              "imagePos": {
+                "x": 3162.4,
+                "y": 2730.6
+              },
+              "gridPos": {
+                "x": 3188.4,
+                "y": 589.8
+              },
+              "direction": 283,
+              "count": "duo",
+              "engagement": "Enemy on other suspended platform"
+            }
+          ],
+          "gridPos": {
+            "x": 2445.8,
+            "y": 771.1
+          }
+        },
+        {
+          "id": "mwqr8nal0fset",
+          "type": "spawn",
+          "imagePos": {
+            "x": 2153.8,
+            "y": 2790.7
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2178.7,
+            "y": 626.7
+          }
+        },
+        {
+          "id": "mwqrcbzwwf55k",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 883.2,
+            "y": 2453.3
+          },
+          "children": [
+            {
+              "id": "mwqrd3gfy6o34",
+              "type": "drill",
+              "imagePos": {
+                "x": 1085,
+                "y": 1892.4
+              },
+              "gridPos": {
+                "x": 1200.9,
+                "y": 1623.3
+              },
+              "drillId": "008",
+              "status": "failure",
+              "text": "waste of RPG"
+            },
+            {
+              "id": "mwqre551282yn",
+              "type": "enemy",
+              "imagePos": {
+                "x": 947.1,
+                "y": 2247
+              },
+              "gridPos": {
+                "x": 1029.7,
+                "y": 1283.5
+              },
+              "direction": 60,
+              "count": "trio",
+              "engagement": "Enemy shot from above"
+            },
+            {
+              "id": "mwqrl5a84hcym",
+              "type": "drill",
+              "imagePos": {
+                "x": 1370.4,
+                "y": 1777
+              },
+              "gridPos": {
+                "x": 1496.1,
+                "y": 1710.8
+              },
+              "drillId": "010",
+              "status": "failure",
+              "text": "Light was dashing from the left"
+            }
+          ],
+          "gridPos": {
+            "x": 946.3,
+            "y": 1084.3
+          }
+        },
+        {
+          "id": "mwqrs92a7cp4q",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 3881,
+            "y": 2909.2
+          },
+          "children": [
+            {
+              "id": "mwqrvs9oy0b7t",
+              "type": "drill",
+              "imagePos": {
+                "x": 3650.5,
+                "y": 2686.5
+              },
+              "gridPos": {
+                "x": 3678.5,
+                "y": 586.9
+              },
+              "drillId": "008",
+              "status": "failure"
+            },
+            {
+              "id": "mwqrwphqisu7c",
+              "type": "enemy",
+              "imagePos": {
+                "x": 4007.6,
+                "y": 2638
+              },
+              "gridPos": {
+                "x": 4038.6,
+                "y": 601
+              },
+              "direction": 267,
+              "count": "duo",
+              "engagement": "Light dashed into our team"
+            },
+            {
+              "id": "mwqrxvvtj8m8h",
+              "type": "drill",
+              "imagePos": {
+                "x": 3822.1,
+                "y": 2809
+              },
+              "gridPos": {
+                "x": 3837.6,
+                "y": 448.5
+              },
+              "drillId": "010",
+              "status": "failure",
+              "text": "Light was coming toward me"
+            }
+          ],
+          "gridPos": {
+            "x": 3886.6,
+            "y": 343.2
+          }
+        },
+        {
+          "id": "mwqs2deqkmcke",
+          "type": "spawn",
+          "imagePos": {
+            "x": 1350.3,
+            "y": 1972.7
+          },
+          "children": [],
+          "gridPos": {
+            "x": 1457.3,
+            "y": 1517.9
+          }
+        },
+        {
+          "id": "mwqs3nqmxpwzo",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 801,
+            "y": 1007.1
+          },
+          "children": [
+            {
+              "id": "mwqs3z6n74d9c",
+              "type": "enemy",
+              "imagePos": {
+                "x": 754.9,
+                "y": 1016.2
+              },
+              "gridPos": {
+                "x": 956.3,
+                "y": 2527.1
+              },
+              "direction": 160,
+              "count": "trio",
+              "engagement": "On suspended structure"
+            },
+            {
+              "id": "mwqs5ajkhd305",
+              "type": "drill",
+              "imagePos": {
+                "x": 824.2,
+                "y": 1104.9
+              },
+              "gridPos": {
+                "x": 1016.8,
+                "y": 2432.1
+              },
+              "drillId": "008",
+              "status": "failure"
+            },
+            {
+              "id": "mwqs6urgitcxp",
+              "type": "drill",
+              "imagePos": {
+                "x": 794.8,
+                "y": 943.7
+              },
+              "gridPos": {
+                "x": 1003,
+                "y": 2595.4
+              },
+              "drillId": "007",
+              "status": "failure",
+              "text": "Set mine on door frame and kite enemy into it? Not sure if there was enough time to set it up"
+            }
+          ],
+          "gridPos": {
+            "x": 1003.1,
+            "y": 2531.7
+          }
+        },
+        {
+          "id": "mwqsboynsyny9",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2450.7,
+            "y": 2660.1
+          },
+          "children": [
+            {
+              "id": "mwqsc3jaruvcz",
+              "type": "enemy",
+              "imagePos": {
+                "x": 2464.4,
+                "y": 2647.9
+              },
+              "gridPos": {
+                "x": 2501.6,
+                "y": 739
+              },
+              "direction": 308,
+              "count": "solo",
+              "engagement": "Rushed into enemy suspended structure"
+            },
+            {
+              "id": "mwqsfd5irsn3k",
+              "type": "drill",
+              "imagePos": {
+                "x": 2460.7,
+                "y": 2637.1
+              },
+              "gridPos": {
+                "x": 2498.9,
+                "y": 750.1
+              },
+              "drillId": "008",
+              "status": "failure",
+              "text": "Hit 1 enemy"
+            },
+            {
+              "id": "mwqshvj0tl1x9",
+              "type": "drill",
+              "imagePos": {
+                "x": 2216.3,
+                "y": 2404.6
+              },
+              "gridPos": {
+                "x": 2277.9,
+                "y": 1005
+              },
+              "drillId": "008",
+              "status": "failure"
+            }
+          ],
+          "gridPos": {
+            "x": 2486.8,
+            "y": 728.2
+          }
+        }
+      ],
       "zones": [
         {
           "name": "Forest",
@@ -13501,27 +15352,12 @@
           ]
         }
       ]
-    },
-    "ape_squad_logo.png": {
-      "rotation": 0,
-      "northLocked": false,
-      "gridSpacing": "auto",
-      "pois": [],
-      "distanceRefs": [],
-      "imageSize": {
-        "width": 600,
-        "height": 600
-      },
-      "gridSize": {
-        "width": 600,
-        "height": 600
-      }
     }
   },
   "settings": {
     "iconSize": 32,
     "hiddenTypes": [],
-    "showZones": true
+    "showZones": false
   },
   "vods": {
     "2026-11-09_1_Skyway-Stadium.mp4": {
@@ -13680,7 +15516,7 @@
         {
           "id": "mwcu6ltr381d4",
           "t": 978.6,
-          "text": "Was there a better approach to the cash box?",
+          "text": "Was there a better approach to the vault?",
           "link": {
             "map": "Skyway Stadium.webp",
             "poi": "mwblczdr8c3th",
@@ -13894,7 +15730,7 @@
         {
           "id": "mwh297i3ugh6c",
           "t": 23.2,
-          "text": "Cash Box Location",
+          "text": "Vault Location",
           "photos": [
             "mwh27cvgh173h.jpg",
             "mwh291sooezpo.jpg"
@@ -13965,7 +15801,7 @@
         {
           "id": "mwh2okl266eix",
           "t": 259.9,
-          "text": "Cash Box",
+          "text": "Vault",
           "link": {
             "map": "Las Vegas.webp",
             "poi": "mwh2ohlk9pwwb"
@@ -14174,7 +16010,7 @@
         {
           "id": "mwh4245iouj17",
           "t": 703.5,
-          "text": "Cash Box",
+          "text": "Vault",
           "link": {
             "map": "Las Vegas.webp",
             "poi": "mwh41yof173yh"
@@ -14399,7 +16235,7 @@
         {
           "id": "mwh7eytegf7un",
           "t": 1117.3,
-          "text": "Cash Box",
+          "text": "Vault",
           "link": {
             "map": "Las Vegas.webp",
             "poi": "mwh7eu767mmer"
@@ -14435,7 +16271,7 @@
         {
           "id": "mwh7nlsj87xq2",
           "t": 1330.7,
-          "text": "Cash Box",
+          "text": "Vault",
           "link": {
             "map": "Las Vegas.webp",
             "poi": "mwh7niaaa570l"
@@ -14602,7 +16438,7 @@
       "youtube": "https://youtu.be/V_qHrfq5wz4"
     },
     "2026-11-15_2_Fortune-Stadium.mp4": {
-      "map": "ape_squad_logo.png",
+      "map": "Galaxy Estates.webp",
       "timestamps": [
         {
           "id": "mwjwi5ki9opgv",
@@ -14619,7 +16455,7 @@
         {
           "id": "mwjwj7o61ctsc",
           "t": 50,
-          "text": "Cash Box",
+          "text": "Vault",
           "link": {
             "map": "Fortune Stadium.webp",
             "poi": "mwjwj4bjm3fvg"
@@ -14694,7 +16530,7 @@
         {
           "id": "mwjwv7n9ur3er",
           "t": 267.7,
-          "text": "Cash Box",
+          "text": "Vault",
           "link": {
             "map": "Fortune Stadium.webp",
             "poi": "mwjwv61lo7itb"
@@ -14807,7 +16643,7 @@
         {
           "id": "mwk56btvibb5m",
           "t": 505.5,
-          "text": "Practicing: Take statue and change vertical space to revive",
+          "text": "Drill 002: Take the statue up or down a floor to revive",
           "link": {
             "map": "Fortune Stadium.webp",
             "poi": "mwk4u5jauw0fj",
@@ -14871,7 +16707,7 @@
         {
           "id": "mwk5h3ajhwccb",
           "t": 687.7,
-          "text": "Cash Box",
+          "text": "Vault",
           "link": {
             "map": "Fortune Stadium.webp",
             "poi": "mwk5h1lch53qg"
@@ -14909,7 +16745,7 @@
         {
           "id": "mwk5k1nbhwi59",
           "t": 727.4,
-          "text": "Practicing: Take statue and change vertical space to revive",
+          "text": "Drill 002: Take the statue up or down a floor to revive",
           "link": {
             "map": "Fortune Stadium.webp",
             "poi": "mwk5h1lch53qg",
@@ -15177,7 +17013,7 @@
         {
           "id": "mwk6qmq1opr7n",
           "t": 1442.3,
-          "text": "Practicing: First kick on enemy in real game",
+          "text": "Drill 003: Kick melee players",
           "link": {
             "map": "Fortune Stadium.webp",
             "poi": "mwk6p93eruf76",
@@ -15336,7 +17172,7 @@
         {
           "id": "mwkcx39uu0srt",
           "t": 108.9,
-          "text": "Practicing: Use 2 goo to create cover",
+          "text": "Drill 004: Build goo walls before the fight, to use as cover",
           "link": {
             "map": "Fangwai City.webp",
             "poi": "mwkcpwsdecgm5",
@@ -15412,7 +17248,7 @@
         {
           "id": "mwkd535uh0zlb",
           "t": 251.1,
-          "text": "Cash Box",
+          "text": "Vault",
           "link": {
             "map": "Fangwai City.webp",
             "poi": "mwkd51mnkm9ac"
@@ -15538,7 +17374,7 @@
         {
           "id": "mwkdw4fd5e84j",
           "t": 706.2,
-          "text": "Cash Box",
+          "text": "Vault",
           "link": {
             "map": "Fangwai City.webp",
             "poi": "mwkdw25hya9n6"
@@ -15598,7 +17434,7 @@
         {
           "id": "mwke3blehvwye",
           "t": 819.5,
-          "text": "Revive in a safer area",
+          "text": "Drill 002: Take the statue up or down a floor to revive",
           "link": {
             "map": "Fangwai City.webp",
             "poi": "mwke0nmdiu12e",
@@ -15680,7 +17516,7 @@
         {
           "id": "mwkei5cen3152",
           "t": 1158.2,
-          "text": "Take statue and revive in safe place",
+          "text": "Drill 002: Take the statue up or down a floor to revive",
           "link": {
             "map": "Fangwai City.webp",
             "poi": "mwkeh6grdyn7s",
@@ -15715,7 +17551,7 @@
         {
           "id": "mwkepaniyaeny",
           "t": 1264.9,
-          "text": "Practice creating goo cover closer to me",
+          "text": "Drill 004: Build goo walls before the fight, to use as cover",
           "link": {
             "map": "Fangwai City.webp",
             "poi": "mwkemkj11uaq1",
@@ -15727,6 +17563,1745 @@
         }
       ],
       "duration": 1298
+    },
+    "2026-11-18_yt_GaTOtOUnEds": {
+      "source": "youtube",
+      "youtube": "https://www.youtube.com/watch?v=GaTOtOUnEds",
+      "name": "I AM LATE TO THIS TOURNEY | EMBARK PARTNER | APE SQUAD CC",
+      "author": "EkaZo",
+      "authorUrl": "https://www.youtube.com/@EkaZo",
+      "creator": "EkaZo",
+      "map": "Galaxy Estates.webp",
+      "timestamps": [
+        {
+          "id": "mwmk2u8o5x84b",
+          "t": 5901.4,
+          "text": "Start"
+        },
+        {
+          "id": "mwml7r246ip7f",
+          "t": 5921.1,
+          "text": "Round 1 Spawn",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwml6x1wktyep"
+          }
+        },
+        {
+          "id": "mwml8xjbby2hb",
+          "t": 5933.1,
+          "text": "Goo Gun: place goo to head peak",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwml837m0poph",
+            "child": "mwml8bom9nu68"
+          }
+        },
+        {
+          "id": "mwml85o618tep",
+          "t": 5936.1,
+          "text": "Vault",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwml837m0poph"
+          }
+        },
+        {
+          "id": "mwml9t6w6jjc4",
+          "t": 5943.5,
+          "text": "Communicate: lights on top",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwml837m0poph",
+            "child": "mwml9ljo21o9d"
+          }
+        },
+        {
+          "id": "mwmk82k8qa3l1",
+          "t": 5993.4,
+          "text": "Spawn after team wipe",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmk606xspsg6"
+          }
+        },
+        {
+          "id": "mwmkapz7xeuro",
+          "t": 6029.8,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmkanzy6ng7o"
+          }
+        },
+        {
+          "id": "mwmkby6vk33hu",
+          "t": 6039.2,
+          "text": "Practice: Close door + take statue and change vertical space for revive",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmkanzy6ng7o",
+            "child": "mwmkbnleiwzth"
+          }
+        },
+        {
+          "id": "mwmkdx3sbobnr",
+          "t": 6042.5,
+          "text": "Turn back to see if enemy is coming",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmkanzy6ng7o",
+            "child": "mwmkdfp3xrnia"
+          }
+        },
+        {
+          "id": "mwmkkvc3zp5hl",
+          "t": 6063,
+          "text": "Anti-Gravity Cube: throw it to enemy behind cover",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmkanzy6ng7o",
+            "child": "mwmkkd3m0c6q4"
+          }
+        },
+        {
+          "id": "mwmko6m3nrglt",
+          "t": 6136.4,
+          "text": "Communicate: half on light",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmkanzy6ng7o",
+            "child": "mwmknn9dg8641"
+          }
+        },
+        {
+          "id": "mwmkqs1b3t9c3",
+          "t": 6158.6,
+          "text": "Vault",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmkqqhhw07ub"
+          }
+        },
+        {
+          "id": "mwmksyoeb1v1h",
+          "t": 6194.8,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmksxftqlpfn"
+          }
+        },
+        {
+          "id": "mwmkvxjqe0un8",
+          "t": 6277.3,
+          "text": "Communicate: pink down the stairs",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmksxftqlpfn",
+            "child": "mwmkviobb18pt"
+          }
+        },
+        {
+          "id": "mwmkx682qgc1a",
+          "t": 6295.5,
+          "text": "Goo Gun: stop enemy momentum in air",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmksxftqlpfn",
+            "child": "mwmkwp5whfi80"
+          }
+        },
+        {
+          "id": "mwml3slkn5bim",
+          "t": 6341.4,
+          "text": "Goo Gun: create 3 goo wall for cover + block door",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwml2c1ou00ks",
+            "child": "mwml3aaegkel2"
+          }
+        },
+        {
+          "id": "mwml2dl3u17s1",
+          "t": 6367.2,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwml2c1ou00ks"
+          }
+        },
+        {
+          "id": "mwmlc3helikt7",
+          "t": 6408.8,
+          "text": "Finish"
+        },
+        {
+          "id": "mwmlgoglncwkm",
+          "t": 6624.6,
+          "text": "Start"
+        },
+        {
+          "id": "mwmlhov822kf2",
+          "t": 6641.4,
+          "text": "Spawn",
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwjwi271g3yh0"
+          }
+        },
+        {
+          "id": "mwmlks99jx8bf",
+          "t": 6733.3,
+          "text": "Anti-Gravity on stairs",
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwmlk48vzwazj",
+            "child": "mwmlkim5a2uvt"
+          }
+        },
+        {
+          "id": "mwmlk5g6ktt0n",
+          "t": 6733.5,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwmlk48vzwazj"
+          }
+        },
+        {
+          "id": "mwmlm62t65tvw",
+          "t": 6758.4,
+          "text": "Goo Gun landing space near ledge",
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwmlk48vzwazj",
+            "child": "mwmllsyx8xfi5"
+          }
+        },
+        {
+          "id": "mwmlnp3mg8rpc",
+          "t": 6796.9,
+          "text": "Spawn",
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwmlnnnrdgxm8"
+          }
+        },
+        {
+          "id": "mwmlsj42hx37o",
+          "t": 6862.7,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwmlshu73gywh"
+          }
+        },
+        {
+          "id": "mwmltzyci1pdu",
+          "t": 6883.2,
+          "text": "Goo Gun: place goo ledge to drop down",
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwmlshu73gywh",
+            "child": "mwmlt002d4147"
+          }
+        },
+        {
+          "id": "mwmlwue5qlhuc",
+          "t": 6926.3,
+          "text": "Goo Gun: goo ledge as jumping stone",
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwmlshu73gywh",
+            "child": "mwmlvbd010inf"
+          }
+        },
+        {
+          "id": "mwmlxj0h0cnvs",
+          "t": 6954,
+          "text": "Finish"
+        },
+        {
+          "id": "mwmlylxr1l8rz",
+          "t": 7073.7,
+          "text": "Start"
+        },
+        {
+          "id": "mwmm069hn5zph",
+          "t": 7077.8,
+          "text": "Spawn",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwmm026d6etyn"
+          }
+        },
+        {
+          "id": "mwmm1qfz02r5h",
+          "t": 7094.6,
+          "text": "Vault",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwmm11vtp33m5"
+          }
+        },
+        {
+          "id": "mwmm473pohv7f",
+          "t": 7126.6,
+          "text": "Did not go into the open area until enemy position was confirmed",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwmm11vtp33m5",
+            "child": "mwmm3mcewwtf7"
+          }
+        },
+        {
+          "id": "mwmm5xmk9yxmz",
+          "t": 7146.5,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwmm5ve40vtz0"
+          }
+        },
+        {
+          "id": "mwmm784br9g2u",
+          "t": 7150.9,
+          "text": "Anti-Gravity Cube: place station above",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwmm5ve40vtz0",
+            "child": "mwmm6l11nt1cw"
+          }
+        },
+        {
+          "id": "mwmmbhxuol2e9",
+          "t": 7282.7,
+          "text": "Vault",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwmmbgrsei99k"
+          }
+        },
+        {
+          "id": "mwmmd0h7oxbm0",
+          "t": 7305.2,
+          "text": "They are waiting on top. Enemy position",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwmmbgrsei99k",
+            "child": "mwmmch8wzz91u"
+          }
+        },
+        {
+          "id": "mwmmgnh2nb4cn",
+          "t": 7429.6,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwmmglgld7pw4"
+          }
+        },
+        {
+          "id": "mwmmub8cyg648",
+          "t": 7533.3,
+          "text": "Spawn",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwmmsdj683obf"
+          }
+        },
+        {
+          "id": "mwmmw4lie6wmg",
+          "t": 7571,
+          "text": "Vault",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwmmw3lg4agwm"
+          }
+        },
+        {
+          "id": "mwmmxeyh0iyel",
+          "t": 7593.2,
+          "text": "Spawn",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwmmxdbidcnvz"
+          }
+        },
+        {
+          "id": "mwmmzp9m7x1oe",
+          "t": 7650.8,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwmmzkmyorxvn"
+          }
+        },
+        {
+          "id": "mwmn0np7z7dhx",
+          "t": 7654.3,
+          "text": "Spawn",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwmn0ltjnnm4d"
+          }
+        },
+        {
+          "id": "mwmn2a0moimsh",
+          "t": 7716.7,
+          "text": "Finish"
+        }
+      ],
+      "duration": 7969
+    },
+    "2026-11-18_4_Nozomi-Citadel.mp4": {
+      "map": "Nozomi-Citadel.webp",
+      "timestamps": [
+        {
+          "id": "mwo3luci85r4q",
+          "t": 31,
+          "text": "Spawn",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo3lskrur9qh"
+          },
+          "photos": [
+            "mwo3ltpe0n5f0.jpg"
+          ]
+        },
+        {
+          "id": "mwo3mezf5eqe4",
+          "t": 45,
+          "text": "Vault",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo3mdmw4xt7p"
+          },
+          "photos": [
+            "mwo3mehih02wd.jpg"
+          ]
+        },
+        {
+          "id": "mwo3n65cg69kh",
+          "t": 57.9,
+          "text": "Killed enemy with kick",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo3mdmw4xt7p",
+            "child": "mwo3mynszuh6h"
+          },
+          "photos": [
+            "mwo3n5m4kcslb.jpg"
+          ]
+        },
+        {
+          "id": "mwo3offr0tkyx",
+          "t": 91.9,
+          "text": "Spawn",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo3odt3udfo9"
+          },
+          "photos": [
+            "mwo3oevl9tqxw.jpg"
+          ]
+        },
+        {
+          "id": "mwo3p7mwfnlge",
+          "t": 108,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmkanzy6ng7o"
+          },
+          "photos": [
+            "mwo3p705dpxzd.jpg"
+          ]
+        },
+        {
+          "id": "mwo3qkjak34x4",
+          "t": 118.7,
+          "text": "My team is inside but enemy can shoot me from above. Should I pushed in to stay with my team?",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmkanzy6ng7o",
+            "child": "mwo3pz1x335ws"
+          },
+          "photos": [
+            "mwo3qk0nftmeb.jpg"
+          ]
+        },
+        {
+          "id": "mwo3rsgsfb57f",
+          "t": 132.7,
+          "text": "Drill 004: Build goo walls before the fight, to use as cover",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmkanzy6ng7o",
+            "child": "mwo3rqy7a31ee"
+          },
+          "photos": [
+            "mwo3rjuvu4vnn.jpg"
+          ]
+        },
+        {
+          "id": "mwo3tprrmstkk",
+          "t": 164.4,
+          "text": "Spawn",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo3tltwv95nf"
+          },
+          "photos": [
+            "mwo3tp33u8oxn.jpg"
+          ]
+        },
+        {
+          "id": "mwo3un2yrnohw",
+          "t": 181.3,
+          "text": "Take statue to safe place for revive",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo3tltwv95nf",
+            "child": "mwo3ufhv6fqox"
+          },
+          "photos": [
+            "mwo3umjq3kimy.jpg"
+          ]
+        },
+        {
+          "id": "mwo3w2u5o8tlt",
+          "t": 201.8,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo3vwfnr5oim"
+          },
+          "photos": [
+            "mwo3w26ulh52s.jpg"
+          ]
+        },
+        {
+          "id": "mwo3xdmopal4z",
+          "t": 206.2,
+          "text": "Look at the station clock. Need to get on the station",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo3vwfnr5oim",
+            "child": "mwo3whprdfgsw"
+          },
+          "photos": [
+            "mwo3xd6jqr67j.jpg"
+          ]
+        },
+        {
+          "id": "mwo3zgfux05on",
+          "t": 222.4,
+          "text": "Not safe to revive. Should have pushed to at least see where the enemy was going. Could have come back while I was reviving.",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo3vwfnr5oim",
+            "child": "mwo3yg16d3cms"
+          },
+          "photos": [
+            "mwo3zfz0hjeq2.jpg"
+          ]
+        },
+        {
+          "id": "mwo40xqc3hpko",
+          "t": 237.9,
+          "text": "2:1 once team mate went down. Better to pick up statue and run away",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo3vwfnr5oim",
+            "child": "mwo40lxmhthrk"
+          },
+          "photos": [
+            "mwo40xb8m2t1e.jpg"
+          ]
+        },
+        {
+          "id": "mwo449procspb",
+          "t": 293.6,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo4486k5uaz9"
+          },
+          "photos": [
+            "mwo4499ej8g4u.jpg"
+          ]
+        },
+        {
+          "id": "mwo4785g7frhv",
+          "t": 299.4,
+          "text": "Spawn",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo4750x9kmr8"
+          },
+          "photos": [
+            "mwo476uy25egw.jpg"
+          ]
+        },
+        {
+          "id": "mwo49onpy5jjl",
+          "t": 356.6,
+          "text": "Drill 003: Kick melee players",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo4486k5uaz9",
+            "child": "mwo49mj27huns"
+          },
+          "photos": [
+            "mwo49o1teh1z2.jpg"
+          ]
+        },
+        {
+          "id": "mwo4bn35e27rk",
+          "t": 407.5,
+          "text": "Spawn",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo4bkn21dvzm"
+          },
+          "photos": [
+            "mwo4bmjazvfd8.jpg"
+          ]
+        },
+        {
+          "id": "mwo4c77uepr8y",
+          "t": 421.3,
+          "text": "Vault",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo4c5tr36vru"
+          },
+          "photos": [
+            "mwo4c6r2ulcqm.jpg"
+          ]
+        },
+        {
+          "id": "mwo4dx1zq2o0t",
+          "t": 464.1,
+          "text": "Drill 002: Take the statue up or down a floor to revive",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo4c5tr36vru",
+            "child": "mwo4dpt6106ll"
+          },
+          "photos": [
+            "mwo4dwmb8ccpi.jpg"
+          ]
+        },
+        {
+          "id": "mwo4esw2tqez5",
+          "t": 486.5,
+          "text": "Covered mine with goo",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo4c5tr36vru",
+            "child": "mwo4endxs79dw"
+          },
+          "photos": [
+            "mwo4es90v8yk3.jpg"
+          ]
+        },
+        {
+          "id": "mwo4fw9cow7lv",
+          "t": 510.7,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo4fuvzzwcz5"
+          },
+          "photos": [
+            "mwo4fvpztkdw7.jpg"
+          ]
+        },
+        {
+          "id": "mwo4hccc7s355",
+          "t": 538.8,
+          "text": "Could have waited until health regen or team comes back",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo4fuvzzwcz5",
+            "child": "mwo4gyvr2yygj"
+          },
+          "photos": [
+            "mwo4hbnf7zc8k.jpg"
+          ]
+        },
+        {
+          "id": "mwo4ieqgk596g",
+          "t": 544.6,
+          "text": "Scan the room to see if enemy could come up easily. Right side was open",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo4fuvzzwcz5",
+            "child": "mwo4hzp04xr3n"
+          },
+          "photos": [
+            "mwo4iebcz7z61.jpg"
+          ]
+        },
+        {
+          "id": "mwo4iug2ot18g",
+          "t": 548.1,
+          "text": "Waste of RPG",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo4fuvzzwcz5",
+            "child": "mwo4ioz9mn062"
+          },
+          "photos": [
+            "mwo4itgvn9bi5.jpg"
+          ]
+        },
+        {
+          "id": "mwo4jy9e7559n",
+          "t": 580.3,
+          "text": "Spawn",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo4jv7frzs07"
+          },
+          "photos": [
+            "mwo4jxtjk2ykc.jpg"
+          ]
+        },
+        {
+          "id": "mwo4ljd9vakii",
+          "t": 620.5,
+          "text": "Covered turret with goo",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo4fuvzzwcz5",
+            "child": "mwo4ldvkrhppo"
+          },
+          "photos": [
+            "mwo4liwwne04f.jpg"
+          ]
+        }
+      ],
+      "duration": 626
+    },
+    "2026-11-15_1_Monaco.mp4": {
+      "map": "Monaco.webp",
+      "timestamps": [
+        {
+          "id": "mwqqypg90rk9a",
+          "t": 59.6,
+          "text": "Vault",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqqylr30vmvs"
+          },
+          "photos": [
+            "mwqqypg7uq2bv.jpg"
+          ]
+        },
+        {
+          "id": "mwqqzm7pa9skl",
+          "t": 62.3,
+          "text": "Drill 002: Take the statue up or down a floor to revive",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqqylr30vmvs",
+            "child": "mwqqz5mda0grg"
+          },
+          "photos": [
+            "mwqqzm7n19vs5.jpg"
+          ],
+          "end": 75.3
+        },
+        {
+          "id": "mwqr1zfhmwb93",
+          "t": 78.1,
+          "text": "Drill 002: Take the statue up or down a floor to revive",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqqylr30vmvs",
+            "child": "mwqr0t3cpotqe"
+          },
+          "photos": [
+            "mwqr1zfg90iud.jpg"
+          ],
+          "end": 93.5
+        },
+        {
+          "id": "mwqr38xkne8fn",
+          "t": 83.1,
+          "text": "Drill 007: Set up goo and mines before the fight, not during it",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqqylr30vmvs",
+            "child": "mwqr2jj6p3war"
+          },
+          "photos": [
+            "mwqr38xif79gt.jpg"
+          ],
+          "end": 93.5
+        },
+        {
+          "id": "mwqr5pt1619g8",
+          "t": 86.2,
+          "text": "Drill 010: Listen to enemy footsteps",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqqylr30vmvs",
+            "child": "mwqr5470huf5r"
+          },
+          "photos": [
+            "mwqr5pt07lu8i.jpg"
+          ],
+          "end": 93.1
+        },
+        {
+          "id": "mwqr8ogw679d3",
+          "t": 119.5,
+          "text": "Spawn",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqr8nal0fset"
+          },
+          "photos": [
+            "mwqr8ogvcptjb.jpg"
+          ]
+        },
+        {
+          "id": "mwqrcdwkezszh",
+          "t": 139.5,
+          "text": "Enemy (Trio): Enemy shot from above",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqrcbzwwf55k",
+            "child": "mwqre551282yn"
+          },
+          "photos": [
+            "mwqrcdwixc9zq.jpg"
+          ],
+          "end": 170.6
+        },
+        {
+          "id": "mwqrdgq3b35qx",
+          "t": 152.9,
+          "text": "Drill 008: RPG only to finish someone or hit 2+ grouped enemies",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqrcbzwwf55k",
+            "child": "mwqrd3gfy6o34"
+          },
+          "photos": [
+            "mwqrdgq2bn9ja.jpg"
+          ],
+          "end": 156.6
+        },
+        {
+          "id": "mwqrljc9v0mt0",
+          "t": 245.2,
+          "text": "Drill 010: Listen to enemy footsteps",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqrcbzwwf55k",
+            "child": "mwqrl5a84hcym"
+          },
+          "photos": [
+            "mwqrljc8zpadx.jpg"
+          ],
+          "end": 248.9
+        },
+        {
+          "id": "mwqroisvzq0j1",
+          "t": 279.6,
+          "text": "Vault",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqqylr30vmvs"
+          },
+          "photos": [
+            "mwqroistq9mzn.jpg"
+          ]
+        },
+        {
+          "id": "mwqrq0hxn8y7j",
+          "t": 299.8,
+          "text": "Enemy (Duo): Enemy on other suspended platform",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqqylr30vmvs",
+            "child": "mwqrpkdy46nki"
+          },
+          "photos": [
+            "mwqrq0hvf6esk.jpg"
+          ],
+          "end": 321.4
+        },
+        {
+          "id": "mwqrsafb9uybm",
+          "t": 335.5,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqrs92a7cp4q"
+          },
+          "photos": [
+            "mwqrsaf9wecrj.jpg"
+          ]
+        },
+        {
+          "id": "mwqrvxmzbjvrb",
+          "t": 345.8,
+          "text": "Drill 008: RPG only to finish someone or hit 2+ grouped enemies",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqrs92a7cp4q",
+            "child": "mwqrvs9oy0b7t"
+          },
+          "photos": [
+            "mwqrvxmxiiopg.jpg"
+          ],
+          "end": 349.6
+        },
+        {
+          "id": "mwqrx5f766nw0",
+          "t": 347.3,
+          "text": "Enemy (Duo): Light dashed into our team",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqrs92a7cp4q",
+            "child": "mwqrwphqisu7c"
+          },
+          "photos": [
+            "mwqrx5f5lz3uj.jpg"
+          ],
+          "end": 377.8
+        },
+        {
+          "id": "mwqry7q0s2wvn",
+          "t": 363.6,
+          "text": "Drill 010: Listen to enemy footsteps",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqrs92a7cp4q",
+            "child": "mwqrxvvtj8m8h"
+          },
+          "photos": [
+            "mwqry7pyip1h2.jpg"
+          ],
+          "end": 372.8
+        },
+        {
+          "id": "mwqs2g0dzm5z2",
+          "t": 405.2,
+          "text": "Spawn",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqs2deqkmcke"
+          },
+          "photos": [
+            "mwqs2g0dd8sg0.jpg"
+          ]
+        },
+        {
+          "id": "mwqs3s4ni3i4i",
+          "t": 417.7,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqs3nqmxpwzo"
+          },
+          "photos": [
+            "mwqs3s4mtqlsx.jpg"
+          ]
+        },
+        {
+          "id": "mwqs4euno1qua",
+          "t": 417.7,
+          "text": "Enemy (Trio): On suspended structure",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqs3nqmxpwzo",
+            "child": "mwqs3z6n74d9c"
+          },
+          "photos": [
+            "mwqs4eul0ij7s.jpg"
+          ],
+          "end": 491.5
+        },
+        {
+          "id": "mwqs5ffktc960",
+          "t": 445.7,
+          "text": "Drill 008: RPG only to finish someone or hit 2+ grouped enemies",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqs3nqmxpwzo",
+            "child": "mwqs5ajkhd305"
+          },
+          "photos": [
+            "mwqs5ffjowj3z.jpg"
+          ],
+          "end": 449.6
+        },
+        {
+          "id": "mwqs7yd6axe0h",
+          "t": 482,
+          "text": "Drill 007: Set up goo and mines before the fight, not during it",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqs3nqmxpwzo",
+            "child": "mwqs6urgitcxp"
+          },
+          "photos": [
+            "mwqs7yd4jqu58.jpg"
+          ],
+          "end": 488.1
+        },
+        {
+          "id": "mwqscmkzdr0dm",
+          "t": 552.4,
+          "text": "Enemy (Solo): Rushed into enemy suspended structure",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqsboynsyny9",
+            "child": "mwqsc3jaruvcz"
+          },
+          "photos": [
+            "mwqscmky9mejb.jpg"
+          ],
+          "end": 562.2
+        },
+        {
+          "id": "mwqsbrqtsjmls",
+          "t": 552.6,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqsboynsyny9"
+          },
+          "photos": [
+            "mwqsbrqswqe7p.jpg"
+          ]
+        },
+        {
+          "id": "mwqsfmbnwi406",
+          "t": 553.8,
+          "text": "Drill 008: RPG only to finish someone or hit 2+ grouped enemies",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqsboynsyny9",
+            "child": "mwqsfd5irsn3k"
+          },
+          "photos": [
+            "mwqsfmbmgk6ye.jpg"
+          ],
+          "end": 562.2
+        },
+        {
+          "id": "mwqsi2vnu66qc",
+          "t": 625.5,
+          "text": "Drill 008: RPG only to finish someone or hit 2+ grouped enemies",
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqsboynsyny9",
+            "child": "mwqshvj0tl1x9"
+          },
+          "photos": [
+            "mwqsi2vmjbih0.jpg"
+          ],
+          "end": 628.9
+        }
+      ],
+      "duration": 674
+    },
+    "2026-11-18_3_Skyway-Stadium.mp4": {
+      "map": "Skyway Stadium.webp",
+      "timestamps": [
+        {
+          "id": "mwr17rjzbfvd6",
+          "t": 41.7,
+          "text": "Spawn",
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mwblu78qmef4w"
+          },
+          "photos": [
+            "mwr17rjxqkkbb.jpg"
+          ]
+        },
+        {
+          "id": "mwr18l0humma1",
+          "t": 59.2,
+          "text": "Vault",
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mwr18j3ymr16a"
+          },
+          "photos": [
+            "mwr18l0fvtfgz.jpg"
+          ]
+        },
+        {
+          "id": "mwr1dsauryj37",
+          "t": 59.9,
+          "text": "Drill 007: Set up goo and mines before the fight, not during it",
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mwr18j3ymr16a",
+            "child": "mwr1cpflsbal9"
+          },
+          "photos": [
+            "mwr1dsat4vq6k.jpg"
+          ],
+          "end": 68.9
+        },
+        {
+          "id": "mwr1b5qmeont6",
+          "t": 61.6,
+          "text": "Enemy (Duo)",
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mwr18j3ymr16a",
+            "child": "mwr19cfin6z5i"
+          },
+          "photos": [
+            "mwr1b5qkjk0mj.jpg"
+          ],
+          "end": 99.6
+        },
+        {
+          "id": "mwr1l5bsn4ofh",
+          "t": 140.1,
+          "text": "Spawn",
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mwr1l42dshnef"
+          },
+          "photos": [
+            "mwr1l5bodt81r.jpg"
+          ]
+        },
+        {
+          "id": "mwr1lqpi7twhx",
+          "t": 157.9,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mwbjhzzzt3q7y"
+          },
+          "photos": [
+            "mwr1lqpd7vvir.jpg"
+          ]
+        },
+        {
+          "id": "mwr1munhbfc69",
+          "t": 157.9,
+          "text": "Enemy (Duo): Enemy shooting from roof",
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mwbjhzzzt3q7y",
+            "child": "mwr1mhezcz54q"
+          },
+          "photos": [
+            "mwr1munflhmdz.jpg"
+          ],
+          "end": 173.9
+        }
+      ],
+      "duration": 674
+    },
+    "2026-11-18_2_Galaxy-Estates.mp4": {
+      "map": "Galaxy Estates.webp",
+      "timestamps": [
+        {
+          "id": "mwr1py66fa0ae",
+          "t": 28.5,
+          "text": "Spawn",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwmm026d6etyn"
+          },
+          "photos": [
+            "mwr1py65ds5ku.jpg"
+          ]
+        },
+        {
+          "id": "mwr1qnl23kql1",
+          "t": 48,
+          "text": "Vault",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr1qlgwxadxr"
+          },
+          "photos": [
+            "mwr1qnl0xo25k.jpg"
+          ]
+        },
+        {
+          "id": "mwr1rd4mzbwn8",
+          "t": 48.9,
+          "text": "Enemy (Trio): Explosion can thrown at me after jumping into second floor",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr1qlgwxadxr",
+            "child": "mwr1qvw5wkrza"
+          },
+          "photos": [
+            "mwr1rd4k6yg1c.jpg"
+          ],
+          "end": 75.5
+        },
+        {
+          "id": "mwr1vvcvbt7iz",
+          "t": 99.5,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr1vruo2xfte"
+          },
+          "photos": [
+            "mwr1vvcr7d3o3.jpg"
+          ]
+        },
+        {
+          "id": "mwr1wmufklemp",
+          "t": 102,
+          "text": "Drill 005: Put an oil, smoke, or poison barrel on a mine",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr1vruo2xfte",
+            "child": "mwr1wdxpmnhfe"
+          },
+          "photos": [
+            "mwr1wmuepagh6.jpg"
+          ],
+          "end": 111
+        },
+        {
+          "id": "mwr1zumq5w6lk",
+          "t": 120.9,
+          "text": "Enemy (Trio): Breach drill from bottom",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr1vruo2xfte",
+            "child": "mwr1zjheugwtj"
+          },
+          "photos": [
+            "mwr1zumo6krd0.jpg"
+          ],
+          "end": 158.4
+        },
+        {
+          "id": "mwr24z94xilnl",
+          "t": 194.8,
+          "text": "Enemy (Trio): Passed by proximity sensor. Did not finish last enemy",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr1vruo2xfte",
+            "child": "mwr24kp150pvw"
+          },
+          "photos": [
+            "mwr24z9203g7j.jpg"
+          ],
+          "end": 231.8
+        },
+        {
+          "id": "mwr2acsuz9as9",
+          "t": 234.7,
+          "text": "Drill 009: Say \"Enemy on Ping\"",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr1vruo2xfte",
+            "child": "mwr29v959dk9o"
+          },
+          "photos": [
+            "mwr2acsp5iqr0.jpg"
+          ],
+          "end": 238.5
+        },
+        {
+          "id": "mwr26sjdotiq3",
+          "t": 241.3,
+          "text": "Drill 008: RPG only to finish someone or hit 2+ grouped enemies",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr1vruo2xfte",
+            "child": "mwr26lj80rfd3"
+          },
+          "photos": [
+            "mwr26sjcpcr37.jpg"
+          ],
+          "end": 245
+        },
+        {
+          "id": "mwr2c5ppse5me",
+          "t": 244.9,
+          "text": "Drill 001: Shoot → Turn → Sprint → Cover",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr1vruo2xfte",
+            "child": "mwr2c1g6qg650"
+          },
+          "photos": [
+            "mwr2c5pn0tl5d.jpg"
+          ],
+          "end": 250
+        },
+        {
+          "id": "mwr2b7ygzkmlc",
+          "t": 245.7,
+          "text": "Drill 003: Kick melee players",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr1vruo2xfte",
+            "child": "mwr2awyjfk5of"
+          },
+          "photos": [
+            "mwr2b7yeacazh.jpg"
+          ],
+          "end": 249.5
+        },
+        {
+          "id": "mwr2dmq1wh2s0",
+          "t": 269.8,
+          "text": "Vault",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr2dlk65gy44"
+          },
+          "photos": [
+            "mwr2dmpzael48.jpg"
+          ]
+        },
+        {
+          "id": "mwr2ftj1ms7yf",
+          "t": 274.6,
+          "text": "Drill 007: Set up goo and mines before the fight, not during it",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr2dlk65gy44",
+            "child": "mwr2f9itctece"
+          },
+          "photos": [
+            "mwr2ftixomcaw.jpg"
+          ],
+          "end": 295.6
+        },
+        {
+          "id": "mwr2gv7sxp46k",
+          "t": 283.8,
+          "text": "Enemy (Duo): Proximiter sensor",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr2dlk65gy44",
+            "child": "mwr2ggtu5ju47"
+          },
+          "photos": [
+            "mwr2gv7q59ss6.jpg"
+          ],
+          "end": 302
+        },
+        {
+          "id": "mwr2iq4erwrg6",
+          "t": 319.6,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr2iojyadgmn"
+          },
+          "photos": [
+            "mwr2iq4cfcavb.jpg"
+          ]
+        },
+        {
+          "id": "mwr2jpn5xhgqm",
+          "t": 324.4,
+          "text": "Drill 005: Put an oil, smoke, or poison barrel on a mine",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr2iojyadgmn",
+            "child": "mwr2j4k37w8uk"
+          },
+          "photos": [
+            "mwr2jpn3h9yp3.jpg"
+          ],
+          "end": 324.8
+        },
+        {
+          "id": "mwr2nz3syg55a",
+          "t": 342.1,
+          "text": "Enemy (Trio): Shoot from distance",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr2iojyadgmn",
+            "child": "mwr2noer47ulh"
+          },
+          "photos": [
+            "mwr2nz3p23zfo.jpg"
+          ],
+          "end": 433.6
+        },
+        {
+          "id": "mwr2ovp5z7xxe",
+          "t": 344.2,
+          "text": "Drill 007: Set up goo and mines before the fight, not during it",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr2iojyadgmn",
+            "child": "mwr2oelt74x6p"
+          },
+          "photos": [
+            "mwr2ovp39m5jm.jpg"
+          ],
+          "end": 348.6
+        },
+        {
+          "id": "mwr2s0qnuqhmc",
+          "t": 360.4,
+          "text": "Enemy (Solo): Shooting from roof",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr2iojyadgmn",
+            "child": "mwr2rkf8pf9d4"
+          },
+          "photos": [
+            "mwr2s0qik0xb7.jpg"
+          ],
+          "end": 370
+        },
+        {
+          "id": "mwr2q0z0ycuih",
+          "t": 372.5,
+          "text": "Drill 002: Take the statue up or down a floor to revive",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr2iojyadgmn",
+            "child": "mwr2pvxdurg8g"
+          },
+          "photos": [
+            "mwr2q0yzpie5j.jpg"
+          ],
+          "end": 386.2
+        },
+        {
+          "id": "mwr2u4qx99mzw",
+          "t": 420.9,
+          "text": "Drill 008: RPG only to finish someone or hit 2+ grouped enemies",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr2iojyadgmn",
+            "child": "mwr2tvhaf6jbb"
+          },
+          "photos": [
+            "mwr2u4qvnq3ww.jpg"
+          ],
+          "end": 427
+        },
+        {
+          "id": "mwr2z7dabe39p",
+          "t": 478.4,
+          "text": "Spawn",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr2yyl76okq2"
+          },
+          "photos": [
+            "mwr2z7d8os7i8.jpg"
+          ]
+        },
+        {
+          "id": "mwr307ux4x08f",
+          "t": 498.1,
+          "text": "Vault",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr304mp67ipu"
+          },
+          "photos": [
+            "mwr307uv25m5g.jpg"
+          ]
+        },
+        {
+          "id": "mwr31ks0vha5o",
+          "t": 502.9,
+          "text": "Enemy (Trio): Sonar grenade detected, approached from the street and roof. Used breach drill",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr304mp67ipu",
+            "child": "mwr310slji81h"
+          },
+          "photos": [
+            "mwr31krymxz63.jpg"
+          ],
+          "end": 638.1
+        },
+        {
+          "id": "mwr35i31zgsyf",
+          "t": 578.2,
+          "text": "Drill 010: Listen to enemy footsteps",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr304mp67ipu",
+            "child": "mwr355s0hdydc"
+          },
+          "photos": [
+            "mwr35i2zt0li5.jpg"
+          ],
+          "end": 580.6
+        },
+        {
+          "id": "mwr3a7zo81o9w",
+          "t": 686.4,
+          "text": "Spawn",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr3a6fhoueio"
+          },
+          "photos": [
+            "mwr3a7zhqcprv.jpg"
+          ]
+        },
+        {
+          "id": "mwr3bbvwhssyo",
+          "t": 701.1,
+          "text": "Vault",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr3ba042qa4j"
+          },
+          "photos": [
+            "mwr3bbvuveyv6.jpg"
+          ]
+        },
+        {
+          "id": "mwr3bs01k27rv",
+          "t": 701.1,
+          "text": "Enemy (Trio): Spotted while running to vault, attacked from second floor",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr3ba042qa4j",
+            "child": "mwr3bg7uyzjcj"
+          },
+          "photos": [
+            "mwr3brzz52rpr.jpg"
+          ],
+          "end": 754.7
+        },
+        {
+          "id": "mwr3g0wtph7s9",
+          "t": 779.3,
+          "text": "Spawn",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr3fztia1tx8"
+          },
+          "photos": [
+            "mwr3g0ws1hl9l.jpg"
+          ]
+        },
+        {
+          "id": "mwr3j2gr8s9q9",
+          "t": 811.5,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr3iy56f4x8j"
+          },
+          "photos": [
+            "mwr3j2gqctoyq.jpg"
+          ]
+        },
+        {
+          "id": "mwr3jzwlvvrji",
+          "t": 813.7,
+          "text": "Enemy (Trio): 3rd party, enemy falling from the sky",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr3iy56f4x8j",
+            "child": "mwr3jng1t5p90"
+          },
+          "photos": [
+            "mwr3jzwkp4y3u.jpg"
+          ],
+          "end": 896.2
+        },
+        {
+          "id": "mwr3mea8xzexq",
+          "t": 866.1,
+          "text": "Body block for team stealing",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr3iy56f4x8j",
+            "child": "mwr3lsztv8weh"
+          },
+          "photos": [
+            "mwr3mea6alm3t.jpg"
+          ],
+          "end": 868.4
+        },
+        {
+          "id": "mwr3qtw5y4zm1",
+          "t": 988.7,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr3qrb50pur0"
+          },
+          "photos": [
+            "mwr3qtw3m7x3u.jpg"
+          ]
+        },
+        {
+          "id": "mwr3rprmrx2fe",
+          "t": 988.7,
+          "text": "Enemy (Trio): Our team approached the cashout station from the ceiling. Enemy used jump pad to reach ceiling",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr3qrb50pur0",
+            "child": "mwr3r1h2t2xei"
+          },
+          "photos": [
+            "mwr3rprhgbbmq.jpg"
+          ],
+          "end": 1041.4
+        },
+        {
+          "id": "mwr3wv9u0l89e",
+          "t": 1063.1,
+          "text": "Enemy (Trio): Walked into mine",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr3qrb50pur0",
+            "child": "mwr3wmpixuso8"
+          },
+          "photos": [
+            "mwr3wv9sr0f8s.jpg"
+          ],
+          "end": 1100.2
+        },
+        {
+          "id": "mwr3yz6fephrz",
+          "t": 1083.7,
+          "text": "Drill 012: When defending cashout station, anchor and set up exit route",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr3qrb50pur0",
+            "child": "mwr3xpx7kdey7"
+          },
+          "photos": [
+            "mwr3yz6fbv76f.jpg"
+          ],
+          "end": 1091.9
+        },
+        {
+          "id": "mwr41gloaa2fx",
+          "t": 1123.2,
+          "text": "Vault",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr41fj3x0ovk"
+          },
+          "photos": [
+            "mwr41glm2d6u7.jpg"
+          ]
+        },
+        {
+          "id": "mwr44b1u8pi2u",
+          "t": 1162.6,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr4496fhygck"
+          },
+          "photos": [
+            "mwr44b1to4ahl.jpg"
+          ]
+        },
+        {
+          "id": "mwr45e8v3ej6q",
+          "t": 1162.6,
+          "text": "Drill 012: When defending cashout station, anchor and set up exit route",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr4496fhygck",
+            "child": "mwr44qh4n8k1l"
+          },
+          "photos": [
+            "mwr45e8tusozn.jpg"
+          ],
+          "end": 1182.5
+        },
+        {
+          "id": "mwr46hvhzrsvc",
+          "t": 1182.5,
+          "text": "Enemy (Trio): Shooting from high ground",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr4496fhygck",
+            "child": "mwr468wdari5k"
+          },
+          "photos": [
+            "mwr46hvfpjwl6.jpg"
+          ],
+          "end": 1263.3
+        },
+        {
+          "id": "mwr47y52b1bqw",
+          "t": 1201.8,
+          "text": "Drill 008: RPG only to finish someone or hit 2+ grouped enemies",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr4496fhygck",
+            "child": "mwr47bbpwwwaw"
+          },
+          "photos": [
+            "mwr47y51ou93r.jpg"
+          ],
+          "end": 1206.3
+        },
+        {
+          "id": "mwr4ad6twpl20",
+          "t": 1241.6,
+          "text": "Drill 002: Take the statue up or down a floor to revive",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr4496fhygck",
+            "child": "mwr49w6jxq2pd"
+          },
+          "photos": [
+            "mwr4ad6rqx9ey.jpg"
+          ],
+          "end": 1258.7
+        },
+        {
+          "id": "mwr4d06lqdls9",
+          "t": 1275.9,
+          "text": "Spawn",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr4cz2rd1wgy"
+          },
+          "photos": [
+            "mwr4d06jop39s.jpg"
+          ]
+        },
+        {
+          "id": "mwr4dqed9gh57",
+          "t": 1287.3,
+          "text": "Drill 008: RPG only to finish someone or hit 2+ grouped enemies",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr4cz2rd1wgy",
+            "child": "mwr4dbx5z09ug"
+          },
+          "photos": [
+            "mwr4dqebo2u88.jpg"
+          ],
+          "end": 1289.4
+        }
+      ],
+      "duration": 1295
     }
   }
 }

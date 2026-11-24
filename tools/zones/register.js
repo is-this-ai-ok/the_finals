@@ -395,4 +395,4 @@ function register(im, owner, apeFile, { log = () => {}, mode = 'texture', align 
   };
 }
 
-module.exports = { register };
+module.exports = { register, lcn, warp, score, makeTarget };
