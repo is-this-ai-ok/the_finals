@@ -1,0 +1,52 @@
+{
+  "vod": "2026-11-25_yt_RBOcoevyM50",
+  "match": 1,
+  "map": "Nozomi-Citadel.webp",
+  "types": ["cashout_station"],
+  "volume": 0,
+  "music": "shorts/music/the-finals.mp3",
+  "musicVolume": 0.16,
+  "voiceover": { "file": "shorts/001_Nozomi-Citadel_Cybercafe_Defend/voiceover.wav", "words": "shorts/001_Nozomi-Citadel_Cybercafe_Defend/words.json", "gap": 0.15, "tail": 0.8 },
+  "musicNote": "The World's Greatest Game Show 2 (PRIME TIME Edition), Embark Studios: https://youtu.be/_4olMRFJKy0",
+  "headers": {
+    "clip": { "logo": "vod_review/logos/lycommit.png", "round": true, "text": "Clips from commit", "sub": "youtube.com/@lycommit" },
+    "map": { "logo": "vod_review/logos/ape-squad.png", "text": "Map by Ape Squad", "sub": "apesquad.org/maps" }
+  },
+  "views": {
+    "overview": { "x0": -1560, "x1": 1752, "y0": -1655, "y1": 2075 },
+    "cs6": { "x0": 280, "x1": 1752, "y0": -173, "y1": 1484 }
+  },
+  "labels": {
+    "overview": {
+      "Operations Center": [1300, -170],
+      "Cybercafe": [1300, 780],
+      "Arcade": [-800, 1420],
+      "Apartments": [-40, 1440]
+    },
+    "cs6": {
+      "Operations Center": [1515, -60],
+      "Administration": [412, -120],
+      "Mall": [410, 517],
+      "Laundromat": [425, 1064]
+    }
+  },
+  "arrows": {
+    "ops": { "from": [1320, -150], "to": [1320, 640] },
+    "mall": { "from": [300, 810], "to": [1060, 810] }
+  },
+  "scenes": [
+    { "type": "map", "view": "overview", "vo": [[0.70, 2.92]] },
+    { "type": "zoom", "move": 2, "from": "overview", "to": "cs6", "hilite": "mwo4fuvzzwcz5", "vo": [[2.92, 5.38]] },
+    { "type": "clip", "t": 1396.5, "pre": 0, "vo": [[5.70, 18.70]], "note": "24:28–24:41 in the YouTube video (full clip); the scene 4 line starts over it" },
+    { "type": "clip", "t": 1009.5, "pre": 0, "vo": [[18.70, 23.48]], "note": "from 18:01 in the YouTube video" },
+    { "type": "map", "view": "cs6", "hilite": "mwo4fuvzzwcz5", "vo": [[23.83, 35.25]],
+      "arrows": [{ "id": "ops", "draw": [7.3, 8.3] }, { "id": "mall", "draw": [9.4, 10.4] }] },
+    { "type": "map", "view": "cs6", "hilite": "mwo4fuvzzwcz5", "vo": [[35.45, 37.50]],
+      "arrows": [{ "id": "ops", "hot": true }, { "id": "mall", "dim": true }] },
+    { "type": "clip", "t": 1410.6, "pre": 3, "vo": [[38.40, 44.62]], "note": "23:30 Enemy (Trio), icon facing south" },
+    { "type": "map", "view": "cs6", "hilite": "mwo4fuvzzwcz5", "vo": [[44.82, 46.95]],
+      "arrows": [{ "id": "ops", "dim": true }, { "id": "mall", "hot": true }] },
+    { "type": "clip", "t": 1470.5, "pre": 3, "vo": [[47.35, 53.46], [53.98, 62.35]],
+      "note": "24:30 Enemy (Trio), icon facing east; runs on under the outro line" }
+  ]
+}

@@ -66,11 +66,11 @@ node app/server.js
 ```
 You should see:
 ```
-Ape Squad map tool: http://localhost:5173
+Ape Squad map tool: http://localhost:5174
 ```
 
 ### 6. Open it in your browser
-Select the address `http://localhost:5173` in Terminal and copy it with **⌘ C**. Open your browser, click the address bar, paste with **⌘ V**, and press **Return**. (You can also just type `localhost:5173` into the address bar.)
+Select the address `http://localhost:5174` in Terminal and copy it with **⌘ C**. Open your browser, click the address bar, paste with **⌘ V**, and press **Return**. (You can also just type `localhost:5174` into the address bar.)
 
 Leave Terminal open while you use the tool. To stop it, click the Terminal window and press **Control C**. To start it again later:
 ```sh
@@ -115,12 +115,12 @@ node app\server.js
 ```
 You should see:
 ```
-Ape Squad map tool: http://localhost:5173
+Ape Squad map tool: http://localhost:5174
 ```
 If Windows asks whether to allow Node.js through the firewall, you can click **Cancel**. The tool only runs on your own computer.
 
 ### 6. Open it in your browser
-Select the address `http://localhost:5173` in PowerShell with your mouse and press **Enter** (or right-click) to copy it. Open your browser, click the address bar, paste with **Ctrl V**, and press **Enter**. (You can also just type `localhost:5173` into the address bar.)
+Select the address `http://localhost:5174` in PowerShell with your mouse and press **Enter** (or right-click) to copy it. Open your browser, click the address bar, paste with **Ctrl V**, and press **Enter**. (You can also just type `localhost:5174` into the address bar.)
 
 Leave PowerShell open while you use the tool. To stop it, click the PowerShell window and press **Ctrl C**. Don't press Ctrl C while you have text selected: that copies instead of stopping. To start it again later:
 ```powershell

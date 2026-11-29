@@ -1,6 +1,6 @@
 // Runs inside the read-only map app after setup.js. For every timestamp of
-// CFG.vod linked to an icon on CFG.map, returns two captioned minimap PNGs (data
-// URLs, keyed by timestamp id): `off` with the icon drawn normally and `on` with
+// CFG.vod linked to an icon on CFG.map, makes two captioned minimap PNGs (data
+// URLs, kept in window.mmvImages by timestamp id, and their ids returned): `off` with the icon drawn normally and `on` with
 // it highlighted. A secondary icon's parent POI is highlighted with it. Output
 // size is the viewport times the device pixel ratio, plus the caption area.
 (async () => {
@@ -118,5 +118,6 @@
     hot = true; const on = snap(ts.text);
     out[key] = { off, on };
   }
-  return { W, H, images: out };
+  window.mmvImages = out; // too big to return in one DevTools message
+  return { W, H, ids: Object.keys(out) };
 })()

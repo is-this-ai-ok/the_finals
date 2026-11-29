@@ -245,7 +245,12 @@ async function thumbnail() {
 
 async function video() {
   const w = Math.min(MINIMAP_W, Math.round(MINIMAP_MAX_H * aspect)), h = Math.round(w / aspect);
-  const res = await render({ url, w, h, dpr: MINIMAP_DPR, cfg: { ...cfg, captionW: MINIMAP_W }, scripts: [script('setup.js'), script('minimap.js')] });
+  const res = await render({ url, w, h, dpr: MINIMAP_DPR, cfg: { ...cfg, captionW: MINIMAP_W }, scripts: [script('setup.js'), script('minimap.js')],
+    pull: async (r, evaluate) => {
+      const images = {};
+      for (const id of r.ids) images[id] = await evaluate(`mmvImages[${JSON.stringify(id)}]`);
+      return { ...r, images };
+    } });
   const dir = path.join(tmp, 'mini');
   fs.mkdirSync(dir);
   const idx = {};

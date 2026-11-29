@@ -3,8 +3,9 @@
 // cropped/rotated/scaled copy of the Ape Squad map. Finds the dots, registers
 // the strat image onto the app's map image (similarity transform, NCC search)
 // and adds each dot to app/data/map-data.json as a `spawn` POI. Existing spawn
-// POIs are kept (VOD timestamps link to them); dots that land near one are skipped.
-//   node spawns.js [--dry] [<strat file> ...]   (default: all of spawn_location/)
+// POIs are kept (VOD timestamps link to them); every dot is added, even one that
+// lands near an existing spawn, unless --skip-near.
+//   node spawns.js [--dry] [--skip-near] [<strat file> ...]   (default: all of spawn_location/)
 // Writes a check image per map to /tmp/spawns-<map>.png.
 const fs = require('fs');
 const path = require('path');
@@ -184,14 +185,14 @@ function imageToGrid({ w: W, h: H }, rotation, { x: u, y: v }) {
 const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
 
 const args = process.argv.slice(2);
-const dry = args.includes('--dry');
-const files = args.filter((a) => a !== '--dry');
-const strats = files.length ? files : fs.readdirSync(STRAT_DIR).filter((f) => f.endsWith('.png')).map((f) => path.join(STRAT_DIR, f));
+const dry = args.includes('--dry'), skipNear = args.includes('--skip-near');
+const files = args.filter((a) => !a.startsWith('--'));
+const strats = files.length ? files : fs.readdirSync(STRAT_DIR).filter((f) => f.endsWith('.webp')).map((f) => path.join(STRAT_DIR, f));
 
 const readJson = (f, dflt) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : dflt);
 const jobs = [];
 for (const file of strats) {
-  const key = path.basename(file, '.png').replace(/^ApeSquad-Strat-/, '');
+  const key = path.basename(file).replace(/^ApeSquad-Strat-|(_spawn_location)?\.(png|webp)$/g, '');
   const id = MAPS[key];
   if (!id) { console.error(`${key}: no map for this strat image, skipped`); continue; }
   const strat = read(file);
@@ -226,13 +227,13 @@ for (const { key, id, app, points, reg, strat, appIm } of jobs) {
   }
   const added = [], kept = existing.filter((_, j) => spawnTaken.has(j));
   for (const [i, p] of points.entries()) {
-    if (dotTaken.has(i)) continue;
+    if (skipNear && dotTaken.has(i)) continue;
     if (p.x < 0 || p.y < 0 || p.x >= app.w || p.y >= app.h) console.error(`  ${key}: dot off the app image at ${p.x | 0}, ${p.y | 0}`);
     else added.push(p);
   }
   const stray = existing.filter((e) => !kept.includes(e));
   console.log(`${id}: ${points.length} dots, θ ${reg.theta.toFixed(2)}° s ${reg.s.toFixed(4)} ncc ${reg.ncc.toFixed(3)}; ` +
-    `${added.length} new, ${kept.length} already there, ${stray.length} existing spawns with no dot`);
+    `${added.length} new, ${kept.length} near an existing spawn${skipNear ? " (skipped)" : ""}, ${stray.length} existing spawns with no dot`);
   for (const e of stray) {
     const d = Math.min(...points.map((p) => Math.hypot(e.x - p.x, e.y - p.y)));
     console.log(`  existing spawn at ${e.x | 0}, ${e.y | 0}: nearest dot ${d | 0} px`);

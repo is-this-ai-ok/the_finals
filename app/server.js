@@ -1,14 +1,14 @@
 // Zero-dependency server for the Ape Squad map marker tool.
 // Serves the UI, the map images, and persists per-map data to data/map-data.json
 // and the drill list to data/drills.json.
-//   node app/server.js            -> http://localhost:5173
+//   node app/server.js            -> http://localhost:5174
 //   PORT=8080 node app/server.js
 
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
 
-const PORT = Number(process.env.PORT) || 5173;
+const PORT = Number(process.env.PORT) || 5174;
 const APP_DIR = __dirname;
 const PUBLIC_DIR = path.join(APP_DIR, 'public');
 const MAP_DIR = path.join(APP_DIR, '..', 'maps', 'ape_squad_map');

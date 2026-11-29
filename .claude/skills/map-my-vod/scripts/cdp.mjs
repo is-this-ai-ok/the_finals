@@ -2,6 +2,8 @@
 //   const value = await render({ url, w, h, dpr, scripts, cfg, screenshot })
 // Opens `url` at a w x h viewport, sets window.CFG = cfg, evaluates each script
 // file in order (the last one's result is returned), and optionally saves a PNG.
+// `pull(evaluate)`, if given, runs before Chrome closes, to fetch results too
+// big for one DevTools message piece by piece.
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -11,7 +13,7 @@ const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const PORT = 9333;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-export async function render({ url, w, h, dpr = 1, scripts = [], cfg = {}, screenshot }) {
+export async function render({ url, w, h, dpr = 1, scripts = [], cfg = {}, screenshot, pull }) {
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'mmv-chrome-'));
   const chrome = spawn(CHROME, [
     '--headless=new', `--remote-debugging-port=${PORT}`, `--user-data-dir=${profile}`,
@@ -44,13 +46,15 @@ export async function render({ url, w, h, dpr = 1, scripts = [], cfg = {}, scree
     await send('Page.navigate', { url });
     await sleep(2500);
 
-    let value;
-    const sources = [`window.CFG = ${JSON.stringify(cfg)};`, ...scripts.map((f) => fs.readFileSync(f, 'utf8'))];
-    for (const expression of sources) {
+    const evaluate = async (expression) => {
       const r = await send('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true });
       if (r.result?.exceptionDetails) throw new Error(JSON.stringify(r.result.exceptionDetails));
-      value = r.result?.result?.value;
-    }
+      return r.result?.result?.value;
+    };
+    let value;
+    const sources = [`window.CFG = ${JSON.stringify(cfg)};`, ...scripts.map((f) => fs.readFileSync(f, 'utf8'))];
+    for (const expression of sources) value = await evaluate(expression);
+    if (pull) value = await pull(value, evaluate);
     if (screenshot) {
       await sleep(1000);
       const shot = await send('Page.captureScreenshot', { format: 'png' });

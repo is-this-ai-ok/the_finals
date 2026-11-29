@@ -9,10 +9,39 @@
       "tags": []
     },
     {
+      "id": "014",
+      "name": "Always be near a wall",
+      "why": "Find cover quickly",
+      "tags": []
+    },
+    {
+      "id": "013",
+      "name": "Know where my team medium/heavy are",
+      "description": "I find myself separated from the team a lot. I always want to know where my medium/heavy are so that I can reach them quickly",
+      "why": "increase our chances of winning by fighting together",
+      "tags": []
+    },
+    {
+      "id": "015",
+      "name": "Take high ground",
+      "tags": []
+    },
+    {
+      "id": "003",
+      "name": "Kick melee players",
+      "why": "Create space between me and melee player",
+      "tags": []
+    },
+    {
       "id": "010",
       "name": "Listen to enemy footsteps",
       "description": "Sound cues are important. Begin listening to enemy footsteps to know the location.",
       "why": "audio cues provide value",
+      "tags": []
+    },
+    {
+      "id": "016",
+      "name": "Always have a vertical escape plan",
       "tags": []
     },
     {
@@ -27,12 +56,6 @@
       "name": "RPG only to finish someone or hit 2+ grouped enemies",
       "description": "I've noticed that I waste my RPG a lot. I want to hold onto my RPG until the opportunity comes. Practice on direct hits because blast radius is small. Practice on hitting enemy's foot",
       "why": "more value for RPG",
-      "tags": []
-    },
-    {
-      "id": "003",
-      "name": "Kick melee players",
-      "why": "Create space between me and melee player",
       "tags": []
     },
     {
