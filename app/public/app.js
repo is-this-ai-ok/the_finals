@@ -43,29 +43,39 @@ const state = {
   drag: null,
   showGrid: true,
   readOnly: false,       // GitHub Pages build: view only, nothing is saved
+  remote: false,         // GitHub Pages build opened with ?edit: edits the repo's data (no server)
   page: 'maps',          // 'drills' | 'maps' | 'vod' (map + VOD review panel)
   drills: { version: 1, drills: [] }, // data/drills.json
   needsFit: false,       // the map loaded while hidden: fit it once it's shown
+  pendingCenter: null,   // POI to centre on once the hidden map is shown
 };
 
 // ----------------------------- persistence --------------------------------
 
 let saveTimer = null;
 
+// Local server: every change is written to app/data right away (Save then
+// commits it). iPhone (state.remote): changes stay on the phone until Save.
 function scheduleSave() {
   if (state.readOnly) return;
+  if (state.remote) return ghChanged('data');
   setSaveState('Unsaved…');
+  markUnsynced();
   clearTimeout(saveTimer);
   saveTimer = setTimeout(save, SAVE_DEBOUNCE_MS);
 }
 
+const putJson = (url, body) =>
+  fetch(url, {
+    method: 'PUT',
+    headers: { 'Content-Type': 'application/json', 'X-Data-Rev': String(sync.rev) },
+    body: JSON.stringify(body),
+  });
+
 async function save() {
+  saveTimer = null;
   try {
-    const res = await fetch('api/data', {
-      method: 'PUT',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(state.data),
-    });
+    const res = await putJson('api/data', state.data);
     if (!res.ok) throw new Error((await res.json()).error || res.statusText);
     setSaveState('Saved');
   } catch (e) {
@@ -77,23 +87,208 @@ let drillSaveTimer = null;
 
 function scheduleDrillSave() {
   if (state.readOnly) return;
+  if (state.remote) return ghChanged('drills');
   setSaveState('Unsaved…');
+  markUnsynced();
   clearTimeout(drillSaveTimer);
   drillSaveTimer = setTimeout(saveDrills, SAVE_DEBOUNCE_MS);
 }
 
 async function saveDrills() {
+  drillSaveTimer = null;
   try {
-    const res = await fetch('api/drills', {
-      method: 'PUT',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(state.drills),
-    });
+    const res = await putJson('api/drills', state.drills);
     if (!res.ok) throw new Error((await res.json()).error || res.statusText);
     setSaveState('Saved');
   } catch (e) {
     setSaveState('Save failed: ' + e.message, true);
   }
+}
+
+// Write any change still waiting for its debounce.
+async function flushSaves() {
+  clearTimeout(saveTimer);
+  clearTimeout(drillSaveTimer);
+  await Promise.all([saveTimer && save(), drillSaveTimer && saveDrills()]);
+}
+
+// ------- Save button: sync with the repo on GitHub
+// The Mac commits app/data (and the VOD .txt files) and pushes (server.js does
+// the git work). The iPhone, on the GitHub Pages site opened with ?edit, commits
+// the two data files through GitHub's API with a token kept on the phone.
+// Photos can't be added or removed on the iPhone.
+
+const sync = {
+  mode: null,       // 'git' (Mac) | 'github' (iPhone) | null
+  rev: 0,           // server's data revision: a save from an older one is refused
+  unsynced: false,  // changes GitHub doesn't have yet
+  saving: false,
+};
+
+function markUnsynced() {
+  if (sync.unsynced) return;
+  sync.unsynced = true;
+  renderSync();
+}
+
+function renderSync() {
+  const b = $('sync-btn');
+  b.hidden = !sync.mode;
+  b.disabled = sync.saving;
+  b.textContent = sync.saving ? 'Saving…' : 'Save';
+  b.classList.toggle('pending', sync.unsynced);
+  b.title = sync.unsynced ? 'Commit your changes to GitHub' : 'Everything is on GitHub';
+}
+
+async function syncSave() {
+  if (sync.saving) return;
+  sync.saving = true;
+  renderSync();
+  try {
+    if (sync.mode === 'github') await ghSave();
+    else await gitSave();
+  } catch (e) {
+    setSaveState('Save failed: ' + e.message, true);
+  } finally {
+    sync.saving = false;
+    renderSync();
+  }
+}
+
+async function gitSave() {
+  await flushSaves();
+  const res = await fetch('api/commit', { method: 'POST' });
+  const r = await res.json();
+  if (!res.ok) throw new Error(r.error || res.statusText);
+  sync.unsynced = false;
+  if (r.pulled) {
+    setSaveState('Saved, with the changes from GitHub. Reloading…');
+    return location.reload();
+  }
+  setSaveState(r.pushed ? 'Saved to GitHub' : 'Nothing new to save');
+}
+
+// --- iPhone: the data files in the repo, through GitHub's API
+
+const GH_FILES = { data: 'app/data/map-data.json', drills: 'app/data/drills.json' };
+const GH_PENDING = 'ghPending'; // localStorage: unsaved changes, kept if iOS closes the tab
+const gh = {
+  repo: null,         // { owner, repo, branch } (config.github)
+  token: null,
+  base: null,         // the commit the loaded data came from
+  shas: {},           // file path -> blob sha at `base`
+  dirty: new Set(),   // 'data' | 'drills'
+  keepTimer: null,
+};
+
+async function ghApi(endpoint, { method = 'GET', body, raw = false } = {}) {
+  const res = await fetch(`https://api.github.com/repos/${gh.repo.owner}/${gh.repo.repo}/${endpoint}`, {
+    method,
+    cache: 'no-store',
+    headers: {
+      Authorization: 'Bearer ' + gh.token,
+      Accept: raw ? 'application/vnd.github.raw+json' : 'application/vnd.github+json',
+    },
+    body: body && JSON.stringify(body),
+  });
+  if (!res.ok) {
+    const e = new Error((await res.json().catch(() => ({}))).message || res.statusText);
+    e.status = res.status;
+    throw e;
+  }
+  return raw ? res.text() : res.json();
+}
+
+const ghHead = async () => (await ghApi(`git/ref/heads/${gh.repo.branch}`)).object.sha;
+
+async function ghShas(commit) {
+  const dir = await ghApi(`contents/app/data?ref=${commit}`);
+  return Object.fromEntries(dir.map((f) => [f.path, f.sha]));
+}
+
+const ghText = (key) => JSON.stringify(key === 'data' ? state.data : state.drills, null, 2); // as server.js writes them
+
+// The latest data from GitHub, plus any unsaved changes left on the phone.
+async function ghLoad() {
+  const head = await ghHead();
+  const shas = await ghShas(head);
+  const read = (file) => ghApi('git/blobs/' + shas[file], { raw: true }).then(JSON.parse);
+  const [data, drills] = await Promise.all([read(GH_FILES.data), read(GH_FILES.drills)]);
+  Object.assign(gh, { base: head, shas });
+
+  const pending = JSON.parse(localStorage.getItem(GH_PENDING) || 'null');
+  const loaded = { data, drills };
+  if (pending) {
+    const keys = Object.keys(GH_FILES).filter((k) => pending[k]);
+    const changed = keys.some((k) => pending.shas[GH_FILES[k]] !== shas[GH_FILES[k]]);
+    if (!changed || !confirm('Your unsaved iPhone changes are older than the data on GitHub (saved on the Mac since).\n\nOK: discard them and load the latest.\nCancel: keep them (Save will replace the newer data).')) {
+      for (const k of keys) {
+        loaded[k] = pending[k];
+        gh.dirty.add(k);
+      }
+    } else localStorage.removeItem(GH_PENDING);
+  }
+  sync.unsynced = gh.dirty.size > 0;
+  return loaded;
+}
+
+function ghChanged(key) {
+  gh.dirty.add(key);
+  setSaveState('Not saved yet');
+  markUnsynced();
+  clearTimeout(gh.keepTimer);
+  gh.keepTimer = setTimeout(ghKeep, SAVE_DEBOUNCE_MS);
+}
+
+function ghKeep() {
+  const pending = { shas: gh.shas };
+  for (const k of gh.dirty) pending[k] = k === 'data' ? state.data : state.drills;
+  try {
+    localStorage.setItem(GH_PENDING, JSON.stringify(pending));
+  } catch (e) {
+    setSaveState("Couldn't keep the changes on the phone: " + e.message, true);
+  }
+}
+
+// One commit with the changed files. Refused if they changed on GitHub since loading.
+async function ghSave() {
+  const keys = [...gh.dirty];
+  if (!keys.length) return setSaveState('Nothing new to save');
+  setSaveState('Saving to GitHub…');
+  const head = await ghHead();
+  const shas = head === gh.base ? gh.shas : await ghShas(head);
+  if (keys.some((k) => shas[GH_FILES[k]] !== gh.shas[GH_FILES[k]])) {
+    throw new Error('the data on GitHub changed since this page loaded (saved on the Mac?). Reload to get it.');
+  }
+  const texts = keys.map(ghText);
+  const blobs = await Promise.all(texts.map((content) => ghApi('git/blobs', { method: 'POST', body: { content, encoding: 'utf-8' } })));
+  const { tree } = await ghApi(`git/commits/${head}`);
+  const newTree = await ghApi('git/trees', {
+    method: 'POST',
+    body: { base_tree: tree.sha, tree: keys.map((k, i) => ({ path: GH_FILES[k], mode: '100644', type: 'blob', sha: blobs[i].sha })) },
+  });
+  const commit = await ghApi('git/commits', { method: 'POST', body: { message: 'Review notes (iPhone)', tree: newTree.sha, parents: [head] } });
+  await ghApi(`git/refs/heads/${gh.repo.branch}`, { method: 'PATCH', body: { sha: commit.sha } }); // fails unless it's a fast-forward
+  gh.base = commit.sha;
+  gh.shas = { ...shas, ...Object.fromEntries(keys.map((k, i) => [GH_FILES[k], blobs[i].sha])) };
+  keys.forEach((k, i) => ghText(k) === texts[i] && gh.dirty.delete(k)); // not if changed while saving
+  if (gh.dirty.size) ghKeep();
+  else {
+    clearTimeout(gh.keepTimer);
+    localStorage.removeItem(GH_PENDING);
+  }
+  sync.unsynced = gh.dirty.size > 0;
+  setSaveState('Saved to GitHub');
+}
+
+// ?edit on the hosted site: ask for the token once (it stays on this device).
+function ghToken(again = false) {
+  let token = localStorage.getItem('ghToken');
+  if (!token || again) {
+    token = prompt(`To edit, paste a GitHub token that can write to ${gh.repo.owner}/${gh.repo.repo} (it stays on this device):`)?.trim();
+    if (token) localStorage.setItem('ghToken', token);
+  }
+  return token || null;
 }
 
 function setSaveState(text, isError = false) {
@@ -137,7 +332,15 @@ const children = (p) => (p.children ??= []);
 const secondaryType = (id) => state.secondaryTypes.find((t) => t.id === id);
 // Older notes use retired (`legacy`) types: still drawn, but not offered for new icons.
 const placeableSecondaryTypes = () => state.secondaryTypes.filter((t) => !t.legacy);
-const ENEMY_COUNTS = { solo: 'Solo', duo: 'Duo', trio: 'Trio' };
+// What you were doing when the enemy showed up. (Older icons also have a `count`
+// solo | duo | trio from before; it's no longer shown.)
+const ENEMY_SITUATIONS = { defend: 'Defend', attack: 'Attack', vault: 'Vault', other: 'Other' };
+const ENEMY_SITUATION_HINTS = {
+  defend: 'The enemy appeared while defending the cashout station',
+  attack: 'The enemy was spotted while attacking a cashout station',
+  vault: 'The enemy was spotted while going for a vault',
+  other: 'The enemy was spotted in another situation',
+};
 const DRILL_STATUSES = { success: 'Success', failure: 'Failure', meh: 'Meh' };
 const activeItem = () => state.selectedChild || state.selectedPoi;
 
@@ -145,7 +348,7 @@ function childName(parent, c) {
   if (c.label) return c.label;
   const drill = c.type === 'drill' && drillById(c.drillId);
   if (drill) return `Drill ${drill.id}: ${drill.name}`;
-  if (c.type === 'enemy' && c.count) return `Enemy (${ENEMY_COUNTS[c.count]})`;
+  if (c.type === 'enemy' && c.situation) return `Enemy (${ENEMY_SITUATIONS[c.situation]})`;
   const sameType = children(parent).filter((q) => q.type === c.type);
   return `${secondaryType(c.type)?.label || c.type} ${sameType.indexOf(c) + 1}`;
 }
@@ -1043,7 +1246,7 @@ function renderSelected() {
 // ------------------------ drill / enemy fields ----------------------------
 // A Drill icon is one attempt at a drill: { drillId, status, text (comment) }.
 // An Enemy icon is a fight: { direction (compass bearing, dragged on the map),
-// count: solo | duo | trio, engagement (how the fight started) }. The same fields
+// situation: defend | attack | vault | other, engagement (how the fight started) }. The same fields
 // show in the sidebar (selected icon) and in the VOD draft (linked icon).
 
 const hasIconFields = (c) => c.type === 'drill' || c.type === 'enemy';
@@ -1056,7 +1259,7 @@ function iconAutoText(c) {
   }
   if (c.type === 'enemy') {
     const how = c.engagement?.trim();
-    return 'Enemy' + (c.count ? ` (${ENEMY_COUNTS[c.count]})` : '') + (how ? ': ' + how : '');
+    return 'Enemy' + (c.situation ? ` (${ENEMY_SITUATIONS[c.situation]})` : '') + (how ? ': ' + how : '');
   }
   return '';
 }
@@ -1096,13 +1299,15 @@ function fieldBlock(label, ...controls) {
 }
 
 // A row of toggle buttons for one of `options` ({ value: label }).
-function segmented(options, value, onPick) {
+// `hints`: a tooltip per option.
+function segmented(options, value, onPick, hints = {}) {
   const div = document.createElement('div');
   div.className = 'segmented';
   for (const [v, label] of Object.entries(options)) {
     const b = document.createElement('button');
     b.type = 'button';
     b.textContent = label;
+    if (hints[v]) b.title = hints[v];
     b.dataset.value = v;
     b.classList.toggle('active', v === value);
     b.disabled = state.readOnly;
@@ -1166,7 +1371,11 @@ function renderIconFields(el, c) {
     row.append(range, val);
     el.append(
       fieldBlock('Direction' + (state.readOnly ? '' : ' — drag the arrow on the map'), row),
-      fieldBlock('Number', segmented(ENEMY_COUNTS, c.count, (v) => edit(() => (c.count = v)))),
+      fieldBlock(
+        'Situation',
+        segmented(ENEMY_SITUATIONS, c.situation, (v) => edit(() => (c.situation = v)), ENEMY_SITUATION_HINTS),
+        Object.assign(document.createElement('p'), { className: 'hint', textContent: ENEMY_SITUATION_HINTS[c.situation] || '' }),
+      ),
       fieldBlock('Engagement', text('input', c.engagement, 'How did the fight start?', (v) => (c.engagement = v))),
     );
   }
@@ -1182,13 +1391,24 @@ function selectPoi(p, center = false) {
   state.selectedPoi = p;
   state.selectedChild = null;
   if (!p && state.tool.startsWith(CHILD_TOOL_PREFIX)) setTool('select');
-  if (p && center) {
-    const s = poiScreenPos(geometry(), p);
-    state.view.panX += canvas.clientWidth / 2 - s.x;
-    state.view.panY += (canvas.clientHeight - 30) / 2 - s.y;
-  }
+  if (p && center) centerOn(p);
   renderPoiList();
   renderSelected();
+  render();
+}
+
+function centerOn(p) {
+  state.pendingCenter = canvas.clientWidth ? null : p; // the map is hidden: centre it once it's shown
+  if (state.pendingCenter) return;
+  const s = poiScreenPos(geometry(), p);
+  state.view.panX += canvas.clientWidth / 2 - s.x;
+  state.view.panY += (canvas.clientHeight - 30) / 2 - s.y;
+}
+
+// The map has just been shown (it has no size while hidden).
+function mapShown() {
+  if (state.needsFit) fitView();
+  if (state.pendingCenter && state.pendingCenter === state.selectedPoi) centerOn(state.pendingCenter);
   render();
 }
 
@@ -1322,11 +1542,12 @@ async function uploadPhoto(blob) {
   return (await res.json()).file;
 }
 
-const deletePhotoFile = (file) => fetch('api/photos/' + encodeURIComponent(file), { method: 'DELETE' }).catch(() => {});
+// (On the iPhone photos are left alone: they're only on GitHub.)
+const deletePhotoFile = (file) => !state.remote && fetch('api/photos/' + encodeURIComponent(file), { method: 'DELETE' }).catch(() => {});
 
 async function uploadPhotos(files) {
   const target = activeItem();
-  if (state.readOnly || !target) return;
+  if (hosted() || !target) return;
   const images = [...files].filter((f) => f.type.startsWith('image/'));
   if (!images.length) return;
   const tile = $('photo-upload');
@@ -1469,6 +1690,7 @@ function bindControls() {
     scheduleSave();
   };
   $('sel-delete').onclick = deleteSelected;
+  $('sync-btn').onclick = syncSave;
   $('fit-btn').onclick = fitView;
 
   $('zones-toggle').onchange = (e) => setZonesVisible(e.target.checked);
@@ -1568,9 +1790,29 @@ function eventPos(e) {
   return { x: e.clientX - rect.left, y: e.clientY - rect.top };
 }
 
+// Touch: one finger works like the mouse; two pinch-zoom and pan the map.
+const touches = new Map(); // pointerId -> screen pos
+let pinch = null;          // { mid, dist } of the two fingers
+
+function pinchOf() {
+  const [a, b] = [...touches.values()];
+  return { mid: { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 }, dist: Math.hypot(a.x - b.x, a.y - b.y) || 1 };
+}
+
 function bindCanvas() {
   canvas.addEventListener('pointerdown', (e) => {
     if (!state.img) return;
+    if (e.pointerType === 'touch') {
+      touches.set(e.pointerId, eventPos(e));
+      if (touches.size === 2) {
+        if (state.drag?.item && state.drag.moved) poisChanged(); // keep where the first finger moved it
+        state.drag = null;
+        pinch = pinchOf();
+        canvas.setPointerCapture(e.pointerId);
+        return;
+      }
+      if (touches.size > 2) return;
+    }
     const pos = eventPos(e);
     const aim = e.button === 0 ? aimHit(pos.x, pos.y) : null;
     if (aim) {
@@ -1599,6 +1841,16 @@ function bindCanvas() {
 
   canvas.addEventListener('pointermove', (e) => {
     const pos = eventPos(e);
+    if (touches.has(e.pointerId)) touches.set(e.pointerId, pos);
+    if (pinch) {
+      if (touches.size < 2) return;
+      const next = pinchOf();
+      state.view.panX += next.mid.x - pinch.mid.x;
+      state.view.panY += next.mid.y - pinch.mid.y;
+      zoomAt(next.mid.x, next.mid.y, next.dist / pinch.dist);
+      pinch = next;
+      return;
+    }
     state.cursor = pos;
     const d = state.drag;
 
@@ -1641,7 +1893,21 @@ function bindCanvas() {
     updateStatus();
   });
 
+  const endTouch = (e) => {
+    touches.delete(e.pointerId);
+    if (!pinch) return false;
+    if (!touches.size) pinch = null; // lifting the fingers isn't a tap
+    return true;
+  };
+  canvas.addEventListener('pointercancel', (e) => {
+    endTouch(e);
+    if (state.drag?.item && state.drag.moved) poisChanged();
+    state.drag = null;
+    canvas.classList.remove('panning');
+  });
+
   canvas.addEventListener('pointerup', (e) => {
+    if (endTouch(e)) return;
     const d = state.drag;
     state.drag = null;
     canvas.classList.remove('panning');
@@ -2182,8 +2448,10 @@ function vodEntry(file, create = false) {
 }
 
 const isYoutubeVod = (file) => vodEntry(file || '')?.source === 'youtube';
-// The loaded VOD plays in the YouTube embed (always on the read-only site).
-const ytMode = () => state.readOnly || isYoutubeVod(vod.file);
+// No server to play videos from or store photos: the GitHub Pages site.
+const hosted = () => state.readOnly || state.remote;
+// The loaded VOD plays in the YouTube embed (always on the hosted site).
+const ytMode = () => hosted() || isYoutubeVod(vod.file);
 const isMarker = (text) => /^(start|finish)$/i.test((text || '').trim());
 // Linked to a secondary icon, so it's a clip with a start and an end.
 const isClipLink = (link) => !!link?.child;
@@ -2198,8 +2466,12 @@ async function addYoutubeVod() {
   if (existing) return loadVod(existing);
   let info = {};
   try {
-    const res = await fetch('api/youtube-info?url=' + encodeURIComponent(url));
-    if (res.ok) info = await res.json();
+    // No server on the iPhone: YouTube's oEmbed endpoint allows the hosted site directly.
+    const res = await fetch(state.remote
+      ? 'https://www.youtube.com/oembed?format=json&url=' + encodeURIComponent(url)
+      : 'api/youtube-info?url=' + encodeURIComponent(url));
+    const j = res.ok ? await res.json() : {};
+    info = state.remote ? { title: j.title, author: j.author_name, authorUrl: j.author_url } : j;
   } catch {}
   // Guess the creator from the channel name, e.g. "Ape Squad" -> ape-squad.
   const norm = (x) => (x || '').toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -2303,6 +2575,7 @@ function linkChip(link) {
   chip.title = 'Show on map';
   chip.onclick = (e) => {
     e.stopPropagation();
+    showMapTab();
     goToLink(link);
   };
   return chip;
@@ -2334,10 +2607,21 @@ async function setView(view) {
   $('stage').hidden = view === 'drills';
   $('drills-view').hidden = view !== 'drills';
   if (view === 'drills') renderDrills();
-  else if (state.needsFit) fitView();
-  render();
   await toggleVodPanel(view === 'vod');
+  if (view !== 'drills') mapShown();
 }
+
+// iPhone held upright: VOD review shows the video on top and the map or the
+// timestamps (with the draft) below it, in tabs.
+const portrait = matchMedia('(orientation: portrait) and (max-width: 820px)');
+const vodTabs = () => portrait.matches && state.page === 'vod';
+
+function setVodTab(tab) {
+  document.body.dataset.vodTab = tab;
+  for (const b of document.querySelectorAll('#vod-tabs [data-vod-tab]')) b.classList.toggle('active', b.dataset.vodTab === tab);
+  if (tab === 'map') mapShown();
+}
+const showMapTab = () => vodTabs() && setVodTab('map');
 
 async function toggleVodPanel(open) {
   $('vod-panel').hidden = !open;
@@ -2347,10 +2631,11 @@ async function toggleVodPanel(open) {
 }
 
 async function refreshVods() {
-  // The hosted site has no videos, just the reviewed VODs in map-data.json.
-  if (state.readOnly) {
+  // The hosted site has no videos, just the reviewed VODs in map-data.json
+  // (and, when editing, the YouTube ones still to review).
+  if (hosted()) {
     vod.files = Object.entries(state.data.vods || {})
-      .filter(([, v]) => v.timestamps?.length)
+      .filter(([, v]) => v.timestamps?.length || (state.remote && v.source === 'youtube'))
       .map(([file, v]) => ({ file, name: v.name || file.replace(/\.[^.]+$/, '') }))
       .sort((a, b) => b.file.localeCompare(a.file));
   } else try {
@@ -2397,9 +2682,9 @@ function loadVod(file) {
   vod.file = file || null;
   localStorage.setItem('lastVod', file || '');
   $('vod-select').value = file || '';
-  const yt = state.readOnly || isYoutubeVod(file);
+  const yt = hosted() || isYoutubeVod(file);
   ytLoad(yt ? file : null);
-  if (!state.readOnly) {
+  if (!hosted()) {
     video.hidden = yt;
     video.removeAttribute('src');
     if (file && !yt) video.src = 'vods/' + encodeURIComponent(file);
@@ -2718,6 +3003,8 @@ function vodLinkPlaced(poi, child) {
   vod.draft.link = linkOf(poi, child);
   stopLinkNext();
   renderDraft();
+  // Back to the draft, unless there's an enemy's direction to drag on the map.
+  if (vodTabs() && !(child?.type === 'enemy' && child.direction == null)) setVodTab('ts');
 }
 
 async function takeScreenshot() {
@@ -2781,10 +3068,12 @@ function renderVodTime() {
 function renderTsList() {
   const list = $('ts-list');
   list.innerHTML = '';
+  $('ts-open').innerHTML = '';
+  $('ts-open-wrap').hidden = true;
   const items = (vod.file && vodEntry(vod.file)?.timestamps) || [];
   $('ts-count').textContent = items.length;
   if (!vod.file) return;
-  const row = (t, text, ts) => {
+  const row = (t, text, ts, into = list) => {
     const li = document.createElement('li');
     li.dataset.t = t;
     li.classList.toggle('selected', !!ts && vod.draft?.editing === ts);
@@ -2835,18 +3124,25 @@ function renderTsList() {
       li.appendChild(del);
     }
     li.onclick = () => (ts ? editTimestamp(ts) : seekTo(0));
-    list.appendChild(li);
+    into.appendChild(li);
   };
+  // Clips still waiting for their End get their own list above the draft, so End is in reach.
+  const open = items.filter((ts) => isClipLink(ts.link) && ts.end == null);
+  $('ts-open-wrap').hidden = !open.length;
+  $('ts-open-count').textContent = open.length;
+  for (const ts of open) row(ts.t, ts.text, ts, $('ts-open'));
   if (!isYoutubeVod(vod.file)) row(0, 'Start', null); // a YouTube VOD has its own Start timestamps
-  for (const ts of items) row(ts.t, ts.text, ts);
+  for (const ts of items) if (!open.includes(ts)) row(ts.t, ts.text, ts);
   markCurrentTs();
 }
 
 // Highlight the timestamp the playhead is in, without rebuilding the list.
 function markCurrentTs() {
   const now = vodTime() + 0.25;
-  const lis = [...$('ts-list').children];
-  const current = lis.findLast((li) => Number(li.dataset.t) <= now);
+  const lis = [...$('ts-list').children, ...$('ts-open').children];
+  // The latest one started (open clips are in their own list: see renderTsList).
+  let current = null;
+  for (const li of lis) if (Number(li.dataset.t) <= now && !(Number(current?.dataset.t) > Number(li.dataset.t))) current = li;
   for (const li of lis) li.classList.toggle('current', li === current);
 }
 
@@ -2934,6 +3230,7 @@ function initVod() {
       if (vod.linkNext && state.tool === tool) return stopLinkNext();
       setTool(tool);
       vod.linkNext = state.tool === tool;
+      if (vod.linkNext) showMapTab(); // to place it
       renderDraft();
     };
     $(list).appendChild(b);
@@ -2964,6 +3261,9 @@ function initVod() {
     scheduleSave();
   };
   $('vod-play').onclick = togglePlay;
+  for (const b of document.querySelectorAll('#vod-tabs [data-vod-tab]')) b.onclick = () => setVodTab(b.dataset.vodTab);
+  setVodTab('ts');
+  portrait.addEventListener('change', mapShown);
   for (const b of document.querySelectorAll('[data-seek]')) b.onclick = () => seekBy(Number(b.dataset.seek));
 
   video.addEventListener('loadedmetadata', () => {
@@ -3076,15 +3376,39 @@ function initVod() {
 
 async function init() {
   const getJson = (url) => fetch(url).then((r) => (r.ok ? r.json() : Promise.reject(new Error(url + ': ' + r.status))));
-  // Local server first; the GitHub Pages build ships static files instead.
-  const [config, data, drills] = await Promise.all([getJson('api/config'), getJson('api/data'), getJson('api/drills')]).catch(() =>
+  // Local server first (after getting what the iPhone saved to GitHub); the
+  // GitHub Pages build ships static files instead.
+  const pull = await fetch('api/pull', { method: 'POST' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  let [config, data, drills] = await Promise.all([getJson('api/config'), getJson('api/data'), getJson('api/drills')]).catch(() =>
     Promise.all([getJson('config.json'), getJson('map-data.json'), getJson('drills.json').catch(() => ({ version: 1, drills: [] }))]),
   );
+  if (config.git && pull && !pull.off) Object.assign(sync, { mode: 'git', rev: pull.rev, unsynced: pull.unsynced });
+  // The hosted site opened with ?edit (e.g. from the iPhone's Home Screen): edit the repo's data.
+  if (config.readOnly && config.github && new URLSearchParams(location.search).has('edit')) {
+    gh.repo = config.github;
+    for (let again = false; (gh.token = ghToken(again)); again = true) {
+      try {
+        ({ data, drills } = await ghLoad());
+        state.remote = true;
+        config.readOnly = false;
+        sync.mode = 'github';
+        break;
+      } catch (e) {
+        if (e.status !== 401 && e.status !== 403 && e.status !== 404) {
+          alert('Could not load the data from GitHub (' + e.message + '). Showing the read-only site.');
+          break;
+        }
+      }
+    }
+  }
   state.readOnly = !!config.readOnly;
+  document.body.classList.toggle('remote', state.remote);
   document.body.classList.toggle('readonly', state.readOnly);
   for (const el of document.querySelectorAll('#sel-x, #sel-y, #sel-label')) el.disabled = state.readOnly;
   $('sel-text').readOnly = state.readOnly; // still readable on the hosted site
   if (state.readOnly) setSaveState('Read-only');
+  if (pull?.warning) setSaveState(pull.warning, true);
+  renderSync();
   state.maps = config.maps;
   state.poiTypes = config.poiTypes;
   state.secondaryTypes = config.secondaryTypes || [];

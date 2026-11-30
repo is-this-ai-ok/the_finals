@@ -2,7 +2,12 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <!-- Added to the iPhone's Home Screen: full screen, like an app. -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Map My VOD" />
   <title>Ape Squad Map Marker</title>
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -20,6 +25,8 @@
         <button data-view="drills" title="Drills you're practicing">Drills</button>
         <button data-view="maps" title="Map markers">Maps</button>
         <button data-view="vod" title="Review a VOD next to the map (R)">VOD Review</button>
+        <!-- Commits the review data to GitHub (the Mac and the iPhone sync through it). -->
+        <button id="sync-btn" hidden>Save</button>
       </nav>
     </header>
 
@@ -162,12 +169,12 @@
     <div id="vod-resizer" title="Drag to resize"></div>
     <div class="vod-head">
       <select id="vod-select"></select>
-      <button id="vod-refresh" class="edit-only" title="Rescan vod_review/">↻</button>
+      <button id="vod-refresh" class="edit-only server-only" title="Rescan vod_review/">↻</button>
       <button id="vod-add-yt" class="edit-only" title="Review a YouTube video (someone else's VOD)">＋ YouTube</button>
       <button id="vod-close" title="Close (R)">×</button>
     </div>
     <div class="vod-head">
-      <input id="vod-youtube" class="edit-only" type="url" placeholder="YouTube link for this video (optional)" />
+      <input id="vod-youtube" class="edit-only server-only" type="url" placeholder="YouTube link for this video (optional)" />
       <select id="vod-creator" class="edit-only" title="Content creator: their logo (vod_review/logos/) goes on the thumbnail" hidden></select>
       <a id="vod-youtube-open" class="yt" target="_blank" rel="noopener" title="Open on YouTube" hidden><img src="icons/youtube.png" alt="" /> YouTube</a>
     </div>
@@ -182,52 +189,66 @@
       <span id="vod-time" class="mono"></span>
     </div>
 
-    <div id="vod-draft" hidden>
-      <div class="row">
-        <button id="draft-time" class="ts" title="Seek to this time"></button>
-        <span id="draft-end-wrap" hidden>→ <button id="draft-end" class="ts" title="Seek to the end"></button></span>
-        <input id="draft-text" type="text" placeholder="Description — Enter to save" />
-      </div>
-      <div class="row" id="draft-markers" hidden>
-        <span class="draft-label">Match</span>
-        <button id="draft-start" title="Save a &quot;Start&quot; timestamp: a match begins here">Start</button>
-        <button id="draft-finish" title="Save a &quot;Finish&quot; timestamp: the match ends here">Finish</button>
-      </div>
-      <div class="row">
-        <span class="draft-label">Primary</span>
-        <div id="draft-primary" class="new-icons"></div>
-      </div>
-      <div class="row">
-        <span class="draft-label">Secondary</span>
-        <div id="draft-secondary" class="new-icons"></div>
-      </div>
-      <div class="row">
-        <span class="draft-label">Icon</span>
-        <span id="draft-link"></span>
-        <button id="draft-link-selected" title="Link the icon selected on the map">Use selected</button>
-        <button id="draft-unlink" title="Remove link">×</button>
-      </div>
-      <div id="draft-fields" class="icon-fields" hidden></div>
-      <div class="row">
-        <button id="draft-shot" title="Save the current frame as a photo (S)">📷 Screenshot <kbd>S</kbd></button>
-        <div id="draft-photos" class="draft-photos"></div>
-      </div>
-      <div class="row">
-        <button id="draft-save" class="primary">Create timestamp</button>
-        <button id="draft-retime" title="Move this timestamp to the video's current time">Use current time</button>
-        <button id="draft-end-now" title="End this clip at the video's current time">End here</button>
-        <button id="draft-cancel">Cancel</button>
-      </div>
-      <p id="draft-hint" class="hint"></p>
-    </div>
+    <!-- iPhone held upright: the map and the timestamps share the space below the video. -->
+    <nav id="vod-tabs">
+      <button data-vod-tab="map">Map</button>
+      <button data-vod-tab="ts">Timestamps</button>
+    </nav>
 
-    <h2 class="vod-ts-head">Timestamps <span id="ts-count" class="pill"></span></h2>
-    <ul id="ts-list" class="dist-list"></ul>
-    <p class="hint" id="vod-file-hint"></p>
-    <p class="hint">
-      <kbd>Space</kbd> play/pause · <kbd>←</kbd><kbd>→</kbd> 10 s · <kbd>⇧←</kbd><kbd>⇧→</kbd> or <kbd>⌃⌘←</kbd><kbd>⌃⌘→</kbd> 3 s
-      <span class="edit-only">· paused: <kbd>Enter</kbd> describe, <kbd>S</kbd> screenshot</span>
-    </p>
+    <div id="vod-lower">
+      <!-- Clips still waiting for their End: above the draft, so End is always in reach. -->
+      <div id="ts-open-wrap" hidden>
+        <h2 class="vod-ts-head">Clips to end <span id="ts-open-count" class="pill"></span></h2>
+        <ul id="ts-open" class="dist-list ts-list"></ul>
+      </div>
+
+      <div id="vod-draft" hidden>
+        <div class="row">
+          <button id="draft-time" class="ts" title="Seek to this time"></button>
+          <span id="draft-end-wrap" hidden>→ <button id="draft-end" class="ts" title="Seek to the end"></button></span>
+          <input id="draft-text" type="text" placeholder="Description — Enter to save" />
+        </div>
+        <div class="row" id="draft-markers" hidden>
+          <span class="draft-label">Match</span>
+          <button id="draft-start" title="Save a &quot;Start&quot; timestamp: a match begins here">Start</button>
+          <button id="draft-finish" title="Save a &quot;Finish&quot; timestamp: the match ends here">Finish</button>
+        </div>
+        <div class="row">
+          <span class="draft-label">Primary</span>
+          <div id="draft-primary" class="new-icons"></div>
+        </div>
+        <div class="row">
+          <span class="draft-label">Secondary</span>
+          <div id="draft-secondary" class="new-icons"></div>
+        </div>
+        <div class="row">
+          <span class="draft-label">Icon</span>
+          <span id="draft-link"></span>
+          <button id="draft-link-selected" title="Link the icon selected on the map">Use selected</button>
+          <button id="draft-unlink" title="Remove link">×</button>
+        </div>
+        <div id="draft-fields" class="icon-fields" hidden></div>
+        <div class="row">
+          <button id="draft-shot" title="Save the current frame as a photo (S)">📷 Screenshot <kbd>S</kbd></button>
+          <div id="draft-photos" class="draft-photos"></div>
+        </div>
+        <div class="row">
+          <button id="draft-save" class="primary">Create timestamp</button>
+          <button id="draft-retime" title="Move this timestamp to the video's current time">Use current time</button>
+          <button id="draft-end-now" title="End this clip at the video's current time">End here</button>
+          <button id="draft-cancel">Cancel</button>
+        </div>
+        <p id="draft-hint" class="hint"></p>
+      </div>
+
+      <h2 class="vod-ts-head">Timestamps <span id="ts-count" class="pill"></span></h2>
+      <ul id="ts-list" class="dist-list ts-list"></ul>
+      <p class="hint" id="vod-file-hint"></p>
+      <p class="hint key-hint">
+        <kbd>Space</kbd> play/pause · <kbd>←</kbd><kbd>→</kbd> 10 s · <kbd>⇧←</kbd><kbd>⇧→</kbd> or <kbd>⌃⌘←</kbd><kbd>⌃⌘→</kbd> 3 s
+        <span class="edit-only">· paused: <kbd>Enter</kbd> describe, <kbd>S</kbd> screenshot</span>
+      </p>
+    </div>
   </aside>
 
   <script src="app.js"></script>

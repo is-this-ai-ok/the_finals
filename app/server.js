@@ -7,6 +7,7 @@
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
+const { execFile } = require('child_process');
 
 const PORT = Number(process.env.PORT) || 5174;
 const APP_DIR = __dirname;
@@ -238,6 +239,106 @@ function buildConfig() {
   };
 }
 
+// ------- syncing with GitHub (the Save button)
+// The repo on GitHub is where the Mac and the iPhone (the GitHub Pages site,
+// which commits through GitHub's API) meet. Opening the page pulls the iPhone's
+// commits; Save commits SYNC_PATHS and pushes. Nothing else in the repo is
+// committed, so work in progress on the code stays out of it.
+
+const REPO_DIR = path.join(APP_DIR, '..');
+const BRANCH = 'main';
+const SYNC_PATHS = ['app/data', ':(glob)vod_review/*.txt'];
+const DATA_PATHS = ['app/data/map-data.json', 'app/data/drills.json'];
+const HAS_GIT = fs.existsSync(path.join(REPO_DIR, '.git'));
+
+// Bumped when a pull changes the data files: a tab loaded before that has stale
+// data, so its saves are refused until it reloads.
+let dataRev = 0;
+
+const git = (args, timeout = 60000) =>
+  new Promise((resolve, reject) =>
+    execFile('git', args, { cwd: REPO_DIR, timeout, env: { ...process.env, GIT_TERMINAL_PROMPT: '0' } }, (err, stdout, stderr) =>
+      err ? reject(new Error((stderr || err.message).trim())) : resolve(stdout.trim()),
+    ),
+  );
+
+// One git operation at a time.
+let gitQueue = Promise.resolve();
+function withGit(fn) {
+  const run = gitQueue.then(fn);
+  gitQueue = run.catch(() => {});
+  return run;
+}
+
+const onBranch = async () => (await git(['branch', '--show-current']).catch(() => '')) === BRANCH;
+const localDataChanges = async () => !!(await git(['status', '--porcelain', '--', ...DATA_PATHS]));
+
+async function commitData() {
+  await git(['add', '-A', '--', ...SYNC_PATHS]);
+  if (!(await git(['diff', '--cached', '--name-only', '--', ...SYNC_PATHS]))) return false;
+  await git(['commit', '-q', '-m', 'Review notes (Mac)', '--', ...SYNC_PATHS]);
+  return true;
+}
+
+// Rebase onto GitHub's commits. Returns whether they changed the data files.
+async function pullRebase() {
+  const remoteData = await git(['diff', '--name-only', `HEAD...origin/${BRANCH}`, '--', ...DATA_PATHS]);
+  try {
+    await git(['pull', '-q', '--rebase', '--autostash', 'origin', BRANCH]);
+  } catch (e) {
+    await git(['rebase', '--abort']).catch(() => {});
+    console.error(e.message);
+    throw Object.assign(new Error("Couldn't merge with the changes on GitHub: the iPhone and this Mac changed the same thing. This Mac's changes are committed here but not pushed."), { merge: true });
+  }
+  if (!remoteData) return false;
+  for (const f of DATA_PATHS) JSON.parse(fs.readFileSync(path.join(REPO_DIR, f), 'utf8')); // a merge mustn't break them
+  dataRev++;
+  writeVodTxts(readData().vods || {});
+  return true;
+}
+
+const fetchOrigin = () => git(['fetch', '-q', 'origin', BRANCH], 20000);
+const behindOrigin = async () => Number(await git(['rev-list', '--count', `HEAD..origin/${BRANCH}`])) > 0;
+const unsynced = async () =>
+  !!(await git(['status', '--porcelain', '--', ...SYNC_PATHS])) || Number(await git(['rev-list', '--count', `origin/${BRANCH}..HEAD`])) > 0;
+
+// On page load: get what the iPhone saved. If this Mac has changes to the same
+// files that aren't saved yet, leave the merge to Save.
+async function pullOnLoad() {
+  if (!(await onBranch())) return { rev: dataRev, off: true }; // e.g. a contributor's branch: git is up to them
+  let warning = null;
+  try {
+    await fetchOrigin();
+    if (await behindOrigin()) {
+      const remoteData = await git(['diff', '--name-only', `HEAD...origin/${BRANCH}`, '--', ...DATA_PATHS]);
+      if (remoteData && (await localDataChanges())) {
+        warning = 'GitHub has newer review data (from the iPhone), and this Mac has unsaved changes. Press Save to merge them.';
+      } else await pullRebase();
+    }
+  } catch (e) {
+    warning = e.merge ? e.message : 'Could not get changes from GitHub: ' + e.message;
+  }
+  return { rev: dataRev, unsynced: await unsynced().catch(() => false), warning };
+}
+
+async function saveToGitHub() {
+  if (!(await onBranch())) throw new Error(`Save only works on the ${BRANCH} branch: commit on this branch yourself.`);
+  const committed = await commitData();
+  await fetchOrigin();
+  let pulled = false;
+  if (await behindOrigin()) {
+    pulled = await pullRebase();
+    await commitData(); // .txt files rewritten from the merged data
+  }
+  const ahead = Number(await git(['rev-list', '--count', `origin/${BRANCH}..HEAD`]));
+  if (ahead) await git(['push', '-q', 'origin', `HEAD:${BRANCH}`]);
+  return { committed, pulled, pushed: ahead > 0, rev: dataRev };
+}
+
+// Saves from a tab that loaded the data before a pull changed it are refused.
+const staleTab = (req) => HAS_GIT && req.headers['x-data-rev'] !== undefined && Number(req.headers['x-data-rev']) !== dataRev;
+const STALE_ERROR = JSON.stringify({ error: 'The data was updated from GitHub since this page loaded. Reload the page.' });
+
 // Title and channel of a YouTube video, from its public oEmbed endpoint.
 async function youtubeInfo(url) {
   const res = await fetch('https://www.youtube.com/oembed?format=json&url=' + encodeURIComponent(url));
@@ -251,7 +352,22 @@ const server = http.createServer((req, res) => {
   const pathname = decodeURIComponent(url.pathname);
 
   if (pathname === '/api/config' && req.method === 'GET') {
-    return send(res, 200, JSON.stringify(buildConfig()));
+    return send(res, 200, JSON.stringify({ ...buildConfig(), git: HAS_GIT }));
+  }
+
+  if (pathname === '/api/pull' && req.method === 'POST') {
+    if (!HAS_GIT) return send(res, 200, JSON.stringify({ rev: dataRev }));
+    withGit(pullOnLoad).then((r) => send(res, 200, JSON.stringify(r)));
+    return;
+  }
+
+  if (pathname === '/api/commit' && req.method === 'POST') {
+    if (!HAS_GIT) return send(res, 400, '{"error":"not a git checkout"}');
+    withGit(saveToGitHub).then(
+      (r) => send(res, 200, JSON.stringify(r)),
+      (e) => send(res, 500, JSON.stringify({ error: e.message })),
+    );
+    return;
   }
 
   if (pathname === '/api/data' && req.method === 'GET') {
@@ -259,6 +375,7 @@ const server = http.createServer((req, res) => {
   }
 
   if (pathname === '/api/data' && req.method === 'PUT') {
+    if (staleTab(req)) return send(res, 409, STALE_ERROR);
     let body = '';
     req.on('data', (c) => (body += c));
     req.on('end', () => {
@@ -279,6 +396,7 @@ const server = http.createServer((req, res) => {
   }
 
   if (pathname === '/api/drills' && req.method === 'PUT') {
+    if (staleTab(req)) return send(res, 409, STALE_ERROR);
     let body = '';
     req.on('data', (c) => (body += c));
     req.on('end', () => {

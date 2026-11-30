@@ -148,7 +148,16 @@ node app\server.js
   - Timestamps are also written to `vod_review/<video name>.txt`, ready to paste into a YouTube description.
   - Reviewing someone else's YouTube video: click **＋ YouTube**, paste the link, and pick the content creator (their logo goes in `vod_review/logos/<creator>.png`). Mark each match with the **Start** and **Finish** buttons; a long video can hold several matches.
 
-Everything saves automatically to `app/data/map-data.json`, `app/data/drills.json` and `app/data/photos/`.
+Everything saves automatically to `app/data/map-data.json`, `app/data/drills.json` and `app/data/photos/`. Clips still waiting for their **End** are listed first, under **Clips to end**.
+
+### Save: syncing your Mac and iPhone
+
+The copy on GitHub is where your Mac and your iPhone meet:
+- **Mac:** opening the tool gets what the iPhone saved. **Save** (top left, yellow when there's something new) commits `app/data/` and the VOD `.txt` files, and pushes them. Nothing else is committed. This only runs on the `main` branch.
+- **iPhone:** open the online version with `?edit` at the end (for example `https://is-this-ai-ok.github.io/the_finals/?edit`). Then use Share → **Add to Home Screen** so it opens like an app. The first time, it asks for a GitHub token: create a [fine-grained token](https://github.com/settings/personal-access-tokens/new) with access to only this repo and **Contents: Read and write**. The token stays on the phone. Your changes stay on the phone too, until you tap **Save**, which makes one commit.
+- Held upright, VOD review shows the video on top, with **Map** and **Timestamps** tabs below it. Pinch to zoom the map.
+- The iPhone can't add or remove photos, and only plays VODs that have a YouTube link.
+- Save on one device before you switch to the other. If both changed the same thing, Save stops instead of overwriting anything.
 
 If you'd like a video walkthrough of any of this, [open an issue](https://github.com/is-this-ai-ok/the_finals/issues/new?title=Video%20walkthrough%20request) and one will be made.
 
