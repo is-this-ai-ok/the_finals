@@ -101,3 +101,230 @@
 0:28:52 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
 0:29:04 Drill 014: Always be near a wall
 0:29:58 Finish
+1:35:26 Start
+1:35:52 Spawn
+1:36:04 Vault
+1:36:07 Drill 015: Take high ground
+1:36:19 Enemy (Trio)
+1:36:19 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+1:36:54 Cashout Station
+1:36:55 Drill 015: Take high ground
+1:36:55 Drill 007: Set up goo and mines before the fight, not during it
+1:37:13 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+1:37:14 Enemy (Trio)
+1:37:44 Drill 015: Take high ground
+1:38:35 Move to center of map after cashout is guaranteed
+1:38:59 Cashout Station
+1:39:01 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+1:39:19 Enemy (Trio)
+1:39:51 Cashout Station
+1:40:10 Spawn
+1:40:16 Enemy (Defend)
+1:40:19 Drill 014: Always be near a wall
+1:40:27 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+1:40:43 Drill 015: Take high ground
+1:40:53 Enemy (Defend)
+1:42:16 Cashout Station
+1:42:16 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+1:42:17 Enemy (Attack)
+1:42:25 Enemy (Attack): Enemy was located right next to cashout station
+1:42:38 Drill 014: Always be near a wall
+1:43:14 Cashout Station
+1:43:14 Enemy (Attack): Enemy was on the roof and entered through roof
+1:43:21 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+1:43:44 Drill 015: Take high ground
+1:44:07 Enemy (Defend)
+1:47:34 Spawn
+1:47:50 Vault
+1:47:56 Enemy (Vault)
+1:48:38 Cashout Station
+1:48:39 Drill 015: Take high ground
+1:48:55 Enemy (Defend)
+1:49:16 Drill 015: Take high ground
+1:49:44 Drill 015: Take high ground
+1:50:49 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+1:51:10 Vault
+1:51:12 Enemy (Vault)
+1:51:31 Cashout Station
+1:51:47 Drill 015: Take high ground
+1:51:59 Enemy (Defend)
+1:52:29 Drill 015: Take high ground
+1:52:39 Enemy (Defend): Enemy placed cashout station out in open and tried to steal
+1:53:05 Drill 015: Take high ground
+1:53:36 Damn I feel old
+1:53:49 Cashout Station
+1:54:01 Enemy (Attack)
+1:54:31 Enemy (Defend): 3rd party after wiping other team
+1:54:36 Drill 001: Shoot → Turn → Sprint → Cover
+1:54:56 Enemy (Defend)
+1:56:00 Vault
+1:56:16 Enemy (Attack)
+1:56:16 Cashout Station
+1:56:23 Kite enemy to mine
+1:56:39 Enemy (Attack): 3rd party while attacking
+1:58:52 Spawn
+1:59:26 Vault
+1:59:29 Enemy (Vault)
+2:00:00 Drill 001: Shoot → Turn → Sprint → Cover
+2:00:36 Cashout Station
+2:00:47 Drill 015: Take high ground
+2:01:11 Enemy (Defend)
+2:01:16 Drill 014: Always be near a wall
+2:02:30 Drill 015: Take high ground
+2:02:49 Enemy (Defend)
+2:03:06 Vault
+2:03:53 Enemy (Other)
+2:04:18 Cashout Station
+2:04:21 Drill 015: Take high ground
+2:04:41 Enemy (Defend)
+2:06:19 Enemy (Attack)
+2:06:58 Vault
+2:07:18 Enemy (Vault)
+2:07:20 Drill 014: Always be near a wall
+2:07:59 Spawn
+2:08:09 Enemy (Attack)
+2:08:10 Cashout Station
+2:08:12 Route to attack cashout station
+2:08:38 Even commit makes traversal mistakes
+2:09:00 Pyro mine dont go with gas containers
+2:09:28 Drill 015: Take high ground
+2:09:32 Enemy (Defend)
+2:10:02 Finish
+5:04:46 Start
+5:04:50 Spawn
+5:05:08 Vault
+5:05:11 Enemy (Vault)
+5:05:59 Cashout Station (Suspended Structure)
+5:06:12 Enemy (Defend)
+5:06:25 Drill 014: Always be near a wall
+5:07:14 Spawn
+5:07:33 Enemy (Attack): Use enemy gateway to reach top of suspended structure
+5:07:51 Slide -> Deploy
+5:08:36 Enemy (Vault)
+5:08:36 Vault
+5:09:39 Spawn
+5:09:49 Enemy (Attack)
+5:10:15 Drill 015: Take high ground
+5:10:38 Enemy (Defend)
+5:11:51 Vault
+5:12:12 Enemy (Vault)
+5:12:16 Mesh Stall
+5:12:47 Cool jump tech spot
+5:13:02 Cashout Station (Suspended Structure)
+5:16:20 Spawn
+5:16:43 Glitch can to remove shield
+5:16:44 Vault
+5:16:44 Enemy (Vault)
+5:17:11 Cashout Station
+5:17:40 Defend position
+5:17:45 Enemy (Defend): Enemy spotted by sonar grenade
+5:18:16 Enemy (Defend)
+5:19:06 Enemy (Defend)
+5:19:34 Drill 001: Shoot → Turn → Sprint → Cover
+5:19:54 Drill 015: Take high ground
+5:20:09 Throw dome shield before engagement and choke point
+5:20:10 Vault
+5:20:10 Enemy (Vault)
+5:20:13 Drill 014: Always be near a wall
+5:20:17 Full retreat when health is low
+5:20:19 Drill 001: Shoot → Turn → Sprint → Cover
+5:21:51 Cashout Station
+5:21:57 Drill 015: Take high ground
+5:22:02 Enemy (Defend)
+5:22:42 Drill 015: Take high ground
+5:23:27 Enemy (Defend): Used jump pad to get on high ground
+5:23:35 Kite enemy into mine
+5:23:53 Drill 001: Shoot → Turn → Sprint → Cover
+5:24:35 Vault
+5:24:35 Enemy (Vault)
+5:24:38 Kite enemy into mine
+5:24:44 Drill 015: Take high ground
+5:26:50 Spawn
+5:27:30 Enemy (Vault)
+5:27:31 Vault
+5:28:34 Cashout Station
+5:28:36 Defend position
+5:28:54 Enemy (Defend)
+5:30:06 Enemy (Defend): Jump pad
+5:31:09 Spawn
+5:31:29 Vault
+5:31:36 Enemy (Vault)
+5:32:36 Spawn
+5:32:50 Cashout Station
+5:32:53 Enemy (Attack): Waiting for team on high ground
+5:33:15 Drill 001: Shoot → Turn → Sprint → Cover
+5:33:37 Drill 015: Take high ground
+5:34:47 Spawn
+5:35:04 Vault
+5:35:05 Enemy (Vault): Enemy waiting for high ground approach
+5:35:50 Cashout Station
+5:35:54 Defend position
+5:36:05 Enemy (Defend)
+5:37:55 Finish
+8:07:50 Start
+8:15:38 Finish
+8:47:34 Start
+8:47:44 Spawn
+8:48:18 Vault
+8:48:22 Enemy (Vault)
+8:48:26 Drill 015: Take high ground
+8:48:45 Enemy (Other)
+8:49:03 Drill 015: Take high ground
+8:49:14 Cashout Station
+8:51:50 Cashout Station
+8:51:53 Drill 015: Take high ground
+8:51:56 Enemy (Attack): Enemy used jump pad to gain high ground
+8:52:14 Enemy (Attack): Enemy waiting
+8:54:04 Enemy (Attack): Jump pad to high ground
+8:54:06 Cashout Station
+8:54:37 Enemy (Attack)
+8:55:29 Vault
+8:56:23 Cashout Station
+8:56:30 Drill 015: Take high ground
+8:56:43 Enemy (Attack)
+8:57:02 Drill 001: Shoot → Turn → Sprint → Cover
+8:57:11 Rat until health comes back
+8:59:20 Spawn
+8:59:41 Vault
+8:59:43 Enemy (Vault)
+9:00:16 Drill 015: Take high ground
+9:00:17 Cashout Station
+9:00:26 Enemy (Defend)
+9:01:44 Enemy (Defend)
+9:03:48 Cashout Station
+9:03:49 Enemy (Defend)
+9:04:29 Spawn
+9:04:37 Enemy (Attack)
+9:04:56 Drill 014: Always be near a wall
+9:05:03 Drill 015: Take high ground
+9:05:33 Enemy (Defend)
+9:05:54 Drill 015: Take high ground
+9:06:12 Enemy (Vault)
+9:06:13 Does not reload until fight is over
+9:06:28 Vault
+9:06:39 Enemy (Other)
+9:07:51 Enemy (Other)
+9:07:51 Long route around to enemy
+9:10:52 Spawn
+9:11:17 Vault
+9:11:17 Enemy (Vault)
+9:12:36 Cashout Station
+9:12:36 Enemy (Defend)
+9:13:16 Spawn
+9:13:41 Enemy (Attack)
+9:14:28 Spawn
+9:14:54 Vault
+9:14:57 Enemy (Vault)
+9:15:42 Spawn
+9:15:50 Cashout Station
+9:15:51 Enemy (Attack)
+9:16:01 Drill 015: Take high ground
+9:16:18 Enemy (Defend)
+9:17:54 Cashout Station
+9:18:02 Enemy (Vault)
+9:18:21 Vault
+9:18:51 Cashout Station
+9:18:53 Drill 015: Take high ground
+9:19:38 Enemy (Defend)
+9:20:06 Drill 014: Always be near a wall
+9:20:56 Finish
