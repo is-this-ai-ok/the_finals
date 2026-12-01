@@ -177,6 +177,7 @@
 2:04:18 Cashout Station
 2:04:21 Drill 015: Take high ground
 2:04:41 Enemy (Defend)
+2:06:02 Spawn
 2:06:19 Enemy (Attack)
 2:06:58 Vault
 2:07:18 Enemy (Vault)
@@ -328,3 +329,53 @@
 9:19:38 Enemy (Defend)
 9:20:06 Drill 014: Always be near a wall
 9:20:56 Finish
+9:24:40 Start
+9:25:19 Spawn
+9:25:27 Vault
+9:25:35 Enemy (Vault)
+9:25:52 Kite enemy to mine
+9:26:32 Cashout Station
+9:26:51 Drill 014: Always be near a wall
+9:26:53 Enemy (Defend)
+9:28:35 Vault
+9:28:39 Enemy (Vault)
+9:29:32 Cashout Station
+9:29:32 Enemy (Defend)
+9:30:22 Drill 015: Take high ground
+9:31:01 Enemy (Defend)
+9:32:11 Vault
+9:32:30 Enemy (Vault)
+9:32:40 Cashout Station
+9:32:44 Move/scout defensive position
+9:33:14 Enemy (Defend)
+9:33:58 Move/scout defensive position
+9:34:14 Enemy (Defend)
+9:36:46 Spawn
+9:37:00 Vault
+9:37:03 Enemy (Vault)
+9:38:29 Spawn
+9:38:44 Attack route
+9:38:48 Cashout Station
+9:38:51 Enemy (Attack)
+9:40:05 Spawn
+9:40:33 Drill 015: Take high ground
+9:42:14 Cashout Station
+9:42:15 Move/scout defensive position
+9:43:03 Enemy (Defend)
+9:43:54 Move/scout defensive position
+9:44:29 Cashout Station
+9:44:30 Enemy (Attack)
+9:48:08 Spawn
+9:48:42 Vault
+9:48:45 Enemy (Vault): Enemy waiting for other team to touch vault
+9:49:15 Cashout Station
+9:49:18 Move/scout defensive position
+9:49:50 Enemy (Defend)
+9:50:44 Enemy (Defend)
+9:50:46 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+9:52:04 Vault
+9:52:18 Enemy (Other)
+9:52:45 Cashout Station
+9:52:56 Enemy (Defend)
+9:54:02 Move/scout defensive position
+9:54:22 Enemy (Defend)

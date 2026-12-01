@@ -8985,6 +8985,34 @@
                 "y": 2401.4
               },
               "text": "Leave cashout station with low time, after enemy wipe"
+            },
+            {
+              "id": "mx5aitwhudmc3",
+              "type": "drill",
+              "imagePos": {
+                "x": 2349.4,
+                "y": 311.2
+              },
+              "gridPos": {
+                "x": 3192.8,
+                "y": 3116.6
+              },
+              "drillId": "014",
+              "status": "success"
+            },
+            {
+              "id": "mx5ao2sq01inr",
+              "type": "enemy",
+              "imagePos": {
+                "x": 2302,
+                "y": 172
+              },
+              "gridPos": {
+                "x": 3332,
+                "y": 3164
+              },
+              "direction": 215,
+              "situation": "defend"
             }
           ],
           "gridPos": {
@@ -9014,6 +9042,33 @@
               "drillId": "010",
               "status": "success",
               "text": "What did he hear to know enemy was over there?"
+            },
+            {
+              "id": "mx5aela44gfe8",
+              "type": "enemy",
+              "imagePos": {
+                "x": 3893.5,
+                "y": 526.8
+              },
+              "gridPos": {
+                "x": 2977.2,
+                "y": 1572.5
+              },
+              "direction": 0,
+              "situation": "vault"
+            },
+            {
+              "id": "mx5afr9sfc8y0",
+              "type": "new_drill",
+              "imagePos": {
+                "x": 3863.2,
+                "y": 510.5
+              },
+              "gridPos": {
+                "x": 2993.5,
+                "y": 1602.8
+              },
+              "text": "Kite enemy to mine"
             }
           ],
           "gridPos": {
@@ -9211,6 +9266,46 @@
               "drillId": "015",
               "status": "success",
               "text": "Scout enemy coming in different directions"
+            },
+            {
+              "id": "mx5bpjc33jui1",
+              "type": "new_drill",
+              "imagePos": {
+                "x": 1166.4,
+                "y": 2019
+              },
+              "gridPos": {
+                "x": 1485,
+                "y": 4299.6
+              },
+              "text": "Move/scout defensive position"
+            },
+            {
+              "id": "mx5br0wwapgvw",
+              "type": "enemy",
+              "imagePos": {
+                "x": 1608.2,
+                "y": 1953.4
+              },
+              "gridPos": {
+                "x": 1550.6,
+                "y": 3857.8
+              },
+              "direction": 353,
+              "situation": "defend"
+            },
+            {
+              "id": "mx5bt6xls935t",
+              "type": "new_drill",
+              "imagePos": {
+                "x": 1412.8,
+                "y": 2020.3
+              },
+              "gridPos": {
+                "x": 1483.7,
+                "y": 4053.2
+              },
+              "text": "Move/scout defensive position"
             }
           ],
           "gridPos": {
@@ -10104,12 +10199,12 @@
           "id": "mwv686hfvc34x",
           "type": "spawn",
           "imagePos": {
-            "x": 2164.7,
-            "y": 1680.1
+            "x": 2293.8,
+            "y": 1713.5
           },
           "gridPos": {
-            "x": 1823.9,
-            "y": 3301.3
+            "x": 1790.5,
+            "y": 3172.2
           },
           "children": []
         },
@@ -10252,6 +10347,48 @@
               "direction": 94,
               "count": "trio",
               "engagement": "Located above cashout station"
+            },
+            {
+              "id": "mx5au8hq9suzl",
+              "type": "enemy",
+              "imagePos": {
+                "x": 4075.4,
+                "y": 2860.9
+              },
+              "gridPos": {
+                "x": 643.1,
+                "y": 1390.6
+              },
+              "direction": 95,
+              "situation": "defend"
+            },
+            {
+              "id": "mx5axcrlpfr77",
+              "type": "drill",
+              "imagePos": {
+                "x": 4262.9,
+                "y": 2567.5
+              },
+              "gridPos": {
+                "x": 936.5,
+                "y": 1203.1
+              },
+              "drillId": "015",
+              "status": "success"
+            },
+            {
+              "id": "mx5azakqtij0x",
+              "type": "enemy",
+              "imagePos": {
+                "x": 3545.1,
+                "y": 2973.8
+              },
+              "gridPos": {
+                "x": 530.2,
+                "y": 1920.9
+              },
+              "direction": 156,
+              "situation": "defend"
             }
           ],
           "gridPos": {
@@ -10789,11 +10926,413 @@
               },
               "drillId": "014",
               "status": "success"
+            },
+            {
+              "id": "mx5bvuwlv1qjc",
+              "type": "enemy",
+              "imagePos": {
+                "x": 2800.8,
+                "y": 2948
+              },
+              "gridPos": {
+                "x": 556,
+                "y": 2665.2
+              },
+              "direction": 359,
+              "situation": "attack"
             }
           ],
           "gridPos": {
             "x": 680.5,
             "y": 2848.8
+          }
+        },
+        {
+          "id": "mx5ar8k5vft4u",
+          "type": "vault",
+          "imagePos": {
+            "x": 4197.3,
+            "y": 1624.4
+          },
+          "children": [
+            {
+              "id": "mx5asfm4xxs48",
+              "type": "enemy",
+              "imagePos": {
+                "x": 4239.1,
+                "y": 2162
+              },
+              "gridPos": {
+                "x": 1342,
+                "y": 1226.9
+              },
+              "direction": 84,
+              "situation": "vault"
+            }
+          ],
+          "gridPos": {
+            "x": 1879.6,
+            "y": 1268.7
+          }
+        },
+        {
+          "id": "mx5b1c5hsor45",
+          "type": "vault",
+          "imagePos": {
+            "x": 2850.9,
+            "y": 409.4
+          },
+          "children": [
+            {
+              "id": "mx5b23zz640nu",
+              "type": "enemy",
+              "imagePos": {
+                "x": 3337.9,
+                "y": 656.8
+              },
+              "gridPos": {
+                "x": 2847.2,
+                "y": 2128.1
+              },
+              "direction": 89,
+              "situation": "vault"
+            }
+          ],
+          "gridPos": {
+            "x": 3094.6,
+            "y": 2615.1
+          }
+        },
+        {
+          "id": "mx5b3cgtjfsae",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 3847.2,
+            "y": 175
+          },
+          "children": [
+            {
+              "id": "mx5b4m9dta4zn",
+              "type": "new_drill",
+              "imagePos": {
+                "x": 3817.1,
+                "y": 352.7
+              },
+              "gridPos": {
+                "x": 3151.3,
+                "y": 1648.9
+              },
+              "text": "Move/scout defensive position"
+            },
+            {
+              "id": "mx5b61m4d6w0z",
+              "type": "enemy",
+              "imagePos": {
+                "x": 3889.4,
+                "y": 486
+              },
+              "gridPos": {
+                "x": 3018,
+                "y": 1576.6
+              },
+              "direction": 3,
+              "situation": "defend"
+            },
+            {
+              "id": "mx5b7sr89uelg",
+              "type": "new_drill",
+              "imagePos": {
+                "x": 3807,
+                "y": 406
+              },
+              "gridPos": {
+                "x": 3098,
+                "y": 1659
+              },
+              "text": "Move/scout defensive position"
+            },
+            {
+              "id": "mx5b8kmzmx38z",
+              "type": "enemy",
+              "imagePos": {
+                "x": 3831.1,
+                "y": 507.2
+              },
+              "gridPos": {
+                "x": 2996.8,
+                "y": 1634.9
+              },
+              "direction": 88,
+              "situation": "defend"
+            }
+          ],
+          "gridPos": {
+            "x": 3329,
+            "y": 1618.8
+          }
+        },
+        {
+          "id": "mx5bbx8gzpydi",
+          "type": "vault",
+          "imagePos": {
+            "x": 3401.6,
+            "y": 633.3
+          },
+          "children": [
+            {
+              "id": "mx5bcc2m8qjej",
+              "type": "enemy",
+              "imagePos": {
+                "x": 3445.7,
+                "y": 376.7
+              },
+              "gridPos": {
+                "x": 3127.3,
+                "y": 2020.3
+              },
+              "direction": 283,
+              "situation": "vault"
+            }
+          ],
+          "gridPos": {
+            "x": 2870.7,
+            "y": 2064.4
+          }
+        },
+        {
+          "id": "mx5bg69ms6zxo",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 1552,
+            "y": 2445.9
+          },
+          "children": [
+            {
+              "id": "mx5bguel8iph9",
+              "type": "enemy",
+              "imagePos": {
+                "x": 1442.3,
+                "y": 2580
+              },
+              "gridPos": {
+                "x": 924,
+                "y": 4023.7
+              },
+              "direction": 135,
+              "situation": "attack"
+            },
+            {
+              "id": "mx5bi91pzyw16",
+              "type": "new_drill",
+              "imagePos": {
+                "x": 1836.3,
+                "y": 2524.3
+              },
+              "gridPos": {
+                "x": 979.7,
+                "y": 3629.7
+              },
+              "text": "Attack route"
+            },
+            {
+              "id": "mx5blhqurslrv",
+              "type": "drill",
+              "imagePos": {
+                "x": 1889.9,
+                "y": 2504.2
+              },
+              "gridPos": {
+                "x": 999.8,
+                "y": 3576.1
+              },
+              "drillId": "015",
+              "status": "success"
+            }
+          ],
+          "gridPos": {
+            "x": 1058.1,
+            "y": 3914
+          }
+        },
+        {
+          "id": "mx5c07b9ng441",
+          "type": "vault",
+          "imagePos": {
+            "x": 3234.7,
+            "y": 1391.4
+          },
+          "children": [
+            {
+              "id": "mx5c0jbyimvz2",
+              "type": "enemy",
+              "imagePos": {
+                "x": 3224.5,
+                "y": 1423
+              },
+              "gridPos": {
+                "x": 2081,
+                "y": 2241.5
+              },
+              "direction": 92,
+              "situation": "vault",
+              "engagement": "Enemy waiting for other team to touch vault"
+            }
+          ],
+          "gridPos": {
+            "x": 2112.6,
+            "y": 2231.3
+          }
+        },
+        {
+          "id": "mx5c20atbstmc",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 4145.1,
+            "y": 2800.9
+          },
+          "children": [
+            {
+              "id": "mx5c2mgqghf8j",
+              "type": "new_drill",
+              "imagePos": {
+                "x": 3844.4,
+                "y": 2394.6
+              },
+              "gridPos": {
+                "x": 1109.4,
+                "y": 1621.6
+              },
+              "text": "Move/scout defensive position"
+            },
+            {
+              "id": "mx5c3w04a6rzo",
+              "type": "enemy",
+              "imagePos": {
+                "x": 3406,
+                "y": 2264.8
+              },
+              "gridPos": {
+                "x": 1239.2,
+                "y": 2060
+              },
+              "direction": 256,
+              "situation": "defend"
+            },
+            {
+              "id": "mx5c60sq3uckp",
+              "type": "enemy",
+              "imagePos": {
+                "x": 3446.1,
+                "y": 2778.3
+              },
+              "gridPos": {
+                "x": 725.7,
+                "y": 2019.9
+              },
+              "direction": 154,
+              "situation": "defend"
+            },
+            {
+              "id": "mx5c6iitj59z0",
+              "type": "drill",
+              "imagePos": {
+                "x": 3708.3,
+                "y": 2640.1
+              },
+              "gridPos": {
+                "x": 863.9,
+                "y": 1757.7
+              },
+              "drillId": "008",
+              "status": "success"
+            }
+          ],
+          "gridPos": {
+            "x": 703.1,
+            "y": 1320.9
+          }
+        },
+        {
+          "id": "mx5c8t2irxj5l",
+          "type": "vault",
+          "imagePos": {
+            "x": 1553.4,
+            "y": 1814.1
+          },
+          "children": [
+            {
+              "id": "mx5c9etn6u0xs",
+              "type": "enemy",
+              "imagePos": {
+                "x": 2451.5,
+                "y": 2332
+              },
+              "gridPos": {
+                "x": 1172,
+                "y": 3014.5
+              },
+              "direction": 269,
+              "situation": "other"
+            }
+          ],
+          "gridPos": {
+            "x": 1689.9,
+            "y": 3912.6
+          }
+        },
+        {
+          "id": "mx5ccxmvnjps7",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2748.2,
+            "y": 2763.1
+          },
+          "children": [
+            {
+              "id": "mx5cdop8633ef",
+              "type": "enemy",
+              "imagePos": {
+                "x": 2359.2,
+                "y": 2075.9
+              },
+              "gridPos": {
+                "x": 1428.1,
+                "y": 3106.8
+              },
+              "direction": 208,
+              "situation": "defend"
+            },
+            {
+              "id": "mx5ch7n1q2sws",
+              "type": "new_drill",
+              "imagePos": {
+                "x": 2880.5,
+                "y": 2947.2
+              },
+              "gridPos": {
+                "x": 556.8,
+                "y": 2585.5
+              },
+              "text": "Move/scout defensive position"
+            },
+            {
+              "id": "mx5ci3962346k",
+              "type": "enemy",
+              "imagePos": {
+                "x": 2881.3,
+                "y": 2917.1
+              },
+              "gridPos": {
+                "x": 586.9,
+                "y": 2584.7
+              },
+              "direction": 37,
+              "situation": "defend"
+            }
+          ],
+          "gridPos": {
+            "x": 740.9,
+            "y": 2717.8
           }
         }
       ],
@@ -21689,7 +22228,7 @@
   "settings": {
     "iconSize": 32,
     "hiddenTypes": [],
-    "showZones": false
+    "showZones": true
   },
   "vods": {
     "2026-11-09_1_Skyway-Stadium.mp4": {
@@ -25642,7 +26181,7 @@
       "author": "commit",
       "authorUrl": "https://www.youtube.com/@lycommit",
       "creator": "lycommit",
-      "map": "Bernal.webp",
+      "map": "Nozomi-Citadel.webp",
       "timestamps": [
         {
           "id": "mwwp2wli9ouf3",
@@ -27504,6 +28043,15 @@
           "end": 7534
         },
         {
+          "id": "mx3pvrmvjt2o2",
+          "t": 7562.6,
+          "text": "Spawn",
+          "link": {
+            "map": "Las Vegas.webp",
+            "poi": "mwv6881fgetnb"
+          }
+        },
+        {
           "id": "mx2phlfv5ask7",
           "t": 7579.2,
           "text": "Enemy (Attack)",
@@ -29019,9 +29567,515 @@
           "id": "mx30ipbswsy81",
           "t": 33656.7,
           "text": "Finish"
+        },
+        {
+          "id": "mx5a9aogvwj1e",
+          "t": 33880.1,
+          "text": "Start"
+        },
+        {
+          "id": "mx5aahsz5k89s",
+          "t": 33919.4,
+          "text": "Spawn",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo4jv7frzs07"
+          }
+        },
+        {
+          "id": "mx5aea0hsxjx3",
+          "t": 33927.9,
+          "text": "Vault",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmkqqhhw07ub"
+          }
+        },
+        {
+          "id": "mx5aeqvd83or5",
+          "t": 33935.2,
+          "text": "Enemy (Vault)",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmkqqhhw07ub",
+            "child": "mx5aela44gfe8"
+          },
+          "end": 33959.6
+        },
+        {
+          "id": "mx5ag3a2ebmwj",
+          "t": 33952,
+          "text": "Kite enemy to mine",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmkqqhhw07ub",
+            "child": "mx5afr9sfc8y0"
+          },
+          "end": 33958.3
+        },
+        {
+          "id": "mx5ahxu4a5dun",
+          "t": 33992.5,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmkanzy6ng7o"
+          }
+        },
+        {
+          "id": "mx5aiyc7dc9c4",
+          "t": 34011.8,
+          "text": "Drill 014: Always be near a wall",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmkanzy6ng7o",
+            "child": "mx5aitwhudmc3"
+          },
+          "end": 34019.4
+        },
+        {
+          "id": "mx5ao6iv3465x",
+          "t": 34013.3,
+          "text": "Enemy (Defend)",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmkanzy6ng7o",
+            "child": "mx5ao2sq01inr"
+          },
+          "end": 34050.5
+        },
+        {
+          "id": "mx5ar9tq08uxz",
+          "t": 34115.8,
+          "text": "Vault",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5ar8k5vft4u"
+          }
+        },
+        {
+          "id": "mx5asjezvzwxg",
+          "t": 34119.9,
+          "text": "Enemy (Vault)",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5ar8k5vft4u",
+            "child": "mx5asfm4xxs48"
+          },
+          "end": 34143.5
+        },
+        {
+          "id": "mx5au644jdzgq",
+          "t": 34172.6,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwwrduuuqxvu2"
+          }
+        },
+        {
+          "id": "mx5auc6gy1yi1",
+          "t": 34172.6,
+          "text": "Enemy (Defend)",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwwrduuuqxvu2",
+            "child": "mx5au8hq9suzl"
+          },
+          "end": 34189.4
+        },
+        {
+          "id": "mx5axhswwhi8j",
+          "t": 34222.1,
+          "text": "Drill 015: Take high ground",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwwrduuuqxvu2",
+            "child": "mx5axcrlpfr77"
+          },
+          "end": 34262.2
+        },
+        {
+          "id": "mx5azesmnsfwp",
+          "t": 34261.2,
+          "text": "Enemy (Defend)",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwwrduuuqxvu2",
+            "child": "mx5azakqtij0x"
+          },
+          "end": 34296.7
+        },
+        {
+          "id": "mx5b1dp49kw2i",
+          "t": 34331.1,
+          "text": "Vault",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5b1c5hsor45"
+          }
+        },
+        {
+          "id": "mx5b28iprn2ma",
+          "t": 34350.8,
+          "text": "Enemy (Vault)",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5b1c5hsor45",
+            "child": "mx5b23zz640nu"
+          },
+          "end": 34362.2
+        },
+        {
+          "id": "mx5b3e7rumy9b",
+          "t": 34360.4,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5b3cgtjfsae"
+          }
+        },
+        {
+          "id": "mx5b52nzdmf1w",
+          "t": 34364.7,
+          "text": "Move/scout defensive position",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5b3cgtjfsae",
+            "child": "mx5b4m9dta4zn"
+          },
+          "end": 34418.6
+        },
+        {
+          "id": "mx5b65ymlbnwy",
+          "t": 34394.8,
+          "text": "Enemy (Defend)",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5b3cgtjfsae",
+            "child": "mx5b61m4d6w0z"
+          },
+          "end": 34418.6
+        },
+        {
+          "id": "mx5b7z9uwxlmm",
+          "t": 34438.4,
+          "text": "Move/scout defensive position",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5b3cgtjfsae",
+            "child": "mx5b7sr89uelg"
+          },
+          "end": 34454.3
+        },
+        {
+          "id": "mx5b8pairr7be",
+          "t": 34454.3,
+          "text": "Enemy (Defend)",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5b3cgtjfsae",
+            "child": "mx5b8kmzmx38z"
+          },
+          "end": 34465.4
+        },
+        {
+          "id": "mx5bb9rm0t77m",
+          "t": 34606.5,
+          "text": "Spawn",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo4jv7frzs07"
+          }
+        },
+        {
+          "id": "mx5bbyoz8d5b8",
+          "t": 34620.2,
+          "text": "Vault",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5bbx8gzpydi"
+          }
+        },
+        {
+          "id": "mx5bcgai76s2f",
+          "t": 34623.1,
+          "text": "Enemy (Vault)",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5bbx8gzpydi",
+            "child": "mx5bcc2m8qjej"
+          },
+          "end": 34635.3
+        },
+        {
+          "id": "mx5bf9ru41cbp",
+          "t": 34709,
+          "text": "Spawn",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmk606xspsg6"
+          }
+        },
+        {
+          "id": "mx5bigi9d951u",
+          "t": 34724.5,
+          "text": "Attack route",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5bg69ms6zxo",
+            "child": "mx5bi91pzyw16"
+          },
+          "end": 34753.4
+        },
+        {
+          "id": "mx5bg9jcusase",
+          "t": 34728.8,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5bg69ms6zxo"
+          }
+        },
+        {
+          "id": "mx5bgy3i20r5v",
+          "t": 34731,
+          "text": "Enemy (Attack)",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5bg69ms6zxo",
+            "child": "mx5bguel8iph9"
+          },
+          "end": 34764.5
+        },
+        {
+          "id": "mx5bk9c2dcvr1",
+          "t": 34805.1,
+          "text": "Spawn",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwv686hfvc34x"
+          }
+        },
+        {
+          "id": "mx5bln4l0sfqk",
+          "t": 34833.2,
+          "text": "Drill 015: Take high ground",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5bg69ms6zxo",
+            "child": "mx5blhqurslrv"
+          },
+          "end": 34843.8
+        },
+        {
+          "id": "mx5bp1414iqnl",
+          "t": 34934.9,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmksxftqlpfn"
+          }
+        },
+        {
+          "id": "mx5bps3q8rk3l",
+          "t": 34935,
+          "text": "Move/scout defensive position",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmksxftqlpfn",
+            "child": "mx5bpjc33jui1"
+          },
+          "end": 34983.8
+        },
+        {
+          "id": "mx5br5r8s34lq",
+          "t": 34983.8,
+          "text": "Enemy (Defend)",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmksxftqlpfn",
+            "child": "mx5br0wwapgvw"
+          },
+          "end": 35034.8
+        },
+        {
+          "id": "mx5btdqtt92jw",
+          "t": 35034.7,
+          "text": "Move/scout defensive position",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmksxftqlpfn",
+            "child": "mx5bt6xls935t"
+          },
+          "end": 35062.4
+        },
+        {
+          "id": "mx5bvldho4fb6",
+          "t": 35069,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwwznana65osy"
+          }
+        },
+        {
+          "id": "mx5bvxqhjl8y8",
+          "t": 35070.7,
+          "text": "Enemy (Attack)",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwwznana65osy",
+            "child": "mx5bvuwlv1qjc"
+          },
+          "end": 35108.7
+        },
+        {
+          "id": "mx5bz5l4zl781",
+          "t": 35288.7,
+          "text": "Spawn",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwml6x1wktyep"
+          }
+        },
+        {
+          "id": "mx5c08sd2jawm",
+          "t": 35322.7,
+          "text": "Vault",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5c07b9ng441"
+          }
+        },
+        {
+          "id": "mx5c0w85tasjf",
+          "t": 35325,
+          "text": "Enemy (Vault): Enemy waiting for other team to touch vault",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5c07b9ng441",
+            "child": "mx5c0jbyimvz2"
+          },
+          "end": 35334.6
+        },
+        {
+          "id": "mx5c21xdd7t8a",
+          "t": 35355.6,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5c20atbstmc"
+          }
+        },
+        {
+          "id": "mx5c2ub8aqgsi",
+          "t": 35358.1,
+          "text": "Move/scout defensive position",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5c20atbstmc",
+            "child": "mx5c2mgqghf8j"
+          },
+          "end": 35390.8
+        },
+        {
+          "id": "mx5c414i0mbxf",
+          "t": 35390.8,
+          "text": "Enemy (Defend)",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5c20atbstmc",
+            "child": "mx5c3w04a6rzo"
+          },
+          "end": 35407.1
+        },
+        {
+          "id": "mx5c64ub22vod",
+          "t": 35444.8,
+          "text": "Enemy (Defend)",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5c20atbstmc",
+            "child": "mx5c60sq3uckp"
+          },
+          "end": 35474.4
+        },
+        {
+          "id": "mx5c6n37vmtey",
+          "t": 35446.5,
+          "text": "Drill 008: RPG only to finish someone or hit 2+ grouped enemies",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5c20atbstmc",
+            "child": "mx5c6iitj59z0"
+          },
+          "end": 35474.4
+        },
+        {
+          "id": "mx5c8uhcv77wi",
+          "t": 35524.8,
+          "text": "Vault",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5c8t2irxj5l"
+          }
+        },
+        {
+          "id": "mx5c9in5p89ji",
+          "t": 35538.8,
+          "text": "Enemy (Other)",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5c8t2irxj5l",
+            "child": "mx5c9etn6u0xs"
+          },
+          "end": 35565.7
+        },
+        {
+          "id": "mx5cczgkk50eu",
+          "t": 35565,
+          "text": "Cashout Station",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5ccxmvnjps7"
+          }
+        },
+        {
+          "id": "mx5cdt9e7l7dr",
+          "t": 35576.9,
+          "text": "Enemy (Defend)",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5ccxmvnjps7",
+            "child": "mx5cdop8633ef"
+          },
+          "end": 35623.3
+        },
+        {
+          "id": "mx5che45fu2b6",
+          "t": 35642.5,
+          "text": "Move/scout defensive position",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5ccxmvnjps7",
+            "child": "mx5ch7n1q2sws"
+          },
+          "end": 35665.4
+        },
+        {
+          "id": "mx5ci6c00x4f3",
+          "t": 35662.4,
+          "text": "Enemy (Defend)",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mx5ccxmvnjps7",
+            "child": "mx5ci3962346k"
+          },
+          "end": 35681.9
         }
       ],
-      "duration": 37833.7
+      "duration": 37834
     }
   }
 }
