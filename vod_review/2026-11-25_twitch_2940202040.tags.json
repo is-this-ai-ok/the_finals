@@ -1,0 +1,1712 @@
+{
+  "matches": [
+    {
+      "start": 10.0,
+      "finish": 524.0,
+      "map": "Bernal.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "KS-23",
+        "gadgets": [
+          "Dome Shield",
+          "RPG-7",
+          "Goo Grenade"
+        ],
+        "unsure": [
+          "gadgets"
+        ],
+        "note": "Ranked Tournament A, Knockout Round 1"
+      },
+      "events": [
+        {
+          "t": 12.0,
+          "type": "spawn"
+        },
+        {
+          "t": 192.0,
+          "type": "vault"
+        },
+        {
+          "t": 348.0,
+          "type": "vault"
+        }
+      ]
+    },
+    {
+      "start": 684.0,
+      "finish": 1244.0,
+      "map": "Bernal.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "KS-23",
+        "gadgets": [
+          "Dome Shield",
+          "RPG-7",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament A, Knockout Round 2"
+      },
+      "events": [
+        {
+          "t": 686.0,
+          "type": "spawn"
+        },
+        {
+          "t": 870.0,
+          "type": "vault"
+        },
+        {
+          "t": 896.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 1344.0,
+      "finish": 1934.0,
+      "map": "Bernal.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "KS-23",
+        "gadgets": [
+          "Dome Shield",
+          "RPG-7",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament A, Final Round"
+      },
+      "events": [
+        {
+          "t": 1346.0,
+          "type": "spawn"
+        },
+        {
+          "t": 1356.0,
+          "type": "vault"
+        },
+        {
+          "t": 1441.0,
+          "type": "spawn"
+        },
+        {
+          "t": 1556.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 1758.0,
+          "type": "vault"
+        },
+        {
+          "t": 1778.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 1854.0,
+          "type": "vault"
+        }
+      ]
+    },
+    {
+      "start": 2532.0,
+      "finish": 3046.0,
+      "map": "Fortune Stadium.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "BFR Titan",
+        "gadgets": [
+          "Dome Shield",
+          "Healing Emitter",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament B, Knockout Round 1"
+      },
+      "events": [
+        {
+          "t": 2534.0,
+          "type": "spawn"
+        },
+        {
+          "t": 2621.0,
+          "type": "spawn"
+        },
+        {
+          "t": 2764.0,
+          "type": "vault"
+        }
+      ]
+    },
+    {
+      "start": 3218.0,
+      "finish": 3734.0,
+      "map": "Fortune Stadium.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "BFR Titan",
+        "gadgets": [
+          "Dome Shield",
+          "Healing Emitter",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament B, Knockout Round 2"
+      },
+      "events": [
+        {
+          "t": 3220.0,
+          "type": "spawn"
+        },
+        {
+          "t": 3448.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 3550.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 3564.0,
+          "type": "vault"
+        },
+        {
+          "t": 3628.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 3824.0,
+      "finish": 4196.0,
+      "map": "Fortune Stadium.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "SA1216",
+        "gadgets": [
+          "Dome Shield",
+          "RPG-7",
+          "C4"
+        ],
+        "note": "Ranked Tournament B, Final Round"
+      },
+      "events": [
+        {
+          "t": 3826.0,
+          "type": "spawn"
+        },
+        {
+          "t": 3830.0,
+          "type": "vault"
+        },
+        {
+          "t": 3877.0,
+          "type": "spawn"
+        },
+        {
+          "t": 3900.0,
+          "type": "vault"
+        },
+        {
+          "t": 3958.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 4048.0,
+          "type": "vault"
+        },
+        {
+          "t": 4062.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 4182.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 4788.0,
+      "finish": 5370.0,
+      "map": "Fangwai City.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "BFR Titan",
+        "gadgets": [
+          "Dome Shield",
+          "Healing Emitter",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament C, Knockout Round 1"
+      },
+      "events": [
+        {
+          "t": 4790.0,
+          "type": "spawn"
+        },
+        {
+          "t": 4798.0,
+          "type": "vault"
+        },
+        {
+          "t": 4850.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 4994.0,
+          "type": "vault"
+        },
+        {
+          "t": 5078.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 5170.0,
+          "type": "vault"
+        },
+        {
+          "t": 5288.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 5462.0,
+      "finish": 6042.0,
+      "map": "Fangwai City.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "BFR Titan",
+        "gadgets": [
+          "Dome Shield",
+          "Healing Emitter",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament C, Knockout Round 2"
+      },
+      "events": [
+        {
+          "t": 5464.0,
+          "type": "spawn"
+        },
+        {
+          "t": 5668.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 5821.0,
+          "type": "spawn"
+        },
+        {
+          "t": 5842.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 5911.0,
+          "type": "spawn"
+        },
+        {
+          "t": 5928.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 6128.0,
+      "finish": 6518.0,
+      "map": "Fangwai City.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "Lewis Gun",
+        "gadgets": [
+          "Dome Shield",
+          "Healing Emitter",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament C, Final Round"
+      },
+      "events": [
+        {
+          "t": 6130.0,
+          "type": "spawn"
+        },
+        {
+          "t": 6160.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 6172.0,
+          "type": "vault"
+        },
+        {
+          "t": 6288.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 6324.0,
+          "type": "vault"
+        }
+      ]
+    },
+    {
+      "start": 6788.0,
+      "finish": 7248.0,
+      "map": "Monaco.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "BFR Titan",
+        "gadgets": [
+          "Dome Shield",
+          "Healing Emitter",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament D, Knockout Round 1"
+      },
+      "events": [
+        {
+          "t": 6790.0,
+          "type": "spawn"
+        },
+        {
+          "t": 6790.0,
+          "type": "vault"
+        },
+        {
+          "t": 6852.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 7442.0,
+      "finish": 7942.0,
+      "map": "Monaco.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "BFR Titan",
+        "gadgets": [
+          "Dome Shield",
+          "Healing Emitter",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament D, Knockout Round 2"
+      },
+      "events": [
+        {
+          "t": 7444.0,
+          "type": "spawn"
+        },
+        {
+          "t": 7622.0,
+          "type": "vault"
+        },
+        {
+          "t": 7796.0,
+          "type": "vault"
+        },
+        {
+          "t": 7918.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 8034.0,
+      "finish": 8350.0,
+      "map": "Monaco.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "BFR Titan",
+        "gadgets": [
+          "Dome Shield",
+          "Healing Emitter",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament D, Final Round"
+      },
+      "events": [
+        {
+          "t": 8036.0,
+          "type": "spawn"
+        },
+        {
+          "t": 8038.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 8066.0,
+          "type": "vault"
+        },
+        {
+          "t": 8148.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 8232.0,
+          "type": "vault"
+        },
+        {
+          "t": 8252.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 8308.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 9126.0,
+      "finish": 9734.0,
+      "map": "SYS-HORIZON.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "BFR Titan",
+        "gadgets": [
+          "Dome Shield",
+          "Healing Emitter",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament E, Knockout Round 1"
+      },
+      "events": [
+        {
+          "t": 9128.0,
+          "type": "spawn"
+        },
+        {
+          "t": 9164.0,
+          "type": "vault"
+        },
+        {
+          "t": 9182.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 9236.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 9328.0,
+          "type": "vault"
+        },
+        {
+          "t": 9428.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 9524.0,
+          "type": "vault"
+        },
+        {
+          "t": 9700.0,
+          "type": "vault"
+        }
+      ]
+    },
+    {
+      "start": 9818.0,
+      "finish": 10308.0,
+      "map": "SYS-HORIZON.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "BFR Titan",
+        "gadgets": [
+          "Dome Shield",
+          "Healing Emitter",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament E, Knockout Round 2, knocked out, 3rd place"
+      },
+      "events": [
+        {
+          "t": 9820.0,
+          "type": "spawn"
+        },
+        {
+          "t": 9860.0,
+          "type": "vault"
+        },
+        {
+          "t": 9980.0,
+          "type": "vault"
+        },
+        {
+          "t": 10026.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 10172.0,
+          "type": "vault"
+        }
+      ]
+    },
+    {
+      "start": 10752.0,
+      "finish": 11344.0,
+      "map": "Bernal.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "BFR Titan",
+        "gadgets": [
+          "Dome Shield",
+          "Healing Emitter",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament F, Knockout Round 1"
+      },
+      "events": [
+        {
+          "t": 10754.0,
+          "type": "spawn"
+        },
+        {
+          "t": 10766.0,
+          "type": "vault"
+        },
+        {
+          "t": 10994.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 11096.0,
+          "type": "vault"
+        },
+        {
+          "t": 11116.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 11272.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 11313.0,
+          "type": "spawn"
+        },
+        {
+          "t": 11336.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 11454.0,
+      "finish": 12004.0,
+      "map": "Bernal.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "BFR Titan",
+        "gadgets": [
+          "Dome Shield",
+          "Healing Emitter",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament F, Knockout Round 2"
+      },
+      "events": [
+        {
+          "t": 11456.0,
+          "type": "spawn"
+        },
+        {
+          "t": 11482.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 11526.0,
+          "type": "vault"
+        },
+        {
+          "t": 11654.0,
+          "type": "vault"
+        },
+        {
+          "t": 11664.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 11814.0,
+          "type": "vault"
+        },
+        {
+          "t": 11824.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 11912.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 12094.0,
+      "finish": 12478.0,
+      "map": "Bernal.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "BFR Titan",
+        "gadgets": [
+          "Dome Shield",
+          "Healing Emitter",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament F, Final Round"
+      },
+      "events": [
+        {
+          "t": 12096.0,
+          "type": "spawn"
+        },
+        {
+          "t": 12338.0,
+          "type": "spawn"
+        },
+        {
+          "t": 12364.0,
+          "type": "vault"
+        },
+        {
+          "t": 12402.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 12876.0,
+      "finish": 13506.0,
+      "map": "Fortune Stadium.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "Lewis Gun",
+        "gadgets": [
+          "Dome Shield",
+          "Healing Emitter",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament G, Knockout Round 1"
+      },
+      "events": [
+        {
+          "t": 12878.0,
+          "type": "spawn"
+        },
+        {
+          "t": 12890.0,
+          "type": "vault"
+        },
+        {
+          "t": 12932.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 13082.0,
+          "type": "vault"
+        },
+        {
+          "t": 13102.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 13238.0,
+          "type": "vault"
+        },
+        {
+          "t": 13254.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 13332.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 13598.0,
+      "finish": 14128.0,
+      "map": "Fortune Stadium.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "Lewis Gun",
+        "gadgets": [
+          "Dome Shield",
+          "Healing Emitter",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament G, Knockout Round 2"
+      },
+      "events": [
+        {
+          "t": 13600.0,
+          "type": "spawn"
+        },
+        {
+          "t": 13606.0,
+          "type": "vault"
+        },
+        {
+          "t": 13772.0,
+          "type": "vault"
+        },
+        {
+          "t": 13784.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 13982.0,
+          "type": "vault"
+        },
+        {
+          "t": 13988.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 14318.0,
+      "finish": 14690.0,
+      "map": "Fortune Stadium.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "Lewis Gun",
+        "gadgets": [
+          "Dome Shield",
+          "Healing Emitter",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament G, Final Round"
+      },
+      "events": [
+        {
+          "t": 14320.0,
+          "type": "spawn"
+        },
+        {
+          "t": 14328.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 14332.0,
+          "type": "vault"
+        },
+        {
+          "t": 14522.0,
+          "type": "vault"
+        },
+        {
+          "t": 14538.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 15156.0,
+      "finish": 15768.0,
+      "map": "Nozomi-Citadel.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Medium",
+        "specialization": "Shockwave",
+        "weapon": "R .357",
+        "gadgets": [
+          "Jump Pad",
+          "Goo Grenade",
+          "Defibrillator"
+        ],
+        "note": "Ranked Tournament H, Knockout Round 1"
+      },
+      "events": [
+        {
+          "t": 15158.0,
+          "type": "spawn"
+        },
+        {
+          "t": 15240.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 15412.0,
+          "type": "vault"
+        },
+        {
+          "t": 15480.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 15534.0,
+          "type": "vault"
+        },
+        {
+          "t": 15558.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 15860.0,
+      "finish": 16378.0,
+      "map": "Nozomi-Citadel.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Medium",
+        "specialization": "Shockwave",
+        "weapon": "R .357",
+        "gadgets": [
+          "Jump Pad",
+          "Goo Grenade",
+          "Defibrillator"
+        ],
+        "note": "Ranked Tournament H, Knockout Round 2"
+      },
+      "events": [
+        {
+          "t": 15862.0,
+          "type": "spawn"
+        },
+        {
+          "t": 15872.0,
+          "type": "vault"
+        },
+        {
+          "t": 15896.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 15944.0,
+          "type": "vault"
+        },
+        {
+          "t": 16000.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 16026.0,
+          "type": "vault"
+        },
+        {
+          "t": 16066.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 16224.0,
+          "type": "vault"
+        },
+        {
+          "t": 16254.0,
+          "type": "spawn"
+        },
+        {
+          "t": 16302.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 16466.0,
+      "finish": 16828.0,
+      "map": "Nozomi-Citadel.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Medium",
+        "specialization": "Shockwave",
+        "weapon": "R .357",
+        "gadgets": [
+          "Jump Pad",
+          "Goo Grenade",
+          "Defibrillator"
+        ],
+        "note": "Ranked Tournament H, Final Round"
+      },
+      "events": [
+        {
+          "t": 16468.0,
+          "type": "spawn"
+        },
+        {
+          "t": 16480.0,
+          "type": "vault"
+        },
+        {
+          "t": 16506.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 16660.0,
+          "type": "vault"
+        },
+        {
+          "t": 16666.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 16810.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 17326.0,
+      "finish": 17896.0,
+      "map": "Monaco.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Medium",
+        "specialization": "Shockwave",
+        "weapon": "R .357",
+        "gadgets": [
+          "Jump Pad",
+          "Goo Grenade",
+          "Defibrillator"
+        ],
+        "note": "Ranked Tournament I, Knockout Round 1"
+      },
+      "events": [
+        {
+          "t": 17328.0,
+          "type": "spawn"
+        },
+        {
+          "t": 17366.0,
+          "type": "vault"
+        },
+        {
+          "t": 17406.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 17694.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 17734.0,
+          "type": "vault"
+        },
+        {
+          "t": 17752.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 17872.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 17990.0,
+      "finish": 18514.0,
+      "map": "Monaco.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Medium",
+        "specialization": "Shockwave",
+        "weapon": "R .357",
+        "gadgets": [
+          "Jump Pad",
+          "Goo Grenade",
+          "Defibrillator"
+        ],
+        "note": "Ranked Tournament I, Knockout Round 2"
+      },
+      "events": [
+        {
+          "t": 17992.0,
+          "type": "spawn"
+        },
+        {
+          "t": 17998.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 18006.0,
+          "type": "vault"
+        },
+        {
+          "t": 18106.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 18184.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 18188.0,
+          "type": "vault"
+        },
+        {
+          "t": 18312.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 18444.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 18604.0,
+      "finish": 18994.0,
+      "map": "Monaco.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Medium",
+        "specialization": "Shockwave",
+        "weapon": "R .357",
+        "gadgets": [
+          "Jump Pad",
+          "Goo Grenade",
+          "Defibrillator"
+        ],
+        "note": "Ranked Tournament I, Final Round"
+      },
+      "events": [
+        {
+          "t": 18606.0,
+          "type": "spawn"
+        },
+        {
+          "t": 18684.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 18726.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 18830.0,
+          "type": "vault"
+        },
+        {
+          "t": 18872.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 19380.0,
+      "finish": 19912.0,
+      "map": "Skyway Stadium.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Light",
+        "specialization": "Grappling Hook",
+        "weapon": "93R",
+        "gadgets": [
+          "Translocator",
+          "Gateway",
+          "Pyro Grenade"
+        ],
+        "note": "Ranked Tournament J, Knockout Round 1"
+      },
+      "events": [
+        {
+          "t": 19382.0,
+          "type": "spawn"
+        },
+        {
+          "t": 19434.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 19632.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 19694.0,
+          "type": "spawn"
+        }
+      ]
+    },
+    {
+      "start": 20046.0,
+      "finish": 20626.0,
+      "map": "Skyway Stadium.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Light",
+        "specialization": "Grappling Hook",
+        "weapon": "V9S",
+        "gadgets": [
+          "Translocator",
+          "Gateway",
+          "Sonar Grenade"
+        ],
+        "note": "Ranked Tournament J, Knockout Round 2"
+      },
+      "events": [
+        {
+          "t": 20048.0,
+          "type": "spawn"
+        },
+        {
+          "t": 20406.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 20478.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 20584.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 20704.0,
+      "finish": 21150.0,
+      "map": "Skyway Stadium.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Light",
+        "specialization": "Grappling Hook",
+        "weapon": "V9S",
+        "gadgets": [
+          "Translocator",
+          "Gateway",
+          "Sonar Grenade"
+        ],
+        "note": "Ranked Tournament J, Final Round"
+      },
+      "events": [
+        {
+          "t": 20706.0,
+          "type": "spawn"
+        },
+        {
+          "t": 20786.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 20944.0,
+          "type": "vault"
+        },
+        {
+          "t": 21033.0,
+          "type": "spawn"
+        },
+        {
+          "t": 21085.0,
+          "type": "spawn"
+        },
+        {
+          "t": 21120.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 21792.0,
+      "finish": 22392.0,
+      "map": "Kyoto.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Winch Claw",
+        "weapon": "Flamethrower",
+        "gadgets": [
+          "Dome Shield",
+          "Healing Emitter",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament K, Knockout Round 1, knocked out, 5th place"
+      },
+      "events": [
+        {
+          "t": 21794.0,
+          "type": "spawn"
+        },
+        {
+          "t": 21816.0,
+          "type": "vault"
+        },
+        {
+          "t": 21842.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 21992.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 22067.0,
+          "type": "spawn"
+        },
+        {
+          "t": 22084.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 22249.0,
+          "type": "spawn"
+        },
+        {
+          "t": 22254.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 22780.0,
+      "finish": 23320.0,
+      "map": "Monaco.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "Lewis Gun",
+        "gadgets": [
+          "Dome Shield",
+          "Healing Emitter",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament L, Knockout Round 1"
+      },
+      "events": [
+        {
+          "t": 22782.0,
+          "type": "spawn"
+        },
+        {
+          "t": 22796.0,
+          "type": "vault"
+        },
+        {
+          "t": 22816.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 22974.0,
+          "type": "vault"
+        },
+        {
+          "t": 23048.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 23156.0,
+          "type": "vault"
+        },
+        {
+          "t": 23180.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 23478.0,
+      "finish": 24028.0,
+      "map": "Monaco.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "Lewis Gun",
+        "gadgets": [
+          "Dome Shield",
+          "Healing Emitter",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament L, Knockout Round 2"
+      },
+      "events": [
+        {
+          "t": 23480.0,
+          "type": "spawn"
+        },
+        {
+          "t": 23612.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 23686.0,
+          "type": "vault"
+        },
+        {
+          "t": 23714.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 23840.0,
+          "type": "vault"
+        },
+        {
+          "t": 23914.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 24128.0,
+      "finish": 24756.0,
+      "map": "Monaco.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "BFR Titan",
+        "gadgets": [
+          "Dome Shield",
+          "Healing Emitter",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament L, Final Round"
+      },
+      "events": [
+        {
+          "t": 24130.0,
+          "type": "spawn"
+        },
+        {
+          "t": 24142.0,
+          "type": "vault"
+        },
+        {
+          "t": 24205.0,
+          "type": "spawn"
+        },
+        {
+          "t": 24275.0,
+          "type": "spawn"
+        },
+        {
+          "t": 24302.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 24340.0,
+          "type": "vault"
+        },
+        {
+          "t": 24356.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 24414.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 24554.0,
+          "type": "spawn"
+        },
+        {
+          "t": 24580.0,
+          "type": "vault"
+        },
+        {
+          "t": 24622.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 25214.0,
+      "finish": 25756.0,
+      "map": "SYS-HORIZON.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Light",
+        "specialization": "Evasive Dash",
+        "weapon": "M11",
+        "gadgets": [
+          "Sonar Grenade",
+          "Gateway",
+          "Glitch Grenade"
+        ],
+        "note": "Ranked Tournament M, Knockout Round 1"
+      },
+      "events": [
+        {
+          "t": 25216.0,
+          "type": "spawn"
+        },
+        {
+          "t": 25222.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 25238.0,
+          "type": "vault"
+        },
+        {
+          "t": 25356.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 25428.0,
+          "type": "vault"
+        },
+        {
+          "t": 25442.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 25531.0,
+          "type": "spawn"
+        },
+        {
+          "t": 25598.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 25748.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 25850.0,
+      "finish": 26370.0,
+      "map": "SYS-HORIZON.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Light",
+        "specialization": "Evasive Dash",
+        "weapon": "M11",
+        "gadgets": [
+          "Sonar Grenade",
+          "Gateway",
+          "Glitch Grenade"
+        ],
+        "note": "Ranked Tournament M, Knockout Round 2"
+      },
+      "events": [
+        {
+          "t": 25852.0,
+          "type": "spawn"
+        },
+        {
+          "t": 25862.0,
+          "type": "vault"
+        },
+        {
+          "t": 25876.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 26031.0,
+          "type": "spawn"
+        },
+        {
+          "t": 26082.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 26228.0,
+          "type": "vault"
+        },
+        {
+          "t": 26246.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 26464.0,
+      "finish": 26808.0,
+      "map": "SYS-HORIZON.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Light",
+        "specialization": "Evasive Dash",
+        "weapon": "M11",
+        "gadgets": [
+          "Sonar Grenade",
+          "Gateway",
+          "Glitch Grenade"
+        ],
+        "note": "Ranked Tournament M, Final Round"
+      },
+      "events": [
+        {
+          "t": 26466.0,
+          "type": "spawn"
+        },
+        {
+          "t": 26508.0,
+          "type": "vault"
+        },
+        {
+          "t": 26528.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 26656.0,
+          "type": "spawn"
+        },
+        {
+          "t": 26724.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 26770.0,
+          "type": "spawn"
+        },
+        {
+          "t": 26798.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 26974.0,
+      "finish": 27602.0,
+      "map": "Kyoto.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "Lewis Gun",
+        "gadgets": [
+          "Dome Shield",
+          "Healing Emitter",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament N, Knockout Round 1"
+      },
+      "events": [
+        {
+          "t": 26976.0,
+          "type": "spawn"
+        },
+        {
+          "t": 26984.0,
+          "type": "vault"
+        },
+        {
+          "t": 27024.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 27346.0,
+          "type": "vault"
+        },
+        {
+          "t": 27528.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 27694.0,
+      "finish": 28312.0,
+      "map": "Kyoto.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "BFR Titan",
+        "gadgets": [
+          "Dome Shield",
+          "Healing Emitter",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament N, Knockout Round 2"
+      },
+      "events": [
+        {
+          "t": 27696.0,
+          "type": "spawn"
+        },
+        {
+          "t": 27704.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 27706.0,
+          "type": "vault"
+        },
+        {
+          "t": 27792.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 27880.0,
+          "type": "vault"
+        },
+        {
+          "t": 28166.0,
+          "type": "vault"
+        }
+      ]
+    },
+    {
+      "start": 28410.0,
+      "finish": 28784.0,
+      "map": "Kyoto.webp",
+      "match": {
+        "gameMode": "Ranked Cashout",
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "BFR Titan",
+        "gadgets": [
+          "Dome Shield",
+          "Healing Emitter",
+          "Goo Grenade"
+        ],
+        "note": "Ranked Tournament N, Final Round"
+      },
+      "events": [
+        {
+          "t": 28412.0,
+          "type": "spawn"
+        },
+        {
+          "t": 28426.0,
+          "type": "vault"
+        },
+        {
+          "t": 28564.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 28628.0,
+          "type": "vault"
+        },
+        {
+          "t": 28668.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 28760.0,
+          "type": "cashout_station"
+        }
+      ]
+    }
+  ]
+}

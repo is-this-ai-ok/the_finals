@@ -4,17 +4,23 @@
 // big outlined text and an optional small label (e.g. the map).
 //   node tools/shorts/make-thumbnail.mjs shorts/<NNN_...>     → thumbnail.png (+ thumbnail_src/)
 // thumbnail.json:
-//   subject:    { at, pick?, height?, rotate?, shift? }  the frame to cut the object from;
+//   subject:    { at, crop?, pick?, height?, rotate?, shift? }  the frame to cut the object from;
+//               crop = [x, y, w, h] source px to lift from only (when Vision joins the object
+//               to things around it);
 //               pick = subject number from lift.swift (default: the biggest one not touching
 //               the frame's bottom edge, which skips first-person hands and guns)
-//   background: { at, x? }   the frame to blur; x = left edge of its 9:16 crop (default centred)
+//               or { image, height?, rotate?, shift? }: a ready cut-out PNG (e.g.
+//               shorts/image/Cashout_Station_HD.png), trimmed to its opaque part
+//   background: { at | image, x?, blur? }   the frame (or image, e.g. a map's loading
+//               screen in shorts/image/) to blur; x = left edge of its 9:16 crop
+//               (default centred); blur = gaussian sigma (default 30)
 //   lines:      ["Where to", "*Position", ...]   one line each; a leading * makes it yellow
 //   label?:     "Nozomi Citadel"
 //   size?:      text px (default 178)
 // `at` is a time in the source YouTube video ("24:29.5", the creator's clock) or
 // seconds from the match's Start (a number, like the spec's clip `t`).
 // thumbnail_src/ keeps the page and images it was built from.
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -50,23 +56,36 @@ fs.mkdirSync(out, { recursive: true });
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'thumb-'));
 const ff = (...a) => execFileSync('ffmpeg', ['-v', 'error', '-y', ...a]);
 try {
-  // The object: lift every subject, pick one, enlarge and sharpen it.
-  ff('-ss', String(toClip(cfg.subject.at)), '-i', src, '-frames:v', '1', path.join(tmp, 'subject.png'));
-  const boxes = execFileSync('swift', [path.join(HERE, 'lift.swift'), path.join(tmp, 'subject.png'), path.join(tmp, 'lift')], { encoding: 'utf8' })
-    .trim().split('\n').map((l) => l.split(' ').map(Number)).map(([n, x, y, w, h]) => ({ n, x, y, w, h }));
-  const frameH = Number(execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=height', '-of', 'csv=p=0', src], { encoding: 'utf8' }));
-  const pick = cfg.subject.pick ?? boxes.filter((b) => b.y + b.h < frameH - 4).sort((a, b) => b.w * b.h - a.w * a.h)[0]?.n;
-  if (!pick) throw new Error(`no usable subject at ${cfg.subject.at} (found: ${JSON.stringify(boxes)}); set subject.pick or try another frame`);
-  console.log(`subjects: ${boxes.map((b) => `${b.n} (${b.w}×${b.h} at ${b.x},${b.y})`).join(', ')}; using ${pick}`);
   const height = cfg.subject.height || 1400;
-  ff('-i', path.join(tmp, `lift_${pick}.png`), '-vf', `scale=-1:${height}:flags=lanczos,unsharp=7:7:1.6:7:7:0,eq=saturation=1.35:contrast=1.08`,
-    '-frames:v', '1', path.join(out, 'obj.png'));
+  if (cfg.subject.image) {
+    // A ready cut-out (transparent PNG): trimmed to its opaque part and scaled, no lifting.
+    const img = path.resolve(ROOT, cfg.subject.image);
+    const box = spawnSync('ffmpeg', ['-v', 'info', '-loop', '1', '-t', '0.5', '-i', img, '-vf', 'alphaextract,cropdetect=limit=0.1:round=2:skip=0', '-f', 'null', '-'],
+      { encoding: 'utf8' }).stderr.match(/crop=[\d:]+/g)?.pop();
+    ff('-i', img, '-vf', `${box ? box + ',' : ''}scale=-1:${height}:flags=lanczos`, '-frames:v', '1', path.join(out, 'obj.png'));
+  } else {
+    // The object: lift every subject, pick one, enlarge and sharpen it.
+    const crop = cfg.subject.crop;
+    ff('-ss', String(toClip(cfg.subject.at)), '-i', src, ...(crop ? ['-vf', `crop=${crop[2]}:${crop[3]}:${crop[0]}:${crop[1]}`] : []),
+      '-frames:v', '1', path.join(tmp, 'subject.png'));
+    const boxes = execFileSync('swift', [path.join(HERE, 'lift.swift'), path.join(tmp, 'subject.png'), path.join(tmp, 'lift')], { encoding: 'utf8' })
+      .trim().split('\n').map((l) => l.split(' ').map(Number)).map(([n, x, y, w, h]) => ({ n, x, y, w, h }));
+    const frameH = Number(execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=height', '-of', 'csv=p=0', src], { encoding: 'utf8' }));
+    const pick = cfg.subject.pick ?? boxes.filter((b) => b.y + b.h < (crop ? crop[3] : frameH) - 4).sort((a, b) => b.w * b.h - a.w * a.h)[0]?.n;
+    if (!pick) throw new Error(`no usable subject at ${cfg.subject.at} (found: ${JSON.stringify(boxes)}); set subject.pick or try another frame`);
+    console.log(`subjects: ${boxes.map((b) => `${b.n} (${b.w}×${b.h} at ${b.x},${b.y})`).join(', ')}; using ${pick}`);
+    ff('-i', path.join(tmp, `lift_${pick}.png`), '-vf', `scale=-1:${height}:flags=lanczos,unsharp=7:7:1.6:7:7:0,eq=saturation=1.35:contrast=1.08`,
+      '-frames:v', '1', path.join(out, 'obj.png'));
+  }
 
-  // The background: a 9:16 crop of another frame, blurred enough to lose the HUD.
-  ff('-ss', String(toClip(cfg.background.at)), '-i', src, '-frames:v', '1', path.join(tmp, 'bg.png'));
-  const cropW = Math.round(frameH * 9 / 16);
-  const x = cfg.background.x ?? `(iw-${cropW})/2`;
-  ff('-i', path.join(tmp, 'bg.png'), '-vf', `crop=${cropW}:ih:${x}:0,scale=${W}:${H}:flags=lanczos,gblur=sigma=30,eq=brightness=-0.08:saturation=1.2`,
+  // The background: a 9:16 crop of another frame (or of background.image), blurred
+  // enough to lose the HUD.
+  const bgImage = cfg.background.image && path.resolve(ROOT, cfg.background.image);
+  if (bgImage) ff('-i', bgImage, '-frames:v', '1', path.join(tmp, 'bg.png'));
+  else ff('-ss', String(toClip(cfg.background.at)), '-i', src, '-frames:v', '1', path.join(tmp, 'bg.png'));
+  const x = cfg.background.x ?? '(iw-ih*9/16)/2';
+  const blur = cfg.background.blur ?? 30;
+  ff('-i', path.join(tmp, 'bg.png'), '-vf', `crop=ih*9/16:ih:${x}:0,scale=${W}:${H}:flags=lanczos${blur ? `,gblur=sigma=${blur}` : ''},eq=brightness=-0.08:saturation=1.2`,
     '-frames:v', '1', path.join(out, 'bg.png'));
 
   const esc = (s) => s.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c]);

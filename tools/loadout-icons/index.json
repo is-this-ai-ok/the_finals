@@ -1,0 +1,184 @@
+{
+  "specializations": {
+    "Cloaking Device": "Light",
+    "Evasive Dash": "Light",
+    "Grappling Hook": "Light",
+    "True Sight": "Light",
+    "Dematerializer": "Medium",
+    "Guardian Turret": "Medium",
+    "Healing Beam": "Medium",
+    "Shockwave": "Medium",
+    "Charge 'N' Slam": "Heavy",
+    "Goo Gun": "Heavy",
+    "Mesh Shield": "Heavy",
+    "Winch Claw": "Heavy"
+  },
+  "weapons": {
+    "93R": "Light",
+    "ARN-220": "Light",
+    "Dagger": "Light",
+    "LH1": "Light",
+    "M11": "Light",
+    "M26 Matter": "Light",
+    "Recurve Bow": "Light",
+    "SH1900": "Light",
+    "SR-84": "Light",
+    "Sword": "Light",
+    "Throwing Knives": "Light",
+    "V9S": "Light",
+    "XP-54": "Light",
+    "AKM": "Medium",
+    "CB-01 Repeater": "Medium",
+    "Cerberus 12GA": "Medium",
+    "Chimera-XB": "Medium",
+    "CL-40": "Medium",
+    "Dual Blades": "Medium",
+    "FAMAS": "Medium",
+    "FCAR": "Medium",
+    "Model 1887": "Medium",
+    "P90": "Medium",
+    "Pike-556": "Medium",
+    "R .357": "Medium",
+    "Riot Shield": "Medium",
+    ".50 Akimbo": "Heavy",
+    "BFR Titan": "Heavy",
+    "Flamethrower": "Heavy",
+    "KS-23": "Heavy",
+    "Lewis Gun": "Heavy",
+    "M134 Minigun": "Heavy",
+    "M60": "Heavy",
+    "MGL32": "Heavy",
+    "SA1216": "Heavy",
+    "ShAK-50": "Heavy",
+    "Sledgehammer": "Heavy",
+    "Spear": "Heavy"
+  },
+  "gadgets": {
+    "Breach Charge": [
+      "Light"
+    ],
+    "Gateway": [
+      "Light"
+    ],
+    "Glitch Grenade": [
+      "Light"
+    ],
+    "Gravity Vortex": [
+      "Light"
+    ],
+    "H+ Infuser": [
+      "Light"
+    ],
+    "Mimic Device": [
+      "Light"
+    ],
+    "Nullifier": [
+      "Light"
+    ],
+    "Thermal Bore": [
+      "Light"
+    ],
+    "Tracking Dart": [
+      "Light"
+    ],
+    "Translocator": [
+      "Light"
+    ],
+    "Vanishing Bomb": [
+      "Light"
+    ],
+    "APS Turret": [
+      "Medium"
+    ],
+    "Breach Drill": [
+      "Medium"
+    ],
+    "Data Reshaper": [
+      "Medium"
+    ],
+    "Defibrillator": [
+      "Medium"
+    ],
+    "Gas Mine": [
+      "Medium"
+    ],
+    "Glitch Trap": [
+      "Medium"
+    ],
+    "Hover Pad": [
+      "Medium"
+    ],
+    "Jump Pad": [
+      "Medium"
+    ],
+    "Zipline": [
+      "Medium"
+    ],
+    "Anti-Gravity Cube": [
+      "Heavy"
+    ],
+    "Barricade": [
+      "Heavy"
+    ],
+    "C4": [
+      "Heavy"
+    ],
+    "Dome Shield": [
+      "Heavy"
+    ],
+    "Healing Emitter": [
+      "Heavy"
+    ],
+    "Lockbolt": [
+      "Heavy"
+    ],
+    "Pyro Mine": [
+      "Heavy"
+    ],
+    "RPG-7": [
+      "Heavy"
+    ],
+    "Sonar Grenade": [
+      "Light",
+      "Medium"
+    ],
+    "Proximity Sensor": [
+      "Medium",
+      "Heavy"
+    ],
+    "Explosive Mine": [
+      "Medium",
+      "Heavy"
+    ],
+    "Flashbang": [
+      "Light",
+      "Medium",
+      "Heavy"
+    ],
+    "Frag Grenade": [
+      "Light",
+      "Medium",
+      "Heavy"
+    ],
+    "Gas Grenade": [
+      "Light",
+      "Medium",
+      "Heavy"
+    ],
+    "Goo Grenade": [
+      "Light",
+      "Medium",
+      "Heavy"
+    ],
+    "Pyro Grenade": [
+      "Light",
+      "Medium",
+      "Heavy"
+    ],
+    "Smoke Grenade": [
+      "Light",
+      "Medium",
+      "Heavy"
+    ]
+  }
+}

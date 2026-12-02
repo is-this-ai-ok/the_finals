@@ -1,0 +1,164 @@
+{
+  "matches": [
+    {
+      "start": 236.5,
+      "finish": 862.0,
+      "map": "Kyoto.webp",
+      "match": {
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "KS-23",
+        "gadgets": [
+          "Dome Shield",
+          "RPG-7",
+          "Healing Emitter"
+        ],
+        "note": "Ranked Tournament, Knockout Round 1 (Ranked Cashout). Qualified."
+      },
+      "events": [
+        {
+          "t": 238.0,
+          "type": "spawn"
+        },
+        {
+          "t": 249.0,
+          "type": "vault"
+        },
+        {
+          "t": 309.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 408.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 444.0,
+          "type": "spawn"
+        },
+        {
+          "t": 487.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 546.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 612.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 686.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 762.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 815.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 950.5,
+      "finish": 1555.0,
+      "map": "Kyoto.webp",
+      "match": {
+        "class": "Heavy",
+        "specialization": "Mesh Shield",
+        "weapon": "KS-23",
+        "gadgets": [
+          "Dome Shield",
+          "Goo Grenade",
+          "Healing Emitter"
+        ],
+        "note": "Ranked Tournament, Knockout Round 2 (Ranked Cashout). Knocked out, 3rd place. Swapped RPG-7 for Goo Grenade between rounds."
+      },
+      "events": [
+        {
+          "t": 952.0,
+          "type": "spawn"
+        },
+        {
+          "t": 1035.0,
+          "type": "spawn"
+        },
+        {
+          "t": 1044.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 1196.0,
+          "type": "vault"
+        },
+        {
+          "t": 1231.0,
+          "type": "cashout_station"
+        },
+        {
+          "t": 1358.0,
+          "type": "spawn"
+        },
+        {
+          "t": 1382.0,
+          "type": "vault"
+        },
+        {
+          "t": 1427.0,
+          "type": "spawn"
+        },
+        {
+          "t": 1436.0,
+          "type": "cashout_station"
+        }
+      ]
+    },
+    {
+      "start": 2234.0,
+      "finish": 2862.0,
+      "map": "Monaco.webp",
+      "match": {
+        "class": "Medium",
+        "specialization": "Shockwave",
+        "weapon": "FCAR",
+        "gadgets": [
+          "Goo Grenade",
+          "Jump Pad",
+          "Defibrillator"
+        ],
+        "note": "Point Break, Defenders (won). No vaults or cashout stations in this mode; only the first spawn is tagged (respawns are individual)."
+      },
+      "events": [
+        {
+          "t": 2236.0,
+          "type": "spawn"
+        }
+      ]
+    },
+    {
+      "start": 2969.0,
+      "finish": 3263.0,
+      "map": "SYS-HORIZON.webp",
+      "match": {
+        "class": "Medium",
+        "specialization": "Shockwave",
+        "weapon": "FCAR",
+        "gadgets": [
+          "Goo Grenade",
+          "Jump Pad",
+          "Defibrillator"
+        ],
+        "note": "Point Break, Defenders (won). No vaults or cashout stations in this mode; only the first spawn is tagged (respawns are individual)."
+      },
+      "events": [
+        {
+          "t": 2971.0,
+          "type": "spawn"
+        }
+      ]
+    }
+  ]
+}

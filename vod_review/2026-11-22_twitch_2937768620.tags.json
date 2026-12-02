@@ -1,0 +1,1721 @@
+{
+ "matches": [
+  {
+   "start": 256.0,
+   "finish": 876.0,
+   "map": "Fortune Stadium.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Charge 'N' Slam",
+    "weapon": "SA1216",
+    "gadgets": [
+     "RPG-7",
+     "Dome Shield",
+     "Barricade"
+    ],
+    "note": "Tournament 1 (unranked, lineup/HUD 'KNOCKOUT ROUND 1 CASHOUT'), Round 1. Team The Vogues. Qualified."
+   },
+   "events": [
+    {
+     "t": 258.0,
+     "type": "spawn"
+    },
+    {
+     "t": 268.0,
+     "type": "vault"
+    },
+    {
+     "t": 294.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 382.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 424.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 486.0,
+     "type": "vault"
+    },
+    {
+     "t": 540.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 614.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 676.0,
+     "type": "vault"
+    },
+    {
+     "t": 838.0,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 991.0,
+   "finish": 1570.0,
+   "map": "Fortune Stadium.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Charge 'N' Slam",
+    "weapon": "SA1216",
+    "gadgets": [
+     "RPG-7",
+     "Dome Shield",
+     "Barricade"
+    ],
+    "note": "Tournament 1 (unranked, HUD 'KNOCKOUT ROUND 2', no RANKED), Round 2. Qualified."
+   },
+   "events": [
+    {
+     "t": 993.0,
+     "type": "spawn"
+    },
+    {
+     "t": 1002.0,
+     "type": "vault"
+    },
+    {
+     "t": 1038.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 1142.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 1184.0,
+     "type": "vault"
+    },
+    {
+     "t": 1354.0,
+     "type": "vault"
+    },
+    {
+     "t": 1374.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 1420.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 1454.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 1542.0,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 1661.0,
+   "finish": 1996.0,
+   "map": "Fortune Stadium.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Charge 'N' Slam",
+    "weapon": "SA1216",
+    "gadgets": [
+     "RPG-7",
+     "Dome Shield",
+     "Barricade"
+    ],
+    "note": "Tournament 1 (unranked, HUD 'FINAL ROUND CASHOUT', 'WINNERS CASHOUT / FORTUNE STADIUM'), Final. Won (The Vogues)."
+   },
+   "events": [
+    {
+     "t": 1663.0,
+     "type": "spawn"
+    },
+    {
+     "t": 1676.0,
+     "type": "vault"
+    },
+    {
+     "t": 1712.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 1802.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 1848.0,
+     "type": "vault"
+    },
+    {
+     "t": 1874.0,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 2401.0,
+   "finish": 3014.0,
+   "map": "Fangwai City.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Charge 'N' Slam",
+    "weapon": "KS-23",
+    "gadgets": [
+     "RPG-7",
+     "Dome Shield",
+     "Barricade"
+    ],
+    "note": "Tournament 2 (Ranked), Round 1. Team The Steamrollers. Qualified. 4 team wipes."
+   },
+   "events": [
+    {
+     "t": 2403.0,
+     "type": "spawn"
+    },
+    {
+     "t": 2458.0,
+     "type": "spawn"
+    },
+    {
+     "t": 2484.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 2591.0,
+     "type": "spawn"
+    },
+    {
+     "t": 2657.0,
+     "type": "spawn"
+    },
+    {
+     "t": 2700.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 2738.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 2780.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 2854.0,
+     "type": "spawn"
+    },
+    {
+     "t": 2872.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 2990.0,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 3116.0,
+   "finish": 3640.0,
+   "map": "Fangwai City.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Charge 'N' Slam",
+    "weapon": "KS-23",
+    "gadgets": [
+     "RPG-7",
+     "Dome Shield",
+     "Barricade"
+    ],
+    "note": "Tournament 2 (Ranked), Round 2. Out, 4th place."
+   },
+   "events": [
+    {
+     "t": 3118.0,
+     "type": "spawn"
+    },
+    {
+     "t": 3120.0,
+     "type": "vault"
+    },
+    {
+     "t": 3178.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 3226.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 3266.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 3307.0,
+     "type": "spawn"
+    },
+    {
+     "t": 3320.0,
+     "type": "vault"
+    },
+    {
+     "t": 3362.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 3432.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 3478.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 3512.0,
+     "type": "spawn"
+    },
+    {
+     "t": 3520.0,
+     "type": "vault"
+    },
+    {
+     "t": 3592.0,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 3924.0,
+   "finish": 4484.0,
+   "map": "Las Vegas.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "Explosive Mine"
+    ],
+    "note": "Tournament 3 (Ranked), Round 1. Team The Kingfish. Qualified."
+   },
+   "events": [
+    {
+     "t": 3926.0,
+     "type": "spawn"
+    },
+    {
+     "t": 3938.0,
+     "type": "vault"
+    },
+    {
+     "t": 3982.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 4026.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 4128.0,
+     "type": "vault"
+    },
+    {
+     "t": 4130.0,
+     "type": "spawn"
+    },
+    {
+     "t": 4158.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 4304.0,
+     "type": "vault"
+    },
+    {
+     "t": 4352.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 4367.0,
+     "type": "spawn"
+    }
+   ]
+  },
+  {
+   "start": 4570.0,
+   "finish": 5122.0,
+   "map": "Las Vegas.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "ShAK-50",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "Explosive Mine"
+    ],
+    "note": "Tournament 3 (Ranked), Round 2. Qualified. Weapon switched to ShAK-50."
+   },
+   "events": [
+    {
+     "t": 4572.0,
+     "type": "spawn"
+    },
+    {
+     "t": 4582.0,
+     "type": "vault"
+    },
+    {
+     "t": 4664.0,
+     "type": "spawn"
+    },
+    {
+     "t": 4688.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 4905.0,
+     "type": "spawn"
+    },
+    {
+     "t": 4910.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 4968.0,
+     "type": "vault"
+    },
+    {
+     "t": 5026.0,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 5213.0,
+   "finish": 5702.0,
+   "map": "Las Vegas.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "ShAK-50",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "Explosive Mine"
+    ],
+    "note": "Tournament 3 (Ranked), Final. Won (The Kingfish)."
+   },
+   "events": [
+    {
+     "t": 5215.0,
+     "type": "spawn"
+    },
+    {
+     "t": 5230.0,
+     "type": "vault"
+    },
+    {
+     "t": 5408.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 5500.0,
+     "type": "spawn"
+    },
+    {
+     "t": 5550.0,
+     "type": "vault"
+    },
+    {
+     "t": 5582.0,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 6505,
+   "finish": 7061,
+   "map": "Skyway Stadium.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "Explosive Mine"
+    ],
+    "note": "Tournament 4, Round 1. Qualified."
+   },
+   "events": [
+    {
+     "t": 6506,
+     "type": "spawn"
+    },
+    {
+     "t": 6552,
+     "type": "cashout_station"
+    },
+    {
+     "t": 6687,
+     "type": "spawn"
+    },
+    {
+     "t": 6820,
+     "type": "cashout_station"
+    },
+    {
+     "t": 6900,
+     "type": "vault"
+    },
+    {
+     "t": 6940,
+     "type": "cashout_station"
+    },
+    {
+     "t": 7050,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 7164,
+   "finish": 7760,
+   "map": "Skyway Stadium.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "Explosive Mine"
+    ],
+    "note": "Tournament 4, Round 2. Qualified."
+   },
+   "events": [
+    {
+     "t": 7165,
+     "type": "spawn"
+    },
+    {
+     "t": 7188,
+     "type": "vault"
+    },
+    {
+     "t": 7286,
+     "type": "spawn"
+    },
+    {
+     "t": 7458,
+     "type": "cashout_station"
+    },
+    {
+     "t": 7582,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 7841,
+   "finish": 8215,
+   "map": "Skyway Stadium.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "Explosive Mine"
+    ],
+    "note": "Tournament 4, Final Round. 2nd place (Knocked out at 8215, opponents cashed out). No cashout station clearly on screen."
+   },
+   "events": [
+    {
+     "t": 7842,
+     "type": "spawn"
+    },
+    {
+     "t": 7862,
+     "type": "vault"
+    },
+    {
+     "t": 8027,
+     "type": "spawn"
+    }
+   ]
+  },
+  {
+   "start": 8424,
+   "finish": 9055,
+   "map": "Bernal.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "Explosive Mine"
+    ],
+    "note": "Tournament 5, Round 1. Qualified. Map confirmed on intro card (BERNAL). No vault seen from Appoh's view."
+   },
+   "events": [
+    {
+     "t": 8424.5,
+     "type": "spawn"
+    },
+    {
+     "t": 8466,
+     "type": "cashout_station"
+    },
+    {
+     "t": 8763,
+     "type": "spawn"
+    },
+    {
+     "t": 8825,
+     "type": "spawn"
+    },
+    {
+     "t": 8854,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 9145,
+   "finish": 9671,
+   "map": "Bernal.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "Explosive Mine"
+    ],
+    "note": "Tournament 5, Round 2. Qualified (1st)."
+   },
+   "events": [
+    {
+     "t": 9145.5,
+     "type": "spawn"
+    },
+    {
+     "t": 9156,
+     "type": "vault"
+    },
+    {
+     "t": 9250,
+     "type": "cashout_station"
+    },
+    {
+     "t": 9360,
+     "type": "vault"
+    },
+    {
+     "t": 9414,
+     "type": "cashout_station"
+    },
+    {
+     "t": 9526,
+     "type": "vault"
+    }
+   ]
+  },
+  {
+   "start": 9763,
+   "finish": 10155,
+   "map": "Bernal.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "Explosive Mine"
+    ],
+    "note": "Tournament 5, Final Round. 2nd place (Knocked out; opponents reached $50,000)."
+   },
+   "events": [
+    {
+     "t": 9764,
+     "type": "spawn"
+    },
+    {
+     "t": 9949,
+     "type": "spawn"
+    },
+    {
+     "t": 10021,
+     "type": "spawn"
+    },
+    {
+     "t": 10032,
+     "type": "vault"
+    },
+    {
+     "t": 10084,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 10547,
+   "finish": 11175,
+   "map": "Fortune Stadium.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "Explosive Mine"
+    ],
+    "note": "Ranked Tournament 6, Knockout Round 1. Qualified (2nd, The Live Wires, $37,325)."
+   },
+   "events": [
+    {
+     "t": 10547,
+     "type": "spawn",
+     "why": "match start (HUD, timer 9:28)"
+    },
+    {
+     "t": 10556,
+     "type": "vault",
+     "why": "popup, seen"
+    },
+    {
+     "t": 10599,
+     "type": "cashout_station",
+     "why": "popup, seen"
+    },
+    {
+     "t": 10846,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 10898,
+     "type": "cashout_station",
+     "why": "popup, seen"
+    },
+    {
+     "t": 10978,
+     "type": "cashout_station",
+     "why": "marker 3m"
+    },
+    {
+     "t": 11020,
+     "type": "vault",
+     "why": "popup, seen"
+    },
+    {
+     "t": 11041,
+     "type": "cashout_station",
+     "why": "popup"
+    }
+   ]
+  },
+  {
+   "start": 11264,
+   "finish": 11894,
+   "map": "Fortune Stadium.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "Explosive Mine"
+    ],
+    "note": "Ranked Tournament 6, Knockout Round 2. Knocked out (3rd place in the tournament)."
+   },
+   "events": [
+    {
+     "t": 11264,
+     "type": "spawn",
+     "why": "match start (HUD, timer 9:27)"
+    },
+    {
+     "t": 11356,
+     "type": "cashout_station",
+     "why": "marker 3m"
+    },
+    {
+     "t": 11511,
+     "type": "cashout_station",
+     "why": "popup, seen"
+    },
+    {
+     "t": 11602,
+     "type": "cashout_station",
+     "why": "popup, marker 5m"
+    },
+    {
+     "t": 11650,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 11736,
+     "type": "cashout_station",
+     "why": "marker 7m"
+    },
+    {
+     "t": 11878,
+     "type": "cashout_station",
+     "why": "marker 5m"
+    }
+   ]
+  },
+  {
+   "start": 12893,
+   "finish": 13457,
+   "map": "Nozomi-Citadel.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Charge 'N' Slam",
+    "weapon": "KS-23",
+    "gadgets": [
+     "RPG-7",
+     "Dome Shield",
+     "Barricade"
+    ],
+    "note": "Tournament 7, Round 1. Qualified."
+   },
+   "events": [
+    {
+     "t": 12893,
+     "type": "spawn"
+    },
+    {
+     "t": 12912,
+     "type": "vault"
+    },
+    {
+     "t": 12944,
+     "type": "cashout_station"
+    },
+    {
+     "t": 13024,
+     "type": "cashout_station"
+    },
+    {
+     "t": 13094,
+     "type": "vault"
+    },
+    {
+     "t": 13116,
+     "type": "cashout_station"
+    },
+    {
+     "t": 13238,
+     "type": "cashout_station"
+    },
+    {
+     "t": 13442,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 13551,
+   "finish": 14115,
+   "map": "Nozomi-Citadel.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Charge 'N' Slam",
+    "weapon": "KS-23",
+    "gadgets": [
+     "RPG-7",
+     "Dome Shield",
+     "Barricade"
+    ],
+    "note": "Tournament 7, Round 2. Knocked out (4th place)."
+   },
+   "events": [
+    {
+     "t": 13551,
+     "type": "spawn"
+    },
+    {
+     "t": 13627,
+     "type": "spawn"
+    },
+    {
+     "t": 13678,
+     "type": "cashout_station"
+    },
+    {
+     "t": 13750,
+     "type": "vault"
+    },
+    {
+     "t": 13840,
+     "type": "spawn"
+    },
+    {
+     "t": 13868,
+     "type": "cashout_station"
+    },
+    {
+     "t": 13994,
+     "type": "cashout_station"
+    },
+    {
+     "t": 14088,
+     "type": "spawn"
+    },
+    {
+     "t": 14112,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 14339,
+   "finish": 14937,
+   "map": "Kyoto.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "Explosive Mine"
+    ],
+    "note": "Tournament 8, Round 1. Qualified."
+   },
+   "events": [
+    {
+     "t": 14339,
+     "type": "spawn"
+    },
+    {
+     "t": 14504,
+     "type": "cashout_station"
+    },
+    {
+     "t": 14590,
+     "type": "cashout_station"
+    },
+    {
+     "t": 14722,
+     "type": "cashout_station"
+    },
+    {
+     "t": 14782,
+     "type": "vault"
+    },
+    {
+     "t": 14808,
+     "type": "cashout_station"
+    },
+    {
+     "t": 14876,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 15027,
+   "finish": 15593,
+   "map": "Kyoto.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "Explosive Mine"
+    ],
+    "note": "Tournament 8, Round 2. Qualified."
+   },
+   "events": [
+    {
+     "t": 15027,
+     "type": "spawn"
+    },
+    {
+     "t": 15042,
+     "type": "vault"
+    },
+    {
+     "t": 15101,
+     "type": "spawn"
+    },
+    {
+     "t": 15130,
+     "type": "cashout_station"
+    },
+    {
+     "t": 15218,
+     "type": "vault"
+    },
+    {
+     "t": 15382,
+     "type": "vault"
+    },
+    {
+     "t": 15394,
+     "type": "cashout_station"
+    },
+    {
+     "t": 15502,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 15687,
+   "finish": 16295,
+   "map": "Kyoto.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "Explosive Mine"
+    ],
+    "note": "Tournament 8, Final. 2nd place."
+   },
+   "events": [
+    {
+     "t": 15687,
+     "type": "spawn"
+    },
+    {
+     "t": 15784,
+     "type": "spawn"
+    },
+    {
+     "t": 15858,
+     "type": "cashout_station"
+    },
+    {
+     "t": 15884,
+     "type": "vault"
+    },
+    {
+     "t": 15983,
+     "type": "spawn"
+    },
+    {
+     "t": 16000,
+     "type": "cashout_station"
+    },
+    {
+     "t": 16060,
+     "type": "spawn"
+    },
+    {
+     "t": 16124,
+     "type": "vault"
+    },
+    {
+     "t": 16184,
+     "type": "cashout_station"
+    },
+    {
+     "t": 16288,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 16529,
+   "finish": 17079,
+   "map": "Galaxy Estates.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Charge 'N' Slam",
+    "weapon": "SA1216",
+    "gadgets": [
+     "RPG-7",
+     "Dome Shield",
+     "Barricade"
+    ],
+    "note": "Tournament 9, Round 1. Knocked out (5th place)."
+   },
+   "events": [
+    {
+     "t": 16529,
+     "type": "spawn"
+    },
+    {
+     "t": 16548,
+     "type": "vault"
+    },
+    {
+     "t": 16584,
+     "type": "cashout_station"
+    },
+    {
+     "t": 16650,
+     "type": "cashout_station"
+    },
+    {
+     "t": 16840,
+     "type": "cashout_station"
+    },
+    {
+     "t": 17068,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 17237,
+   "finish": 17779,
+   "map": "Skyway Stadium.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "BFR Titan",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "Explosive Mine"
+    ],
+    "note": "Tournament 10, Round 1. Qualified."
+   },
+   "events": [
+    {
+     "t": 17237,
+     "type": "spawn"
+    },
+    {
+     "t": 17252,
+     "type": "vault"
+    },
+    {
+     "t": 17339,
+     "type": "spawn"
+    },
+    {
+     "t": 17390,
+     "type": "cashout_station"
+    },
+    {
+     "t": 17540,
+     "type": "cashout_station"
+    },
+    {
+     "t": 17632,
+     "type": "vault"
+    },
+    {
+     "t": 17726,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 17933,
+   "finish": 18501,
+   "map": "Skyway Stadium.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "BFR Titan",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "Explosive Mine"
+    ],
+    "note": "Tournament 10, Round 2. Qualified."
+   },
+   "events": [
+    {
+     "t": 17933,
+     "type": "spawn"
+    },
+    {
+     "t": 18050,
+     "type": "cashout_station"
+    },
+    {
+     "t": 18320,
+     "type": "cashout_station"
+    },
+    {
+     "t": 18356,
+     "type": "vault"
+    },
+    {
+     "t": 18378,
+     "type": "cashout_station"
+    },
+    {
+     "t": 18448,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 18585,
+   "finish": 18954,
+   "map": "Skyway Stadium.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "BFR Titan",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "Explosive Mine"
+    ],
+    "note": "Tournament 10, Final. Won the tournament."
+   },
+   "events": [
+    {
+     "t": 18585,
+     "type": "spawn"
+    },
+    {
+     "t": 18608,
+     "type": "vault"
+    },
+    {
+     "t": 18780,
+     "type": "cashout_station"
+    },
+    {
+     "t": 18816,
+     "type": "vault"
+    },
+    {
+     "t": 18904,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 19278,
+   "finish": 19798,
+   "map": "Kyoto.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "BFR Titan",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "Explosive Mine"
+    ],
+    "note": "Tournament 11, Round 1. Qualified."
+   },
+   "events": [
+    {
+     "t": 19278,
+     "type": "spawn"
+    },
+    {
+     "t": 19296,
+     "type": "vault"
+    },
+    {
+     "t": 19424,
+     "type": "cashout_station"
+    },
+    {
+     "t": 19488,
+     "type": "vault"
+    },
+    {
+     "t": 19540,
+     "type": "cashout_station"
+    },
+    {
+     "t": 19657,
+     "type": "spawn"
+    }
+   ]
+  },
+  {
+   "start": 19950,
+   "finish": 20502,
+   "map": "Kyoto.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "BFR Titan",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "Explosive Mine"
+    ],
+    "note": "Tournament 11, Round 2. Qualified."
+   },
+   "events": [
+    {
+     "t": 19950,
+     "type": "spawn"
+    },
+    {
+     "t": 19984,
+     "type": "vault"
+    },
+    {
+     "t": 20012,
+     "type": "cashout_station"
+    },
+    {
+     "t": 20160,
+     "type": "vault"
+    },
+    {
+     "t": 20284,
+     "type": "cashout_station"
+    },
+    {
+     "t": 20316,
+     "type": "spawn"
+    },
+    {
+     "t": 20342,
+     "type": "vault"
+    },
+    {
+     "t": 20372,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 20598,
+   "finish": 21268,
+   "map": "Kyoto.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "BFR Titan",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "Explosive Mine"
+    ],
+    "note": "Tournament 11, Final. Won (TOURNAMENT WINNERS at 21268, ended on final cashout with 2:52 left)."
+   },
+   "events": [
+    {
+     "t": 20598,
+     "type": "spawn"
+    },
+    {
+     "t": 20818,
+     "type": "spawn"
+    },
+    {
+     "t": 20836,
+     "type": "vault"
+    },
+    {
+     "t": 20901,
+     "type": "spawn"
+    },
+    {
+     "t": 20960,
+     "type": "cashout_station"
+    },
+    {
+     "t": 21098,
+     "type": "vault"
+    },
+    {
+     "t": 21250,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 21620,
+   "finish": 22219,
+   "map": "Galaxy Estates.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "BFR Titan",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "Explosive Mine"
+    ],
+    "note": "Tournament 12, Round 1. Qualified."
+   },
+   "events": [
+    {
+     "t": 21620,
+     "type": "spawn"
+    },
+    {
+     "t": 21694,
+     "type": "cashout_station"
+    },
+    {
+     "t": 21718,
+     "type": "vault"
+    },
+    {
+     "t": 21894,
+     "type": "cashout_station"
+    },
+    {
+     "t": 21942,
+     "type": "cashout_station"
+    },
+    {
+     "t": 22046,
+     "type": "spawn"
+    },
+    {
+     "t": 22068,
+     "type": "vault"
+    },
+    {
+     "t": 22146,
+     "type": "cashout_station"
+    },
+    {
+     "t": 22214,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 22336,
+   "finish": 22867,
+   "map": "Galaxy Estates.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "BFR Titan",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "Explosive Mine"
+    ],
+    "note": "Tournament 12, Round 2. Qualified."
+   },
+   "events": [
+    {
+     "t": 22336,
+     "type": "spawn"
+    },
+    {
+     "t": 22356,
+     "type": "vault"
+    },
+    {
+     "t": 22410,
+     "type": "spawn"
+    },
+    {
+     "t": 22426,
+     "type": "cashout_station"
+    },
+    {
+     "t": 22477,
+     "type": "spawn"
+    },
+    {
+     "t": 22551,
+     "type": "spawn"
+    },
+    {
+     "t": 22572,
+     "type": "vault"
+    },
+    {
+     "t": 22590,
+     "type": "cashout_station"
+    },
+    {
+     "t": 22730,
+     "type": "vault"
+    },
+    {
+     "t": 22814,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 22954,
+   "finish": 23406,
+   "map": "Galaxy Estates.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "BFR Titan",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "Explosive Mine"
+    ],
+    "note": "Tournament 12, Final. 2nd place (KNOCKED OUT at 23407 while team was wiped)."
+   },
+   "events": [
+    {
+     "t": 22954,
+     "type": "spawn"
+    },
+    {
+     "t": 22956,
+     "type": "vault"
+    },
+    {
+     "t": 23028,
+     "type": "vault"
+    },
+    {
+     "t": 23056,
+     "type": "cashout_station"
+    },
+    {
+     "t": 23154,
+     "type": "spawn"
+    },
+    {
+     "t": 23221,
+     "type": "spawn"
+    },
+    {
+     "t": 23300,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 23664,
+   "finish": 24203,
+   "map": "Fangwai City.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Charge 'N' Slam",
+    "weapon": "SA1216",
+    "gadgets": [
+     "RPG-7",
+     "Dome Shield",
+     "Barricade"
+    ],
+    "note": "Tournament 13, Round 1. Qualified. New loadout from this tournament."
+   },
+   "events": [
+    {
+     "t": 23664,
+     "type": "spawn"
+    },
+    {
+     "t": 23810,
+     "type": "cashout_station"
+    },
+    {
+     "t": 23864,
+     "type": "vault"
+    },
+    {
+     "t": 23880,
+     "type": "cashout_station"
+    },
+    {
+     "t": 24184,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 24326,
+   "finish": 24888,
+   "map": "Fangwai City.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Charge 'N' Slam",
+    "weapon": "KS-23",
+    "gadgets": [
+     "RPG-7",
+     "Dome Shield",
+     "Barricade"
+    ],
+    "unsure": [
+     "weapon"
+    ],
+    "note": "Tournament 13, Round 2. Qualified. Lineup card shows SA1216 but the in-game HUD shows KS-23 for the whole round."
+   },
+   "events": [
+    {
+     "t": 24326,
+     "type": "spawn"
+    },
+    {
+     "t": 24378,
+     "type": "vault"
+    },
+    {
+     "t": 24380,
+     "type": "cashout_station"
+    },
+    {
+     "t": 24528,
+     "type": "vault"
+    },
+    {
+     "t": 24552,
+     "type": "cashout_station"
+    },
+    {
+     "t": 24644,
+     "type": "cashout_station"
+    },
+    {
+     "t": 24690,
+     "type": "vault"
+    },
+    {
+     "t": 24716,
+     "type": "cashout_station"
+    },
+    {
+     "t": 24876,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 24974,
+   "finish": 25587,
+   "map": "Fangwai City.webp",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Charge 'N' Slam",
+    "weapon": "KS-23",
+    "gadgets": [
+     "RPG-7",
+     "Dome Shield",
+     "Barricade"
+    ],
+    "note": "Ranked Tournament 13, Final Round. 2nd place (The Powerhouses won)."
+   },
+   "events": [
+    {
+     "t": 24974,
+     "type": "spawn",
+     "why": "match start (intro ends, timer 14:00)"
+    },
+    {
+     "t": 24984,
+     "type": "vault",
+     "why": "seen"
+    },
+    {
+     "t": 25070,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 25095,
+     "type": "cashout_station",
+     "why": "seen (steal)"
+    },
+    {
+     "t": 25147,
+     "type": "cashout_station",
+     "why": "marker 8m, seen (steal 25175)"
+    },
+    {
+     "t": 25204,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 25214,
+     "type": "vault",
+     "why": "marker 12m"
+    },
+    {
+     "t": 25285,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 25348,
+     "type": "cashout_station",
+     "why": "marker 13m, seen (steal 25359)"
+    },
+    {
+     "t": 25447,
+     "type": "vault",
+     "why": "popup"
+    },
+    {
+     "t": 25464,
+     "type": "cashout_station",
+     "why": "marker 14m, popup (started cashout)"
+    },
+    {
+     "t": 25518,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 25551,
+     "type": "cashout_station",
+     "why": "seen (steal)"
+    }
+   ]
+  }
+ ]
+}

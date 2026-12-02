@@ -4,9 +4,16 @@
 //   view: {x0, x1, y0, y1} in frame px (north-up, origin at the image centre).
 //     It fills the canvas width; rows above/below it are painted CFG.bg, so a
 //     wider-than-canvas rect gets letterboxed.
-//   opts.hilite: POI id drawn with a highlighted ring.
-//   opts.arrows: [{from: [x, y], to: [x, y], p, glow, dim}] in frame px: p = 0..1
-//     drawn, glow 0..1 a highlight pulse, dim to fade it behind a highlighted one.
+//   opts.hilite: POI id (or a list of ids) drawn with a highlighted ring.
+//   opts.show: POI or secondary-icon ids drawn whatever their type (a secondary one
+//     smaller, in the app's child colour, tethered to its parent); opts.iconLabels:
+//     {id: text} names drawn under them.
+//   opts.arrows: [{from: [x, y], to: [x, y], p, glow, dim, color}] in frame px: p = 0..1
+//     drawn, glow 0..1 a highlight pulse, dim to fade it behind a highlighted one,
+//     color in place of the enemy red; path: [[x, y], …] in place of from/to for a
+//     route with corners; cross: [x, y] and crossK 0..1 an X there with the rest
+//     faded and dashed; marks: [{at: [x, y], icon: 'up'}] badges along it,
+//     markGlow 0..1 highlighting the first.
 //   opts.labels: {zone name: [x, y]} frame px to draw a zone's name at instead of
 //     its usual spot (for zones only partly in view); opts.labelMix 0..1 blends there
 //     from opts.labelsFrom (a zoom's starting view) or the usual spot.
@@ -24,24 +31,64 @@
   const dpr = window.devicePixelRatio || 1;
   let opts = {};
 
+  // Every POI and secondary icon by id, with its parent for the secondary ones.
+  const byId = new Map();
+  for (const p of mapData().pois) {
+    byId.set(p.id, { p });
+    for (const c of p.children || []) byId.set(c.id, { p: c, parent: p });
+  }
+
   window.drawPois = function (g) {
     const r = settings().iconSize / 2 * (CFG.iconScale || 1);
-    for (const p of visiblePois()) {
-      const hot = p.id === opts.hilite;
+    const shown = (opts.show || []).map((id) => byId.get(id)).filter(Boolean);
+    // Tethers from a shown secondary icon to its parent sit under the icons, as in the app.
+    for (const { p, parent } of shown) {
+      if (!parent) continue;
+      const a = poiScreenPos(g, parent), b = poiScreenPos(g, p);
+      ctx.setLineDash([6, 6]);
+      ctx.lineWidth = 2;
+      ctx.strokeStyle = CHILD_COLOR;
+      ctx.beginPath();
+      ctx.moveTo(a.x, a.y);
+      ctx.lineTo(b.x, b.y);
+      ctx.stroke();
+      ctx.setLineDash([]);
+    }
+    const ids = new Set(shown.map((x) => x.p.id));
+    for (const { p, parent } of [...visiblePois().filter((p) => !ids.has(p.id)).map((p) => ({ p })), ...shown]) {
+      const hot = [].concat(opts.hilite ?? []).includes(p.id);
       const s = poiScreenPos(g, p);
+      const size = parent ? r * 1.2 : hot ? r * 1.5 : r;
       if (hot) {
         ctx.beginPath();
-        ctx.arc(s.x, s.y, r * 1.5 + 8, 0, Math.PI * 2);
+        ctx.arc(s.x, s.y, size + 8, 0, Math.PI * 2);
         ctx.fillStyle = 'rgba(245,197,24,0.3)';
         ctx.fill();
       }
-      drawIcon(p, s, hot ? r * 1.5 : r, hot ? '#f5c518' : 'rgba(255,255,255,0.85)', hot ? 4 : 2);
+      drawIcon(p, s, size, hot ? '#f5c518' : parent ? CHILD_COLOR : 'rgba(255,255,255,0.85)', hot ? 4 : parent ? 3 : 2);
+      const label = opts.iconLabels?.[p.id];
+      if (label) iconLabel(label, s.x, s.y + size + 6, parent ? CHILD_COLOR : '#fff');
     }
     for (const a of opts.arrows || []) arrow(a);
   };
 
-  // A thick enemy-red arrow, drawn from `from` up to fraction `p` of its length.
-  function arrow({ from, to, p = 1, glow = 0, dim = false }) {
+  // A name under a shown icon, larger than the app's labels so it reads on a phone.
+  function iconLabel(text, x, y, color) {
+    ctx.font = '700 14px -apple-system, system-ui, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'top';
+    const w = ctx.measureText(text).width + 12;
+    ctx.fillStyle = 'rgba(17,19,23,0.88)';
+    ctx.fillRect(x - w / 2, y, w, 21);
+    ctx.fillStyle = color;
+    ctx.fillText(text, x, y + 3.5);
+  }
+
+  // A thick arrow (enemy red unless `color`) along `path` (or `from` → `to`), drawn up
+  // to fraction `p` of its length. With `cross` (a point on it) and `crossK` > 0, an X
+  // grows there and the rest of the arrow fades to a dashed line: the route was
+  // stopped there. `marks` ([{ at, icon: 'up' }]) are drawn once the arrow reaches them.
+  function arrow({ from, to, path, p = 1, glow = 0, dim = false, color = ENEMY_COLOR, cross, crossK = 0, marks = [], markGlow = 0 }) {
     if (p <= 0) return;
     ctx.save();
     if (dim) ctx.globalAlpha = 0.3;
@@ -49,20 +96,73 @@
       ctx.shadowColor = '#f5c518';
       ctx.shadowBlur = 12 + 22 * glow;
     }
-    const a = frameToScreen(...from), b0 = frameToScreen(...to);
-    const b = { x: a.x + (b0.x - a.x) * p, y: a.y + (b0.y - a.y) * p };
-    const ang = Math.atan2(b.y - a.y, b.x - a.x);
+    const pts = (path || [from, to]).map((q) => frameToScreen(...q));
+    const lens = pts.slice(1).map((q, i) => Math.hypot(q.x - pts[i].x, q.y - pts[i].y));
+    const total = lens.reduce((n, l) => n + l, 0);
+    // The point `d` px along the path, and the length up to the projection of a point onto it.
+    const at = (d) => {
+      for (const [i, l] of lens.entries()) {
+        if (d <= l || i === lens.length - 1) {
+          const k = l ? Math.min(d / l, 1) : 0;
+          return { x: pts[i].x + (pts[i + 1].x - pts[i].x) * k, y: pts[i].y + (pts[i + 1].y - pts[i].y) * k };
+        }
+        d -= l;
+      }
+    };
+    const along = (q) => {
+      let best = { e: Infinity, d: 0 }, d0 = 0;
+      for (const [i, l] of lens.entries()) {
+        const a = pts[i], b = pts[i + 1];
+        const k = l ? Math.max(0, Math.min(1, ((q.x - a.x) * (b.x - a.x) + (q.y - a.y) * (b.y - a.y)) / (l * l))) : 0;
+        const e = Math.hypot(a.x + (b.x - a.x) * k - q.x, a.y + (b.y - a.y) * k - q.y);
+        if (e < best.e) best = { e, d: d0 + k * l };
+        d0 += l;
+      }
+      return best.d;
+    };
+    const end = total * p;
     const grow = 1 + 0.25 * glow;
     const head = 26 * grow, width = 9 * grow;
-    const neck = { x: b.x - Math.cos(ang) * head * 0.8, y: b.y - Math.sin(ang) * head * 0.8 };
-    ctx.lineCap = 'round';
-    for (const [lw, col] of [[width + 5, 'rgba(17,19,23,0.9)'], [width, ENEMY_COLOR]]) {
+    const cut = cross && crossK > 0 ? along(frameToScreen(...cross)) : Infinity;
+    // The polyline between lengths d0 and d1, through the corners in between.
+    const line = (d0, d1) => {
       ctx.beginPath();
+      const a = at(d0);
       ctx.moveTo(a.x, a.y);
-      ctx.lineTo(neck.x, neck.y);
-      ctx.lineWidth = lw;
-      ctx.strokeStyle = col;
-      ctx.stroke();
+      let d = 0;
+      for (const [i, l] of lens.entries()) {
+        d += l;
+        if (d > d0 && d < d1) ctx.lineTo(pts[i + 1].x, pts[i + 1].y);
+      }
+      const b = at(d1);
+      ctx.lineTo(b.x, b.y);
+    };
+    const stroke = (d0, d1, faded) => {
+      if (d1 <= d0) return;
+      ctx.save();
+      if (faded) {
+        ctx.globalAlpha *= 1 - 0.6 * crossK;
+        ctx.setLineDash([16, 12]);
+      }
+      for (const [lw, col] of [[width + 5, 'rgba(17,19,23,0.9)'], [width, color]]) {
+        line(d0, d1);
+        ctx.lineWidth = lw;
+        ctx.strokeStyle = col;
+        ctx.stroke();
+      }
+      ctx.restore();
+    };
+    ctx.lineCap = 'round';
+    ctx.lineJoin = 'round';
+    const neck = Math.max(end - head * 0.8, 0);
+    stroke(0, Math.min(neck, cut), false);
+    stroke(Math.max(0, cut), neck, true);
+    const b = at(end), n = at(Math.max(end - head, 0));
+    const ang = Math.atan2(b.y - n.y, b.x - n.x);
+    ctx.save();
+    if (end > cut) {
+      ctx.globalAlpha *= 1 - 0.6 * crossK;
+      ctx.setLineDash([8, 6]);
     }
     ctx.beginPath();
     ctx.moveTo(b.x, b.y);
@@ -71,11 +171,76 @@
       ctx.lineTo(b.x + Math.cos(t) * head * 1.15, b.y + Math.sin(t) * head * 1.15);
     }
     ctx.closePath();
-    ctx.fillStyle = ENEMY_COLOR;
+    ctx.fillStyle = color;
     ctx.lineWidth = 3;
     ctx.strokeStyle = 'rgba(17,19,23,0.9)';
     ctx.stroke();
     ctx.fill();
+    ctx.restore();
+    for (const m of marks) {
+      const q = frameToScreen(...m.at);
+      if (along(q) <= end + 0.5) mark(q, m.icon, color, m === marks[0] ? markGlow : 0);
+    }
+    if (cut < Infinity && cut <= end) crossMark(at(cut), crossK);
+    ctx.restore();
+  }
+
+  // A round badge on a route; 'up' (an up arrow) marks where the player took a lift up.
+  // glow 0..1 enlarges it in yellow with a halo (the arrow stopping there).
+  function mark(q, icon, color, glow = 0) {
+    const r = 17 * (1 + 0.35 * glow);
+    ctx.save();
+    ctx.setLineDash([]);
+    if (glow > 0) {
+      ctx.shadowColor = '#f5c518';
+      ctx.shadowBlur = 24 * glow;
+      ctx.beginPath();
+      ctx.arc(q.x, q.y, r + 8, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(245,197,24,${0.35 * glow})`;
+      ctx.fill();
+      color = '#f5c518';
+    }
+    ctx.beginPath();
+    ctx.arc(q.x, q.y, r, 0, Math.PI * 2);
+    ctx.fillStyle = 'rgba(17,19,23,0.92)';
+    ctx.fill();
+    ctx.lineWidth = 3;
+    ctx.strokeStyle = color;
+    ctx.stroke();
+    if (icon === 'up') {
+      const k = r / 17;
+      ctx.beginPath();
+      ctx.moveTo(q.x, q.y - 10 * k);
+      ctx.lineTo(q.x + 9 * k, q.y);
+      ctx.lineTo(q.x + 3.5 * k, q.y);
+      ctx.lineTo(q.x + 3.5 * k, q.y + 10 * k);
+      ctx.lineTo(q.x - 3.5 * k, q.y + 10 * k);
+      ctx.lineTo(q.x - 3.5 * k, q.y);
+      ctx.lineTo(q.x - 9 * k, q.y);
+      ctx.closePath();
+      ctx.fillStyle = '#fff';
+      ctx.fill();
+    }
+    ctx.restore();
+  }
+
+  // The X where a route was stopped, popping in as k goes 0 → 1.
+  function crossMark(q, k) {
+    const s = 16 * (k < 1 ? 0.6 + 0.4 * k + 0.25 * Math.sin(k * Math.PI) : 1);
+    ctx.save();
+    ctx.setLineDash([]);
+    ctx.globalAlpha = Math.min(1, k * 2);
+    ctx.lineCap = 'round';
+    for (const [lw, col] of [[13, 'rgba(17,19,23,0.95)'], [7, '#ff3b30']]) {
+      ctx.beginPath();
+      ctx.moveTo(q.x - s, q.y - s);
+      ctx.lineTo(q.x + s, q.y + s);
+      ctx.moveTo(q.x + s, q.y - s);
+      ctx.lineTo(q.x - s, q.y + s);
+      ctx.lineWidth = lw;
+      ctx.strokeStyle = col;
+      ctx.stroke();
+    }
     ctx.restore();
   }
 

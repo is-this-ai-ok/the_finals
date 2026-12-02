@@ -1,0 +1,2156 @@
+{
+ "matches": [
+  {
+   "start": 1728,
+   "finish": 2384,
+   "map": "Fortune Stadium.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 1 Round 1"
+   },
+   "events": [
+    {
+     "t": 1732,
+     "type": "spawn"
+    },
+    {
+     "t": 1782,
+     "type": "cashout_station"
+    },
+    {
+     "t": 1914,
+     "type": "vault"
+    },
+    {
+     "t": 1926,
+     "type": "cashout_station"
+    },
+    {
+     "t": 2136,
+     "type": "cashout_station"
+    },
+    {
+     "t": 2154,
+     "type": "vault"
+    }
+   ]
+  },
+  {
+   "start": 2448,
+   "finish": 3016,
+   "map": "Fortune Stadium.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 1 Round 2"
+   },
+   "events": [
+    {
+     "t": 2452,
+     "type": "spawn"
+    },
+    {
+     "t": 2716,
+     "type": "spawn"
+    }
+   ]
+  },
+  {
+   "start": 3096,
+   "finish": 3752,
+   "map": "Fortune Stadium.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 1 Final"
+   },
+   "events": [
+    {
+     "t": 3100,
+     "type": "spawn"
+    },
+    {
+     "t": 3200,
+     "type": "spawn"
+    },
+    {
+     "t": 3256,
+     "type": "spawn"
+    },
+    {
+     "t": 3288,
+     "type": "cashout_station"
+    },
+    {
+     "t": 3352,
+     "type": "spawn"
+    },
+    {
+     "t": 3455,
+     "type": "spawn"
+    },
+    {
+     "t": 3558,
+     "type": "cashout_station"
+    },
+    {
+     "t": 3566,
+     "type": "spawn"
+    },
+    {
+     "t": 3630,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 4494,
+   "finish": 5100,
+   "map": "Galaxy Estates.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Medium",
+    "specialization": "Dematerializer",
+    "weapon": "AKM",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "note": "Tournament 2 Round 1"
+   },
+   "events": [
+    {
+     "t": 4498,
+     "type": "spawn"
+    },
+    {
+     "t": 4692,
+     "type": "cashout_station"
+    },
+    {
+     "t": 4736,
+     "type": "spawn"
+    },
+    {
+     "t": 4770,
+     "type": "cashout_station"
+    },
+    {
+     "t": 4908,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 5183,
+   "finish": 5786,
+   "map": "Galaxy Estates.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Medium",
+    "specialization": "Dematerializer",
+    "weapon": "Cerberus 12GA",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "note": "Tournament 2, Round 2. Qualified."
+   },
+   "events": [
+    {
+     "t": 5186,
+     "type": "spawn"
+    },
+    {
+     "t": 5221,
+     "type": "vault"
+    },
+    {
+     "t": 5259,
+     "type": "cashout_station"
+    },
+    {
+     "t": 5406,
+     "type": "vault"
+    },
+    {
+     "t": 5530,
+     "type": "cashout_station"
+    },
+    {
+     "t": 5628,
+     "type": "vault"
+    },
+    {
+     "t": 5657,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 5866,
+   "finish": 6277,
+   "map": "Galaxy Estates.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Medium",
+    "specialization": "Dematerializer",
+    "weapon": "Cerberus 12GA",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "note": "Tournament 2, Final. Won the tournament (The Live Wires)."
+   },
+   "events": [
+    {
+     "t": 5869,
+     "type": "spawn"
+    },
+    {
+     "t": 5892,
+     "type": "vault"
+    },
+    {
+     "t": 5960,
+     "type": "cashout_station"
+    },
+    {
+     "t": 6046,
+     "type": "cashout_station"
+    },
+    {
+     "t": 6101,
+     "type": "vault"
+    },
+    {
+     "t": 6157,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 7071,
+   "finish": 7680,
+   "map": "Nozomi-Citadel.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "Recurve Bow",
+    "gadgets": [
+     "Gateway",
+     "Vanishing Bomb",
+     "Nullifier"
+    ],
+    "note": "Tournament 3, Round 1. Qualified."
+   },
+   "events": [
+    {
+     "t": 7074,
+     "type": "spawn"
+    },
+    {
+     "t": 7181,
+     "type": "cashout_station"
+    },
+    {
+     "t": 7269,
+     "type": "cashout_station"
+    },
+    {
+     "t": 7371,
+     "type": "spawn"
+    },
+    {
+     "t": 7453,
+     "type": "cashout_station"
+    },
+    {
+     "t": 7588,
+     "type": "cashout_station"
+    },
+    {
+     "t": 7663,
+     "type": "spawn"
+    }
+   ]
+  },
+  {
+   "start": 7796,
+   "finish": 8400,
+   "map": "Nozomi-Citadel.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "Recurve Bow",
+    "gadgets": [
+     "Gateway",
+     "Vanishing Bomb",
+     "Nullifier"
+    ],
+    "note": "Tournament 3, Round 2. Qualified."
+   },
+   "events": [
+    {
+     "t": 7799,
+     "type": "spawn"
+    },
+    {
+     "t": 7820,
+     "type": "vault"
+    },
+    {
+     "t": 7849,
+     "type": "cashout_station"
+    },
+    {
+     "t": 7982,
+     "type": "vault"
+    },
+    {
+     "t": 8029,
+     "type": "cashout_station"
+    },
+    {
+     "t": 8224,
+     "type": "cashout_station"
+    },
+    {
+     "t": 8377,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 8483,
+   "finish": 8880,
+   "map": "Nozomi-Citadel.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Gateway",
+     "Vanishing Bomb",
+     "Nullifier"
+    ],
+    "note": "Tournament 3, Final."
+   },
+   "events": [
+    {
+     "t": 8486,
+     "type": "spawn"
+    },
+    {
+     "t": 8510,
+     "type": "vault"
+    },
+    {
+     "t": 8537,
+     "type": "cashout_station"
+    },
+    {
+     "t": 8763,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 9016,
+   "finish": 9567,
+   "map": "Las Vegas.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 4, Round 1. Qualified."
+   },
+   "events": [
+    {
+     "t": 9019,
+     "type": "spawn"
+    },
+    {
+     "t": 9028,
+     "type": "vault"
+    },
+    {
+     "t": 9206,
+     "type": "cashout_station"
+    },
+    {
+     "t": 9313,
+     "type": "vault"
+    }
+   ]
+  },
+  {
+   "start": 9735,
+   "finish": 10302,
+   "map": "Las Vegas.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 4, Round 2. Qualified."
+   },
+   "events": [
+    {
+     "t": 9738,
+     "type": "spawn"
+    },
+    {
+     "t": 9777,
+     "type": "cashout_station"
+    },
+    {
+     "t": 9877,
+     "type": "cashout_station"
+    },
+    {
+     "t": 9986,
+     "type": "cashout_station"
+    },
+    {
+     "t": 10056,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 10396,
+   "finish": 10812,
+   "map": "Las Vegas.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 4, Final."
+   },
+   "events": [
+    {
+     "t": 10399,
+     "type": "spawn"
+    },
+    {
+     "t": 10435,
+     "type": "vault"
+    },
+    {
+     "t": 10474,
+     "type": "cashout_station"
+    },
+    {
+     "t": 10552,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 11045,
+   "finish": 11636,
+   "map": "Galaxy Estates.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Medium",
+    "specialization": "Dematerializer",
+    "weapon": "Cerberus 12GA",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "note": "Tournament 5, Round 1. Qualified."
+   },
+   "events": [
+    {
+     "t": 11048,
+     "type": "spawn"
+    },
+    {
+     "t": 11061,
+     "type": "vault"
+    },
+    {
+     "t": 11131,
+     "type": "cashout_station"
+    },
+    {
+     "t": 11289,
+     "type": "vault"
+    },
+    {
+     "t": 11342,
+     "type": "cashout_station"
+    },
+    {
+     "t": 11462,
+     "type": "spawn"
+    },
+    {
+     "t": 11480,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 11758,
+   "finish": 12361,
+   "map": "Galaxy Estates.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Medium",
+    "specialization": "Dematerializer",
+    "weapon": "Cerberus 12GA",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "note": "Tournament 5, Round 2. Qualified."
+   },
+   "events": [
+    {
+     "t": 11761,
+     "type": "spawn"
+    },
+    {
+     "t": 11771,
+     "type": "vault"
+    },
+    {
+     "t": 11847,
+     "type": "cashout_station"
+    },
+    {
+     "t": 11919,
+     "type": "cashout_station"
+    },
+    {
+     "t": 11984,
+     "type": "vault"
+    },
+    {
+     "t": 12106,
+     "type": "cashout_station"
+    },
+    {
+     "t": 12185,
+     "type": "spawn"
+    },
+    {
+     "t": 12200,
+     "type": "vault"
+    },
+    {
+     "t": 12230,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 12442,
+   "finish": 12866,
+   "map": "Galaxy Estates.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Medium",
+    "specialization": "Dematerializer",
+    "weapon": "Cerberus 12GA",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "note": "Tournament 5, Final."
+   },
+   "events": [
+    {
+     "t": 12445,
+     "type": "spawn"
+    },
+    {
+     "t": 12445,
+     "type": "vault"
+    },
+    {
+     "t": 12516,
+     "type": "cashout_station"
+    },
+    {
+     "t": 12662,
+     "type": "vault"
+    },
+    {
+     "t": 12726,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 13035,
+   "finish": 13577,
+   "map": "Skyway Stadium.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "RPG-7",
+     "Anti-Gravity Cube",
+     "Dome Shield"
+    ],
+    "note": "Tournament 6 (Skyway Stadium), Round 1. Qualified."
+   },
+   "events": [
+    {
+     "t": 13035.0,
+     "type": "spawn"
+    },
+    {
+     "t": 13042.0,
+     "type": "vault"
+    },
+    {
+     "t": 13082.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 13279.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 13460.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 13533.0,
+     "type": "vault"
+    }
+   ]
+  },
+  {
+   "start": 13746,
+   "finish": 14348,
+   "map": "Skyway Stadium.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "RPG-7",
+     "Anti-Gravity Cube",
+     "Dome Shield"
+    ],
+    "note": "Tournament 6, Round 2. Qualified."
+   },
+   "events": [
+    {
+     "t": 13746.0,
+     "type": "spawn"
+    },
+    {
+     "t": 13758.0,
+     "type": "vault"
+    },
+    {
+     "t": 13798.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 14030.0,
+     "type": "vault"
+    },
+    {
+     "t": 14075.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 14178.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 14274.0,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 14431,
+   "finish": 14805,
+   "map": "Skyway Stadium.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "RPG-7",
+     "Anti-Gravity Cube",
+     "Dome Shield"
+    ],
+    "note": "Tournament 6, Final. Won (The Big Splash, tournament winners)."
+   },
+   "events": [
+    {
+     "t": 14431.0,
+     "type": "spawn"
+    },
+    {
+     "t": 14448.0,
+     "type": "vault"
+    },
+    {
+     "t": 14487.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 14626.0,
+     "type": "vault"
+    },
+    {
+     "t": 14682.0,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 15057,
+   "finish": 15652,
+   "map": "Fortune Stadium.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Medium",
+    "specialization": "Dematerializer",
+    "weapon": "AKM",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "note": "Tournament 7 (Fortune Stadium), Round 1. Qualified."
+   },
+   "events": [
+    {
+     "t": 15057.0,
+     "type": "spawn"
+    },
+    {
+     "t": 15137.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 15278.0,
+     "type": "spawn"
+    },
+    {
+     "t": 15320.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 15503.0,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 15748,
+   "finish": 16351,
+   "map": "Fortune Stadium.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Medium",
+    "specialization": "Dematerializer",
+    "weapon": "AKM",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "note": "Tournament 7, Round 2. Qualified."
+   },
+   "events": [
+    {
+     "t": 15748.0,
+     "type": "spawn"
+    },
+    {
+     "t": 15756.0,
+     "type": "vault"
+    },
+    {
+     "t": 15801.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 16074.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 16157.0,
+     "type": "vault"
+    },
+    {
+     "t": 16224.0,
+     "type": "spawn"
+    },
+    {
+     "t": 16264.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 16340.0,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 16441,
+   "finish": 16843,
+   "map": "Fortune Stadium.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Medium",
+    "specialization": "Dematerializer",
+    "weapon": "AKM",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "note": "Tournament 7, Final. Won (The Ultra-Rares, tournament winners)."
+   },
+   "events": [
+    {
+     "t": 16441.0,
+     "type": "spawn"
+    },
+    {
+     "t": 16459.0,
+     "type": "vault"
+    },
+    {
+     "t": 16525.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 16668.0,
+     "type": "vault"
+    },
+    {
+     "t": 16764.0,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 16989,
+   "finish": 17579,
+   "map": "Fangwai City.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 8 (Fangwai City), Round 1. Qualified."
+   },
+   "events": [
+    {
+     "t": 16989.0,
+     "type": "spawn"
+    },
+    {
+     "t": 17017.0,
+     "type": "vault"
+    },
+    {
+     "t": 17051.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 17105.0,
+     "type": "spawn"
+    },
+    {
+     "t": 17173.0,
+     "type": "spawn"
+    },
+    {
+     "t": 17199.0,
+     "type": "vault"
+    },
+    {
+     "t": 17243.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 17447.0,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 17665,
+   "finish": 18270,
+   "map": "Fangwai City.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 8, Round 2. Qualified."
+   },
+   "events": [
+    {
+     "t": 17665.0,
+     "type": "spawn"
+    },
+    {
+     "t": 17673.0,
+     "type": "vault"
+    },
+    {
+     "t": 17716.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 17919.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 18085.0,
+     "type": "vault"
+    },
+    {
+     "t": 18142.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 18227.0,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 18349,
+   "finish": 18781,
+   "map": "Fangwai City.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 8, Final. Won (The Retros, tournament winners)."
+   },
+   "events": [
+    {
+     "t": 18349.0,
+     "type": "spawn"
+    },
+    {
+     "t": 18444.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 18509.0,
+     "type": "spawn"
+    },
+    {
+     "t": 18659.0,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 18948,
+   "finish": 19506,
+   "map": "Bernal.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Medium",
+    "specialization": "Dematerializer",
+    "weapon": "Cerberus 12GA",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "note": "Tournament 9 (Bernal), Round 1. Qualified."
+   },
+   "events": [
+    {
+     "t": 18948.0,
+     "type": "spawn"
+    },
+    {
+     "t": 19018.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 19077.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 19150.0,
+     "type": "vault"
+    },
+    {
+     "t": 19181.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 19324.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 19417.0,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 19639,
+   "finish": 20211,
+   "map": "Bernal.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Medium",
+    "specialization": "Dematerializer",
+    "weapon": "Cerberus 12GA",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "note": "Tournament 9, Round 2. Qualified."
+   },
+   "events": [
+    {
+     "t": 19639.0,
+     "type": "spawn"
+    },
+    {
+     "t": 19668.0,
+     "type": "vault"
+    },
+    {
+     "t": 19695.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 19891.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 20083.0,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 20333,
+   "finish": 20944,
+   "map": "Bernal.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Medium",
+    "specialization": "Dematerializer",
+    "weapon": "Cerberus 12GA",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "note": "Tournament 9, Final. Won (The Kingfish, tournament winners)."
+   },
+   "events": [
+    {
+     "t": 20333.0,
+     "type": "spawn"
+    },
+    {
+     "t": 20364.0,
+     "type": "vault"
+    },
+    {
+     "t": 20395.0,
+     "type": "spawn"
+    },
+    {
+     "t": 20415.0,
+     "type": "cashout_station"
+    },
+    {
+     "t": 20527.0,
+     "type": "spawn"
+    },
+    {
+     "t": 20543.0,
+     "type": "vault"
+    },
+    {
+     "t": 20780.0,
+     "type": "vault"
+    },
+    {
+     "t": 20822.0,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 21162,
+   "finish": 21753,
+   "map": "Seoul.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 10, Round 1. Qualified."
+   },
+   "events": [
+    {
+     "t": 21164,
+     "type": "spawn"
+    },
+    {
+     "t": 21214,
+     "type": "cashout_station"
+    },
+    {
+     "t": 21482,
+     "type": "cashout_station"
+    },
+    {
+     "t": 21578,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 21862,
+   "finish": 22466,
+   "map": "Seoul.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "LH1",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 10, Round 2. Qualified."
+   },
+   "events": [
+    {
+     "t": 21864,
+     "type": "spawn"
+    },
+    {
+     "t": 22100,
+     "type": "spawn"
+    },
+    {
+     "t": 22382,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 22554,
+   "finish": 22960,
+   "map": "Seoul.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "LH1",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 10, Final. Won the tournament (The Overdogs)."
+   },
+   "events": [
+    {
+     "t": 22556,
+     "type": "spawn"
+    },
+    {
+     "t": 22652,
+     "type": "cashout_station"
+    },
+    {
+     "t": 22839,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 23689,
+   "finish": 24292,
+   "map": "Fangwai City.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 11, Round 1. Qualified."
+   },
+   "events": [
+    {
+     "t": 23691,
+     "type": "spawn"
+    },
+    {
+     "t": 24242,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 24379,
+   "finish": 24979,
+   "map": "Fangwai City.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 11, Round 2. Qualified."
+   },
+   "events": [
+    {
+     "t": 24381,
+     "type": "spawn"
+    },
+    {
+     "t": 24613.5,
+     "type": "spawn"
+    },
+    {
+     "t": 24930.5,
+     "type": "spawn"
+    }
+   ]
+  },
+  {
+   "start": 25062,
+   "finish": 25506,
+   "map": "Fangwai City.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 11, Final. Won the tournament (The Overdogs)."
+   },
+   "events": [
+    {
+     "t": 25064,
+     "type": "spawn"
+    },
+    {
+     "t": 25386,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 25943,
+   "finish": 26526,
+   "map": "Bernal.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 12, Round 1. Qualified.",
+    "unsure": [
+     "specialization"
+    ]
+   },
+   "events": [
+    {
+     "t": 25945,
+     "type": "spawn"
+    },
+    {
+     "t": 25996,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 26606,
+   "finish": 27203,
+   "map": "Bernal.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 12, Round 2. Qualified.",
+    "unsure": [
+     "specialization"
+    ]
+   },
+   "events": [
+    {
+     "t": 26608,
+     "type": "spawn"
+    },
+    {
+     "t": 26676.5,
+     "type": "spawn"
+    },
+    {
+     "t": 27037,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 27291,
+   "finish": 27801,
+   "map": "Bernal.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 12, Final. Won the tournament (The Retros)."
+   },
+   "events": [
+    {
+     "t": 27293,
+     "type": "spawn"
+    },
+    {
+     "t": 27382,
+     "type": "spawn"
+    },
+    {
+     "t": 27436,
+     "type": "cashout_station"
+    },
+    {
+     "t": 27770,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 28263,
+   "finish": 28862,
+   "map": "Fortune Stadium.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "RPG-7",
+     "Pyro Mine",
+     "Dome Shield"
+    ],
+    "note": "Tournament 13, Round 1. Qualified."
+   },
+   "events": [
+    {
+     "t": 28265,
+     "type": "spawn"
+    }
+   ]
+  },
+  {
+   "start": 28951,
+   "finish": 29527,
+   "map": "Fortune Stadium.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "RPG-7",
+     "Pyro Mine",
+     "Dome Shield"
+    ],
+    "note": "Tournament 13, Round 2. Qualified."
+   },
+   "events": [
+    {
+     "t": 28953,
+     "type": "spawn"
+    },
+    {
+     "t": 29010,
+     "type": "cashout_station"
+    },
+    {
+     "t": 29231,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 29619,
+   "finish": 30018,
+   "map": "Fortune Stadium.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "RPG-7",
+     "Pyro Mine",
+     "Dome Shield"
+    ],
+    "note": "Tournament 13, Final. Won the tournament (The Big Splash)."
+   },
+   "events": [
+    {
+     "t": 29621,
+     "type": "spawn"
+    }
+   ]
+  },
+  {
+   "start": 30778,
+   "finish": 31376,
+   "map": "Galaxy Estates.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "RPG-7",
+     "Pyro Mine",
+     "Dome Shield"
+    ],
+    "note": "Tournament 14, Round 1. Qualified."
+   },
+   "events": [
+    {
+     "t": 30780,
+     "type": "spawn"
+    },
+    {
+     "t": 30794,
+     "type": "vault"
+    },
+    {
+     "t": 30840,
+     "type": "cashout_station"
+    },
+    {
+     "t": 31002,
+     "type": "vault"
+    },
+    {
+     "t": 31150,
+     "type": "cashout_station"
+    },
+    {
+     "t": 31176,
+     "type": "cashout_station"
+    },
+    {
+     "t": 31362,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 31465,
+   "finish": 32034,
+   "map": "Galaxy Estates.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "RPG-7",
+     "Pyro Mine",
+     "Dome Shield"
+    ],
+    "note": "Tournament 14, Round 2. Qualified."
+   },
+   "events": [
+    {
+     "t": 31467,
+     "type": "spawn"
+    },
+    {
+     "t": 31548,
+     "type": "cashout_station"
+    },
+    {
+     "t": 31692,
+     "type": "vault"
+    },
+    {
+     "t": 31722,
+     "type": "cashout_station"
+    },
+    {
+     "t": 31846,
+     "type": "cashout_station"
+    },
+    {
+     "t": 31872,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 32114,
+   "finish": 32772,
+   "map": "Galaxy Estates.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "RPG-7",
+     "Pyro Mine",
+     "Dome Shield"
+    ],
+    "note": "Tournament 14, Final. Tournament winners (The Shock & Awe)."
+   },
+   "events": [
+    {
+     "t": 32116,
+     "type": "spawn"
+    },
+    {
+     "t": 32136,
+     "type": "vault"
+    },
+    {
+     "t": 32213,
+     "type": "spawn"
+    },
+    {
+     "t": 32280,
+     "type": "cashout_station"
+    },
+    {
+     "t": 32325,
+     "type": "spawn"
+    },
+    {
+     "t": 32454,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 33604,
+   "finish": 34193,
+   "map": "Nozomi-Citadel.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 15, Round 1. Qualified."
+   },
+   "events": [
+    {
+     "t": 33606,
+     "type": "spawn"
+    },
+    {
+     "t": 33624,
+     "type": "vault"
+    },
+    {
+     "t": 33678,
+     "type": "cashout_station"
+    },
+    {
+     "t": 33774,
+     "type": "cashout_station"
+    },
+    {
+     "t": 34050,
+     "type": "cashout_station"
+    },
+    {
+     "t": 34140,
+     "type": "cashout_station"
+    },
+    {
+     "t": 34190,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 34304,
+   "finish": 34886,
+   "map": "Nozomi-Citadel.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 15, Round 2. Qualified."
+   },
+   "events": [
+    {
+     "t": 34306,
+     "type": "spawn"
+    },
+    {
+     "t": 34356,
+     "type": "cashout_station"
+    },
+    {
+     "t": 34488,
+     "type": "cashout_station"
+    },
+    {
+     "t": 34656,
+     "type": "cashout_station"
+    },
+    {
+     "t": 34674,
+     "type": "vault"
+    },
+    {
+     "t": 34754,
+     "type": "spawn"
+    },
+    {
+     "t": 34800,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 34966,
+   "finish": 35437,
+   "map": "Nozomi-Citadel.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 15, Final. Tournament winners (The Retros). Switched to XP-54 late in the match (~35400)."
+   },
+   "events": [
+    {
+     "t": 34968,
+     "type": "spawn"
+    },
+    {
+     "t": 35010,
+     "type": "vault"
+    },
+    {
+     "t": 35066,
+     "type": "spawn"
+    },
+    {
+     "t": 35246,
+     "type": "spawn"
+    },
+    {
+     "t": 35316,
+     "type": "cashout_station"
+    },
+    {
+     "t": 35418,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 35954,
+   "finish": 36497,
+   "map": "SYS-HORIZON.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 16, Round 1. Qualified. HUD shows XP-54 (earlier pass had ARN-220)."
+   },
+   "events": [
+    {
+     "t": 35956,
+     "type": "spawn"
+    },
+    {
+     "t": 35966,
+     "type": "vault"
+    },
+    {
+     "t": 36133,
+     "type": "spawn"
+    },
+    {
+     "t": 36222,
+     "type": "cashout_station"
+    },
+    {
+     "t": 36318,
+     "type": "cashout_station"
+    },
+    {
+     "t": 36452,
+     "type": "vault"
+    }
+   ]
+  },
+  {
+   "start": 36674,
+   "finish": 37275,
+   "map": "SYS-HORIZON.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 16, Round 2. Qualified."
+   },
+   "events": [
+    {
+     "t": 36676,
+     "type": "spawn"
+    },
+    {
+     "t": 36732,
+     "type": "cashout_station"
+    },
+    {
+     "t": 36996,
+     "type": "cashout_station"
+    },
+    {
+     "t": 37190,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 37352,
+   "finish": 38004,
+   "map": "SYS-HORIZON.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Gateway",
+     "Glitch Grenade",
+     "Nullifier"
+    ],
+    "note": "Tournament 16, Final. Tournament winners (The Vogues)."
+   },
+   "events": [
+    {
+     "t": 37354,
+     "type": "spawn"
+    },
+    {
+     "t": 37368,
+     "type": "vault"
+    },
+    {
+     "t": 37415,
+     "type": "spawn"
+    },
+    {
+     "t": 37458,
+     "type": "cashout_station"
+    },
+    {
+     "t": 37504,
+     "type": "spawn"
+    },
+    {
+     "t": 37530,
+     "type": "cashout_station"
+    },
+    {
+     "t": 37746,
+     "type": "cashout_station"
+    },
+    {
+     "t": 37830,
+     "type": "vault"
+    }
+   ]
+  },
+  {
+   "start": 38892,
+   "finish": 39495,
+   "map": "Bernal.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "RPG-7",
+     "Pyro Mine",
+     "Dome Shield"
+    ],
+    "note": "Tournament 17, Knockout Round 1 (Bernal 2024, foggy day). Qualified."
+   },
+   "events": [
+    {
+     "t": 38894,
+     "type": "spawn"
+    },
+    {
+     "t": 38988,
+     "type": "cashout_station"
+    },
+    {
+     "t": 39165,
+     "type": "vault"
+    },
+    {
+     "t": 39204,
+     "type": "cashout_station"
+    },
+    {
+     "t": 39402,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 39584,
+   "finish": 40187,
+   "map": "Bernal.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "RPG-7",
+     "Pyro Mine",
+     "Dome Shield"
+    ],
+    "note": "Tournament 17, Knockout Round 2 (Bernal 2024, clear night). Qualified."
+   },
+   "events": [
+    {
+     "t": 39585,
+     "type": "spawn"
+    },
+    {
+     "t": 39600,
+     "type": "vault"
+    },
+    {
+     "t": 39666,
+     "type": "cashout_station"
+    },
+    {
+     "t": 39810,
+     "type": "vault"
+    },
+    {
+     "t": 39972,
+     "type": "cashout_station"
+    },
+    {
+     "t": 40104,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 40274,
+   "finish": 40679,
+   "map": "Bernal.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "RPG-7",
+     "Pyro Mine",
+     "Dome Shield"
+    ],
+    "note": "Tournament 17, Final Round (Bernal 2024, sunny). Tournament winners (The Powerhouses)."
+   },
+   "events": [
+    {
+     "t": 40275,
+     "type": "spawn"
+    },
+    {
+     "t": 40362,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 41066,
+   "finish": 41669,
+   "map": "Seoul.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "RPG-7",
+     "Pyro Mine",
+     "Dome Shield"
+    ],
+    "note": "Tournament 18, Knockout Round 1 (Seoul 2023, clear night, moving platforms). Team wipe at ~41508, redeploy 41532. Qualified."
+   },
+   "events": [
+    {
+     "t": 41067,
+     "type": "spawn"
+    },
+    {
+     "t": 41166,
+     "type": "cashout_station"
+    },
+    {
+     "t": 41406,
+     "type": "cashout_station"
+    },
+    {
+     "t": 41532,
+     "type": "spawn"
+    },
+    {
+     "t": 41640,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 41765,
+   "finish": 42368,
+   "map": "Seoul.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "RPG-7",
+     "Pyro Mine",
+     "Dome Shield"
+    ],
+    "note": "Tournament 18, Knockout Round 2 (Seoul 2023, sunny). Two team wipes (redeploy 42070 and 42126). Qualified."
+   },
+   "events": [
+    {
+     "t": 41766,
+     "type": "spawn"
+    },
+    {
+     "t": 41850,
+     "type": "cashout_station"
+    },
+    {
+     "t": 42006,
+     "type": "vault"
+    },
+    {
+     "t": 42070,
+     "type": "spawn"
+    },
+    {
+     "t": 42126,
+     "type": "spawn"
+    },
+    {
+     "t": 42256,
+     "type": "vault"
+    },
+    {
+     "t": 42270,
+     "type": "cashout_station"
+    }
+   ]
+  },
+  {
+   "start": 42457,
+   "finish": 42899.5,
+   "map": "Seoul.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "RPG-7",
+     "Pyro Mine",
+     "Dome Shield"
+    ],
+    "note": "Tournament 18, Final Round (Seoul 2023, fog, under construction). Two team wipes (redeploy 42555 and 42608). VOD ends mid-match at 42899.5; finish is the last gameplay frame, not the real end of the match."
+   },
+   "events": [
+    {
+     "t": 42458,
+     "type": "spawn"
+    },
+    {
+     "t": 42555,
+     "type": "spawn"
+    },
+    {
+     "t": 42608,
+     "type": "spawn"
+    },
+    {
+     "t": 42660,
+     "type": "cashout_station"
+    },
+    {
+     "t": 42816,
+     "type": "cashout_station"
+    }
+   ]
+  }
+ ]
+}

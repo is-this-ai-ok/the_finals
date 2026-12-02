@@ -1,0 +1,319 @@
+0:00:10 Start
+0:00:12 Spawn
+0:03:12 Vault
+0:05:48 Vault
+0:08:44 Finish
+0:11:24 Start
+0:11:26 Spawn
+0:14:30 Vault
+0:14:56 Cashout Station
+0:20:44 Finish
+0:22:24 Start
+0:22:26 Spawn
+0:22:36 Vault
+0:24:01 Spawn
+0:25:56 Cashout Station
+0:29:18 Vault
+0:29:38 Cashout Station
+0:30:54 Vault
+0:32:14 Finish
+0:42:12 Start
+0:42:14 Spawn
+0:43:41 Spawn
+0:46:04 Vault
+0:50:46 Finish
+0:53:38 Start
+0:53:40 Spawn
+0:57:28 Cashout Station
+0:59:10 Cashout Station
+0:59:24 Vault
+1:00:28 Cashout Station
+1:02:14 Finish
+1:03:44 Start
+1:03:46 Spawn
+1:03:50 Vault
+1:04:37 Spawn
+1:05:00 Vault
+1:05:58 Cashout Station
+1:07:28 Vault
+1:07:42 Cashout Station
+1:09:42 Cashout Station
+1:09:56 Finish
+1:19:48 Start
+1:19:50 Spawn
+1:19:58 Vault
+1:20:50 Cashout Station
+1:23:14 Vault
+1:24:38 Cashout Station
+1:26:10 Vault
+1:28:08 Cashout Station
+1:29:30 Finish
+1:31:02 Start
+1:31:04 Spawn
+1:34:28 Cashout Station
+1:37:01 Spawn
+1:37:22 Cashout Station
+1:38:31 Spawn
+1:38:48 Cashout Station
+1:40:42 Finish
+1:42:08 Start
+1:42:10 Spawn
+1:42:40 Cashout Station
+1:42:52 Vault
+1:44:48 Cashout Station
+1:45:24 Vault
+1:48:38 Finish
+1:53:08 Start
+1:53:10 Spawn
+1:53:10 Vault
+1:54:12 Cashout Station
+2:00:48 Finish
+2:04:02 Start
+2:04:04 Spawn
+2:07:02 Vault
+2:09:56 Vault
+2:11:58 Cashout Station
+2:12:22 Finish
+2:13:54 Start
+2:13:56 Spawn
+2:13:58 Cashout Station
+2:14:26 Vault
+2:15:48 Cashout Station
+2:17:12 Vault
+2:17:32 Cashout Station
+2:18:28 Cashout Station
+2:19:10 Finish
+2:32:06 Start
+2:32:08 Spawn
+2:32:44 Vault
+2:33:02 Cashout Station
+2:33:56 Cashout Station
+2:35:28 Vault
+2:37:08 Cashout Station
+2:38:44 Vault
+2:41:40 Vault
+2:42:14 Finish
+2:43:38 Start
+2:43:40 Spawn
+2:44:20 Vault
+2:46:20 Vault
+2:47:06 Cashout Station
+2:49:32 Vault
+2:51:48 Finish
+2:59:12 Start
+2:59:14 Spawn
+2:59:26 Vault
+3:03:14 Cashout Station
+3:04:56 Vault
+3:05:16 Cashout Station
+3:07:52 Cashout Station
+3:08:33 Spawn
+3:08:56 Cashout Station
+3:09:04 Finish
+3:10:54 Start
+3:10:56 Spawn
+3:11:22 Cashout Station
+3:12:06 Vault
+3:14:14 Vault
+3:14:24 Cashout Station
+3:16:54 Vault
+3:17:04 Cashout Station
+3:18:32 Cashout Station
+3:20:04 Finish
+3:21:34 Start
+3:21:36 Spawn
+3:25:38 Spawn
+3:26:04 Vault
+3:26:42 Cashout Station
+3:27:58 Finish
+3:34:36 Start
+3:34:38 Spawn
+3:34:50 Vault
+3:35:32 Cashout Station
+3:38:02 Vault
+3:38:22 Cashout Station
+3:40:38 Vault
+3:40:54 Cashout Station
+3:42:12 Cashout Station
+3:45:06 Finish
+3:46:38 Start
+3:46:40 Spawn
+3:46:46 Vault
+3:49:32 Vault
+3:49:44 Cashout Station
+3:53:02 Vault
+3:53:08 Cashout Station
+3:55:28 Finish
+3:58:38 Start
+3:58:40 Spawn
+3:58:48 Cashout Station
+3:58:52 Vault
+4:02:02 Vault
+4:02:18 Cashout Station
+4:04:50 Finish
+4:12:36 Start
+4:12:38 Spawn
+4:14:00 Cashout Station
+4:16:52 Vault
+4:18:00 Cashout Station
+4:18:54 Vault
+4:19:18 Cashout Station
+4:22:48 Finish
+4:24:20 Start
+4:24:22 Spawn
+4:24:32 Vault
+4:24:56 Cashout Station
+4:25:44 Vault
+4:26:40 Cashout Station
+4:27:06 Vault
+4:27:46 Cashout Station
+4:30:24 Vault
+4:30:54 Spawn
+4:31:42 Cashout Station
+4:32:58 Finish
+4:34:26 Start
+4:34:28 Spawn
+4:34:40 Vault
+4:35:06 Cashout Station
+4:37:40 Vault
+4:37:46 Cashout Station
+4:40:10 Cashout Station
+4:40:28 Finish
+4:48:46 Start
+4:48:48 Spawn
+4:49:26 Vault
+4:50:06 Cashout Station
+4:54:54 Cashout Station
+4:55:34 Vault
+4:55:52 Cashout Station
+4:57:52 Cashout Station
+4:58:16 Finish
+4:59:50 Start
+4:59:52 Spawn
+4:59:58 Cashout Station
+5:00:06 Vault
+5:01:46 Cashout Station
+5:03:04 Cashout Station
+5:03:08 Vault
+5:05:12 Cashout Station
+5:07:24 Cashout Station
+5:08:34 Finish
+5:10:04 Start
+5:10:06 Spawn
+5:11:24 Cashout Station
+5:12:06 Cashout Station
+5:13:50 Vault
+5:14:32 Cashout Station
+5:16:34 Finish
+5:23:00 Start
+5:23:02 Spawn
+5:23:54 Cashout Station
+5:27:12 Cashout Station
+5:28:14 Spawn
+5:31:52 Finish
+5:34:06 Start
+5:34:08 Spawn
+5:40:06 Cashout Station
+5:41:18 Cashout Station
+5:43:04 Cashout Station
+5:43:46 Finish
+5:45:04 Start
+5:45:06 Spawn
+5:46:26 Cashout Station
+5:49:04 Vault
+5:50:33 Spawn
+5:51:25 Spawn
+5:52:00 Cashout Station
+5:52:30 Finish
+6:03:12 Start
+6:03:14 Spawn
+6:03:36 Vault
+6:04:02 Cashout Station
+6:06:32 Cashout Station
+6:07:47 Spawn
+6:08:04 Cashout Station
+6:10:49 Spawn
+6:10:54 Cashout Station
+6:13:12 Finish
+6:19:40 Start
+6:19:42 Spawn
+6:19:56 Vault
+6:20:16 Cashout Station
+6:22:54 Vault
+6:24:08 Cashout Station
+6:25:56 Vault
+6:26:20 Cashout Station
+6:28:40 Finish
+6:31:18 Start
+6:31:20 Spawn
+6:33:32 Cashout Station
+6:34:46 Vault
+6:35:14 Cashout Station
+6:37:20 Vault
+6:38:34 Cashout Station
+6:40:28 Finish
+6:42:08 Start
+6:42:10 Spawn
+6:42:22 Vault
+6:43:25 Spawn
+6:44:35 Spawn
+6:45:02 Cashout Station
+6:45:40 Vault
+6:45:56 Cashout Station
+6:46:54 Cashout Station
+6:49:14 Spawn
+6:49:40 Vault
+6:50:22 Cashout Station
+6:52:36 Finish
+7:00:14 Start
+7:00:16 Spawn
+7:00:22 Cashout Station
+7:00:38 Vault
+7:02:36 Cashout Station
+7:03:48 Vault
+7:04:02 Cashout Station
+7:05:31 Spawn
+7:06:38 Cashout Station
+7:09:08 Cashout Station
+7:09:16 Finish
+7:10:50 Start
+7:10:52 Spawn
+7:11:02 Vault
+7:11:16 Cashout Station
+7:13:51 Spawn
+7:14:42 Cashout Station
+7:17:08 Vault
+7:17:26 Cashout Station
+7:19:30 Finish
+7:21:04 Start
+7:21:06 Spawn
+7:21:48 Vault
+7:22:08 Cashout Station
+7:24:16 Spawn
+7:25:24 Cashout Station
+7:26:10 Spawn
+7:26:38 Cashout Station
+7:26:48 Finish
+7:29:34 Start
+7:29:36 Spawn
+7:29:44 Vault
+7:30:24 Cashout Station
+7:35:46 Vault
+7:38:48 Cashout Station
+7:40:02 Finish
+7:41:34 Start
+7:41:36 Spawn
+7:41:44 Cashout Station
+7:41:46 Vault
+7:43:12 Cashout Station
+7:44:40 Vault
+7:49:26 Vault
+7:51:52 Finish
+7:53:30 Start
+7:53:32 Spawn
+7:53:46 Vault
+7:56:04 Cashout Station
+7:57:08 Vault
+7:57:48 Cashout Station
+7:59:20 Cashout Station
+7:59:44 Finish

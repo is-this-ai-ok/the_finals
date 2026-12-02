@@ -1,0 +1,315 @@
+{
+  "vod": "2026-11-25_yt_RBOcoevyM50",
+  "match": 5,
+  "map": "Las Vegas.webp",
+  "types": [],
+  "volume": 0,
+  "music": "shorts/music/here-we-go.mp3",
+  "musicVolume": 0.16,
+  "musicGapVolume": 0.45,
+  "musicNote": "Here We Go (PRIME TIME Edition), Embark Studios: https://www.youtube.com/watch?v=eXw2WU_aj28",
+  "captionTop": 1380,
+  "captionSize": 68,
+  "headers": {
+    "clip": {
+      "logo": "vod_review/logos/lycommit.png",
+      "round": true,
+      "text": "Clips from commit",
+      "sub": "youtube.com/@lycommit"
+    },
+    "map": {
+      "logo": "vod_review/logos/ape-squad.png",
+      "text": "Map by Ape Squad",
+      "sub": "apesquad.org/maps"
+    }
+  },
+  "views": {
+    "overview": {
+      "x0": -1752,
+      "x1": 1752,
+      "y0": -2088,
+      "y1": 1858
+    },
+    "cs15": {
+      "x0": 356,
+      "x1": 1616,
+      "y0": 210,
+      "y1": 1629
+    },
+    "spawns": {
+      "x0": -750,
+      "x1": 1752,
+      "y0": -782,
+      "y1": 2036
+    }
+  },
+  "iconLabels": {
+    "mx2yh5fh4u5bp": "Take high ground"
+  },
+  "scenes": [
+    {
+      "type": "map",
+      "view": "overview",
+      "dur": 2.5,
+      "show": [
+        "mx2yblit2ypxu"
+      ],
+      "hilite": "mx2yblit2ypxu",
+      "note": "Map 1: full Las Vegas, Cashout Station 15",
+      "vo": [
+        [
+          0.5,
+          2.73
+        ]
+      ]
+    },
+    {
+      "type": "zoom",
+      "dur": 3,
+      "move": 2,
+      "from": "overview",
+      "to": "cs15",
+      "show": [
+        "mx2yblit2ypxu"
+      ],
+      "hilite": "mx2yblit2ypxu",
+      "note": "Map 2: cashout on the right and bottom thirds",
+      "vo": [
+        [
+          3.13,
+          5.42
+        ]
+      ]
+    },
+    {
+      "type": "clip",
+      "t": 1048.3,
+      "pre": 0,
+      "post": 28,
+      "note": "High ground: 9:05:03–9:05:31, commit takes high ground after taking the cashout",
+      "vo": [
+        [
+          5.85,
+          15.88
+        ]
+      ],
+      "full": true,
+      "voDelay": 9
+    },
+    {
+      "type": "map",
+      "view": "cs15",
+      "dur": 4,
+      "show": [
+        "mx2yblit2ypxu",
+        "mx2yh5fh4u5bp"
+      ],
+      "hilite": "mx2yblit2ypxu",
+      "note": "Stage 1: cashout + Drill 015 Take high ground",
+      "vo": [
+        [
+          16.3,
+          19.59
+        ]
+      ]
+    },
+    {
+      "type": "zoom",
+      "dur": 4,
+      "move": 2,
+      "from": "cs15",
+      "to": "spawns",
+      "show": [
+        "mx2yblit2ypxu",
+        "mx2yh5fh4u5bp",
+        "mwh6v5qnxxou6",
+        "mwv6881fwcuwo"
+      ],
+      "hilite": "mx2yblit2ypxu",
+      "note": "Stage 2: zoom out to Spawn 5 and Spawn 19",
+      "vo": [
+        [
+          19.91,
+          22.26
+        ]
+      ]
+    },
+    {
+      "type": "map",
+      "view": "spawns",
+      "dur": 3,
+      "show": [
+        "mx2yblit2ypxu",
+        "mx2yh5fh4u5bp",
+        "mwh6v5qnxxou6",
+        "mwv6881fwcuwo"
+      ],
+      "hilite": "mx2yblit2ypxu",
+      "arrows": [
+        {
+          "id": "spawn5",
+          "draw": [
+            0.2,
+            0.9
+          ]
+        },
+        {
+          "id": "spawn19",
+          "draw": [
+            1.15,
+            1.75
+          ]
+        }
+      ],
+      "note": "Stage 3: arrows from the spawns to the cashout",
+      "vo": [
+        [
+          22.59,
+          24.36
+        ]
+      ]
+    },
+    {
+      "type": "map",
+      "view": "spawns",
+      "dur": 3,
+      "show": [
+        "mx2yblit2ypxu",
+        "mx2yh5fh4u5bp",
+        "mwh6v5qnxxou6",
+        "mwv6881fwcuwo"
+      ],
+      "hilite": "mx2yblit2ypxu",
+      "arrows": [
+        {
+          "id": "spawn5",
+          "hot": true
+        },
+        {
+          "id": "spawn19",
+          "dim": true
+        }
+      ],
+      "note": "Stage 4: Spawn 5 arrow highlighted",
+      "vo": [
+        [
+          24.9,
+          26.24
+        ]
+      ]
+    },
+    {
+      "type": "clip",
+      "t": 1076.3,
+      "pre": 0,
+      "post": 12,
+      "note": "Attack from high ground: 9:05:31–9:05:43, spots the Spawn 5 push and frags 2",
+      "vo": [
+        [
+          27.06,
+          31.86
+        ]
+      ],
+      "full": true,
+      "voDelay": 4
+    },
+    {
+      "type": "map",
+      "view": "spawns",
+      "dur": 3,
+      "show": [
+        "mx2yblit2ypxu",
+        "mx2yh5fh4u5bp",
+        "mwh6v5qnxxou6",
+        "mwv6881fwcuwo"
+      ],
+      "hilite": "mx2yblit2ypxu",
+      "arrows": [
+        {
+          "id": "spawn5",
+          "hot": true,
+          "color": "#3cc8ff"
+        },
+        {
+          "id": "spawn19",
+          "dim": true
+        }
+      ],
+      "note": "Stage 4 again, Spawn 5 arrow in blue: the route commit attacked from",
+      "vo": [
+        [
+          32.06,
+          35.26
+        ]
+      ]
+    },
+    {
+      "type": "clip",
+      "t": 1013.3,
+      "pre": 0,
+      "post": 25,
+      "note": "9:04:28–9:04:53, commit attacks the cashout with nearly no resistance",
+      "vo": [
+        [
+          35.66,
+          48.99
+        ]
+      ],
+      "voDelay": 3
+    }
+  ],
+  "labels": {
+    "cs15": {
+      "Glamor District": [
+        620,
+        1480
+      ]
+    },
+    "spawns": {
+      "Glamor District": [
+        560,
+        1470
+      ],
+      "Zaraby District": [
+        -430,
+        -720
+      ],
+      "Eastwood District": [
+        1080,
+        -720
+      ],
+      "Argon District": [
+        -330,
+        620
+      ]
+    }
+  },
+  "arrows": {
+    "spawn5": {
+      "from": [
+        1575,
+        -69
+      ],
+      "to": [
+        1223,
+        1070
+      ]
+    },
+    "spawn19": {
+      "from": [
+        -389,
+        1380
+      ],
+      "to": [
+        1107,
+        1169
+      ]
+    }
+  },
+  "voiceover": {
+    "file": "shorts/002_Las-Vegas_Glamor-District_Defend/voiceover_post.wav",
+    "words": "shorts/002_Las-Vegas_Glamor-District_Defend/words.json",
+    "gap": 0.15,
+    "tail": 0.8
+  }
+}

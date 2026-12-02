@@ -1,0 +1,335 @@
+0:04:16 Start
+0:04:18 Spawn
+0:04:28 Vault
+0:04:30 Enemy (Vault): Attacked from high ground
+0:04:54 Cashout Station
+0:05:12 Drill 015: Take high ground
+0:05:42 Push in when having advantage
+0:05:48 Place dome shield where you expect enemy to be
+0:05:48 Enemy (Defend)
+0:07:10 Cashout Station
+0:07:10 Enemy (Other)
+0:08:06 Vault
+0:09:00 Cashout Station
+0:09:05 Move/scout defensive position
+0:09:33 Enemy (Defend)
+0:10:14 Cashout Station
+0:11:16 Vault
+0:13:58 Cashout Station
+0:14:36 Finish
+0:16:31 Start
+0:16:33 Spawn
+0:16:42 Vault
+0:17:18 Cashout Station
+0:19:02 Cashout Station
+0:19:44 Vault
+0:22:34 Vault
+0:22:54 Cashout Station
+0:23:40 Cashout Station
+0:24:14 Cashout Station
+0:25:42 Cashout Station
+0:26:10 Finish
+0:27:41 Start
+0:27:43 Spawn
+0:27:56 Vault
+0:28:32 Cashout Station
+0:30:02 Cashout Station
+0:30:48 Vault
+0:31:14 Cashout Station
+0:33:16 Finish
+0:40:01 Start
+0:40:03 Spawn
+0:40:58 Spawn
+0:41:24 Cashout Station
+0:43:11 Spawn
+0:44:17 Spawn
+0:45:00 Cashout Station
+0:45:38 Cashout Station
+0:46:20 Cashout Station
+0:47:34 Spawn
+0:47:52 Cashout Station
+0:49:50 Cashout Station
+0:50:14 Finish
+0:51:56 Start
+0:51:58 Spawn
+0:52:00 Vault
+0:52:58 Cashout Station
+0:53:46 Cashout Station
+0:54:26 Cashout Station
+0:55:07 Spawn
+0:55:20 Vault
+0:56:02 Cashout Station
+0:57:12 Cashout Station
+0:57:58 Cashout Station
+0:58:32 Spawn
+0:58:40 Vault
+0:59:52 Cashout Station
+1:00:40 Finish
+1:05:24 Start
+1:05:26 Spawn
+1:05:38 Vault
+1:06:22 Cashout Station
+1:07:06 Cashout Station
+1:08:48 Vault
+1:08:50 Spawn
+1:09:18 Cashout Station
+1:11:44 Vault
+1:12:32 Cashout Station
+1:12:47 Spawn
+1:14:44 Finish
+1:16:10 Start
+1:16:12 Spawn
+1:16:22 Vault
+1:17:44 Spawn
+1:18:08 Cashout Station
+1:21:45 Spawn
+1:21:50 Cashout Station
+1:22:48 Vault
+1:23:46 Cashout Station
+1:25:22 Finish
+1:26:53 Start
+1:26:55 Spawn
+1:27:10 Vault
+1:30:08 Cashout Station
+1:31:40 Spawn
+1:32:30 Vault
+1:33:02 Cashout Station
+1:35:02 Finish
+1:48:25 Start
+1:48:26 Spawn
+1:49:12 Cashout Station
+1:51:27 Spawn
+1:53:40 Cashout Station
+1:55:00 Vault
+1:55:40 Cashout Station
+1:57:30 Cashout Station
+1:57:41 Finish
+1:59:24 Start
+1:59:25 Spawn
+1:59:48 Vault
+2:01:26 Spawn
+2:04:18 Cashout Station
+2:06:22 Cashout Station
+2:09:20 Finish
+2:10:41 Start
+2:10:42 Spawn
+2:11:02 Vault
+2:13:47 Spawn
+2:16:55 Finish
+2:20:24 Start
+2:20:24 Spawn
+2:21:06 Cashout Station
+2:26:03 Spawn
+2:27:05 Spawn
+2:27:34 Cashout Station
+2:30:55 Finish
+2:32:25 Start
+2:32:25 Spawn
+2:32:36 Vault
+2:34:10 Cashout Station
+2:36:00 Vault
+2:36:54 Cashout Station
+2:38:46 Vault
+2:41:11 Finish
+2:42:43 Start
+2:42:44 Spawn
+2:45:49 Spawn
+2:47:01 Spawn
+2:47:12 Vault
+2:48:04 Cashout Station
+2:49:15 Finish
+2:55:47 Start
+2:55:47 Spawn
+2:55:56 Vault
+2:56:39 Cashout Station
+3:00:46 Spawn
+3:01:38 Cashout Station
+3:02:58 Cashout Station
+3:03:40 Vault
+3:04:01 Cashout Station
+3:06:15 Finish
+3:07:44 Start
+3:07:44 Spawn
+3:09:16 Cashout Station
+3:11:51 Cashout Station
+3:13:22 Cashout Station
+3:14:10 Spawn
+3:15:36 Cashout Station
+3:17:58 Cashout Station
+3:18:14 Finish
+3:34:53 Start
+3:34:53 Spawn
+3:35:12 Vault
+3:35:44 Cashout Station
+3:37:04 Cashout Station
+3:38:14 Vault
+3:38:36 Cashout Station
+3:40:38 Cashout Station
+3:44:02 Cashout Station
+3:44:17 Finish
+3:45:51 Start
+3:45:51 Spawn
+3:47:07 Spawn
+3:47:58 Cashout Station
+3:49:10 Vault
+3:50:40 Spawn
+3:51:08 Cashout Station
+3:53:14 Cashout Station
+3:54:48 Spawn
+3:55:12 Cashout Station
+3:55:15 Finish
+3:58:59 Start
+3:58:59 Spawn
+4:01:44 Cashout Station
+4:03:10 Cashout Station
+4:05:22 Cashout Station
+4:06:22 Vault
+4:06:48 Cashout Station
+4:07:56 Cashout Station
+4:08:57 Finish
+4:10:27 Start
+4:10:27 Spawn
+4:10:42 Vault
+4:11:41 Spawn
+4:12:10 Cashout Station
+4:13:38 Vault
+4:16:22 Vault
+4:16:34 Cashout Station
+4:18:22 Cashout Station
+4:19:53 Finish
+4:21:27 Start
+4:21:27 Spawn
+4:23:04 Spawn
+4:24:18 Cashout Station
+4:24:44 Vault
+4:26:23 Spawn
+4:26:40 Cashout Station
+4:27:40 Spawn
+4:28:44 Vault
+4:29:44 Cashout Station
+4:31:28 Cashout Station
+4:31:35 Finish
+4:35:29 Start
+4:35:29 Spawn
+4:35:48 Vault
+4:36:24 Cashout Station
+4:37:30 Cashout Station
+4:40:40 Cashout Station
+4:44:28 Cashout Station
+4:44:39 Finish
+4:47:17 Start
+4:47:17 Spawn
+4:47:32 Vault
+4:48:59 Spawn
+4:49:50 Cashout Station
+4:52:20 Cashout Station
+4:53:52 Vault
+4:55:26 Cashout Station
+4:56:19 Finish
+4:58:53 Start
+4:58:53 Spawn
+5:00:50 Cashout Station
+5:05:20 Cashout Station
+5:05:56 Vault
+5:06:18 Cashout Station
+5:07:28 Cashout Station
+5:08:21 Finish
+5:09:45 Start
+5:09:45 Spawn
+5:10:08 Vault
+5:13:00 Cashout Station
+5:13:36 Vault
+5:15:04 Cashout Station
+5:15:54 Finish
+5:21:18 Start
+5:21:18 Spawn
+5:21:36 Vault
+5:23:44 Cashout Station
+5:24:48 Vault
+5:25:40 Cashout Station
+5:27:37 Spawn
+5:29:58 Finish
+5:32:30 Start
+5:32:30 Spawn
+5:33:04 Vault
+5:33:32 Cashout Station
+5:36:00 Vault
+5:38:04 Cashout Station
+5:38:36 Spawn
+5:39:02 Vault
+5:39:32 Cashout Station
+5:41:42 Finish
+5:43:18 Start
+5:43:18 Spawn
+5:46:58 Spawn
+5:47:16 Vault
+5:48:21 Spawn
+5:49:20 Cashout Station
+5:51:38 Vault
+5:54:10 Cashout Station
+5:54:28 Finish
+6:00:20 Start
+6:00:20 Spawn
+6:01:34 Cashout Station
+6:01:58 Vault
+6:04:54 Cashout Station
+6:05:42 Cashout Station
+6:07:26 Spawn
+6:07:48 Vault
+6:09:06 Cashout Station
+6:10:14 Cashout Station
+6:10:19 Finish
+6:12:16 Start
+6:12:16 Spawn
+6:12:36 Vault
+6:13:30 Spawn
+6:13:46 Cashout Station
+6:14:37 Spawn
+6:15:51 Spawn
+6:16:12 Vault
+6:16:30 Cashout Station
+6:18:50 Vault
+6:20:14 Cashout Station
+6:21:07 Finish
+6:22:34 Start
+6:22:34 Spawn
+6:22:36 Vault
+6:23:48 Vault
+6:24:16 Cashout Station
+6:25:54 Spawn
+6:27:01 Spawn
+6:28:20 Cashout Station
+6:30:06 Finish
+6:34:24 Start
+6:34:24 Spawn
+6:36:50 Cashout Station
+6:37:44 Vault
+6:38:00 Cashout Station
+6:43:04 Cashout Station
+6:43:23 Finish
+6:45:26 Start
+6:45:26 Spawn
+6:46:18 Vault
+6:46:20 Cashout Station
+6:48:48 Vault
+6:49:12 Cashout Station
+6:50:44 Cashout Station
+6:51:30 Vault
+6:51:56 Cashout Station
+6:54:36 Cashout Station
+6:54:48 Finish
+6:56:14 Start
+6:56:14 Spawn
+6:56:24 Vault
+6:57:50 Spawn
+6:58:15 Cashout Station
+6:59:07 Cashout Station
+7:00:04 Spawn
+7:00:14 Vault
+7:01:25 Spawn
+7:02:28 Cashout Station
+7:04:07 Vault
+7:04:24 Cashout Station
+7:05:18 Spawn
+7:05:51 Cashout Station
+7:06:27 Finish

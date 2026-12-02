@@ -1,0 +1,309 @@
+{
+  "vod": "2026-11-25_yt_RBOcoevyM50",
+  "match": 3,
+  "map": "Bernal.webp",
+  "types": [],
+  "volume": 0,
+  "music": "shorts/music/051-xX_TF_CNS_8BitHighway_192kbps_Xx.mp3",
+  "musicVolume": 0.16,
+  "musicGapVolume": 0.55,
+  "musicNote": "8 Bit Highway, THE FINALS soundtrack (Embark Studios)",
+  "captionTop": 1380,
+  "captionSize": 68,
+  "headers": {
+    "clip": {
+      "logo": "vod_review/logos/lycommit.png",
+      "round": true,
+      "text": "Clips from commit",
+      "sub": "youtube.com/@lycommit"
+    },
+    "map": {
+      "logo": "vod_review/logos/ape-squad.png",
+      "text": "Map by Ape Squad",
+      "sub": "apesquad.org/maps"
+    }
+  },
+  "views": {
+    "overview": {
+      "x0": -1752,
+      "x1": 1752,
+      "y0": -1913,
+      "y1": 2033
+    },
+    "cs12": {
+      "x0": -1650,
+      "x1": -100,
+      "y0": -698,
+      "y1": 1047
+    }
+  },
+  "scenes": [
+    {
+      "type": "map",
+      "view": "overview",
+      "dur": 2.5,
+      "show": [
+        "mx2rtm5lbx2d6"
+      ],
+      "hilite": "mx2rtm5lbx2d6",
+      "note": "Scene 1: full Bernal, Cashout Station 12",
+      "vo": [
+        [
+          0.43,
+          2.73
+        ]
+      ]
+    },
+    {
+      "type": "zoom",
+      "dur": 3,
+      "move": 2,
+      "from": "overview",
+      "to": "cs12",
+      "show": [
+        "mx2rtm5lbx2d6"
+      ],
+      "hilite": "mx2rtm5lbx2d6",
+      "note": "Scene 2: zoom into Cashout Station 12 (Backyards)",
+      "vo": [
+        [
+          2.9,
+          5.74
+        ]
+      ]
+    },
+    {
+      "type": "clip",
+      "t": 753.3,
+      "pre": 0,
+      "post": 12,
+      "note": "Scene 3 (clip 1): 5:17:20–5:17:32, commit sits right next to the cashout",
+      "vo": [
+        [
+          6.06,
+          12.47
+        ]
+      ],
+      "full": true
+    },
+    {
+      "type": "map",
+      "view": "cs12",
+      "dur": 3,
+      "show": [
+        "mx2rtm5lbx2d6",
+        "mwv6867i5ggbz",
+        "mwv6867i9mmr4"
+      ],
+      "hilite": "mx2rtm5lbx2d6",
+      "note": "Scene 4: Cashout Station 12, Spawn 28 and Spawn 33",
+      "vo": [
+        [
+          12.66,
+          15.22
+        ]
+      ]
+    },
+    {
+      "type": "map",
+      "view": "cs12",
+      "dur": 3,
+      "show": [
+        "mx2rtm5lbx2d6",
+        "mwv6867i5ggbz",
+        "mwv6867i9mmr4"
+      ],
+      "hilite": "mx2rtm5lbx2d6",
+      "arrows": [
+        {
+          "id": "spawn28",
+          "draw": [
+            0.45,
+            1.1
+          ]
+        },
+        {
+          "id": "spawn33",
+          "draw": [
+            1.7,
+            2.4
+          ]
+        }
+      ],
+      "note": "Scene 5: arrows from both spawns to the cashout",
+      "vo": [
+        [
+          15.76,
+          18.39
+        ]
+      ]
+    },
+    {
+      "type": "map",
+      "view": "cs12",
+      "dur": 3,
+      "show": [
+        "mx2rtm5lbx2d6",
+        "mwv6867i5ggbz",
+        "mwv6867i9mmr4"
+      ],
+      "hilite": "mx2rtm5lbx2d6",
+      "arrows": [
+        {
+          "id": "spawn28",
+          "hot": true
+        },
+        {
+          "id": "spawn33",
+          "dim": true
+        }
+      ],
+      "note": "Scene 6: Spawn 28 arrow highlighted",
+      "vo": [
+        [
+          18.66,
+          21
+        ]
+      ]
+    },
+    {
+      "type": "clip",
+      "t": 776.3,
+      "pre": 0,
+      "post": 16,
+      "note": "Scene 7 (clip 2): 5:17:43–5:17:59, first wave",
+      "vo": [
+        [
+          21.5,
+          26.39
+        ]
+      ],
+      "full": true
+    },
+    {
+      "type": "map",
+      "view": "cs12",
+      "dur": 3,
+      "show": [
+        "mx2rtm5lbx2d6",
+        "mwv6867i5ggbz",
+        "mwv6867i9mmr4"
+      ],
+      "hilite": "mx2rtm5lbx2d6",
+      "arrows": [
+        {
+          "id": "spawn28",
+          "dim": true
+        },
+        {
+          "id": "spawn33",
+          "hot": true
+        }
+      ],
+      "note": "Scene 8: Spawn 33 arrow highlighted",
+      "vo": [
+        [
+          26.68,
+          29.3
+        ]
+      ]
+    },
+    {
+      "type": "clip",
+      "t": 811.3,
+      "pre": 0,
+      "post": 15,
+      "note": "Scene 9 (clip 3): 5:18:18–5:18:33, second wave",
+      "vo": [
+        [
+          29.73,
+          34.06
+        ]
+      ],
+      "full": true
+    },
+    {
+      "type": "map",
+      "view": "cs12",
+      "dur": 3,
+      "show": [
+        "mx2rtm5lbx2d6",
+        "mwv6867i5ggbz",
+        "mwv6867i9mmr4"
+      ],
+      "hilite": "mx2rtm5lbx2d6",
+      "arrows": [
+        {
+          "id": "spawn28",
+          "hot": true
+        },
+        {
+          "id": "spawn33",
+          "dim": true
+        }
+      ],
+      "note": "Scene 10: Spawn 28 arrow highlighted again",
+      "vo": [
+        [
+          34.5,
+          36.65
+        ]
+      ]
+    },
+    {
+      "type": "clip",
+      "t": 859.3,
+      "pre": 0,
+      "post": 12.4,
+      "note": "Scene 11 (clip 4): 5:19:06–5:19:18.4, third and final wave; Short ends at 1:14",
+      "vo": [
+        [
+          37.26,
+          46.98
+        ]
+      ],
+      "full": true,
+      "voDelay": 2.4
+    }
+  ],
+  "arrows": {
+    "spawn28": {
+      "from": [
+        -408,
+        385
+      ],
+      "to": [
+        -1198,
+        353
+      ]
+    },
+    "spawn33": {
+      "from": [
+        -764,
+        -449
+      ],
+      "to": [
+        -1239,
+        274
+      ]
+    }
+  },
+  "labels": {
+    "cs12": {
+      "Backyards": [
+        -935,
+        870
+      ],
+      "Shopping District": [
+        -480,
+        200
+      ]
+    }
+  },
+  "voiceover": {
+    "file": "shorts/005_Bernal_Backyards_Defend/voiceover_post.wav",
+    "words": "shorts/005_Bernal_Backyards_Defend/words.json",
+    "gap": 0.15,
+    "tail": 0.8
+  }
+}

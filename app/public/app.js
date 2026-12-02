@@ -2418,7 +2418,11 @@ function newDrillForm() {
 // state.data.vods["<date>_yt_<video id>"] = { source: 'youtube', youtube, name,
 // author, authorUrl, creator, ... }. A long video can hold several matches, each
 // marked with "Start" and "Finish" timestamps (a new Start also ends the last
-// match); the map-my-vod skill makes one YouTube upload per match.
+// match); the map-my-vod skill makes one YouTube upload per match. A creator's
+// Twitch VOD is a download in vod_review/ ({ source: 'twitch', twitch, ... }),
+// played locally, with the same Start / Finish timestamps. A Start can have the
+// match's loadout (`match`, see matchSummary), and timestamps tagged from the
+// video can wait for their icon's place on the map (`pending`, see isPending).
 // A timestamp linked to a secondary icon (Drill, Enemy, New Drill) is a clip: it
 // also gets an `end` (set later with its End button). A new timestamp gets a
 // screenshot of the current frame automatically.
@@ -2453,6 +2457,13 @@ const hosted = () => state.readOnly || state.remote;
 // The loaded VOD plays in the YouTube embed (always on the hosted site).
 const ytMode = () => hosted() || isYoutubeVod(vod.file);
 const isMarker = (text) => /^(start|finish)$/i.test((text || '').trim());
+const isStart = (text) => /^start$/i.test((text || '').trim());
+// Someone else's VOD (on YouTube, or a Twitch download in vod_review/): several
+// matches, each between its own Start and Finish timestamps.
+const hasMatches = (file) => ['youtube', 'twitch'].includes(vodEntry(file || '')?.source);
+// A Spawn / Vault / Cashout Station tagged from the video before its place on the
+// map is known: { pending: <POI type>, map }, until it's linked to an icon.
+const isPending = (ts) => !!ts?.pending && !ts.link;
 // Linked to a secondary icon, so it's a clip with a start and an end.
 const isClipLink = (link) => !!link?.child;
 
@@ -2581,6 +2592,87 @@ function linkChip(link) {
   return chip;
 }
 
+function pendingChip(ts) {
+  const chip = document.createElement('span');
+  chip.className = 'link-chip pending';
+  const type = state.poiTypes.find((t) => t.id === ts.pending);
+  chip.innerHTML = '<img alt="" /><span>location not set</span>';
+  if (type) chip.querySelector('img').src = type.src;
+  else chip.querySelector('img').remove();
+  return chip;
+}
+
+// A match's game mode and loadout, on its Start timestamp: { gameMode, class,
+// specialization, weapon, gadgets: [3], unsure?: [the fields that are a best guess
+// from the video], note? }. Only Cashout and Ranked Cashout matches are tagged.
+const GAME_MODES = { 'Cashout': 'Cashout', 'Ranked Cashout': 'Ranked Cashout' };
+const LOADOUT_CLASSES = { Light: 'Light', Medium: 'Medium', Heavy: 'Heavy' };
+
+function matchSummary(m) {
+  const val = (key, v) => v && v + (m.unsure?.includes(key) ? '?' : '');
+  const gadgets = (m.gadgets || []).filter(Boolean).join(' / ');
+  return [val('gameMode', m.gameMode), val('class', m.class), val('specialization', m.specialization), val('weapon', m.weapon), val('gadgets', gadgets)]
+    .filter(Boolean).join(' · ') || 'No loadout';
+}
+
+// Every name used in a loadout so far, for the boxes' suggestions.
+function loadoutNames(key) {
+  const names = new Set();
+  for (const v of Object.values(state.data.vods || {})) {
+    for (const ts of v.timestamps || []) [ts.match?.[key]].flat().forEach((n) => n && names.add(n));
+  }
+  return [...names].sort();
+}
+
+function renderMatchFields(el, ts) {
+  if (el.contains(document.activeElement) && document.activeElement.matches('input')) return;
+  el.innerHTML = '';
+  const m = (ts.match ??= {});
+  // Typed or picked by hand: no longer a guess.
+  const edit = (key, fn) => {
+    fn();
+    if (m.unsure) m.unsure = m.unsure.filter((k) => k !== key);
+    if (!m.unsure?.length) delete m.unsure;
+    renderTsList();
+    renderDraft();
+    scheduleSave();
+  };
+  const box = (key, value, placeholder, onInput) => {
+    const input = document.createElement('input');
+    input.type = 'text';
+    input.value = value || '';
+    input.placeholder = placeholder;
+    input.readOnly = state.readOnly;
+    input.setAttribute('list', 'loadout-' + key);
+    input.oninput = () => edit(key, () => onInput(input.value.trim() || undefined));
+    return input;
+  };
+  const lists = ['specialization', 'weapon', 'gadgets'].map((key) => {
+    const dl = document.createElement('datalist');
+    dl.id = 'loadout-' + key;
+    for (const n of loadoutNames(key)) dl.appendChild(new Option(n));
+    return dl;
+  });
+  const unsure = (key) => (m.unsure?.includes(key) ? ' (best guess)' : '');
+  const gadgets = document.createElement('div');
+  gadgets.className = 'row';
+  for (let i = 0; i < 3; i++) {
+    gadgets.appendChild(box('gadgets', m.gadgets?.[i], 'Gadget ' + (i + 1), (v) => {
+      const g = [...(m.gadgets || []), '', ''].slice(0, 3);
+      g[i] = v || '';
+      m.gadgets = g.some(Boolean) ? g : undefined;
+    }));
+  }
+  el.append(
+    ...lists,
+    fieldBlock('Game mode' + unsure('gameMode'), segmented(GAME_MODES, m.gameMode, (v) => edit('gameMode', () => (m.gameMode = v)))),
+    fieldBlock('Class' + unsure('class'), segmented(LOADOUT_CLASSES, m.class, (v) => edit('class', () => (m.class = v)))),
+    fieldBlock('Specialization' + unsure('specialization'), box('specialization', m.specialization, 'e.g. Dome Shield', (v) => (m.specialization = v))),
+    fieldBlock('Weapon' + unsure('weapon'), box('weapon', m.weapon, 'e.g. KS-23', (v) => (m.weapon = v))),
+    fieldBlock('Gadgets' + unsure('gadgets'), gadgets),
+  );
+}
+
 async function goToLink(link) {
   if (!state.maps.some((m) => m.id === link.map)) return;
   if (state.page === 'drills') await setView('maps');
@@ -2644,7 +2736,9 @@ async function refreshVods() {
     const yt = Object.entries(state.data.vods || {})
       .filter(([, v]) => v.source === 'youtube')
       .map(([file, v]) => ({ file, name: '▶ ' + (v.name || file) }));
-    vod.files = [...(await res.json()), ...yt].sort((a, b) => b.file.localeCompare(a.file));
+    // A downloaded creator's VOD shows its title.
+    const local = (await res.json()).map((f) => ({ ...f, name: vodEntry(f.file)?.name || f.name }));
+    vod.files = [...local, ...yt].sort((a, b) => b.file.localeCompare(a.file));
   } catch (e) {
     setSaveState('Could not list VODs: ' + e.message, true);
   }
@@ -2882,6 +2976,7 @@ function editTimestamp(ts) {
   };
   renderVod();
   if (ts.link) goToLink(ts.link);
+  else if (ts.map && ts.map !== state.currentId && state.maps.some((m) => m.id === ts.map)) selectMap(ts.map);
 }
 
 async function playTimestamp(file, ts) {
@@ -2959,6 +3054,8 @@ async function saveDraft() {
     t: round1(d.t), text, link: d.link || undefined, photos: d.photos.length ? d.photos : undefined,
     end: clip && d.end != null ? round1(d.end) : undefined,
   });
+  // Linked: its icon has the place (and map) now.
+  if (ts.link) ts.pending = ts.map = undefined;
   // A New Drill's description is also the icon's text on the map.
   const r = d.link && resolveLink(d.link);
   if (r?.child?.type === 'new_drill' && !r.child.text) r.child.text = text;
@@ -3036,8 +3133,8 @@ function renderVod() {
   const ytSource = isYoutubeVod(vod.file);
   ytInput.disabled = !vod.file || ytSource; // a YouTube VOD's link is its video
   const creator = $('vod-creator');
-  creator.hidden = !ytSource;
-  if (ytSource) {
+  creator.hidden = !hasMatches(vod.file);
+  if (!creator.hidden) {
     creator.innerHTML = '<option value="">— content creator —</option>';
     for (const c of state.creators) creator.add(new Option(c.name, c.id));
     creator.value = vodEntry(vod.file).creator || '';
@@ -3049,7 +3146,7 @@ function renderVod() {
   if (yt) $('vod-youtube-open').href = yt;
   $('vod-file-hint').textContent = state.readOnly
     ? vod.file && !yt ? 'No YouTube link for this VOD.' : vod.files.length ? '' : 'No reviewed VODs yet.'
-    : ytSource ? `Mark each match with Start and Finish. Saved to vod_review/${vod.file}.txt`
+    : hasMatches(vod.file) ? `Mark each match with Start and Finish. Saved to vod_review/${vod.file.replace(/\.(mp4|m4v|mov|webm)$/i, '')}.txt`
     : vod.file ? `Saved to vod_review/${vod.file.replace(/\.[^.]+$/, '')}.txt`
     : vod.files.length ? '' : 'No videos in vod_review/.';
   renderVodTime();
@@ -3070,7 +3167,8 @@ function renderTsList() {
   list.innerHTML = '';
   $('ts-open').innerHTML = '';
   $('ts-open-wrap').hidden = true;
-  const items = (vod.file && vodEntry(vod.file)?.timestamps) || [];
+  // The hosted site leaves out icons whose place isn't set yet.
+  const items = ((vod.file && vodEntry(vod.file)?.timestamps) || []).filter((ts) => !(state.readOnly && isPending(ts)));
   $('ts-count').textContent = items.length;
   if (!vod.file) return;
   const row = (t, text, ts, into = list) => {
@@ -3081,11 +3179,12 @@ function renderTsList() {
     const clip = isClipLink(ts?.link);
     li.querySelector('.ts').textContent = fmtTime(t) + (clip ? '–' + (ts.end != null ? fmtTime(ts.end) : '…') : '');
     li.querySelector('.name').textContent = text;
-    li.classList.toggle('marker', isMarker(text) && isYoutubeVod(vod.file));
+    li.classList.toggle('marker', isMarker(text) && hasMatches(vod.file));
     if (youtubeUrl(vod.file)) li.prepend(youtubeLink(vod.file, t));
     if (ts) {
-      li.title = state.readOnly ? 'Play' : 'Edit (and show its icon on the map)';
+      li.title = state.readOnly ? 'Play' : isPending(ts) ? 'Set its location on the map' : 'Edit (and show its icon on the map)';
       if (ts.link) li.appendChild(linkChip(ts.link));
+      else if (isPending(ts)) li.appendChild(pendingChip(ts));
       if (clip && ts.end != null) {
         const play = document.createElement('button');
         play.className = 'clip-play';
@@ -3122,6 +3221,13 @@ function renderTsList() {
         deleteTimestamp(ts);
       };
       li.appendChild(del);
+      if (ts.match && isStart(text)) {
+        const m = document.createElement('div');
+        m.className = 'match-line';
+        m.textContent = matchSummary(ts.match);
+        m.title = 'Loadout' + (ts.match.unsure?.length ? ' (? = best guess)' : '') + (ts.match.note ? '\n' + ts.match.note : '');
+        li.appendChild(m);
+      }
     }
     li.onclick = () => (ts ? editTimestamp(ts) : seekTo(0));
     into.appendChild(li);
@@ -3131,7 +3237,7 @@ function renderTsList() {
   $('ts-open-wrap').hidden = !open.length;
   $('ts-open-count').textContent = open.length;
   for (const ts of open) row(ts.t, ts.text, ts, $('ts-open'));
-  if (!isYoutubeVod(vod.file)) row(0, 'Start', null); // a YouTube VOD has its own Start timestamps
+  if (!hasMatches(vod.file)) row(0, 'Start', null); // a creator's VOD has its own Start timestamps
   for (const ts of items) if (!open.includes(ts)) row(ts.t, ts.text, ts);
   markCurrentTs();
 }
@@ -3166,7 +3272,7 @@ function renderDraft() {
   $('draft-save').disabled = !!problem || vod.saving;
   $('draft-retime').hidden = !d.editing;
   $('draft-end-now').hidden = !d.editing || !clip;
-  $('draft-markers').hidden = !isYoutubeVod(vod.file) || !!d.editing;
+  $('draft-markers').hidden = !hasMatches(vod.file) || !!d.editing;
   $('draft-shot').disabled = ytMode();
   $('draft-shot').title = ytMode() ? "Screenshots aren't possible from a YouTube video" : 'Save the current frame as a photo (S)';
 
@@ -3179,17 +3285,22 @@ function renderDraft() {
   selBtn.title = sel ? 'Link ' + (state.selectedChild ? childName(sel, state.selectedChild) : poiName(sel))
     : 'Select an icon on the map first';
 
+  // Setting a tagged icon's location: point at the button for its type.
+  const pending = !d.link && d.editing?.pending;
   for (const b of document.querySelectorAll('#draft-primary .new-icon, #draft-secondary .new-icon')) {
     const isChild = b.dataset.tool.startsWith(CHILD_TOOL_PREFIX);
     b.disabled = isChild && !sel;
     b.title = b.disabled ? 'Select the primary icon (Spawn, Vault or Cashout Station) it belongs to first' : b.dataset.title;
     b.classList.toggle('active', vod.linkNext && state.tool === b.dataset.tool);
+    b.classList.toggle('suggested', b.dataset.tool === pending);
   }
 
   const linked = d.link && resolveLink(d.link)?.child;
   const fields = $('draft-fields');
-  fields.hidden = !linked || !hasIconFields(linked);
-  if (!fields.hidden) renderIconFields(fields, linked);
+  const start = d.editing && hasMatches(vod.file) && isStart(d.editing.text) ? d.editing : null;
+  fields.hidden = !start && (!linked || !hasIconFields(linked));
+  if (start) renderMatchFields(fields, start);
+  else if (!fields.hidden) renderIconFields(fields, linked);
 
   const photos = $('draft-photos');
   photos.innerHTML = '';
@@ -3207,8 +3318,10 @@ function renderDraft() {
     photos.appendChild(tile);
   }
 
+  const pendingLabel = pending && state.poiTypes.find((t) => t.id === pending)?.label;
   $('draft-hint').textContent = vod.linkNext
     ? 'Click the map to place the new icon — it will be linked to this timestamp.'
+    : pendingLabel ? `Location not set: press ${pendingLabel} above and click the map, or select an existing ${pendingLabel} on the map and press Use selected. Then save.`
     : d.text.trim() && problem ? problem
     : clip && !d.editing ? 'Starts here. After saving, play to where it ends and press End on the timestamp.'
     : d.editing ? 'Editing a saved timestamp.' : '';

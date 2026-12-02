@@ -25,7 +25,9 @@ const MAX_PHOTO_BYTES = 15 * 1024 * 1024;
 // video's timestamps live in map-data.json (`vods`) and are also written next to
 // the video as a YouTube-style <video name>.txt. A VOD can also be someone
 // else's YouTube video (`source: 'youtube'`), with "Start" / "Finish" timestamps
-// around each match; its key is "<date added>_yt_<video id>".
+// around each match; its key is "<date added>_yt_<video id>". A creator's Twitch
+// VOD is downloaded into vod_review/ instead (`source: 'twitch'`, `twitch` link),
+// with the same Start / Finish timestamps.
 const VOD_DIR = path.join(APP_DIR, '..', 'vod_review');
 // Content creators' logos, <creator id>.png (used by the map-my-vod skill).
 const LOGO_DIR = path.join(VOD_DIR, 'logos');
@@ -133,6 +135,9 @@ function writeData(data) {
     if (!data.maps[id]) data.maps[id] = m;
     else if (m.zones) data.maps[id].zones = m.zones;
   }
+  // VODs tagged from the video are added to the file directly, and the UI never
+  // removes one: a tab loaded before that keeps them too.
+  for (const [file, v] of Object.entries(onDisk.vods || {})) if (!data.vods?.[file]) (data.vods ??= {})[file] = v;
   writeJsonAtomic(DATA_FILE, data);
   writeVodTxts(data.vods || {});
 }
@@ -152,8 +157,8 @@ function writeVodTxts(vods) {
     const lines = [...(v.timestamps || [])]
       .sort((a, b) => a.t - b.t)
       .map((ts) => `${fmtTimestamp(ts.t, v.duration)} ${(ts.text || '').replace(/\s+/g, ' ').trim()}`);
-    // A YouTube source has its own Start / Finish timestamps.
-    const head = v.source === 'youtube' ? [] : [`${fmtTimestamp(0, v.duration)} Start`];
+    // A creator's VOD (YouTube or Twitch) has its own Start / Finish timestamps.
+    const head = ['youtube', 'twitch'].includes(v.source) ? [] : [`${fmtTimestamp(0, v.duration)} Start`];
     const txt = [...head, ...lines].join('\n') + '\n';
     const out = vodTxtPath(file);
     let current = null;

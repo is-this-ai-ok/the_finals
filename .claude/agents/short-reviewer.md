@@ -9,35 +9,57 @@ don't change files or re-render: the parent fixes things. Work from the repo roo
 (`/Users/eugine_kang/Documents/hobby/The Finals`). You're given a folder
 `shorts/NNN_<Map>_<Zone>_<Attack|Defend>/` holding `<name>.json` (spec), `<name>.mp4`,
 `words.json` (captions, times in the recording), `script.md`, and maybe
-`voiceover.wav`. `tools/shorts/make-short.mjs`'s header documents the spec;
+`voiceover.wav` (the raw recording) and `voiceover_post.wav` (cleaned by the audio-post
+skill; the spec's `voiceover.file` says which one the Short uses). `tools/shorts/make-short.mjs`'s header documents the spec;
 `.claude/skills/positioning-short/SKILL.md` documents the format.
 
 Check, and measure rather than assume:
 
 1. **File:** `ffprobe` says 1080×1920, 30 fps, H.264 + AAC, one video and one audio
    stream; the duration matches the spec's scenes (with a voiceover, the sum of each
-   scene's `vo` ranges plus `gap` between cut pauses plus `tail`; within 0.1 s).
+   scene's `vo` ranges plus `gap` between cut pauses plus each scene's `voDelay` plus
+   `tail`, with a `full` clip lasting at least its `pre` + `post`; within 0.1 s). If the
+   folder has `voiceover_post.wav`, the spec should use it, not `voiceover.wav`.
 2. **Scenes:** work out each scene's start, then grab a frame inside every scene
    (`ffmpeg -ss <t> -i <mp4> -frames:v 1 -vf scale=540:-1 /tmp/review/<n>.png`) and
    look at it with Read. Map scenes: zone overlay on, no grid, only the spec's POI
    `types`, no black strip at the map's edges, zone names not cut off or covered by
-   arrows, the highlighted POI visible. Zoom: ends on the target view. Clips: the right
+   arrows, the highlighted POI visible. Spawn point icons have no text under them
+   (no "Spawn 5" or other name tag); a name under a shown icon is only allowed where
+   the spec's `iconLabels` gives one for that icon's id (002: "Take high ground" under
+   the drill icon), so flag any spawn icon with a label. Zoom: ends on the target view. Clips: the right
    moment (compare against the spec's `note`) with no stream overlay (face cam, ads)
    in the crop. For arrow scenes also grab a frame just after each arrow's `draw` end
    and during `hot` (glowing) / `dim`.
 3. **Header and captions:** clips show the creator's header (round logo, "Clips from
-   …"), map/zoom scenes Ape Squad's; nothing else on screen besides captions. Captions
-   sit just above the band (y ≈ 282–346), never cover the header, and match
-   `words.json` (no misheard words like "bond", "Kmit", digits). Make a strip to read them:
-   `ffmpeg -i <mp4> -vf "fps=1/1.6,crop=1080:100:0:250,scale=540:-1,tile=2x20" -frames:v 1 /tmp/review/caps.png`.
-   All text inside TikTok's safe zone (y 152–1528; x < 936 below y 728).
+   …"), map/zoom scenes Ape Squad's; nothing else on screen besides captions. With
+   `captionTop` set (002 on: 1380), the header sits right above the band (y ≈ 222–346)
+   and the captions inside the band's bottom third, at y `captionTop` to
+   `captionTop + captionSize × 64/52` (68 px text → 1380–1464). Without it (001) the
+   captions sit just above the band (y ≈ 282–346) with the header above them at
+   y 152. Captions never cover the header, the highlighted POI or an arrow, and match
+   `words.json` (no misheard words like "bond", "Kmit", "cash out", "glamour", digits).
+   In a `full` clip, the last caption clears within about 0.6 s of the voice ending;
+   no caption hangs over the music-only part or a `voDelay` opening. Make a strip to
+   read them (y = captionTop − 20, or 250 without it):
+   `ffmpeg -i <mp4> -vf "fps=1/1.6,crop=1080:120:0:<y>,scale=540:-1,tile=2x20" -frames:v 1 /tmp/review/caps.png`.
+   All text inside TikTok's safe zone (y 152–1528; x < 936 below y 728): measure the
+   widest caption chunk, since low captions run into the right-side button column.
 4. **Sync:** each arrow draws in as its route is named (find the word in `words.json`,
-   map it to Short time through the scene's `vo` ranges); scene changes don't cut a
+   map it to Short time through the scene's `vo` ranges and `voDelay`); scene changes don't cut a
    word in half unless the spec deliberately runs a line across a cut.
 5. **Sound:** `ffmpeg -i <mp4> -af ebur128=peak=true -f null -` → integrated about −16 to
    −18 LUFS, true peak ≤ −1 dBFS. No game audio when `volume` is 0. Music audible but
-   well under the voice: compare the loudness of a stretch with speech against a pause
-   (`-ss/-t` + `volumedetect`); the music fades out at the end. Look for gaps or clicks
+   well under the voice (about 12 dB at `musicVolume` 0.16): compare the loudness of a
+   stretch with speech against the music alone (`-ss/-t` + `volumedetect`, or
+   short-term LUFS from `ebur128=metadata=1`). With `musicGapVolume`, the music rises in
+   each voice pause of 1.5 s or more (quiet clip openings and `full` clip endings; 002
+   measured about −17 to −24 LUFS there, against −16 to −17 with speech) and is back
+   down before the voice returns: it must not be louder than the speech, and the voice
+   must not start over loud music. The music fades out at the end. The song is new
+   for this round: `node tools/shorts/pick-music.mjs <folder>` lists the other Shorts'
+   songs and must say its song "is free this round" (no other Short has used it, or
+   in a later round, not since all 92 were used). Look for gaps or clicks
    at scene boundaries (`silencedetect=noise=-45dB:d=0.1` should find nothing mid-line).
 6. **Picture faults:** `blackdetect=d=0.1` and `freezedetect=n=0.003:d=1.5` over the
    whole video; a frozen map scene is expected, a frozen clip isn't.

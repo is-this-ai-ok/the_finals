@@ -6,8 +6,10 @@ description: Build a "map positioning" Short (vertical, 1080×1920) for THE FINA
 # Positioning Short
 
 A ~60 s vertical Short teaching one positioning idea at one spot, for players who
-find positioning hard. The first one is `shorts/001_Nozomi-Citadel_Cybercafe_Defend/`
-(spec, script, voiceover, captions): copy from it. Run everything from the repo root.
+find positioning hard. Copy the spec from the latest one,
+`shorts/002_Las-Vegas_Glamor-District_Defend/`: it has the current caption, header and
+music settings. 001 (`shorts/001_Nozomi-Citadel_Cybercafe_Defend/`) uses the older
+layout and an uncleaned voice; leave it as it is. Run everything from the repo root.
 
 **Who does what.** The user picks the spot and the moments, writes and records the
 narration in their own words, and approves each cut. The agent finds the data,
@@ -16,7 +18,7 @@ lines unless asked (grammar fixes are fine).
 
 ## The format
 
-Scenes, in order (001 is the model):
+Scenes, in order (001 and 002 are the models):
 1. Full map: zone overlay, no grid, only the relevant POI type (e.g. `cashout_station`).
 2. Zoom into the spot (the POI highlighted).
 3. The creator's clips at the spot.
@@ -25,15 +27,33 @@ Scenes, in order (001 is the model):
 6. Outro line over the last clip (no separate outro scene).
 
 Layout (from is_this_ai_ok's Shorts): content in a band at y 352–1704 (clips are a
-centre 4:5 crop of the 16:9 VOD, which also drops face cams and overlays), header and
-captions above it inside TikTok's safe zone (y ≥ 152). Header: the creator's round
-logo + "Clips from <creator>" + channel on clips only; Ape Squad's logo + "Map by Ape
-Squad" + apesquad.org/maps on map and zoom scenes. No other on-screen titles. Captions
-(52 px, spoken word yellow) sit right above the band.
+centre 4:5 crop of the 16:9 VOD, which also drops face cams and overlays). The header
+(the credit) sits right above the band (y ≈ 222–346), inside TikTok's safe zone
+(y ≥ 152): the creator's round logo + "Clips from <creator>" + channel on clips only;
+Ape Squad's logo + "Map by Ape Squad" + apesquad.org/maps on map and zoom scenes. No
+other on-screen titles. Captions (spoken word yellow) sit in the band's bottom third:
+`"captionTop": 1380, "captionSize": 68` (68 px, 30% over the old 52). At the one-third
+line (y ≈ 1220) they covered the cashout icon on the maps; at 1380 they clear the map
+icons and sit above the gun in clips. Check that they don't cover the highlighted POI
+or an arrow in the new Short's map scenes. Below y 728 the renderer caps
+captions at 776 px wide (centred, clear of TikTok's buttons at x ≥ 936) and shrinks
+longer chunks, printing `caption shrunk to …px` for each; if many shrink, lower
+`captionSize`. (Without `captionTop`, as in 001, captions
+are 52 px just above the band and the header is above them at y 152.)
 
-Sound: game audio muted (`"volume": 0`), the voiceover normalised to -16 LUFS, The
-Finals track (`shorts/music/the-finals.mp3`, Embark's "The World's Greatest Game Show 2
-(PRIME TIME Edition)", git-ignored) at `"musicVolume": 0.16`, about 12 dB under the voice.
+Sound: game audio muted (`"volume": 0`). The voiceover is cleaned with the
+`audio-post` skill (step 7) and the renderer brings it to -16 LUFS. Music: a different
+song for every Short, from `shorts/music/` (git-ignored): THE FINALS soundtrack playlist
+(https://youtube.com/playlist?list=PLBO2h-GzDvIay21NXskw5g6s9k7tBkhOY), 92 songs saved
+as `NNN-<title>.mp3` in playlist order. 001 and 002 use the older copies
+`the-finals.mp3` (= 082) and `here-we-go.mp3` (= 081). Pick the song with
+`node tools/shorts/pick-music.mjs` when making the spec: it prints a random song no
+Short has used yet; once all 92 are used it starts a new round and picks at random
+again until each is used once more. Name the song and its link in `musicNote` for the
+upload credit. `"musicVolume": 0.16` keeps it about 12 dB
+under the voice; `"musicGapVolume": 0.45` raises it wherever the voice pauses for
+1.5 s or more (quiet clip openings and endings), easing back down 0.4 s before the
+voice returns, so silences aren't dead air but the music stays under the voice level.
 
 ## Steps
 
@@ -71,6 +91,10 @@ Finals track (`shorts/music/the-finals.mp3`, Embark's "The World's Greatest Game
    black. Views fill the map canvas width (540×608 CSS, aspect 0.888); a wider box is
    letterboxed. `labels.<view>` moves names of zones only partly in view; arrows are
    named once in `arrows` and listed per scene (`draw: [start, end]` s, `hot`, `dim`).
+   Icons outside `types` go in a scene's `show` (ids); a name under one comes only
+   from `iconLabels`. Spawn points get no label (the user removed "Spawn 5"/"Spawn 19"
+   from 002): only label an icon whose meaning isn't obvious, e.g. a drill ("Take high
+   ground").
    If the user sends a screenshot of the framing they want, match its zone outlines
    to the boxes above to get the view.
 
@@ -95,20 +119,49 @@ Finals track (`shorts/music/the-finals.mp3`, Embark's "The World's Greatest Game
    node tools/shorts/voice-cuts.mjs shorts/NNN_...           # check the ranges it found
    node tools/shorts/voice-cuts.mjs shorts/NNN_... --write   # set each scene's "vo"
    ```
-   It transcribes (on-device, cached in `words.raw.txt`), cuts the pauses between
-   scenes, trims the ends, and writes `words.json` (the captions) once. Fix the words
-   it lists as not in the script (misheard: "bond"→spawn, "Kmit"→Commit, "cash app"→
-   cashout, digits→words, joined names like "Cybercafe") and capitals, keeping each
-   `t`. Captions follow what was said, not the script. Then:
+   It transcribes `voiceover.wav` (on-device, cached in `words.raw.txt`), cuts the
+   pauses between scenes, trims the ends, and writes `words.json` (the captions) once.
+   Then clean the recording with the `audio-post` skill, keeping its timing so the
+   `vo` ranges and caption times still fit:
+   ```bash
+   uv run -q ~/.claude/skills/audio-post/scripts/vo.py analyze shorts/NNN_.../voiceover.wav
+   uv run -q ~/.claude/skills/audio-post/scripts/vo.py process shorts/NNN_.../voiceover.wav --skip trim --lufs -18
+   ```
+   This writes `voiceover_post.wav` (the original stays untouched); point
+   `voiceover.file` in the spec at it. `--skip trim` is required: trimming would shift
+   every time. `-18` rather than -16 because at -16 the limiter worked 12% of 002's
+   voice by up to 10 dB (2.9%, ≤ 7 dB at -18); the renderer raises it to -16 anyway.
+   Give the user the two `! afplay ...` lines to compare, and change only the step
+   they say sounds processed.
+
+   Fix the words in `words.json` that
+   voice-cuts lists as not in the script (misheard: "bond"→spawn, "Kmit"→Commit,
+   "cash app"/"cash out"→cashout, "glamour"→Glamor, digits→words, joined names like
+   "Cybercafe") and capitals, keeping each `t`. Check where it split lines between
+   scenes: move a `vo` boundary into the pause if a scene ends on the start of the
+   next line ("Let's look at the"). Captions follow what was said, not the script. Then:
    - A scene's length is its voice. To keep a clip longer (the user wanted 001's
      scene 3 as a full 13 s clip), move the `vo` boundary into the next scene's line;
      the voice and captions run on across the cut.
+   - To play a clip in full whatever its voice length (002's scenes 3 and 8), give it
+     `"full": true`: it keeps `pre` + `post`, and after the voice only the music plays
+     (the last caption clears 0.6 s after the voice).
+   - `"voDelay": <s>` opens a scene with that many quiet seconds before its voice
+     (002: 9 s into scene 3, 4 s into 8, 3 s into 10), to let the action play first.
+     On a non-`full` clip it lengthens the scene.
+   - To stop a clip and point at something, give it `"freeze": [{ "at", "dur",
+     "arrow": { "from", "to" } }]` (`at` s into the clip, arrow in output px, drawn in
+     yellow); to drop dead time (003: commit standing still), `"cut": [[a, b]]`. Both
+     use clip seconds as in the render before the edit, so user times convert as
+     `Short time − scene start`. The voice plays on through them.
    - Time each arrow's `draw` to the word naming its route:
-     `word t − the scene's vo start` (from words.json).
-   - With a voiceover, `dur`/`post` are ignored: the voice sets them.
+     `word t − the scene's vo start` (from words.json), plus its `voDelay`.
+   - With a voiceover, `dur`/`post` are ignored (except on `full` clips): the voice
+     sets them.
 
 8. **Final render**, then hand the `.mp4` to the `short-reviewer` agent and fix what it
-   finds. Update script.md's scene times to the rendered cut.
+   finds. Update script.md's scene times to the rendered cut. After any later change
+   (layout, voice, music), render and run the reviewer again before calling it done.
 
 9. Thumbnail: `short-thumbnail` skill. Upload rows and scheduling: `short-upload` skill.
 

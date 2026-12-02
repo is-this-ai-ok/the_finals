@@ -26,7 +26,9 @@ description has commas and quotes). The publish date and time are the user's.
   `clips from <creator>: <channel url> (original VOD <youtu.be link>)`,
   `high-res map made by https://apesquad.org/maps`,
   `tool used for mapping https://is-this-ai-ok.github.io/the_finals/`,
-  `music: The World's Greatest Game Show 2 (PRIME TIME Edition) by Embark Studios`;
+  `music: <track> by Embark Studios`, the track from the spec's `musicNote` (001: "The
+  World's Greatest Game Show 2 (PRIME TIME Edition)", 002: "Here We Go (PRIME TIME
+  Edition)");
   last line `#THEFINALS #Shorts`.
 - **Tags** (≤ 500 chars, counted the YouTube way: +2 for a tag with spaces, +1 per
   comma): THE FINALS, The Finals tips/positioning/guide/beginner/cashout, the map,

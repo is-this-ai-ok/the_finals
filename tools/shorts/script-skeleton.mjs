@@ -27,7 +27,10 @@ const vod = JSON.parse(fs.readFileSync(path.join(ROOT, 'app/data/map-data.json')
 const starts = vod.timestamps.filter((t) => /^start$/i.test(t.text.trim())).map((t) => t.t).sort((a, b) => a - b);
 const matchStart = starts[(spec.match || 1) - 1] ?? 0;
 const clock = (s) => `${Math.floor(s / 60)}:${(s % 60).toFixed(s % 1 ? 1 : 0).padStart(s % 1 ? 4 : 2, '0')}`;
-const vodClock = (t) => { const s = Math.floor(t + matchStart); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
+const vodClock = (t) => {
+  const s = Math.round(t + matchStart), h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), ss = String(s % 60).padStart(2, '0');
+  return h ? `${h}:${String(m).padStart(2, '0')}:${ss}` : `${m}:${ss}`;
+};
 const credit = (s) => spec.headers?.[s.type === 'clip' ? 'clip' : 'map']?.text;
 
 let at = 0;

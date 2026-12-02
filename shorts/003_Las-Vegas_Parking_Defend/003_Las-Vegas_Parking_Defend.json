@@ -1,0 +1,340 @@
+{
+  "vod": "2026-11-25_yt_RBOcoevyM50",
+  "match": 2,
+  "map": "Las Vegas.webp",
+  "types": [],
+  "volume": 0,
+  "music": "shorts/music/046-Gold Standard.mp3",
+  "musicVolume": 0.16,
+  "musicNote": "Gold Standard, THE FINALS soundtrack (Embark Studios)",
+  "headers": {
+    "clip": {
+      "logo": "vod_review/logos/lycommit.png",
+      "round": true,
+      "text": "Clips from commit",
+      "sub": "youtube.com/@lycommit"
+    },
+    "map": {
+      "logo": "vod_review/logos/ape-squad.png",
+      "text": "Map by Ape Squad",
+      "sub": "apesquad.org/maps"
+    }
+  },
+  "views": {
+    "overview": {
+      "x0": -1752,
+      "x1": 1752,
+      "y0": -2088,
+      "y1": 1858
+    },
+    "cs5": {
+      "x0": 154,
+      "x1": 1414,
+      "y0": -2062,
+      "y1": -643
+    },
+    "spawns": {
+      "x0": -444,
+      "x1": 2106,
+      "y0": -2048,
+      "y1": 824
+    },
+    "hg": {
+      "x0": 154,
+      "x1": 1414,
+      "y0": -1812,
+      "y1": -393
+    }
+  },
+  "iconLabels": {
+    "mx2p9ieljcvis": "Take high ground"
+  },
+  "scenes": [
+    {
+      "type": "map",
+      "view": "overview",
+      "dur": 2.5,
+      "show": [
+        "mwh6zmnqqz6x3"
+      ],
+      "hilite": "mwh6zmnqqz6x3",
+      "note": "Map 1: full Las Vegas, Cashout Station 5",
+      "vo": [
+        [
+          0.37,
+          2.85
+        ]
+      ]
+    },
+    {
+      "type": "zoom",
+      "dur": 3,
+      "move": 2,
+      "from": "overview",
+      "to": "cs5",
+      "show": [
+        "mwh6zmnqqz6x3"
+      ],
+      "hilite": "mwh6zmnqqz6x3",
+      "note": "Map 2: cashout on the top and right thirds",
+      "vo": [
+        [
+          3.34,
+          5.66
+        ]
+      ]
+    },
+    {
+      "type": "clip",
+      "t": 1731.1,
+      "pre": 0,
+      "post": 21,
+      "note": "Clip 1 (high ground): 2:04:18–2:04:39, commit moves from the cashout to high ground",
+      "vo": [
+        [
+          6.24,
+          14.46
+        ]
+      ],
+      "full": true,
+      "voDelay": 8
+    },
+    {
+      "type": "map",
+      "view": "hg",
+      "dur": 3,
+      "show": [
+        "mwh6zmnqqz6x3",
+        "mx2p9ieljcvis"
+      ],
+      "hilite": "mwh6zmnqqz6x3",
+      "note": "Map 3: Cashout Station 5 and the Take high ground drill",
+      "vo": [
+        [
+          15.25,
+          17.5
+        ]
+      ]
+    },
+    {
+      "type": "zoom",
+      "dur": 3,
+      "move": 2,
+      "from": "hg",
+      "to": "spawns",
+      "show": [
+        "mwh6zmnqqz6x3",
+        "mx2p9ieljcvis",
+        "mwh6v5qnxxou6",
+        "mwv6881fgetnb"
+      ],
+      "hilite": "mwh6zmnqqz6x3",
+      "note": "Map 4: plus Spawn 5 and Spawn 17",
+      "vo": [
+        [
+          18.02,
+          20.2
+        ]
+      ]
+    },
+    {
+      "type": "map",
+      "view": "spawns",
+      "show": [
+        "mwh6zmnqqz6x3",
+        "mx2p9ieljcvis",
+        "mwh6v5qnxxou6",
+        "mwv6881fgetnb"
+      ],
+      "hilite": "mwh6zmnqqz6x3",
+      "dur": 4,
+      "arrows": [
+        {
+          "id": "spawn5",
+          "draw": [
+            0.1,
+            1
+          ]
+        },
+        {
+          "id": "spawn17",
+          "draw": [
+            0.9,
+            1.8
+          ]
+        }
+      ],
+      "note": "Arrows draw in: Spawn 5 → cashout, then Spawn 17 → cashout",
+      "vo": [
+        [
+          20.65,
+          22.66
+        ]
+      ]
+    },
+    {
+      "type": "map",
+      "view": "spawns",
+      "show": [
+        "mwh6zmnqqz6x3",
+        "mx2p9ieljcvis",
+        "mwh6v5qnxxou6",
+        "mwv6881fgetnb"
+      ],
+      "hilite": "mwh6zmnqqz6x3",
+      "dur": 2.5,
+      "arrows": [
+        {
+          "id": "spawn5",
+          "hot": true
+        },
+        {
+          "id": "spawn17",
+          "dim": true
+        }
+      ],
+      "note": "Spawn 5 route",
+      "vo": [
+        [
+          23.16,
+          25.03
+        ]
+      ]
+    },
+    {
+      "type": "clip",
+      "t": 1752.1,
+      "pre": 0,
+      "post": 13.2,
+      "note": "Clip 2 (engage): 2:04:39–2:04:52, spots the enemy heading for the cashout and engages",
+      "vo": [
+        [
+          25.65,
+          34.19
+        ]
+      ],
+      "full": true,
+      "voDelay": 4
+    },
+    {
+      "type": "map",
+      "view": "spawns",
+      "show": [
+        "mwh6zmnqqz6x3",
+        "mx2p9ieljcvis",
+        "mwh6v5qnxxou6",
+        "mwv6881fgetnb"
+      ],
+      "hilite": "mwh6zmnqqz6x3",
+      "dur": 2.5,
+      "arrows": [
+        {
+          "id": "spawn5",
+          "dim": true
+        },
+        {
+          "id": "spawn17",
+          "hot": true,
+          "color": "#38b6ff"
+        }
+      ],
+      "note": "Spawn 17 route, in blue: commit's own push",
+      "vo": [
+        [
+          34.49,
+          37.12
+        ]
+      ]
+    },
+    {
+      "type": "clip",
+      "t": 1835.1,
+      "pre": 0,
+      "post": 18,
+      "note": "Clip 3: 2:06:02–2:06:20, commit spawns at Spawn 17 and pushes to the cashout; freezes at 0:58 and 1:04 (old cut) with arrows to the right top roof, commit standing still 1:00–1:02 cut",
+      "vo": [
+        [
+          37.86,
+          49.86
+        ]
+      ],
+      "full": true,
+      "voDelay": 5,
+      "freeze": [
+        {
+          "at": 7.267,
+          "dur": 1.5,
+          "arrow": {
+            "from": [
+              640,
+              692
+            ],
+            "to": [
+              894,
+              526
+            ]
+          }
+        },
+        {
+          "at": 12.9,
+          "dur": 1.5,
+          "arrow": {
+            "from": [
+              610,
+              696
+            ],
+            "to": [
+              944,
+              462
+            ]
+          }
+        }
+      ],
+      "cut": [
+        [
+          8.9,
+          10.9
+        ]
+      ]
+    }
+  ],
+  "labels": {
+    "spawns": {
+      "Eastwood District": [
+        1000,
+        -520
+      ]
+    }
+  },
+  "arrows": {
+    "spawn5": {
+      "from": [
+        1539,
+        -275
+      ],
+      "to": [
+        1059,
+        -1432
+      ]
+    },
+    "spawn17": {
+      "from": [
+        -35,
+        -501
+      ],
+      "to": [
+        877,
+        -1465
+      ]
+    }
+  },
+  "voiceover": {
+    "file": "shorts/003_Las-Vegas_Parking_Defend/voiceover_post.wav",
+    "words": "shorts/003_Las-Vegas_Parking_Defend/words.json",
+    "gap": 0.15,
+    "tail": 0.8
+  },
+  "musicGapVolume": 0.45,
+  "captionTop": 1380,
+  "captionSize": 68
+}

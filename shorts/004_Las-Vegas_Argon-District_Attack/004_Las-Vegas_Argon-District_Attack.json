@@ -1,0 +1,350 @@
+{
+  "vod": "2026-11-25_yt_RBOcoevyM50",
+  "match": 2,
+  "map": "Las Vegas.webp",
+  "types": [],
+  "volume": 0,
+  "music": "shorts/music/037-ABSORBE.mp3",
+  "musicVolume": 0.16,
+  "musicNote": "ABSORBE, THE FINALS soundtrack (Embark Studios)",
+  "headers": {
+    "clip": {
+      "logo": "vod_review/logos/lycommit.png",
+      "round": true,
+      "text": "Clips from commit",
+      "sub": "youtube.com/@lycommit"
+    },
+    "map": {
+      "logo": "vod_review/logos/ape-squad.png",
+      "text": "Map by Ape Squad",
+      "sub": "apesquad.org/maps"
+    }
+  },
+  "views": {
+    "overview": {
+      "x0": -1752,
+      "x1": 1752,
+      "y0": -2200,
+      "y1": 1746
+    },
+    "cs12": {
+      "x0": -1752,
+      "x1": 113,
+      "y0": -119,
+      "y1": 1981
+    },
+    "routes": {
+      "x0": -1752,
+      "x1": 896,
+      "y0": -742,
+      "y1": 2240
+    }
+  },
+  "scenes": [
+    {
+      "type": "map",
+      "view": "overview",
+      "dur": 2.5,
+      "show": [
+        "mx2pu544dztqf"
+      ],
+      "hilite": "mx2pu544dztqf",
+      "note": "Scene 1: full Las Vegas, Cashout Station 12",
+      "vo": [
+        [
+          0.38,
+          2.99
+        ]
+      ]
+    },
+    {
+      "type": "zoom",
+      "dur": 3,
+      "move": 2,
+      "from": "overview",
+      "to": "cs12",
+      "show": [
+        "mx2pu544dztqf"
+      ],
+      "hilite": "mx2pu544dztqf",
+      "note": "Scene 2: zoom into Cashout Station 12 (Argon District)",
+      "vo": [
+        [
+          3.71,
+          5.47
+        ]
+      ]
+    },
+    {
+      "type": "clip",
+      "t": 2009.1,
+      "pre": 0,
+      "post": 6,
+      "note": "Scene 3 (clip 3): 2:08:56–2:09:02, what Cashout Station 12 looks like",
+      "vo": [
+        [
+          5.67,
+          9.45
+        ]
+      ],
+      "full": true
+    },
+    {
+      "type": "zoom",
+      "dur": 3,
+      "move": 1.5,
+      "from": "cs12",
+      "to": "routes",
+      "show": [
+        "mx2pu544dztqf",
+        "mwv6881f99xig"
+      ],
+      "hilite": [
+        "mx2pu544dztqf",
+        "mwv6881f99xig"
+      ],
+      "note": "Scene 4: zoom out to Spawn 21 (top third) and Cashout Station 12 (bottom third), both highlighted",
+      "vo": [
+        [
+          10,
+          13.98
+        ]
+      ]
+    },
+    {
+      "type": "clip",
+      "t": 1952.1,
+      "pre": 0,
+      "post": 14,
+      "inset": {
+        "crop": [
+          50,
+          895,
+          340,
+          150
+        ],
+        "at": [
+          24,
+          923
+        ],
+        "scale": 1.4
+      },
+      "note": "Scene 5 (clip 1): 2:07:59–2:08:13, commit goes from Spawn 21 straight at the cashout through the roof and fails; health bar inset; last frame held 1.5 s",
+      "hold": 1.5,
+      "vo": [
+        [
+          14.34,
+          24.61
+        ]
+      ],
+      "full": true,
+      "voDelay": 5.5
+    },
+    {
+      "type": "map",
+      "view": "routes",
+      "dur": 3,
+      "show": [
+        "mx2pu544dztqf",
+        "mwv6881f99xig"
+      ],
+      "hilite": [
+        "mx2pu544dztqf",
+        "mwv6881f99xig"
+      ],
+      "arrows": [
+        {
+          "id": "direct",
+          "draw": [
+            0.2,
+            1.6
+          ],
+          "color": "#38b6ff"
+        }
+      ],
+      "note": "Scene 6: arrow Spawn 21 → Cashout Station 12",
+      "vo": [
+        [
+          24.83,
+          27.69
+        ]
+      ]
+    },
+    {
+      "type": "map",
+      "view": "routes",
+      "dur": 3,
+      "show": [
+        "mx2pu544dztqf",
+        "mwv6881f99xig"
+      ],
+      "hilite": [
+        "mx2pu544dztqf",
+        "mwv6881f99xig"
+      ],
+      "arrows": [
+        {
+          "id": "direct",
+          "cross": [
+            0.3,
+            0.9
+          ],
+          "color": "#38b6ff"
+        }
+      ],
+      "note": "Scene 7: X on the arrow at (900, 2100), the rest dashed and faded",
+      "vo": [
+        [
+          27.94,
+          31.22
+        ]
+      ]
+    },
+    {
+      "type": "clip",
+      "t": 1966.1,
+      "pre": 0,
+      "post": 24,
+      "note": "Scene 8 (clip 2): 2:08:13–2:08:37, commit takes a different route closer to the cashout",
+      "vo": [
+        [
+          31.69,
+          38.9
+        ]
+      ],
+      "full": true,
+      "voDelay": 3
+    },
+    {
+      "type": "map",
+      "view": "routes",
+      "dur": 5.8,
+      "show": [
+        "mx2pu544dztqf",
+        "mwv6881f99xig"
+      ],
+      "hilite": [
+        "mx2pu544dztqf",
+        "mwv6881f99xig"
+      ],
+      "arrows": [
+        {
+          "id": "direct",
+          "cross": true,
+          "color": "#38b6ff"
+        },
+        {
+          "id": "detour",
+          "draw": [
+            0.2,
+            5.1
+          ],
+          "pause": 0.7,
+          "color": "#38b6ff"
+        }
+      ],
+      "note": "Scene 9: from the X down, west, south, up the lift at (530, 1450) (0.7 s stop, badge lit), east to (950, 1450); drawn 50% slower",
+      "vo": [
+        [
+          39.33,
+          45.48
+        ]
+      ],
+      "voDelay": 1.1
+    },
+    {
+      "type": "clip",
+      "t": 1986.1,
+      "pre": 0,
+      "post": 89.2,
+      "note": "Scene 10 (outro): 2:08:33 to the end of the match (2:10:02)",
+      "vo": [
+        [
+          46.13,
+          54.12
+        ]
+      ]
+    }
+  ],
+  "arrows": {
+    "direct": {
+      "from": [
+        -1199,
+        -387
+      ],
+      "to": [
+        -661,
+        1290
+      ],
+      "cross": [
+        -870,
+        639
+      ]
+    },
+    "detour": {
+      "path": [
+        [
+          -870,
+          639
+        ],
+        [
+          -852,
+          833
+        ],
+        [
+          -1302,
+          833
+        ],
+        [
+          -1302,
+          1283
+        ],
+        [
+          -1222,
+          1283
+        ],
+        [
+          -802,
+          1283
+        ]
+      ],
+      "marks": [
+        {
+          "at": [
+            -1222,
+            1283
+          ],
+          "icon": "up"
+        }
+      ]
+    }
+  },
+  "captionTop": 1380,
+  "captionSize": 68,
+  "labels": {
+    "cs12": {
+      "Fremont Street": [
+        -650,
+        0
+      ]
+    },
+    "routes": {
+      "Argon District": [
+        -1350,
+        420
+      ],
+      "Glamor District": [
+        560,
+        700
+      ]
+    }
+  },
+  "voiceover": {
+    "file": "shorts/004_Las-Vegas_Argon-District_Attack/voiceover_post.wav",
+    "words": "shorts/004_Las-Vegas_Argon-District_Attack/words.json",
+    "gap": 0.15,
+    "tail": 0.8
+  },
+  "musicGapVolume": 0.45,
+  "musicStart": 19
+}
