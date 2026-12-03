@@ -22,8 +22,10 @@
       "tags": []
     },
     {
-      "id": "015",
-      "name": "Take high ground",
+      "id": "010",
+      "name": "Listen to enemy footsteps",
+      "description": "Sound cues are important. Begin listening to enemy footsteps to know the location.",
+      "why": "audio cues provide value",
       "tags": []
     },
     {
@@ -33,10 +35,34 @@
       "tags": []
     },
     {
-      "id": "010",
-      "name": "Listen to enemy footsteps",
-      "description": "Sound cues are important. Begin listening to enemy footsteps to know the location.",
-      "why": "audio cues provide value",
+      "id": "008",
+      "name": "RPG to initiate but need to follow up with kills",
+      "description": "I've noticed that I waste my RPG a lot. I want to hold onto my RPG until the opportunity comes. Practice on direct hits because blast radius is small. Practice on hitting enemy's foot",
+      "why": "more value for RPG",
+      "tags": []
+    },
+    {
+      "id": "020",
+      "name": "Dome shield before engagement",
+      "why": "Dome shield takes time to deploy. Time which could be used to attack",
+      "tags": []
+    },
+    {
+      "id": "009",
+      "name": "Say \"Enemy on Ping\"",
+      "description": "Start with just this one phrase first to practice communication. Make sure to ping before you say this.",
+      "why": "provide value to team mate with communication",
+      "tags": []
+    },
+    {
+      "id": "015",
+      "name": "Take high ground",
+      "tags": []
+    },
+    {
+      "id": "017",
+      "name": "Slide -> Turn -> Deploy Gadget",
+      "why": "Keep moving while deploying a gadget. Staying still is bad in this game",
       "tags": []
     },
     {
@@ -52,17 +78,9 @@
       "tags": []
     },
     {
-      "id": "008",
-      "name": "RPG only to finish someone or hit 2+ grouped enemies",
-      "description": "I've noticed that I waste my RPG a lot. I want to hold onto my RPG until the opportunity comes. Practice on direct hits because blast radius is small. Practice on hitting enemy's foot",
-      "why": "more value for RPG",
-      "tags": []
-    },
-    {
-      "id": "009",
-      "name": "Say \"Enemy on Ping\"",
-      "description": "Start with just this one phrase first to practice communication. Make sure to ping before you say this.",
-      "why": "provide value to team mate with communication",
+      "id": "018",
+      "name": "Attack Route",
+      "why": "non-obvious routes to get closer to the enemy",
       "tags": []
     },
     {
@@ -91,6 +109,33 @@
       "name": "When defending cashout station, anchor and set up exit route",
       "description": "Goo gun, mine provide great value to defend cashout station. However, what if the enemy pushes through? Set up exit route by shooting walls with ks-23 but not destroying it. Set it up so that one ks-23 shot will open up the exit route.",
       "why": "plan when defending cashout station",
+      "tags": []
+    },
+    {
+      "id": "019",
+      "name": "Get into defensive position",
+      "why": "Defend the cashout at advantage positions",
+      "tags": []
+    },
+    {
+      "id": "021",
+      "name": "Run away",
+      "description": "Don't engage in fights when you have the disadvantage. 1 vs 2+, low health situations are when you should run away",
+      "why": "Don't die",
+      "tags": []
+    },
+    {
+      "id": "022",
+      "name": "Use glitch to remove shields, mine, and deployed gadgets",
+      "description": "Most heavies will have shields and cashout stations will have mines. Glitch can be used to make them vulnerable",
+      "why": "Make enemy utility value to 0",
+      "tags": []
+    },
+    {
+      "id": "023",
+      "name": "Kite enemy to mine",
+      "description": "Mesh shield provides safety but does not provide any attack. Placing mines and kiting enemy will provide safety and attack",
+      "why": "Safety from shields but attack from mines",
       "tags": []
     },
     {

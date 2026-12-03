@@ -7,7 +7,7 @@
 02:00 Enemy (Trio): Breach drill from bottom
 03:14 Enemy (Trio): Passed by proximity sensor. Did not finish last enemy
 03:54 Drill 009: Say "Enemy on Ping"
-04:01 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+04:01 Drill 008: RPG to initiate but need to follow up with kills
 04:04 Drill 001: Shoot → Turn → Sprint → Cover
 04:05 Drill 003: Kick melee players
 04:29 Vault
@@ -19,7 +19,7 @@
 05:44 Drill 007: Set up goo and mines before the fight, not during it
 06:00 Enemy (Solo): Shooting from roof
 06:12 Drill 002: Take the statue up or down a floor to revive
-07:00 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+07:00 Drill 008: RPG to initiate but need to follow up with kills
 07:58 Spawn
 08:18 Vault
 08:22 Enemy (Trio): Sonar grenade detected, approached from the street and roof. Used breach drill
@@ -39,7 +39,7 @@
 19:22 Cashout Station
 19:22 Drill 012: When defending cashout station, anchor and set up exit route
 19:42 Enemy (Trio): Shooting from high ground
-20:01 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+20:01 Drill 008: RPG to initiate but need to follow up with kills
 20:41 Drill 002: Take the statue up or down a floor to revive
 21:15 Spawn
-21:27 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+21:27 Drill 008: RPG to initiate but need to follow up with kills

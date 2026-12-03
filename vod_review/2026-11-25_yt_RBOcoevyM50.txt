@@ -1,27 +1,27 @@
 0:01:11 Start
 0:01:13 Spawn
-0:01:30 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+0:01:30 Drill 008: RPG to initiate but need to follow up with kills
 0:01:30 Vault
 0:01:32 Enemy (Trio): RPG on bridge
 0:02:14 Cashout Station
 0:02:14 Drill 007: Set up goo and mines before the fight, not during it
 0:02:26 Enemy (Trio)
-0:02:26 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+0:02:26 Drill 008: RPG to initiate but need to follow up with kills
 0:03:09 Check enemy spawn timer and scout closest spawn point. If enemy not detected, move to next spawn point
-0:03:27 Use dome shield before engagement
+0:03:27 Drill 020: Dome shield before engagement
 0:03:28 Drill 014: Always be near a wall
-0:03:34 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
-0:03:35 Escape 2+ : 1 situation
+0:03:34 Drill 008: RPG to initiate but need to follow up with kills
+0:03:35 Drill 021: Run away
 0:03:40 Leave cashout station with low time, after enemy wipe
 0:04:11 Cashout Station
 0:04:11 Enemy (Trio): Located above cashout station
 0:04:55 Vault
 0:05:08 Enemy (Trio)
-0:05:19 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+0:05:19 Drill 008: RPG to initiate but need to follow up with kills
 0:06:14 Cashout Station
 0:06:18 Drill 007: Set up goo and mines before the fight, not during it
 0:06:35 Enemy (Trio)
-0:06:42 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+0:06:42 Drill 008: RPG to initiate but need to follow up with kills
 0:07:04 Drill 001: Shoot → Turn → Sprint → Cover
 0:07:14 Drill 007: Set up goo and mines before the fight, not during it
 0:07:45 Drill 010: Listen to enemy footsteps
@@ -32,32 +32,32 @@
 0:08:50 Enemy (Solo)
 0:09:17 Cashout Station
 0:09:19 Drill 007: Set up goo and mines before the fight, not during it
-0:09:28 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+0:09:28 Drill 008: RPG to initiate but need to follow up with kills
 0:09:29 Enemy (Duo): Started engagement with RPG
 0:10:05 Drill 015: Take high ground
 0:10:27 Enemy (Trio): Blocked lower level doors with goo
-0:10:42 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+0:10:42 Drill 008: RPG to initiate but need to follow up with kills
 0:12:44 Spawn
 0:12:51 Vault
 0:12:53 Drill 015: Take high ground
 0:12:56 Enemy (Trio): Open engagement with RPG
-0:12:57 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+0:12:57 Drill 008: RPG to initiate but need to follow up with kills
 0:13:51 Cashout Station
 0:13:52 Enemy (Trio): Ziplining up
-0:13:52 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+0:13:52 Drill 008: RPG to initiate but need to follow up with kills
 0:13:59 Drill 014: Always be near a wall
-0:14:46 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+0:14:46 Drill 008: RPG to initiate but need to follow up with kills
 0:15:01 Drill 007: Set up goo and mines before the fight, not during it
 0:15:07 Drill 015: Take high ground
 0:15:50 Vault
 0:15:52 Enemy (Trio)
-0:15:53 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+0:15:53 Drill 008: RPG to initiate but need to follow up with kills
 0:16:39 Spawn
 0:16:54 Cashout Station
 0:16:57 Enemy (Trio): Lower level
-0:17:06 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+0:17:06 Drill 008: RPG to initiate but need to follow up with kills
 0:18:11 Enemy (Trio)
-0:18:12 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+0:18:12 Drill 008: RPG to initiate but need to follow up with kills
 0:18:46 Enemy (Solo)
 0:19:14 Vault
 0:19:15 Enemy (Trio)
@@ -65,40 +65,40 @@
 0:19:56 Cashout Station
 0:20:04 Drill 007: Set up goo and mines before the fight, not during it
 0:20:22 Enemy: Attacking from lower ground on roof
-0:20:27 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+0:20:27 Drill 008: RPG to initiate but need to follow up with kills
 0:20:57 Spawn
-0:21:05 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+0:21:05 Drill 008: RPG to initiate but need to follow up with kills
 0:21:05 Enemy (Trio)
 0:21:17 Drill 003: Kick melee players
 0:21:35 Enemy (Trio): Shooting from high ground
 0:21:38 Drill 015: Take high ground
-0:22:04 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+0:22:04 Drill 008: RPG to initiate but need to follow up with kills
 0:23:41 Spawn
 0:23:59 Vault
 0:24:01 Enemy (Solo)
 0:24:01 Drill 001: Shoot → Turn → Sprint → Cover
-0:24:08 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+0:24:08 Drill 008: RPG to initiate but need to follow up with kills
 0:24:26 Cashout Station
 0:24:27 Drill 007: Set up goo and mines before the fight, not during it
 0:24:31 Drill 015: Take high ground
 0:24:42 Enemy (Trio)
 0:24:43 Drill 014: Always be near a wall
 0:25:42 Enemy (Trio)
-0:25:44 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
-0:25:52 Slide -> Turn -> Deploy Gadgets
+0:25:44 Drill 008: RPG to initiate but need to follow up with kills
+0:25:52 Drill 017: Slide -> Turn -> Deploy Gadget
 0:26:25 Drill 015: Take high ground
 0:26:28 Vault
 0:26:37 Enemy (Trio)
-0:26:39 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+0:26:39 Drill 008: RPG to initiate but need to follow up with kills
 0:27:41 Spawn
 0:27:45 Enemy (Solo)
 0:27:49 Drill 007: Set up goo and mines before the fight, not during it
 0:27:56 Cashout Station
-0:28:00 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+0:28:00 Drill 008: RPG to initiate but need to follow up with kills
 0:28:01 Enemy (Trio)
 0:28:20 Drill 015: Take high ground
 0:28:51 Enemy (Trio)
-0:28:52 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+0:28:52 Drill 008: RPG to initiate but need to follow up with kills
 0:29:04 Drill 014: Always be near a wall
 0:29:58 Finish
 1:35:26 Start
@@ -106,32 +106,32 @@
 1:36:04 Vault
 1:36:07 Drill 015: Take high ground
 1:36:19 Enemy (Trio)
-1:36:19 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+1:36:19 Drill 008: RPG to initiate but need to follow up with kills
 1:36:54 Cashout Station
 1:36:55 Drill 015: Take high ground
 1:36:55 Drill 007: Set up goo and mines before the fight, not during it
-1:37:13 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+1:37:13 Drill 008: RPG to initiate but need to follow up with kills
 1:37:14 Enemy (Trio)
 1:37:44 Drill 015: Take high ground
 1:38:35 Move to center of map after cashout is guaranteed
 1:38:59 Cashout Station
-1:39:01 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+1:39:01 Drill 008: RPG to initiate but need to follow up with kills
 1:39:19 Enemy (Trio)
 1:39:51 Cashout Station
 1:40:10 Spawn
 1:40:16 Enemy (Defend)
 1:40:19 Drill 014: Always be near a wall
-1:40:27 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+1:40:27 Drill 008: RPG to initiate but need to follow up with kills
 1:40:43 Drill 015: Take high ground
 1:40:53 Enemy (Defend)
 1:42:16 Cashout Station
-1:42:16 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+1:42:16 Drill 008: RPG to initiate but need to follow up with kills
 1:42:17 Enemy (Attack)
 1:42:25 Enemy (Attack): Enemy was located right next to cashout station
 1:42:38 Drill 014: Always be near a wall
 1:43:14 Cashout Station
 1:43:14 Enemy (Attack): Enemy was on the roof and entered through roof
-1:43:21 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+1:43:21 Drill 008: RPG to initiate but need to follow up with kills
 1:43:44 Drill 015: Take high ground
 1:44:07 Enemy (Defend)
 1:47:34 Spawn
@@ -142,7 +142,7 @@
 1:48:55 Enemy (Defend)
 1:49:16 Drill 015: Take high ground
 1:49:44 Drill 015: Take high ground
-1:50:49 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+1:50:49 Drill 008: RPG to initiate but need to follow up with kills
 1:51:10 Vault
 1:51:12 Enemy (Vault)
 1:51:31 Cashout Station
@@ -160,7 +160,7 @@
 1:56:00 Vault
 1:56:16 Enemy (Attack)
 1:56:16 Cashout Station
-1:56:23 Kite enemy to mine
+1:56:23 Drill 023: Kite enemy to mine
 1:56:39 Enemy (Attack): 3rd party while attacking
 1:58:52 Spawn
 1:59:26 Vault
@@ -185,7 +185,7 @@
 2:07:59 Spawn
 2:08:09 Enemy (Attack)
 2:08:10 Cashout Station
-2:08:12 Route to attack cashout station
+2:08:12 Drill 018: Attack Route
 2:08:38 Even commit makes traversal mistakes
 2:09:00 Pyro mine dont go with gas containers
 2:09:28 Drill 015: Take high ground
@@ -200,7 +200,7 @@
 5:06:25 Drill 014: Always be near a wall
 5:07:14 Spawn
 5:07:33 Enemy (Attack): Use enemy gateway to reach top of suspended structure
-5:07:51 Slide -> Deploy
+5:07:51 Drill 017: Slide -> Turn -> Deploy Gadget
 5:08:36 Enemy (Vault)
 5:08:36 Vault
 5:09:39 Spawn
@@ -213,38 +213,38 @@
 5:12:47 Cool jump tech spot
 5:13:02 Cashout Station (Suspended Structure)
 5:16:20 Spawn
-5:16:43 Glitch can to remove shield
+5:16:43 Drill 022: Use glitch to remove shields, mine, and deployed gadgets
 5:16:44 Vault
 5:16:44 Enemy (Vault)
 5:17:11 Cashout Station
-5:17:40 Defend position
+5:17:40 Drill 019: Get into defensive position
 5:17:45 Enemy (Defend): Enemy spotted by sonar grenade
 5:18:16 Enemy (Defend)
 5:19:06 Enemy (Defend)
 5:19:34 Drill 001: Shoot → Turn → Sprint → Cover
 5:19:54 Drill 015: Take high ground
-5:20:09 Throw dome shield before engagement and choke point
+5:20:09 Drill 020: Dome shield before engagement
 5:20:10 Vault
 5:20:10 Enemy (Vault)
 5:20:13 Drill 014: Always be near a wall
-5:20:17 Full retreat when health is low
+5:20:17 Drill 021: Run away
 5:20:19 Drill 001: Shoot → Turn → Sprint → Cover
 5:21:51 Cashout Station
 5:21:57 Drill 015: Take high ground
 5:22:02 Enemy (Defend)
 5:22:42 Drill 015: Take high ground
 5:23:27 Enemy (Defend): Used jump pad to get on high ground
-5:23:35 Kite enemy into mine
+5:23:35 Drill 023: Kite enemy to mine
 5:23:53 Drill 001: Shoot → Turn → Sprint → Cover
 5:24:35 Vault
 5:24:35 Enemy (Vault)
-5:24:38 Kite enemy into mine
+5:24:38 Drill 023: Kite enemy to mine
 5:24:44 Drill 015: Take high ground
 5:26:50 Spawn
 5:27:30 Enemy (Vault)
 5:27:31 Vault
 5:28:34 Cashout Station
-5:28:36 Defend position
+5:28:36 Drill 019: Get into defensive position
 5:28:54 Enemy (Defend)
 5:30:06 Enemy (Defend): Jump pad
 5:31:09 Spawn
@@ -259,7 +259,7 @@
 5:35:04 Vault
 5:35:05 Enemy (Vault): Enemy waiting for high ground approach
 5:35:50 Cashout Station
-5:35:54 Defend position
+5:35:54 Drill 019: Get into defensive position
 5:36:05 Enemy (Defend)
 5:37:55 Finish
 8:07:50 Start
@@ -284,7 +284,7 @@
 8:56:30 Drill 015: Take high ground
 8:56:43 Enemy (Attack)
 8:57:02 Drill 001: Shoot → Turn → Sprint → Cover
-8:57:11 Rat until health comes back
+8:57:11 Drill 021: Run away
 8:59:20 Spawn
 8:59:41 Vault
 8:59:43 Enemy (Vault)
@@ -305,7 +305,7 @@
 9:06:28 Vault
 9:06:39 Enemy (Other)
 9:07:51 Enemy (Other)
-9:07:51 Long route around to enemy
+9:07:51 Drill 018: Attack Route
 9:10:52 Spawn
 9:11:17 Vault
 9:11:17 Enemy (Vault)
@@ -333,7 +333,7 @@
 9:25:19 Spawn
 9:25:27 Vault
 9:25:35 Enemy (Vault)
-9:25:52 Kite enemy to mine
+9:25:52 Drill 023: Kite enemy to mine
 9:26:32 Cashout Station
 9:26:51 Drill 014: Always be near a wall
 9:26:53 Enemy (Defend)
@@ -346,36 +346,36 @@
 9:32:11 Vault
 9:32:30 Enemy (Vault)
 9:32:40 Cashout Station
-9:32:44 Move/scout defensive position
+9:32:44 Drill 019: Get into defensive position
 9:33:14 Enemy (Defend)
-9:33:58 Move/scout defensive position
+9:33:58 Drill 019: Get into defensive position
 9:34:14 Enemy (Defend)
 9:36:46 Spawn
 9:37:00 Vault
 9:37:03 Enemy (Vault)
 9:38:29 Spawn
-9:38:44 Attack route
+9:38:44 Drill 018: Attack Route
 9:38:48 Cashout Station
 9:38:51 Enemy (Attack)
 9:40:05 Spawn
 9:40:33 Drill 015: Take high ground
 9:42:14 Cashout Station
-9:42:15 Move/scout defensive position
+9:42:15 Drill 019: Get into defensive position
 9:43:03 Enemy (Defend)
-9:43:54 Move/scout defensive position
+9:43:54 Drill 019: Get into defensive position
 9:44:29 Cashout Station
 9:44:30 Enemy (Attack)
 9:48:08 Spawn
 9:48:42 Vault
 9:48:45 Enemy (Vault): Enemy waiting for other team to touch vault
 9:49:15 Cashout Station
-9:49:18 Move/scout defensive position
+9:49:18 Drill 019: Get into defensive position
 9:49:50 Enemy (Defend)
 9:50:44 Enemy (Defend)
-9:50:46 Drill 008: RPG only to finish someone or hit 2+ grouped enemies
+9:50:46 Drill 008: RPG to initiate but need to follow up with kills
 9:52:04 Vault
 9:52:18 Enemy (Other)
 9:52:45 Cashout Station
 9:52:56 Enemy (Defend)
-9:54:02 Move/scout defensive position
+9:54:02 Drill 019: Get into defensive position
 9:54:22 Enemy (Defend)

@@ -5,7 +5,7 @@
 1:39:03 Communicate: lights on top
 1:39:53 Spawn after team wipe
 1:40:29 Cashout Station
-1:40:39 Practice: Close door + take statue and change vertical space for revive
+1:40:39 Drill 002: Take the statue up or down a floor to revive
 1:40:42 Turn back to see if enemy is coming
 1:41:03 Anti-Gravity Cube: throw it to enemy behind cover
 1:42:16 Communicate: half on light
