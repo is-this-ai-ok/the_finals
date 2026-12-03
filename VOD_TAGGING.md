@@ -307,10 +307,9 @@ All four VODs tagged on 2026-12-01 now have the match events, `round` on every S
 - Perzzon's stream overlays cover parts of the kill feed.
 - A cashout running when the clock hits 0:00 is tagged as a Defend to the finish, with no complete.
 
-**Rounds on the older VODs:** EkaZo's (`2026-11-18_yt_GaTOtOUnEds`) matches 2 and 3 are Finals.
-Match 1 only shows "RANKED CASHOUT" with no round, so it has none. commit's older VOD
-(`2026-11-25_yt_RBOcoevyM50`) has one Start/Finish per **whole tournament** (R1 → R2 → Final,
-~33 min each), so one round per Start doesn't fit. It was left as it is.
+**Older VODs are left alone** (the user's call, 2026-12-03): EkaZo's `2026-11-18_yt_GaTOtOUnEds`
+and commit's `2026-11-25_yt_RBOcoevyM50` (one Start/Finish per whole tournament) get no rounds,
+events or splitting. Only VODs tagged from 2026-12-01 on are worked on.
 
 **map-my-vod** now takes Twitch VODs: matches from Start/Finish, the cut from the local file,
 `?t=1h2m3s` links. Pending/tag timestamps are left out of its outputs.
@@ -322,10 +321,5 @@ Match 1 only shows "RANKED CASHOUT" with no round, so it has none. commit's olde
    ranges.
 2. **Near-station Attacks:** start at the first marker reading ≤ 30 m after landing (not on the
    respawn camera), and split an Attack when its cashout moves to a third team.
-3. **commit's older VOD** (`2026-11-25_yt_RBOcoevyM50`): split each tournament into its rounds
-   (the scan in this session found them: R2 starts ~600–700 s and the Final ~1300–1365 s into
-   each clip), if the user wants per-round Starts. Its map-my-vod outputs were made per tournament.
-4. **commit's 2026-12-01 VOD still has 190 unlinked Vault / Cashout Station tags** from the first
-   run (before they were dropped from tagging). Remove them if the user doesn't want them.
-5. **Still open from before:** a confidence per event beyond "check it"; map coverage before
+3. **Still open from before:** a confidence per event beyond "check it"; map coverage before
    tagging (now in the skill: report maps with no icons before step 4).
