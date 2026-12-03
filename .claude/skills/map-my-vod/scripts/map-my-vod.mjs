@@ -1,11 +1,13 @@
 #!/usr/bin/env node
 // Builds the "Map My VOD" YouTube files for a reviewed VOD.
-//   node .claude/skills/map-my-vod/scripts/map-my-vod.mjs <vod> [thumbnail|video|description|all|matches] [--match N] [--title "<video title>"]
+//   node .claude/skills/map-my-vod/scripts/map-my-vod.mjs <vod> [thumbnail|video|description|all|matches] [--match N] [--title "<video title>"] [--out <dir>]
 // <vod> is a key under `vods` in app/data/map-data.json: a vod_review/ file name,
-// or "<date>_yt_<video id>" for someone else's YouTube video. A YouTube VOD holds
-// one or more matches between "Start" and "Finish" timestamps; --match N (from 1,
-// see `matches`) picks one, and its timestamps are shifted so its Start is 00:00.
-// Writes to vod_review/youtube/: <name>_thumbnail.png, <name>_map-my-vod.mp4 and
+// "<date>_yt_<video id>" for someone else's YouTube video, or
+// "<date>_twitch_<video id>.mp4" for someone else's Twitch VOD (downloaded into
+// vod_review/). A creator's VOD holds one or more matches between "Start" and
+// "Finish" timestamps; --match N (from 1, see `matches`) picks one, and its
+// timestamps are shifted so its Start is 00:00.
+// Writes to vod_review/youtube/ (or --out): <name>_thumbnail.png, <name>_map-my-vod.mp4 and
 // <name>.txt (YouTube description: title, credits, timestamps).
 // Per-map layout (official title crop, visible map area) lives in ../maps.json.
 import { execFileSync, spawn } from 'node:child_process';
@@ -38,9 +40,10 @@ const option = (name) => {
 };
 const title = option('--title');
 const matchArg = option('--match');
+const outArg = option('--out');
 const [vodFile, mode = 'all'] = args;
 if (!vodFile || !['thumbnail', 'video', 'description', 'all', 'matches'].includes(mode)) {
-  console.error('usage: map-my-vod.mjs <vod> [thumbnail|video|description|all|matches] [--match N] [--title "<video title>"]');
+  console.error('usage: map-my-vod.mjs <vod> [thumbnail|video|description|all|matches] [--match N] [--title "<video title>"] [--out <dir>]');
   process.exit(1);
 }
 
@@ -48,6 +51,9 @@ const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'app/data/map-data.json'
 const vod = data.vods?.[vodFile];
 if (!vod) throw new Error(`no timestamps for ${vodFile} in app/data/map-data.json`);
 const isYt = vod.source === 'youtube';
+const isTwitch = vod.source === 'twitch';
+// Another creator's VOD (as hasMatches() in app/public/app.js): split into matches, credited.
+const isCreator = isYt || isTwitch;
 const fmt = (t, duration) => {
   const s = Math.floor(t);
   const mmss = String(Math.floor((s % 3600) / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
@@ -55,25 +61,29 @@ const fmt = (t, duration) => {
 };
 
 // The part of the VOD to publish: { start, end, timestamps, map }. A file VOD is
-// one match; a YouTube VOD has one per "Start" (ended by "Finish", the next
-// Start, or the end of the video). Its map is the one most of its icons are on
-// (`vod.map` follows whichever map was last open in the app, so it can be off).
+// one match; a creator's VOD has one per "Start" (ended by "Finish", the next
+// Start, or the end of the video). Its map is the one most of its icons are on,
+// else the Start's tagged `map` (`vod.map` follows whichever map was last open
+// in the app, so it can be off). Timestamps pre-tagged from the video and not
+// yet linked to an icon (`pending` / `tag`, see isPending() in app.js) are
+// still waiting for review, so they're left out.
 const isMarker = (ts) => /^(start|finish)$/i.test((ts.text || '').trim());
-const sorted = [...vod.timestamps].sort((a, b) => a.t - b.t);
-const linkedMap = (timestamps) => {
+const isPending = (ts) => (!!ts.pending || !!ts.tag) && !ts.link;
+const sorted = vod.timestamps.filter((ts) => !isPending(ts)).sort((a, b) => a.t - b.t);
+const linkedMap = (timestamps, fallback = vod.map) => {
   const votes = {};
   for (const x of timestamps) if (x.link) votes[x.link.map] = (votes[x.link.map] || 0) + 1;
-  return Object.entries(votes).sort((a, b) => b[1] - a[1])[0]?.[0] || vod.map;
+  return Object.entries(votes).sort((a, b) => b[1] - a[1])[0]?.[0] || fallback;
 };
-const matches = !isYt
+const matches = !isCreator
   ? [{ start: 0, end: vod.duration, timestamps: sorted, map: linkedMap(sorted) }]
   : sorted.flatMap((ts, i) => {
       if (!/^start$/i.test((ts.text || '').trim())) return [];
       const end = sorted.slice(i + 1).find(isMarker)?.t ?? vod.duration;
       const timestamps = sorted.filter((x) => !isMarker(x) && x.t >= ts.t && x.t < end);
-      return [{ start: ts.t, end, timestamps, map: linkedMap(timestamps) }];
+      return [{ start: ts.t, end, timestamps, map: linkedMap(timestamps, ts.map || vod.map) }];
     });
-if (mode === 'matches' || (isYt && !matchArg && matches.length !== 1)) {
+if (mode === 'matches' || (isCreator && !matchArg && matches.length !== 1)) {
   matches.forEach((m, i) => console.log(`match ${i + 1}: ${fmt(m.start, vod.duration)}–${fmt(m.end, vod.duration)} ` +
     `${m.map} (${m.timestamps.length} timestamps)`));
   if (!matches.length) console.error(`${vodFile} has no "Start" timestamp yet`);
@@ -86,23 +96,28 @@ if (!match) throw new Error(`no match ${matchArg} in ${vodFile} (it has ${matche
 if (!match.end) throw new Error(`match ${matchNo} has no Finish and the VOD's duration is unknown: open it in the app once`);
 const clipDur = match.end - match.start;
 const layout = JSON.parse(fs.readFileSync(path.join(HERE, '../maps.json'), 'utf8'))[match.map];
-if (!layout) throw new Error(`no entry for "${match.map}" in .claude/skills/map-my-vod/maps.json (see SKILL.md)`);
+if (!layout && mode !== 'description') throw new Error(`no entry for "${match.map}" in .claude/skills/map-my-vod/maps.json (see SKILL.md)`);
 
-// A YouTube VOD credits its creator: their logo replaces "My" in "MAP MY VOD".
-const creatorLogo = isYt && path.join(ROOT, LOGO_DIR, `${vod.creator}.png`);
-if (isYt && !vod.creator) throw new Error(`${vodFile} has no content creator: pick one in the app's VOD review`);
-if (isYt && !fs.existsSync(creatorLogo)) throw new Error(`no logo for creator "${vod.creator}": add ${LOGO_DIR}/${vod.creator}.png`);
+// A creator's VOD credits its creator: their logo replaces "My" in "MAP MY VOD".
+const creatorLogo = isCreator && path.join(ROOT, LOGO_DIR, `${vod.creator}.png`);
+if (isCreator && !vod.creator) throw new Error(`${vodFile} has no content creator: pick one in the app's VOD review`);
+if (isCreator && !fs.existsSync(creatorLogo)) throw new Error(`no logo for creator "${vod.creator}": add ${LOGO_DIR}/${vod.creator}.png`);
 
-// e.g. 2026-11-18_ape-squad_2_Monaco for match 2 of a YouTube VOD added on 2026-11-18.
+// e.g. 2026-11-18_ape-squad_2_Monaco for match 2 of a YouTube or Twitch VOD added on 2026-11-18.
 const mapSlug = path.parse(match.map).name.replace(/\s+/g, '-');
-const base = isYt ? `${vodFile.slice(0, 10)}_${vod.creator}_${matchNo}_${mapSlug}` : vodFile.replace(/\.[^.]+$/, '');
-const OUT_DIR = path.join(ROOT, 'vod_review/youtube'); // kept apart from the original VOD files
+const base = isCreator ? `${vodFile.slice(0, 10)}_${vod.creator}_${matchNo}_${mapSlug}` : vodFile.replace(/\.[^.]+$/, '');
+const OUT_DIR = outArg ? path.resolve(outArg) : path.join(ROOT, 'vod_review/youtube'); // kept apart from the original VOD files
+// Output path for the log: repo-relative, or absolute for an --out outside the repo.
+const outRel = (f) => {
+  const rel = path.relative(ROOT, path.join(OUT_DIR, f));
+  return rel.startsWith('..') ? path.join(OUT_DIR, f) : rel;
+};
 fs.mkdirSync(OUT_DIR, { recursive: true });
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'map-my-vod-'));
-const cfg = { map: match.map, vod: vodFile, view: layout.view };
+const cfg = { map: match.map, vod: vodFile, view: layout?.view };
 // Without a "view" in maps.json, show the whole (north-up) map image.
 const grid = data.maps[match.map]?.gridSize || { width: 1, height: 1 };
-const view = layout.view || { x0: -grid.width / 2, x1: grid.width / 2, y0: -grid.height / 2, y1: grid.height / 2 };
+const view = layout?.view || { x0: -grid.width / 2, x1: grid.width / 2, y0: -grid.height / 2, y1: grid.height / 2 };
 const aspect = (view.x1 - view.x0) / (view.y1 - view.y0); // width / height of the visible map
 const script = (f) => path.join(HERE, f);
 
@@ -123,22 +138,22 @@ try {
 
 // YouTube description: title, credits, then the timestamps in the same format as
 // the vod_review/<name>.txt the app server writes (that file is regenerated on
-// every save, so the extra lines live here instead). A YouTube match's times are
+// every save, so the extra lines live here instead). A creator's match's times are
 // relative to its Start, and the original video and its channel are credited first.
 function description() {
-  const mapName = isYt ? path.parse(match.map).name : base.replace(/^\d{4}-\d{2}-\d{2}_\d+_/, '').replace(/-/g, ' ');
+  const mapName = isCreator ? path.parse(match.map).name : base.replace(/^\d{4}-\d{2}-\d{2}_\d+_/, '').replace(/-/g, ' ');
   const stamps = match.timestamps
     .map((ts) => `${fmt(ts.t - match.start, clipDur)} ${(ts.text || '').replace(/\s+/g, ' ').trim()}`);
   let credits = CREDITS, series = 'Map My VOD';
-  if (isYt) {
+  if (isCreator) {
     const { author, authorUrl } = sourceInfo();
-    const id = youtubeId(vod.youtube);
+    const link = isYt ? `https://youtu.be/${youtubeId(vod.youtube)}?t=${Math.floor(match.start)}` : twitchAt(vod.twitch, match.start);
     series = `Map ${author}'s VOD`;
-    credits = [`original VOD by ${author}: https://youtu.be/${id}?t=${Math.floor(match.start)}`, `${author}'s channel: ${authorUrl}`, ...CREDITS];
+    credits = [`original VOD by ${author}: ${link}`, `${author}'s channel: ${authorUrl}`, ...CREDITS];
   }
   const txt = [title || `${series}: ${mapName} | THE FINALS VOD Review`, ...credits, '', `${fmt(0, clipDur)} Start`, ...stamps].join('\n') + '\n';
   fs.writeFileSync(path.join(OUT_DIR, `${base}.txt`), txt);
-  console.log(`description: vod_review/youtube/${base}.txt (${stamps.length} timestamps)`);
+  console.log(`description: ${outRel(`${base}.txt`)} (${stamps.length} timestamps)`);
 }
 
 function youtubeId(url) {
@@ -146,18 +161,27 @@ function youtubeId(url) {
   return u.hostname.endsWith('youtu.be') ? u.pathname.slice(1) : u.searchParams.get('v') || u.pathname.split('/').pop();
 }
 
-// Channel name and URL of a YouTube VOD: saved by the app when it was added, else from yt-dlp.
+// A Twitch VOD link that starts at t seconds: ?t=1h2m3s (Twitch has no plain-seconds form).
+function twitchAt(url, t) {
+  const s = Math.floor(t), u = new URL(url);
+  u.searchParams.set('t', `${Math.floor(s / 3600)}h${Math.floor((s % 3600) / 60)}m${s % 60}s`);
+  return u.href;
+}
+
+// Channel name and URL of a creator's VOD: saved by the app when it was added, else
+// from yt-dlp (Twitch gives no channel URL, but it's twitch.tv/<login>).
 function sourceInfo() {
   if (vod.author && vod.authorUrl) return { author: vod.author, authorUrl: vod.authorUrl };
-  const [author, authorUrl] = execFileSync('yt-dlp', ['--print', '%(uploader)s\t%(channel_url)s', vod.youtube], { encoding: 'utf8' })
-    .trim().split('\t');
+  const [author, authorUrl] = execFileSync('yt-dlp', ['--print',
+    isYt ? '%(uploader)s\t%(channel_url)s' : '%(uploader)s\thttps://www.twitch.tv/%(uploader_id)s', vod.youtube || vod.twitch],
+  { encoding: 'utf8' }).trim().split('\t');
   return { author, authorUrl };
 }
 
 // The match's section of a YouTube VOD, downloaded once into vod_review/youtube/source/
 // (git ignores videos). Cuts are re-encoded at the exact times, so the clip's 0 s is the Start.
 function downloadClip() {
-  const dir = path.join(OUT_DIR, 'source');
+  const dir = path.join(ROOT, 'vod_review/youtube/source'); // not --out, so the cache is shared
   const out = path.join(dir, `${youtubeId(vod.youtube)}_${match.start}-${match.end}.mp4`);
   if (fs.existsSync(out)) return out;
   fs.mkdirSync(dir, { recursive: true });
@@ -240,7 +264,7 @@ async function thumbnail() {
   fs.writeFileSync(path.join(tmp, 'thumb.html'), html);
   const out = path.join(OUT_DIR, `${base}_thumbnail.png`);
   await render({ url: 'file://' + path.join(tmp, 'thumb.html'), w: 1280, h: 720, screenshot: out });
-  console.log(`thumbnail: vod_review/youtube/${base}_thumbnail.png (${counts.pois} POIs, ${counts.children} secondary icons)`);
+  console.log(`thumbnail: ${outRel(`${base}_thumbnail.png`)} (${counts.pois} POIs, ${counts.children} secondary icons)`);
 }
 
 async function video() {
@@ -270,13 +294,17 @@ async function video() {
   fs.writeFileSync(path.join(dir, 'timeline.ffconcat'), timeline(events, clipDur));
 
   const src = isYt ? downloadClip() : path.join(ROOT, 'vod_review', vodFile);
+  if (!fs.existsSync(src)) throw new Error(`no video at ${path.relative(ROOT, src)}`);
+  // A Twitch VOD is the whole stream in vod_review/: cut the match out as it's
+  // encoded (seeking the input decodes from the keyframe before, so 0 s is the Start).
+  const cut = isTwitch ? ['-ss', String(match.start), '-t', String(clipDur)] : [];
   const out = path.join(OUT_DIR, `${base}_map-my-vod.mp4`);
-  execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', src, '-f', 'concat', '-safe', '0', '-i', path.join(dir, 'timeline.ffconcat'),
+  execFileSync('ffmpeg', ['-v', 'error', '-y', ...cut, '-i', src, '-f', 'concat', '-safe', '0', '-i', path.join(dir, 'timeline.ffconcat'),
     '-filter_complex', `[1:v]fps=30,format=rgba[ov];[0:v][ov]overlay=x=W-w-${MARGIN}:y=H-h-${MARGIN}:eof_action=pass:format=auto[v]`,
     '-map', '[v]', '-map', '0:a', '-c:v', 'h264_videotoolbox', '-b:v', '6M', '-c:a', 'copy', '-movflags', '+faststart', out], { stdio: 'inherit' });
   const dur = execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', out], { encoding: 'utf8' }).trim();
   const skipped = match.timestamps.length - events.length;
-  console.log(`video: vod_review/youtube/${base}_map-my-vod.mp4 (${Math.round(dur)}s, ${events.length} minimap events, ${skipped} timestamps without an icon)`);
+  console.log(`video: ${outRel(`${base}_map-my-vod.mp4`)} (${Math.round(dur)}s, ${events.length} minimap events, ${skipped} timestamps without an icon)`);
 }
 
 // ffconcat list of minimap frames: blank between events; at each event the

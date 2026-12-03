@@ -18,16 +18,27 @@ Break, Quick Cash, Bank It, Power Shift, Terminal Attack, Head2Head, limited-tim
 ## Per match
 
 - **start:** when the match begins, i.e. the deploy just before the first spawn. Use the round
-  timer (9:00 for a round, 20:00 for a final; `events.py` back-calculates it) or the first second
-  the in-game HUD appears.
+  timer or the first second the in-game HUD appears. A round's clock first reads about 9:28 at
+  the deploy, then sits at 9:00 for a while (`events.py` takes the first reading near the top
+  value). A Final's clock starts at 14:00 in Ranked Cashout and 20:00 in an unranked Cashout
+  tournament.
 - **finish:** the `QUALIFIED`, `TEAM ELIMINATED`/`KNOCKED OUT` or `TOURNAMENT WINNERS` banner. If
   the VOD ends partway through, use the last gameplay second and say so in `note`.
+- **result** (on the match, shown on its `Finish`): `"Qualified"`, `"Winner"` (won the Final), or
+  the placement the game shows after a knock-out, e.g. `"3rd place"`, `"5th place"`, `"2nd place"`
+  (lost the Final). Copy the placement from the screen; don't work it out from the round.
+  `events.py` prints a guess (`result:`); confirm a placement with one frame if it says
+  "not read".
 - **map:** an app map id: `Bernal.webp`, `Fangwai City.webp`, `Fortune Stadium.webp`,
   `Las Vegas.webp` (Las Vegas Stadium), `Nozomi-Citadel.webp`, `SYS-HORIZON.webp`,
   `Skyway Stadium.webp`, `Seoul.webp`, `Galaxy Estates.webp`, `Monaco.webp`, `Kyoto.webp`.
   Read it from the intro or lineup card, not from what the map looks like.
 - **match** (the loadout, for the `Start` timestamp):
-  `{ gameMode, class, specialization, weapon, gadgets: [3], unsure?: [...], note? }`.
+  `{ gameMode, class, specialization, weapon, gadgets: [3], round, unsure?: [...], note? }`.
+  - **round:** `"Round 1"`, `"Round 2"` or `"Final"`. Read it from the label at the very top left
+    that appears ~40–60 s before the match and stays on and off during it
+    (`KNOCKOUT ROUND 1 CASHOUT`, `FINAL ROUND CASHOUT`; `events.py` prints `round:`). The bracket
+    screen before it lists every round, so don't take the round from there.
   - **Source:** the **in-match HUD** (bottom-right icons, and the item names its text shows).
     The pre-match loadout screen sometimes still shows the previous loadout.
   - **Names:** exact thefinals.wiki names, as in
@@ -37,34 +48,86 @@ Break, Quick Cash, Bank It, Power Shift, Terminal Attack, Head2Head, limited-tim
   - **Guesses:** if the specialization never shows by name (common for Light), infer it from the
     kit and add it to `unsure`. Same for any other field you couldn't read.
   - **Weapon change mid-match:** record the starting weapon; put the switch in `note`.
-  - **note:** round and result, e.g. "Tournament 3, Final. Won (The Retros)."
+  - **note:** anything else worth knowing, e.g. "Team The Retros. Face cam covers the HUD 3:10–3:40."
 
 ## Events (`type`, `t` in seconds of the video, at most 1 decimal)
+
+None of these get a map location or an icon from you: the user picks the icon and places it while
+reviewing. Vault and cashout station sightings aren't tagged any more (the user marks those).
 
 - **`spawn`:** the match start, plus every **team-wipe respawn**. The team-wipe respawn's time is
   the second the bottom bar's `TEAM RESPAWNING IN n` countdown reaches zero, not when the team
   lands. `RESPAWN AVAILABLE IN n` is a single player's death: don't tag it.
-- **`vault`:** the vault object itself is on screen (or the player is right at it as it opens).
-  One per distinct encounter.
-  - The big yellow `VAULT` objective banner doesn't count on its own.
-  - `VAULT OPENED` / `OPENED VAULT` pop-ups and the `VAULT` marker at 15 m or less are
-    candidates: confirm with a frame.
-- **`cashout_station`:** a cashout station itself is on screen. One per visit; a new visit after
-  leaving is a new event.
-  - Candidates: the `CASHOUT STARTED` / `COMPLETE` / `STOLE A CASHOUT` / `HOLD TO STEAL` pop-ups
-    and the `CASHOUT` marker at 20 m or less.
-  - The objective list on the right edge also says CASHOUT and isn't a sighting.
-- **Optional `why`** on an event, e.g. `"seen"`, `"popup"`, `"marker 9m"`, saying how you know.
-  Prefer events you confirmed by seeing the object; drop candidates you can't confirm.
+
+**Moments** (one `t`, first second it shows):
+- **`team_wipe_enemy`** ("Enemy Team Wiped"): our team wiped another team. The kill feed (top
+  right) shows a line with **team names** instead of player names: our team on the left (the
+  killer side, with our blue), the wiped team on the right.
+- **`team_wipe_ours`** ("Our Team Wiped"): the same kind of line with our team on the right. Our
+  team tile on the scoreboard then shows the respawn countdown, and `TEAM RESPAWNING IN n`
+  follows (its zero is the `spawn`).
+  - A centre `TEAM WIPE` pop-up confirms one of ours, when the kill feed is hard to read.
+  - Our tile's countdown alone isn't enough: with no `TEAM RESPAWNING` after it, it's the tile's
+    icon misread as a number (`events.py` drops those and says so).
+  - Wipes between two other teams aren't in our kill feed and aren't tagged. (Their scoreboard
+    tiles show a countdown too, but that doesn't say who wiped them.)
+- **`team_started_cashout`**: the centre pop-up `TEAM STARTED CASHOUT` (our team deposited a
+  cashbox), or `CASHOUT STARTED … BONUS` (the creator did it themself).
+- **`cashout_complete`**: the centre pop-up `CASHOUT COMPLETE … BONUS`.
+- **`team_opened_vault`**: the centre pop-up `TEAM OPENED VAULT` (our team tapped the vault first).
+  `VAULT OPENED` alone is a different pop-up: don't tag it.
+- **`team_stole_cashout`**: the centre pop-up `TEAM STOLE A CASHOUT`, or `CASHOUT STOLEN … BONUS`
+  (the creator stole it themself).
+- The centre pop-ups sit just below the middle of the screen. The announcer's subtitles further
+  down ("Pay day for The Vogues. Cashout complete.", "… just stole a cashout") and the objective
+  list don't count, though they're a useful cross-check.
+
+**Phases** (`t` and `end`):
+- **`cashout_defend`** ("Cashout Defend"): our team holds a cashout. On the scoreboard (top left)
+  our row (the blue team tile) has the yellow `+ $N` extension.
+  - **Starts** at `team_started_cashout` or `team_stole_cashout`.
+  - **Ends** at `cashout_complete`, or the second our row loses its `+ $N` for good because
+    another team stole it (that row gets the same `+ $N`). Just before a steal our progress bar
+    blinks red and yellow; the blinking isn't the end, the `+ $N` leaving is (a steal can fail).
+  - Our `+ $N` going with **no other row picking it up** is a complete with no pop-up read (the
+    creator was often on the respawn screen): tag a `cashout_complete` there (`why`: scoreboard).
+  - If we steal it back, that's a new Defend from the `team_stole_cashout`.
+  - A team wipe while the cashout is still ours doesn't end it.
+- **`cashout_attack`** ("Cashout Attack"): our team is attacking another team's cashout.
+  - **Starts** at the earliest of:
+    - our cashout being stolen (the Attack starts the second the Defend ends);
+    - **2+ other rows** with `+ $N` while ours has none (Rounds 1 and 2); **1** in the Final
+      (only 2 teams);
+    - **1 other row** with `+ $N` (Rounds 1 and 2) **and** we're within ~30 m of a `CASHOUT`
+      marker showing that amount (e.g. `$8000` for `+ $8,000`). After our own cashout completes
+      we may be attacking the other one, or moving on: this rule separates the two.
+  - **Ends** at the earliest of: `team_stole_cashout` (a Defend starts there); that cashout's
+    `+ $N` disappearing (completed, or taken by a third team); the match finish.
+  - **Not** start or end signals: `STEAL` / `HOLD TO STEAL` / `BEING STOLEN` prompts; leaving
+    the station, opening a vault, depositing our own box, or a team wipe of ours. Leaving looks
+    the same as moving on after our cashout is done.
+  - An Attack and a Defend can overlap (we deposit our own box while still attacking).
+- **`why`** on a phase says which rule gave it (`complete`, `stolen`, `after steal`,
+  `2+ other bars`, `near station`, `no banner`). `events.py` adds "check it" to single-bar Attacks
+  and "scoreboard unreadable" where an overlay covers the HUD: confirm those with frames.
+- `scoreboard.py` reads the rows from the pixels (our tile's blue, the yellow extension) and the
+  text (the amounts). Overlays (chat, alerts) over the top left make it unreadable (`?`); then
+  Defends come from the pop-ups alone.
+
+**Optional `why`** on any event, e.g. `"popup"`, `"kill feed"`, saying how you know.
 
 ## Output file
 
 ```json
-{ "matches": [ { "start": 236.5, "finish": 862, "map": "Kyoto.webp",
+{ "matches": [ { "start": 236.5, "finish": 862, "map": "Kyoto.webp", "result": "Qualified",
     "match": { "gameMode": "Ranked Cashout", "class": "Heavy", "specialization": "Mesh Shield",
                "weapon": "KS-23", "gadgets": ["Dome Shield", "RPG-7", "Healing Emitter"],
-               "note": "Ranked Tournament, Knockout Round 1. Qualified." },
-    "events": [ { "t": 238, "type": "spawn" }, { "t": 249, "type": "vault", "why": "seen" } ] } ] }
+               "round": "Round 1", "note": "Team The Mighty Ducks." },
+    "events": [ { "t": 238, "type": "spawn" },
+                { "t": 280, "type": "team_wipe_enemy", "why": "kill feed" },
+                { "t": 310, "type": "team_started_cashout" },
+                { "t": 310, "end": 423, "type": "cashout_defend", "why": "stolen" },
+                { "t": 424, "end": 440, "type": "cashout_attack", "why": "after steal" } ] } ] }
 ```
 
 Write it after every match, so nothing is lost if you're stopped.
@@ -74,13 +137,15 @@ Write it after every match, so nothing is lost if you're stopped.
 | Script | Use |
 |---|---|
 | `ocr-scan.py VIDEO FROM TO OUT.tsv` | Reads the screen as text at 1 fps (macOS Vision). About 80 s per 10 min of video. Resumable. **Start here.** |
-| `events.py OCR.tsv FROM TO [--json]` | Mode cards, timer and start, team respawns, finish banners, vault/cashout candidates, loadout names. |
+| `scoreboard.py VIDEO OCR.tsv FROM TO OUT.sb` | Who holds a cashout each second (top-left scoreboard). About 10 s per 10 min of video. Resumable. Needs the OCR TSV of the same range. |
+| `events.py OCR.tsv FROM TO --scoreboard OUT.sb [--json]` | Mode cards and round, timer and start, team respawns, finish and result, our team name, the centre pop-ups, kill-feed team wipes, Defend/Attack phases, loadout names. `--json` prints `{round, result, team, events}`: a draft. |
 | `frames.py VIDEO OUT.png T1 T2 … [--crop w:h:x:y]` | Exact frames, tiled; for confirming candidates and reading the HUD. |
 | `sheets.py VIDEO FROM TO PREFIX [--every S]` | Keyframe contact sheets, for a quick look at a long stretch. |
 
 Useful crops (in 1920×1080 pixels):
 - bottom-right HUD: `560:300:1360:780`
 - centre: `960:540:480:270`
+- top-left scoreboard: `480:330:0:0`; kill feed: `620:200:1300:0`
 - bottom bar: `1920:120:0:960`
 
 ## Limits (you'll be stopped otherwise)

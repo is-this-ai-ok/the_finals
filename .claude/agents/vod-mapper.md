@@ -40,7 +40,9 @@ First read `.claude/skills/tag-vod/conventions.md`, especially "What gets tagged
    - `tag` is true only for Cashout and Ranked Cashout.
    - Use `mode: "other: Point Break"` etc. for the rest.
    - `note` holds anything a tagger should know, e.g. "VOD ends mid-match", "face cam covers the
-     HUD", "result: 2nd".
+     HUD", "chat overlay covers the scoreboard", "result: 2nd".
+   - The id's round (`T3R2` = Tournament 3, Round 2; `T3F` = its Final) is a cross-check for the
+     round the taggers read; number the tournaments in VOD order.
 
 Final reply, kept short:
 - the Cashout / Ranked Cashout matches as a table (id, range, map, mode);

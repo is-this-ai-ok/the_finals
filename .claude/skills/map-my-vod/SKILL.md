@@ -9,16 +9,21 @@ Run this after the user has finished reviewing a VOD in the map tool: timestamps
 recorded and linked to POIs / secondary icons. Run it from the repo root. It
 makes three files in `vod_review/youtube/`, kept apart from the original VODs:
 
-A VOD is either a video file in `vod_review/`, or someone else's YouTube video
-(`source: "youtube"`, keyed `<date added>_yt_<video id>`). A YouTube VOD can
-hold several matches, each between a `Start` and a `Finish` timestamp (a new
-`Start` also ends the previous one), one map each. Every match gets its own
-set of files, named `<date>_<creator>_<match no>_<Map>`. Their timestamps are
-shifted so the match's `Start` is `00:00`, and the video is just that match,
-downloaded with yt-dlp into `vod_review/youtube/source/` (a cache, ignored by git).
+A VOD is either the user's own video file in `vod_review/`, or another
+creator's VOD: a YouTube video (`source: "youtube"`, keyed
+`<date added>_yt_<video id>`) or a Twitch VOD (`source: "twitch"`, keyed by its
+file name `<date added>_twitch_<video id>.mp4`, downloaded into `vod_review/`).
+A creator's VOD can hold several matches, each between a `Start` and a `Finish`
+timestamp (a new `Start` also ends the previous one), one map each. Every match
+gets its own set of files, named `<date>_<creator>_<match no>_<Map>`. Their
+timestamps are shifted so the match's `Start` is `00:00`, and the video is just
+that match: for YouTube, downloaded with yt-dlp into `vod_review/youtube/source/`
+(a cache, ignored by git); for Twitch, cut from the `vod_review/` file as it's encoded.
+Timestamps pre-tagged by the tag-vod skill and not yet linked to an icon
+(`pending` / `tag`) are left out of every file until the user reviews them.
 
 - `<name>_thumbnail.png`: a 1280×720 YouTube thumbnail. The official
-  "THE FINALS | <MAP>" title, "MAP MY VOD" (for a YouTube VOD, "MAP [creator's
+  "THE FINALS | <MAP>" title, "MAP MY VOD" (for a creator's VOD, "MAP [creator's
   logo] VOD"), and a smaller "HIGH-RES MAP MADE BY [Ape Squad logo]" credit are stacked and vertically centred on the left. The
   map, with every POI and secondary icon, fills the right half (640×720). It's
   scaled to cover that area and centred on `view`, so the top and bottom of tall
@@ -29,7 +34,8 @@ downloaded with yt-dlp into `vod_review/youtube/source/` (a cache, ignored by gi
   for 1 s (4 s total). A secondary icon flashes together with its parent POI and
   is drawn on top of it. A timestamp less than 4 s after the previous one cuts it short.
 - `<name>.txt`: the YouTube description. It holds the video title, then
-  (for a YouTube VOD) `original VOD by <channel>: <link at the match's Start>`
+  (for a creator's VOD) `original VOD by <channel>: <link at the match's Start>`
+  (YouTube `https://youtu.be/<id>?t=<seconds>`, Twitch `<twitch url>?t=1h2m3s`)
   and `<channel>'s channel: <url>`, then
   `high-res map made by https://apesquad.org/maps` and
   `tool used for mapping https://is-this-ai-ok.github.io/the_finals/`, a blank
@@ -38,7 +44,7 @@ downloaded with yt-dlp into `vod_review/youtube/source/` (a cache, ignored by gi
   the app server rewrites that file on every save.
 
 Logos live in `vod_review/logos/<creator id>.png` (transparent PNG): the
-creators' logos and `ape-squad.png`, which is also the map-art credit. A YouTube
+creators' logos and `ape-squad.png`, which is also the map-art credit. A creator's
 VOD's `creator` is picked in the app's VOD review, next to its link.
 
 Fonts: the title is cropped from the official map image. "MAP MY VOD" and
@@ -49,10 +55,11 @@ the official face.
 
 1. **Pick the VOD.** It's the key under `vods` in `app/data/map-data.json`: the
    `vod_review/` file name the user reviewed, e.g.
-   `2026-11-13_1_Las-Vegas-Stadium.mp4`, or `<date>_yt_<id>` for a YouTube VOD
-   (match the user's link or map against the entries' `youtube` and `name`).
+   `2026-11-13_1_Las-Vegas-Stadium.mp4`, `<date>_yt_<id>` for a YouTube VOD, or
+   `<date>_twitch_<id>.mp4` for a Twitch VOD (match the user's link or map
+   against the entries' `youtube` / `twitch` and `name`).
    Confirm that it has timestamps linked to icons. If the user is still marking
-   it, wait. For a YouTube VOD, list its matches and pick the one the user
+   it, wait. For a creator's VOD, list its matches and pick the one the user
    means; pass `--match N` to every command below:
    ```bash
    node .claude/skills/map-my-vod/scripts/map-my-vod.mjs "<vod>" matches
@@ -77,7 +84,7 @@ the official face.
 3. **Title and description.** Come up with the title yourself; don't ask the
    user for one. Use the form `Map My VOD: <Map Name> | <role> <what happened> – THE FINALS`,
    for example `Map My VOD: Fortune Stadium | Heavy Tournament Win – THE FINALS`.
-   For a YouTube VOD, replace "My" with the creator's name:
+   For a creator's VOD, replace "My" with the creator's name:
    `Map <Creator>'s VOD: <Map Name> | ...`, e.g.
    `Map Ape Squad's VOD: Monaco | Light Cashout Defence – THE FINALS`.
    Use the map name from the file name (or the match's map). Take the role and the result from the
@@ -95,6 +102,7 @@ the official face.
    ```
 
 5. **Video** (about 2 min for a 30-min VOD; a YouTube match downloads first):
+
    ```bash
    node .claude/skills/map-my-vod/scripts/map-my-vod.mjs "<vod file>" video
    ```
@@ -107,10 +115,13 @@ the official face.
    re-uploading gives a new YouTube ID, so `vods[<file>].youtube` in
    `map-data.json` needs updating for the site's embed. If only the thumbnail
    changed, they can swap it in YouTube Studio without re-uploading. A YouTube
-   VOD's `youtube` is the creator's original, so leave it as it is. Remind the
+   VOD's `youtube` (or a Twitch VOD's `twitch`) is the creator's original, so leave it as it is. Remind the
    user to get the creator's OK before uploading their footage.
 
 The script reads `map-data.json` through a temporary read-only build of the app,
 so it never writes to it. It needs Google Chrome, ffmpeg, Node 22+, and yt-dlp for YouTube VODs.
+`--out <dir>` writes the three files somewhere else (e.g. for a test run); the
+YouTube download cache stays in `vod_review/youtube/source/`. `description` works
+without a `maps.json` entry; `thumbnail` and `video` need one.
 Timing, minimap size and margin are constants at the top of
 `scripts/map-my-vod.mjs`. Highlight and caption styling are in `scripts/minimap.js`.

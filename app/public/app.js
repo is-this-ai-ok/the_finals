@@ -2011,6 +2011,7 @@ const drillUi = {
   open: null,      // id of the expanded drill, or 'new' for the create row
   draft: emptyDrillDraft(),
   dragId: null,    // drill being dragged to a new priority
+  adding: null,    // { id: the open drill, merge: Set of New Drill icon ids } while adding icons to it
 };
 
 // Every secondary icon on every map: [{ mapId, poi, child }].
@@ -2097,19 +2098,13 @@ function deleteDrill(d) {
   drillsChanged(icons.length > 0);
 }
 
-// The new drill goes last (lowest priority). The New Drill icons ticked in the
-// form become its Drill icons; their timestamps get its description, and the
-// note they had is kept as the icon's comment.
-function createDrill() {
-  const f = drillUi.draft;
-  const name = f.name.trim();
-  if (!name || state.readOnly) return;
-  const d = { id: nextDrillId(), name, description: f.description.trim() || undefined, why: f.why.trim() || undefined, tags: parseTags(f.tags) };
-  drillsList().push(d);
+// The ticked New Drill icons become Drill icons of `d`; their timestamps get its
+// description, and the note they had is kept as the icon's comment. Returns how many.
+function mergeIntoDrill(d, ids) {
   const byIcon = timestampsByIcon();
   let merged = 0;
   for (const { child } of allChildren()) {
-    if (child.type !== 'new_drill' || !f.merge.has(child.id)) continue;
+    if (child.type !== 'new_drill' || !ids.has(child.id)) continue;
     const links = byIcon[child.id] || [];
     if (!child.text) child.text = links.find((l) => l.ts.text?.trim())?.ts.text;
     child.type = 'drill';
@@ -2117,9 +2112,32 @@ function createDrill() {
     for (const { ts } of links) ts.text = drillLabel(d);
     merged++;
   }
+  return merged;
+}
+
+const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
+
+// The new drill goes last (lowest priority), with the New Drill icons ticked in the form.
+function createDrill() {
+  const f = drillUi.draft;
+  const name = f.name.trim();
+  if (!name || state.readOnly) return;
+  const d = { id: nextDrillId(), name, description: f.description.trim() || undefined, why: f.why.trim() || undefined, tags: parseTags(f.tags) };
+  drillsList().push(d);
+  const merged = mergeIntoDrill(d, f.merge);
   drillUi.draft = emptyDrillDraft();
   drillUi.open = d.id;
-  setSaveState(`Created ${drillLabel(d)}` + (merged ? ` with ${merged} icon${merged > 1 ? 's' : ''}` : ''));
+  setSaveState(`Created ${drillLabel(d)}` + (merged ? ` with ${plural(merged, 'icon')}` : ''));
+  drillsChanged(merged > 0);
+}
+
+// An existing drill gets more clips: the New Drill icons ticked under it.
+function addToDrill(d) {
+  const a = drillUi.adding;
+  if (!a || a.id !== d.id || !a.merge.size || state.readOnly) return;
+  const merged = mergeIntoDrill(d, a.merge);
+  drillUi.adding = null;
+  setSaveState(`Added ${plural(merged, 'icon')} to ${drillLabel(d)}`);
   drillsChanged(merged > 0);
 }
 
@@ -2165,6 +2183,7 @@ function drillRow(d, pos) {
   const open = drillUi.open === d.id;
   const row = fxRow('', pos, d.name, drillIcons(d).length, open, () => {
     drillUi.open = open ? null : d.id;
+    drillUi.adding = null;
     renderDrills();
   }, () => drillDetail(d));
   row.dataset.id = d.id;
@@ -2269,8 +2288,43 @@ function drillDetail(d) {
   box.appendChild(clipStrip(clips));
 
   if (!state.readOnly) {
+    const adding = drillUi.adding?.id === d.id ? drillUi.adding : null;
+    if (adding) {
+      const h2 = document.createElement('div');
+      h2.className = 'fx-sub';
+      const add = document.createElement('button');
+      add.className = 'primary';
+      const sync = () => {
+        add.disabled = !adding.merge.size;
+        add.textContent = adding.merge.size ? `Add ${plural(adding.merge.size, 'New Drill icon')}` : 'Add';
+      };
+      box.appendChild(h2);
+      box.appendChild(newDrillPicker(adding.merge, sync, h2));
+      const row = document.createElement('div');
+      row.className = 'fx-actions';
+      const cancel = document.createElement('button');
+      cancel.textContent = 'Cancel';
+      cancel.onclick = () => {
+        drillUi.adding = null;
+        renderDrills();
+      };
+      add.onclick = () => addToDrill(d);
+      row.append(add, cancel);
+      box.appendChild(row);
+      sync();
+    }
     const actions = document.createElement('div');
     actions.className = 'fx-actions';
+    if (!adding) {
+      const more = document.createElement('button');
+      more.textContent = '＋ Add New Drill icons';
+      more.title = 'Turn New Drill icons noted during VOD review into clips of this drill';
+      more.onclick = () => {
+        drillUi.adding = { id: d.id, merge: new Set() };
+        renderDrills();
+      };
+      actions.appendChild(more);
+    }
     const sub = document.createElement('button');
     sub.className = 'fx-toggle' + (d.subconscious ? ' active' : '');
     sub.textContent = (d.subconscious ? '☑' : '☐') + ' Subconscious';
@@ -2354,26 +2408,39 @@ function newDrillForm() {
   fields.querySelectorAll('input')[1].placeholder = 'comma, separated';
   box.appendChild(fields);
 
-  // New Drill icons to group into this drill, newest VOD first.
+  const h = document.createElement('div');
+  h.className = 'fx-sub';
+  box.appendChild(h);
+  box.appendChild(newDrillPicker(f.merge, sync, h));
+
+  const actions = document.createElement('div');
+  actions.className = 'fx-actions';
+  create.onclick = createDrill;
+  actions.appendChild(create);
+  box.appendChild(actions);
+  sync();
+  return box;
+}
+
+// Every New Drill icon, newest VOD first, with a checkbox: ticked ids go in `merge`.
+// `heading` gets the count.
+function newDrillPicker(merge, sync, heading) {
   const byIcon = timestampsByIcon();
   const ideas = allChildren()
     .filter((x) => x.child.type === 'new_drill')
     .map((x) => ({ ...x, link: byIcon[x.child.id]?.[0] }))
     .sort((a, b) => (b.link?.file || '').localeCompare(a.link?.file || '') || (a.link?.ts.t ?? 0) - (b.link?.ts.t ?? 0));
-  const h = document.createElement('div');
-  h.className = 'fx-sub';
-  h.textContent = `New Drill icons (${ideas.length})` + (ideas.length ? ' · tick the ones that belong to this drill' : '');
-  box.appendChild(h);
+  heading.textContent = `New Drill icons (${ideas.length})` + (ideas.length ? ' · tick the ones that belong to this drill' : '');
   const list = document.createElement('ul');
   list.className = 'fx-ideas';
   for (const { mapId, poi, child, link } of ideas) {
     const li = document.createElement('li');
     li.innerHTML = '<label><input type="checkbox" /><img alt="" /><span class="fx-idea-text"></span><span class="fx-idea-where"></span></label>';
     const cb = li.querySelector('input');
-    cb.checked = f.merge.has(child.id);
+    cb.checked = merge.has(child.id);
     cb.onchange = () => {
-      if (cb.checked) f.merge.add(child.id);
-      else f.merge.delete(child.id);
+      if (cb.checked) merge.add(child.id);
+      else merge.delete(child.id);
       sync();
     };
     const photo = link?.ts.photos?.[0] || child.photos?.[0];
@@ -2395,15 +2462,7 @@ function newDrillForm() {
     }
     list.appendChild(li);
   }
-  box.appendChild(list);
-
-  const actions = document.createElement('div');
-  actions.className = 'fx-actions';
-  create.onclick = createDrill;
-  actions.appendChild(create);
-  box.appendChild(actions);
-  sync();
-  return box;
+  return list;
 }
 
 // ------------------------------ VOD review --------------------------------
@@ -2462,10 +2521,22 @@ const isStart = (text) => /^start$/i.test((text || '').trim());
 // matches, each between its own Start and Finish timestamps.
 const hasMatches = (file) => ['youtube', 'twitch'].includes(vodEntry(file || '')?.source);
 // A Spawn / Vault / Cashout Station tagged from the video before its place on the
-// map is known: { pending: <POI type>, map }, until it's linked to an icon.
-const isPending = (ts) => !!ts?.pending && !ts.link;
+// map is known: { pending: <POI type>, map }, until it's linked to an icon. A match
+// event tagged from the video (see TAGS) has no icon type yet either: { tag, map }.
+const isPending = (ts) => (!!ts?.pending || !!ts?.tag) && !ts.link;
 // Linked to a secondary icon, so it's a clip with a start and an end.
 const isClipLink = (link) => !!link?.child;
+// Match events tagged from the video, by `tag`. The phases are intervals (`end`).
+const TAGS = {
+  team_wipe_enemy: 'Enemy Team Wiped', team_wipe_ours: 'Our Team Wiped',
+  team_started_cashout: 'Team Started Cashout', cashout_complete: 'Cashout Complete',
+  team_opened_vault: 'Team Opened Vault', team_stole_cashout: 'Team Stole a Cashout',
+  cashout_defend: 'Cashout Defend', cashout_attack: 'Cashout Attack',
+};
+const INTERVAL_TAGS = ['cashout_defend', 'cashout_attack'];
+// Has a start and an end: a clip, or a tagged phase (it keeps its end once linked).
+const hasEnd = (ts) => isClipLink(ts?.link) || INTERVAL_TAGS.includes(ts?.tag);
+const isFinish = (text) => /^finish$/i.test((text || '').trim());
 
 // Add (or reopen) a YouTube VOD to review.
 async function addYoutubeVod() {
@@ -2592,27 +2663,43 @@ function linkChip(link) {
   return chip;
 }
 
+// A tag's `why` says how the tagger found it (vod.py); the doubtful ones ask to be checked.
+const DOUBTFUL = /check it|unreadable|no banner/;
+
 function pendingChip(ts) {
   const chip = document.createElement('span');
-  chip.className = 'link-chip pending';
+  const check = DOUBTFUL.test(ts.why || '');
+  chip.className = 'link-chip pending' + (check ? ' check' : '');
   const type = state.poiTypes.find((t) => t.id === ts.pending);
-  chip.innerHTML = '<img alt="" /><span>location not set</span>';
+  chip.innerHTML = `<img alt="" /><span>${type ? 'location not set' : 'icon not set'}${check ? ' · check it' : ''}</span>`;
   if (type) chip.querySelector('img').src = type.src;
   else chip.querySelector('img').remove();
+  if (ts.why) chip.title = 'Tagged from: ' + ts.why;
   return chip;
 }
 
 // A match's game mode and loadout, on its Start timestamp: { gameMode, class,
-// specialization, weapon, gadgets: [3], unsure?: [the fields that are a best guess
-// from the video], note? }. Only Cashout and Ranked Cashout matches are tagged.
+// specialization, weapon, gadgets: [3], round?, unsure?: [the fields
+// that are a best guess from the video], note? }; the Start's `map` is the match's
+// map. Only Cashout and Ranked Cashout matches are tagged. The Finish has the
+// match's `result` ("Qualified", "Winner", "3rd place", …).
 const GAME_MODES = { 'Cashout': 'Cashout', 'Ranked Cashout': 'Ranked Cashout' };
 const LOADOUT_CLASSES = { Light: 'Light', Medium: 'Medium', Heavy: 'Heavy' };
+const ROUNDS = { 'Round 1': 'Round 1', 'Round 2': 'Round 2', 'Final': 'Final' };
+const RESULTS = ['Qualified', 'Winner', '2nd place', '3rd place', '4th place', '5th place', '6th place', '7th place', '8th place'];
 
 function matchSummary(m) {
   const val = (key, v) => v && v + (m.unsure?.includes(key) ? '?' : '');
   const gadgets = (m.gadgets || []).filter(Boolean).join(' / ');
   return [val('gameMode', m.gameMode), val('class', m.class), val('specialization', m.specialization), val('weapon', m.weapon), val('gadgets', gadgets)]
     .filter(Boolean).join(' · ') || 'No loadout';
+}
+
+// "Fortune Stadium · Round 1", on a Start.
+function matchWhere(ts) {
+  const m = ts.match || {};
+  const round = m.round && m.round + (m.unsure?.includes('round') ? '?' : '');
+  return [ts.map && mapName(ts.map), round].filter(Boolean).join(' · ');
 }
 
 // Every name used in a loadout so far, for the boxes' suggestions.
@@ -2665,12 +2752,56 @@ function renderMatchFields(el, ts) {
   }
   el.append(
     ...lists,
+    fieldBlock('Map', mapSelect(ts)),
+    fieldBlock('Round' + unsure('round'), segmented(ROUNDS, m.round, (v) => edit('round', () => (m.round = v)))),
     fieldBlock('Game mode' + unsure('gameMode'), segmented(GAME_MODES, m.gameMode, (v) => edit('gameMode', () => (m.gameMode = v)))),
     fieldBlock('Class' + unsure('class'), segmented(LOADOUT_CLASSES, m.class, (v) => edit('class', () => (m.class = v)))),
     fieldBlock('Specialization' + unsure('specialization'), box('specialization', m.specialization, 'e.g. Dome Shield', (v) => (m.specialization = v))),
     fieldBlock('Weapon' + unsure('weapon'), box('weapon', m.weapon, 'e.g. KS-23', (v) => (m.weapon = v))),
     fieldBlock('Gadgets' + unsure('gadgets'), gadgets),
   );
+}
+
+// The match's map, on its Start. Changing it moves the match's tags that wait for
+// a location along with it.
+function mapSelect(ts) {
+  const sel = document.createElement('select');
+  sel.disabled = state.readOnly;
+  if (!ts.map) sel.appendChild(new Option('—', ''));
+  for (const m of state.maps) sel.appendChild(new Option(m.name, m.id, false, m.id === ts.map));
+  sel.onchange = () => {
+    const old = ts.map;
+    const items = vodEntry(vod.file)?.timestamps || [];
+    for (const x of items.slice(items.indexOf(ts) + 1)) {
+      if (isMarker(x.text)) break;
+      if (isPending(x) && x.map === old) x.map = sel.value;
+    }
+    ts.map = sel.value || undefined;
+    renderTsList();
+    scheduleSave();
+  };
+  return sel;
+}
+
+// A match's result, on its Finish.
+function renderResultField(el, ts) {
+  if (el.contains(document.activeElement) && document.activeElement.matches('input')) return;
+  el.innerHTML = '';
+  const dl = document.createElement('datalist');
+  dl.id = 'match-results';
+  for (const r of RESULTS) dl.appendChild(new Option(r));
+  const input = document.createElement('input');
+  input.type = 'text';
+  input.value = ts.result || '';
+  input.placeholder = 'e.g. Qualified, Winner, 3rd place';
+  input.readOnly = state.readOnly;
+  input.setAttribute('list', dl.id);
+  input.oninput = () => {
+    ts.result = input.value.trim() || undefined;
+    renderTsList();
+    scheduleSave();
+  };
+  el.append(dl, fieldBlock('Result', input));
 }
 
 async function goToLink(link) {
@@ -3049,7 +3180,7 @@ async function saveDraft() {
   if (vodDuration()) entry.duration = round1(vodDuration());
   const ts = d.editing || { id: newId() };
   for (const f of ts.photos || []) if (!d.photos.includes(f)) deletePhotoFile(f);
-  const clip = isClipLink(d.link);
+  const clip = hasEnd(d.editing) || isClipLink(d.link);
   Object.assign(ts, {
     t: round1(d.t), text, link: d.link || undefined, photos: d.photos.length ? d.photos : undefined,
     end: clip && d.end != null ? round1(d.end) : undefined,
@@ -3176,7 +3307,7 @@ function renderTsList() {
     li.dataset.t = t;
     li.classList.toggle('selected', !!ts && vod.draft?.editing === ts);
     li.innerHTML = '<span class="ts"></span><span class="name"></span>';
-    const clip = isClipLink(ts?.link);
+    const clip = hasEnd(ts);
     li.querySelector('.ts').textContent = fmtTime(t) + (clip ? '–' + (ts.end != null ? fmtTime(ts.end) : '…') : '');
     li.querySelector('.name').textContent = text;
     li.classList.toggle('marker', isMarker(text) && hasMatches(vod.file));
@@ -3224,8 +3355,14 @@ function renderTsList() {
       if (ts.match && isStart(text)) {
         const m = document.createElement('div');
         m.className = 'match-line';
-        m.textContent = matchSummary(ts.match);
-        m.title = 'Loadout' + (ts.match.unsure?.length ? ' (? = best guess)' : '') + (ts.match.note ? '\n' + ts.match.note : '');
+        m.textContent = [matchWhere(ts), matchSummary(ts.match)].filter(Boolean).join(' — ');
+        m.title = 'Map, round and loadout' + (ts.match.unsure?.length ? ' (? = best guess)' : '') + (ts.match.note ? '\n' + ts.match.note : '');
+        li.appendChild(m);
+      }
+      if (ts.result && isFinish(text)) {
+        const m = document.createElement('div');
+        m.className = 'match-line';
+        m.textContent = ts.result;
         li.appendChild(m);
       }
     }
@@ -3233,7 +3370,7 @@ function renderTsList() {
     into.appendChild(li);
   };
   // Clips still waiting for their End get their own list above the draft, so End is in reach.
-  const open = items.filter((ts) => isClipLink(ts.link) && ts.end == null);
+  const open = items.filter((ts) => hasEnd(ts) && ts.end == null);
   $('ts-open-wrap').hidden = !open.length;
   $('ts-open-count').textContent = open.length;
   for (const ts of open) row(ts.t, ts.text, ts, $('ts-open'));
@@ -3264,7 +3401,7 @@ function renderDraft() {
   }
   $('draft-time').textContent = fmtTime(d.t);
   if (document.activeElement !== $('draft-text')) $('draft-text').value = d.text;
-  const clip = isClipLink(d.link);
+  const clip = hasEnd(d.editing) || isClipLink(d.link);
   $('draft-end-wrap').hidden = !clip || d.end == null;
   if (d.end != null) $('draft-end').textContent = fmtTime(d.end);
   const problem = draftProblem(d);
@@ -3287,6 +3424,7 @@ function renderDraft() {
 
   // Setting a tagged icon's location: point at the button for its type.
   const pending = !d.link && d.editing?.pending;
+  const tag = !d.link && d.editing?.tag;
   for (const b of document.querySelectorAll('#draft-primary .new-icon, #draft-secondary .new-icon')) {
     const isChild = b.dataset.tool.startsWith(CHILD_TOOL_PREFIX);
     b.disabled = isChild && !sel;
@@ -3298,8 +3436,10 @@ function renderDraft() {
   const linked = d.link && resolveLink(d.link)?.child;
   const fields = $('draft-fields');
   const start = d.editing && hasMatches(vod.file) && isStart(d.editing.text) ? d.editing : null;
-  fields.hidden = !start && (!linked || !hasIconFields(linked));
+  const finish = d.editing && hasMatches(vod.file) && isFinish(d.editing.text) ? d.editing : null;
+  fields.hidden = !start && !finish && (!linked || !hasIconFields(linked));
   if (start) renderMatchFields(fields, start);
+  else if (finish) renderResultField(fields, finish);
   else if (!fields.hidden) renderIconFields(fields, linked);
 
   const photos = $('draft-photos');
@@ -3322,6 +3462,7 @@ function renderDraft() {
   $('draft-hint').textContent = vod.linkNext
     ? 'Click the map to place the new icon — it will be linked to this timestamp.'
     : pendingLabel ? `Location not set: press ${pendingLabel} above and click the map, or select an existing ${pendingLabel} on the map and press Use selected. Then save.`
+    : tag ? 'Icon not set: press the icon it belongs to above and click the map, or select an existing icon on the map and press Use selected. Then save.'
     : d.text.trim() && problem ? problem
     : clip && !d.editing ? 'Starts here. After saving, play to where it ends and press End on the timestamp.'
     : d.editing ? 'Editing a saved timestamp.' : '';

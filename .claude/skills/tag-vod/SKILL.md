@@ -1,6 +1,6 @@
 ---
 name: tag-vod
-description: Pre-tag another creator's THE FINALS VOD from a YouTube or Twitch link for VOD review in the map tool — download it, find its Cashout / Ranked Cashout matches, and add Start/Finish (with game mode and loadout), Spawn, Vault and Cashout Station timestamps whose map location the user sets later. Use when the user gives YouTube/Twitch VOD links to tag or "do what we did with lamp's video", or invokes /tag-vod.
+description: Pre-tag another creator's THE FINALS VOD from a YouTube or Twitch link for VOD review in the map tool — download it, find its Cashout / Ranked Cashout matches, and add Start/Finish (with map, round, game mode, loadout and result), Spawn timestamps, and match events — team wipes (enemy / ours), Team Started Cashout, Cashout Complete, Team Opened Vault, Team Stole a Cashout, and Cashout Defend / Cashout Attack intervals — whose icon and map location the user sets later. Use when the user gives YouTube/Twitch VOD links to tag or "do what we did with lamp's video", or invokes /tag-vod.
 ---
 
 # Tag a creator's VOD
@@ -10,9 +10,14 @@ map tool (`app/`) with:
 
 - A **`Start` and `Finish` for every Cashout and Ranked Cashout match** (nothing for other
   modes). Each `Start` carries the match's map and
-  `match: { gameMode, class, specialization, weapon, gadgets, unsure?, note? }`.
-- **`Spawn`, `Vault` and `Cashout Station` timestamps** with `pending: <type>` and no link. The
-  app shows them as "location not set". The user places or links each icon while reviewing.
+  `match: { gameMode, class, specialization, weapon, gadgets, round, unsure?, note? }`;
+  each `Finish` its `result` ("Qualified", "Winner", "3rd place", …).
+- **`Spawn` timestamps** with `pending: 'spawn'` and no link: "location not set" in the app.
+- **Match events** with `tag: <type>` and no link: "icon not set" in the app. Enemy Team Wiped,
+  Our Team Wiped, Team Started Cashout, Cashout Complete, Team Opened Vault, Team Stole a Cashout
+  (moments), and Cashout Defend, Cashout Attack (intervals, with `end`). The user picks the icon
+  and places or links it while reviewing.
+- **No Vault / Cashout Station sightings:** the user marks those.
 
 The rules for what counts as each event are in `conventions.md` (next to this file). Read it
 before checking agents' results. `VOD_TAGGING.md` in the repo root explains how the process came
@@ -21,7 +26,8 @@ start their own subagents, so you launch the `vod-mapper` and `vod-tagger` agent
 
 Scripts are in `.claude/skills/tag-vod/scripts/`. Run them from the repo root:
 - `vod.py`: probe, download, avatar, combine, merge.
-- `ocr-scan.py`, `events.py`, `structure.py`, `frames.py`, `sheets.py`: used by the agents.
+- `ocr-scan.py`, `scoreboard.py`, `events.py`, `structure.py`, `frames.py`, `sheets.py`: used by
+  the agents.
 
 ## 1. Probe every link (one message to the user)
 
@@ -30,12 +36,14 @@ python3 .claude/skills/tag-vod/scripts/vod.py probe "<link>"
 ```
 
 This prints the title, channel (`author`, `login`), length, `key` (the VOD's id in
-`map-data.json`), `file` (where it'll be saved), `streamHosts`, `creator` and `hasLogo`.
+`map-data.json`), `file` (where it'll be saved), `streamHosts`, `allow`, `creator` and `hasLogo`.
 
-- **Blocked host:** if the probe fails with a proxy 403, or a `streamHosts` entry has never been
-  allowed (each Twitch VOD has its own `*.cloudfront.net` host), list every host the user has to
-  add under **ACC Dashboard → Domains** in one message. Twitch metadata also needs `twitch.tv` and
-  `ttvnw.net`, and avatars need `static-cdn.jtvnw.net`. YouTube's `googlevideo.com` already
+- **Hosts, before any download:** `allow` lists every host this VOD needs: its stream host
+  (each Twitch VOD has its own `*.cloudfront.net` host) plus, for Twitch, `twitch.tv`,
+  `ttvnw.net` and `static-cdn.jtvnw.net` (avatars). Probe every link first, then send the user
+  the hosts that have never been allowed, for all the links, in one message: they add them under
+  **ACC Dashboard → Domains**. If the probe itself fails with a proxy 403, Twitch's metadata
+  hosts aren't allowed yet; ask for those three first. YouTube's `googlevideo.com` already
   works. Never edit the allowlist yourself; the `acc-guide` skill explains it.
 - **Name the channel from `login`/`uploader_id`, not the title.** Titles contain emote names
   ("lampischiller").
@@ -67,6 +75,9 @@ Give it the video `file`, its length, and `OUT=/tmp/tag-vod/<key>/`. It writes
 `OUT/structure.json`, every match with `tag: true` for Cashout / Ranked Cashout. Several VODs can
 be mapped in parallel. It takes about 10–20 min for an 8 h VOD.
 
+Before tagging, tell the user which of the tagged matches' maps have no Spawn / Vault / Cashout
+Station icons yet (`vod.py combine` flags them too): everything there will be "place new".
+
 ## 4. Tag the matches: `vod-tagger` agents in parallel
 
 - **Batches:** split the `tag: true` matches into batches of **6–12 matches**, whole tournaments
@@ -86,8 +97,8 @@ python3 .claude/skills/tag-vod/scripts/vod.py combine OUT/tags.json OUT/part*.js
 ```
 
 - **What it checks:** overlapping matches, events outside their match, unknown maps, modes other
-  than Cashout / Ranked Cashout (errors), plus missing loadout fields, duplicate events and a
-  missing first spawn (warnings). It also prints one summary line per match, and flags maps with
+  than Cashout / Ranked Cashout, phases without a valid `end` (errors), plus missing loadout
+  fields, round or result, duplicate events and a missing first spawn (warnings). It also prints one summary line per match, and flags maps with
   no icons yet.
 - **Fix every error before merging**, by editing `OUT/tags.json` or re-running a tagger for that
   match.
@@ -96,11 +107,22 @@ python3 .claude/skills/tag-vod/scripts/vod.py combine OUT/tags.json OUT/part*.js
   cp OUT/tags.json vod_review/<key without .mp4>.tags.json   # keep a copy next to the VODs
   python3 .claude/skills/tag-vod/scripts/vod.py merge OUT/tags.json "<link>"
   ```
-- **Open tabs are safe for a new VOD:** `merge` writes `app/data/map-data.json` directly. The
-  server (`writeData`) keeps VODs that an open tab doesn't know about.
-- **Changing an existing VOD's entry is not safe while a tab is open.** For example, removing a
-  match: the tab's next autosave would undo it. Ask the user to close the tab first, or to reload
-  right after.
+- **A VOD that's already in the app** (tagged before these events existed, or a re-run): use
+  `update` instead of `merge`, with the VOD's key in `map-data.json`:
+  ```sh
+  python3 .claude/skills/tag-vod/scripts/vod.py update OUT/tags.json "<key>" --dry-run   # look first
+  python3 .claude/skills/tag-vod/scripts/vod.py update OUT/tags.json "<key>"
+  ```
+  It finds each match by its existing `Start` and keeps that Start/Finish and everything the user
+  linked. It adds the round and result where they're missing, and the events that aren't there yet.
+  A spawn within 15 s of an existing Spawn isn't added again. Running it twice adds nothing.
+  The structure for such a VOD can come straight from its Start/Finish pairs, so there's no
+  `vod-mapper` pass.
+- **Open tabs:** `merge` and `update` write `app/data/map-data.json` directly. The server notices
+  (it compares the file with what it last wrote) and refuses the next save from a tab loaded
+  before that ("Reload the page"), so a tab can't undo the change. Tell the user to reload the app
+  tab after a merge or update; edits made in a stale tab since its last save are lost. The
+  server has to be restarted once to get this check (it's from 2026-12-02).
 - **Check the server serves it:** `curl -s localhost:5174/api/data` should include the key with
   the expected number of timestamps. If the server isn't running, start it in a Supacode tab
   (`node app/server.js`).
@@ -108,10 +130,10 @@ python3 .claude/skills/tag-vod/scripts/vod.py combine OUT/tags.json OUT/part*.js
 ## 6. Report
 
 For each VOD:
-- one table row per match: time, map, mode, loadout, spawn/vault/cashout counts;
+- one table row per match: time, map, round, mode, loadout, result, and counts of
+  spawns, wipes, pop-ups, Defends and Attacks;
 - what was skipped (other modes);
-- what's uncertain (`unsure` fields; vault and cashout tags from pop-ups or markers rather than
-  sightings);
+- what's uncertain (`unsure` fields; single-bar Attacks; phases where the scoreboard was covered);
 - maps with no icons yet.
 
 Then tell the user to reload the app tab and pick the VOD in VOD Review. Twitch VODs play from

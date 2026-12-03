@@ -1,0 +1,233 @@
+{
+ "matches": [
+  {
+   "start": 236.5,
+   "finish": 862,
+   "map": "Kyoto.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "round": "Round 1"
+   },
+   "events": [
+    {
+     "t": 236.5,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 280,
+     "type": "team_wipe_enemy",
+     "why": "kill feed: The Mighty > The Big Splash"
+    },
+    {
+     "t": 310,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 310,
+     "end": 423,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 418,
+     "type": "team_wipe_ours",
+     "why": "kill feed: The Big Splash > The Mighty"
+    },
+    {
+     "t": 424,
+     "end": 440,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 444,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 489,
+     "end": 506,
+     "type": "cashout_attack",
+     "why": "near station ($12000 marker 7-17 m, STEAL prompt)"
+    },
+    {
+     "t": 507,
+     "end": 575,
+     "type": "cashout_defend",
+     "why": "complete; we stole it (CASHOUT STOLEN reward, no TEAM STOLE pop-up)"
+    },
+    {
+     "t": 507,
+     "type": "team_stole_cashout",
+     "why": "popup (CASHOUT STOLEN)"
+    },
+    {
+     "t": 575,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 607,
+     "end": 666,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 666,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 666,
+     "end": 736,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 681.5,
+     "type": "team_wipe_enemy",
+     "why": "kill feed: The Mighty > The Ultra-Rares"
+    },
+    {
+     "t": 736,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 754,
+     "end": 773,
+     "type": "cashout_attack",
+     "why": "near station ($18000 marker 13 m, STEAL prompt)"
+    },
+    {
+     "t": 773,
+     "end": 860,
+     "type": "cashout_defend",
+     "why": "complete (scoreboard: $49,675 + $18,000 -> $68,175 at 860); we stole it (CASHOUT STOLEN reward)"
+    },
+    {
+     "t": 773,
+     "type": "team_stole_cashout",
+     "why": "popup (CASHOUT STOLEN)"
+    },
+    {
+     "t": 801,
+     "type": "team_wipe_enemy",
+     "why": "kill feed: The Mighty > The Socialites"
+    }
+   ]
+  },
+  {
+   "start": 950.5,
+   "finish": 1555,
+   "map": "Kyoto.webp",
+   "result": "3rd place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "round": "Round 2"
+   },
+   "events": [
+    {
+     "t": 950.5,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 1009,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 1035,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 1046,
+     "end": 1067,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 1067,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 1067,
+     "end": 1090,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 1089,
+     "end": 1170,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 1212,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 1233,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 1233,
+     "end": 1304,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 1303,
+     "end": 1362,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 1337,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 1357,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 1404,
+     "type": "team_wipe_ours",
+     "why": "scoreboard countdown; TEAM RESPAWNING ends 1427"
+    },
+    {
+     "t": 1424,
+     "end": 1522,
+     "type": "cashout_attack",
+     "why": "2+ other bars; ends at our steal"
+    },
+    {
+     "t": 1427,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 1522,
+     "end": 1554,
+     "type": "cashout_defend",
+     "why": "match finish (still ours); we stole it (CASHOUT STOLEN reward, no TEAM STOLE pop-up)"
+    },
+    {
+     "t": 1522,
+     "type": "team_stole_cashout",
+     "why": "popup (CASHOUT STOLEN)"
+    }
+   ]
+  }
+ ]
+}

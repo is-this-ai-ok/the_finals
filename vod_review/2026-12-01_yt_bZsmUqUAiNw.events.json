@@ -1,0 +1,6121 @@
+{
+ "matches": [
+  {
+   "start": 1728,
+   "finish": 2334,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 1",
+    "note": "Team The Ultra-Rares. Finish moved from 2384 to 2334 (QUALIFIED banner). Chat overlay covers most of the scoreboard."
+   },
+   "events": [
+    {
+     "t": 1728,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 1764,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Overdogs)"
+    },
+    {
+     "t": 1781,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 1781,
+     "end": 1925,
+     "type": "cashout_defend",
+     "why": "complete, scoreboard unreadable"
+    },
+    {
+     "t": 1795,
+     "type": "team_started_cashout",
+     "why": "popup (CASHOUT STARTED BONUS, second box)"
+    },
+    {
+     "t": 1817,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Jet Setters)"
+    },
+    {
+     "t": 1861,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Overdogs)"
+    },
+    {
+     "t": 1885,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Big Splash)"
+    },
+    {
+     "t": 1925,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 1937,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Jet Setters)"
+    },
+    {
+     "t": 2007,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Overdogs)"
+    },
+    {
+     "t": 2038,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Jet Setters)"
+    },
+    {
+     "t": 2046,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Big Splash)"
+    },
+    {
+     "t": 2125,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Overdogs)"
+    },
+    {
+     "t": 2135,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2135,
+     "end": 2151,
+     "type": "cashout_defend",
+     "why": "complete, scoreboard unreadable"
+    },
+    {
+     "t": 2149,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Jet Setters)"
+    },
+    {
+     "t": 2151,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 2166,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Big Splash)"
+    },
+    {
+     "t": 2170,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 2202,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Jet Setters)"
+    },
+    {
+     "t": 2225,
+     "end": 2246,
+     "type": "cashout_attack",
+     "why": "near station (one other bar; we stole it)"
+    },
+    {
+     "t": 2231,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Overdogs)"
+    },
+    {
+     "t": 2246,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2246,
+     "end": 2334,
+     "type": "cashout_defend",
+     "why": "held to the match finish (frames)"
+    },
+    {
+     "t": 2251,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Big Splash)"
+    },
+    {
+     "t": 2321,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Overdogs)"
+    },
+    {
+     "t": 2329,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Big Splash)"
+    }
+   ]
+  },
+  {
+   "start": 2448,
+   "finish": 3016,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 2",
+    "note": "Team The Ultra-Rares. Chat and a music widget cover scoreboard rows 3-4; phases read from rows 1-2 in frames."
+   },
+   "events": [
+    {
+     "t": 2448,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 2468,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 2492,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2492,
+     "end": 2623,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 2583,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Retros)"
+    },
+    {
+     "t": 2623,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 2689,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Tough Shells)"
+    },
+    {
+     "t": 2715,
+     "type": "spawn",
+     "why": "team respawn countdown at zero"
+    },
+    {
+     "t": 2765,
+     "end": 2826,
+     "type": "cashout_attack",
+     "why": "near station ($12000 marker 13 m)"
+    },
+    {
+     "t": 2826,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2826,
+     "end": 2833,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 2833,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 2856,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 2865,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Retros)"
+    },
+    {
+     "t": 2889,
+     "end": 3016,
+     "type": "cashout_attack",
+     "why": "near station ($18000 marker 29 m; one other bar to the finish)"
+    },
+    {
+     "t": 3006,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Tough Shells)"
+    }
+   ]
+  },
+  {
+   "start": 3096,
+   "finish": 3752,
+   "map": "Fortune Stadium.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Final",
+    "note": "Team The Ultra-Rares vs The Tough Shells. TOURNAMENT WINNERS. Chat overlay over the scoreboard; phases from frames."
+   },
+   "events": [
+    {
+     "t": 3096,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 3165,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Tough Shells)"
+    },
+    {
+     "t": 3187,
+     "type": "spawn",
+     "why": "team respawn countdown at zero"
+    },
+    {
+     "t": 3193,
+     "type": "cashout_attack",
+     "why": "one other bar (Final)",
+     "end": 3296
+    },
+    {
+     "t": 3229,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Tough Shells)"
+    },
+    {
+     "t": 3253,
+     "type": "spawn",
+     "why": "team respawn countdown at zero"
+    },
+    {
+     "t": 3296,
+     "type": "team_stole_cashout",
+     "why": "popup (CASHOUT STOLEN BONUS)"
+    },
+    {
+     "t": 3296,
+     "type": "cashout_defend",
+     "why": "complete",
+     "end": 3318
+    },
+    {
+     "t": 3312,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Tough Shells)"
+    },
+    {
+     "t": 3318,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 3326,
+     "type": "team_wipe_ours",
+     "why": "kill feed (killer unreadable) + TEAM RESPAWNING countdown"
+    },
+    {
+     "t": 3351,
+     "type": "spawn",
+     "why": "team respawn countdown at zero"
+    },
+    {
+     "t": 3433,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Tough Shells)"
+    },
+    {
+     "t": 3455,
+     "type": "spawn",
+     "why": "team respawn countdown at zero"
+    },
+    {
+     "t": 3455,
+     "type": "cashout_attack",
+     "why": "one other bar (Final)",
+     "end": 3502
+    },
+    {
+     "t": 3491,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Tough Shells)"
+    },
+    {
+     "t": 3502,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3502,
+     "type": "cashout_defend",
+     "why": "stolen",
+     "end": 3561
+    },
+    {
+     "t": 3545,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Tough Shells)"
+    },
+    {
+     "t": 3561,
+     "type": "cashout_attack",
+     "why": "after steal (their + gone ~3573, completed)",
+     "end": 3573
+    },
+    {
+     "t": 3570,
+     "type": "spawn",
+     "why": "team respawn countdown at zero"
+    },
+    {
+     "t": 3590,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 3605,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Tough Shells)"
+    },
+    {
+     "t": 3628,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3628,
+     "type": "cashout_defend",
+     "why": "held to the match finish (frames)",
+     "end": 3752
+    },
+    {
+     "t": 3703,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Tough Shells)"
+    }
+   ]
+  },
+  {
+   "start": 4494,
+   "finish": 5100,
+   "map": "Galaxy Estates.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 1",
+    "note": "Team The Live Wires. Chat and a music widget cover scoreboard rows 3-4, so no 2+ bar Attacks could be confirmed."
+   },
+   "events": [
+    {
+     "t": 4494,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 4508,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 4540,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Ultra-Rares)"
+    },
+    {
+     "t": 4560,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4560,
+     "type": "cashout_defend",
+     "why": "complete",
+     "end": 4691
+    },
+    {
+     "t": 4612,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Overdogs)"
+    },
+    {
+     "t": 4656,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Overdogs)"
+    },
+    {
+     "t": 4691,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 4711,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Ultra-Rares)"
+    },
+    {
+     "t": 4735,
+     "type": "spawn",
+     "why": "team respawn countdown at zero"
+    },
+    {
+     "t": 4769,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4769,
+     "type": "cashout_defend",
+     "why": "stolen (frames)",
+     "end": 4858
+    },
+    {
+     "t": 4771,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 4858,
+     "type": "cashout_attack",
+     "why": "after steal",
+     "end": 4868
+    },
+    {
+     "t": 4868,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4868,
+     "type": "cashout_defend",
+     "why": "complete",
+     "end": 4899
+    },
+    {
+     "t": 4871,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Socialites)"
+    },
+    {
+     "t": 4899,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 4975,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4975,
+     "type": "cashout_defend",
+     "why": "complete",
+     "end": 5096
+    },
+    {
+     "t": 5048,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Overdogs)"
+    },
+    {
+     "t": 5096,
+     "type": "cashout_complete",
+     "why": "popup"
+    }
+   ]
+  },
+  {
+   "start": 5183,
+   "finish": 5786,
+   "map": "Galaxy Estates.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 2",
+    "note": "Team The Live Wires. Chat and a music widget cover scoreboard rows 3-4."
+   },
+   "events": [
+    {
+     "t": 5183,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 5261,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5261,
+     "type": "cashout_defend",
+     "why": "complete",
+     "end": 5391
+    },
+    {
+     "t": 5273,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Steamrollers)"
+    },
+    {
+     "t": 5333,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Steamrollers)"
+    },
+    {
+     "t": 5391,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 5406,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Steamrollers)"
+    },
+    {
+     "t": 5426,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 5466,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5466,
+     "type": "cashout_defend",
+     "why": "complete",
+     "end": 5596
+    },
+    {
+     "t": 5534,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Shock & Awe)"
+    },
+    {
+     "t": 5592,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Steamrollers)"
+    },
+    {
+     "t": 5596,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 5628,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 5660,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5660,
+     "type": "cashout_defend",
+     "why": "stolen (frames)",
+     "end": 5696
+    },
+    {
+     "t": 5685,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Steamrollers)"
+    },
+    {
+     "t": 5696,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Ultra-Rares)"
+    },
+    {
+     "t": 5696,
+     "type": "cashout_attack",
+     "why": "after steal (their + stays to the finish)",
+     "end": 5786
+    },
+    {
+     "t": 5716,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5716,
+     "type": "cashout_defend",
+     "why": "complete",
+     "end": 5785
+    },
+    {
+     "t": 5758,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Ultra-Rares)"
+    },
+    {
+     "t": 5785,
+     "type": "cashout_complete",
+     "why": "popup"
+    }
+   ]
+  },
+  {
+   "start": 5866,
+   "finish": 6277,
+   "map": "Galaxy Estates.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Final",
+    "note": "Team The Live Wires vs The Shock & Awe. TOURNAMENT WINNERS. Stole the cashout back 2 s before the win."
+   },
+   "events": [
+    {
+     "t": 5866,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 5921,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 5939,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Shock & Awe)"
+    },
+    {
+     "t": 5960,
+     "type": "team_started_cashout",
+     "why": "popup (CASHOUT STARTED BONUS)"
+    },
+    {
+     "t": 5960,
+     "type": "cashout_defend",
+     "why": "complete",
+     "end": 6080
+    },
+    {
+     "t": 6012,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Shock & Awe)"
+    },
+    {
+     "t": 6073,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Shock & Awe)"
+    },
+    {
+     "t": 6080,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 6101,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 6157,
+     "type": "team_started_cashout",
+     "why": "popup (CASHOUT STARTED BONUS)"
+    },
+    {
+     "t": 6157,
+     "type": "cashout_defend",
+     "why": "stolen (frames)",
+     "end": 6241
+    },
+    {
+     "t": 6179,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Shock & Awe)"
+    },
+    {
+     "t": 6241,
+     "type": "cashout_attack",
+     "why": "after steal",
+     "end": 6275
+    },
+    {
+     "t": 6253,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Shock & Awe)"
+    },
+    {
+     "t": 6275,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 6275,
+     "type": "cashout_defend",
+     "why": "held to the match finish",
+     "end": 6277
+    }
+   ]
+  },
+  {
+   "start": 7071,
+   "finish": 7680,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 1",
+    "note": "Team The Socialites. Chat and a music widget cover scoreboard rows 3-4; phases from frames of rows 1-2."
+   },
+   "events": [
+    {
+     "t": 7071,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 7110,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Powerhouses)"
+    },
+    {
+     "t": 7129,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 7129,
+     "type": "cashout_defend",
+     "why": "complete",
+     "end": 7259
+    },
+    {
+     "t": 7201,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Powerhouses)"
+    },
+    {
+     "t": 7259,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 7264,
+     "type": "cashout_attack",
+     "why": "near station ($8000 marker 27 m; their + gone at completion)",
+     "end": 7277
+    },
+    {
+     "t": 7316,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Boundless)"
+    },
+    {
+     "t": 7347,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Jet Setters)"
+    },
+    {
+     "t": 7362,
+     "type": "cashout_attack",
+     "why": "2+ other bars (frames)",
+     "end": 7419
+    },
+    {
+     "t": 7371,
+     "type": "spawn",
+     "why": "team respawn countdown at zero"
+    },
+    {
+     "t": 7402,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Jet Setters)"
+    },
+    {
+     "t": 7419,
+     "type": "team_stole_cashout",
+     "why": "popup (washed out on a bright background; scoreboard confirms)"
+    },
+    {
+     "t": 7419,
+     "type": "cashout_defend",
+     "why": "complete",
+     "end": 7492
+    },
+    {
+     "t": 7492,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 7493,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Jet Setters)"
+    },
+    {
+     "t": 7588,
+     "type": "cashout_attack",
+     "why": "near station ($18000 marker 15 m; their + gone ~7675)",
+     "end": 7675
+    },
+    {
+     "t": 7607,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Boundless)"
+    },
+    {
+     "t": 7628,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Powerhouses)"
+    },
+    {
+     "t": 7638,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Jet Setters)"
+    },
+    {
+     "t": 7663,
+     "type": "spawn",
+     "why": "team respawn countdown at zero"
+    }
+   ]
+  },
+  {
+   "start": 7796,
+   "finish": 8400,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 2",
+    "note": "Team The Socialites. Chat and a music widget cover scoreboard rows 3-4."
+   },
+   "events": [
+    {
+     "t": 7796,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 7835,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The High Notes)"
+    },
+    {
+     "t": 7849,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 7849,
+     "type": "cashout_defend",
+     "why": "complete",
+     "end": 7995
+    },
+    {
+     "t": 7923,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The High Notes)"
+    },
+    {
+     "t": 7928,
+     "type": "cashout_attack",
+     "why": "near station ($8000 marker 10 m; second cashout)",
+     "end": 7934
+    },
+    {
+     "t": 7934,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 7934,
+     "type": "cashout_defend",
+     "why": "stolen (frames; our + went from $16,000 to $8,000)",
+     "end": 7955
+    },
+    {
+     "t": 7955,
+     "type": "cashout_attack",
+     "why": "after steal (their + gone at completion ~7979)",
+     "end": 7979
+    },
+    {
+     "t": 7966,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Live Wires)"
+    },
+    {
+     "t": 7995,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 7997,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 8029,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8029,
+     "type": "cashout_defend",
+     "why": "complete",
+     "end": 8158
+    },
+    {
+     "t": 8150,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Jet Setters)"
+    },
+    {
+     "t": 8158,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 8211,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Jet Setters)"
+    },
+    {
+     "t": 8218,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8218,
+     "type": "cashout_defend",
+     "why": "stolen (frames)",
+     "end": 8338
+    },
+    {
+     "t": 8268,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Jet Setters)"
+    },
+    {
+     "t": 8338,
+     "type": "cashout_attack",
+     "why": "after steal (thief not visible: rows 3-4 covered)",
+     "end": 8400
+    },
+    {
+     "t": 8362,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Live Wires)"
+    },
+    {
+     "t": 8373,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Jet Setters)"
+    },
+    {
+     "t": 8393,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The High Notes)"
+    }
+   ]
+  },
+  {
+   "start": 8483,
+   "finish": 8880,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Final",
+    "note": "Team The Socialites vs The Live Wires. TOURNAMENT WINNERS. The other team never held a cashout."
+   },
+   "events": [
+    {
+     "t": 8483,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 8532,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Live Wires)"
+    },
+    {
+     "t": 8537,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8537,
+     "type": "cashout_defend",
+     "why": "complete",
+     "end": 8656
+    },
+    {
+     "t": 8621,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Live Wires)"
+    },
+    {
+     "t": 8656,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 8692,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Live Wires)"
+    },
+    {
+     "t": 8762,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Live Wires)"
+    },
+    {
+     "t": 8763,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8763,
+     "type": "cashout_defend",
+     "why": "held to the match finish (frames)",
+     "end": 8880
+    },
+    {
+     "t": 8813,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Live Wires)"
+    },
+    {
+     "t": 8862,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Live Wires)"
+    }
+   ]
+  },
+  {
+   "start": 9016,
+   "finish": 9567,
+   "map": "Las Vegas.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 1",
+    "note": "Team The Kingfish. Chat overlay covers most of the scoreboard; which of our two cashouts ended at 9389 vs 9391 is a guess."
+   },
+   "events": [
+    {
+     "t": 9016,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 9031,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 9048,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 9064,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 9064,
+     "end": 9194,
+     "type": "cashout_defend",
+     "why": "complete, scoreboard unreadable"
+    },
+    {
+     "t": 9117,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 9167,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 9194,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 9267,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 9284,
+     "end": 9380,
+     "type": "cashout_attack",
+     "why": "near station"
+    },
+    {
+     "t": 9323,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 9346,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 9346,
+     "end": 9391,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 9380,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 9380,
+     "end": 9389,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 9502,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 9523,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 9523,
+     "end": 9567,
+     "type": "cashout_defend",
+     "why": "no banner, scoreboard unreadable"
+    },
+    {
+     "t": 9558,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 9735,
+   "finish": 10302,
+   "map": "Las Vegas.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 2",
+    "note": "Team The Kingfish. Chat overlay covers most of the scoreboard; phase ends read from partly covered frames."
+   },
+   "events": [
+    {
+     "t": 9735,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 9750,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 9777,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 9784,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 9784,
+     "end": 9834,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 9834,
+     "end": 9894,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 9894,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 9894,
+     "end": 9914,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 9904,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 9914,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 9974,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 9986,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 9986,
+     "end": 10125,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 10056,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 10056,
+     "end": 10103,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 10103,
+     "end": 10118,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 10125,
+     "end": 10159,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 10149,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10159,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 10159,
+     "end": 10185,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 10185,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 10202,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10215,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 10215,
+     "end": 10273,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 10273,
+     "end": 10302,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 10288,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 10396,
+   "finish": 10812,
+   "map": "Las Vegas.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Final",
+    "note": "Team The Kingfish. This Final's clock starts at 20:00. Chat overlay over the scoreboard."
+   },
+   "events": [
+    {
+     "t": 10396,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 10455,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10475,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 10475,
+     "end": 10561,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 10510,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10561,
+     "end": 10582,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 10570,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10582,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 10582,
+     "end": 10596,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 10596,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 10613,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 10683,
+     "end": 10771,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 10763,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10771,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 10771,
+     "end": 10812,
+     "type": "cashout_defend",
+     "why": "until finish"
+    }
+   ]
+  },
+  {
+   "start": 11045,
+   "finish": 11636,
+   "map": "Galaxy Estates.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 1",
+    "note": "Team The Tough Shells. Chat overlay over the scoreboard. The 11434 completion shows on the scoreboard only (creator was down, no pop-up read)."
+   },
+   "events": [
+    {
+     "t": 11045,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 11103,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 11114,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 11114,
+     "end": 11245,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 11195,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 11245,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 11305,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 11305,
+     "end": 11373,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 11373,
+     "end": 11399,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 11396,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 11399,
+     "end": 11434,
+     "type": "cashout_defend",
+     "why": "complete (scoreboard)"
+    },
+    {
+     "t": 11404,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 11437,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 11462,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 11480,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 11480,
+     "end": 11609,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 11504,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 11570,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 11609,
+     "type": "cashout_complete",
+     "why": "popup"
+    }
+   ]
+  },
+  {
+   "start": 11758,
+   "finish": 12361,
+   "map": "Galaxy Estates.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 2",
+    "note": "Team The Tough Shells. Chat overlay over the scoreboard. The 11977 completion and the ~12039 deposit show on the scoreboard only (creator down, no pop-ups read)."
+   },
+   "events": [
+    {
+     "t": 11758,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 11819,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 11847,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 11847,
+     "end": 11977,
+     "type": "cashout_defend",
+     "why": "complete (scoreboard)"
+    },
+    {
+     "t": 11880,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 11984,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 11999,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 12039,
+     "end": 12075,
+     "type": "cashout_defend",
+     "why": "stolen (start from scoreboard)"
+    },
+    {
+     "t": 12075,
+     "end": 12110,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 12104,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 12110,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 12110,
+     "end": 12165,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 12159,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 12165,
+     "end": 12170,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 12185,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 12200,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 12229,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 12229,
+     "end": 12361,
+     "type": "cashout_defend",
+     "why": "until finish"
+    }
+   ]
+  },
+  {
+   "start": 12442,
+   "finish": 12866,
+   "map": "Galaxy Estates.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Final",
+    "note": "Team The Tough Shells. This Final's clock starts at 20:00. Chat overlay over the scoreboard."
+   },
+   "events": [
+    {
+     "t": 12442,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 12506,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 12518,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 12518,
+     "end": 12638,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 12626,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 12638,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 12660,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 12709,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 12746,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 12746,
+     "end": 12866,
+     "type": "cashout_defend",
+     "why": "until finish"
+    },
+    {
+     "t": 12803,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 12862,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 13035,
+   "finish": 13577,
+   "map": "Skyway Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 1",
+    "note": "Team The Big Splash. Chat overlay over the scoreboard."
+   },
+   "events": [
+    {
+     "t": 13035,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 13044,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 13061,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 13084,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 13084,
+     "end": 13213,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 13199,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 13213,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 13246,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 13281,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 13281,
+     "end": 13411,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 13311,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 13382,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 13411,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 13535,
+     "type": "team_opened_vault",
+     "why": "popup"
+    }
+   ]
+  },
+  {
+   "start": 13746,
+   "finish": 14348,
+   "map": "Skyway Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 2",
+    "note": "Team The Big Splash. Chat overlay over the scoreboard; we held two cashouts at once twice (13853-13892 and 14128-14159)."
+   },
+   "events": [
+    {
+     "t": 13746,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 13761,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 13777,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 13800,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 13800,
+     "end": 13830,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 13816,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 13830,
+     "end": 13917,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 13832,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 13853,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 13853,
+     "end": 13892,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 13892,
+     "end": 13917,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 13917,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 13917,
+     "end": 13930,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 13930,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 13996,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 14017,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 14032,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 14062,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 14077,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 14077,
+     "end": 14159,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 14122,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 14128,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 14128,
+     "end": 14147,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 14147,
+     "end": 14202,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 14159,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 14189,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 14202,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 14202,
+     "end": 14211,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 14205,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 14211,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 14239,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 14276,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 14276,
+     "end": 14348,
+     "type": "cashout_defend",
+     "why": "until finish"
+    }
+   ]
+  },
+  {
+   "start": 14431,
+   "finish": 14805,
+   "map": "Skyway Stadium.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Final",
+    "note": "Team The Big Splash. This Final's clock starts at 20:00. Chat overlay over the scoreboard."
+   },
+   "events": [
+    {
+     "t": 14431,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 14450,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 14490,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 14490,
+     "end": 14609,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 14523,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 14572,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 14609,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 14614,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 14628,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 14684,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 14684,
+     "end": 14805,
+     "type": "cashout_defend",
+     "why": "until finish"
+    },
+    {
+     "t": 14690,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 14742,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 14800,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 15057,
+   "finish": 15652,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 1",
+    "note": "Team The Ultra-Rares. Chat overlay covers the scoreboard for most of the match."
+   },
+   "events": [
+    {
+     "t": 15057,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 15104,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 15139,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 15139,
+     "end": 15182,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 15182,
+     "end": 15270,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 15254,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 15278,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 15322,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 15322,
+     "end": 15395,
+     "type": "cashout_defend",
+     "why": "stolen (frames)"
+    },
+    {
+     "t": 15395,
+     "end": 15447,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 15427,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 15447,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 15447,
+     "end": 15457,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 15453,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 15457,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 15505,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 15505,
+     "end": 15634,
+     "type": "cashout_defend",
+     "why": "complete, scoreboard unreadable"
+    },
+    {
+     "t": 15541,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 15611,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 15634,
+     "type": "cashout_complete",
+     "why": "popup"
+    }
+   ]
+  },
+  {
+   "start": 15748,
+   "finish": 16351,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 2",
+    "note": "Team The Ultra-Rares. Chat overlay covers the round label and most of the scoreboard; round taken from the bracket order (after Round 1 at 15652)."
+   },
+   "events": [
+    {
+     "t": 15748,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 15782,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 15806,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 15806,
+     "end": 15935,
+     "type": "cashout_defend",
+     "why": "complete, scoreboard unreadable"
+    },
+    {
+     "t": 15841,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 15935,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 15942,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 16060,
+     "end": 16076,
+     "type": "cashout_attack",
+     "why": "near station"
+    },
+    {
+     "t": 16072,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 16076,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 16076,
+     "end": 16144,
+     "type": "cashout_defend",
+     "why": "complete, scoreboard unreadable"
+    },
+    {
+     "t": 16139,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 16144,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 16159,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 16198,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 16224,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 16250,
+     "end": 16277,
+     "type": "cashout_attack",
+     "why": "near station"
+    },
+    {
+     "t": 16274,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 16277,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 16277,
+     "end": 16307,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 16305,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 16307,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 16349,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 16441,
+   "finish": 16843,
+   "map": "Fortune Stadium.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Final",
+    "note": "Team The Ultra-Rares vs The Big Splash. Our second cashout was still running when TOURNAMENT WINNERS showed."
+   },
+   "events": [
+    {
+     "t": 16441,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 16461,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 16512,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 16529,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 16529,
+     "end": 16649,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 16563,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 16634,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 16649,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 16670,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 16721,
+     "end": 16766,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 16754,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 16766,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 16766,
+     "end": 16841,
+     "type": "cashout_defend",
+     "why": "match finish"
+    },
+    {
+     "t": 16820,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 16989,
+   "finish": 17579,
+   "map": "Fangwai City.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 1",
+    "note": "Team The Retros."
+   },
+   "events": [
+    {
+     "t": 16989,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 17019,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 17025,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 17053,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 17053,
+     "end": 17081,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 17080,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 17080,
+     "end": 17188,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 17105,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 17147,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 17173,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 17193,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 17201,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 17245,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 17245,
+     "end": 17286,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 17285,
+     "end": 17302,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 17296,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 17302,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 17302,
+     "end": 17374,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 17374,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 17407,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 17449,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 17449,
+     "end": 17579,
+     "type": "cashout_defend",
+     "why": "complete, no banner"
+    },
+    {
+     "t": 17496,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 17557,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 17579,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read)"
+    }
+   ]
+  },
+  {
+   "start": 17665,
+   "finish": 18270,
+   "map": "Fangwai City.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 2",
+    "note": "Team The Retros. Third cashout taken from the purple team at ~18154 (scoreboard shows it; no pop-up read)."
+   },
+   "events": [
+    {
+     "t": 17665,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 17701,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 17719,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 17719,
+     "end": 17849,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 17751,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 17847,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 17849,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 17921,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 17921,
+     "end": 18051,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 18051,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 18129,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 18140,
+     "end": 18154,
+     "type": "cashout_attack",
+     "why": "near station"
+    },
+    {
+     "t": 18154,
+     "end": 18267,
+     "type": "cashout_defend",
+     "why": "stolen per scoreboard (no pop-up read), complete"
+    },
+    {
+     "t": 18260,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 18267,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read)"
+    }
+   ]
+  },
+  {
+   "start": 18349,
+   "finish": 18781,
+   "map": "Fangwai City.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Final",
+    "note": "Team The Retros. Final clock starts at 20:00 in this VOD."
+   },
+   "events": [
+    {
+     "t": 18349,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 18419,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 18446,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 18446,
+     "end": 18504,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 18484,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 18504,
+     "end": 18541,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 18509,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 18541,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 18541,
+     "end": 18567,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 18546,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 18567,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 18630,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 18661,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 18661,
+     "end": 18781,
+     "type": "cashout_defend",
+     "why": "complete (scoreboard; WINNERS banner)"
+    },
+    {
+     "t": 18749,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 18781,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read)"
+    }
+   ]
+  },
+  {
+   "start": 18948,
+   "finish": 19506,
+   "map": "Bernal.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 1",
+    "note": "Team The Kingfish. First deposit (~19020) had no pop-up read."
+   },
+   "events": [
+    {
+     "t": 18948,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 18988,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 19020,
+     "end": 19051,
+     "type": "cashout_defend",
+     "why": "no banner (scoreboard), stolen"
+    },
+    {
+     "t": 19051,
+     "end": 19091,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 19089,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 19091,
+     "end": 19135,
+     "type": "cashout_defend",
+     "why": "after steal (scoreboard), complete"
+    },
+    {
+     "t": 19095,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 19135,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 19152,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 19178,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 19183,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 19183,
+     "end": 19312,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 19237,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 19312,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 19325,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 19335,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 19335,
+     "end": 19402,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 19378,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 19402,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 19407,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 19419,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 19419,
+     "end": 19505,
+     "type": "cashout_defend",
+     "why": "complete, no banner"
+    },
+    {
+     "t": 19498,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 19505,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read)"
+    }
+   ]
+  },
+  {
+   "start": 19639,
+   "finish": 20211,
+   "map": "Bernal.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 2",
+    "note": "Team The Kingfish."
+   },
+   "events": [
+    {
+     "t": 19639,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 19670,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 19673,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 19697,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 19697,
+     "end": 19778,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 19726,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 19753,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 19777,
+     "end": 19791,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 19782,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 19791,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 19791,
+     "end": 19849,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 19844,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 19849,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 19893,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 19893,
+     "end": 19954,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 19897,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 19949,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 19953,
+     "end": 19959,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 19959,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 19959,
+     "end": 20050,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 19994,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 20047,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 20050,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 20093,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 20115,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 20115,
+     "end": 20207,
+     "type": "cashout_defend",
+     "why": "complete, no banner"
+    },
+    {
+     "t": 20181,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 20207,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read)"
+    }
+   ]
+  },
+  {
+   "start": 20333,
+   "finish": 20944,
+   "map": "Bernal.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Final",
+    "note": "Team The Kingfish. Final clock starts at 20:00 in this VOD."
+   },
+   "events": [
+    {
+     "t": 20333,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 20370,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 20395,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 20402,
+     "end": 20448,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 20441,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 20448,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 20448,
+     "end": 20511,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 20503,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 20511,
+     "end": 20523,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 20527,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 20545,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 20595,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 20640,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 20640,
+     "end": 20760,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 20665,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 20730,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 20760,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 20771,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 20782,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 20824,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 20824,
+     "end": 20944,
+     "type": "cashout_defend",
+     "why": "complete, no banner"
+    },
+    {
+     "t": 20853,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 20919,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 20944,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read)"
+    }
+   ]
+  },
+  {
+   "start": 21162,
+   "finish": 21753,
+   "map": "Seoul.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 1",
+    "note": "Team The Overdogs."
+   },
+   "events": [
+    {
+     "t": 21162,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 21176.0,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 21201.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 21215.0,
+     "end": 21345.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 21215.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 21259.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 21345.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 21346.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 21436.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 21474.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 21483.0,
+     "end": 21502.0,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 21483.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 21501.0,
+     "end": 21520.0,
+     "type": "cashout_attack",
+     "why": "near station (then stole it)"
+    },
+    {
+     "t": 21508.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 21520.0,
+     "end": 21553.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 21520.0,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 21553.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 21568.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 21574.0,
+     "end": 21584.0,
+     "type": "cashout_attack",
+     "why": "near station (then stole it)"
+    },
+    {
+     "t": 21584.0,
+     "end": 21612.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 21584.0,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 21612.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 21672.0,
+     "end": 21753.0,
+     "type": "cashout_attack",
+     "why": "near station"
+    }
+   ]
+  },
+  {
+   "start": 21862,
+   "finish": 22466,
+   "map": "Seoul.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 2",
+    "note": "Team The Overdogs. Timer ran out at 22464 with our last cashout still running."
+   },
+   "events": [
+    {
+     "t": 21862,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 21900.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 21926.0,
+     "end": 22056,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 21926.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 22030.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 22056,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 22074.0,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 22100,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 22134.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 22155.0,
+     "end": 22285.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 22155,
+     "type": "team_started_cashout",
+     "why": "scoreboard (pop-up not read)"
+    },
+    {
+     "t": 22218.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 22268.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 22285.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 22290.0,
+     "end": 22318.0,
+     "type": "cashout_attack",
+     "why": "near station (then stole it)"
+    },
+    {
+     "t": 22318.0,
+     "end": 22365.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 22318.0,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 22342.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 22365.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 22387.0,
+     "end": 22464.0,
+     "type": "cashout_defend",
+     "why": "match end (timer ran out)"
+    },
+    {
+     "t": 22387.0,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 22428.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 22554,
+   "finish": 22960,
+   "map": "Seoul.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Final",
+    "note": "Team The Overdogs."
+   },
+   "events": [
+    {
+     "t": 22554,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 22619,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 22626,
+     "type": "team_wipe_enemy",
+     "why": "popup (TEAM WIPE)"
+    },
+    {
+     "t": 22652,
+     "type": "cashout_defend",
+     "end": 22772,
+     "why": "complete"
+    },
+    {
+     "t": 22652,
+     "type": "team_started_cashout",
+     "why": "popup (CASHOUT STARTED BONUS)"
+    },
+    {
+     "t": 22772,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 22839,
+     "type": "cashout_defend",
+     "end": 22958,
+     "why": "complete"
+    },
+    {
+     "t": 22839,
+     "type": "team_started_cashout",
+     "why": "popup (CASHOUT STARTED BONUS)"
+    },
+    {
+     "t": 22937,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 22958,
+     "type": "cashout_complete",
+     "why": "scoreboard (won with it)"
+    }
+   ]
+  },
+  {
+   "start": 23689,
+   "finish": 24292,
+   "map": "Fangwai City.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 1",
+    "note": "Team The Overdogs."
+   },
+   "events": [
+    {
+     "t": 23689,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 23735.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 23751.0,
+     "end": 23881.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 23751.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 23786.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 23826.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 23881.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 23882.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 23906.0,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 23965.0,
+     "end": 24095.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 23965.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 23987.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 24018.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 24095.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 24174.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 24180.0,
+     "end": 24244.0,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 24231.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 24244.0,
+     "end": 24291.0,
+     "type": "cashout_defend",
+     "why": "match end"
+    },
+    {
+     "t": 24244.0,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    }
+   ]
+  },
+  {
+   "start": 24379,
+   "finish": 24979,
+   "map": "Fangwai City.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 2",
+    "note": "Team The Overdogs."
+   },
+   "events": [
+    {
+     "t": 24379,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 24411.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 24434.0,
+     "end": 24474.0,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 24434.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 24473.0,
+     "end": 24544.0,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 24505.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 24544.0,
+     "end": 24564.0,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 24544.0,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 24558.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 24563.0,
+     "end": 24572.0,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 24589.0,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 24613.0,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 24655.0,
+     "end": 24687.0,
+     "type": "cashout_attack",
+     "why": "near station (then stole it)"
+    },
+    {
+     "t": 24688.0,
+     "end": 24784.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 24688.0,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 24739.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 24784.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 24861.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 24864.0,
+     "end": 24979.0,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 24904.0,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 24930.0,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 24969.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 25062,
+   "finish": 25506,
+   "map": "Fangwai City.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Final",
+    "note": "Team The Overdogs."
+   },
+   "events": [
+    {
+     "t": 25062,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 25172,
+     "type": "cashout_defend",
+     "end": 25292,
+     "why": "complete"
+    },
+    {
+     "t": 25172,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 25292,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 25359,
+     "type": "team_wipe_enemy",
+     "why": "popup (TEAM WIPE)"
+    },
+    {
+     "t": 25386,
+     "type": "cashout_defend",
+     "end": 25506,
+     "why": "complete"
+    },
+    {
+     "t": 25386,
+     "type": "team_started_cashout",
+     "why": "popup (CASHOUT STARTED BONUS)"
+    },
+    {
+     "t": 25416,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 25474,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 25506,
+     "type": "cashout_complete",
+     "why": "scoreboard (won with it)"
+    }
+   ]
+  },
+  {
+   "start": 25943,
+   "finish": 26526,
+   "map": "Bernal.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 1",
+    "note": "Team The Retros. Timer ran out at ~26520 with our last cashout still running."
+   },
+   "events": [
+    {
+     "t": 25943,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 25986.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 25996.0,
+     "end": 26126.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 25996.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 26033.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 26105.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 26126.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 26195.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 26213.0,
+     "end": 26264.0,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 26244.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 26264.0,
+     "end": 26344.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 26264.0,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 26344.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 26357.0,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 26390.0,
+     "end": 26520.0,
+     "type": "cashout_defend",
+     "why": "match end (timer ran out)"
+    },
+    {
+     "t": 26390.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 26471.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 26518.0,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 26606,
+   "finish": 27203,
+   "map": "Bernal.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 2",
+    "note": "Team The Retros."
+   },
+   "events": [
+    {
+     "t": 26606,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 26652.0,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 26676.0,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 26681.0,
+     "end": 26719.0,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 26719.0,
+     "end": 26811.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 26719.0,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 26735.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 26801.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 26811.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 26831.0,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 26856.0,
+     "end": 26983.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 26856.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 26888.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 26955.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 26983.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 27003.0,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 27036.0,
+     "end": 27166.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 27036.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 27166.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    }
+   ]
+  },
+  {
+   "start": 27291,
+   "finish": 27801,
+   "map": "Bernal.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Final",
+    "note": "Team The Retros."
+   },
+   "events": [
+    {
+     "t": 27291,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 27358,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 27382,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 27421,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 27437,
+     "type": "cashout_defend",
+     "end": 27557,
+     "why": "complete"
+    },
+    {
+     "t": 27437,
+     "type": "team_started_cashout",
+     "why": "popup (CASHOUT STARTED BONUS)"
+    },
+    {
+     "t": 27557,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 27558,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 27591,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 27681,
+     "type": "cashout_defend",
+     "end": 27800,
+     "why": "complete"
+    },
+    {
+     "t": 27681,
+     "type": "team_started_cashout",
+     "why": "popup (CASHOUT STARTED BONUS)"
+    },
+    {
+     "t": 27757,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 27800,
+     "type": "cashout_complete",
+     "why": "scoreboard (won with it)"
+    }
+   ]
+  },
+  {
+   "start": 28263,
+   "finish": 28862,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 1",
+    "note": "Team The Big Splash."
+   },
+   "events": [
+    {
+     "t": 28263,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 28329,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 28342,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 28342,
+     "end": 28472,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 28373,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 28424,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 28472,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 28491,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 28524,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 28541,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 28541,
+     "end": 28692,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 28604,
+     "end": 28626,
+     "type": "cashout_attack",
+     "why": "near station"
+    },
+    {
+     "t": 28626,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 28626,
+     "end": 28692,
+     "type": "cashout_defend",
+     "why": "after steal; held both cashouts, one complete pop-up"
+    },
+    {
+     "t": 28692,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 28715,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 28815,
+     "end": 28843,
+     "type": "cashout_attack",
+     "why": "near station"
+    },
+    {
+     "t": 28843,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 28843,
+     "end": 28862,
+     "type": "cashout_defend",
+     "why": "until finish"
+    }
+   ]
+  },
+  {
+   "start": 28951,
+   "finish": 29527,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 2",
+    "note": "Team The Big Splash."
+   },
+   "events": [
+    {
+     "t": 28951,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 28985,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 29010,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 29010,
+     "end": 29138,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 29049,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 29138,
+     "type": "cashout_complete",
+     "why": "scoreboard (our cash 6,500 -> 14,500; creator dead)"
+    },
+    {
+     "t": 29142,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 29159,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 29191,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 29191,
+     "end": 29321,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 29321,
+     "type": "cashout_complete",
+     "why": "scoreboard (21,000 + 12,000 -> 33,500)"
+    },
+    {
+     "t": 29331,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 29360,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 29397,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 29397,
+     "end": 29458,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 29438,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 29458,
+     "end": 29527,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 29476,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 29505,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 29619,
+   "finish": 30018,
+   "map": "Fortune Stadium.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Final",
+    "note": "Team The Big Splash. Won the tournament."
+   },
+   "events": [
+    {
+     "t": 29619,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 29652,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 29658,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 29690,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 29690,
+     "end": 29810,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 29810,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 29821,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 29841,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 29877,
+     "type": "team_wipe_enemy",
+     "why": "kill feed + TEAM WIPE popup"
+    },
+    {
+     "t": 29895,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 29895,
+     "end": 29965,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 29965,
+     "end": 29988,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 29978,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 29988,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 29988,
+     "end": 30018,
+     "type": "cashout_defend",
+     "why": "until finish (time ran out ~30015)"
+    }
+   ]
+  },
+  {
+   "start": 30778,
+   "finish": 31376,
+   "map": "Galaxy Estates.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 1",
+    "note": "Team The Shock & Awe."
+   },
+   "events": [
+    {
+     "t": 30778,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 30793,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 30825,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 30844,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 30844,
+     "end": 30974,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 30932,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 30972,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 30974,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 30999,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 31021,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 31021,
+     "end": 31152,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 31052,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 31115,
+     "end": 31149,
+     "type": "cashout_attack",
+     "why": "near station"
+    },
+    {
+     "t": 31143,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 31149,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 31149,
+     "end": 31175,
+     "type": "cashout_defend",
+     "why": "after steal; complete"
+    },
+    {
+     "t": 31152,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 31175,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 31187,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 31221,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 31235,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 31235,
+     "end": 31365,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 31291,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 31352,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 31365,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 31375,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 31465,
+   "finish": 32034,
+   "map": "Galaxy Estates.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 2",
+    "note": "Team The Shock & Awe."
+   },
+   "events": [
+    {
+     "t": 31465,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 31518,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 31539,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 31539,
+     "end": 31669,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 31580,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 31669,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 31692,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 31715,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 31715,
+     "end": 31847,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 31732,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 31800,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 31847,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 31851,
+     "type": "team_wipe_enemy",
+     "why": "kill feed + TEAM WIPE popup"
+    },
+    {
+     "t": 31874,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 31903,
+     "type": "team_started_cashout",
+     "why": "scoreboard (creator on respawn screen, no pop-up)"
+    },
+    {
+     "t": 31903,
+     "end": 32034,
+     "type": "cashout_defend",
+     "why": "until finish"
+    },
+    {
+     "t": 31997,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 32025,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 32114,
+   "finish": 32772,
+   "map": "Galaxy Estates.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Final",
+    "note": "Team The Shock & Awe. Won the tournament."
+   },
+   "events": [
+    {
+     "t": 32114,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 32135,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 32188,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 32212,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 32218,
+     "end": 32337,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 32299,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 32324,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 32355,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 32377,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 32442,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 32451,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 32451,
+     "end": 32570,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 32526,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 32570,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 32654,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 32654,
+     "end": 32772,
+     "type": "cashout_defend",
+     "why": "until finish"
+    },
+    {
+     "t": 32704,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 32759,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 33604,
+   "finish": 34193,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 1",
+    "note": "Team The Retros."
+   },
+   "events": [
+    {
+     "t": 33604,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 33623,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 33638,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 33652,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 33652,
+     "end": 33755,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 33682,
+     "type": "team_started_cashout",
+     "why": "popup CASHOUT STARTED BONUS (creator added a box to the same cashout)"
+    },
+    {
+     "t": 33755,
+     "end": 33781,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 33779,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 33781,
+     "type": "team_stole_cashout",
+     "why": "popup CASHOUT STOLEN BONUS"
+    },
+    {
+     "t": 33781,
+     "end": 33783,
+     "type": "cashout_defend",
+     "why": "complete (stolen at the last second)"
+    },
+    {
+     "t": 33783,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 33822,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 33905,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 33917,
+     "type": "team_started_cashout",
+     "why": "scoreboard (creator on respawn screen, no pop-up)"
+    },
+    {
+     "t": 33917,
+     "end": 34047,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 33963,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 34047,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 34063,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 34085,
+     "end": 34138,
+     "type": "cashout_attack",
+     "why": "near station"
+    },
+    {
+     "t": 34101,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 34138,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 34138,
+     "end": 34181,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 34181,
+     "end": 34193,
+     "type": "cashout_attack",
+     "why": "after steal"
+    }
+   ]
+  },
+  {
+   "start": 34304,
+   "finish": 34886,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 2",
+    "note": "Team The Retros."
+   },
+   "events": [
+    {
+     "t": 34304,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 34319,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 34355,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 34355,
+     "end": 34484,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 34359,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 34484,
+     "type": "cashout_complete",
+     "why": "scoreboard (5,500 + 8,000 -> 13,500; creator dead)"
+    },
+    {
+     "t": 34526,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 34526,
+     "end": 34657,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 34585,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 34657,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 34706,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 34706,
+     "end": 34741,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 34728,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 34741,
+     "end": 34798,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 34754,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 34798,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 34798,
+     "end": 34836,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 34801,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 34836,
+     "type": "cashout_complete",
+     "why": "scoreboard (41,000 + 18,000 -> 59,000)"
+    },
+    {
+     "t": 34852,
+     "end": 34886,
+     "type": "cashout_attack",
+     "why": "near station"
+    },
+    {
+     "t": 34880,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 34966,
+   "finish": 35437,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Final",
+    "note": "Team The Retros. Won the tournament. Switched to XP-54 late in the match (~35400)."
+   },
+   "events": [
+    {
+     "t": 34966,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 35043,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 35065,
+     "end": 35132,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 35066,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 35132,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 35132,
+     "end": 35185,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 35141,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 35185,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 35223,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 35246,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 35296,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 35316,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 35316,
+     "end": 35364,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 35364,
+     "end": 35424,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 35416,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 35424,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 35424,
+     "end": 35437,
+     "type": "cashout_defend",
+     "why": "until finish"
+    }
+   ]
+  },
+  {
+   "start": 35954,
+   "finish": 36497,
+   "map": "SYS-HORIZON.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 1",
+    "note": "Team The Vogues. Steal-back at 36189 read from the scoreboard (creator was downed, no pop-up)."
+   },
+   "events": [
+    {
+     "t": 35954,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 35989,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 36001,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 36001,
+     "end": 36054,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 36042,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 36054,
+     "end": 36189,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 36071,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 36113,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 36133,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 36179,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 36189,
+     "type": "team_stole_cashout",
+     "why": "scoreboard"
+    },
+    {
+     "t": 36189,
+     "end": 36244,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 36244,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 36256,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 36282,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 36305,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 36317,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 36317,
+     "end": 36446,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 36348,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 36404,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 36446,
+     "type": "cashout_complete",
+     "why": "popup"
+    }
+   ]
+  },
+  {
+   "start": 36674,
+   "finish": 37275,
+   "map": "SYS-HORIZON.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 2",
+    "note": "Team The Vogues. First cashout's complete (36861) read from the scoreboard; the creator was on the respawn screen. At 37063 we held two cashouts; one was stolen back at 37073 (which one isn't shown)."
+   },
+   "events": [
+    {
+     "t": 36674,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 36724,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 36730,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 36730,
+     "end": 36861,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 36803,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 36861,
+     "type": "cashout_complete",
+     "why": "scoreboard"
+    },
+    {
+     "t": 36872,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 36936,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 36997,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 36997,
+     "end": 37110,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 37030,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 37063,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 37063,
+     "end": 37073,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 37073,
+     "end": 37126,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 37107,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 37110,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 37197,
+     "end": 37275,
+     "type": "cashout_attack",
+     "why": "near station"
+    }
+   ]
+  },
+  {
+   "start": 37352,
+   "finish": 38004,
+   "map": "SYS-HORIZON.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Final",
+    "note": "Team The Vogues. Old-format Final: the clock starts at 20:00, not 14:00. Steal-back at 37535 and both completes (37541, 38004) read from the scoreboard; no pop-up."
+   },
+   "events": [
+    {
+     "t": 37352,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 37366,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 37390,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 37414,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 37421,
+     "end": 37457,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 37457,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 37457,
+     "end": 37491,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 37479,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 37491,
+     "end": 37535,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 37504,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 37535,
+     "type": "team_stole_cashout",
+     "why": "scoreboard"
+    },
+    {
+     "t": 37535,
+     "end": 37541,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 37536,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 37541,
+     "type": "cashout_complete",
+     "why": "scoreboard"
+    },
+    {
+     "t": 37597,
+     "type": "team_wipe_enemy",
+     "why": "kill feed + popup"
+    },
+    {
+     "t": 37627,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 37627,
+     "end": 37680,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 37680,
+     "end": 37746,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 37794,
+     "type": "team_wipe_enemy",
+     "why": "kill feed + popup"
+    },
+    {
+     "t": 37862,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 37884,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 37884,
+     "end": 38004,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 37930,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 38004,
+     "type": "cashout_complete",
+     "why": "scoreboard"
+    }
+   ]
+  },
+  {
+   "start": 38892,
+   "finish": 39495,
+   "map": "Bernal.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 1",
+    "note": "Team The Powerhouses. Last cashout's complete (39494) read from the scoreboard, a second before QUALIFIED."
+   },
+   "events": [
+    {
+     "t": 38892,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 38969,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 38988,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 38988,
+     "end": 39117,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 39024,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 39072,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 39117,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 39139,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 39201,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 39201,
+     "end": 39331,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 39305,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 39331,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 39332,
+     "end": 39347,
+     "type": "cashout_attack",
+     "why": "near station"
+    },
+    {
+     "t": 39353,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 39372,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 39399,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 39399,
+     "end": 39494,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 39436,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 39494,
+     "type": "cashout_complete",
+     "why": "scoreboard"
+    }
+   ]
+  },
+  {
+   "start": 39584,
+   "finish": 40186,
+   "map": "Bernal.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 2",
+    "note": "Team The Powerhouses. Last cashout stolen at 40166, shortly before QUALIFIED."
+   },
+   "events": [
+    {
+     "t": 39584,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 39637,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 39663,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 39663,
+     "end": 39793,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 39711,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 39793,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 39795,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 39809,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 39848,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 39848,
+     "end": 39978,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 39903,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 39976,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 39978,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 40048,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 40057,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 40057,
+     "end": 40166,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 40103,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 40166,
+     "end": 40186,
+     "type": "cashout_attack",
+     "why": "after steal"
+    }
+   ]
+  },
+  {
+   "start": 40274,
+   "finish": 40679,
+   "map": "Bernal.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Final",
+    "note": "Team The Powerhouses. Old-format Final: the clock starts at 20:00. Second start pop-up (40559) read from a frame; the winning complete (40679) from the scoreboard."
+   },
+   "events": [
+    {
+     "t": 40274,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 40331,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 40361,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 40361,
+     "end": 40480,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 40447,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 40480,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 40530,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 40559,
+     "type": "team_started_cashout",
+     "why": "popup (frame)"
+    },
+    {
+     "t": 40559,
+     "end": 40679,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 40579,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 40679,
+     "type": "cashout_complete",
+     "why": "scoreboard"
+    }
+   ]
+  },
+  {
+   "start": 41066,
+   "finish": 41668,
+   "map": "Seoul.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 1",
+    "note": "Team The Steamrollers. Both Attacks are single-bar 'near station' calls from marker distances and frames; the late one (41608 on) is a judgement call."
+   },
+   "events": [
+    {
+     "t": 41066,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 41164,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 41164,
+     "end": 41294,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 41256,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 41285,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 41294,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 41377,
+     "end": 41403,
+     "type": "cashout_attack",
+     "why": "near station"
+    },
+    {
+     "t": 41403,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 41403,
+     "end": 41496,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 41496,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 41506,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 41511,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 41531,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 41608,
+     "end": 41668,
+     "type": "cashout_attack",
+     "why": "near station"
+    },
+    {
+     "t": 41624,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 41765,
+   "finish": 42368,
+   "map": "Seoul.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Round 2",
+    "note": "Team The Steamrollers. Last cashout completed at 42367 (scoreboard: $27,500 + $18,000 -> $45,500), not stolen as the draft said. Attack 42039-42165 is a single-bar 'near station' call (marker 10-30 m, both team wipes in it)."
+   },
+   "events": [
+    {
+     "t": 41765,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 41817,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 41849,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 41849,
+     "end": 41977,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 41977,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 41983,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 42039,
+     "end": 42165,
+     "type": "cashout_attack",
+     "why": "near station"
+    },
+    {
+     "t": 42046,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 42070,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 42107,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 42125,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 42269,
+     "type": "team_started_cashout",
+     "why": "popup (CASHOUT STARTED BONUS)"
+    },
+    {
+     "t": 42269,
+     "end": 42367,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 42366,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 42367,
+     "type": "cashout_complete",
+     "why": "scoreboard"
+    }
+   ]
+  },
+  {
+   "start": 42457,
+   "finish": 42899.5,
+   "map": "Seoul.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "round": "Final",
+    "note": "Team The Steamrollers. Old-format Final: the clock starts at 20:00. The VOD ends mid-match at 42899.5 (clock 12:39, our cashout still in progress); finish is the last gameplay second, no result."
+   },
+   "events": [
+    {
+     "t": 42457,
+     "type": "spawn",
+     "why": "match start"
+    },
+    {
+     "t": 42529,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 42554,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 42564,
+     "end": 42666,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 42582,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 42607,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 42666,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 42666,
+     "end": 42684,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 42670,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 42684,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 42755,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 42814,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 42814,
+     "end": 42899.5,
+     "type": "cashout_defend",
+     "why": "until VOD end"
+    },
+    {
+     "t": 42836,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  }
+ ]
+}

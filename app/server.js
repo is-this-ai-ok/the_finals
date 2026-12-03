@@ -8,6 +8,7 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 const { execFile } = require('child_process');
+const crypto = require('crypto');
 
 const PORT = Number(process.env.PORT) || 5174;
 const APP_DIR = __dirname;
@@ -139,6 +140,7 @@ function writeData(data) {
   // removes one: a tab loaded before that keeps them too.
   for (const [file, v] of Object.entries(onDisk.vods || {})) if (!data.vods?.[file]) (data.vods ??= {})[file] = v;
   writeJsonAtomic(DATA_FILE, data);
+  dataHash = fileHash(DATA_FILE);
   writeVodTxts(data.vods || {});
 }
 
@@ -256,9 +258,25 @@ const SYNC_PATHS = ['app/data', ':(glob)vod_review/*.txt'];
 const DATA_PATHS = ['app/data/map-data.json', 'app/data/drills.json'];
 const HAS_GIT = fs.existsSync(path.join(REPO_DIR, '.git'));
 
-// Bumped when a pull changes the data files: a tab loaded before that has stale
+// Bumped when a pull changes the data files, or something else writes
+// map-data.json (vod.py adding tags to a VOD): a tab loaded before that has stale
 // data, so its saves are refused until it reloads.
 let dataRev = 0;
+const fileHash = (file) => {
+  try {
+    return crypto.createHash('sha1').update(fs.readFileSync(file)).digest('hex');
+  } catch {
+    return null;
+  }
+};
+let dataHash = fileHash(DATA_FILE); // map-data.json as this server last wrote or saw it
+function noticeOutsideWrite() {
+  const h = fileHash(DATA_FILE);
+  if (h !== dataHash) {
+    dataHash = h;
+    dataRev++;
+  }
+}
 
 const git = (args, timeout = 60000) =>
   new Promise((resolve, reject) =>
@@ -298,6 +316,7 @@ async function pullRebase() {
   if (!remoteData) return false;
   for (const f of DATA_PATHS) JSON.parse(fs.readFileSync(path.join(REPO_DIR, f), 'utf8')); // a merge mustn't break them
   dataRev++;
+  dataHash = fileHash(DATA_FILE);
   writeVodTxts(readData().vods || {});
   return true;
 }
@@ -310,6 +329,7 @@ const unsynced = async () =>
 // On page load: get what the iPhone saved. If this Mac has changes to the same
 // files that aren't saved yet, leave the merge to Save.
 async function pullOnLoad() {
+  noticeOutsideWrite(); // a tab loading now gets the data as it is now
   if (!(await onBranch())) return { rev: dataRev, off: true }; // e.g. a contributor's branch: git is up to them
   let warning = null;
   try {
@@ -340,9 +360,12 @@ async function saveToGitHub() {
   return { committed, pulled, pushed: ahead > 0, rev: dataRev };
 }
 
-// Saves from a tab that loaded the data before a pull changed it are refused.
-const staleTab = (req) => HAS_GIT && req.headers['x-data-rev'] !== undefined && Number(req.headers['x-data-rev']) !== dataRev;
-const STALE_ERROR = JSON.stringify({ error: 'The data was updated from GitHub since this page loaded. Reload the page.' });
+// Saves from a tab that loaded the data before a pull or a script changed it are refused.
+function staleTab(req) {
+  noticeOutsideWrite();
+  return HAS_GIT && req.headers['x-data-rev'] !== undefined && Number(req.headers['x-data-rev']) !== dataRev;
+}
+const STALE_ERROR = JSON.stringify({ error: 'The data was updated (from GitHub or a script) since this page loaded. Reload the page.' });
 
 // Title and channel of a YouTube video, from its public oEmbed endpoint.
 async function youtubeInfo(url) {
@@ -376,6 +399,7 @@ const server = http.createServer((req, res) => {
   }
 
   if (pathname === '/api/data' && req.method === 'GET') {
+    noticeOutsideWrite();
     return send(res, 200, JSON.stringify(readData()));
   }
 
