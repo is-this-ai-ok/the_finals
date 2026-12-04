@@ -107,7 +107,9 @@
 1:20:40 Enemy Team Wiped
 1:20:51 Team Started Cashout
 1:20:51 Cashout Defend
+1:20:51 Drill 019: Get into defensive position
 1:21:54 Enemy Team Wiped
+1:22:10 Drill 019: Get into defensive position
 1:22:56 Enemy Team Wiped
 1:23:01 Cashout Complete
 1:23:12 Team Opened Vault
@@ -117,13 +119,17 @@
 1:25:46 Cashout Complete
 1:25:52 Enemy Team Wiped
 1:26:08 Team Opened Vault
+1:27:13 Drill 021: Run away
 1:27:20 Team Started Cashout
 1:27:20 Cashout Defend
 1:29:06 Cashout Attack
+1:29:10 Drill 014: Always be near a wall
 1:29:30 Finish
 1:31:02 Start
 1:31:04 Spawn
+1:31:26 Drill 016: Always have a vertical escape plan
 1:31:48 Enemy Team Wiped
+1:32:06 Drill 019: Get into defensive position
 1:32:13 Cashout Defend
 1:34:06 Enemy Team Wiped
 1:34:24 Cashout Complete
