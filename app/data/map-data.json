@@ -2304,6 +2304,20 @@
               },
               "text": "Practicing: Use 2 goo to create cover",
               "drillId": "004"
+            },
+            {
+              "id": "mx9bj4g2iko9z",
+              "type": "enemy",
+              "imagePos": {
+                "x": 2152.1,
+                "y": 2728
+              },
+              "gridPos": {
+                "x": 2274.5,
+                "y": 2150.2
+              },
+              "direction": 97,
+              "situation": "vault"
             }
           ],
           "gridPos": {
@@ -2596,6 +2610,20 @@
                 "x": 2665.1,
                 "y": 4504.7
               }
+            },
+            {
+              "id": "mx8nxs3vkyp0x",
+              "type": "drill",
+              "imagePos": {
+                "x": 1284.9,
+                "y": 635.5
+              },
+              "gridPos": {
+                "x": 2412.3,
+                "y": 4411.1
+              },
+              "drillId": "016",
+              "status": "success"
             }
           ],
           "gridPos": {
@@ -2887,6 +2915,467 @@
           "gridPos": {
             "x": 2010.6,
             "y": 4494
+          }
+        },
+        {
+          "id": "mx8n512d68n7l",
+          "type": "spawn",
+          "imagePos": {
+            "x": 1843.5,
+            "y": 370.4
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3030.6,
+            "y": 4404.5
+          }
+        },
+        {
+          "id": "mx8n8gl27759j",
+          "type": "spawn",
+          "imagePos": {
+            "x": 3394.1,
+            "y": 1898.2
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3754.5,
+            "y": 2351.5
+          }
+        },
+        {
+          "id": "mx8nbhtsntp1e",
+          "type": "vault",
+          "imagePos": {
+            "x": 2284.8,
+            "y": 916.8
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3187.7,
+            "y": 3719.9
+          }
+        },
+        {
+          "id": "mx8nd5z06rzwo",
+          "type": "spawn",
+          "imagePos": {
+            "x": 2255.4,
+            "y": 521.7
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3334.5,
+            "y": 4087.9
+          }
+        },
+        {
+          "id": "mx8nf5cwn70uk",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 3285.2,
+            "y": 607.6
+          },
+          "children": [
+            {
+              "id": "mx8ng5o4hcxvl",
+              "type": "drill",
+              "imagePos": {
+                "x": 3027.6,
+                "y": 654.4
+              },
+              "gridPos": {
+                "x": 3970.4,
+                "y": 3630.1
+              },
+              "drillId": "019",
+              "status": "success"
+            }
+          ],
+          "gridPos": {
+            "x": 4222.4,
+            "y": 3559.3
+          }
+        },
+        {
+          "id": "mx8nndjeun1eu",
+          "type": "vault",
+          "imagePos": {
+            "x": 2307,
+            "y": 1991.6
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2736.5,
+            "y": 2744.2
+          }
+        },
+        {
+          "id": "mx8nooq3i9fd2",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2843.2,
+            "y": 2841.6
+          },
+          "children": [
+            {
+              "id": "mx8np9554ybv1",
+              "type": "drill",
+              "imagePos": {
+                "x": 2968.3,
+                "y": 2939.4
+              },
+              "gridPos": {
+                "x": 2915.4,
+                "y": 1602.4
+              },
+              "drillId": "019",
+              "status": "success"
+            }
+          ],
+          "gridPos": {
+            "x": 2845.8,
+            "y": 1745.1
+          }
+        },
+        {
+          "id": "mx8nsn7ksghw7",
+          "type": "vault",
+          "imagePos": {
+            "x": 3590.3,
+            "y": 620.3
+          },
+          "children": [],
+          "gridPos": {
+            "x": 4491.1,
+            "y": 3414.1
+          }
+        },
+        {
+          "id": "mx8o14ztbixdo",
+          "type": "spawn",
+          "imagePos": {
+            "x": 697.8,
+            "y": 1906.1
+          },
+          "children": [],
+          "gridPos": {
+            "x": 1327.7,
+            "y": 3526.4
+          }
+        },
+        {
+          "id": "mx8o1w7ibs293",
+          "type": "vault",
+          "imagePos": {
+            "x": 1536.7,
+            "y": 893
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2525.8,
+            "y": 4069.2
+          }
+        },
+        {
+          "id": "mx8o4yvmwhny9",
+          "type": "spawn",
+          "imagePos": {
+            "x": 825.4,
+            "y": 1113.2
+          },
+          "children": [],
+          "gridPos": {
+            "x": 1789.9,
+            "y": 4183.1
+          }
+        },
+        {
+          "id": "mx8o96h8aq8zu",
+          "type": "spawn",
+          "imagePos": {
+            "x": 3791,
+            "y": 874
+          },
+          "children": [],
+          "gridPos": {
+            "x": 4560.2,
+            "y": 3098.1
+          }
+        },
+        {
+          "id": "mx8o9pku5vde6",
+          "type": "vault",
+          "imagePos": {
+            "x": 2464,
+            "y": 589.2
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3492.4,
+            "y": 3935.8
+          }
+        },
+        {
+          "id": "mx8odlq6pu3tz",
+          "type": "vault",
+          "imagePos": {
+            "x": 4216.9,
+            "y": 2241.3
+          },
+          "children": [],
+          "gridPos": {
+            "x": 4343.7,
+            "y": 1682.5
+          }
+        },
+        {
+          "id": "mx8ojeyomkuc4",
+          "type": "spawn",
+          "imagePos": {
+            "x": 1691.4,
+            "y": 703.8
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2747.7,
+            "y": 4171.5
+          }
+        },
+        {
+          "id": "mx8ola700cres",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 1278.1,
+            "y": 1747.1
+          },
+          "children": [
+            {
+              "id": "mx8om1copoolz",
+              "type": "drill",
+              "imagePos": {
+                "x": 1553.7,
+                "y": 1195.4
+              },
+              "gridPos": {
+                "x": 2408.5,
+                "y": 3790
+              },
+              "drillId": "018",
+              "status": "success"
+            }
+          ],
+          "gridPos": {
+            "x": 1918.9,
+            "y": 3414.9
+          }
+        },
+        {
+          "id": "mx8p3nnt2ccfh",
+          "type": "spawn",
+          "imagePos": {
+            "x": 3988.7,
+            "y": 2591.4
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3985.1,
+            "y": 1467.8
+          }
+        },
+        {
+          "id": "mx8p4v1do249q",
+          "type": "vault",
+          "imagePos": {
+            "x": 3893.4,
+            "y": 2338.2
+          },
+          "children": [
+            {
+              "id": "mx8p56laiw6ia",
+              "type": "enemy",
+              "imagePos": {
+                "x": 3819.5,
+                "y": 2195.4
+              },
+              "gridPos": {
+                "x": 4006.6,
+                "y": 1897.9
+              },
+              "direction": 279,
+              "situation": "vault"
+            }
+          ],
+          "gridPos": {
+            "x": 4010.4,
+            "y": 1737.2
+          }
+        },
+        {
+          "id": "mx8p78eankz7j",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2980.3,
+            "y": 2918.3
+          },
+          "children": [
+            {
+              "id": "mx8p7wc44mpvf",
+              "type": "drill",
+              "imagePos": {
+                "x": 2984.7,
+                "y": 2932.3
+              },
+              "gridPos": {
+                "x": 2933.2,
+                "y": 1601.6
+              },
+              "drillId": "019",
+              "status": "success"
+            },
+            {
+              "id": "mx8p9yf8jp5ip",
+              "type": "enemy",
+              "imagePos": {
+                "x": 3400.4,
+                "y": 2444.4
+              },
+              "gridPos": {
+                "x": 3520.8,
+                "y": 1857.9
+              },
+              "direction": 256,
+              "situation": "defend"
+            }
+          ],
+          "gridPos": {
+            "x": 2935.4,
+            "y": 1616.1
+          }
+        },
+        {
+          "id": "mx8pc4qvbdrdj",
+          "type": "spawn",
+          "imagePos": {
+            "x": 2467.2,
+            "y": 538.2
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3517.6,
+            "y": 3980.2
+          }
+        },
+        {
+          "id": "mx8pcr5nuzdg3",
+          "type": "vault",
+          "imagePos": {
+            "x": 3027.3,
+            "y": 1364.2
+          },
+          "children": [
+            {
+              "id": "mx8pdiu2m4y2q",
+              "type": "enemy",
+              "imagePos": {
+                "x": 3021.1,
+                "y": 1456.2
+              },
+              "gridPos": {
+                "x": 3613,
+                "y": 2912.3
+              },
+              "direction": 34,
+              "situation": "vault"
+            }
+          ],
+          "gridPos": {
+            "x": 3658.9,
+            "y": 2992.3
+          }
+        },
+        {
+          "id": "mx9bi5f12ul08",
+          "type": "vault",
+          "imagePos": {
+            "x": 2215.6,
+            "y": 2701.4
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2343.2,
+            "y": 2146.3
+          }
+        },
+        {
+          "id": "mx9bmbcykcqjh",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 1325.7,
+            "y": 2590.3
+          },
+          "children": [
+            {
+              "id": "mx9bnunuce9em",
+              "type": "drill",
+              "imagePos": {
+                "x": 1620.3,
+                "y": 2565
+              },
+              "gridPos": {
+                "x": 1867.9,
+                "y": 2529.8
+              },
+              "drillId": "019",
+              "status": "success"
+            },
+            {
+              "id": "mx9bp0xnxzrul",
+              "type": "enemy",
+              "imagePos": {
+                "x": 1835.6,
+                "y": 2508.9
+              },
+              "gridPos": {
+                "x": 2086,
+                "y": 2485.9
+              },
+              "direction": 277,
+              "situation": "defend"
+            }
+          ],
+          "gridPos": {
+            "x": 1592.1,
+            "y": 2636.2
+          }
+        },
+        {
+          "id": "mx9byscsyklz3",
+          "type": "vault",
+          "imagePos": {
+            "x": 3769.3,
+            "y": 2491.8
+          },
+          "children": [
+            {
+              "id": "mx9bzbeozgxjk",
+              "type": "drill",
+              "imagePos": {
+                "x": 2184.9,
+                "y": 1740.7
+              },
+              "gridPos": {
+                "x": 2736.8,
+                "y": 3023.2
+              },
+              "drillId": "018",
+              "status": "success",
+              "text": "Use jump pad to get to vault quicker"
+            }
+          ],
+          "gridPos": {
+            "x": 3831.5,
+            "y": 1653.5
           }
         }
       ],
@@ -41562,7 +42051,8 @@
             ],
             "note": "Ranked Tournament C, Knockout Round 1",
             "round": "Round 1"
-          }
+          },
+          "reviewed": "2026-12-03"
         },
         {
           "id": "mx5ngv2c0435777",
@@ -41838,7 +42328,8 @@
             ],
             "note": "Ranked Tournament C, Knockout Round 2",
             "round": "Round 2"
-          }
+          },
+          "reviewed": "2026-12-03"
         },
         {
           "id": "mx5ngv2c052abc4",
@@ -41950,51 +42441,85 @@
           }
         },
         {
+          "id": "mx8n52j1jg3m5",
+          "t": 5721.8,
+          "text": "Spawn",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8n512d68n7l"
+          },
+          "photos": [
+            "mx8n52j079z6r.jpg"
+          ]
+        },
+        {
           "id": "mx796bn910650ae",
           "t": 5795,
           "text": "Our Team Wiped",
           "tag": "team_wipe_ours",
-          "map": "Fangwai City.webp",
-          "why": "kill feed"
+          "why": "kill feed",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8gka627jpk9"
+          }
         },
         {
           "id": "mx5ngv2c0542c64",
           "t": 5821,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8n8gl27759j"
+          }
         },
         {
           "id": "mx796bn9107f532",
           "t": 5886,
           "text": "Our Team Wiped",
           "tag": "team_wipe_ours",
-          "map": "Fangwai City.webp",
-          "why": "kill feed + TEAM RESPAWNING"
+          "why": "kill feed + TEAM RESPAWNING",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8nbhtsntp1e"
+          }
         },
         {
           "id": "mx5ngv2c0565463",
           "t": 5911,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8nd5z06rzwo"
+          },
+          "photos": [
+            "mx8nd79ds164j.jpg"
+          ]
         },
         {
           "id": "mx796bn91085110",
           "t": 5912,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fangwai City.webp",
           "end": 5936,
-          "why": "2+ other bars"
+          "why": "2+ other bars",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8nf5cwn70uk"
+          }
         },
         {
           "id": "mx796bn91091a3e",
           "t": 5936,
           "text": "Team Stole a Cashout",
           "tag": "team_stole_cashout",
-          "map": "Fangwai City.webp",
-          "why": "popup"
+          "why": "popup",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8nf5cwn70uk"
+          },
+          "photos": [
+            "mx8nflcp72i7c.jpg"
+          ]
         },
         {
           "id": "mx796bn9110a824",
@@ -42006,10 +42531,18 @@
           "why": "complete"
         },
         {
-          "id": "mx5ngv2c05883dd",
-          "t": 6042,
-          "text": "Finish",
-          "result": "Qualified"
+          "id": "mx8ngdomuga7e",
+          "t": 5936.8,
+          "text": "Drill 019: Get into defensive position",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8nf5cwn70uk",
+            "child": "mx8ng5o4hcxvl"
+          },
+          "photos": [
+            "mx8ngdol9yp2j.jpg"
+          ],
+          "end": 6043.6
         },
         {
           "id": "mx796bn91110680",
@@ -42020,8 +42553,14 @@
           "why": "popup"
         },
         {
+          "id": "mx5ngv2c05883dd",
+          "t": 6045,
+          "text": "Finish",
+          "result": "Qualified"
+        },
+        {
           "id": "mx5ngv2c059bde1",
-          "t": 6128,
+          "t": 6125,
           "text": "Start",
           "map": "Fangwai City.webp",
           "match": {
@@ -42036,112 +42575,188 @@
             ],
             "note": "Ranked Tournament C, Final Round",
             "round": "Final"
-          }
+          },
+          "reviewed": "2026-12-03"
         },
         {
           "id": "mx5ngv2c060fe53",
-          "t": 6130,
+          "t": 6127,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mwkcpwsdecgm5"
+          }
         },
         {
           "id": "mx796bn9112a511",
           "t": 6167,
           "text": "Enemy Team Wiped",
           "tag": "team_wipe_enemy",
-          "map": "Fangwai City.webp",
-          "why": "kill feed + TEAM WIPE popup"
+          "why": "kill feed + TEAM WIPE popup",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8nndjeun1eu"
+          }
         },
         {
           "id": "mx796bn9113d404",
           "t": 6187,
           "text": "Team Started Cashout",
           "tag": "team_started_cashout",
-          "map": "Fangwai City.webp",
-          "why": "popup"
+          "why": "popup",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8nooq3i9fd2"
+          },
+          "photos": [
+            "mx8nopq5sf50p.jpg"
+          ]
         },
         {
           "id": "mx796bn91148142",
           "t": 6187,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 6307,
-          "why": "complete (scoreboard: bank $0 -> $25,000)"
+          "why": "complete (scoreboard: bank $0 -> $25,000)",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8nooq3i9fd2"
+          }
+        },
+        {
+          "id": "mx8nph0s2tj91",
+          "t": 6187.3,
+          "text": "Drill 019: Get into defensive position",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8nooq3i9fd2",
+            "child": "mx8np9554ybv1"
+          },
+          "photos": [
+            "mx8nph0rrpkc0.jpg"
+          ],
+          "end": 6236.8
         },
         {
           "id": "mx796bn91154fed",
           "t": 6232,
           "text": "Enemy Team Wiped",
           "tag": "team_wipe_enemy",
-          "map": "Fangwai City.webp",
-          "why": "kill feed"
+          "why": "kill feed",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8nooq3i9fd2"
+          }
         },
         {
           "id": "mx796bn91167c7a",
           "t": 6298,
           "text": "Enemy Team Wiped",
           "tag": "team_wipe_enemy",
-          "map": "Fangwai City.webp",
-          "why": "kill feed"
+          "why": "kill feed",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8nooq3i9fd2"
+          }
         },
         {
           "id": "mx796bn9117fe57",
           "t": 6307,
           "text": "Cashout Complete",
           "tag": "cashout_complete",
-          "map": "Fangwai City.webp",
-          "why": "scoreboard (no popup read)"
+          "why": "scoreboard (no popup read)",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8nooq3i9fd2"
+          }
         },
         {
           "id": "mx796bn9118a888",
           "t": 6324,
           "text": "Team Opened Vault",
           "tag": "team_opened_vault",
-          "map": "Fangwai City.webp",
-          "why": "popup"
+          "why": "popup",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8nsn7ksghw7"
+          },
+          "photos": [
+            "mx8nsqy0sorpr.jpg"
+          ]
         },
         {
           "id": "mx796bn9119efde",
           "t": 6373,
           "text": "Enemy Team Wiped",
           "tag": "team_wipe_enemy",
-          "map": "Fangwai City.webp",
-          "why": "kill feed + TEAM WIPE popup"
+          "why": "kill feed + TEAM WIPE popup",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8nsn7ksghw7"
+          }
         },
         {
           "id": "mx796bn9120d712",
           "t": 6397,
           "text": "Team Started Cashout",
           "tag": "team_started_cashout",
-          "map": "Fangwai City.webp",
-          "why": "popup"
+          "why": "popup",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mwke9v14q2jhe"
+          },
+          "photos": [
+            "mx8nuass2aplb.jpg"
+          ]
         },
         {
           "id": "mx796bn91211dc7",
           "t": 6397,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 6517,
-          "why": "complete (scoreboard: bank $25,000 -> $50,000)"
+          "why": "complete (scoreboard: bank $25,000 -> $50,000)",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mwke9v14q2jhe"
+          }
         },
         {
           "id": "mx796bn91229ba0",
           "t": 6439,
           "text": "Enemy Team Wiped",
           "tag": "team_wipe_enemy",
-          "map": "Fangwai City.webp",
-          "why": "kill feed"
+          "why": "kill feed",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mwke9v14q2jhe"
+          }
+        },
+        {
+          "id": "mx8ny1hle0xvc",
+          "t": 6497.3,
+          "text": "Drill 016: Always have a vertical escape plan",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mwke9v14q2jhe",
+            "child": "mx8nxs3vkyp0x"
+          },
+          "photos": [
+            "mx8ny1hj0egus.jpg"
+          ],
+          "end": 6513
         },
         {
           "id": "mx796bn9123fc7e",
           "t": 6517,
           "text": "Cashout Complete",
           "tag": "cashout_complete",
-          "map": "Fangwai City.webp",
-          "why": "scoreboard (no popup read); wins the Final"
+          "why": "scoreboard (no popup read); wins the Final",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mwke9v14q2jhe"
+          }
         },
         {
           "id": "mx5ngv2c065463b",
@@ -46930,7 +47545,7 @@
       "author": "Appoh",
       "authorUrl": "https://www.twitch.tv/appoh",
       "creator": "appoh",
-      "map": "Skyway Stadium.webp",
+      "map": "Fangwai City.webp",
       "duration": 25720,
       "timestamps": [
         {
@@ -47629,160 +48244,245 @@
             ],
             "note": "Tournament 2 (Ranked), Round 1. Team The Steamrollers. Qualified. 4 team wipes.",
             "round": "Round 1"
-          }
+          },
+          "reviewed": "2026-12-03"
         },
         {
           "id": "mx5o0e9z0343415",
           "t": 2403,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8o14ztbixdo"
+          }
         },
         {
           "id": "mx77yhrw051c56b",
           "t": 2434,
           "text": "Our Team Wiped",
           "tag": "team_wipe_ours",
-          "map": "Fangwai City.webp",
-          "why": "kill feed"
+          "why": "kill feed",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8o1w7ibs293"
+          }
         },
         {
           "id": "mx5o0e9z035252c",
           "t": 2458,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8o4yvmwhny9"
+          },
+          "photos": [
+            "mx8o50fvgc2t3.jpg"
+          ]
         },
         {
           "id": "mx77yhrw052c807",
           "t": 2488,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fangwai City.webp",
           "end": 2580,
-          "why": "2+ other bars"
+          "why": "2+ other bars",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mwkcybmx28zc9"
+          }
         },
         {
           "id": "mx77yhrw053433a",
           "t": 2568,
           "text": "Our Team Wiped",
           "tag": "team_wipe_ours",
-          "map": "Fangwai City.webp",
-          "why": "kill feed"
+          "why": "kill feed",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mwkcybmx28zc9"
+          }
         },
         {
           "id": "mx5o0e9z037dc10",
           "t": 2591,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8o96h8aq8zu"
+          },
+          "photos": [
+            "mx8o97h7s3w2v.jpg"
+          ]
         },
         {
           "id": "mx77yhrw054406a",
           "t": 2630,
           "text": "Our Team Wiped",
           "tag": "team_wipe_ours",
-          "map": "Fangwai City.webp",
-          "why": "scoreboard countdown"
+          "why": "scoreboard countdown",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8o9pku5vde6"
+          }
         },
         {
           "id": "mx5o0e9z038b01c",
           "t": 2657,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8gcyiqsnh52"
+          }
         },
         {
           "id": "mx77yhrw055bccc",
           "t": 2696,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fangwai City.webp",
           "end": 2792,
-          "why": "2+ other bars, then near station"
+          "why": "2+ other bars, then near station",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8hkdhmtby45"
+          }
         },
         {
           "id": "mx77yhrw056f675",
           "t": 2792,
           "text": "Team Stole a Cashout",
           "tag": "team_stole_cashout",
-          "map": "Fangwai City.webp",
-          "why": "popup 'CASHOUT STOLEN BONUS' + scoreboard"
+          "why": "popup 'CASHOUT STOLEN BONUS' + scoreboard",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8hkdhmtby45"
+          }
         },
         {
           "id": "mx77yhrw057c21d",
           "t": 2792,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 2827,
-          "why": "complete"
+          "why": "complete",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8hkdhmtby45"
+          },
+          "photos": [
+            "mx8ofwj9e23f9.jpg"
+          ]
         },
         {
           "id": "mx77yhrw0581003",
           "t": 2827,
           "text": "Cashout Complete",
           "tag": "cashout_complete",
-          "map": "Fangwai City.webp",
-          "why": "popup"
+          "why": "popup",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8hkdhmtby45"
+          }
         },
         {
           "id": "mx77yhrw05989ac",
           "t": 2828,
           "text": "Our Team Wiped",
           "tag": "team_wipe_ours",
-          "map": "Fangwai City.webp",
-          "why": "kill feed"
+          "why": "kill feed",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8hkdhmtby45"
+          }
         },
         {
           "id": "mx5o0e9z042eecd",
           "t": 2854,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8ojeyomkuc4"
+          }
         },
         {
           "id": "mx77yhrw06072b4",
           "t": 2857,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fangwai City.webp",
           "end": 2878,
-          "why": "near station"
+          "why": "near station",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8ola700cres"
+          }
+        },
+        {
+          "id": "mx8omxrthq2x0",
+          "t": 2858,
+          "text": "Drill 018: Attack Route",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8ola700cres",
+            "child": "mx8om1copoolz"
+          },
+          "photos": [
+            "mx8omxrrr6rp4.jpg"
+          ],
+          "end": 2873.2
         },
         {
           "id": "mx77yhrw061ccb4",
           "t": 2878,
           "text": "Team Stole a Cashout",
           "tag": "team_stole_cashout",
-          "map": "Fangwai City.webp",
-          "why": "popup 'CASHOUT STOLEN BONUS' + scoreboard"
+          "why": "popup 'CASHOUT STOLEN BONUS' + scoreboard",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8ola700cres"
+          },
+          "photos": [
+            "mx8olgppclftu.jpg"
+          ]
         },
         {
           "id": "mx77yhrw06241f4",
           "t": 2878,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 2922,
-          "why": "complete"
+          "why": "complete",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8ola700cres"
+          },
+          "photos": [
+            "mx8onvrj8p8oo.jpg"
+          ]
         },
         {
           "id": "mx77yhrw0637c7a",
           "t": 2922,
           "text": "Cashout Complete",
           "tag": "cashout_complete",
-          "map": "Fangwai City.webp",
-          "why": "popup"
+          "why": "popup",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8ola700cres"
+          }
         },
         {
           "id": "mx77yhrw064a69e",
           "t": 2988,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fangwai City.webp",
           "end": 3009,
-          "why": "near station"
+          "why": "near station",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8nooq3i9fd2"
+          },
+          "photos": [
+            "mx8opvzrw9mga.jpg"
+          ]
         },
         {
           "id": "mx5o0e9z045ec10",
@@ -47807,129 +48507,240 @@
             ],
             "note": "Tournament 2 (Ranked), Round 2. Out, 4th place.",
             "round": "Round 2"
-          }
+          },
+          "reviewed": "2026-12-04"
         },
         {
           "id": "mx5o0e9z047a881",
           "t": 3118,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8nd5z06rzwo"
+          }
         },
         {
           "id": "mx77yhrw065a0c8",
           "t": 3127,
           "text": "Team Opened Vault",
           "tag": "team_opened_vault",
-          "map": "Fangwai City.webp",
-          "why": "popup"
+          "why": "popup",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8hhi11fly7l"
+          },
+          "photos": [
+            "mx8orpavf7sf5.jpg"
+          ]
         },
         {
           "id": "mx77yhrw066c0e6",
           "t": 3178,
           "text": "Team Started Cashout",
           "tag": "team_started_cashout",
-          "map": "Fangwai City.webp",
-          "why": "popup"
+          "why": "popup",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8hkdhmtby45"
+          }
         },
         {
           "id": "mx77yhrw067eca2",
           "t": 3178,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 3264,
-          "why": "stolen"
+          "why": "stolen",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8hkdhmtby45"
+          }
         },
         {
           "id": "mx77yhrw068c607",
           "t": 3213,
           "text": "Enemy Team Wiped",
           "tag": "team_wipe_enemy",
-          "map": "Fangwai City.webp",
-          "why": "kill feed"
+          "why": "kill feed",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8hhi11fly7l"
+          }
         },
         {
           "id": "mx77yhrw0693d81",
           "t": 3264,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fangwai City.webp",
           "end": 3307,
-          "why": "after steal"
+          "why": "after steal",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8hkdhmtby45"
+          }
         },
         {
           "id": "mx77yhrw07063ed",
           "t": 3280,
           "text": "Our Team Wiped",
           "tag": "team_wipe_ours",
-          "map": "Fangwai City.webp",
-          "why": "kill feed"
+          "why": "kill feed",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8hkdhmtby45"
+          }
         },
         {
           "id": "mx5o0e9z0527f6c",
           "t": 3307,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8p3nnt2ccfh"
+          },
+          "photos": [
+            "mx8p3ondfkrzh.jpg"
+          ]
+        },
+        {
+          "id": "mx8p5ch0f5glb",
+          "t": 3321.6,
+          "text": "Enemy (Vault)",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8p4v1do249q",
+            "child": "mx8p56laiw6ia"
+          },
+          "photos": [
+            "mx8p5blm13swd.jpg"
+          ],
+          "end": 3322.6
         },
         {
           "id": "mx77yhrw0718bb9",
           "t": 3364,
           "text": "Team Started Cashout",
           "tag": "team_started_cashout",
-          "map": "Fangwai City.webp",
-          "why": "popup"
+          "why": "popup",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8p78eankz7j"
+          },
+          "photos": [
+            "mx8p7a3ryhusz.jpg"
+          ]
         },
         {
           "id": "mx77yhrw072808f",
           "t": 3364,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 3483,
-          "why": "stolen"
+          "why": "stolen",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8p78eankz7j"
+          }
+        },
+        {
+          "id": "mx8p84lmp0t6u",
+          "t": 3365.8,
+          "text": "Drill 019: Get into defensive position",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8p78eankz7j",
+            "child": "mx8p7wc44mpvf"
+          },
+          "photos": [
+            "mx8p84ll0wim5.jpg"
+          ],
+          "end": 3487.6
+        },
+        {
+          "id": "mx8pa345cc3so",
+          "t": 3461.7,
+          "text": "Enemy (Defend)",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8p78eankz7j",
+            "child": "mx8p9yf8jp5ip"
+          },
+          "photos": [
+            "mx8pa1t6wdq37.jpg"
+          ],
+          "end": 3464.4
         },
         {
           "id": "mx77yhrw0730834",
           "t": 3483,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fangwai City.webp",
           "end": 3494,
-          "why": "after steal"
+          "why": "after steal",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8p78eankz7j"
+          }
         },
         {
           "id": "mx77yhrw07464d1",
           "t": 3486,
           "text": "Our Team Wiped",
           "tag": "team_wipe_ours",
-          "map": "Fangwai City.webp",
-          "why": "kill feed"
+          "why": "kill feed",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8p78eankz7j"
+          }
         },
         {
           "id": "mx5o0e9z0570fb5",
           "t": 3512,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8pc4qvbdrdj"
+          },
+          "photos": [
+            "mx8pc68muoyiy.jpg"
+          ]
+        },
+        {
+          "id": "mx8pdn5p1xww1",
+          "t": 3520.1,
+          "text": "Enemy (Vault)",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8pcr5nuzdg3",
+            "child": "mx8pdiu2m4y2q"
+          },
+          "photos": [
+            "mx8pdmcxbwkrc.jpg"
+          ],
+          "end": 3521.2
         },
         {
           "id": "mx77yhrw075149a",
           "t": 3537,
           "text": "Enemy Team Wiped",
           "tag": "team_wipe_enemy",
-          "map": "Fangwai City.webp",
-          "why": "kill feed"
+          "why": "kill feed",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8pcr5nuzdg3"
+          }
         },
         {
           "id": "mx77yhrw076ed92",
           "t": 3588,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fangwai City.webp",
           "end": 3640,
-          "why": "near station"
+          "why": "near station",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mwkcybmx28zc9"
+          }
         },
         {
           "id": "mx5o0e9z0603827",
@@ -51933,49 +52744,118 @@
           "id": "mx5o0e9z297996f",
           "t": 23664,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mwkcpwsdecgm5"
+          }
+        },
+        {
+          "id": "mx9bjf8tupy6j",
+          "t": 23687.2,
+          "text": "Enemy (Vault)",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mwkcpwsdecgm5",
+            "child": "mx9bj4g2iko9z"
+          },
+          "photos": [
+            "mx9bj9nh9sozn.jpg"
+          ]
         },
         {
           "id": "mx77yhrw4263d29",
           "t": 23709,
           "text": "Team Started Cashout",
           "tag": "team_started_cashout",
-          "map": "Fangwai City.webp",
-          "why": "popup"
+          "why": "popup",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx9bmbcykcqjh"
+          }
         },
         {
           "id": "mx77yhrw4279f8a",
           "t": 23709,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 23839,
-          "why": "complete"
+          "why": "complete",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx9bmbcykcqjh"
+          }
+        },
+        {
+          "id": "mx9bo0ckshmf5",
+          "t": 23736,
+          "text": "Drill 019: Get into defensive position",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx9bmbcykcqjh",
+            "child": "mx9bnunuce9em"
+          },
+          "photos": [
+            "mx9bnzrh2nkat.jpg"
+          ]
+        },
+        {
+          "id": "mx9bp668ymk3q",
+          "t": 23746,
+          "text": "Enemy (Defend)",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx9bmbcykcqjh",
+            "child": "mx9bp0xnxzrul"
+          },
+          "photos": [
+            "mx9bp54q1vom6.jpg"
+          ]
         },
         {
           "id": "mx77yhrw4288826",
           "t": 23782,
           "text": "Enemy Team Wiped",
           "tag": "team_wipe_enemy",
-          "map": "Fangwai City.webp",
-          "why": "kill feed"
+          "why": "kill feed",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx9bmbcykcqjh"
+          }
         },
         {
           "id": "mx77yhrw4299674",
           "t": 23839,
           "text": "Cashout Complete",
           "tag": "cashout_complete",
-          "map": "Fangwai City.webp",
-          "why": "popup"
+          "why": "popup",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx9bmbcykcqjh"
+          }
+        },
+        {
+          "id": "mx9c071a1uhpv",
+          "t": 23854,
+          "text": "Drill 018: Attack Route",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx9byscsyklz3",
+            "child": "mx9bzbeozgxjk"
+          },
+          "photos": [
+            "mx9c0719g2qe1.jpg"
+          ]
         },
         {
           "id": "mx77yhrw43001e8",
           "t": 23864,
           "text": "Team Opened Vault",
           "tag": "team_opened_vault",
-          "map": "Fangwai City.webp",
-          "why": "popup"
+          "why": "popup",
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx9byscsyklz3"
+          }
         },
         {
           "id": "mx77yhrw4315392",

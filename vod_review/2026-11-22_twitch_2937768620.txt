@@ -86,6 +86,7 @@
 0:47:08 Our Team Wiped
 0:47:34 Spawn
 0:47:37 Cashout Attack
+0:47:38 Drill 018: Attack Route
 0:47:58 Team Stole a Cashout
 0:47:58 Cashout Defend
 0:48:42 Cashout Complete
@@ -100,11 +101,15 @@
 0:54:24 Cashout Attack
 0:54:40 Our Team Wiped
 0:55:07 Spawn
+0:55:21 Enemy (Vault)
 0:56:04 Team Started Cashout
 0:56:04 Cashout Defend
+0:56:05 Drill 019: Get into defensive position
+0:57:41 Enemy (Defend)
 0:58:03 Cashout Attack
 0:58:06 Our Team Wiped
 0:58:32 Spawn
+0:58:40 Enemy (Vault)
 0:58:57 Enemy Team Wiped
 0:59:48 Cashout Attack
 1:00:40 Finish
@@ -569,10 +574,14 @@
 6:30:06 Finish
 6:34:24 Start
 6:34:24 Spawn
+6:34:47 Enemy (Vault)
 6:35:09 Team Started Cashout
 6:35:09 Cashout Defend
+6:35:36 Drill 019: Get into defensive position
+6:35:46 Enemy (Defend)
 6:36:22 Enemy Team Wiped
 6:37:19 Cashout Complete
+6:37:34 Drill 018: Attack Route
 6:37:44 Team Opened Vault
 6:37:59 Team Started Cashout
 6:37:59 Cashout Defend
