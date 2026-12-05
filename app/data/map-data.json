@@ -3748,6 +3748,32 @@
             "x": 1681.6,
             "y": 2637.1
           }
+        },
+        {
+          "id": "mxb21linmihsi",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 3569.1,
+            "y": 438.3
+          },
+          "children": [],
+          "gridPos": {
+            "x": 4551.8,
+            "y": 3587
+          }
+        },
+        {
+          "id": "mxb293xw15dvu",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2065.6,
+            "y": 2299.9
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2384.4,
+            "y": 2572.9
+          }
         }
       ],
       "imageSize": {
@@ -69617,6 +69643,14 @@
           "why": "we took a hit (defend start): health 175 -> 121",
           "predicted": {
             "t": 5743.5
+          },
+          "verdict": "right",
+          "howFound": {
+            "clues": [
+              "health_bar",
+              "hit"
+            ],
+            "note": "we got hit, and we also see a pink health bar on screen.\nindicating the enemy is being damaged"
           }
         },
         {
@@ -69649,13 +69683,26 @@
           "t": 5824,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 5873,
           "why": "complete",
           "predicted": {
             "map": "Fangwai City.webp",
             "poi": "mx9d78kgbvpl9",
             "why": "By look: the first 18 s look most like the 14 linked frames of Cashout Station 18 (0.54); next Cashout Station 16 (0.54). A weak guess."
+          },
+          "howFound": {
+            "clues": [
+              "landmark",
+              "other_event"
+            ],
+            "moments": [
+              5830.4
+            ],
+            "note": "1:37:10 shows the roof view from this cashout. the pond inside the garden, lush green, and being above the roof and cashout circle icon shows that the cashout is inside the building of garden zone.\n\nwe also know from earlier 1:35:42 team started cashout event and cashout complete 1:37:53. Cashout takes 2min 10sec in ranked cashout round 1/2. Cashout and final round have different times.\nBecause the Cashout Defend is between Team Started Cashout and Cashout Complete (2 min 10 sec). This cashout defend has a high probability being the same cashout station as the one marked for Cashout Defend 1:35:42 - 1:35:54"
+          },
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8h8ks26czvu"
           }
         },
         {
@@ -69695,8 +69742,13 @@
           "id": "mx9pxbha130adcd",
           "t": 5962,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8gcyiqsnh52"
+          },
+          "photos": [
+            "mxb1v0ahqnd9g.jpg"
+          ]
         },
         {
           "id": "mx9pxbha1319a84",
@@ -69719,14 +69771,30 @@
           "t": 6023,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 6143,
           "why": "complete",
           "predicted": {
             "map": "Fangwai City.webp",
             "poi": "mx8iagr5c90jj",
             "why": "By look: the first 18 s look most like the 24 linked frames of Cashout Station 10 (0.57); next Cashout Station 15 (0.61). A weak guess."
-          }
+          },
+          "howFound": {
+            "clues": [
+              "landmark"
+            ],
+            "moments": [
+              6029.3,
+              6136.6
+            ],
+            "note": "1:40:29 player placed on top of a walkway, jump pad on the left, and a tall building. the tall building is the most southern building in the transfer station zone. this screenshot alone should narrow the candidate down to cashout station 11, 17, 20\n\n1:42:16 shows the cashout station above the stairs and inside the room in the east direciton"
+          },
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mxb21linmihsi"
+          },
+          "photos": [
+            "mxb22hvy2wqec.jpg"
+          ]
         },
         {
           "id": "mxa6zyp2020d46e",
@@ -69737,7 +69805,8 @@
           "why": "health bar (defend start): 126,57,210 at 892,476",
           "predicted": {
             "t": 6033.2
-          }
+          },
+          "verdict": "right"
         },
         {
           "id": "mx9pxbha134f6b9",
@@ -69756,6 +69825,12 @@
           "why": "we took a hit (after enemy wipe): health 175 -> 166",
           "predicted": {
             "t": 6093.5
+          },
+          "verdict": "right",
+          "howFound": {
+            "clues": [
+              "hit"
+            ]
           }
         },
         {
@@ -69775,6 +69850,13 @@
           "why": "kill feed (after enemy wipe): matotmmatotmxoomxoom",
           "predicted": {
             "t": 6126.5
+          },
+          "verdict": "false",
+          "howFound": {
+            "clues": [
+              "kill_feed"
+            ],
+            "note": "kill feed alone is not a good signal for me. I need to see the enemy on screen and know where the location is.\nkill feed alone could be a teammate far away and impossible to know the location of the enemy"
           }
         },
         {
@@ -69814,13 +69896,26 @@
           "t": 6236,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 6356,
           "why": "complete (no banner; bar full at the finish)",
           "predicted": {
             "map": "Fangwai City.webp",
             "poi": "mx8gka627jpk9",
             "why": "By look: the first 18 s look most like the 34 linked frames of Cashout Station 6 (0.55); next Cashout Station 7 (0.58). A weak guess."
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "zone"
+            ],
+            "note": "1:44:23 the concrete roofs and ziplines connecting one roof to another is a strong indication we are in the residential area.\n\nthe walkway on the left is the walkway located on x 2300, y 3000 on the map. we are also facing east",
+            "moments": [
+              6263.9
+            ]
+          },
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mxb293xw15dvu"
           }
         },
         {
@@ -69832,6 +69927,12 @@
           "why": "health bar (defend start): 123,52,224 at 888,482",
           "predicted": {
             "t": 6272.8
+          },
+          "verdict": "right",
+          "howFound": {
+            "clues": [
+              "health_bar"
+            ]
           }
         },
         {
@@ -69851,6 +69952,10 @@
           "why": "kill feed (after enemy wipe): neatleaderneatleaderswolewarriorswolewarrior",
           "predicted": {
             "t": 6332.5
+          },
+          "verdict": "right",
+          "howFound": {
+            "note": "do not use kill feed alone to determine enemy appear. enemy health bar was clearly show on the screen and thats a stronger signal for enemy appears and useful for me."
           }
         },
         {
