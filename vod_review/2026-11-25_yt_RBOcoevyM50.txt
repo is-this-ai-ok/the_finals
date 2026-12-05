@@ -217,7 +217,7 @@
 5:16:44 Vault
 5:16:44 Enemy (Vault)
 5:17:11 Cashout Station
-5:17:40 Drill 019: Get into defensive position
+5:17:40 Drill 019: Defensive position
 5:17:45 Enemy (Defend): Enemy spotted by sonar grenade
 5:18:16 Enemy (Defend)
 5:19:06 Enemy (Defend)
@@ -244,7 +244,7 @@
 5:27:30 Enemy (Vault)
 5:27:31 Vault
 5:28:34 Cashout Station
-5:28:36 Drill 019: Get into defensive position
+5:28:36 Drill 019: Defensive position
 5:28:54 Enemy (Defend)
 5:30:06 Enemy (Defend): Jump pad
 5:31:09 Spawn
@@ -259,7 +259,7 @@
 5:35:04 Vault
 5:35:05 Enemy (Vault): Enemy waiting for high ground approach
 5:35:50 Cashout Station
-5:35:54 Drill 019: Get into defensive position
+5:35:54 Drill 019: Defensive position
 5:36:05 Enemy (Defend)
 5:37:55 Finish
 8:07:50 Start
@@ -346,9 +346,9 @@
 9:32:11 Vault
 9:32:30 Enemy (Vault)
 9:32:40 Cashout Station
-9:32:44 Drill 019: Get into defensive position
+9:32:44 Drill 019: Defensive position
 9:33:14 Enemy (Defend)
-9:33:58 Drill 019: Get into defensive position
+9:33:58 Drill 019: Defensive position
 9:34:14 Enemy (Defend)
 9:36:46 Spawn
 9:37:00 Vault
@@ -360,16 +360,16 @@
 9:40:05 Spawn
 9:40:33 Drill 015: Take high ground
 9:42:14 Cashout Station
-9:42:15 Drill 019: Get into defensive position
+9:42:15 Drill 019: Defensive position
 9:43:03 Enemy (Defend)
-9:43:54 Drill 019: Get into defensive position
+9:43:54 Drill 019: Defensive position
 9:44:29 Cashout Station
 9:44:30 Enemy (Attack)
 9:48:08 Spawn
 9:48:42 Vault
 9:48:45 Enemy (Vault): Enemy waiting for other team to touch vault
 9:49:15 Cashout Station
-9:49:18 Drill 019: Get into defensive position
+9:49:18 Drill 019: Defensive position
 9:49:50 Enemy (Defend)
 9:50:44 Enemy (Defend)
 9:50:46 Drill 008: RPG to initiate but need to follow up with kills
@@ -377,5 +377,5 @@
 9:52:18 Enemy (Other)
 9:52:45 Cashout Station
 9:52:56 Enemy (Defend)
-9:54:02 Drill 019: Get into defensive position
+9:54:02 Drill 019: Defensive position
 9:54:22 Enemy (Defend)

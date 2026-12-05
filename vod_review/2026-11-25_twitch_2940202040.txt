@@ -107,9 +107,9 @@
 1:20:40 Enemy Team Wiped
 1:20:51 Team Started Cashout
 1:20:51 Cashout Defend
-1:20:51 Drill 019: Get into defensive position
+1:20:51 Drill 019: Defensive position
 1:21:54 Enemy Team Wiped
-1:22:10 Drill 019: Get into defensive position
+1:22:10 Drill 019: Defensive position
 1:22:56 Enemy Team Wiped
 1:23:01 Cashout Complete
 1:23:12 Team Opened Vault
@@ -129,7 +129,7 @@
 1:31:04 Spawn
 1:31:26 Drill 016: Always have a vertical escape plan
 1:31:48 Enemy Team Wiped
-1:32:06 Drill 019: Get into defensive position
+1:32:06 Drill 019: Defensive position
 1:32:13 Cashout Defend
 1:34:06 Enemy Team Wiped
 1:34:24 Cashout Complete
@@ -143,7 +143,7 @@
 1:38:32 Cashout Attack
 1:38:56 Team Stole a Cashout
 1:38:56 Cashout Defend
-1:38:56 Drill 019: Get into defensive position
+1:38:56 Drill 019: Defensive position
 1:40:42 Cashout Complete
 1:40:45 Finish
 1:42:05 Start
@@ -151,7 +151,7 @@
 1:42:47 Enemy Team Wiped
 1:43:07 Team Started Cashout
 1:43:07 Cashout Defend
-1:43:07 Drill 019: Get into defensive position
+1:43:07 Drill 019: Defensive position
 1:43:52 Enemy Team Wiped
 1:44:58 Enemy Team Wiped
 1:45:07 Cashout Complete
@@ -163,16 +163,24 @@
 1:48:17 Drill 016: Always have a vertical escape plan
 1:48:37 Cashout Complete
 1:48:38 Finish
-1:53:08 Start
-1:53:10 Spawn
+1:53:02 Start
+1:53:03 Spawn
 1:53:11 Team Opened Vault
+1:53:17 Enemy (Vault)
 1:53:21 Team Started Cashout
 1:53:21 Cashout Defend
+1:53:37 Enemy (Defend)
 1:53:44 Enemy Team Wiped
+1:54:15 Drill 019: Defensive position
 1:55:31 Cashout Complete
+1:55:44 Vault
+1:55:57 Enemy (Vault)
 1:56:02 Team Started Cashout
 1:56:02 Cashout Defend
+1:57:10 Drill 019: Defensive position
+1:57:23 Enemy (Defend)
 1:57:54 Enemy Team Wiped
+1:57:59 Mesh shield masterclass
 1:58:12 Cashout Complete
 1:58:59 Enemy Team Wiped
 2:00:01 Cashout Attack
@@ -182,34 +190,49 @@
 2:04:04 Spawn
 2:04:38 Team Started Cashout
 2:04:38 Cashout Defend
+2:04:58 Drill 019: Defensive position
+2:06:13 Enemy (Defend)
 2:06:48 Cashout Complete
 2:07:00 Team Opened Vault
+2:07:14 Enemy (Vault)
 2:07:21 Team Started Cashout
 2:07:21 Cashout Defend
+2:07:40 Spawn
 2:07:58 Cashout Attack
+2:08:03 Mesh shield
 2:08:15 Enemy Team Wiped
 2:08:20 Team Stole a Cashout
 2:08:20 Cashout Defend
+2:08:45 Enemy (Defend)
 2:09:31 Cashout Complete
 2:09:55 Team Opened Vault
+2:10:02 Enemy (Vault)
 2:10:11 Team Started Cashout
 2:10:11 Cashout Defend
 2:10:44 Cashout Attack
+2:11:02 Drill 021: Run away
 2:11:35 Cashout Attack
 2:11:44 Enemy Team Wiped
+2:11:52 Drill 021: Run away
 2:12:13 Enemy Team Wiped
 2:12:22 Finish
 2:13:54 Start
 2:13:56 Spawn
 2:14:26 Team Opened Vault
+2:14:35 Enemy (Vault)
 2:14:49 Team Started Cashout
 2:14:49 Cashout Defend
+2:14:49 Drill 019: Defensive position
 2:15:20 Enemy Team Wiped
+2:15:45 Drill 019: Defensive position
+2:16:03 Enemy (Defend)
 2:16:48 Cashout Complete
 2:16:57 Enemy Team Wiped
 2:17:12 Team Opened Vault
 2:17:34 Team Started Cashout
 2:17:34 Cashout Defend
+2:17:41 Drill 019: Defensive position
+2:18:18 Enemy (Defend)
 2:18:27 Enemy Team Wiped
 2:19:34 Finish
 2:32:06 Start

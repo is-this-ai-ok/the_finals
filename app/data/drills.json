@@ -66,6 +66,32 @@
       "tags": []
     },
     {
+      "id": "019",
+      "name": "Defensive position",
+      "why": "Defend the cashout at advantage positions",
+      "tags": []
+    },
+    {
+      "id": "018",
+      "name": "Attack Route",
+      "why": "non-obvious routes to get closer to the enemy",
+      "tags": []
+    },
+    {
+      "id": "021",
+      "name": "Run away",
+      "description": "Don't engage in fights when you have the disadvantage. 1 vs 2+, low health situations are when you should run away",
+      "why": "Don't die",
+      "tags": []
+    },
+    {
+      "id": "024",
+      "name": "Gateway to reach high ground",
+      "description": "No need to go to extreme distance. Throwing distance for gateway provides value",
+      "why": "Quickly reach high ground by throwing gateway",
+      "tags": []
+    },
+    {
       "id": "016",
       "name": "Always have a vertical escape plan",
       "tags": []
@@ -75,12 +101,6 @@
       "name": "Set up goo and mines before the fight, not during it",
       "description": "I panic during fights and use random gadgets. If I have the mindset to set up before the fight, I'll limit myself to KS-23, RPG, and movement as my only tools when a fight starts. I create a new escape route onyo my mines to kite enemy",
       "why": "makes me kite enemies onto my mines",
-      "tags": []
-    },
-    {
-      "id": "018",
-      "name": "Attack Route",
-      "why": "non-obvious routes to get closer to the enemy",
       "tags": []
     },
     {
@@ -109,19 +129,6 @@
       "name": "When defending cashout station, anchor and set up exit route",
       "description": "Goo gun, mine provide great value to defend cashout station. However, what if the enemy pushes through? Set up exit route by shooting walls with ks-23 but not destroying it. Set it up so that one ks-23 shot will open up the exit route.",
       "why": "plan when defending cashout station",
-      "tags": []
-    },
-    {
-      "id": "019",
-      "name": "Get into defensive position",
-      "why": "Defend the cashout at advantage positions",
-      "tags": []
-    },
-    {
-      "id": "021",
-      "name": "Run away",
-      "description": "Don't engage in fights when you have the disadvantage. 1 vs 2+, low health situations are when you should run away",
-      "why": "Don't die",
       "tags": []
     },
     {
