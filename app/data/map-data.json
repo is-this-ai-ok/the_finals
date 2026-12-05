@@ -3511,7 +3511,21 @@
             "x": 3352.1,
             "y": 443.3
           },
-          "children": [],
+          "children": [
+            {
+              "id": "mxay9iab266z2",
+              "type": "enemy",
+              "imagePos": {
+                "x": 3672.2,
+                "y": 644.3
+              },
+              "gridPos": {
+                "x": 4554.2,
+                "y": 3356.6
+              },
+              "direction": 19
+            }
+          ],
           "gridPos": {
             "x": 4354.6,
             "y": 3677.6
@@ -3707,6 +3721,32 @@
           "gridPos": {
             "x": 3266,
             "y": 2483
+          }
+        },
+        {
+          "id": "mxaxanzdgr24z",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 1119.4,
+            "y": 1651.7
+          },
+          "children": [],
+          "gridPos": {
+            "x": 1818.1,
+            "y": 3570.3
+          }
+        },
+        {
+          "id": "mxayg0oicbvxu",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 1405.8,
+            "y": 2550.3
+          },
+          "children": [],
+          "gridPos": {
+            "x": 1681.6,
+            "y": 2637.1
           }
         }
       ],
@@ -24665,7 +24705,7 @@
   "settings": {
     "iconSize": 32,
     "hiddenTypes": [],
-    "showZones": false
+    "showZones": true
   },
   "vods": {
     "2026-11-09_1_Skyway-Stadium.mp4": {
@@ -58551,7 +58591,8 @@
             ],
             "round": "Round 1",
             "note": "Team The Steamrollers. No team wipes of ours. The last cashout_complete is read off the scoreboard at the finish second."
-          }
+          },
+          "reviewed": "2026-12-04"
         },
         {
           "id": "mx9pn2sp3405673",
@@ -58722,7 +58763,8 @@
             ],
             "round": "Round 2",
             "note": "Team The Steamrollers."
-          }
+          },
+          "reviewed": "2026-12-04"
         },
         {
           "id": "mx9pn2sp360b06e",
@@ -58936,7 +58978,8 @@
             ],
             "round": "Final",
             "note": "Team The Steamrollers. Both cashout_complete moments are read off the scoreboard (no pop-up read); the second is one second before the finish."
-          }
+          },
+          "reviewed": "2026-12-04"
         },
         {
           "id": "mx9pn2sp38565d3",
@@ -62449,8 +62492,8 @@
       "author": "carnifexGG",
       "authorUrl": "https://www.twitch.tv/carnifexgg",
       "creator": "carnifexgg",
-      "map": "Skyway Stadium.webp",
-      "duration": 25443,
+      "map": "Monaco.webp",
+      "duration": 25443.7,
       "timestamps": [
         {
           "id": "mx9psgge001dae5",
@@ -68126,8 +68169,8 @@
       "author": "MatoTM",
       "authorUrl": "https://www.twitch.tv/matotm",
       "creator": "matotm",
-      "map": "Monaco.webp",
-      "duration": 11370,
+      "map": "Fangwai City.webp",
+      "duration": 11371,
       "timestamps": [
         {
           "id": "mx9pxbha001901c",
@@ -68243,7 +68286,23 @@
           "tag": "cashout_defend",
           "map": "Monaco.webp",
           "end": 1741,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Monaco.webp",
+            "poi": "mx9g7qkdsks3q",
+            "why": "By look: the first 18 s look most like the 17 linked frames of Cashout Station 8 (0.70); next Cashout Station 6 (0.70). A weak guess. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
+          }
+        },
+        {
+          "id": "mxa6zyp2001c116",
+          "t": 1695.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Monaco.webp",
+          "why": "kill feed (defend start): nightgain",
+          "predicted": {
+            "t": 1695.5
+          }
         },
         {
           "id": "mx9pxbha0141781",
@@ -68285,7 +68344,23 @@
           "tag": "cashout_defend",
           "map": "Monaco.webp",
           "end": 1990,
-          "why": "stolen"
+          "why": "stolen",
+          "predicted": {
+            "map": "Monaco.webp",
+            "poi": "mx9h0qyw0667m",
+            "why": "By look: the first 18 s look most like the 17 linked frames of Cashout Station 10 (0.50); next Cashout Station 11 (0.55). A guess, with a clear lead. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
+          }
+        },
+        {
+          "id": "mxa6zyp20020c38",
+          "t": 1863.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Monaco.webp",
+          "why": "kill feed (defend start): nightgain",
+          "predicted": {
+            "t": 1863.5
+          }
         },
         {
           "id": "mx9pxbha019adf8",
@@ -68383,7 +68458,23 @@
           "tag": "cashout_defend",
           "map": "Monaco.webp",
           "end": 2276,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Monaco.webp",
+            "poi": "mx9g7qkdsks3q",
+            "why": "By look: the first 18 s look most like the 17 linked frames of Cashout Station 8 (0.64); next Cashout Station 6 (0.65). A weak guess. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
+          }
+        },
+        {
+          "id": "mxa6zyp20032c39",
+          "t": 2244,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Monaco.webp",
+          "why": "health bar (defend start): 198,101,22 at 959,420",
+          "predicted": {
+            "t": 2244
+          }
         },
         {
           "id": "mx9pxbha030d92d",
@@ -68432,7 +68523,23 @@
           "tag": "cashout_defend",
           "map": "Monaco.webp",
           "end": 2450,
-          "why": "stolen (scoreboard: orange team's total jumped by the $12,000 at 2450)"
+          "why": "stolen (scoreboard: orange team's total jumped by the $12,000 at 2450)",
+          "predicted": {
+            "map": "Monaco.webp",
+            "poi": "mx9fpa3knef99",
+            "why": "By look: the first 12 s look most like the 48 linked frames of Cashout Station 6 (0.69); next Cashout Station 8 (0.72). A weak guess. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
+          }
+        },
+        {
+          "id": "mxa6zyp200421a0",
+          "t": 2438.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Monaco.webp",
+          "why": "we took a hit (defend start): health 175 -> 45",
+          "predicted": {
+            "t": 2438.5
+          }
         },
         {
           "id": "mx9pxbha0362178",
@@ -68544,7 +68651,23 @@
           "tag": "cashout_defend",
           "map": "Skyway Stadium.webp",
           "end": 3248,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Skyway Stadium.webp",
+            "poi": null,
+            "why": "Only Cashout Station 1 is linked on Skyway Stadium in any VOD, so a guess by look would always be Cashout Station 1: no guess."
+          }
+        },
+        {
+          "id": "mxa6zyp200516bf",
+          "t": 3135,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Skyway Stadium.webp",
+          "why": "health bar (defend start): 125,52,218 at 910,500",
+          "predicted": {
+            "t": 3135
+          }
         },
         {
           "id": "mx9pxbha049fdf7",
@@ -68593,7 +68716,23 @@
           "tag": "cashout_defend",
           "map": "Skyway Stadium.webp",
           "end": 3430,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Skyway Stadium.webp",
+            "poi": null,
+            "why": "Only Cashout Station 1 is linked on Skyway Stadium in any VOD, so a guess by look would always be Cashout Station 1: no guess."
+          }
+        },
+        {
+          "id": "mxa6zyp2006cef0",
+          "t": 3330.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Skyway Stadium.webp",
+          "why": "we took a hit (defend start): health 175 -> 16",
+          "predicted": {
+            "t": 3330.5
+          }
         },
         {
           "id": "mx9pxbha055cbdb",
@@ -68602,6 +68741,17 @@
           "tag": "team_wipe_enemy",
           "map": "Skyway Stadium.webp",
           "why": "kill feed"
+        },
+        {
+          "id": "mxa6zyp20077781",
+          "t": 3386.8,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Skyway Stadium.webp",
+          "why": "health bar (after enemy wipe): 131,52,224 at 862,544",
+          "predicted": {
+            "t": 3386.8
+          }
         },
         {
           "id": "mx9pxbha0561601",
@@ -68642,7 +68792,23 @@
           "tag": "cashout_defend",
           "map": "Skyway Stadium.webp",
           "end": 3535,
-          "why": "stolen"
+          "why": "stolen",
+          "predicted": {
+            "map": "Skyway Stadium.webp",
+            "poi": null,
+            "why": "Only Cashout Station 1 is linked on Skyway Stadium in any VOD, so a guess by look would always be Cashout Station 1: no guess."
+          }
+        },
+        {
+          "id": "mxa6zyp200844ed",
+          "t": 3504,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Skyway Stadium.webp",
+          "why": "health bar (defend start): 202,32,151 at 959,466",
+          "predicted": {
+            "t": 3504
+          }
         },
         {
           "id": "mx9pxbha0614537",
@@ -68668,7 +68834,23 @@
           "tag": "cashout_defend",
           "map": "Skyway Stadium.webp",
           "end": 3623,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Skyway Stadium.webp",
+            "poi": null,
+            "why": "Only Cashout Station 1 is linked on Skyway Stadium in any VOD, so a guess by look would always be Cashout Station 1: no guess."
+          }
+        },
+        {
+          "id": "mxa6zyp2009b2cd",
+          "t": 3592,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Skyway Stadium.webp",
+          "why": "health bar (defend start): 206,109,29 at 1210,460",
+          "predicted": {
+            "t": 3592
+          }
         },
         {
           "id": "mx9pxbha0643665",
@@ -68820,7 +69002,23 @@
           "tag": "cashout_defend",
           "map": "Skyway Stadium.webp",
           "end": 4265,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Skyway Stadium.webp",
+            "poi": null,
+            "why": "Only Cashout Station 1 is linked on Skyway Stadium in any VOD, so a guess by look would always be Cashout Station 1: no guess."
+          }
+        },
+        {
+          "id": "mxa6zyp20106def",
+          "t": 4136.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Skyway Stadium.webp",
+          "why": "kill feed (defend start): denyynotbubbaatrendysoup",
+          "predicted": {
+            "t": 4136.5
+          }
         },
         {
           "id": "mx9pxbha082b33b",
@@ -68868,8 +69066,13 @@
           "id": "mx9pxbha086417c",
           "t": 4688,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8nd5z06rzwo"
+          },
+          "photos": [
+            "mxax8q0s1coia.jpg"
+          ]
         },
         {
           "id": "mx9pxbha0879657",
@@ -68892,9 +69095,43 @@
           "t": 4738,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 4868,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8iagr5c90jj",
+            "why": "By look: the first 18 s look most like the 24 linked frames of Cashout Station 10 (0.49); next Cashout Station 16 (0.56). A guess, with a clear lead."
+          },
+          "howFound": {
+            "moments": [
+              4732.3
+            ],
+            "note": "1:18:52 shows the cashout station icon very close. the trees suggest that the player is moving from the garden to a building right next to the garden. most likely candidate are the building on the south end side of the Garden zone. the wall on the right in the screen indicate that the building is the one placed the most west of the two building.",
+            "clues": [
+              "marker",
+              "landmark",
+              "zone"
+            ]
+          },
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mxaxanzdgr24z"
+          }
+        },
+        {
+          "id": "mxa6zyp2011972a",
+          "t": 4738,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Fangwai City.webp",
+          "why": "kill feed (defend start): oombreezpro",
+          "predicted": {
+            "t": 4738
+          },
+          "verdict": "false",
+          "howFound": {
+            "note": "you are correct that an enemy appeared but this is not useful to me.\nI need to see where the enemy was located. kill feed alone should not be a signal to use. I need the enemy to be shown from the players screen."
+          }
         },
         {
           "id": "mx9pxbha090614e",
@@ -68903,6 +69140,21 @@
           "tag": "team_wipe_enemy",
           "map": "Fangwai City.webp",
           "why": "kill feed"
+        },
+        {
+          "id": "mxa6zyp2012c2a0",
+          "t": 4817.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Fangwai City.webp",
+          "why": "kill feed (after enemy wipe): domisraelsfinest",
+          "predicted": {
+            "t": 4817.5
+          },
+          "howFound": {
+            "note": "I don't need this to be tagged. our team is killing enemy from a different location where the player cant see. this is not useful timestamp. I need to see the enemy from my perspective only. This is needed so that I can understand where the enemy is located and coming from in a cashout defend situation."
+          },
+          "verdict": "false"
         },
         {
           "id": "mx9pxbha091d53c",
@@ -68941,9 +69193,32 @@
           "t": 4907,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 5005,
-          "why": "stolen (scoreboard: orange row took our +$12,000)"
+          "why": "stolen (scoreboard: orange row took our +$12,000)",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx9d2hyjcbonc",
+            "why": "By look: the first 18 s look most like the 17 linked frames of Cashout Station 17 (0.56); next Cashout Station 9 (0.61). A guess, with a clear lead."
+          },
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx9d2hyjcbonc"
+          }
+        },
+        {
+          "id": "mxa6zyp2013e614",
+          "t": 4922.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Fangwai City.webp",
+          "why": "kill feed (defend start): focusedgrenadecrizcapella",
+          "predicted": {
+            "t": 4922.5
+          },
+          "verdict": "false",
+          "howFound": {
+            "note": "kill feed alone should not be sufficient enough.\nthis is not useful for me."
+          }
         },
         {
           "id": "mx9pxbha096bcfe",
@@ -68952,6 +69227,28 @@
           "tag": "team_wipe_enemy",
           "map": "Fangwai City.webp",
           "why": "kill feed"
+        },
+        {
+          "id": "mxa6zyp201411d6",
+          "t": 4965,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "why": "health bar (after enemy wipe): 214,98,25 at 912,448",
+          "predicted": {
+            "t": 4965
+          },
+          "verdict": "right",
+          "howFound": {
+            "clues": [
+              "health_bar"
+            ],
+            "note": "This is the timestamp for Enemy Appears I want. The enemy is on the screen and I will be able to locate them on the map with this timestamp"
+          },
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx9d2hyjcbonc",
+            "child": "mxay9iab266z2"
+          }
         },
         {
           "id": "mx9pxbha097335f",
@@ -68975,9 +69272,23 @@
           "t": 5020,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 5037,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8gka627jpk9",
+            "why": "By look: the first 16 s look most like the 34 linked frames of Cashout Station 6 (0.61); next Cashout Station 2 (0.61). A weak guess."
+          },
+          "howFound": {
+            "clues": [
+              "other_event"
+            ],
+            "note": "Team started cashout on 1:21:47 and cashout complete on 1:23:57\nIt took 2 min 10 sec for the cashout to complete in ranked cashout round 1/2.\nthe timer is different between cashout and ranked cashout, 1/2 round vs final round. The cashout defend is between two timestamps and should have the same cashout station from the earlier cashout defend timestamp"
+          },
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx9d2hyjcbonc"
+          }
         },
         {
           "id": "mx9pxbha1002449",
@@ -69048,8 +69359,13 @@
           "id": "mx9pxbha1077911",
           "t": 5349,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8o14ztbixdo"
+          },
+          "photos": [
+            "mxayb2jwxwa5i.jpg"
+          ]
         },
         {
           "id": "mx9pxbha1082bdf",
@@ -69072,9 +69388,41 @@
           "t": 5401,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 5531,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8gka627jpk9",
+            "why": "By look: the first 18 s look most like the 34 linked frames of Cashout Station 6 (0.60); next Cashout Station 10 (0.63). A weak guess."
+          },
+          "howFound": {
+            "moments": [
+              5399
+            ],
+            "note": "cashout station is inside the concrete room and has a concrete wall above it. cashout station 6 does not have a conrete roof above it but placed in similar location"
+          },
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8p78eankz7j"
+          }
+        },
+        {
+          "id": "mxa6zyp2015848a",
+          "t": 5413.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Fangwai City.webp",
+          "why": "we took a hit (defend start): health 175 -> 158",
+          "predicted": {
+            "t": 5413.5
+          },
+          "verdict": "right",
+          "howFound": {
+            "clues": [
+              "hit"
+            ],
+            "note": "this is a very good case of where we dont see the enemy's health bar but detected enemy correctly by seeing our health bar decrease."
+          }
         },
         {
           "id": "mx9pxbha111d75e",
@@ -69083,6 +69431,23 @@
           "tag": "team_wipe_enemy",
           "map": "Fangwai City.webp",
           "why": "kill feed"
+        },
+        {
+          "id": "mxa6zyp2016a53a",
+          "t": 5438.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Fangwai City.webp",
+          "why": "kill feed (after enemy wipe): imetotm",
+          "predicted": {
+            "t": 5438.5
+          },
+          "verdict": "right",
+          "howFound": {
+            "clues": [
+              "hit"
+            ]
+          }
         },
         {
           "id": "mx9pxbha112ef40",
@@ -69121,9 +69486,26 @@
           "t": 5566,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 5675,
-          "why": "stolen"
+          "why": "stolen",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx9e225n1vqjd",
+            "why": "By look: the first 18 s look most like the 14 linked frames of Cashout Station 21 (0.57); next Cashout Station 10 (0.62). A weak guess."
+          },
+          "howFound": {
+            "clues": [
+              "landmark"
+            ],
+            "moments": [
+              5565.6
+            ],
+            "note": "cashout station is located on the roof. you can see the skyline.\nthe laundry on the hanger pinpoints the location of this cashout station"
+          },
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mxayg0oicbvxu"
+          }
         },
         {
           "id": "mx9pxbha1176a2a",
@@ -69134,12 +69516,45 @@
           "why": "popup"
         },
         {
+          "id": "mxa6zyp2017219a",
+          "t": 5597.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Fangwai City.webp",
+          "why": "kill feed (defend start): dasmekaxdom",
+          "predicted": {
+            "t": 5597.5
+          },
+          "verdict": "false",
+          "howFound": {
+            "note": "kill feed alone is not a useful timestamp for me. I need the see the enemy on screen and know its location."
+          }
+        },
+        {
           "id": "mx9pxbha118b5d1",
           "t": 5664,
           "text": "Enemy Team Wiped",
           "tag": "team_wipe_enemy",
           "map": "Fangwai City.webp",
           "why": "kill feed (The Vogues), scoreboard countdown"
+        },
+        {
+          "id": "mxa6zyp2018adf4",
+          "t": 5669.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Fangwai City.webp",
+          "why": "we took a hit (after enemy wipe): health 175 -> 159",
+          "predicted": {
+            "t": 5669.5
+          },
+          "verdict": "right",
+          "howFound": {
+            "clues": [
+              "hit"
+            ],
+            "note": "Gettin-"
+          }
         },
         {
           "id": "mx9pxbha119cf62",
@@ -69171,9 +69586,38 @@
           "t": 5742,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 5754,
-          "why": "stolen (frames: pink row took our +$18,000)"
+          "why": "stolen (frames: pink row took our +$18,000)",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx9cqjtgb69cg",
+            "why": "By look: the first 12 s look most like the 17 linked frames of Cashout Station 16 (0.62); next Cashout Station 21 (0.63). A weak guess."
+          },
+          "howFound": {
+            "clues": [
+              "landmark",
+              "zone"
+            ],
+            "note": "Correctly predicted the garden zone but the cashout is inside a building inside the garden. This is located inside a building.\n1:35:41 also shows the cashout station inside\n\n1:35:38 shows the cashout inside a building.",
+            "moments": [
+              5738.3
+            ]
+          },
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8h8ks26czvu"
+          }
+        },
+        {
+          "id": "mxa6zyp2019a663",
+          "t": 5743.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Fangwai City.webp",
+          "why": "we took a hit (defend start): health 175 -> 121",
+          "predicted": {
+            "t": 5743.5
+          }
         },
         {
           "id": "mx9pxbha123776c",
@@ -69207,7 +69651,12 @@
           "tag": "cashout_defend",
           "map": "Fangwai City.webp",
           "end": 5873,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx9d78kgbvpl9",
+            "why": "By look: the first 18 s look most like the 14 linked frames of Cashout Station 18 (0.54); next Cashout Station 16 (0.54). A weak guess."
+          }
         },
         {
           "id": "mx9pxbha1273351",
@@ -69272,7 +69721,23 @@
           "tag": "cashout_defend",
           "map": "Fangwai City.webp",
           "end": 6143,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8iagr5c90jj",
+            "why": "By look: the first 18 s look most like the 24 linked frames of Cashout Station 10 (0.57); next Cashout Station 15 (0.61). A weak guess."
+          }
+        },
+        {
+          "id": "mxa6zyp2020d46e",
+          "t": 6033.2,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Fangwai City.webp",
+          "why": "health bar (defend start): 126,57,210 at 892,476",
+          "predicted": {
+            "t": 6033.2
+          }
         },
         {
           "id": "mx9pxbha134f6b9",
@@ -69283,12 +69748,34 @@
           "why": "kill feed"
         },
         {
+          "id": "mxa6zyp20216cc7",
+          "t": 6093.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Fangwai City.webp",
+          "why": "we took a hit (after enemy wipe): health 175 -> 166",
+          "predicted": {
+            "t": 6093.5
+          }
+        },
+        {
           "id": "mx9pxbha13536cc",
           "t": 6121,
           "text": "Enemy Team Wiped",
           "tag": "team_wipe_enemy",
           "map": "Fangwai City.webp",
           "why": "kill feed"
+        },
+        {
+          "id": "mxa6zyp2022fdcf",
+          "t": 6126.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Fangwai City.webp",
+          "why": "kill feed (after enemy wipe): matotmmatotmxoomxoom",
+          "predicted": {
+            "t": 6126.5
+          }
         },
         {
           "id": "mx9pxbha136eec5",
@@ -69329,7 +69816,23 @@
           "tag": "cashout_defend",
           "map": "Fangwai City.webp",
           "end": 6356,
-          "why": "complete (no banner; bar full at the finish)"
+          "why": "complete (no banner; bar full at the finish)",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8gka627jpk9",
+            "why": "By look: the first 18 s look most like the 34 linked frames of Cashout Station 6 (0.55); next Cashout Station 7 (0.58). A weak guess."
+          }
+        },
+        {
+          "id": "mxa6zyp2023a388",
+          "t": 6272.8,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Fangwai City.webp",
+          "why": "health bar (defend start): 123,52,224 at 888,482",
+          "predicted": {
+            "t": 6272.8
+          }
         },
         {
           "id": "mx9pxbha1413624",
@@ -69338,6 +69841,17 @@
           "tag": "team_wipe_enemy",
           "map": "Fangwai City.webp",
           "why": "kill feed"
+        },
+        {
+          "id": "mxa6zyp2024d8d9",
+          "t": 6332.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Fangwai City.webp",
+          "why": "kill feed (after enemy wipe): neatleaderneatleaderswolewarriorswolewarrior",
+          "predicted": {
+            "t": 6332.5
+          }
         },
         {
           "id": "mx9pxbha14220b1",
@@ -69413,7 +69927,23 @@
           "tag": "cashout_defend",
           "map": "Monaco.webp",
           "end": 6857,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Monaco.webp",
+            "poi": "mx9h7mx4kcyuq",
+            "why": "By look: the first 18 s look most like the 14 linked frames of Cashout Station 11 (0.56); next Cashout Station 10 (0.57). A weak guess. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
+          }
+        },
+        {
+          "id": "mxa6zyp20250661",
+          "t": 6731,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Monaco.webp",
+          "why": "health bar (defend start): 144,139,3 at 1012,728",
+          "predicted": {
+            "t": 6731
+          }
         },
         {
           "id": "mx9pxbha1503b33",
@@ -69422,6 +69952,17 @@
           "tag": "team_wipe_enemy",
           "map": "Monaco.webp",
           "why": "kill feed"
+        },
+        {
+          "id": "mxa6zyp2026de9e",
+          "t": 6800.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Monaco.webp",
+          "why": "kill feed (after enemy wipe): dom",
+          "predicted": {
+            "t": 6800.5
+          }
         },
         {
           "id": "mx9pxbha151da8b",
@@ -69494,7 +70035,23 @@
           "tag": "cashout_defend",
           "map": "Monaco.webp",
           "end": 7037,
-          "why": "after steal"
+          "why": "after steal",
+          "predicted": {
+            "map": "Monaco.webp",
+            "poi": "mx9h0qyw0667m",
+            "why": "By look: the first 18 s look most like the 17 linked frames of Cashout Station 10 (0.60); next Cashout Station 11 (0.62). A weak guess. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
+          }
+        },
+        {
+          "id": "mxa6zyp20278a13",
+          "t": 7028.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Monaco.webp",
+          "why": "health bar (defend start): 151,147,34 at 1839,305",
+          "predicted": {
+            "t": 7028.5
+          }
         },
         {
           "id": "mx9pxbha160ccb4",
@@ -69527,7 +70084,23 @@
           "tag": "cashout_defend",
           "map": "Monaco.webp",
           "end": 7192,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Monaco.webp",
+            "poi": "mx9h7mx4kcyuq",
+            "why": "By look: the first 18 s look most like the 14 linked frames of Cashout Station 11 (0.56); next Cashout Station 10 (0.59). A weak guess. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
+          }
+        },
+        {
+          "id": "mxa6zyp202878ff",
+          "t": 7066.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Monaco.webp",
+          "why": "kill feed (defend start): bouncycatwalk",
+          "predicted": {
+            "t": 7066.5
+          }
         },
         {
           "id": "mx9pxbha16446cd",
@@ -69536,6 +70109,17 @@
           "tag": "team_wipe_enemy",
           "map": "Monaco.webp",
           "why": "kill feed"
+        },
+        {
+          "id": "mxa6zyp2029faae",
+          "t": 7186,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Monaco.webp",
+          "why": "health bar (after enemy wipe): 158,109,48 at 936,810",
+          "predicted": {
+            "t": 7186
+          }
         },
         {
           "id": "mx9pxbha165e0f2",
@@ -69612,7 +70196,23 @@
           "tag": "cashout_defend",
           "map": "Monaco.webp",
           "end": 7480,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Monaco.webp",
+            "poi": "mx9gqg3m84tig",
+            "why": "By look: the first 18 s look most like the 14 linked frames of Cashout Station 9 (0.67); next Cashout Station 6 (0.70). A weak guess. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
+          }
+        },
+        {
+          "id": "mxa6zyp203062c6",
+          "t": 7452.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Monaco.webp",
+          "why": "kill feed (defend start): cannywheel",
+          "predicted": {
+            "t": 7452.5
+          }
         },
         {
           "id": "mx9pxbha17358b2",
@@ -69685,7 +70285,23 @@
           "tag": "cashout_defend",
           "map": "Monaco.webp",
           "end": 7722,
-          "why": "stolen"
+          "why": "stolen",
+          "predicted": {
+            "map": "Monaco.webp",
+            "poi": "mx9fpa3knef99",
+            "why": "By look: the first 14 s look most like the 48 linked frames of Cashout Station 6 (0.65); next Cashout Station 8 (0.68). A weak guess. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
+          }
+        },
+        {
+          "id": "mxa6zyp203125bf",
+          "t": 7709.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Monaco.webp",
+          "why": "kill feed (defend start): xdomcannywheel",
+          "predicted": {
+            "t": 7709.5
+          }
         },
         {
           "id": "mx9pxbha18291ac",
@@ -69719,7 +70335,23 @@
           "tag": "cashout_defend",
           "map": "Monaco.webp",
           "end": 7837,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Monaco.webp",
+            "poi": "mx9h7mx4kcyuq",
+            "why": "By look: the first 18 s look most like the 14 linked frames of Cashout Station 11 (0.68); next Cashout Station 6 (0.69). A weak guess. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
+          }
+        },
+        {
+          "id": "mxa6zyp203231ee",
+          "t": 7779.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Monaco.webp",
+          "why": "kill feed (defend start): 1xrnastycannywheel",
+          "predicted": {
+            "t": 7779.5
+          }
         },
         {
           "id": "mx9pxbha18624f4",
@@ -69787,7 +70419,23 @@
           "tag": "cashout_defend",
           "map": "Monaco.webp",
           "end": 8016,
-          "why": "stolen"
+          "why": "stolen",
+          "predicted": {
+            "map": "Monaco.webp",
+            "poi": "mwqs3nqmxpwzo",
+            "why": "By look: the first 18 s look most like the 4 linked frames of Cashout Station 3 (0.71); next Cashout Station 6 (0.72). A weak guess. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
+          }
+        },
+        {
+          "id": "mxa6zyp2033e489",
+          "t": 7977,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Monaco.webp",
+          "why": "we took a hit (defend start): health 175 -> 127",
+          "predicted": {
+            "t": 7977
+          }
         },
         {
           "id": "mx9pxbha19363ae",
@@ -69828,7 +70476,23 @@
           "tag": "cashout_defend",
           "map": "Monaco.webp",
           "end": 8097,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Monaco.webp",
+            "poi": "mx9fpa3knef99",
+            "why": "By look: the first 6 s look most like the 48 linked frames of Cashout Station 6 (0.70); next Cashout Station 8 (0.77). A guess, with a clear lead. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
+          }
+        },
+        {
+          "id": "mxa6zyp2034a10a",
+          "t": 8092.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Monaco.webp",
+          "why": "kill feed (defend start): matotmxoomoo",
+          "predicted": {
+            "t": 8092.5
+          }
         },
         {
           "id": "mx9pxbha19849a7",
@@ -69893,7 +70557,23 @@
           "tag": "cashout_defend",
           "map": "Monaco.webp",
           "end": 8296,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Monaco.webp",
+            "poi": "mx9gqg3m84tig",
+            "why": "By look: the first 18 s look most like the 14 linked frames of Cashout Station 9 (0.65); next Cashout Station 6 (0.71). A guess, with a clear lead. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
+          }
+        },
+        {
+          "id": "mxa6zyp20352e27",
+          "t": 8263.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Monaco.webp",
+          "why": "we took a hit (defend start): health 175 -> 80",
+          "predicted": {
+            "t": 8263.5
+          }
         },
         {
           "id": "mx9pxbha206af3d",
@@ -69969,7 +70649,23 @@
           "tag": "cashout_defend",
           "map": "Skyway Stadium.webp",
           "end": 8509,
-          "why": "stolen"
+          "why": "stolen",
+          "predicted": {
+            "map": "Skyway Stadium.webp",
+            "poi": null,
+            "why": "Only Cashout Station 1 is linked on Skyway Stadium in any VOD, so a guess by look would always be Cashout Station 1: no guess."
+          }
+        },
+        {
+          "id": "mxa6zyp2036e62c",
+          "t": 8498.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Skyway Stadium.webp",
+          "why": "kill feed (defend start): snugtimerstoutrelic",
+          "predicted": {
+            "t": 8498.5
+          }
         },
         {
           "id": "mx9pxbha214ea60",
@@ -70033,7 +70729,12 @@
           "tag": "cashout_defend",
           "map": "Skyway Stadium.webp",
           "end": 8633,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Skyway Stadium.webp",
+            "poi": null,
+            "why": "Only Cashout Station 1 is linked on Skyway Stadium in any VOD, so a guess by look would always be Cashout Station 1: no guess."
+          }
         },
         {
           "id": "mx9pxbha222ea5e",
@@ -70066,7 +70767,23 @@
           "tag": "cashout_defend",
           "map": "Skyway Stadium.webp",
           "end": 8697,
-          "why": "stolen"
+          "why": "stolen",
+          "predicted": {
+            "map": "Skyway Stadium.webp",
+            "poi": null,
+            "why": "Only Cashout Station 1 is linked on Skyway Stadium in any VOD, so a guess by look would always be Cashout Station 1: no guess."
+          }
+        },
+        {
+          "id": "mxa6zyp2037f637",
+          "t": 8663.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Skyway Stadium.webp",
+          "why": "we took a hit (defend start): health 175 -> 152",
+          "predicted": {
+            "t": 8663.5
+          }
         },
         {
           "id": "mx9pxbha226f454",
@@ -70131,7 +70848,23 @@
           "tag": "cashout_defend",
           "map": "Skyway Stadium.webp",
           "end": 8988,
-          "why": "stolen"
+          "why": "stolen",
+          "predicted": {
+            "map": "Skyway Stadium.webp",
+            "poi": null,
+            "why": "Only Cashout Station 1 is linked on Skyway Stadium in any VOD, so a guess by look would always be Cashout Station 1: no guess."
+          }
+        },
+        {
+          "id": "mxa6zyp20380341",
+          "t": 8942,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Skyway Stadium.webp",
+          "why": "we took a hit (defend start): health 175 -> 79",
+          "predicted": {
+            "t": 8942
+          }
         },
         {
           "id": "mx9pxbha234af65",
@@ -70232,7 +70965,23 @@
           "tag": "cashout_defend",
           "map": "Nozomi-Citadel.webp",
           "end": 9308,
-          "why": "stolen"
+          "why": "stolen",
+          "predicted": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmkanzy6ng7o",
+            "why": "By look: the first 18 s look most like the 4 linked frames of Cashout Station 1 (0.66); next Cashout Station 6 (0.72). A guess, with a clear lead. Only 4 of the map's 13 stations are linked anywhere; the rest can't be guessed."
+          }
+        },
+        {
+          "id": "mxa6zyp2039c5f1",
+          "t": 9288,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Nozomi-Citadel.webp",
+          "why": "we took a hit (defend start): health 175 -> 103",
+          "predicted": {
+            "t": 9288
+          }
         },
         {
           "id": "mx9pxbha245c0a9",
@@ -70266,7 +71015,23 @@
           "tag": "cashout_defend",
           "map": "Nozomi-Citadel.webp",
           "end": 9395,
-          "why": "stolen"
+          "why": "stolen",
+          "predicted": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmkanzy6ng7o",
+            "why": "By look: the first 8 s look most like the 4 linked frames of Cashout Station 1 (0.74); next Cashout Station 5 (0.74). A weak guess. Only 4 of the map's 13 stations are linked anywhere; the rest can't be guessed."
+          }
+        },
+        {
+          "id": "mxa6zyp20402ba6",
+          "t": 9387.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Nozomi-Citadel.webp",
+          "why": "kill feed (defend start): 2szzynouniqueagent",
+          "predicted": {
+            "t": 9387.5
+          }
         },
         {
           "id": "mx9pxbha2490f1d",
@@ -70361,7 +71126,23 @@
           "tag": "cashout_defend",
           "map": "Nozomi-Citadel.webp",
           "end": 9682,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo4fuvzzwcz5",
+            "why": "By look: the first 2 s look most like the 4 linked frames of Cashout Station 6 (0.66); next Cashout Station 1 (0.75). A guess, with a clear lead. Only 4 of the map's 13 stations are linked anywhere; the rest can't be guessed."
+          }
+        },
+        {
+          "id": "mxa6zyp20411d5b",
+          "t": 9680,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Nozomi-Citadel.webp",
+          "why": "kill feed (defend start): umubuttadawgxdom",
+          "predicted": {
+            "t": 9680
+          }
         },
         {
           "id": "mx9pxbha2615cf9",
@@ -70450,7 +71231,12 @@
           "tag": "cashout_defend",
           "map": "Fangwai City.webp",
           "end": 10238,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx9e225n1vqjd",
+            "why": "By look: the first 18 s look most like the 14 linked frames of Cashout Station 21 (0.54); next Cashout Station 9 (0.65). A guess, with a clear lead."
+          }
         },
         {
           "id": "mx9pxbha2718406",
@@ -70459,6 +71245,17 @@
           "tag": "team_wipe_enemy",
           "map": "Fangwai City.webp",
           "why": "kill feed"
+        },
+        {
+          "id": "mxa6zyp20425015",
+          "t": 10228,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Fangwai City.webp",
+          "why": "health bar (after enemy wipe): 219,32,166 at 906,490",
+          "predicted": {
+            "t": 10228
+          }
         },
         {
           "id": "mx9pxbha272b4ca",
@@ -70491,7 +71288,23 @@
           "tag": "cashout_defend",
           "map": "Fangwai City.webp",
           "end": 10412,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8gka627jpk9",
+            "why": "By look: the first 18 s look most like the 34 linked frames of Cashout Station 6 (0.61); next Cashout Station 9 (0.64). A weak guess."
+          }
+        },
+        {
+          "id": "mxa6zyp20438acb",
+          "t": 10292.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Fangwai City.webp",
+          "why": "health bar (defend start): 135,51,223 at 972,464",
+          "predicted": {
+            "t": 10292.5
+          }
         },
         {
           "id": "mx9pxbha2768cb9",
@@ -70502,12 +71315,34 @@
           "why": "kill feed"
         },
         {
+          "id": "mxa6zyp20445a05",
+          "t": 10338.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Fangwai City.webp",
+          "why": "kill feed (after enemy wipe): zschlegspivotalshieid",
+          "predicted": {
+            "t": 10338.5
+          }
+        },
+        {
           "id": "mx9pxbha2773422",
           "t": 10381,
           "text": "Enemy Team Wiped",
           "tag": "team_wipe_enemy",
           "map": "Fangwai City.webp",
           "why": "kill feed"
+        },
+        {
+          "id": "mxa6zyp2045cf0a",
+          "t": 10386.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Fangwai City.webp",
+          "why": "kill feed (after enemy wipe): pivotalshieldxdom",
+          "predicted": {
+            "t": 10386.5
+          }
         },
         {
           "id": "mx9pxbha2784917",
@@ -70540,7 +71375,23 @@
           "tag": "cashout_defend",
           "map": "Fangwai City.webp",
           "end": 10572,
-          "why": "stolen"
+          "why": "stolen",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8gka627jpk9",
+            "why": "By look: the first 18 s look most like the 34 linked frames of Cashout Station 6 (0.64); next Cashout Station 19 (0.64). A weak guess."
+          }
+        },
+        {
+          "id": "mxa6zyp204659d8",
+          "t": 10460.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Fangwai City.webp",
+          "why": "we took a hit (defend start): health 325 -> 193",
+          "predicted": {
+            "t": 10460.5
+          }
         },
         {
           "id": "mx9pxbha2820dee",
@@ -70549,6 +71400,17 @@
           "tag": "team_wipe_enemy",
           "map": "Fangwai City.webp",
           "why": "kill feed"
+        },
+        {
+          "id": "mxa6zyp204725e6",
+          "t": 10563.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Fangwai City.webp",
+          "why": "kill feed (after enemy wipe): pivotalshield",
+          "predicted": {
+            "t": 10563.5
+          }
         },
         {
           "id": "mx9pxbha283a54d",
@@ -70732,7 +71594,23 @@
           "tag": "cashout_defend",
           "map": "Fangwai City.webp",
           "end": 11221,
-          "why": "stolen"
+          "why": "stolen",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8gka627jpk9",
+            "why": "By look: the first 18 s look most like the 34 linked frames of Cashout Station 6 (0.60); next Cashout Station 10 (0.60). A weak guess."
+          }
+        },
+        {
+          "id": "mxa6zyp2048049e",
+          "t": 11189.8,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Fangwai City.webp",
+          "why": "health bar (defend start): 128,51,214 at 893,447",
+          "predicted": {
+            "t": 11189.8
+          }
         },
         {
           "id": "mx9pxbha3051af7",
@@ -70758,7 +71636,23 @@
           "tag": "cashout_defend",
           "map": "Fangwai City.webp",
           "end": 11287,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8gka627jpk9",
+            "why": "By look: the first 12 s look most like the 34 linked frames of Cashout Station 6 (0.68); next Cashout Station 10 (0.70). A weak guess."
+          }
+        },
+        {
+          "id": "mxa6zyp2049a4f7",
+          "t": 11277.5,
+          "text": "Enemy Appears",
+          "tag": "enemy_appears",
+          "map": "Fangwai City.webp",
+          "why": "kill feed (defend start): vividstyletmatomatotm",
+          "predicted": {
+            "t": 11277.5
+          }
         },
         {
           "id": "mx9pxbha3081f99",
