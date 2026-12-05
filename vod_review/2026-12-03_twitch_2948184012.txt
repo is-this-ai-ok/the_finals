@@ -543,15 +543,20 @@
 5:13:51 Team Stole a Cashout
 5:13:51 Cashout Defend
 5:14:08 Drill 019: Defensive position
+5:14:17 Enemy (Defend): Entered with gateway
 5:14:27 Cashout Complete
 5:14:38 Enemy Team Wiped
 5:15:13 Team Opened Vault
-5:16:01 Enemy Team Wiped
+5:15:13 Enemy (Vault)
 5:16:09 Team Started Cashout
 5:16:09 Cashout Defend
+5:16:11 Drill 019: Defensive position
 5:16:35 Cashout Attack
 5:17:04 Team Stole a Cashout
 5:17:04 Cashout Defend
+5:17:14 Drill 024: Gateway to reach high ground
+5:17:22 Drill 019: Defensive position
+5:17:27 Enemy (Defend)
 5:18:02 Enemy Team Wiped
 5:18:06 Cashout Complete
 5:18:07 Finish

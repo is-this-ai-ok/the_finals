@@ -17020,6 +17020,62 @@
                 "y": 1879.1
               },
               "text": "Body block for team stealing"
+            },
+            {
+              "id": "mx9wbmmafkb4e",
+              "type": "drill",
+              "imagePos": {
+                "x": 2065.9,
+                "y": 1566.1
+              },
+              "gridPos": {
+                "x": 2065.9,
+                "y": 1849.9
+              },
+              "drillId": "019",
+              "status": "success"
+            },
+            {
+              "id": "mx9wdkikl16bg",
+              "type": "drill",
+              "imagePos": {
+                "x": 1848.1,
+                "y": 1678.7
+              },
+              "gridPos": {
+                "x": 1848.1,
+                "y": 1737.3
+              },
+              "drillId": "024",
+              "status": "success"
+            },
+            {
+              "id": "mx9wejovo3miz",
+              "type": "drill",
+              "imagePos": {
+                "x": 2066.1,
+                "y": 1604
+              },
+              "gridPos": {
+                "x": 2066.1,
+                "y": 1812
+              },
+              "drillId": "019",
+              "status": "success"
+            },
+            {
+              "id": "mx9weuquus81c",
+              "type": "enemy",
+              "imagePos": {
+                "x": 2326,
+                "y": 1575.1
+              },
+              "gridPos": {
+                "x": 2326,
+                "y": 1840.9
+              },
+              "direction": 270,
+              "situation": "defend"
             }
           ],
           "gridPos": {
@@ -17772,19 +17828,6 @@
           }
         },
         {
-          "id": "mx9w3njb4724d",
-          "type": "cashout_station",
-          "imagePos": {
-            "x": 3999,
-            "y": 2191.7
-          },
-          "children": [],
-          "gridPos": {
-            "x": 3999,
-            "y": 1224.3
-          }
-        },
-        {
           "id": "mx9w3umjbm1ay",
           "type": "cashout_station",
           "imagePos": {
@@ -17805,11 +17848,54 @@
               },
               "drillId": "019",
               "status": "success"
+            },
+            {
+              "id": "mx9w5t8e6c2z6",
+              "type": "enemy",
+              "imagePos": {
+                "x": 4013.6,
+                "y": 2217.8
+              },
+              "gridPos": {
+                "x": 4013.6,
+                "y": 1198.2
+              },
+              "direction": 121,
+              "situation": "defend",
+              "engagement": "Entered with gateway"
             }
           ],
           "gridPos": {
             "x": 3991.1,
             "y": 1240
+          }
+        },
+        {
+          "id": "mx9w8fg6pr742",
+          "type": "vault",
+          "imagePos": {
+            "x": 2835.2,
+            "y": 656.2
+          },
+          "children": [
+            {
+              "id": "mx9w8n3hnyiak",
+              "type": "enemy",
+              "imagePos": {
+                "x": 3196.1,
+                "y": 893
+              },
+              "gridPos": {
+                "x": 3196.1,
+                "y": 2523
+              },
+              "direction": 291,
+              "situation": "vault"
+            }
+          ],
+          "gridPos": {
+            "x": 2835.2,
+            "y": 2759.8
           }
         }
       ],
@@ -60458,70 +60544,122 @@
           ]
         },
         {
+          "id": "mx9w61ae4vcy7",
+          "t": 18857,
+          "text": "Enemy (Defend): Entered with gateway",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mx9w3umjbm1ay",
+            "child": "mx9w5t8e6c2z6"
+          },
+          "photos": [
+            "mx9w5wwnhmd67.jpg"
+          ]
+        },
+        {
           "id": "mx9pn2sp5252a27",
           "t": 18867,
           "text": "Cashout Complete",
           "tag": "cashout_complete",
-          "map": "Galaxy Estates.webp",
-          "why": "popup"
+          "why": "popup",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mx9w3umjbm1ay"
+          }
         },
         {
           "id": "mx9pn2sp526e711",
           "t": 18878,
           "text": "Enemy Team Wiped",
           "tag": "team_wipe_enemy",
-          "map": "Galaxy Estates.webp",
-          "why": "kill feed (team line under chat) + scoreboard countdown"
+          "why": "kill feed (team line under chat) + scoreboard countdown",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mx9w3umjbm1ay"
+          }
         },
         {
           "id": "mx9pn2sp527fa41",
           "t": 18913,
           "text": "Team Opened Vault",
           "tag": "team_opened_vault",
-          "map": "Galaxy Estates.webp",
-          "why": "popup"
+          "why": "popup",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mx9w8fg6pr742"
+          }
         },
         {
-          "id": "mx9pn2sp528b07e",
-          "t": 18961,
-          "text": "Enemy Team Wiped",
-          "tag": "team_wipe_enemy",
-          "map": "Galaxy Estates.webp",
-          "why": "kill feed"
+          "id": "mx9w8qnfq52u8",
+          "t": 18913.4,
+          "text": "Enemy (Vault)",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mx9w8fg6pr742",
+            "child": "mx9w8n3hnyiak"
+          },
+          "photos": [
+            "mx9w8qneaqvxu.jpg"
+          ]
         },
         {
           "id": "mx9pn2sp529d509",
           "t": 18969,
           "text": "Team Started Cashout",
           "tag": "team_started_cashout",
-          "map": "Galaxy Estates.webp",
-          "why": "popup"
+          "why": "popup",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr3iy56f4x8j"
+          }
         },
         {
           "id": "mx9pn2sp530702f",
           "t": 18969,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Galaxy Estates.webp",
           "end": 18995,
-          "why": "stolen"
+          "why": "stolen",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr3iy56f4x8j"
+          }
+        },
+        {
+          "id": "mx9wbt6ytwict",
+          "t": 18971.8,
+          "text": "Drill 019: Defensive position",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr3iy56f4x8j",
+            "child": "mx9wbmmafkb4e"
+          },
+          "photos": [
+            "mx9wbsj02uiow.jpg"
+          ]
         },
         {
           "id": "mx9pn2sp5312e33",
           "t": 18995,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Galaxy Estates.webp",
           "end": 19024,
-          "why": "after steal"
+          "why": "after steal",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr3iy56f4x8j"
+          }
         },
         {
           "id": "mx9pn2sp532f381",
           "t": 19024,
           "text": "Team Stole a Cashout",
           "tag": "team_stole_cashout",
-          "map": "Galaxy Estates.webp",
-          "why": "popup"
+          "why": "popup",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr3iy56f4x8j"
+          }
         },
         {
           "id": "mx9pn2sp5339710",
@@ -60533,20 +60671,65 @@
           "why": "complete, no banner"
         },
         {
+          "id": "mx9wdpk0k6r01",
+          "t": 19034.9,
+          "text": "Drill 024: Gateway to reach high ground",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr3iy56f4x8j",
+            "child": "mx9wdkikl16bg"
+          },
+          "photos": [
+            "mx9wdp5mvmmrc.jpg"
+          ]
+        },
+        {
+          "id": "mx9weo3lseohj",
+          "t": 19042.8,
+          "text": "Drill 019: Defensive position",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr3iy56f4x8j",
+            "child": "mx9wejovo3miz"
+          },
+          "photos": [
+            "mx9wenq4p3sqz.jpg"
+          ]
+        },
+        {
+          "id": "mx9wf06vekq7w",
+          "t": 19047.9,
+          "text": "Enemy (Defend)",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr3iy56f4x8j",
+            "child": "mx9weuquus81c"
+          },
+          "photos": [
+            "mx9weyns0iyml.jpg"
+          ]
+        },
+        {
           "id": "mx9pn2sp5345923",
           "t": 19082,
           "text": "Enemy Team Wiped",
           "tag": "team_wipe_enemy",
-          "map": "Galaxy Estates.webp",
-          "why": "kill feed"
+          "why": "kill feed",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr3iy56f4x8j"
+          }
         },
         {
           "id": "mx9pn2sp53514cf",
           "t": 19086,
           "text": "Cashout Complete",
           "tag": "cashout_complete",
-          "map": "Galaxy Estates.webp",
-          "why": "scoreboard (no pop-up read)"
+          "why": "scoreboard (no pop-up read)",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr3iy56f4x8j"
+          }
         },
         {
           "id": "mx9pn2sp536be11",
