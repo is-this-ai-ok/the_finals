@@ -20372,6 +20372,32 @@
             "x": 2215.8,
             "y": 2163.8
           }
+        },
+        {
+          "id": "mxb3hqvh7f6r4",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2161,
+            "y": 2813.5
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2183.7,
+            "y": 603.3
+          }
+        },
+        {
+          "id": "mxb3lvtylbojx",
+          "type": "spawn",
+          "imagePos": {
+            "x": 2655.4,
+            "y": 1156.4
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2834.6,
+            "y": 2205.4
+          }
         }
       ],
       "zones": [
@@ -68578,9 +68604,10 @@
               2267.2
             ],
             "clues": [
+              "marker",
               "landmark"
             ],
-            "note": "in 0:37:47, the wall is most likely"
+            "note": "in 0:37:47, the wall is most likely x 2145, y 1998 and the water fountain is most likely x 2274, y 1881\ndistance to cashout marker is 15m (very close)"
           },
           "link": {
             "map": "Monaco.webp",
@@ -68599,7 +68626,16 @@
           "why": "health bar (defend start): 198,101,22 at 959,420",
           "predicted": {
             "t": 2244
-          }
+          },
+          "verdict": "right",
+          "howFound": {
+            "clues": [
+              "health_bar"
+            ]
+          },
+          "photos": [
+            "mxb39xg38ng6l.jpg"
+          ]
         },
         {
           "id": "mx9pxbha030d92d",
@@ -68646,13 +68682,27 @@
           "t": 2438,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Monaco.webp",
           "end": 2450,
           "why": "stolen (scoreboard: orange team's total jumped by the $12,000 at 2450)",
           "predicted": {
             "map": "Monaco.webp",
             "poi": "mx9fpa3knef99",
             "why": "By look: the first 12 s look most like the 48 linked frames of Cashout Station 6 (0.69); next Cashout Station 8 (0.72). A weak guess. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
+          },
+          "howFound": {
+            "moments": [
+              2411.6,
+              2419.2
+            ],
+            "note": "in 0:40:11, the yellow oval shaped inside the grey concrete floor is x 2775, y 976 in front of the cathedral x 2454, y 549\n\nthe cashout seems to be inside the cave area\n\nin 0:40:19, the left blue mesh wall indicates the edge of the map. the player is most likely at",
+            "clues": [
+              "landmark",
+              "zone"
+            ]
+          },
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mxb3hqvh7f6r4"
           }
         },
         {
@@ -68664,7 +68714,8 @@
           "why": "we took a hit (defend start): health 175 -> 45",
           "predicted": {
             "t": 2438.5
-          }
+          },
+          "verdict": "right"
         },
         {
           "id": "mx9pxbha0362178",
@@ -68678,8 +68729,13 @@
           "id": "mx9pxbha03751f1",
           "t": 2473,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Monaco.webp"
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwv686y6faqdn"
+          },
+          "photos": [
+            "mxb3jc34d37u3.jpg"
+          ]
         },
         {
           "id": "mx9pxbha0389651",
@@ -68710,8 +68766,13 @@
           "id": "mx9pxbha041f1e0",
           "t": 2608,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Monaco.webp"
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mxb3lvtylbojx"
+          },
+          "photos": [
+            "mxb3m2jyvr851.jpg"
+          ]
         },
         {
           "id": "mx9pxbha0429fd5",
