@@ -12612,6 +12612,32 @@
             "x": 740.9,
             "y": 2717.8
           }
+        },
+        {
+          "id": "mxbad4w4ckia7",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 3808.3,
+            "y": 675.2
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2828.8,
+            "y": 1657.7
+          }
+        },
+        {
+          "id": "mxbafcn66b5qo",
+          "type": "spawn",
+          "imagePos": {
+            "x": 2350.5,
+            "y": 2710.8
+          },
+          "children": [],
+          "gridPos": {
+            "x": 793.2,
+            "y": 3115.5
+          }
         }
       ],
       "imageSize": {
@@ -72125,14 +72151,30 @@
           "t": 9386,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Nozomi-Citadel.webp",
           "end": 9395,
           "why": "stolen",
           "predicted": {
             "map": "Nozomi-Citadel.webp",
             "poi": "mwmkanzy6ng7o",
             "why": "By look: the first 8 s look most like the 4 linked frames of Cashout Station 1 (0.74); next Cashout Station 5 (0.74). A weak guess. Only 4 of the map's 13 stations are linked anywhere; the rest can't be guessed."
-          }
+          },
+          "howFound": {
+            "moments": [
+              9372.1
+            ],
+            "note": "02:36:12 player is facing cybercafe building. getting on a jump pad to get into cybercafe. players likely position is at x 2400, y 2104",
+            "clues": [
+              "landmark",
+              "zone"
+            ]
+          },
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mxbad4w4ckia7"
+          },
+          "photos": [
+            "mxbad7kqwnwdl.jpg"
+          ]
         },
         {
           "id": "mxa6zyp20402ba6",
@@ -72143,6 +72185,13 @@
           "why": "kill feed (defend start): 2szzynouniqueagent",
           "predicted": {
             "t": 9387.5
+          },
+          "verdict": "right",
+          "howFound": {
+            "clues": [
+              "hit"
+            ],
+            "note": "kill feed is not the best signal. in this case we have a better signal of \"we got hit\""
           }
         },
         {
@@ -72166,8 +72215,13 @@
           "id": "mx9pxbha251aa5b",
           "t": 9421,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Nozomi-Citadel.webp"
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwv686hfy9mo1"
+          },
+          "photos": [
+            "mxbaf2ud39jp4.jpg"
+          ]
         },
         {
           "id": "mx9pxbha25236ea",
@@ -72181,8 +72235,13 @@
           "id": "mx9pxbha253b842",
           "t": 9485,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Nozomi-Citadel.webp"
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mxbafcn66b5qo"
+          },
+          "photos": [
+            "mxbaf7e1u8e33.jpg"
+          ]
         },
         {
           "id": "mx9pxbha254cbb3",
@@ -72196,8 +72255,13 @@
           "id": "mx9pxbha2551fdc",
           "t": 9538,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Nozomi-Citadel.webp"
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwv686hfuytl2"
+          },
+          "photos": [
+            "mxbafiok7mxsr.jpg"
+          ]
         },
         {
           "id": "mx9pxbha256f17b",
@@ -72220,8 +72284,25 @@
           "id": "mx9pxbha2584a2a",
           "t": 9601,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Nozomi-Citadel.webp"
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwv686hfncmuk"
+          },
+          "photos": [
+            "mxbafvv6jncel.jpg"
+          ]
+        },
+        {
+          "id": "mxbah71cxqkaf",
+          "t": 9672.7,
+          "text": "Spawn",
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwv686hfiq645"
+          },
+          "photos": [
+            "mxbah5sj2gkt4.jpg"
+          ]
         },
         {
           "id": "mx9pxbha2595847",
@@ -72236,14 +72317,30 @@
           "t": 9680,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Nozomi-Citadel.webp",
           "end": 9682,
           "why": "complete",
           "predicted": {
             "map": "Nozomi-Citadel.webp",
             "poi": "mwo4fuvzzwcz5",
             "why": "By look: the first 2 s look most like the 4 linked frames of Cashout Station 6 (0.66); next Cashout Station 1 (0.75). A guess, with a clear lead. Only 4 of the map's 13 stations are linked anywhere; the rest can't be guessed."
-          }
+          },
+          "howFound": {
+            "clues": [
+              "landmark",
+              "zone"
+            ],
+            "moments": [
+              9677.4
+            ],
+            "note": "02:41:17 pool like structure is in the bathhouse zone"
+          },
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo3vwfnr5oim"
+          },
+          "photos": [
+            "mxbai6rzazc14.jpg"
+          ]
         },
         {
           "id": "mxa6zyp20411d5b",

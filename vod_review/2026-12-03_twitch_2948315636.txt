@@ -296,6 +296,7 @@
 2:39:32 Cashout Attack
 2:39:36 Our Team Wiped
 2:40:01 Spawn
+2:41:12 Spawn
 2:41:20 Team Stole a Cashout
 2:41:20 Cashout Defend
 2:41:20 Enemy Appears
