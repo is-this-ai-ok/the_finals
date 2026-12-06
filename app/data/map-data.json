@@ -20346,6 +20346,32 @@
             "x": 2428.5,
             "y": 1560.1
           }
+        },
+        {
+          "id": "mxb2mvg0g8tjs",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 3408.2,
+            "y": 1432
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3557.6,
+            "y": 1858.9
+          }
+        },
+        {
+          "id": "mxb30m7h5b1sz",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2043.4,
+            "y": 1257.1
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2215.8,
+            "y": 2163.8
+          }
         }
       ],
       "zones": [
@@ -68195,7 +68221,7 @@
       "author": "MatoTM",
       "authorUrl": "https://www.twitch.tv/matotm",
       "creator": "matotm",
-      "map": "Fangwai City.webp",
+      "map": "Monaco.webp",
       "duration": 11371,
       "timestamps": [
         {
@@ -68221,8 +68247,13 @@
           "id": "mx9pxbha0024782",
           "t": 1382,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Monaco.webp"
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqs2deqkmcke"
+          },
+          "photos": [
+            "mxb2l80cy03ba.jpg"
+          ]
         },
         {
           "id": "mx9pxbha003e2f0",
@@ -68310,14 +68341,29 @@
           "t": 1646,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Monaco.webp",
           "end": 1741,
           "why": "complete",
           "predicted": {
             "map": "Monaco.webp",
             "poi": "mx9g7qkdsks3q",
             "why": "By look: the first 18 s look most like the 17 linked frames of Cashout Station 8 (0.70); next Cashout Station 6 (0.70). A weak guess. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
-          }
+          },
+          "howFound": {
+            "moments": [
+              1636.9
+            ],
+            "clues": [
+              "zone"
+            ],
+            "note": "the view from 0:27:16 provides clear view that the cashout station is inside the construction zone. yellow crane is a big hint."
+          },
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mxb2mvg0g8tjs"
+          },
+          "photos": [
+            "mxb2o1jyr4ryt.jpg"
+          ]
         },
         {
           "id": "mxa6zyp2001c116",
@@ -68328,6 +68374,13 @@
           "why": "kill feed (defend start): nightgain",
           "predicted": {
             "t": 1695.5
+          },
+          "verdict": "false",
+          "howFound": {
+            "clues": [
+              "kill_feed"
+            ],
+            "note": "kill feed alone is not useful for me. team mate was far away from me and got a kill. hard to know where the enemy location was. this can be ignored. I need to see the enemy on screen."
           }
         },
         {
@@ -68368,14 +68421,31 @@
           "t": 1860,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Monaco.webp",
           "end": 1990,
           "why": "stolen",
           "predicted": {
             "map": "Monaco.webp",
             "poi": "mx9h0qyw0667m",
             "why": "By look: the first 18 s look most like the 17 linked frames of Cashout Station 10 (0.50); next Cashout Station 11 (0.55). A guess, with a clear lead. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "landmark"
+            ],
+            "note": "this is a special map condition called suspended structure\nyou will see in 0:31:14 that the cashout station is located on a structure which is suspended in air.\n\n0:31:16 shows the player facing South from the compass, and the ocean shows that its the edge of the map.",
+            "moments": [
+              1874.7,
+              1876.3
+            ]
+          },
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqrcbzwwf55k"
+          },
+          "photos": [
+            "mxb2uh08as5zo.jpg"
+          ]
         },
         {
           "id": "mxa6zyp20020c38",
@@ -68386,6 +68456,10 @@
           "why": "kill feed (defend start): nightgain",
           "predicted": {
             "t": 1863.5
+          },
+          "verdict": "false",
+          "howFound": {
+            "note": "there is no kill feed. and do not use kill feed alone to tag enemy appears"
           }
         },
         {
@@ -68434,8 +68508,13 @@
           "id": "mx9pxbha023b4e1",
           "t": 2087,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Monaco.webp"
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwv686y6eto71"
+          },
+          "photos": [
+            "mxb2w1z11mcv0.jpg"
+          ]
         },
         {
           "id": "mx9pxbha024e0a2",
@@ -68466,8 +68545,13 @@
           "id": "mx9pxbha0271987",
           "t": 2154,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Monaco.webp"
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwv686y6uanq5"
+          },
+          "photos": [
+            "mxb2xsrk26r93.jpg"
+          ]
         },
         {
           "id": "mx9pxbha028c4d8",
@@ -68489,6 +68573,15 @@
             "map": "Monaco.webp",
             "poi": "mx9g7qkdsks3q",
             "why": "By look: the first 18 s look most like the 17 linked frames of Cashout Station 8 (0.64); next Cashout Station 6 (0.65). A weak guess. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
+          },
+          "howFound": {
+            "moments": [
+              2267.2
+            ],
+            "clues": [
+              "landmark"
+            ],
+            "note": "in 0:37:47, the wall is most likely"
           }
         },
         {
