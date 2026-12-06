@@ -32792,7 +32792,8 @@
               "Healing Emitter"
             ],
             "note": "Ranked Tournament, Knockout Round 1 (Ranked Cashout). Qualified.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Moving Platforms"
           }
         },
         {
@@ -32983,7 +32984,8 @@
               "Healing Emitter"
             ],
             "note": "Ranked Tournament, Knockout Round 2 (Ranked Cashout). Knocked out, 3rd place. Swapped RPG-7 for Goo Grenade between rounds.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Suspended Structures"
           }
         },
         {
@@ -33167,7 +33169,8 @@
               "Nullifier"
             ],
             "note": "Tournament 1 Round 1",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -33419,7 +33422,8 @@
               "Nullifier"
             ],
             "note": "Tournament 1 Round 2",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -33574,7 +33578,8 @@
               "Nullifier"
             ],
             "note": "Tournament 1 Final",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -33807,7 +33812,8 @@
               "Defibrillator"
             ],
             "note": "Tournament 2 Round 1",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -34011,7 +34017,8 @@
               "Defibrillator"
             ],
             "note": "Tournament 2, Round 2. Qualified.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -34224,7 +34231,11 @@
               "Defibrillator"
             ],
             "note": "Tournament 2, Final. Won the tournament (The Live Wires).",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue",
+            "unsure": [
+              "variant"
+            ]
           }
         },
         {
@@ -34380,7 +34391,8 @@
               "Nullifier"
             ],
             "note": "Tournament 3, Round 1. Qualified.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -34575,7 +34587,8 @@
               "Nullifier"
             ],
             "note": "Tournament 3, Round 2. Qualified.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -34798,7 +34811,8 @@
               "Nullifier"
             ],
             "note": "Tournament 3, Final.",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -34920,7 +34934,8 @@
               "Nullifier"
             ],
             "note": "Tournament 4, Round 1. Qualified.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -35101,7 +35116,8 @@
               "Nullifier"
             ],
             "note": "Tournament 4, Round 2. Qualified.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -35343,7 +35359,8 @@
               "Nullifier"
             ],
             "note": "Tournament 4, Final.",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -35492,7 +35509,8 @@
               "Defibrillator"
             ],
             "note": "Tournament 5, Round 1. Qualified.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -35672,7 +35690,8 @@
               "Defibrillator"
             ],
             "note": "Tournament 5, Round 2. Qualified.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -35845,7 +35864,8 @@
               "Defibrillator"
             ],
             "note": "Tournament 5, Final.",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -35967,7 +35987,8 @@
               "Dome Shield"
             ],
             "note": "Tournament 6 (Skyway Stadium), Round 1. Qualified.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -36105,7 +36126,8 @@
               "Dome Shield"
             ],
             "note": "Tournament 6, Round 2. Qualified.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "High Rise"
           }
         },
         {
@@ -36403,7 +36425,11 @@
               "Dome Shield"
             ],
             "note": "Tournament 6, Final. Won (The Big Splash, tournament winners).",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Up Down Left Right",
+            "unsure": [
+              "variant"
+            ]
           }
         },
         {
@@ -36541,7 +36567,8 @@
               "Defibrillator"
             ],
             "note": "Tournament 7 (Fortune Stadium), Round 1. Qualified.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -36730,7 +36757,8 @@
               "Defibrillator"
             ],
             "note": "Tournament 7, Round 2. Qualified.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -36942,7 +36970,8 @@
               "Defibrillator"
             ],
             "note": "Tournament 7, Final. Won (The Ultra-Rares, tournament winners).",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -37081,7 +37110,8 @@
               "Nullifier"
             ],
             "note": "Tournament 8 (Fangwai City), Round 1. Qualified.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -37309,7 +37339,8 @@
               "Nullifier"
             ],
             "note": "Tournament 8, Round 2. Qualified.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -37457,7 +37488,8 @@
               "Nullifier"
             ],
             "note": "Tournament 8, Final. Won (The Retros, tournament winners).",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -37834,7 +37866,8 @@
               "Defibrillator"
             ],
             "note": "Tournament 9, Round 2. Qualified.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -38089,7 +38122,8 @@
               "Defibrillator"
             ],
             "note": "Tournament 9, Final. Won (The Kingfish, tournament winners).",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -38308,7 +38342,8 @@
               "Nullifier"
             ],
             "note": "Tournament 10, Round 1. Qualified.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Under Construction"
           }
         },
         {
@@ -38523,7 +38558,8 @@
               "Nullifier"
             ],
             "note": "Tournament 10, Round 2. Qualified.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -38727,7 +38763,8 @@
               "Nullifier"
             ],
             "note": "Tournament 10, Final. Won the tournament (The Overdogs).",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Moving Platforms"
           }
         },
         {
@@ -38833,7 +38870,8 @@
               "Nullifier"
             ],
             "note": "Tournament 11, Round 1. Qualified.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -39013,7 +39051,8 @@
               "Nullifier"
             ],
             "note": "Tournament 11, Round 2. Qualified.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -39218,7 +39257,8 @@
               "Nullifier"
             ],
             "note": "Tournament 11, Final. Won the tournament (The Overdogs).",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -39327,7 +39367,8 @@
             "unsure": [
               "specialization"
             ],
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -39502,7 +39543,8 @@
             "unsure": [
               "specialization"
             ],
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -39810,7 +39852,8 @@
               "Dome Shield"
             ],
             "note": "Tournament 13, Round 1. Qualified.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -39992,7 +40035,8 @@
               "Dome Shield"
             ],
             "note": "Tournament 13, Round 2. Qualified.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -40172,7 +40216,8 @@
               "Dome Shield"
             ],
             "note": "Tournament 13, Final. Won the tournament (The Big Splash).",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -40320,7 +40365,8 @@
               "Dome Shield"
             ],
             "note": "Tournament 14, Round 1. Qualified.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -40557,7 +40603,8 @@
               "Dome Shield"
             ],
             "note": "Tournament 14, Round 2. Qualified.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -40728,7 +40775,8 @@
               "Dome Shield"
             ],
             "note": "Tournament 14, Final. Tournament winners (The Shock & Awe).",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -40897,7 +40945,8 @@
               "Nullifier"
             ],
             "note": "Tournament 15, Round 1. Qualified.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -41112,7 +41161,8 @@
               "Nullifier"
             ],
             "note": "Tournament 15, Round 2. Qualified.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -41309,7 +41359,8 @@
               "Nullifier"
             ],
             "note": "Tournament 15, Final. Tournament winners (The Retros). Switched to XP-54 late in the match (~35400).",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -41472,7 +41523,8 @@
               "Nullifier"
             ],
             "note": "Tournament 16, Round 1. Qualified. HUD shows XP-54 (earlier pass had ARN-220).",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -41667,7 +41719,8 @@
               "Nullifier"
             ],
             "note": "Tournament 16, Round 2. Qualified.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -41832,7 +41885,8 @@
               "Nullifier"
             ],
             "note": "Tournament 16, Final. Tournament winners (The Vogues).",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -42053,7 +42107,8 @@
               "Dome Shield"
             ],
             "note": "Tournament 17, Knockout Round 1 (Bernal 2024, foggy day). Qualified.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -42405,7 +42460,8 @@
               "Dome Shield"
             ],
             "note": "Tournament 17, Final Round (Bernal 2024, sunny). Tournament winners (The Powerhouses).",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -42519,7 +42575,8 @@
               "Dome Shield"
             ],
             "note": "Tournament 18, Knockout Round 1 (Seoul 2023, clear night, moving platforms). Team wipe at ~41508, redeploy 41532. Qualified.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Moving Platforms"
           }
         },
         {
@@ -42666,7 +42723,8 @@
               "Dome Shield"
             ],
             "note": "Tournament 18, Knockout Round 2 (Seoul 2023, sunny). Two team wipes (redeploy 42070 and 42126). Qualified.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -42811,7 +42869,8 @@
               "Dome Shield"
             ],
             "note": "Tournament 18, Final Round (Seoul 2023, fog, under construction). Two team wipes (redeploy 42555 and 42608). VOD ends mid-match at 42899.5; finish is the last gameplay frame, not the real end of the match.",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Under Construction"
           }
         },
         {
@@ -43234,7 +43293,8 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament A, Final Round",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -43414,7 +43474,8 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament B, Knockout Round 1",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -43561,7 +43622,8 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament B, Knockout Round 2",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -43668,7 +43730,8 @@
               "C4"
             ],
             "note": "Ranked Tournament B, Final Round",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -43858,7 +43921,8 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament C, Knockout Round 1",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           },
           "reviewed": "2026-12-03"
         },
@@ -44135,7 +44199,8 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament C, Knockout Round 2",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           },
           "reviewed": "2026-12-03"
         },
@@ -44382,7 +44447,8 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament C, Final Round",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue"
           },
           "reviewed": "2026-12-03"
         },
@@ -44588,7 +44654,8 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament D, Knockout Round 1",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           },
           "reviewed": "2026-12-04"
         },
@@ -44861,7 +44928,8 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament D, Knockout Round 2",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Suspended Structures"
           },
           "reviewed": "2026-12-04"
         },
@@ -45220,7 +45288,8 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament D, Final Round",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Duck and Cover"
           },
           "reviewed": "2026-12-04"
         },
@@ -45454,7 +45523,8 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament E, Knockout Round 1",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -45612,7 +45682,11 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament E, Knockout Round 2, knocked out, 3rd place",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue",
+            "unsure": [
+              "variant"
+            ]
           }
         },
         {
@@ -45768,7 +45842,8 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament F, Knockout Round 1",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -45941,7 +46016,8 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament F, Knockout Round 2",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -46247,7 +46323,8 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament G, Knockout Round 1",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -46487,7 +46564,8 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament G, Knockout Round 2",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -46634,7 +46712,8 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament G, Final Round",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -46791,7 +46870,8 @@
               "Defibrillator"
             ],
             "note": "Ranked Tournament H, Knockout Round 1",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -46973,7 +47053,8 @@
               "Defibrillator"
             ],
             "note": "Ranked Tournament H, Knockout Round 2",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -47160,7 +47241,8 @@
               "Defibrillator"
             ],
             "note": "Ranked Tournament H, Final Round",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -47275,7 +47357,8 @@
               "Defibrillator"
             ],
             "note": "Ranked Tournament I, Knockout Round 1",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Suspended Structures"
           }
         },
         {
@@ -47424,7 +47507,8 @@
               "Defibrillator"
             ],
             "note": "Ranked Tournament I, Knockout Round 2",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -47599,7 +47683,8 @@
               "Defibrillator"
             ],
             "note": "Ranked Tournament I, Final Round",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Duck and Cover"
           }
         },
         {
@@ -47731,7 +47816,8 @@
               "Pyro Grenade"
             ],
             "note": "Ranked Tournament J, Knockout Round 1",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -47884,7 +47970,8 @@
               "Sonar Grenade"
             ],
             "note": "Ranked Tournament J, Knockout Round 2",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "High Rise"
           }
         },
         {
@@ -48034,7 +48121,8 @@
               "Sonar Grenade"
             ],
             "note": "Ranked Tournament J, Final Round",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Up Down Left Right"
           }
         },
         {
@@ -48179,7 +48267,11 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament K, Knockout Round 1, knocked out, 5th place",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Suspended Structures",
+            "unsure": [
+              "variant"
+            ]
           }
         },
         {
@@ -48359,7 +48451,8 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament L, Knockout Round 1",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Suspended Structures"
           }
         },
         {
@@ -48526,7 +48619,8 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament L, Knockout Round 2",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -48659,7 +48753,8 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament L, Final Round",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -48861,7 +48956,8 @@
               "Glitch Grenade"
             ],
             "note": "Ranked Tournament M, Knockout Round 1",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -49016,7 +49112,8 @@
               "Glitch Grenade"
             ],
             "note": "Ranked Tournament M, Knockout Round 2",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -49206,7 +49303,11 @@
               "Glitch Grenade"
             ],
             "note": "Ranked Tournament M, Final Round",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue",
+            "unsure": [
+              "variant"
+            ]
           }
         },
         {
@@ -49345,7 +49446,8 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament N, Knockout Round 1",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -49510,7 +49612,8 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament N, Knockout Round 2",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Moving Platforms"
           }
         },
         {
@@ -49658,7 +49761,8 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament N, Final Round",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Suspended Structures"
           }
         },
         {
@@ -49810,7 +49914,8 @@
               "Barricade"
             ],
             "note": "Tournament 1 (unranked, lineup/HUD 'KNOCKOUT ROUND 1 CASHOUT'), Round 1. Team The Vogues. Qualified.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -50175,7 +50280,8 @@
               "Barricade"
             ],
             "note": "Tournament 1 (unranked, HUD 'KNOCKOUT ROUND 2', no RANKED), Round 2. Qualified.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -50375,7 +50481,8 @@
               "Barricade"
             ],
             "note": "Tournament 1 (unranked, HUD 'FINAL ROUND CASHOUT', 'WINNERS CASHOUT / FORTUNE STADIUM'), Final. Won (The Vogues).",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -50489,7 +50596,8 @@
               "Barricade"
             ],
             "note": "Tournament 2 (Ranked), Round 1. Team The Steamrollers. Qualified. 4 team wipes.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           },
           "reviewed": "2026-12-03"
         },
@@ -50752,7 +50860,8 @@
               "Barricade"
             ],
             "note": "Tournament 2 (Ranked), Round 2. Out, 4th place.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           },
           "reviewed": "2026-12-04"
         },
@@ -51010,7 +51119,8 @@
               "Explosive Mine"
             ],
             "note": "Tournament 3 (Ranked), Round 1. Team The Kingfish. Qualified.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -51149,7 +51259,8 @@
               "Explosive Mine"
             ],
             "note": "Tournament 3 (Ranked), Round 2. Qualified. Weapon switched to ShAK-50.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -51280,7 +51391,8 @@
               "Explosive Mine"
             ],
             "note": "Tournament 3 (Ranked), Final. Won (The Kingfish).",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Sandstorm"
           }
         },
         {
@@ -51435,7 +51547,8 @@
               "Explosive Mine"
             ],
             "note": "Tournament 4, Round 1. Qualified.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -51582,7 +51695,8 @@
               "Explosive Mine"
             ],
             "note": "Tournament 4, Round 2. Qualified.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Up Down Left Right"
           }
         },
         {
@@ -51704,7 +51818,8 @@
               "Explosive Mine"
             ],
             "note": "Tournament 4, Final Round. 2nd place (Knocked out at 8215, opponents cashed out). No cashout station clearly on screen.",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Up Down Left Right"
           }
         },
         {
@@ -51802,7 +51917,8 @@
               "Explosive Mine"
             ],
             "note": "Tournament 5, Round 1. Qualified. Map confirmed on intro card (BERNAL). No vault seen from Appoh's view.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -52121,7 +52237,8 @@
               "Explosive Mine"
             ],
             "note": "Tournament 5, Final Round. 2nd place (Knocked out; opponents reached $50,000).",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -52243,7 +52360,8 @@
               "Explosive Mine"
             ],
             "note": "Ranked Tournament 6, Knockout Round 1. Qualified (2nd, The Live Wires, $37,325).",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -52442,7 +52560,8 @@
               "Explosive Mine"
             ],
             "note": "Ranked Tournament 6, Knockout Round 2. Knocked out (3rd place in the tournament).",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -52634,7 +52753,8 @@
               "Barricade"
             ],
             "note": "Tournament 7, Round 1. Qualified.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -52774,7 +52894,8 @@
               "Barricade"
             ],
             "note": "Tournament 7, Round 2. Knocked out (4th place).",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -52945,7 +53066,11 @@
               "Explosive Mine"
             ],
             "note": "Tournament 8, Round 1. Qualified.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue",
+            "unsure": [
+              "variant"
+            ]
           }
         },
         {
@@ -53109,7 +53234,8 @@
               "Explosive Mine"
             ],
             "note": "Tournament 8, Round 2. Qualified.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Moving Platforms"
           }
         },
         {
@@ -53290,7 +53416,8 @@
               "Explosive Mine"
             ],
             "note": "Tournament 8, Final. 2nd place.",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Suspended Structures"
           }
         },
         {
@@ -53485,7 +53612,8 @@
               "Barricade"
             ],
             "note": "Tournament 9, Round 1. Knocked out (5th place).",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -53618,7 +53746,8 @@
               "Explosive Mine"
             ],
             "note": "Tournament 10, Round 1. Qualified.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Up Down Left Right"
           }
         },
         {
@@ -53766,7 +53895,8 @@
               "Explosive Mine"
             ],
             "note": "Tournament 10, Round 2. Qualified.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -53915,7 +54045,11 @@
               "Explosive Mine"
             ],
             "note": "Tournament 10, Final. Won the tournament.",
-            "round": "Final"
+            "round": "Final",
+            "variant": "High Rise",
+            "unsure": [
+              "variant"
+            ]
           }
         },
         {
@@ -54047,7 +54181,8 @@
               "Explosive Mine"
             ],
             "note": "Tournament 11, Round 1. Qualified.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -54184,7 +54319,8 @@
               "Explosive Mine"
             ],
             "note": "Tournament 11, Round 2. Qualified.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Suspended Structures"
           }
         },
         {
@@ -54355,7 +54491,8 @@
               "Explosive Mine"
             ],
             "note": "Tournament 11, Final. Won (TOURNAMENT WINNERS at 21268, ended on final cashout with 2:52 left).",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Suspended Structures"
           }
         },
         {
@@ -54526,7 +54663,8 @@
               "Explosive Mine"
             ],
             "note": "Tournament 12, Round 1. Qualified.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -54707,7 +54845,8 @@
               "Explosive Mine"
             ],
             "note": "Tournament 12, Round 2. Qualified.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -54853,7 +54992,8 @@
               "Explosive Mine"
             ],
             "note": "Tournament 12, Final. 2nd place (KNOCKED OUT at 23407 while team was wiped).",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -54983,7 +55123,8 @@
               "Barricade"
             ],
             "note": "Tournament 13, Round 1. Qualified. New loadout from this tournament.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Standard Issue"
           },
           "reviewed": "2026-12-04"
         },
@@ -55267,7 +55408,8 @@
               "weapon"
             ],
             "note": "Tournament 13, Round 2. Qualified. Lineup card shows SA1216 but the in-game HUD shows KS-23 for the whole round.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Standard Issue"
           },
           "reviewed": "2026-12-04"
         },
@@ -55526,7 +55668,8 @@
               "Barricade"
             ],
             "note": "Ranked Tournament 13, Final Round. 2nd place (The Powerhouses won).",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Standard Issue"
           },
           "reviewed": "2026-12-04"
         },
@@ -55907,7 +56050,8 @@
               "Gateway"
             ],
             "round": "Round 1",
-            "note": "Team The Mighty. Twitch chat overlay covers the kill feed most of the match; a stream alert covers the scoreboard 354-358."
+            "note": "Team The Mighty. Twitch chat overlay covers the kill feed most of the match; a stream alert covers the scoreboard 354-358.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -56080,7 +56224,11 @@
               "Gateway"
             ],
             "round": "Round 2",
-            "note": "Team The Mighty. The last Attack (1138-1257) is on one station whose cashout changed hands between two other teams (and doubled to $36,000 late)."
+            "note": "Team The Mighty. The last Attack (1138-1257) is on one station whose cashout changed hands between two other teams (and doubled to $36,000 late).",
+            "variant": "Suspended Structures",
+            "unsure": [
+              "variant"
+            ]
           }
         },
         {
@@ -56399,7 +56547,8 @@
               "Gateway"
             ],
             "round": "Round 1",
-            "note": "Team The Retros. Chat overlay covers the kill feed often. Our last cashout was still running at the finish."
+            "note": "Team The Retros. Chat overlay covers the kill feed often. Our last cashout was still running at the finish.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -56564,7 +56713,8 @@
               "Gateway"
             ],
             "round": "Round 2",
-            "note": "Team The Retros. Our stolen cashout ($18,000, doubled to $36,000) was still running at the finish."
+            "note": "Team The Retros. Our stolen cashout ($18,000, doubled to $36,000) was still running at the finish.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -56717,7 +56867,11 @@
               "Gateway"
             ],
             "round": "Final",
-            "note": "Team The Retros. Won by completing our last cashout at 4503 (reached $50,000)."
+            "note": "Team The Retros. Won by completing our last cashout at 4503 (reached $50,000).",
+            "variant": "Standard Issue",
+            "unsure": [
+              "variant"
+            ]
           }
         },
         {
@@ -56931,7 +57085,11 @@
               "Gateway"
             ],
             "round": "Round 1",
-            "note": "Team The Vogues. Gadgets changed for this tournament: Sonar Grenade replaces H+ Infuser."
+            "note": "Team The Vogues. Gadgets changed for this tournament: Sonar Grenade replaces H+ Infuser.",
+            "variant": "Standard Issue",
+            "unsure": [
+              "variant"
+            ]
           }
         },
         {
@@ -57147,7 +57305,8 @@
               "Gateway"
             ],
             "round": "Round 2",
-            "note": "Team The Vogues. A stream alert covers the scoreboard around 5722-5726."
+            "note": "Team The Vogues. A stream alert covers the scoreboard around 5722-5726.",
+            "variant": "Sandstorm"
           }
         },
         {
@@ -57302,7 +57461,8 @@
               "Gateway"
             ],
             "round": "Final",
-            "note": "Team The Vogues. Won by completing our stolen-back cashout at 6752 (reached $50,000)."
+            "note": "Team The Vogues. Won by completing our stolen-back cashout at 6752 (reached $50,000).",
+            "variant": "Sandstorm"
           }
         },
         {
@@ -57536,7 +57696,8 @@
               "Glitch Grenade"
             ],
             "round": "Round 1",
-            "note": "Team The Overdogs. Defend 7331-7457 checked with frames: two short 'stolen' gaps read by the script were Twitch overlays over the scoreboard."
+            "note": "Team The Overdogs. Defend 7331-7457 checked with frames: two short 'stolen' gaps read by the script were Twitch overlays over the scoreboard.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -57730,7 +57891,8 @@
               "Glitch Grenade"
             ],
             "round": "Round 2",
-            "note": "Team The Overdogs. After the steal at 8210 the cashout changes hands among the other three teams; Attack cut at 8282 when the stealing team's + $18,000 left. Single other bars 8283-8343 and 8346-8372 not tagged (not checked whether we were at the station)."
+            "note": "Team The Overdogs. After the steal at 8210 the cashout changes hands among the other three teams; Attack cut at 8282 when the stealing team's + $18,000 left. Single other bars 8283-8343 and 8346-8372 not tagged (not checked whether we were at the station).",
+            "variant": "Up Down Left Right"
           }
         },
         {
@@ -57924,7 +58086,11 @@
               "Glitch Grenade"
             ],
             "round": "Final",
-            "note": "Team The Overdogs. Weapon changed between rounds: ARN-220 here (XP-54 in Rounds 1-2). The last cashout_complete is read off the scoreboard at the finish second."
+            "note": "Team The Overdogs. Weapon changed between rounds: ARN-220 here (XP-54 in Rounds 1-2). The last cashout_complete is read off the scoreboard at the finish second.",
+            "variant": "High Rise",
+            "unsure": [
+              "variant"
+            ]
           }
         },
         {
@@ -58160,7 +58326,11 @@
               "Glitch Grenade"
             ],
             "round": "Round 1",
-            "note": "Team The Tough Shells. No team wipes of ours."
+            "note": "Team The Tough Shells. No team wipes of ours.",
+            "variant": "Standard Issue",
+            "unsure": [
+              "variant"
+            ]
           }
         },
         {
@@ -58359,7 +58529,8 @@
               "Glitch Grenade"
             ],
             "round": "Round 2",
-            "note": "Team The Tough Shells. The last cashout_complete (10713) is read off the scoreboard one second before the finish."
+            "note": "Team The Tough Shells. The last cashout_complete (10713) is read off the scoreboard one second before the finish.",
+            "variant": "Suspended Structures"
           }
         },
         {
@@ -58590,7 +58761,8 @@
               "Glitch Grenade"
             ],
             "round": "Final",
-            "note": "Team The Tough Shells. Our steal-back at ~10967 has no pop-up (only a stream alert); scoreboard frames confirm it."
+            "note": "Team The Tough Shells. Our steal-back at ~10967 has no pop-up (only a stream alert); scoreboard frames confirm it.",
+            "variant": "Moving Platforms"
           }
         },
         {
@@ -58802,7 +58974,8 @@
               "Glitch Grenade"
             ],
             "round": "Round 1",
-            "note": "Team The Steamrollers. No team wipes of ours. The last cashout_complete is read off the scoreboard at the finish second."
+            "note": "Team The Steamrollers. No team wipes of ours. The last cashout_complete is read off the scoreboard at the finish second.",
+            "variant": "Standard Issue"
           },
           "reviewed": "2026-12-04"
         },
@@ -58974,7 +59147,11 @@
               "Glitch Grenade"
             ],
             "round": "Round 2",
-            "note": "Team The Steamrollers."
+            "note": "Team The Steamrollers.",
+            "variant": "Standard Issue",
+            "unsure": [
+              "variant"
+            ]
           },
           "reviewed": "2026-12-04"
         },
@@ -59385,7 +59562,8 @@
               "Sonar Grenade"
             ],
             "round": "Round 1",
-            "note": "Team The Vogues."
+            "note": "Team The Vogues.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -59533,7 +59711,8 @@
               "Sonar Grenade"
             ],
             "round": "Round 2",
-            "note": "Team The Vogues. Cashout at 15254 shows on the scoreboard only (no TEAM STARTED CASHOUT pop-up read)."
+            "note": "Team The Vogues. Cashout at 15254 shows on the scoreboard only (no TEAM STARTED CASHOUT pop-up read).",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -59697,7 +59876,8 @@
               "Sonar Grenade"
             ],
             "round": "Round 1",
-            "note": "Team The Mighty."
+            "note": "Team The Mighty.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -59877,7 +60057,8 @@
               "Sonar Grenade"
             ],
             "round": "Round 2",
-            "note": "Team The Mighty. Twitch chat overlay covers the kill feed for much of the match."
+            "note": "Team The Mighty. Twitch chat overlay covers the kill feed for much of the match.",
+            "variant": "Suspended Structures"
           }
         },
         {
@@ -60001,7 +60182,8 @@
               "Sonar Grenade"
             ],
             "round": "Round 1",
-            "note": "Team The Big Splash. Last $36,000 cashout (17780-17895) held by one other team; we were 50-150 m away, so no Attack tagged."
+            "note": "Team The Big Splash. Last $36,000 cashout (17780-17895) held by one other team; we were 50-150 m away, so no Attack tagged.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -60348,7 +60530,8 @@
               "Sonar Grenade"
             ],
             "round": "Round 2",
-            "note": "Team The Big Splash."
+            "note": "Team The Big Splash.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -61008,7 +61191,8 @@
               "Glitch Grenade"
             ],
             "round": "Round 1",
-            "note": "Team The Kingfish."
+            "note": "Team The Kingfish.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -61205,7 +61389,8 @@
               "Glitch Grenade"
             ],
             "round": "Round 2",
-            "note": "Team The Kingfish."
+            "note": "Team The Kingfish.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -61360,7 +61545,11 @@
               "Glitch Grenade"
             ],
             "round": "Final",
-            "note": "Team The Kingfish. 21106: our cashout went to the other team, which banked $25,000 at once (no + bar); the next cashout appears on their row at 21167."
+            "note": "Team The Kingfish. 21106: our cashout went to the other team, which banked $25,000 at once (no + bar); the next cashout appears on their row at 21167.",
+            "variant": "Standard Issue",
+            "unsure": [
+              "variant"
+            ]
           }
         },
         {
@@ -61557,7 +61746,8 @@
               "Glitch Grenade"
             ],
             "round": "Round 1",
-            "note": "Team The Vogues."
+            "note": "Team The Vogues.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -61712,7 +61902,8 @@
               "Glitch Grenade"
             ],
             "round": "Round 2",
-            "note": "Team The Vogues. Chat overlay covers the kill feed early on (22935 wipe read from the scoreboard countdowns and a kill pop-up)."
+            "note": "Team The Vogues. Chat overlay covers the kill feed early on (22935 wipe read from the scoreboard countdowns and a kill pop-up).",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -61918,7 +62109,8 @@
               "Glitch Grenade"
             ],
             "round": "Final",
-            "note": "Team The Vogues. Summary screen: 2ND PLACE IN THE TOURNAMENT."
+            "note": "Team The Vogues. Summary screen: 2ND PLACE IN THE TOURNAMENT.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -62119,7 +62311,8 @@
               "Glitch Grenade"
             ],
             "round": "Round 1",
-            "note": "Team The Steamrollers."
+            "note": "Team The Steamrollers.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -62297,7 +62490,8 @@
               "Glitch Grenade"
             ],
             "round": "Round 2",
-            "note": "Team The Steamrollers."
+            "note": "Team The Steamrollers.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -62723,7 +62917,8 @@
               "Glitch Grenade"
             ],
             "round": "Round 1",
-            "note": "Team The Shock & Awe."
+            "note": "Team The Shock & Awe.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -62902,7 +63097,8 @@
               "Glitch Grenade"
             ],
             "round": "Round 2",
-            "note": "Team The Shock & Awe."
+            "note": "Team The Shock & Awe.",
+            "variant": "Up Down Left Right"
           }
         },
         {
@@ -63092,7 +63288,8 @@
               "Glitch Grenade"
             ],
             "round": "Final",
-            "note": "Team The Shock & Awe. TOURNAMENT WINNERS summary shows The Shock & Awe."
+            "note": "Team The Shock & Awe. TOURNAMENT WINNERS summary shows The Shock & Awe.",
+            "variant": "High Rise"
           }
         },
         {
@@ -63223,7 +63420,8 @@
               "Glitch Grenade"
             ],
             "round": "Round 1",
-            "note": "Team The Powerhouses. Weapon changed from ARN-220 (tournament 1) to XP-54."
+            "note": "Team The Powerhouses. Weapon changed from ARN-220 (tournament 1) to XP-54.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -63470,7 +63668,8 @@
               "Glitch Grenade"
             ],
             "round": "Round 2",
-            "note": "Team The Powerhouses. Back on ARN-220 (Round 1 was XP-54)."
+            "note": "Team The Powerhouses. Back on ARN-220 (Round 1 was XP-54).",
+            "variant": "Suspended Structures"
           }
         },
         {
@@ -63628,7 +63827,8 @@
               "Glitch Grenade"
             ],
             "round": "Final",
-            "note": "Team The Powerhouses; TOURNAMENT WINNERS summary shows The Powerhouses. Start from the clock (13:46 at 4062); a browser window covers the game 4052-4061 and again ~4163-4173."
+            "note": "Team The Powerhouses; TOURNAMENT WINNERS summary shows The Powerhouses. Start from the clock (13:46 at 4062); a browser window covers the game 4052-4061 and again ~4163-4173.",
+            "variant": "Moving Platforms"
           }
         },
         {
@@ -63770,7 +63970,8 @@
             "unsure": [
               "gadgets"
             ],
-            "note": "Team The Steamrollers. Gadgets changed: Sonar Grenade replaces Translocator (slot-4 icon plus HUD text 'SONAR GRENADE')."
+            "note": "Team The Steamrollers. Gadgets changed: Sonar Grenade replaces Translocator (slot-4 icon plus HUD text 'SONAR GRENADE').",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -63990,7 +64191,8 @@
               "Sonar Grenade"
             ],
             "round": "Round 2",
-            "note": "Team The Steamrollers. Same kit as Round 1 (Sonar Grenade instead of Translocator)."
+            "note": "Team The Steamrollers. Same kit as Round 1 (Sonar Grenade instead of Translocator).",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -64155,7 +64357,8 @@
               "Sonar Grenade"
             ],
             "round": "Final",
-            "note": "Team The Steamrollers; summary screen reads 'THE STEAMROLLERS - TOURNAMENT WINNERS'."
+            "note": "Team The Steamrollers; summary screen reads 'THE STEAMROLLERS - TOURNAMENT WINNERS'.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -64277,7 +64480,8 @@
               "Barricade"
             ],
             "round": "Round 1",
-            "note": "Team The Live Wires. Stream on a small 'break' scene (game in a box with chat) until ~6985; round label read as KNOCKOUT ROUND 1 RANKED CASHOUT."
+            "note": "Team The Live Wires. Stream on a small 'break' scene (game in a box with chat) until ~6985; round label read as KNOCKOUT ROUND 1 RANKED CASHOUT.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -64435,7 +64639,8 @@
               "Barricade"
             ],
             "round": "Round 2",
-            "note": "Team The Live Wires."
+            "note": "Team The Live Wires.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -64626,7 +64831,11 @@
               "Barricade"
             ],
             "round": "Final",
-            "note": "Team The Live Wires. TOURNAMENT WINNERS banner 8702."
+            "note": "Team The Live Wires. TOURNAMENT WINNERS banner 8702.",
+            "variant": "Standard Issue",
+            "unsure": [
+              "variant"
+            ]
           }
         },
         {
@@ -64763,7 +64972,8 @@
               "Barricade"
             ],
             "round": "Round 1",
-            "note": "Team The Boundless. Stream on the small 'break' scene for the first ~8 s."
+            "note": "Team The Boundless. Stream on the small 'break' scene for the first ~8 s.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -64903,7 +65113,8 @@
               "Barricade"
             ],
             "round": "Round 2",
-            "note": "Team The Boundless. Switched weapon from KS-23 (Round 1) to ShAK-50 for this round."
+            "note": "Team The Boundless. Switched weapon from KS-23 (Round 1) to ShAK-50 for this round.",
+            "variant": "Under Construction"
           }
         },
         {
@@ -65026,7 +65237,8 @@
               "Barricade"
             ],
             "round": "Final",
-            "note": "Team The Boundless. TOURNAMENT WINNERS banner 11062."
+            "note": "Team The Boundless. TOURNAMENT WINNERS banner 11062.",
+            "variant": "Moving Platforms"
           }
         },
         {
@@ -65172,7 +65384,8 @@
               "Translocator"
             ],
             "round": "Round 1",
-            "note": "Team The Powerhouses. Specialization from the HUD icon only. Stream on the small 'break' scene at the start. KNOCKED OUT, 6TH PLACE IN THE TOURNAMENT."
+            "note": "Team The Powerhouses. Specialization from the HUD icon only. Stream on the small 'break' scene at the start. KNOCKED OUT, 6TH PLACE IN THE TOURNAMENT.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -65357,7 +65570,8 @@
               "Translocator"
             ],
             "round": "Round 1",
-            "note": "Team The Tough Shells. Two cashouts at a time (Ranked)."
+            "note": "Team The Tough Shells. Two cashouts at a time (Ranked).",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -65530,7 +65744,8 @@
               "Translocator"
             ],
             "round": "Round 2",
-            "note": "Team The Tough Shells."
+            "note": "Team The Tough Shells.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -65716,7 +65931,11 @@
               "Translocator"
             ],
             "round": "Final",
-            "note": "Team The Tough Shells; on the TOURNAMENT WINNERS screen."
+            "note": "Team The Tough Shells; on the TOURNAMENT WINNERS screen.",
+            "variant": "Standard Issue",
+            "unsure": [
+              "variant"
+            ]
           }
         },
         {
@@ -65862,7 +66081,8 @@
               "Translocator"
             ],
             "round": "Round 1",
-            "note": "Team The Mighty."
+            "note": "Team The Mighty.",
+            "variant": "Duck and Cover"
           }
         },
         {
@@ -66018,7 +66238,8 @@
               "Translocator"
             ],
             "round": "Round 2",
-            "note": "Team The Mighty. Switched from ARN-220 (Round 1) to XP-54 before this round."
+            "note": "Team The Mighty. Switched from ARN-220 (Round 1) to XP-54 before this round.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -66214,7 +66435,11 @@
               "Translocator"
             ],
             "round": "Final",
-            "note": "Team The Mighty; on the TOURNAMENT WINNERS screen."
+            "note": "Team The Mighty; on the TOURNAMENT WINNERS screen.",
+            "variant": "Suspended Structures",
+            "unsure": [
+              "variant"
+            ]
           }
         },
         {
@@ -66328,7 +66553,8 @@
               "Translocator"
             ],
             "round": "Round 1",
-            "note": "Team The Powerhouses. Late Attack 17223-17406: near station (~15-30 m) but two enemy cashouts changed hands in it; which one we fought is unclear."
+            "note": "Team The Powerhouses. Late Attack 17223-17406: near station (~15-30 m) but two enemy cashouts changed hands in it; which one we fought is unclear.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -66475,7 +66701,8 @@
               "Translocator"
             ],
             "round": "Round 2",
-            "note": "Team The Powerhouses. Switched from ARN-220 (Round 1) to XP-54 before this round."
+            "note": "Team The Powerhouses. Switched from ARN-220 (Round 1) to XP-54 before this round.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -66613,7 +66840,8 @@
               "Translocator"
             ],
             "round": "Final",
-            "note": "Team The Powerhouses; on the TOURNAMENT WINNERS screen. Switched from XP-54 (Round 2) to M11 before this round."
+            "note": "Team The Powerhouses; on the TOURNAMENT WINNERS screen. Switched from XP-54 (Round 2) to M11 before this round.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -66761,7 +66989,8 @@
               "Translocator"
             ],
             "round": "Round 1",
-            "note": "Team The Overdogs. Stream shows the game in a small inset (chat layout) 18786-18830."
+            "note": "Team The Overdogs. Stream shows the game in a small inset (chat layout) 18786-18830.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -66917,7 +67146,8 @@
               "Translocator"
             ],
             "round": "Round 2",
-            "note": "Team The Overdogs."
+            "note": "Team The Overdogs.",
+            "variant": "Suspended Structures"
           }
         },
         {
@@ -67056,7 +67286,8 @@
               "Translocator"
             ],
             "round": "Final",
-            "note": "Team The Overdogs. TOURNAMENT WINNERS banner at 20699 (won with our last cashout completing)."
+            "note": "Team The Overdogs. TOURNAMENT WINNERS banner at 20699 (won with our last cashout completing).",
+            "variant": "Suspended Structures"
           }
         },
         {
@@ -67259,7 +67490,8 @@
               "Sonar Grenade"
             ],
             "round": "Round 1",
-            "note": "Team The Ultra. Sonar Grenade replaces Translocator this match. Stream shows the game in a small inset 20919-20929."
+            "note": "Team The Ultra. Sonar Grenade replaces Translocator this match. Stream shows the game in a small inset 20919-20929.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -67463,7 +67695,8 @@
               "Translocator"
             ],
             "round": "Round 2",
-            "note": "Team The Ultra. Weapon M11 this match (ARN-220 in Round 1). Late Attack 22048-22158 is on a single other bar within ~30 m of its station; loosely confirmed."
+            "note": "Team The Ultra. Weapon M11 this match (ARN-220 in Round 1). Late Attack 22048-22158 is on a single other bar within ~30 m of its station; loosely confirmed.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -67635,7 +67868,8 @@
               "Translocator"
             ],
             "round": "Final",
-            "note": "Team The Ultra-Rares. Lost the Final (KNOCKED OUT 22896). Defend from 22577 has no pop-up read (scoreboard only)."
+            "note": "Team The Ultra-Rares. Lost the Final (KNOCKED OUT 22896). Defend from 22577 has no pop-up read (scoreboard only).",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -67839,7 +68073,8 @@
               "Sonar Grenade"
             ],
             "round": "Round 1",
-            "note": "Team The Big Splash. Stream shows the game in a small inset 23080-23094."
+            "note": "Team The Big Splash. Stream shows the game in a small inset 23080-23094.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -68045,7 +68280,8 @@
               "Sonar Grenade"
             ],
             "round": "Round 2",
-            "note": "Team The Big Splash. Weapon M11 this match (ARN-220 in Round 1)."
+            "note": "Team The Big Splash. Weapon M11 this match (ARN-220 in Round 1).",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -68185,7 +68421,8 @@
               "Sonar Grenade"
             ],
             "round": "Final",
-            "note": "Team The Big Splash. Won on a last-second steal (24898), TOURNAMENT WINNERS 24901; winners card shows The Big Splash."
+            "note": "Team The Big Splash. Won on a last-second steal (24898), TOURNAMENT WINNERS 24901; winners card shows The Big Splash.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -68381,7 +68618,7 @@
       "author": "MatoTM",
       "authorUrl": "https://www.twitch.tv/matotm",
       "creator": "matotm",
-      "map": "Monaco.webp",
+      "map": "Nozomi-Citadel.webp",
       "duration": 11371,
       "timestamps": [
         {
@@ -68400,7 +68637,8 @@
               "Gateway"
             ],
             "round": "Round 1",
-            "note": "Team The Tough Shells. Pre-match loadout screen showed M11 with ARN-220 in reserve; the in-match HUD shows ARN-220 throughout."
+            "note": "Team The Tough Shells. Pre-match loadout screen showed M11 with ARN-220 in reserve; the in-match HUD shows ARN-220 throughout.",
+            "variant": "Suspended Structures"
           }
         },
         {
@@ -68661,7 +68899,8 @@
               "Gateway"
             ],
             "round": "Round 2",
-            "note": "Team The Tough Shells. A performance overlay covers the kill feed for much of the late match."
+            "note": "Team The Tough Shells. A performance overlay covers the kill feed for much of the late match.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -68938,7 +69177,8 @@
               "Gateway"
             ],
             "round": "Round 1",
-            "note": "Team The Live Wires. The match ends as our last cashout completes."
+            "note": "Team The Live Wires. The match ends as our last cashout completes.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -69289,7 +69529,8 @@
               "Gateway"
             ],
             "round": "Round 2",
-            "note": "Team The Live Wires."
+            "note": "Team The Live Wires.",
+            "variant": "Up Down Left Right"
           }
         },
         {
@@ -69498,7 +69739,8 @@
               "Gateway"
             ],
             "round": "Round 1",
-            "note": "Team The Ultra-Rares. Specialization changed from Evasive Dash (previous tournament) to Grappling Hook."
+            "note": "Team The Ultra-Rares. Specialization changed from Evasive Dash (previous tournament) to Grappling Hook.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -69791,7 +70033,8 @@
               "Gateway"
             ],
             "round": "Round 2",
-            "note": "Team The Ultra-Rares. No team wipes of ours this round."
+            "note": "Team The Ultra-Rares. No team wipes of ours this round.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -70148,7 +70391,8 @@
               "Gateway"
             ],
             "round": "Final",
-            "note": "Team The Ultra-Rares. The other team never held a cashout (no Attacks). The match ends as our second cashout fills."
+            "note": "Team The Ultra-Rares. The other team never held a cashout (no Attacks). The match ends as our second cashout fills.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -70412,7 +70656,8 @@
             "unsure": [
               "gadgets"
             ],
-            "note": "Team The Mighty. Gadget names read from HUD text (Nullifier, Gateway, H+ Infuser); icons not matched one by one."
+            "note": "Team The Mighty. Gadget names read from HUD text (Nullifier, Gateway, H+ Infuser); icons not matched one by one.",
+            "variant": "Duck and Cover"
           }
         },
         {
@@ -70761,7 +71006,8 @@
             "unsure": [
               "gadgets"
             ],
-            "note": "Team The Mighty. Same kit as Round 1 (HUD text). AKM/Defibrillator in the HUD only while spectating a teammate."
+            "note": "Team The Mighty. Same kit as Round 1 (HUD text). AKM/Defibrillator in the HUD only while spectating a teammate.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -71075,7 +71321,8 @@
             "unsure": [
               "gadgets"
             ],
-            "note": "Team The Mighty. Same kit as Rounds 1-2 (HUD text; H+ Infuser read only twice here). Reached $50,000 at ~8297; TOURNAMENT WINNERS banner 8311."
+            "note": "Team The Mighty. Same kit as Rounds 1-2 (HUD text; H+ Infuser read only twice here). Reached $50,000 at ~8297; TOURNAMENT WINNERS banner 8311.",
+            "variant": "Suspended Structures"
           }
         },
         {
@@ -71365,7 +71612,8 @@
             "unsure": [
               "gadgets"
             ],
-            "note": "Team The Ultra-Rares. Same kit as tournament 4 (HUD text). Wiped by The Vogues at 8990 while their stolen cashout was taken back; knocked out 8993."
+            "note": "Team The Ultra-Rares. Same kit as tournament 4 (HUD text). Wiped by The Vogues at 8990 while their stolen cashout was taken back; knocked out 8993.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -71747,15 +71995,21 @@
             "unsure": [
               "gadgets"
             ],
-            "note": "Team The Tough Shells. Weapon now M11 (ARN-220 in tournaments 4-5); first gadget slot changed to Sonar Grenade (HUD text). Gateway and H+ Infuser inferred from the unchanged slot icons."
+            "note": "Team The Tough Shells. Weapon now M11 (ARN-220 in tournaments 4-5); first gadget slot changed to Sonar Grenade (HUD text). Gateway and H+ Infuser inferred from the unchanged slot icons.",
+            "variant": "Standard Issue"
           }
         },
         {
           "id": "mx9pxbha2380388",
           "t": 9143,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Nozomi-Citadel.webp"
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwv686hfilgbw"
+          },
+          "photos": [
+            "mxb9ubtnbdo3b.jpg"
+          ]
         },
         {
           "id": "mx9pxbha239f3fe",
@@ -71786,8 +72040,13 @@
           "id": "mx9pxbha242335a",
           "t": 9252,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Nozomi-Citadel.webp"
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwv686hfvruns"
+          },
+          "photos": [
+            "mxb9v59x0fo3a.jpg"
+          ]
         },
         {
           "id": "mx9pxbha2436d89",
@@ -71802,13 +72061,16 @@
           "t": 9288,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Nozomi-Citadel.webp",
           "end": 9308,
           "why": "stolen",
           "predicted": {
             "map": "Nozomi-Citadel.webp",
             "poi": "mwmkanzy6ng7o",
             "why": "By look: the first 18 s look most like the 4 linked frames of Cashout Station 1 (0.66); next Cashout Station 6 (0.72). A guess, with a clear lead. Only 4 of the map's 13 stations are linked anywhere; the rest can't be guessed."
+          },
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmkanzy6ng7o"
           }
         },
         {
@@ -71820,7 +72082,8 @@
           "why": "we took a hit (defend start): health 175 -> 103",
           "predicted": {
             "t": 9288
-          }
+          },
+          "verdict": "right"
         },
         {
           "id": "mx9pxbha245c0a9",
@@ -72013,7 +72276,8 @@
               "Healing Emitter"
             ],
             "round": "Round 1",
-            "note": "Team The Boundless. Switched to Heavy for this tournament (HUD icons and names)."
+            "note": "Team The Boundless. Switched to Heavy for this tournament (HUD icons and names).",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -72290,7 +72554,8 @@
               "Healing Emitter"
             ],
             "round": "Round 2",
-            "note": "Team The Boundless. Weapon changed to ShAK-50 (Lewis Gun in Round 1); gadgets unchanged. Our last cashout ($18,000) completed at the round's end, 11287; knocked out in 3rd."
+            "note": "Team The Boundless. Weapon changed to ShAK-50 (Lewis Gun in Round 1); gadgets unchanged. Our last cashout ($18,000) completed at the round's end, 11287; knocked out in 3rd.",
+            "variant": "Standard Issue"
           }
         },
         {
