@@ -171,7 +171,7 @@
 1:52:06 Enemy Team Wiped
 1:52:07 Team Started Cashout
 1:52:07 Cashout Defend
-1:52:11 Enemy Appears
+1:52:18 Enemy Appears
 1:53:09 Enemy Team Wiped
 1:53:20 Enemy Appears
 1:54:17 Cashout Complete
@@ -188,7 +188,7 @@
 1:57:30 Team Opened Vault
 1:57:42 Team Started Cashout
 1:57:42 Cashout Defend
-1:57:46 Enemy Appears
+1:58:22 Enemy Appears
 1:59:25 Enemy Team Wiped
 1:59:46 Enemy Appears
 1:59:52 Cashout Complete
@@ -199,7 +199,7 @@
 2:02:30 Cashout Attack
 2:03:41 Team Stole a Cashout
 2:03:41 Cashout Defend
-2:04:12 Enemy Appears
+2:04:15 Enemy Appears
 2:04:40 Cashout Complete
 2:05:03 Team Opened Vault
 2:05:41 Cashout Attack
@@ -209,12 +209,12 @@
 2:08:11 Team Opened Vault
 2:08:27 Team Started Cashout
 2:08:27 Cashout Defend
-2:08:29 Enemy Appears
+2:08:35 Enemy Appears
 2:08:42 Cashout Attack
 2:09:15 Enemy Team Wiped
 2:09:34 Team Stole a Cashout
 2:09:34 Cashout Defend
-2:09:39 Enemy Appears
+2:10:11 Enemy Appears
 2:10:37 Cashout Complete
 2:10:37 Finish
 2:12:10 Start

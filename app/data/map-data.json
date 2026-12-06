@@ -19439,7 +19439,8 @@
           "gridPos": {
             "x": 946.3,
             "y": 1084.3
-          }
+          },
+          "variant": "suspended_structures"
         },
         {
           "id": "mwqrs92a7cp4q",
@@ -19568,7 +19569,8 @@
           "gridPos": {
             "x": 1003.1,
             "y": 2531.7
-          }
+          },
+          "variant": "suspended_structures"
         },
         {
           "id": "mwqsboynsyny9",
@@ -19626,7 +19628,8 @@
           "gridPos": {
             "x": 2486.8,
             "y": 728.2
-          }
+          },
+          "variant": "suspended_structures"
         },
         {
           "id": "mwv686y62qzd9",
@@ -20449,6 +20452,85 @@
           "gridPos": {
             "x": 2834.6,
             "y": 2205.4
+          }
+        },
+        {
+          "id": "mxb7u0zamjs7t",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2693.6,
+            "y": 2074.6
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2784.7,
+            "y": 1287.7
+          }
+        },
+        {
+          "id": "mxb81m6q77vpx",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 788.4,
+            "y": 1122.8
+          },
+          "children": [],
+          "gridPos": {
+            "x": 979.5,
+            "y": 2417.7
+          }
+        },
+        {
+          "id": "mxb8hlzkxwtkf",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 3812,
+            "y": 1413.9
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3961.2,
+            "y": 1838.2
+          }
+        },
+        {
+          "id": "mxb8nw3raulbi",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2224.2,
+            "y": 995.3
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2420.9,
+            "y": 2407
+          }
+        },
+        {
+          "id": "mxb914bpwy83f",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2276,
+            "y": 502.5
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2519.7,
+            "y": 2892.6
+          },
+          "variant": "suspended_structures"
+        },
+        {
+          "id": "mxb9lvmlq1nt2",
+          "type": "spawn",
+          "imagePos": {
+            "x": 3314,
+            "y": 343.2
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3568.1,
+            "y": 2951.7
           }
         }
       ],
@@ -68299,7 +68381,7 @@
       "author": "MatoTM",
       "authorUrl": "https://www.twitch.tv/matotm",
       "creator": "matotm",
-      "map": "Skyway Stadium.webp",
+      "map": "Monaco.webp",
       "duration": 11371,
       "timestamps": [
         {
@@ -70337,8 +70419,13 @@
           "id": "mx9pxbha146ee09",
           "t": 6688,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Monaco.webp"
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwv686y6pk2n9"
+          },
+          "photos": [
+            "mxb7s7awaraft.jpg"
+          ]
         },
         {
           "id": "mx9pxbha1473f50",
@@ -70361,25 +70448,53 @@
           "t": 6727,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Monaco.webp",
           "end": 6857,
           "why": "complete",
           "predicted": {
             "map": "Monaco.webp",
             "poi": "mx9h7mx4kcyuq",
             "why": "By look: the first 18 s look most like the 14 linked frames of Cashout Station 11 (0.56); next Cashout Station 10 (0.57). A weak guess. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
-          }
+          },
+          "howFound": {
+            "clues": [
+              "zone"
+            ],
+            "moments": [
+              6725.2
+            ],
+            "note": "1:52:05, the construction zone is on the left and the player is facing south.\nthe cashout station is between the construction zone and shopping district.\nthe player is most likely located at x 2971, y 1924"
+          },
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mxb7u0zamjs7t"
+          },
+          "photos": [
+            "mxb7wdezwgo30.jpg"
+          ]
         },
         {
           "id": "mxa6zyp20250661",
-          "t": 6731,
+          "t": 6738.8,
           "text": "Enemy Appears",
           "tag": "enemy_appears",
           "map": "Monaco.webp",
           "why": "health bar (defend start): 144,139,3 at 1012,728",
           "predicted": {
             "t": 6731
-          }
+          },
+          "howFound": {
+            "moments": [
+              6738.8
+            ],
+            "clues": [
+              "health_bar"
+            ],
+            "note": "orange health bar at 1:52:18 is the correct timestamp"
+          },
+          "photos": [
+            "mxb7xiciri88w.jpg"
+          ],
+          "verdict": "moved"
         },
         {
           "id": "mx9pxbha1503b33",
@@ -70398,6 +70513,10 @@
           "why": "kill feed (after enemy wipe): dom",
           "predicted": {
             "t": 6800.5
+          },
+          "verdict": "false",
+          "howFound": {
+            "note": "this is incorrect. no enemy appears 3 sec before or after this"
           }
         },
         {
@@ -70469,14 +70588,29 @@
           "t": 7016,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Monaco.webp",
           "end": 7037,
           "why": "after steal",
           "predicted": {
             "map": "Monaco.webp",
             "poi": "mx9h0qyw0667m",
             "why": "By look: the first 18 s look most like the 17 linked frames of Cashout Station 10 (0.60); next Cashout Station 11 (0.62). A weak guess. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
-          }
+          },
+          "howFound": {
+            "moments": [
+              7016
+            ],
+            "clues": [
+              "zone"
+            ],
+            "note": "1:56:56 the led wall on the left and circular shaping wall is a likely indicator that this is inside the royal plaza zone. \nMonaco had a recent map update so the vod view and ape squad map may differ."
+          },
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mxb81m6q77vpx"
+          },
+          "photos": [
+            "mxb81qa5xep77.jpg"
+          ]
         },
         {
           "id": "mxa6zyp20278a13",
@@ -70487,6 +70621,10 @@
           "why": "health bar (defend start): 151,147,34 at 1839,305",
           "predicted": {
             "t": 7028.5
+          },
+          "verdict": "false",
+          "howFound": {
+            "note": "no enemy was detected from this timestamp"
           }
         },
         {
@@ -70518,25 +70656,54 @@
           "t": 7062,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Monaco.webp",
           "end": 7192,
           "why": "complete",
           "predicted": {
             "map": "Monaco.webp",
             "poi": "mx9h7mx4kcyuq",
             "why": "By look: the first 18 s look most like the 14 linked frames of Cashout Station 11 (0.56); next Cashout Station 10 (0.59). A weak guess. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
-          }
+          },
+          "howFound": {
+            "clues": [
+              "landmark",
+              "zone"
+            ],
+            "moments": [
+              7065
+            ],
+            "note": "the fountain at 1:57:45 is the one in the forest zone. the fountain is located at x 2187, y 3105"
+          },
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mx9fb9m6csbnu"
+          },
+          "photos": [
+            "mxb8bw96jemuq.jpg"
+          ]
         },
         {
           "id": "mxa6zyp202878ff",
-          "t": 7066.5,
+          "t": 7102.2,
           "text": "Enemy Appears",
           "tag": "enemy_appears",
           "map": "Monaco.webp",
           "why": "kill feed (defend start): bouncycatwalk",
           "predicted": {
             "t": 7066.5
-          }
+          },
+          "howFound": {
+            "clues": [
+              "health_bar"
+            ],
+            "note": "purple health bar shows enemy is being attacked",
+            "moments": [
+              7102.2
+            ]
+          },
+          "photos": [
+            "mxb8db3syen6f.jpg"
+          ],
+          "verdict": "moved"
         },
         {
           "id": "mx9pxbha16446cd",
@@ -70555,6 +70722,10 @@
           "why": "health bar (after enemy wipe): 158,109,48 at 936,810",
           "predicted": {
             "t": 7186
+          },
+          "verdict": "false",
+          "howFound": {
+            "note": "no enemy. timestamp is not enemy appears"
           }
         },
         {
@@ -70597,8 +70768,10 @@
           "id": "mx9pxbha168d152",
           "t": 7293,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Monaco.webp"
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwv686y6pk2n9"
+          }
         },
         {
           "id": "mx9pxbha169f76e",
@@ -70630,25 +70803,54 @@
           "t": 7421,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Monaco.webp",
           "end": 7480,
           "why": "complete",
           "predicted": {
             "map": "Monaco.webp",
             "poi": "mx9gqg3m84tig",
             "why": "By look: the first 18 s look most like the 14 linked frames of Cashout Station 9 (0.67); next Cashout Station 6 (0.70). A weak guess. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
-          }
+          },
+          "howFound": {
+            "clues": [
+              "landmark",
+              "zone"
+            ],
+            "moments": [
+              7406.8
+            ],
+            "note": "2:03:26 player is jumping over an edge and into a building. the tree on the left is most likely the \"Pocket Park\" zone. the player's location is likely at x 3846, y 1975"
+          },
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mxb8hlzkxwtkf"
+          },
+          "photos": [
+            "mxb8l0q4j9o2x.jpg"
+          ]
         },
         {
           "id": "mxa6zyp203062c6",
-          "t": 7452.5,
+          "t": 7455.6,
           "text": "Enemy Appears",
           "tag": "enemy_appears",
           "map": "Monaco.webp",
           "why": "kill feed (defend start): cannywheel",
           "predicted": {
             "t": 7452.5
-          }
+          },
+          "howFound": {
+            "clues": [
+              "health_bar"
+            ],
+            "note": "do not use kill feed alone to set the timestamp for enemy appears.\n2:04:15 shows enemy's pink health bar. this is the correct timestamp for enemy appears.",
+            "moments": [
+              7455.6
+            ]
+          },
+          "photos": [
+            "mxb8mpinvlpu5.jpg"
+          ],
+          "verdict": "moved"
         },
         {
           "id": "mx9pxbha17358b2",
@@ -70719,25 +70921,54 @@
           "t": 7707,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Monaco.webp",
           "end": 7722,
           "why": "stolen",
           "predicted": {
             "map": "Monaco.webp",
             "poi": "mx9fpa3knef99",
             "why": "By look: the first 14 s look most like the 48 linked frames of Cashout Station 6 (0.65); next Cashout Station 8 (0.68). A weak guess. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
-          }
+          },
+          "howFound": {
+            "clues": [
+              "landmark",
+              "zone"
+            ],
+            "moments": [
+              7703.8
+            ],
+            "note": "2:08:23 tree on the right is likely the forest zone. the platform connecting two rooftops are at x 2532, y 2368. the balcony on the left is likely x 2410, y 2190. the players position is likely at x 2615, y 2441"
+          },
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mxb8nw3raulbi"
+          },
+          "photos": [
+            "mxb8pmguoryoo.jpg"
+          ]
         },
         {
           "id": "mxa6zyp203125bf",
-          "t": 7709.5,
+          "t": 7715,
           "text": "Enemy Appears",
           "tag": "enemy_appears",
           "map": "Monaco.webp",
           "why": "kill feed (defend start): xdomcannywheel",
           "predicted": {
             "t": 7709.5
-          }
+          },
+          "howFound": {
+            "clues": [
+              "health_bar"
+            ],
+            "moments": [
+              7715
+            ],
+            "note": "2:08:35 orange enemy health bar appears on the screen"
+          },
+          "photos": [
+            "mxb8qi1c94o02.jpg"
+          ],
+          "verdict": "moved"
         },
         {
           "id": "mx9pxbha18291ac",
@@ -70769,25 +71000,47 @@
           "t": 7774,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Monaco.webp",
           "end": 7837,
           "why": "complete",
           "predicted": {
             "map": "Monaco.webp",
             "poi": "mx9h7mx4kcyuq",
             "why": "By look: the first 18 s look most like the 14 linked frames of Cashout Station 11 (0.68); next Cashout Station 6 (0.69). A weak guess. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
+          },
+          "howFound": {
+            "clues": [
+              "other_event"
+            ],
+            "note": "2:08:27 team started cashout and cashout complete is at 2:10:37\nIt took about 2min 10sec for cashout to complete. If there are multiple cashout defend timestamps in this time interval, they are most likely the same cashout station."
+          },
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mxb8nw3raulbi"
           }
         },
         {
           "id": "mxa6zyp203231ee",
-          "t": 7779.5,
+          "t": 7811.9,
           "text": "Enemy Appears",
           "tag": "enemy_appears",
           "map": "Monaco.webp",
           "why": "kill feed (defend start): 1xrnastycannywheel",
           "predicted": {
             "t": 7779.5
-          }
+          },
+          "howFound": {
+            "clues": [
+              "health_bar"
+            ],
+            "note": "kill feed alone is not helpful. I need to see the enemy on the screen to know where they are located. pink enemy health bar shows enemy",
+            "moments": [
+              7811.9
+            ]
+          },
+          "photos": [
+            "mxb8vgugfv10e.jpg"
+          ],
+          "verdict": "moved"
         },
         {
           "id": "mx9pxbha18624f4",
@@ -70829,8 +71082,13 @@
           "id": "mx9pxbha189d1c3",
           "t": 7930,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Monaco.webp"
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwv686y6ph4n6"
+          },
+          "photos": [
+            "mxb8wi937ls3d.jpg"
+          ]
         },
         {
           "id": "mx9pxbha190817b",
@@ -70853,14 +71111,29 @@
           "t": 7977,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Monaco.webp",
           "end": 8016,
           "why": "stolen",
           "predicted": {
             "map": "Monaco.webp",
             "poi": "mwqs3nqmxpwzo",
             "why": "By look: the first 18 s look most like the 4 linked frames of Cashout Station 3 (0.71); next Cashout Station 6 (0.72). A weak guess. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
-          }
+          },
+          "howFound": {
+            "moments": [
+              7984.2
+            ],
+            "clues": [
+              "landmark"
+            ],
+            "note": "2:13:04 cashout station is on a suspended structure. players likely position is at x 2746, y 1865. yellow balcony is most likely x 2399, y 2150."
+          },
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mxb914bpwy83f"
+          },
+          "photos": [
+            "mxb991lbss6w0.jpg"
+          ]
         },
         {
           "id": "mxa6zyp2033e489",
@@ -70871,7 +71144,8 @@
           "why": "we took a hit (defend start): health 175 -> 127",
           "predicted": {
             "t": 7977
-          }
+          },
+          "verdict": "right"
         },
         {
           "id": "mx9pxbha19363ae",
@@ -70894,8 +71168,13 @@
           "id": "mx9pxbha195e91d",
           "t": 8045,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Monaco.webp"
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mxb9lvmlq1nt2"
+          },
+          "photos": [
+            "mxb9lx3v2r7ba.jpg"
+          ]
         },
         {
           "id": "mx9pxbha1963096",
@@ -70910,14 +71189,26 @@
           "t": 8090,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Monaco.webp",
           "end": 8097,
           "why": "complete",
           "predicted": {
             "map": "Monaco.webp",
             "poi": "mx9fpa3knef99",
             "why": "By look: the first 6 s look most like the 48 linked frames of Cashout Station 6 (0.70); next Cashout Station 8 (0.77). A guess, with a clear lead. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
-          }
+          },
+          "howFound": {
+            "moments": [
+              8065.8
+            ],
+            "note": "2:14:25 player sees yellow balcony most likely location of balcony is x 2399, y 2165. platform connecting two roofs in the middle is x 2534, y 2372. suspended structure on the right and forest zone on the right"
+          },
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mxb914bpwy83f"
+          },
+          "photos": [
+            "mxb96q85ar62z.jpg"
+          ]
         },
         {
           "id": "mxa6zyp2034a10a",
@@ -70928,6 +71219,10 @@
           "why": "kill feed (defend start): matotmxoomoo",
           "predicted": {
             "t": 8092.5
+          },
+          "verdict": "false",
+          "howFound": {
+            "note": "kill feed alone is not useful. I need to see the enemy on the screen."
           }
         },
         {
@@ -70975,8 +71270,13 @@
           "id": "mx9pxbha203b152",
           "t": 8203,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Monaco.webp"
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwv686y6uanq5"
+          },
+          "photos": [
+            "mxb9o0puwnofj.jpg"
+          ]
         },
         {
           "id": "mx9pxbha2040a82",
@@ -70991,14 +71291,26 @@
           "t": 8262,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Monaco.webp",
           "end": 8296,
           "why": "complete",
           "predicted": {
             "map": "Monaco.webp",
             "poi": "mx9gqg3m84tig",
             "why": "By look: the first 18 s look most like the 14 linked frames of Cashout Station 9 (0.65); next Cashout Station 6 (0.71). A guess, with a clear lead. Only 9 of the map's 11 stations are linked anywhere; the rest can't be guessed."
-          }
+          },
+          "howFound": {
+            "moments": [
+              8215.5
+            ],
+            "note": "2:16:55 large led wall. cashout station is on a suspended structure"
+          },
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqs3nqmxpwzo"
+          },
+          "photos": [
+            "mxb9p2re5ppum.jpg"
+          ]
         },
         {
           "id": "mxa6zyp20352e27",
@@ -71009,7 +71321,8 @@
           "why": "we took a hit (defend start): health 175 -> 80",
           "predicted": {
             "t": 8263.5
-          }
+          },
+          "verdict": "right"
         },
         {
           "id": "mx9pxbha206af3d",
