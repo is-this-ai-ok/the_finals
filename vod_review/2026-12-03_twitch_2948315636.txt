@@ -318,7 +318,7 @@
 2:51:22 Cashout Defend
 2:51:32 Enemy Appears
 2:51:52 Enemy Team Wiped
-2:52:18 Enemy Appears
+2:52:21 Enemy Appears
 2:53:01 Enemy Team Wiped
 2:53:06 Enemy Appears
 2:53:32 Cashout Complete
@@ -327,7 +327,7 @@
 2:54:10 Cashout Defend
 2:54:20 Enemy Appears
 2:55:07 Enemy Team Wiped
-2:56:03 Enemy Appears
+2:56:08 Enemy Appears
 2:56:12 Cashout Attack
 2:57:01 Enemy Team Wiped
 2:57:07 Finish

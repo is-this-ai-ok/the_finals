@@ -3774,6 +3774,71 @@
             "x": 2384.4,
             "y": 2572.9
           }
+        },
+        {
+          "id": "mxbaks0ah25on",
+          "type": "spawn",
+          "imagePos": {
+            "x": 3152.3,
+            "y": 490.6
+          },
+          "children": [],
+          "gridPos": {
+            "x": 4154.3,
+            "y": 3722.7
+          }
+        },
+        {
+          "id": "mxbanss5y3o0w",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 3856.8,
+            "y": 2275.2
+          },
+          "children": [],
+          "gridPos": {
+            "x": 4005.1,
+            "y": 1809.9
+          }
+        },
+        {
+          "id": "mxbawqf4o882f",
+          "type": "spawn",
+          "imagePos": {
+            "x": 2698.1,
+            "y": 3132.6
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2587.8,
+            "y": 1547.2
+          }
+        },
+        {
+          "id": "mxbay363cyi7o",
+          "type": "spawn",
+          "imagePos": {
+            "x": 3952.4,
+            "y": 1937.3
+          },
+          "children": [],
+          "gridPos": {
+            "x": 4239.2,
+            "y": 2071.7
+          }
+        },
+        {
+          "id": "mxbb081ed5y80",
+          "type": "spawn",
+          "imagePos": {
+            "x": 1140,
+            "y": 1366.8
+          },
+          "children": [],
+          "gridPos": {
+            "x": 1961.5,
+            "y": 3817.3
+          }
         }
       ],
       "imageSize": {
@@ -68654,7 +68719,7 @@
       "author": "MatoTM",
       "authorUrl": "https://www.twitch.tv/matotm",
       "creator": "matotm",
-      "map": "Nozomi-Citadel.webp",
+      "map": "Fangwai City.webp",
       "duration": 11371,
       "timestamps": [
         {
@@ -72391,8 +72456,13 @@
           "id": "mx9pxbha2647a6d",
           "t": 10050,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8gcyiqsnh52"
+          },
+          "photos": [
+            "mxbajpev6hja7.jpg"
+          ]
         },
         {
           "id": "mx9pxbha265ff1e",
@@ -72415,8 +72485,13 @@
           "id": "mx9pxbha2676521",
           "t": 10124,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mxbaks0ah25on"
+          },
+          "photos": [
+            "mxbakn92bfnot.jpg"
+          ]
         },
         {
           "id": "mx9pxbha268de80",
@@ -72439,14 +72514,20 @@
           "t": 10186,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 10238,
           "why": "complete",
           "predicted": {
             "map": "Fangwai City.webp",
             "poi": "mx9e225n1vqjd",
             "why": "By look: the first 18 s look most like the 14 linked frames of Cashout Station 21 (0.54); next Cashout Station 9 (0.65). A guess, with a clear lead."
-          }
+          },
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx9e225n1vqjd"
+          },
+          "photos": [
+            "mxbaltv31l9zc.jpg"
+          ]
         },
         {
           "id": "mx9pxbha2718406",
@@ -72465,7 +72546,16 @@
           "why": "health bar (after enemy wipe): 219,32,166 at 906,490",
           "predicted": {
             "t": 10228
-          }
+          },
+          "verdict": "right",
+          "howFound": {
+            "clues": [
+              "health_bar"
+            ]
+          },
+          "photos": [
+            "mxbamgyc3t8ox.jpg"
+          ]
         },
         {
           "id": "mx9pxbha272b4ca",
@@ -72496,14 +72586,30 @@
           "t": 10282,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 10412,
           "why": "complete",
           "predicted": {
             "map": "Fangwai City.webp",
             "poi": "mx8gka627jpk9",
             "why": "By look: the first 18 s look most like the 34 linked frames of Cashout Station 6 (0.61); next Cashout Station 9 (0.64). A weak guess."
-          }
+          },
+          "howFound": {
+            "moments": [
+              10276.8
+            ],
+            "note": "02:51:16 player is facing the temple from the west side. player is likely located at x 3699, y 1942",
+            "clues": [
+              "marker",
+              "landmark"
+            ]
+          },
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mxbanss5y3o0w"
+          },
+          "photos": [
+            "mxbanve9adk43.jpg"
+          ]
         },
         {
           "id": "mxa6zyp20438acb",
@@ -72514,7 +72620,16 @@
           "why": "health bar (defend start): 135,51,223 at 972,464",
           "predicted": {
             "t": 10292.5
-          }
+          },
+          "verdict": "right",
+          "howFound": {
+            "clues": [
+              "health_bar"
+            ]
+          },
+          "photos": [
+            "mxbaowmracyxi.jpg"
+          ]
         },
         {
           "id": "mx9pxbha2768cb9",
@@ -72526,14 +72641,27 @@
         },
         {
           "id": "mxa6zyp20445a05",
-          "t": 10338.5,
+          "t": 10341.3,
           "text": "Enemy Appears",
           "tag": "enemy_appears",
           "map": "Fangwai City.webp",
           "why": "kill feed (after enemy wipe): zschlegspivotalshieid",
           "predicted": {
             "t": 10338.5
-          }
+          },
+          "howFound": {
+            "clues": [
+              "health_bar"
+            ],
+            "note": "kill feed alone is not a great signal. need to see enemy on screen to locate enemy.\n02:52:21 clearly shows the orange enemy's healthbar",
+            "moments": [
+              10341.3
+            ]
+          },
+          "photos": [
+            "mxbaq3a2lqi0f.jpg"
+          ],
+          "verdict": "moved"
         },
         {
           "id": "mx9pxbha2773422",
@@ -72552,6 +72680,10 @@
           "why": "kill feed (after enemy wipe): pivotalshieldxdom",
           "predicted": {
             "t": 10386.5
+          },
+          "verdict": "false",
+          "howFound": {
+            "note": "enemy already appeared. this is a duplicate of the previous enemy appears timestamp"
           }
         },
         {
@@ -72583,14 +72715,30 @@
           "t": 10450,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 10572,
           "why": "stolen",
           "predicted": {
             "map": "Fangwai City.webp",
             "poi": "mx8gka627jpk9",
             "why": "By look: the first 18 s look most like the 34 linked frames of Cashout Station 6 (0.64); next Cashout Station 19 (0.64). A weak guess."
-          }
+          },
+          "howFound": {
+            "clues": [
+              "landmark",
+              "zone"
+            ],
+            "moments": [
+              10451.4
+            ],
+            "note": "02:54:11 escalator is a likely signal we are at the transfer station zone. players likely position is x 3262, y 3690"
+          },
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx9e225n1vqjd"
+          },
+          "photos": [
+            "mxbaruatuv8l2.jpg"
+          ]
         },
         {
           "id": "mxa6zyp204659d8",
@@ -72601,7 +72749,8 @@
           "why": "we took a hit (defend start): health 325 -> 193",
           "predicted": {
             "t": 10460.5
-          }
+          },
+          "verdict": "right"
         },
         {
           "id": "mx9pxbha2820dee",
@@ -72613,14 +72762,27 @@
         },
         {
           "id": "mxa6zyp204725e6",
-          "t": 10563.5,
+          "t": 10568.1,
           "text": "Enemy Appears",
           "tag": "enemy_appears",
           "map": "Fangwai City.webp",
           "why": "kill feed (after enemy wipe): pivotalshield",
           "predicted": {
             "t": 10563.5
-          }
+          },
+          "howFound": {
+            "clues": [
+              "health_bar"
+            ],
+            "moments": [
+              10568.1
+            ],
+            "note": "02:56:08 purple health bar is the more precise timestamp I need."
+          },
+          "photos": [
+            "mxbau21sdryeg.jpg"
+          ],
+          "verdict": "moved"
         },
         {
           "id": "mx9pxbha283a54d",
@@ -72669,8 +72831,13 @@
           "id": "mx9pxbha287ac09",
           "t": 10725,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mwkcpwsdecgm5"
+          },
+          "photos": [
+            "mxbauw58juv14.jpg"
+          ]
         },
         {
           "id": "mx9pxbha2886239",
@@ -72693,8 +72860,13 @@
           "id": "mx9pxbha2903b52",
           "t": 10803,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8p3nnt2ccfh"
+          },
+          "photos": [
+            "mxbavl7l2kre7.jpg"
+          ]
         },
         {
           "id": "mx9pxbha2911658",
@@ -72708,8 +72880,13 @@
           "id": "mx9pxbha292dbc4",
           "t": 10860,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8p3nnt2ccfh"
+          },
+          "photos": [
+            "mxbavsk8iihpt.jpg"
+          ]
         },
         {
           "id": "mx9pxbha293d025",
@@ -72731,8 +72908,13 @@
           "id": "mx9pxbha295cf08",
           "t": 10932,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mxbawqf4o882f"
+          },
+          "photos": [
+            "mxbaws3exxkc3.jpg"
+          ]
         },
         {
           "id": "mx9pxbha296697e",
@@ -72755,8 +72937,13 @@
           "id": "mx9pxbha2986222",
           "t": 11074,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mxbay363cyi7o"
+          },
+          "photos": [
+            "mxbay48ufjhy1.jpg"
+          ]
         },
         {
           "id": "mx9pxbha299f421",
@@ -72778,8 +72965,13 @@
           "id": "mx9pxbha3015d25",
           "t": 11150,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mxbb081ed5y80"
+          },
+          "photos": [
+            "mxbb0914wj8xc.jpg"
+          ]
         },
         {
           "id": "mx9pxbha30233f0",
@@ -72803,14 +72995,30 @@
           "t": 11188,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 11221,
           "why": "stolen",
           "predicted": {
             "map": "Fangwai City.webp",
             "poi": "mx8gka627jpk9",
             "why": "By look: the first 18 s look most like the 34 linked frames of Cashout Station 6 (0.60); next Cashout Station 10 (0.60). A weak guess."
-          }
+          },
+          "howFound": {
+            "moments": [
+              11189.7
+            ],
+            "note": "03:06:29 player is like at x 3456, y 3543. on top of the walkway facing the building.",
+            "clues": [
+              "landmark",
+              "zone"
+            ]
+          },
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx9e225n1vqjd"
+          },
+          "photos": [
+            "mxbb1dvcsnmcu.jpg"
+          ]
         },
         {
           "id": "mxa6zyp2048049e",
@@ -72821,7 +73029,11 @@
           "why": "health bar (defend start): 128,51,214 at 893,447",
           "predicted": {
             "t": 11189.8
-          }
+          },
+          "verdict": "right",
+          "photos": [
+            "mxbb2bhrfp6cn.jpg"
+          ]
         },
         {
           "id": "mx9pxbha3051af7",
@@ -72845,14 +73057,30 @@
           "t": 11275,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 11287,
           "why": "complete",
           "predicted": {
             "map": "Fangwai City.webp",
             "poi": "mx8gka627jpk9",
             "why": "By look: the first 12 s look most like the 34 linked frames of Cashout Station 6 (0.68); next Cashout Station 10 (0.70). A weak guess."
-          }
+          },
+          "howFound": {
+            "moments": [
+              11278.3
+            ],
+            "note": "03:07:58 walkway and stair with red wall on the right places the player at x 3313, y 3952",
+            "clues": [
+              "marker",
+              "landmark"
+            ]
+          },
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx9e225n1vqjd"
+          },
+          "photos": [
+            "mxbb31vrec8dn.jpg"
+          ]
         },
         {
           "id": "mxa6zyp2049a4f7",
