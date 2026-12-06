@@ -15009,6 +15009,32 @@
             "y": 1780.3
           },
           "children": []
+        },
+        {
+          "id": "mxb3v1hw62yun",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 1833.1,
+            "y": 675.1
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3632.9,
+            "y": 675.1
+          }
+        },
+        {
+          "id": "mxb71ddjm1k92",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 4080.6,
+            "y": 2513.1
+          },
+          "children": [],
+          "gridPos": {
+            "x": 1385.4,
+            "y": 2513.1
+          }
         }
       ],
       "imageSize": {
@@ -68247,7 +68273,7 @@
       "author": "MatoTM",
       "authorUrl": "https://www.twitch.tv/matotm",
       "creator": "matotm",
-      "map": "Monaco.webp",
+      "map": "Skyway Stadium.webp",
       "duration": 11371,
       "timestamps": [
         {
@@ -68811,8 +68837,13 @@
           "id": "mx9pxbha0452777",
           "t": 3042,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Skyway Stadium.webp"
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mwb4l0qkhqb67"
+          },
+          "photos": [
+            "mxb3ot7ml41cr.jpg"
+          ]
         },
         {
           "id": "mx9pxbha04699bc",
@@ -68835,14 +68866,30 @@
           "t": 3118,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Skyway Stadium.webp",
           "end": 3248,
           "why": "complete",
           "predicted": {
             "map": "Skyway Stadium.webp",
             "poi": null,
             "why": "Only Cashout Station 1 is linked on Skyway Stadium in any VOD, so a guess by look would always be Cashout Station 1: no guess."
-          }
+          },
+          "howFound": {
+            "moments": [
+              3131.7
+            ],
+            "clues": [
+              "landmark",
+              "zone"
+            ],
+            "note": "in 0:52:11, the blue building on the north looks like the open office zone. player is placed on the roof of the estate zone."
+          },
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mwbjhzzzt3q7y"
+          },
+          "photos": [
+            "mxb3rl5ws5j8a.jpg"
+          ]
         },
         {
           "id": "mxa6zyp200516bf",
@@ -68853,7 +68900,8 @@
           "why": "health bar (defend start): 125,52,218 at 910,500",
           "predicted": {
             "t": 3135
-          }
+          },
+          "verdict": "right"
         },
         {
           "id": "mx9pxbha049fdf7",
@@ -68900,14 +68948,30 @@
           "t": 3300,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Skyway Stadium.webp",
           "end": 3430,
           "why": "complete",
           "predicted": {
             "map": "Skyway Stadium.webp",
             "poi": null,
             "why": "Only Cashout Station 1 is linked on Skyway Stadium in any VOD, so a guess by look would always be Cashout Station 1: no guess."
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "landmark"
+            ],
+            "moments": [
+              3297.2
+            ],
+            "note": "on 0:54:57, player is ziplining through yellow and white striped roof tents. This is inside the market district and most likely on x 3383, y 479\n\nthe zipline is entering into the building on the east side of yellow/white stripe roof tents."
+          },
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mxb3v1hw62yun"
+          },
+          "photos": [
+            "mxb3vz6ohk9ux.jpg"
+          ]
         },
         {
           "id": "mxa6zyp2006cef0",
@@ -68918,7 +68982,8 @@
           "why": "we took a hit (defend start): health 175 -> 16",
           "predicted": {
             "t": 3330.5
-          }
+          },
+          "verdict": "right"
         },
         {
           "id": "mx9pxbha055cbdb",
@@ -68937,6 +69002,12 @@
           "why": "health bar (after enemy wipe): 131,52,224 at 862,544",
           "predicted": {
             "t": 3386.8
+          },
+          "verdict": "right",
+          "howFound": {
+            "clues": [
+              "health_bar"
+            ]
           }
         },
         {
@@ -68983,6 +69054,9 @@
             "map": "Skyway Stadium.webp",
             "poi": null,
             "why": "Only Cashout Station 1 is linked on Skyway Stadium in any VOD, so a guess by look would always be Cashout Station 1: no guess."
+          },
+          "howFound": {
+            "note": "I have no clue where the cashout station is"
           }
         },
         {
@@ -68994,6 +69068,12 @@
           "why": "health bar (defend start): 202,32,151 at 959,466",
           "predicted": {
             "t": 3504
+          },
+          "verdict": "right",
+          "howFound": {
+            "clues": [
+              "health_bar"
+            ]
           }
         },
         {
@@ -69018,14 +69098,30 @@
           "t": 3590,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Skyway Stadium.webp",
           "end": 3623,
           "why": "complete",
           "predicted": {
             "map": "Skyway Stadium.webp",
             "poi": null,
             "why": "Only Cashout Station 1 is linked on Skyway Stadium in any VOD, so a guess by look would always be Cashout Station 1: no guess."
-          }
+          },
+          "howFound": {
+            "clues": [
+              "landmark",
+              "zone"
+            ],
+            "moments": [
+              3574.8
+            ],
+            "note": "0:59:34 shows the player jumping into open office. the player is most like located around x 1751, y 1815 and facing inside the open office."
+          },
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mwb4zi1j9xkpo"
+          },
+          "photos": [
+            "mxb42aydpk262.jpg"
+          ]
         },
         {
           "id": "mxa6zyp2009b2cd",
@@ -69036,7 +69132,16 @@
           "why": "health bar (defend start): 206,109,29 at 1210,460",
           "predicted": {
             "t": 3592
-          }
+          },
+          "verdict": "right",
+          "howFound": {
+            "clues": [
+              "health_bar"
+            ]
+          },
+          "photos": [
+            "mxb42l1yeq3xg.jpg"
+          ]
         },
         {
           "id": "mx9pxbha0643665",
@@ -69083,8 +69188,13 @@
           "id": "mx9pxbha068674b",
           "t": 3742,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Skyway Stadium.webp"
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mwb4l0qkhqb67"
+          },
+          "photos": [
+            "mxb42veiazpnq.jpg"
+          ]
         },
         {
           "id": "mx9pxbha0694bc7",
@@ -69106,8 +69216,13 @@
           "id": "mx9pxbha071dae8",
           "t": 3806,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Skyway Stadium.webp"
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mwbjhem986q8x"
+          },
+          "photos": [
+            "mxb435fx52wy0.jpg"
+          ]
         },
         {
           "id": "mx9pxbha072d0db",
@@ -69130,8 +69245,13 @@
           "id": "mx9pxbha0749eb6",
           "t": 3878,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Skyway Stadium.webp"
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mwbjhem986q8x"
+          },
+          "photos": [
+            "mxb43jmgswwav.jpg"
+          ]
         },
         {
           "id": "mx9pxbha075d7c4",
@@ -69153,8 +69273,13 @@
           "id": "mx9pxbha0779855",
           "t": 4045,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Skyway Stadium.webp"
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mwv687gipkogb"
+          },
+          "photos": [
+            "mxb44irowvvor.jpg"
+          ]
         },
         {
           "id": "mx9pxbha0789fea",
@@ -69186,14 +69311,27 @@
           "t": 4136,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Skyway Stadium.webp",
           "end": 4265,
           "why": "complete",
           "predicted": {
             "map": "Skyway Stadium.webp",
             "poi": null,
             "why": "Only Cashout Station 1 is linked on Skyway Stadium in any VOD, so a guess by look would always be Cashout Station 1: no guess."
-          }
+          },
+          "howFound": {
+            "moments": [
+              4093.6,
+              4095.9
+            ],
+            "note": "1:08:13 shows office equipments and most likely inside the open office. possible location x 1498, y 2191\n\n1:08:15 shows suspended structure and cashout station is on the suspended structure"
+          },
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mxb71ddjm1k92"
+          },
+          "photos": [
+            "mxb72rqsyz8cu.jpg"
+          ]
         },
         {
           "id": "mxa6zyp20106def",
@@ -69204,6 +69342,13 @@
           "why": "kill feed (defend start): denyynotbubbaatrendysoup",
           "predicted": {
             "t": 4136.5
+          },
+          "verdict": "right",
+          "howFound": {
+            "clues": [
+              "hit"
+            ],
+            "note": "kill feed alone is not useful. I need to see the enemy on screen.\nIn this case, the enemy's healthbar does not appear. However, the player got it."
           }
         },
         {
