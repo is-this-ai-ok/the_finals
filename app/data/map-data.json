@@ -68566,7 +68566,6 @@
           "t": 2241,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Monaco.webp",
           "end": 2276,
           "why": "complete",
           "predicted": {
@@ -68582,7 +68581,14 @@
               "landmark"
             ],
             "note": "in 0:37:47, the wall is most likely"
-          }
+          },
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mxb30m7h5b1sz"
+          },
+          "photos": [
+            "mxb30g2qcoamq.jpg"
+          ]
         },
         {
           "id": "mxa6zyp20032c39",
