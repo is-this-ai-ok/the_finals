@@ -62,8 +62,17 @@ TAB=$(supacode tab new --background --title "download <creator> <id>" \
 - **Separate commands:** write each tab's command out in full. Don't build them in a zsh loop with
   word splitting; that broke two downloads before.
 - **Checking for completion:** `ps` is blocked, so check that the `file` exists, has no
-  `.part`/`.temp` siblings, and that `ffprobe` gives the expected duration. A background wait
+  `.part`/`.temp` siblings, and that `ffprobe` gives about the probe's length (yt-dlp's Twitch
+  length can be a minute too long; `merge` stores the file's). A background wait
   loop (`run_in_background`) notifies you when it's done.
+- **Twitch fixup:** after `100%`, yt-dlp logs `[FixupM3u8]` and remuxes into `<file>.temp.mp4`
+  (a few minutes for 25 GB). The `.mp4` already probes fine then, so also wait until the
+  `.temp.mp4` is gone. Closing the tab earlier kills the remux; if that happens, delete the temp
+  file and run `ffmpeg -i X.mp4 -map 0 -dn -ignore_unknown -c copy -bsf:a aac_adtstoasc -f mp4
+  X.temp.mp4 && mv X.temp.mp4 X.mp4` in a tab.
+- **Timeline at 0:** `vod.py download` rewrites the file to start at 0 when it doesn't (MatoTM's
+  started at 62 s, which put every tag 62 s early in the app). After a hand remux, or if the tab
+  died, check `ffprobe -show_entries format=start_time` and run `vod.py zero <file>` if it isn't 0.
 - **Close the tab** once its download is done.
 - **Logo:** for Twitch, run `vod.py avatar "<link>"` (it needs `static-cdn.jtvnw.net`). For
   YouTube, ask the user for a logo, or reuse the existing `vod_review/logos/<creator>.png`. The
@@ -107,6 +116,11 @@ python3 .claude/skills/tag-vod/scripts/vod.py combine OUT/tags.json OUT/part*.js
   cp OUT/tags.json vod_review/<key without .mp4>.tags.json   # keep a copy next to the VODs
   python3 .claude/skills/tag-vod/scripts/vod.py merge OUT/tags.json "<link>"
   ```
+- **Then fill the arena variants** the taggers left out (a few frames before each Start, about
+  1 s a match; one read only once is marked unsure, one already set is kept):
+  ```sh
+  python3 .claude/skills/tag-vod/scripts/vod.py variants "<key>"
+  ```
 - **A VOD that's already in the app** (tagged before these events existed, or a re-run): use
   `update` instead of `merge`, with the VOD's key in `map-data.json`:
   ```sh
@@ -118,6 +132,11 @@ python3 .claude/skills/tag-vod/scripts/vod.py combine OUT/tags.json OUT/part*.js
   A spawn within 15 s of an existing Spawn isn't added again. Running it twice adds nothing.
   The structure for such a VOD can come straight from its Start/Finish pairs, so there's no
   `vod-mapper` pass.
+- **The app's clock:** `merge` and `update` first run the check behind `vod.py check`, and refuse
+  if the video doesn't start at 0 (every tag would show up early in the app) or a tag is after its
+  end. `merge` saves the file's real length as `duration` (yt-dlp's Twitch length can be wrong:
+  62 s too long for MatoTM). Then seek the app's video (headless Chrome on a copy of the app) to
+  one Spawn and one Finish and check they land on the drop-in and the banner.
 - **Open tabs:** `merge` and `update` write `app/data/map-data.json` directly. The server notices
   (it compares the file with what it last wrote) and refuses the next save from a tab loaded
   before that ("Reload the page"), so a tab can't undo the change. Tell the user to reload the app
@@ -126,6 +145,35 @@ python3 .claude/skills/tag-vod/scripts/vod.py combine OUT/tags.json OUT/part*.js
 - **Check the server serves it:** `curl -s localhost:5174/api/data` should include the key with
   the expected number of timestamps. If the server isn't running, start it in a Supacode tab
   (`node app/server.js`).
+
+## 5b. Second pass: Enemy Appears (after the VOD is merged)
+
+Needs the combined `OUT/tags.json` and the taggers' OCR TSVs (`OUT/tagger*/*.tsv`). Run it in a
+Supacode tab (about 3 min per match):
+```sh
+python3 .claude/skills/tag-vod/scripts/enemy-appears.py <file> OUT/tags.json OUT/ea.json \
+  --ids OUT/structure.json --ocr 'OUT/tagger*/*.tsv' --shots OUT/ea_shots
+python3 .claude/skills/tag-vod/scripts/vod.py update OUT/ea.json "<key>" --dry-run   # then without
+cp OUT/ea.json vod_review/<key without .mp4>.enemy-appears.json
+```
+It cuts every Cashout Defend at its enemy wipes and our wipes, and gives each stretch at most one
+Enemy Appears (the rules are in `conventions.md`). Look at a few of `OUT/ea_shots` before the update.
+`vod.py` keeps each one's detected time as `predicted: { t }`. In VOD Review the user marks it
+✓ right, moves it to the real first sighting (`verdict: moved`) or marks ✗ no enemy (`false`), and
+ticks "How I spotted it" (`howFound`). `enemy-appears.py report <key> --frames DIR` reads that
+back: precision and timing per source (health bar / hit / kill feed), clues, and the misses (the
+user's own Enemy-linked timestamps in a Defend), with a frame of each wrong one and clue moment.
+
+**Linking the rest of a cashout's events:** once the user has linked some events to stations,
+`vod.py propagate <key> --dry-run` shows what else in each cashout's chain it would link to the same
+station (ask before running it without `--dry-run`).
+
+**Predicted stations:** `station.py predict <key>` writes one guess per unlinked Cashout Defend
+(`predicted: { map, poi, why }`): the station its chain is linked to, else the nearest by look
+(feature prints against every linked station event on that map; weak). The user sees it in VOD
+Review, links the actual station and fills in "How I found it" (`howFound`). `station.py report
+<key> --frames DIR` reads that back: hits / misses, clues, and a frame of every clue moment.
+The first run on a map takes minutes (reference frames); later runs use `~/.cache/tag-vod/station/`.
 
 ## 6. Report
 

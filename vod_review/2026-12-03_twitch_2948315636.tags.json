@@ -1,0 +1,1793 @@
+{
+ "matches": [
+  {
+   "start": 1382,
+   "finish": 1999,
+   "map": "Monaco.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Nullifier",
+     "H+ Infuser",
+     "Gateway"
+    ],
+    "round": "Round 1",
+    "note": "Team The Tough Shells. Pre-match loadout screen showed M11 with ARN-220 in reserve; the in-match HUD shows ARN-220 throughout."
+   },
+   "events": [
+    {
+     "t": 1382,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 1433,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 1458,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 1463,
+     "end": 1521,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 1526,
+     "end": 1544,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 1530,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 1553,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 1567,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 1624,
+     "end": 1646,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 1636,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 1646,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 1646,
+     "end": 1741,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 1714,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 1741,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 1741,
+     "end": 1754,
+     "type": "cashout_attack",
+     "why": "near station (frames: marker 41m then 14m)"
+    },
+    {
+     "t": 1860,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 1860,
+     "end": 1990,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 1988,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 1990,
+     "end": 1996,
+     "type": "cashout_attack",
+     "why": "after steal"
+    }
+   ]
+  },
+  {
+   "start": 2087,
+   "finish": 2649,
+   "map": "Monaco.webp",
+   "result": "4th place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Nullifier",
+     "H+ Infuser",
+     "Gateway"
+    ],
+    "round": "Round 2",
+    "note": "Team The Tough Shells. A performance overlay covers the kill feed for much of the late match."
+   },
+   "events": [
+    {
+     "t": 2087,
+     "type": "spawn",
+     "why": "match start (timer 9:24 at 2091)"
+    },
+    {
+     "t": 2101,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 2128,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 2146,
+     "end": 2241,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 2154,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 2241,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2241,
+     "end": 2276,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 2276,
+     "type": "cashout_complete",
+     "why": "scoreboard (our + $8,000 added to our total, no pop-up read)"
+    },
+    {
+     "t": 2277,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 2303,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 2320,
+     "end": 2438,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 2438,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2438,
+     "end": 2450,
+     "type": "cashout_defend",
+     "why": "stolen (scoreboard: orange team's total jumped by the $12,000 at 2450)"
+    },
+    {
+     "t": 2448,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 2473,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 2488,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 2514,
+     "end": 2643,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 2581,
+     "type": "team_wipe_ours",
+     "why": "scoreboard countdown + TEAM RESPAWNING (kill feed covered)"
+    },
+    {
+     "t": 2608,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 2642,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 3042,
+   "finish": 3623,
+   "map": "Skyway Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "M11",
+    "gadgets": [
+     "Nullifier",
+     "H+ Infuser",
+     "Gateway"
+    ],
+    "round": "Round 1",
+    "note": "Team The Live Wires. The match ends as our last cashout completes."
+   },
+   "events": [
+    {
+     "t": 3042,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 3058,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 3118,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3118,
+     "end": 3248,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 3196,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3248,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 3272,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3286,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 3300,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3300,
+     "end": 3430,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 3352,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3415,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3430,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 3483,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + MatoTM kills in feed"
+    },
+    {
+     "t": 3493,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3493,
+     "end": 3535,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 3535,
+     "end": 3590,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 3590,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3590,
+     "end": 3623,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 3615,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 3623,
+     "type": "cashout_complete",
+     "why": "scoreboard (+$18,000 added at 3623, no pop-up read)"
+    }
+   ]
+  },
+  {
+   "start": 3742,
+   "finish": 4374,
+   "map": "Skyway Stadium.webp",
+   "result": "3rd place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "M11",
+    "gadgets": [
+     "Nullifier",
+     "H+ Infuser",
+     "Gateway"
+    ],
+    "round": "Round 2",
+    "note": "Team The Live Wires."
+   },
+   "events": [
+    {
+     "t": 3742,
+     "type": "spawn",
+     "why": "match start (timer 9:28)"
+    },
+    {
+     "t": 3755,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 3781,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 3806,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 3814,
+     "end": 3944,
+     "type": "cashout_attack",
+     "why": "2+ other bars to 3906, then near station ($8000 marker 2-6 m) until that bar went"
+    },
+    {
+     "t": 3853,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 3878,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 3930,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 4019,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 4045,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 4045,
+     "end": 4076,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 4108,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 4136,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4136,
+     "end": 4265,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 4265,
+     "type": "cashout_complete",
+     "why": "scoreboard (our +$18,000 added to our total at 4265, no pop-up read)"
+    },
+    {
+     "t": 4313,
+     "end": 4371,
+     "type": "cashout_attack",
+     "why": "near station ($18000 marker 22-50 m; borderline)"
+    }
+   ]
+  },
+  {
+   "start": 4688,
+   "finish": 5231,
+   "map": "Fangwai City.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Grappling Hook",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Nullifier",
+     "H+ Infuser",
+     "Gateway"
+    ],
+    "round": "Round 1",
+    "note": "Team The Ultra-Rares. Specialization changed from Evasive Dash (previous tournament) to Grappling Hook."
+   },
+   "events": [
+    {
+     "t": 4688,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 4699,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 4738,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4738,
+     "end": 4868,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 4812,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 4868,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 4869,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 4889,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 4907,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4907,
+     "end": 5005,
+     "type": "cashout_defend",
+     "why": "stolen (scoreboard: orange row took our +$12,000)"
+    },
+    {
+     "t": 4933,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 5005,
+     "end": 5020,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 5020,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5020,
+     "end": 5037,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 5037,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 5049,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 5065,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 5089,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 5101,
+     "end": 5197,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    }
+   ]
+  },
+  {
+   "start": 5349,
+   "finish": 5875,
+   "map": "Fangwai City.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Grappling Hook",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Nullifier",
+     "H+ Infuser",
+     "Gateway"
+    ],
+    "round": "Round 2",
+    "note": "Team The Ultra-Rares. No team wipes of ours this round."
+   },
+   "events": [
+    {
+     "t": 5349,
+     "type": "spawn",
+     "why": "match start (timer 9:28)"
+    },
+    {
+     "t": 5364,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 5401,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5401,
+     "end": 5531,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 5430,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 5487,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 5531,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 5553,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 5566,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5566,
+     "end": 5675,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 5591,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5664,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Vogues), scoreboard countdown"
+    },
+    {
+     "t": 5675,
+     "end": 5719,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 5721,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 5742,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5742,
+     "end": 5754,
+     "type": "cashout_defend",
+     "why": "stolen (frames: pink row took our +$18,000)"
+    },
+    {
+     "t": 5754,
+     "end": 5824,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 5816,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 5824,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5824,
+     "end": 5873,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 5873,
+     "type": "cashout_complete",
+     "why": "popup"
+    }
+   ]
+  },
+  {
+   "start": 5962,
+   "finish": 6356,
+   "map": "Fangwai City.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Grappling Hook",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Nullifier",
+     "H+ Infuser",
+     "Gateway"
+    ],
+    "round": "Final",
+    "note": "Team The Ultra-Rares. The other team never held a cashout (no Attacks). The match ends as our second cashout fills."
+   },
+   "events": [
+    {
+     "t": 5962,
+     "type": "spawn",
+     "why": "match start (timer 13:59)"
+    },
+    {
+     "t": 5970,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 6023,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 6023,
+     "end": 6143,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 6067,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 6121,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 6143,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 6166,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 6214,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 6236,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 6236,
+     "end": 6356,
+     "type": "cashout_defend",
+     "why": "complete (no banner; bar full at the finish)"
+    },
+    {
+     "t": 6300,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 6349,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 6356,
+     "type": "cashout_complete",
+     "why": "scoreboard (bar full as TOURNAMENT WINNERS shows, no pop-up read)"
+    }
+   ]
+  },
+  {
+   "start": 6688,
+   "finish": 7202,
+   "map": "Monaco.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Grappling Hook",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Nullifier",
+     "Gateway",
+     "H+ Infuser"
+    ],
+    "round": "Round 1",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "Team The Mighty. Gadget names read from HUD text (Nullifier, Gateway, H+ Infuser); icons not matched one by one."
+   },
+   "events": [
+    {
+     "t": 6688,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 6726,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 6727,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 6727,
+     "end": 6857,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 6789,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 6857,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 6873,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 6884,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 6907,
+     "end": 7016,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 6949,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 6974,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 7015,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 7016,
+     "type": "team_stole_cashout",
+     "why": "scoreboard (+$12,000 on our row at 7016; popup shows 7021)"
+    },
+    {
+     "t": 7016,
+     "end": 7037,
+     "type": "cashout_defend",
+     "why": "after steal"
+    },
+    {
+     "t": 7037,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 7050,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 7062,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 7062,
+     "end": 7192,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 7165,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 7192,
+     "type": "cashout_complete",
+     "why": "popup"
+    }
+   ]
+  },
+  {
+   "start": 7293,
+   "finish": 7837,
+   "map": "Monaco.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Grappling Hook",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Nullifier",
+     "Gateway",
+     "H+ Infuser"
+    ],
+    "round": "Round 2",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "Team The Mighty. Same kit as Round 1 (HUD text). AKM/Defibrillator in the HUD only while spectating a teammate."
+   },
+   "events": [
+    {
+     "t": 7293,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 7311,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 7350,
+     "end": 7421,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 7421,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 7421,
+     "end": 7480,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 7480,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 7503,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 7541,
+     "end": 7671,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 7570,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 7633,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 7659,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 7691,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 7707,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 7707,
+     "end": 7722,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 7722,
+     "end": 7774,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 7755,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 7774,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 7774,
+     "end": 7837,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 7837,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read)"
+    }
+   ]
+  },
+  {
+   "start": 7930,
+   "finish": 8311,
+   "map": "Monaco.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Grappling Hook",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Nullifier",
+     "Gateway",
+     "H+ Infuser"
+    ],
+    "round": "Final",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "Team The Mighty. Same kit as Rounds 1-2 (HUD text; H+ Infuser read only twice here). Reached $50,000 at ~8297; TOURNAMENT WINNERS banner 8311."
+   },
+   "events": [
+    {
+     "t": 7930,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 7942,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 7977,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 7977,
+     "end": 8016,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 8016,
+     "end": 8090,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 8020,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 8045,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 8090,
+     "type": "team_stole_cashout",
+     "why": "scoreboard (no pop-up read)"
+    },
+    {
+     "t": 8090,
+     "end": 8097,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 8097,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 8102,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 8123,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 8178,
+     "end": 8262,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 8185,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 8203,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 8262,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8262,
+     "end": 8296,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 8276,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 8296,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read)"
+    }
+   ]
+  },
+  {
+   "start": 8457,
+   "finish": 8993,
+   "map": "Skyway Stadium.webp",
+   "result": "6th place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Grappling Hook",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Nullifier",
+     "Gateway",
+     "H+ Infuser"
+    ],
+    "round": "Round 1",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "Team The Ultra-Rares. Same kit as tournament 4 (HUD text). Wiped by The Vogues at 8990 while their stolen cashout was taken back; knocked out 8993."
+   },
+   "events": [
+    {
+     "t": 8457,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 8465,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 8498,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8498,
+     "end": 8509,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 8502,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 8509,
+     "end": 8629,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 8528,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 8559,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 8585,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 8625,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 8629,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8629,
+     "end": 8633,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 8633,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 8648,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 8662,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8662,
+     "end": 8697,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 8680,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 8697,
+     "end": 8815,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 8706,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 8809,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 8832,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 8862,
+     "end": 8942,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 8942,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8942,
+     "end": 8988,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 8988,
+     "end": 8993,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 8990,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Vogues)"
+    }
+   ]
+  },
+  {
+   "start": 9143,
+   "finish": 9698,
+   "map": "Nozomi-Citadel.webp",
+   "result": "5th place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Grappling Hook",
+    "weapon": "M11",
+    "gadgets": [
+     "Sonar Grenade",
+     "Gateway",
+     "H+ Infuser"
+    ],
+    "round": "Round 1",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "Team The Tough Shells. Weapon now M11 (ARN-220 in tournaments 4-5); first gadget slot changed to Sonar Grenade (HUD text). Gateway and H+ Infuser inferred from the unchanged slot icons."
+   },
+   "events": [
+    {
+     "t": 9143,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 9153,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 9189,
+     "end": 9288,
+     "type": "cashout_attack",
+     "why": "near station, then 2+ other bars"
+    },
+    {
+     "t": 9227,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 9252,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 9288,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 9288,
+     "end": 9308,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 9308,
+     "end": 9347,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 9361,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 9386,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 9386,
+     "end": 9395,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 9396,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 9401,
+     "end": 9519,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 9421,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 9459,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 9485,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 9513,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 9538,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 9572,
+     "end": 9680,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 9576,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 9601,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 9680,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 9680,
+     "end": 9682,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 9682,
+     "type": "cashout_complete",
+     "why": "popup"
+    }
+   ]
+  },
+  {
+   "start": 10050,
+   "finish": 10627,
+   "map": "Fangwai City.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "RPG-7",
+     "Dome Shield",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "note": "Team The Boundless. Switched to Heavy for this tournament (HUD icons and names)."
+   },
+   "events": [
+    {
+     "t": 10050,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 10098,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 10121,
+     "end": 10186,
+     "type": "cashout_attack",
+     "why": "near station, then 2+ other bars"
+    },
+    {
+     "t": 10124,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 10162,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10186,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 10186,
+     "end": 10238,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 10192,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10238,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 10255,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 10282,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 10282,
+     "end": 10412,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 10312,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10381,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10412,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 10421,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 10450,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 10450,
+     "end": 10572,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 10507,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10572,
+     "end": 10627,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 10621,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + MatoTM kill in feed (no team line)"
+    }
+   ]
+  },
+  {
+   "start": 10725,
+   "finish": 11287,
+   "map": "Fangwai City.webp",
+   "result": "3rd place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "ShAK-50",
+    "gadgets": [
+     "RPG-7",
+     "Dome Shield",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "note": "Team The Boundless. Weapon changed to ShAK-50 (Lewis Gun in Round 1); gadgets unchanged. Our last cashout ($18,000) completed at the round's end, 11287; knocked out in 3rd."
+   },
+   "events": [
+    {
+     "t": 10725,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 10779,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 10784,
+     "end": 10913,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 10803,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 10834,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 10860,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 10897,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10907,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 10932,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 10969,
+     "end": 11099,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 11048,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 11074,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 11105,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 11125,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 11150,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 11157,
+     "end": 11188,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 11188,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 11188,
+     "end": 11221,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 11221,
+     "end": 11275,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 11275,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 11275,
+     "end": 11287,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 11287,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read)"
+    }
+   ]
+  }
+ ]
+}

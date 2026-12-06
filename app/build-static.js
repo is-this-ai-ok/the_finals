@@ -7,7 +7,7 @@
 const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
-const { buildConfig, readDrills, PUBLIC_DIR, MAP_DIR, DATA_FILE, PHOTO_DIR } = require('./server');
+const { buildConfig, readDrills, PUBLIC_DIR, MAP_DIR, DATA_FILE, PHOTO_DIR, LOGO_DIR } = require('./server');
 
 const OUT = path.resolve(process.argv[2] || path.join(__dirname, '..', '_site'));
 
@@ -41,5 +41,6 @@ fs.writeFileSync(path.join(OUT, 'config.json'), JSON.stringify(config));
 fs.copyFileSync(DATA_FILE, path.join(OUT, 'map-data.json'));
 fs.writeFileSync(path.join(OUT, 'drills.json'), JSON.stringify(readDrills()));
 if (fs.existsSync(PHOTO_DIR)) fs.cpSync(PHOTO_DIR, path.join(OUT, 'photos'), { recursive: true });
+if (fs.existsSync(LOGO_DIR)) fs.cpSync(LOGO_DIR, path.join(OUT, 'logos'), { recursive: true }); // the match picker's creators
 
 console.log(`Built ${config.maps.length} maps, ${images.length} images -> ${OUT}`);

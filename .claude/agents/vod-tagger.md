@@ -34,7 +34,11 @@ Per match, in this order:
 4. **Check mode and boundaries.** Confirm the mode text says CASHOUT (and whether it says
    RANKED). The structure ranges can be off by a minute or more, and neighbouring rounds can
    overlap, so set the exact start and finish yourself.
+   - If your start or finish is wider than the one `events.py` used, its pop-ups outside that are
+     in its `left out (outside …)` lines, not the draft: add back the ones inside your range.
    - If the match turns out not to be Cashout or Ranked Cashout, leave it out and say so.
+   - Set `match.variant`, the arena variant (`conventions.md`), from the OCR text 70–20 s before
+     the start (e.g. `SUSPENDED STRUCTURES`); leave it out if it isn't there.
    - Set `match.round` (`events.py`'s `round:`; the id's R1/R2/F should agree) and the match's
      `result`. If `result` says "not read", find the placement on the screen after the finish
      with one frame.

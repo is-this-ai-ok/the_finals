@@ -37644,7 +37644,8 @@
               "Defibrillator"
             ],
             "note": "Tournament 9 (Bernal), Round 1. Qualified.",
-            "round": "Round 1"
+            "round": "Round 1",
+            "variant": "Suspended Structures"
           }
         },
         {
@@ -39723,7 +39724,8 @@
               "Nullifier"
             ],
             "note": "Tournament 12, Final. Won the tournament (The Retros).",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Suspended Structures"
           }
         },
         {
@@ -42288,7 +42290,8 @@
               "Dome Shield"
             ],
             "note": "Tournament 17, Knockout Round 2 (Bernal 2024, clear night). Qualified.",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Suspended Structures"
           }
         },
         {
@@ -43144,7 +43147,8 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament A, Knockout Round 2",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Suspended Structures"
           }
         },
         {
@@ -46192,7 +46196,8 @@
               "Goo Grenade"
             ],
             "note": "Ranked Tournament F, Final Round",
-            "round": "Final"
+            "round": "Final",
+            "variant": "Suspended Structures"
           }
         },
         {
@@ -52098,7 +52103,8 @@
               "Explosive Mine"
             ],
             "note": "Tournament 5, Round 2. Qualified (1st).",
-            "round": "Round 2"
+            "round": "Round 2",
+            "variant": "Suspended Structures"
           }
         },
         {
@@ -56434,7 +56440,8 @@
               "Gateway"
             ],
             "round": "Final",
-            "note": "Team The Mighty. Switched from XP-54 to ARN-220 in the lobby before the Final."
+            "note": "Team The Mighty. Switched from XP-54 to ARN-220 in the lobby before the Final.",
+            "variant": "Duck and Cover"
           }
         },
         {
@@ -59366,7 +59373,8 @@
               "Glitch Grenade"
             ],
             "round": "Final",
-            "note": "Team The Steamrollers. Both cashout_complete moments are read off the scoreboard (no pop-up read); the second is one second before the finish."
+            "note": "Team The Steamrollers. Both cashout_complete moments are read off the scoreboard (no pop-up read); the second is one second before the finish.",
+            "variant": "Standard Issue"
           },
           "reviewed": "2026-12-04"
         },
@@ -60905,7 +60913,8 @@
               "Sonar Grenade"
             ],
             "round": "Final",
-            "note": "Team The Big Splash. Opponent ended on $0."
+            "note": "Team The Big Splash. Opponent ended on $0.",
+            "variant": "Standard Issue"
           }
         },
         {
@@ -62691,7 +62700,8 @@
               "Glitch Grenade"
             ],
             "round": "Final",
-            "note": "Team The Steamrollers. VOD ends about 100 s after the win. HUD hidden (free camera) at times while dead."
+            "note": "Team The Steamrollers. VOD ends about 100 s after the win. HUD hidden (free camera) at times while dead.",
+            "variant": "Standard Issue"
           }
         },
         {

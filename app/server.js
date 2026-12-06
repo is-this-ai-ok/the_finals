@@ -489,6 +489,11 @@ const server = http.createServer((req, res) => {
     return file ? sendFile(res, file) : send(res, 403, '{"error":"forbidden"}');
   }
 
+  if (pathname.startsWith('/logos/')) {
+    const file = safeJoin(LOGO_DIR, pathname.slice('/logos/'.length));
+    return file ? sendFile(res, file) : send(res, 403, '{"error":"forbidden"}');
+  }
+
   if (pathname.startsWith('/images/')) {
     const file = safeJoin(MAP_DIR, pathname.slice('/images/'.length));
     return file ? sendFile(res, file) : send(res, 403, '{"error":"forbidden"}');
@@ -507,4 +512,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { buildConfig, readDrills, PUBLIC_DIR, MAP_DIR, DATA_FILE, PHOTO_DIR };
+module.exports = { buildConfig, readDrills, PUBLIC_DIR, MAP_DIR, DATA_FILE, PHOTO_DIR, LOGO_DIR };

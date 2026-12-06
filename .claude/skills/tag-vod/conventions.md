@@ -22,8 +22,13 @@ Break, Quick Cash, Bank It, Power Shift, Terminal Attack, Head2Head, limited-tim
   the deploy, then sits at 9:00 for a while (`events.py` takes the first reading near the top
   value). A Final's clock starts at 14:00 in Ranked Cashout and 20:00 in an unranked Cashout
   tournament.
+  - Some streamers open a match on a small "break" layout (the game in an inset beside chat);
+    `events.py` misses the timer there and starts the match 10–45 s late. Read the inset's clock,
+    and look for pop-ups (the opening vault) in that stretch.
 - **finish:** the `QUALIFIED`, `TEAM ELIMINATED`/`KNOCKED OUT` or `TOURNAMENT WINNERS` banner. If
   the VOD ends partway through, use the last gameplay second and say so in `note`.
+  - The announcer's subtitle "…emerge as the winners" isn't a finish; `events.py` has taken it as
+    one (at the Final's start). The finish is the banner.
 - **result** (on the match, shown on its `Finish`): `"Qualified"`, `"Winner"` (won the Final), or
   the placement the game shows after a knock-out, e.g. `"3rd place"`, `"5th place"`, `"2nd place"`
   (lost the Final). Copy the placement from the screen; don't work it out from the round.
@@ -34,7 +39,13 @@ Break, Quick Cash, Bank It, Power Shift, Terminal Attack, Head2Head, limited-tim
   `Skyway Stadium.webp`, `Seoul.webp`, `Galaxy Estates.webp`, `Monaco.webp`, `Kyoto.webp`.
   Read it from the intro or lineup card, not from what the map looks like.
 - **match** (the loadout, for the `Start` timestamp):
-  `{ gameMode, class, specialization, weapon, gadgets: [3], round, unsure?: [...], note? }`.
+  `{ gameMode, class, specialization, weapon, gadgets: [3], round, variant, unsure?: [...], note? }`.
+  - **variant:** the arena variant, with the wiki's name: `Standard Issue`, `Duck and Cover`,
+    `Suspended Structures`, `Moving Platforms`, `Under Construction`, `High Rise`,
+    `Up Down Left Right` or `Sandstorm`. The pre-match screen shows it at the top right, ~70–20 s
+    before the start, faint (`3 SUSPENDED STRUCTURES | SUNNY | 11:30 AM`; Bernal's reads
+    `SUSPENDED SPONSOR STRUCTURES`); the HUD shows it only now and then. Earlier than ~70 s it
+    can still be the last match's. `vod.py variants` fills any left out after the merge.
   - **round:** `"Round 1"`, `"Round 2"` or `"Final"`. Read it from the label at the very top left
     that appears ~40–60 s before the match and stays on and off during it
     (`KNOCKOUT ROUND 1 CASHOUT`, `FINAL ROUND CASHOUT`; `events.py` prints `round:`). The bracket
@@ -74,8 +85,9 @@ reviewing. Vault and cashout station sightings aren't tagged any more (the user 
 - **`team_started_cashout`**: the centre pop-up `TEAM STARTED CASHOUT` (our team deposited a
   cashbox), or `CASHOUT STARTED … BONUS` (the creator did it themself).
 - **`cashout_complete`**: the centre pop-up `CASHOUT COMPLETE … BONUS`.
-- **`team_opened_vault`**: the centre pop-up `TEAM OPENED VAULT` (our team tapped the vault first).
-  `VAULT OPENED` alone is a different pop-up: don't tag it.
+- **`team_opened_vault`**: the centre pop-up `TEAM OPENED VAULT` (our team tapped the vault first),
+  or `VAULT OPENED BONUS $1,000` (the creator did it themself). `VAULT OPENED +500` alone, the
+  score line under it, doesn't count.
 - **`team_stole_cashout`**: the centre pop-up `TEAM STOLE A CASHOUT`, or `CASHOUT STOLEN … BONUS`
   (the creator stole it themself).
 - The centre pop-ups sit just below the middle of the screen. The announcer's subtitles further
@@ -93,6 +105,11 @@ reviewing. Vault and cashout station sightings aren't tagged any more (the user 
     creator was often on the respawn screen): tag a `cashout_complete` there (`why`: scoreboard).
   - If we steal it back, that's a new Defend from the `team_stole_cashout`.
   - A team wipe while the cashout is still ours doesn't end it.
+  - **`events.py` often says "stolen" when it was a complete** (Ranked runs two cashouts at once,
+    so another row still has its own `+ $N`). If our total rose by the cashout's amount
+    ($36,500 → $54,500), it's a complete: change the `why` and drop the Attack it added after.
+  - **Twitch / Discord alerts over the scoreboard** blank our row for a few seconds and split one
+    Defend into two with a fake steal (and a fake short Attack): merge them.
 - **`cashout_attack`** ("Cashout Attack"): our team is attacking another team's cashout.
   - **Starts** at the earliest of:
     - our cashout being stolen (the Attack starts the second the Defend ends);
@@ -113,6 +130,21 @@ reviewing. Vault and cashout station sightings aren't tagged any more (the user 
 - `scoreboard.py` reads the rows from the pixels (our tile's blue, the yellow extension) and the
   text (the amounts). Overlays (chat, alerts) over the top left make it unreadable (`?`); then
   Defends come from the pop-ups alone.
+
+**`enemy_appears`** ("Enemy Appears", a moment; second pass, `enemy-appears.py`): an enemy shows up
+while we defend. Each Cashout Defend is cut into stretches: its start → each Enemy Team Wiped →
+the end; an Our Team Wiped ends a stretch and the next one starts at our respawn (nothing while
+we're wiped). Each stretch gets **at most one**, at the first of:
+- an enemy health bar on screen: a thin strip (about 66 × 6 px) in that team's colour, its tile's
+  colour on the scoreboard, with the player's name under it. Our teammates' bars are green (a
+  pre-made squad) or blue (teammates matched at random), and both are ignored. It
+  shows once we aim at or hit them;
+- our health going down (we took a hit: the bottom-left "119/175");
+- a new kill-feed line with one of our players in it (a teammate's fight; a few seconds late).
+
+None in a stretch is normal (a quick complete, nobody came). It's linked later to an Enemy icon
+(a secondary icon), whose place and direction the user sets. It keeps its detected time as
+`predicted: { t }`, and the user's feedback as `verdict` (right / moved / false) and `howFound`.
 
 **Optional `why`** on any event, e.g. `"popup"`, `"kill feed"`, saying how you know.
 
@@ -141,6 +173,8 @@ Write it after every match, so nothing is lost if you're stopped.
 | `events.py OCR.tsv FROM TO --scoreboard OUT.sb [--json]` | Mode cards and round, timer and start, team respawns, finish and result, our team name, the centre pop-ups, kill-feed team wipes, Defend/Attack phases, loadout names. `--json` prints `{round, result, team, events}`: a draft. |
 | `frames.py VIDEO OUT.png T1 T2 … [--crop w:h:x:y]` | Exact frames, tiled; for confirming candidates and reading the HUD. |
 | `sheets.py VIDEO FROM TO PREFIX [--every S]` | Keyframe contact sheets, for a quick look at a long stretch. |
+| `enemy-appears.py VIDEO TAGS.json OUT.json --ocr GLOB` | Second pass: Enemy Appears in each Defend (`bars.swift` finds the health bars). |
+| `enemy-appears.py report KEY [--frames DIR]` | The user's feedback on them: precision and timing per source, clues, misses. |
 
 Useful crops (in 1920×1080 pixels):
 - bottom-right HUD: `560:300:1360:780`

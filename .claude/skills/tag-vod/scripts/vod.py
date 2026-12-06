@@ -17,6 +17,22 @@
                                the tagger's times on this first pass: no round / result yet); new events are added and nothing else
                                is changed or removed (spawns within 15 s of an existing Spawn and
                                events already there are skipped)
+  vod.py propagate KEY [--dry-run]
+                               link the rest of each cashout's events to the Cashout Station one
+                               of them is linked to: a Defend, the Team Started Cashout / Team
+                               Stole a Cashout at its start, the Cashout Complete at its end, and
+                               the "after steal" Attack when it was stolen
+
+  vod.py variants [KEY ...] [--dry-run]
+                               read each match's arena variant off the HUD (a few frames, Vision
+                               OCR) into its Start's match.variant; one already set is kept, one
+                               read only once is marked unsure
+
+  vod.py zero FILE              make a downloaded video's timeline start at 0 (download does it
+                               itself)
+  vod.py check [KEY ...]       do the tags line up with the clock the app plays them on? (the
+                               video starts at 0, no tag after its end; `duration` set to the
+                               file's length). merge and update refuse a video that fails it
 
 URL: a twitch.tv/videos/<id> or YouTube (watch / live / youtu.be) link.
 Twitch VODs are saved as vod_review/<upload date>_twitch_<id>.mp4 and reviewed from that file
@@ -39,10 +55,16 @@ TAGS = {
     'team_started_cashout': 'Team Started Cashout', 'cashout_complete': 'Cashout Complete',
     'team_opened_vault': 'Team Opened Vault', 'team_stole_cashout': 'Team Stole a Cashout',
     'cashout_defend': 'Cashout Defend', 'cashout_attack': 'Cashout Attack',
+    'enemy_appears': 'Enemy Appears',  # second pass (enemy-appears.py); links to an Enemy icon
 }
 INTERVALS = ('cashout_defend', 'cashout_attack')
+STATION_TAGS = ('team_started_cashout', 'team_stole_cashout', 'cashout_complete', 'cashout_defend', 'cashout_attack')
 TYPES = {**LABEL, **TAGS}
 MODES = ('Cashout', 'Ranked Cashout')
+# The arena variants (thefinals.wiki's names; the app has their icons). The HUD shows the match's at
+# the top right in capitals ("SUSPENDED STRUCTURES"), and the loading screen shows it too.
+VARIANTS = ('Standard Issue', 'Duck and Cover', 'Suspended Structures', 'Moving Platforms',
+            'Under Construction', 'High Rise', 'Up Down Left Right', 'Sandstorm')
 ROUNDS = ('Round 1', 'Round 2', 'Final')
 RESULT = re.compile(r'^(Qualified|Winner|[2-8](st|nd|rd|th) place)$')
 CLASSES = ('Light', 'Medium', 'Heavy')
@@ -127,7 +149,168 @@ def cmd_download(url):
     if i['source'] == 'youtube':
         args[1:1] = ['--merge-output-format', 'mp4']
     print(' '.join(args), flush=True)
-    sys.exit(subprocess.run(args).returncode)
+    code = subprocess.run(args).returncode
+    if not code and os.path.exists(i['file']):
+        zero(i['file'])
+    sys.exit(code)
+
+
+def video_file(key, vod):
+    """The local video the tags were made from: the Twitch download (what the app plays), or a YouTube
+    VOD's source download (the app plays the embed, whose clock is the same when this starts at 0)."""
+    if vod.get('source') == 'youtube':
+        m = re.search(r'_yt_([\w-]{11})$', key)
+        return m and os.path.join(VOD_DIR, 'youtube', 'source', m.group(1) + '.mp4')
+    return os.path.join(VOD_DIR, key)
+
+
+def file_length(path):
+    out = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path],
+                         capture_output=True, text=True).stdout.strip()
+    return float(out or 0)
+
+
+def timeline_problems(path, times, exit_on_error=True):
+    """The tags are times in `path` as ffmpeg counts them (from its first frame); the app shows them on
+    the browser's clock (from the file's internal 0). They agree only when the file starts at 0, so
+    a file that doesn't stops here. Returns the file's length (the VOD's `duration`)."""
+    if not path or not os.path.exists(path):
+        msg = f'no local video ({path}) to check the tags against'
+        if exit_on_error:
+            sys.exit(msg)
+        return print('  ' + msg)
+    off, length = start_offset(path), file_length(path)
+    errs = []
+    if off >= 0.1:
+        errs.append(f'{path} starts at {off:.1f} s, not 0: the app would show every tag {off:.1f} s early. '
+                    f'Run `vod.py zero {path}` (the tags stay as they are).')
+    late = [t for t in times if t > length - off + 1]
+    if late:
+        errs.append(f'{len(late)} tags are after the end of the video ({length - off:.0f} s), e.g. {late[0]}')
+    if errs and exit_on_error:
+        sys.exit('\n'.join(errs))
+    for e in errs:
+        print('  ' + e)
+    return length
+
+
+def cmd_check(keys):
+    """Every VOD tagged from a local file (or the ones given): do its tags line up with the app's clock?"""
+    data = json.load(open(DATA))
+    vods = data.get('vods') or {}
+    changed = False
+    for key in keys or [k for k, v in vods.items() if v.get('source') in ('twitch', 'youtube')]:
+        v = vods.get(key)
+        if not v:
+            sys.exit(key + ' is not in map-data.json')
+        path = video_file(key, v)
+        if not path or not os.path.exists(path):
+            continue  # an older YouTube VOD tagged by hand, with no local copy
+        times = [x.get('end') or x['t'] for x in v.get('timestamps', [])]
+        print(key)
+        length = timeline_problems(path, times, exit_on_error=False)
+        if length and abs((v.get('duration') or 0) - length) > 1:
+            print(f'  duration {v.get("duration")} -> {r1(length)} (the file\'s)')
+            v['duration'] = r1(length)
+            changed = True
+    if changed:
+        write_data(data)
+
+
+def read_variant(path, a, b):
+    """The arena variant of the match starting at a (its Start) and ending at b: (name, frames it was
+    read in, frames looked at). The loading / intro screen shows it from ~70 s to ~20 s before the
+    Start (earlier can still be the last match's); the HUD only now and then, so it's the fallback."""
+    import importlib.util, tempfile
+    spec = importlib.util.spec_from_file_location('ocr_scan', os.path.join(HERE, 'ocr-scan.py'))
+    ocr_scan = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(ocr_scan)
+    # Letters only, in order, with room for one more word: Bernal's is SUSPENDED SPONSOR STRUCTURES.
+    keys = {re.compile('[A-Z]{0,10}'.join(re.sub('[^A-Z]', '', w) for w in v.upper().split())): v for v in VARIANTS}
+
+    def look(times, vf='scale=1280:720'):
+        seen = collections.Counter()
+        with tempfile.TemporaryDirectory() as d:
+            for i, t in enumerate(times):
+                subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(t), '-i', path, '-frames:v', '1',
+                                '-vf', vf, '-q:v', '3', os.path.join(d, f'{i:05d}.jpg')], check=True)
+            out = subprocess.run([ocr_scan.ocr_binary(), d], capture_output=True, text=True, check=True).stdout
+        by_frame = collections.defaultdict(set)
+        for line in out.splitlines():
+            name, *rest = line.split('\t')
+            text = re.sub('[^A-Z]', '', (rest[-1] if rest else '').upper())
+            by_frame[name].update(v for k, v in keys.items() if k.search(text))
+        for vs in by_frame.values():
+            seen.update(vs)
+        return seen
+
+    # The pre-match line is faint over a bright background: second try, its corner zoomed, grey, contrasty.
+    corner = 'crop=iw/2:ih*0.075:iw/2:ih*0.037,scale=1920:-2,eq=contrast=1.8:brightness=0.05,hue=s=0'
+    looked = 0
+    for times, vf in (([t for t in (a - 55, a - 45, a - 35, a - 25) if t >= 0], 'scale=1280:720'),
+                      ([t for t in range(int(a) - 70, int(a) - 14, 5) if t >= 0], corner),
+                      ([t for t in range(int(a) + 20, int(b), 30)][:6], 'scale=1280:720')):
+        looked += len(times)
+        seen = look(times, vf) if times else None
+        if seen:
+            v, n = seen.most_common(1)[0]
+            return v, n, len(times)
+    return None, 0, looked
+
+
+def cmd_variants(keys, dry):
+    data = json.load(open(DATA))
+    vods = data.get('vods') or {}
+    fmt = lambda s: f'{int(s) // 3600}:{int(s) % 3600 // 60:02d}:{int(s) % 60:02d}'
+    n = 0
+    for key in keys or [k for k, v in vods.items() if v.get('source') in ('twitch', 'youtube')]:
+        v = vods.get(key)
+        if not v:
+            sys.exit(key + ' is not in map-data.json')
+        path = video_file(key, v)
+        if not path or not os.path.exists(path):
+            print(f'{key}: no local video, skipped')
+            continue
+        ts = sorted(v.get('timestamps', []), key=lambda x: x['t'])
+        print(key, flush=True)
+        for i, s in enumerate(ts):
+            if s.get('text') != 'Start':
+                continue
+            lo = s.setdefault('match', {})
+            if lo.get('variant'):
+                continue
+            fin = next((x for x in ts[i + 1:] if x.get('text') in ('Start', 'Finish')), None)
+            name, hits, looked = read_variant(path, s['t'], fin['t'] if fin else s['t'] + 600)
+            print(f'  {fmt(s["t"])} {s.get("map", "?"):<22} {name or "—":<22} read in {hits} of {looked} frames', flush=True)
+            if not name:
+                continue
+            lo['variant'] = name
+            if hits < 2:
+                lo['unsure'] = sorted(set(lo.get('unsure', [])) | {'variant'})
+            n += 1
+    print(f'{n} variants' + (' (dry run, nothing written)' if dry else ''))
+    if n and not dry:
+        write_data(data)
+
+
+def start_offset(path):
+    out = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=start_time', '-of', 'csv=p=0', path],
+                         capture_output=True, text=True).stdout.strip()
+    return float(out or 0)
+
+
+def zero(path):
+    """Make the video's timeline start at 0. A Twitch download can start at e.g. 62 s: ffmpeg (all the
+    tagging scripts) counts from the first frame, the browser from 0, so every tag would show up
+    62 s early in the app. A stream copy, a few seconds even for a 3 h VOD."""
+    off = start_offset(path)
+    if off < 0.1:
+        return
+    tmp = path + '.zero.mp4'
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', path, '-map', '0', '-c', 'copy', '-avoid_negative_ts',
+                    'make_zero', '-movflags', '+faststart', tmp], check=True)
+    os.replace(tmp, path)
+    print(f'{path}: its timeline started at {off:.3f} s, now at 0')
 
 
 def cmd_avatar(url):
@@ -160,6 +343,8 @@ def check(matches, maps):
         lo = m.get('match') or {}
         if lo.get('gameMode') not in MODES:
             errs.append(f'{where}: game mode {lo.get("gameMode")!r} (only {", ".join(MODES)} are tagged)')
+        if lo.get('variant') and lo['variant'] not in VARIANTS:
+            errs.append(f'{where}: arena variant {lo["variant"]!r} (one of {", ".join(VARIANTS)})')
         if lo.get('class') not in CLASSES:
             warns.append(f'{where}: class {lo.get("class")!r}')
         for f in ('specialization', 'weapon'):
@@ -213,7 +398,7 @@ def cmd_combine(out, parts):
         icons = sum(p['type'] in ('spawn', 'vault', 'cashout_station') for p in maps.get(m.get('map'), {}).get('pois', []))
         counts = ' '.join(f'{k}:{n[k]}' for k in ('spawn', 'team_wipe_enemy', 'team_wipe_ours', 'team_started_cashout',
                                                   'cashout_complete', 'team_opened_vault', 'team_stole_cashout',
-                                                  'cashout_defend', 'cashout_attack') if n[k])
+                                                  'cashout_defend', 'cashout_attack', 'enemy_appears') if n[k])
         print(f'{fmt(m["start"])}-{fmt(m["finish"])} {m.get("map", "?"):<22} {lo.get("round", "?")} '
               f'{lo.get("gameMode", "?"):<15} -> {m.get("result", "?")}\n    '
               f'{lo.get("class", "?")} · {lo.get("specialization", "?")} · {lo.get("weapon", "?")} · '
@@ -260,6 +445,7 @@ def cmd_merge(tags_file, url):
         sys.exit('fix these first (vod.py combine shows them):\n' + '\n'.join(errs))
     if (data.get('vods', {}).get(i['key']) or {}).get('timestamps'):
         sys.exit(i['key'] + ' already has timestamps in map-data.json')
+    length = timeline_problems(i['file'], [m['finish'] for m in tags['matches']])
     new_id = id_maker()
     ts = []
     for m in tags['matches']:
@@ -273,6 +459,8 @@ def cmd_merge(tags_file, url):
                     x['end'] = r1(e['end'])
                 if e.get('why'):
                     x['why'] = e['why']  # the app shows it, and asks for a check on the doubtful ones
+                if e['type'] == 'enemy_appears':
+                    x['predicted'] = {'t': x['t']}  # the detected time, if the user moves it
                 ts.append(x)
         fin = {'id': new_id(), 't': r1(m['finish']), 'text': 'Finish'}
         if m.get('result'):
@@ -281,7 +469,7 @@ def cmd_merge(tags_file, url):
     ts.sort(key=lambda x: x['t'])
     entry = {'source': i['source'], i['source']: i['url'], 'name': i['title'], 'author': i['author'],
              'authorUrl': i['authorUrl'], 'creator': creator_id(i), 'map': tags['matches'][0]['map'] if tags['matches'] else None,
-             'duration': r1(i['duration'] or 0), 'timestamps': ts}
+             'duration': r1(length), 'timestamps': ts}
     data.setdefault('vods', {})[i['key']] = entry
     write_data(data)
     print(f'{i["key"]}: {len(tags["matches"])} matches, {len(ts)} timestamps -> {os.path.relpath(DATA, ROOT)}')
@@ -296,6 +484,7 @@ def cmd_update(tags_file, key, dry):
     errs, _ = check(tags['matches'], data['maps'])
     if errs:
         sys.exit('fix these first (vod.py combine shows them):\n' + '\n'.join(errs))
+    timeline_problems(video_file(key, vod), [m['finish'] for m in tags['matches']])
     ts = vod['timestamps']
     starts = sorted((x for x in ts if x.get('text') == 'Start'), key=lambda x: x['t'])
     finishes = sorted((x for x in ts if x.get('text') == 'Finish'), key=lambda x: x['t'])
@@ -314,6 +503,8 @@ def cmd_update(tags_file, key, dry):
             start['t'] = r1(m['start'])
         if (m.get('match') or {}).get('round') and not lo.get('round'):  # what the user set stays
             lo['round'] = m['match']['round']
+        if (m.get('match') or {}).get('variant') and not lo.get('variant'):
+            lo['variant'] = m['match']['variant']
         if (m.get('match') or {}).get('gameMode', lo.get('gameMode')) != lo.get('gameMode'):
             notes.append(f'{fmt(a)}: tagged as {m["match"]["gameMode"]}, existing {lo.get("gameMode")} kept')
         if fin is not None and not fin.get('result') and abs(fin['t'] - m['finish']) > 3 and not fin.get('link'):
@@ -338,7 +529,9 @@ def cmd_update(tags_file, key, dry):
                     continue
                 x = {'id': new_id(), 't': t, 'text': LABEL[e['type']], 'pending': e['type'], 'map': mp}
             else:
-                if any(x.get('tag') == e['type'] and abs(x['t'] - t) < 3 for x in ts):
+                # (an Enemy Appears the user moved is still there at its detected time)
+                if any(x.get('tag') == e['type'] and min(abs(x['t'] - t), abs((x.get('predicted') or {}).get('t', x['t']) - t)) < 3
+                       for x in ts):
                     n['already there'] += 1
                     continue
                 x = {'id': new_id(), 't': t, 'text': TAGS[e['type']], 'tag': e['type'], 'map': mp}
@@ -346,6 +539,8 @@ def cmd_update(tags_file, key, dry):
                     x['end'] = min(r1(e['end']), b)
                 if e.get('why'):
                     x['why'] = e['why']
+                if e['type'] == 'enemy_appears':
+                    x['predicted'] = {'t': t}
             ts.append(x)
             added.append(x)
             n[e['type']] += 1
@@ -359,9 +554,67 @@ def cmd_update(tags_file, key, dry):
         write_data(data)
 
 
+def chains(ts):
+    """Groups of tagged events at one cashout station (one cashout's story), 2+ events each."""
+    ev = sorted((x for x in ts if x.get('tag') in STATION_TAGS), key=lambda x: x['t'])
+    group = {x['id']: x['id'] for x in ev}
+
+    def root(a):
+        while group[a] != a:
+            a = group[a]
+        return a
+
+    def join(a, b):
+        group[root(a['id'])] = root(b['id'])
+
+    near = lambda a, b: a is not None and abs(a - b) <= 2
+    for d in (x for x in ev if x['tag'] == 'cashout_defend'):
+        why = d.get('why') or ''
+        for x in ev:
+            if x['tag'] in ('team_started_cashout', 'team_stole_cashout') and near(x['t'], d['t']):
+                join(x, d)
+            elif x['tag'] == 'cashout_complete' and near(x['t'], d.get('end')) and 'complete' in why:
+                join(x, d)
+            # Our cashout stolen: the Attack right after is on the team that took it, same station.
+            # (Not the other way: an Attack can end in our steal of another station's cashout.)
+            elif (x['tag'] == 'cashout_attack' and near(x['t'], d.get('end')) and 'stolen' in why
+                  and 'after steal' in (x.get('why') or '')):
+                join(x, d)
+    out = collections.defaultdict(list)
+    for x in ev:
+        out[root(x['id'])].append(x)
+    return [g for g in out.values() if len(g) > 1]
+
+
+def cmd_propagate(key, dry):
+    data = json.load(open(DATA))
+    vod = (data.get('vods') or {}).get(key)
+    if not vod:
+        sys.exit(key + ' is not in map-data.json')
+    station = {p['id']: m for m, mp in data['maps'].items() for p in mp.get('pois', []) if p['type'] == 'cashout_station'}
+    fmt = lambda s: f'{int(s) // 3600}:{int(s) % 3600 // 60:02d}:{int(s) % 60:02d}'
+    n = 0
+    for g in chains(vod['timestamps']):
+        links = {(x['link']['map'], x['link']['poi']) for x in g
+                 if x.get('link') and not x['link'].get('child') and x['link'].get('poi') in station}
+        if len(links) != 1:
+            if len(links) > 1:
+                print(f'{fmt(g[0]["t"])}: linked to {len(links)} different stations, left alone')
+            continue
+        mp, poi = links.pop()
+        for x in g:
+            if not x.get('link'):
+                x['link'] = {'map': mp, 'poi': poi}
+                n += 1
+                print(f'{fmt(x["t"])} {TAGS[x["tag"]]:<20} -> the station of the {fmt(g[0]["t"])} cashout')
+    print(f'{key}: {n} timestamps linked' + (' (dry run, nothing written)' if dry else ''))
+    if n and not dry:
+        write_data(data)
+
+
 def main():
-    cmd, args = (sys.argv[1], sys.argv[2:]) if len(sys.argv) > 2 else (None, [])
-    if cmd in ('probe', 'download', 'avatar'):
+    cmd, args = (sys.argv[1], sys.argv[2:]) if len(sys.argv) > 1 else (None, [])
+    if cmd in ('probe', 'download', 'avatar') and len(args) == 1:
         {'probe': cmd_probe, 'download': cmd_download, 'avatar': cmd_avatar}[cmd](args[0])
     elif cmd == 'combine' and len(args) >= 2:
         cmd_combine(args[0], args[1:])
@@ -369,6 +622,14 @@ def main():
         cmd_merge(args[0], args[1])
     elif cmd == 'update' and len(args) in (2, 3):
         cmd_update(args[0], args[1], '--dry-run' in args[2:])
+    elif cmd == 'check':
+        cmd_check(args)
+    elif cmd == 'variants':
+        cmd_variants([a for a in args if a != '--dry-run'], '--dry-run' in args)
+    elif cmd == 'zero' and len(args) == 1:
+        zero(args[0])
+    elif cmd == 'propagate' and len(args) in (1, 2):
+        cmd_propagate(args[0], '--dry-run' in args[1:])
     else:
         sys.exit(__doc__)
 

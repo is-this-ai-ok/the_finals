@@ -37,6 +37,20 @@ section.grow { flex: 1; }
 
 /* Top of the sidebar, so it's the first thing in the top-left corner. */
 #sidebar-top { position: sticky; top: 0; z-index: 5; flex-shrink: 0; }
+/* Hiding the sidebar (side by side only: upright on the iPhone it holds the nav). */
+#sidebar-hide {
+  position: absolute; top: 6px; right: 6px; z-index: 1;
+  padding: 0 7px; line-height: 20px; font-size: 14px;
+  background: rgba(0, 0, 0, .25); border-color: transparent; color: #fff;
+}
+#sidebar-show {
+  display: none; position: fixed; top: 8px; left: 8px; z-index: 50;
+  padding: 2px 9px; font-size: 16px; background: var(--panel);
+}
+body.sidebar-hidden #sidebar { display: none; }
+body.sidebar-hidden #sidebar-show { display: block; }
+#sel-lock { flex: none; white-space: nowrap; }
+#sel-lock.on { border-color: var(--accent); color: var(--accent); }
 #prototype-banner {
   padding: 14px 14px 12px;
   background: var(--danger);
@@ -202,6 +216,7 @@ h3 { margin: 10px 0 4px; font-size: 11px; font-weight: 600; color: var(--muted);
 #canvas.panning { cursor: grabbing; }
 #canvas.placing { cursor: crosshair; }
 #canvas.over-poi { cursor: move; }
+#canvas.over-locked { cursor: pointer; }
 
 #compass {
   position: absolute;
@@ -362,7 +377,7 @@ body.readonly .photo-del { display: none; }
 /* VOD review panel (right of the map). */
 #vod-panel {
   position: relative;
-  width: 520px;
+  width: 820px;
   flex-shrink: 0;
   display: flex;
   flex-direction: column;
@@ -432,6 +447,14 @@ a.yt img { width: 20px; height: 14px; object-fit: contain; }
   background: rgba(245, 197, 24, .06);
 }
 #vod-draft .row:last-of-type { margin-bottom: 0; }
+#vod-draft-empty {
+  padding: 16px 10px;
+  border: 1px dashed var(--border);
+  border-radius: 6px;
+  color: var(--muted);
+  font-size: 12px;
+  text-align: center;
+}
 #draft-text { flex: 1; }
 .draft-label { width: 62px; flex: none; font-size: 11px; color: var(--muted); }
 .ts { font: 600 12px ui-monospace, SFMono-Regular, monospace; color: var(--accent); }
@@ -457,6 +480,7 @@ button.ts { padding: 4px 6px; }
 /* A Spawn / Vault / Cashout Station tagged from the video, not on the map yet. */
 .link-chip.pending { background: none; border: 1px dashed var(--muted); color: var(--muted); cursor: inherit; }
 .link-chip.pending.check { border-color: var(--accent); color: var(--accent); }
+.link-chip.pending.no-enemy { text-decoration: line-through; opacity: .6; }
 .new-icons { display: flex; flex-wrap: wrap; gap: 4px; }
 .new-icon { padding: 3px; line-height: 0; }
 .new-icon img { width: 22px; height: 22px; object-fit: contain; }
@@ -486,26 +510,28 @@ button.ts { padding: 4px 6px; }
 .ts-list .link-chip { max-width: 45%; }
 /* A YouTube VOD's Start / Finish timestamps, around each match. */
 .ts-list li.marker .name { color: var(--accent); font-weight: 700; text-transform: uppercase; }
+.ts-list .ts-toggle { min-width: 42px; padding: 1px 6px; font-size: 11px; color: var(--accent); text-align: left; }
 /* The match's loadout, under its Start. */
 .ts-list .match-line { flex: 1 0 100%; font-size: 11px; color: var(--muted); }
 #sel-ts-list .name { white-space: normal; }
 .photo-head.link { cursor: pointer; background: rgba(245, 197, 24, .2); }
 .photo-head.link:hover { background: rgba(245, 197, 24, .35); }
 
-/* Drills / Maps / VOD Review, under the Prototype banner. */
+/* Drills / Maps / Matches / VOD Review, under the Prototype banner (Save on its own row). */
 #view-nav {
   display: flex;
+  flex-wrap: wrap;
   gap: 4px;
   padding: 8px 10px;
   background: var(--panel);
   border-bottom: 1px solid var(--border);
 }
 #view-nav button {
-  flex: 1;
-  padding: 7px 4px;
+  flex: 1 1 auto;
+  padding: 7px 2px;
   font-weight: 700;
   font-size: 11px;
-  letter-spacing: .03em;
+  letter-spacing: 0;
   text-transform: uppercase;
   white-space: nowrap;
   color: var(--muted);
@@ -532,10 +558,14 @@ body[data-view="drills"] #sidebar > section { display: none; }
 /* Clip timestamps: End sets where the clip stops, ▶ plays it. */
 .ts-list .end-btn, .ts-list .clip-play { padding: 0 6px; line-height: 16px; font-size: 11px; }
 .ts-list .end-btn.missing { border-color: var(--accent); color: var(--accent); }
+.star-btn { color: var(--muted); }
+.star-btn.on { border-color: var(--accent); color: var(--accent); }
+.ts-list .star-btn { padding: 0 5px; line-height: 16px; font-size: 12px; }
+#draft-star { flex: none; font-size: 14px; }
 #draft-end-wrap { color: var(--muted); white-space: nowrap; }
 
 /* Drills view, styled after THE FINALS' end-of-round summary. */
-#drills-view {
+#drills-view, #matches-view, #shorts-view {
   flex: 1;
   overflow-y: auto;
   padding: 40px 32px 60px;
@@ -638,7 +668,7 @@ body[data-view="drills"] #sidebar > section { display: none; }
 .fx-ideas button { flex: none; padding: 0 7px; }
 
 /* Save: commits the review data to GitHub. Yellow while there's something to save. */
-#view-nav #sync-btn { flex: none; padding: 7px 10px; }
+#view-nav #sync-btn { flex: 1 0 100%; padding: 7px 10px; }
 #view-nav #sync-btn.pending { border-color: var(--accent); color: var(--accent); }
 
 /* iPhone (the hosted site with ?edit): no server, so no video files or photo changes. */
@@ -649,8 +679,23 @@ body.remote .draft-photo button,
 body.remote #draft-shot,
 body.remote #vod-video { display: none; }
 
-#vod-lower { display: flex; flex-direction: column; gap: 8px; }
+#vod-lower, #vod-edit-col, #vod-ts-col { display: flex; flex-direction: column; gap: 8px; }
 #vod-tabs { display: none; }
+/* Side by side with the map: under the video, the edit form on the left and the
+   timestamps on the right, each scrolling on its own in the space left, so the list
+   stays put whatever the form's size (the one being edited goes to the top: see
+   renderTsList). While the video plays a placeholder holds the form's column, so the
+   list keeps its width. Read-only: no form, the timestamps take the whole width. */
+@media not ((orientation: portrait) and (max-width: 820px)) {
+  #vod-panel > * { flex: none; }
+  #vod-panel > #vod-lower { flex: 1 1 0; min-height: 260px; flex-direction: row; gap: 10px; }
+  #vod-edit-col { flex: 1 1 0; min-width: 0; overflow-y: auto; }
+  body.readonly #vod-edit-col { display: none; }
+  #vod-ts-col { flex: 1 1 0; min-width: 0; min-height: 0; }
+  #vod-ts-col > * { flex: none; }
+  #ts-open-wrap { max-height: 30vh; overflow-y: auto; }
+  #vod-ts-col > #ts-list { position: relative; flex: 1 1 0; height: 0; min-height: 140px; overflow-y: auto; }
+}
 
 /* ------- iPhone held upright -------
    Maps: the sidebar above the map. VOD review: the video on top, then Map /
@@ -665,9 +710,11 @@ body.remote #vod-video { display: none; }
   input[type=number], input[type=text], input[type=url], select, textarea { font-size: 16px; }
   button { touch-action: manipulation; }
   #canvas { touch-action: none; -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; }
-  .key-hint, #cursor-pos, #repo-link { display: none; }
+  #cursor-pos, #repo-link { display: none; }
 
   #sidebar { width: auto; flex: none; max-height: 45dvh; border-right: 0; border-bottom: 1px solid var(--border); }
+  #sidebar-hide, body.sidebar-hidden #sidebar-show { display: none; }
+  body.sidebar-hidden #sidebar { display: flex; }
   #prototype-banner { padding: 4px 10px; }
   #prototype-banner strong { display: inline; font-size: 13px; }
   #prototype-banner span { display: none; }
@@ -698,6 +745,9 @@ body.remote #vod-video { display: none; }
   }
   #vod-tabs button.active { background: var(--panel); border-color: var(--accent); color: var(--text); }
   #vod-lower { flex: 1; min-height: 0; overflow-y: auto; padding: 10px; background: var(--panel); border-top: 1px solid var(--border); }
+  #vod-edit-col, #vod-ts-col { display: contents; }
+  #vod-draft-empty { display: none; }
+  #ts-open-wrap { order: -1; } /* above the draft */
   body[data-view="vod"] #stage { order: 1; } /* after the tabs */
   body[data-view="vod"][data-vod-tab="map"] #vod-lower { display: none; }
   /* The Timestamps tab keeps the status line (save messages) under it. */
@@ -721,7 +771,7 @@ body.remote #vod-video { display: none; }
 
   /* Bigger touch targets in the timestamp list and draft. */
   .ts-list li { padding: 8px 6px; font-size: 14px; }
-  .ts-list .end-btn, .ts-list .clip-play, .dist-list button { padding: 4px 10px; line-height: 18px; font-size: 13px; }
+  .ts-list .end-btn, .ts-list .clip-play, .ts-list .star-btn, .dist-list button { padding: 4px 10px; line-height: 18px; font-size: 13px; }
   .new-icon img { width: 28px; height: 28px; }
   .new-icon span { display: none; } /* icons only, so the draft stays short */
   #vod-draft button { padding: 7px 10px; }
@@ -734,3 +784,110 @@ body.remote #vod-video { display: none; }
 }
 .icon-fields .hint { margin: 4px 0 0; }
 .icon-fields .hint:empty { display: none; }
+
+/* Matches: pick a creator's match by map, class, specialization and weapon. */
+.pk-board { max-width: 1120px; }
+.pk-steps { display: flex; justify-content: center; gap: 6px; margin-bottom: 14px; flex-wrap: wrap; }
+.pk-step {
+  display: flex; align-items: center; gap: 8px;
+  min-width: 150px; padding: 5px 14px 4px;
+  border: 1px solid var(--fx-line); border-radius: 3px;
+  background: rgba(20, 16, 38, .7); color: #fff;
+  font: 700 17px/1.1 var(--fx-font); letter-spacing: .04em; text-transform: uppercase; text-align: left;
+}
+.pk-step small { display: block; font-size: 12px; letter-spacing: .1em; color: var(--fx-muted); }
+.pk-step.picked { border-color: rgba(245, 197, 24, .5); }
+.pk-step.active { background: #fff; border-color: #fff; color: #16122a; }
+.pk-step.active small { color: #5b5480; }
+.pk-step-img { width: 34px; height: 34px; object-fit: cover; border-radius: 2px; }
+.pk-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px; margin-bottom: 22px; }
+.pk-cards[data-step="map"] { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+.pk-cards[data-step="class"] { grid-template-columns: repeat(4, minmax(0, 200px)); justify-content: center; }
+.pk-card {
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
+  min-height: 92px; padding: 0; overflow: hidden;
+  border: 2px solid transparent; border-radius: 3px; background: var(--fx-row); color: #fff;
+}
+.pk-card:hover { border-color: rgba(255, 255, 255, .35); }
+.pk-card.active { border-color: var(--accent); }
+.pk-card-img { width: 100%; aspect-ratio: 1; object-fit: contain; padding: 10px 10px 0; }
+.pk-cards[data-step="map"] .pk-card-img { aspect-ratio: 16 / 9; object-fit: cover; padding: 0; }
+.pk-cards[data-step="class"] .pk-card-img { padding: 0; object-fit: cover; }
+/* The wiki's arena variant icons are white: kept small, on a dark disc in the (white) active step. */
+.pk-cards[data-step="variant"] .pk-card:not(.any) .pk-card-img { padding: 20% 26% 8%; }
+.pk-step-img[src*="picker/variants/"] { object-fit: contain; padding: 5px; border-radius: 50%; background: #16122a; }
+.pk-cards .pk-card.any .pk-card-img { object-fit: contain; padding: 14px 20% 2px; opacity: .85; }
+.pk-card-name {
+  width: 100%; padding: 6px 8px 5px;
+  font: 700 17px/1.1 var(--fx-font); letter-spacing: .04em; text-transform: uppercase; text-align: center;
+  background: rgba(13, 11, 24, .75);
+}
+.pk-card-num {
+  position: absolute; top: 6px; right: 6px; padding: 2px 7px 1px; border-radius: 9px;
+  background: rgba(13, 11, 24, .85); font: 700 15px var(--fx-font); color: var(--accent);
+}
+.pk-noimg { display: flex; align-items: center; justify-content: center; font: 600 11px var(--fx-font); color: var(--fx-muted); text-align: center; }
+.pk-list-head { display: flex; align-items: baseline; justify-content: space-between; }
+.pk-hide { font: 600 14px var(--fx-font); letter-spacing: .06em; text-transform: uppercase; color: var(--fx-muted); cursor: pointer; }
+.pk-list { display: flex; flex-direction: column; gap: 3px; }
+.pk-match {
+  display: grid; grid-template-columns: 112px 1fr auto 210px 128px; align-items: center; gap: 14px;
+  padding: 6px 12px 6px 6px; background: var(--fx-row); border-left: 3px solid transparent; cursor: pointer;
+}
+.pk-match:nth-child(even) { background: var(--fx-row-2); }
+.pk-match:hover { background: rgba(70, 60, 120, .9); }
+.pk-match.reviewed { opacity: .55; border-left-color: var(--ok); }
+.pk-map { width: 112px; height: 63px; object-fit: cover; border-radius: 2px; }
+.pk-main { min-width: 0; }
+.pk-head { display: flex; align-items: center; gap: 10px; font: 700 21px/1.1 var(--fx-font); letter-spacing: .03em; text-transform: uppercase; color: #fff; }
+.pk-result { padding: 2px 8px 1px; border-radius: 3px; background: rgba(255, 255, 255, .12); font-size: 15px; color: var(--fx-muted); }
+.pk-result.ok { color: #fff; }
+.pk-result.win { background: var(--accent); color: #16122a; }
+.pk-sub { display: flex; align-items: center; gap: 6px; margin-top: 4px; font: 13px system-ui, sans-serif; color: var(--fx-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pk-logo { width: 18px; height: 18px; border-radius: 50%; object-fit: cover; }
+.pk-kit { display: flex; gap: 4px; }
+.pk-icon { position: relative; display: block; width: 42px; height: 42px; border-radius: 3px; overflow: hidden; background: rgba(13, 11, 24, .6); }
+.pk-icon-img { width: 100%; height: 100%; object-fit: contain; }
+.pk-icon.unsure::after {
+  content: "?"; position: absolute; right: 1px; bottom: 0; padding: 0 3px;
+  font: 700 13px var(--fx-font); color: #16122a; background: var(--accent); border-radius: 2px;
+}
+.pk-counts { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 10px; font: 600 13px var(--fx-font); letter-spacing: .05em; text-transform: uppercase; color: var(--fx-muted); }
+.pk-counts b { color: #fff; font-size: 16px; }
+.pk-done {
+  padding: 7px 10px 6px; border: 1px solid var(--fx-line); border-radius: 3px; background: rgba(13, 11, 24, .6);
+  font: 700 15px var(--fx-font); letter-spacing: .05em; text-transform: uppercase; color: var(--fx-muted);
+}
+.pk-done:hover:not(:disabled) { border-color: var(--ok); color: #fff; }
+.pk-done.active { border-color: var(--ok); color: var(--ok); }
+/* Shorts: like a match row, without the loadout and counts. */
+.pk-match.sh-row { grid-template-columns: 112px 1fr 128px; }
+.sh-icon { width: 24px; height: 24px; object-fit: contain; }
+.sh-desc { margin-top: 4px; font: 14px/1.3 system-ui, sans-serif; color: #fff; }
+@media (max-width: 820px) {
+  .pk-match, .pk-match.sh-row { grid-template-columns: 80px 1fr; }
+  .pk-map { width: 80px; height: 45px; }
+  .pk-kit, .pk-counts, .pk-done { grid-column: 2; }
+}
+
+/* A Cashout Defend's predicted station and "How I found it" (renderStationFields). */
+.station-guess { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.station-guess .link-chip { border: 1px dashed #4fc3f7; }
+.station-result { font-size: 12px; font-weight: 600; }
+.station-result.right { color: var(--ok); }
+.station-result.wrong { color: var(--danger); }
+.icon-fields .station-guess + .hint { margin-top: 4px; }
+.clue-chips { display: flex; flex-wrap: wrap; gap: 4px; }
+/* An Enemy Appears' verdict (renderEnemyFields). */
+.enemy-verdict { display: flex; gap: 6px; }
+.enemy-verdict .segmented { flex: 1; }
+.enemy-verdict .segmented button[data-value="right"].active { background: rgba(60, 207, 122, .18); border-color: var(--ok); color: var(--ok); }
+.enemy-verdict .segmented button[data-value="false"].active { background: rgba(229, 72, 77, .18); border-color: var(--danger); color: var(--danger); }
+.clue-chips button { font-size: 12px; padding: 2px 8px; border-radius: 12px; }
+.clue-chips button.active { background: rgba(245, 197, 24, .18); border-color: var(--accent); color: var(--accent); }
+.clue-moments { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.clue-moments .link-chip button { padding: 0 4px; border: 0; background: none; line-height: 1; }
+
+/* A Cashout Station's arena variant (renderSelected): the wiki's white icons on a purple badge. */
+#sel-variant .segmented button { display: flex; align-items: center; justify-content: center; gap: 5px; font-size: 12px; }
+#sel-variant img { width: 16px; height: 16px; padding: 2px; border-radius: 50%; background: #7e57c2; }

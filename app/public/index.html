@@ -12,9 +12,12 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <!-- Brings the hidden sidebar back. -->
+  <button id="sidebar-show" title="Show the menu">»</button>
   <aside id="sidebar">
     <!-- Stays at the top while the sidebar scrolls. -->
     <header id="sidebar-top">
+      <button id="sidebar-hide" title="Hide the menu">«</button>
       <div id="prototype-banner" role="note">
         <strong>Prototype</strong>
         <span>Work in progress: features and map notes may change.</span>
@@ -24,6 +27,8 @@
       <nav id="view-nav">
         <button data-view="drills" title="Drills you're practicing">Drills</button>
         <button data-view="maps" title="Map markers">Maps</button>
+        <button data-view="matches" title="Pick a creator's match to review, by map and loadout">Matches</button>
+        <button data-view="shorts" title="Timestamps marked interesting: candidates for a Short">Shorts</button>
         <button data-view="vod" title="Review a VOD next to the map (R)">VOD Review</button>
         <!-- Commits the review data to GitHub (the Mac and the iPhone sync through it). -->
         <button id="sync-btn" hidden>Save</button>
@@ -51,8 +56,10 @@
       <div class="row">
         <label>X <input id="sel-x" type="number" step="1" /></label>
         <label>Y <input id="sel-y" type="number" step="1" /></label>
+        <button id="sel-lock" class="edit-only"></button>
       </div>
       <label class="field">Label <input id="sel-label" type="text" placeholder="optional" /></label>
+      <div class="field" id="sel-variant-field" hidden><span>On an arena variant's structure</span><div id="sel-variant"></div></div>
       <label class="field" id="sel-text-field" hidden><span id="sel-text-label"></span> <textarea id="sel-text" rows="3"></textarea></label>
       <div id="sel-fields" class="icon-fields" hidden></div>
       <button id="sel-delete" class="danger wide edit-only">Delete POI</button>
@@ -89,7 +96,7 @@
     <section>
       <h2>Display</h2>
       <div class="row">
-        <label><input id="grid-toggle" type="checkbox" checked /> Show grid</label>
+        <label><input id="grid-toggle" type="checkbox" /> Show grid</label>
         <select id="grid-spacing">
           <option value="auto">Auto</option>
           <option value="25">25 px</option>
@@ -137,7 +144,7 @@
     </div>
     <div id="lightbox" hidden><img id="lightbox-img" alt="" /></div>
     <footer id="status">
-      <span id="cursor-pos">—</span>
+      <span id="cursor-pos" title="Press C over the map to copy the position (or ⌘C while typing a note)">—</span>
       <span id="zoom-level"></span>
       <button id="fit-btn" title="Fit map to screen (F)">Fit</button>
       <span id="save-state"></span>
@@ -160,6 +167,34 @@
         <div id="drill-rows"></div>
       </div>
       <p class="fx-hint" id="drill-hint"></p>
+    </div>
+  </main>
+
+  <!-- Matches: every tagged match of the creators' VODs, picked by map, class,
+       specialization and weapon; one opens in VOD Review at its Start. -->
+  <main id="matches-view" hidden>
+    <div class="fx-board pk-board">
+      <h1 class="fx-title"><span>Matches</span></h1>
+      <div class="pk-steps" id="pk-steps"></div>
+      <div class="pk-cards" id="pk-cards"></div>
+      <div class="pk-list-head">
+        <h2 class="fx-sub" id="pk-count"></h2>
+        <label class="pk-hide"><input type="checkbox" id="pk-hide-reviewed" /> Hide reviewed</label>
+      </div>
+      <div class="pk-list" id="pk-list"></div>
+    </div>
+  </main>
+
+  <!-- Shorts: every timestamp marked ★ interesting (a Short candidate), the latest
+       marked first; one opens in VOD Review at that time. -->
+  <main id="shorts-view" hidden>
+    <div class="fx-board pk-board">
+      <h1 class="fx-title"><span>Shorts</span></h1>
+      <div class="pk-list-head">
+        <h2 class="fx-sub" id="sh-count"></h2>
+        <label class="pk-hide"><input type="checkbox" id="sh-hide-created" /> Hide created</label>
+      </div>
+      <div class="pk-list" id="sh-list"></div>
     </div>
   </main>
 
@@ -186,6 +221,7 @@
       <button id="vod-play" title="Play / pause (Space)">▶</button>
       <button data-seek="3" title="Forward 3 s (Shift → or ⌃⌘→)">3 ›</button>
       <button data-seek="10" title="Forward 10 s (→)">10 »</button>
+      <button id="vod-new" class="edit-only" title="New timestamp at the current time (closes the one being edited)">＋ New</button>
       <span id="vod-time" class="mono"></span>
     </div>
 
@@ -195,59 +231,64 @@
       <button data-vod-tab="ts">Timestamps</button>
     </nav>
 
+    <!-- Side by side: the edit form on the left, the timestamps on the right, so the
+         list doesn't move as the form grows and shrinks. -->
     <div id="vod-lower">
-      <!-- Clips still waiting for their End: above the draft, so End is always in reach. -->
-      <div id="ts-open-wrap" hidden>
-        <h2 class="vod-ts-head">Clips to end <span id="ts-open-count" class="pill"></span></h2>
-        <ul id="ts-open" class="dist-list ts-list"></ul>
+      <div id="vod-edit-col">
+        <!-- Holds the form's place while the video plays (no draft then). -->
+        <div id="vod-draft-empty" hidden>Pause the video to add a timestamp, or click one to edit it.</div>
+        <div id="vod-draft" hidden>
+          <div class="row">
+            <button id="draft-time" class="ts" title="Seek to this time"></button>
+            <span id="draft-end-wrap" hidden>→ <button id="draft-end" class="ts" title="Seek to the end"></button></span>
+            <input id="draft-text" type="text" placeholder="Description — Enter to save" />
+            <button id="draft-star" class="star-btn" title="Mark as interesting (a Short candidate)">☆</button>
+          </div>
+          <div class="row" id="draft-markers" hidden>
+            <span class="draft-label">Match</span>
+            <button id="draft-start" title="Save a &quot;Start&quot; timestamp: a match begins here">Start</button>
+            <button id="draft-finish" title="Save a &quot;Finish&quot; timestamp: the match ends here">Finish</button>
+          </div>
+          <div class="row">
+            <span class="draft-label">Primary</span>
+            <div id="draft-primary" class="new-icons"></div>
+          </div>
+          <div class="row">
+            <span class="draft-label">Secondary</span>
+            <div id="draft-secondary" class="new-icons"></div>
+          </div>
+          <div class="row">
+            <span class="draft-label">Icon</span>
+            <span id="draft-link"></span>
+            <button id="draft-link-selected" title="Link the icon selected on the map">Use selected</button>
+            <button id="draft-unlink" title="Remove link">×</button>
+          </div>
+          <div id="draft-fields" class="icon-fields" hidden></div>
+          <div class="row">
+            <button id="draft-shot" title="Save the current frame as a photo (S)">📷 Screenshot <kbd>S</kbd></button>
+            <div id="draft-photos" class="draft-photos"></div>
+          </div>
+          <div class="row">
+            <button id="draft-save" class="primary">Create timestamp</button>
+            <button id="draft-retime" title="Move this timestamp to the video's current time">Use current time</button>
+            <button id="draft-end-now" title="End this clip at the video's current time">End here</button>
+            <button id="draft-cancel">Cancel</button>
+          </div>
+          <p id="draft-hint" class="hint"></p>
+        </div>
       </div>
 
-      <div id="vod-draft" hidden>
-        <div class="row">
-          <button id="draft-time" class="ts" title="Seek to this time"></button>
-          <span id="draft-end-wrap" hidden>→ <button id="draft-end" class="ts" title="Seek to the end"></button></span>
-          <input id="draft-text" type="text" placeholder="Description — Enter to save" />
+      <div id="vod-ts-col">
+        <!-- Clips still waiting for their End: at the top of the list, so End is always in reach. -->
+        <div id="ts-open-wrap" hidden>
+          <h2 class="vod-ts-head">Clips to end <span id="ts-open-count" class="pill"></span></h2>
+          <ul id="ts-open" class="dist-list ts-list"></ul>
         </div>
-        <div class="row" id="draft-markers" hidden>
-          <span class="draft-label">Match</span>
-          <button id="draft-start" title="Save a &quot;Start&quot; timestamp: a match begins here">Start</button>
-          <button id="draft-finish" title="Save a &quot;Finish&quot; timestamp: the match ends here">Finish</button>
-        </div>
-        <div class="row">
-          <span class="draft-label">Primary</span>
-          <div id="draft-primary" class="new-icons"></div>
-        </div>
-        <div class="row">
-          <span class="draft-label">Secondary</span>
-          <div id="draft-secondary" class="new-icons"></div>
-        </div>
-        <div class="row">
-          <span class="draft-label">Icon</span>
-          <span id="draft-link"></span>
-          <button id="draft-link-selected" title="Link the icon selected on the map">Use selected</button>
-          <button id="draft-unlink" title="Remove link">×</button>
-        </div>
-        <div id="draft-fields" class="icon-fields" hidden></div>
-        <div class="row">
-          <button id="draft-shot" title="Save the current frame as a photo (S)">📷 Screenshot <kbd>S</kbd></button>
-          <div id="draft-photos" class="draft-photos"></div>
-        </div>
-        <div class="row">
-          <button id="draft-save" class="primary">Create timestamp</button>
-          <button id="draft-retime" title="Move this timestamp to the video's current time">Use current time</button>
-          <button id="draft-end-now" title="End this clip at the video's current time">End here</button>
-          <button id="draft-cancel">Cancel</button>
-        </div>
-        <p id="draft-hint" class="hint"></p>
-      </div>
 
-      <h2 class="vod-ts-head">Timestamps <span id="ts-count" class="pill"></span></h2>
-      <ul id="ts-list" class="dist-list ts-list"></ul>
-      <p class="hint" id="vod-file-hint"></p>
-      <p class="hint key-hint">
-        <kbd>Space</kbd> play/pause · <kbd>←</kbd><kbd>→</kbd> 10 s · <kbd>⇧←</kbd><kbd>⇧→</kbd> or <kbd>⌃⌘←</kbd><kbd>⌃⌘→</kbd> 3 s
-        <span class="edit-only">· paused: <kbd>Enter</kbd> describe, <kbd>S</kbd> screenshot</span>
-      </p>
+        <h2 class="vod-ts-head">Timestamps <span id="ts-count" class="pill"></span></h2>
+        <ul id="ts-list" class="dist-list ts-list"></ul>
+        <p class="hint" id="vod-file-hint" hidden></p>
+      </div>
     </div>
   </aside>
 

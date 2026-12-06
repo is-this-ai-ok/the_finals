@@ -13,11 +13,13 @@ on-screen text says happened, for the tagger to confirm with a few cropped frame
             after the start is the finish (later ones are the summary screen's column headers);
             plus the result they and any "3RD PLACE" text suggest
   team      our team's name (the squad panel, bottom left)
-  banners   the centre pop-ups TEAM STARTED CASHOUT, CASHOUT COMPLETE, TEAM OPENED VAULT,
+  banners   the centre pop-ups TEAM STARTED CASHOUT, CASHOUT COMPLETE, TEAM OPENED VAULT (or VAULT OPENED BONUS),
             TEAM STOLE A CASHOUT (first second of each); the announcer's subtitles further down
             and the objective list don't count
   wipes     team-wipe lines in the kill feed (top right; team names instead of players): our team
-            on the left (the killer side) = an enemy team wiped, on the right = our team wiped
+            on the left (the killer side) = an enemy team wiped, on the right = our team wiped.
+            With --scoreboard, also: our tile's respawn countdown (our wipe), and another team's
+            countdown starting with our own kill / assist pop-up (an enemy wipe, "check it")
   phases    with --scoreboard: Cashout Defend / Cashout Attack intervals (see conventions.md)
   loadout   weapon / gadget / specialization names read in the HUD, most frequent first
 Everything is kept only between the start and the finish, so lobby cards of the rounds before
@@ -36,12 +38,12 @@ TIMER = re.compile(r'^(\d{1,2}):(\d{2})$')
 FINISH = re.compile(r'^QUALIFIED|TEAM ELIMINATED|WINNERS|KNOCKED OUT')
 PLACE = re.compile(r'\b([1-8])\s?(ST|ND|RD|TH)\s+PLACE')
 # The centre pop-ups for our team (OCR often garbles a letter or two). When the creator does it
-# themself, it reads CASHOUT STARTED / CASHOUT STOLEN (… BONUS) instead of TEAM STARTED CASHOUT /
-# TEAM STOLE A CASHOUT.
+# themself, it reads CASHOUT STARTED / CASHOUT STOLEN / VAULT OPENED (… BONUS) instead of TEAM
+# STARTED CASHOUT / TEAM STOLE A CASHOUT / TEAM OPENED VAULT.
 BANNERS = {
     'team_started_cashout': re.compile(r'TEA\w{0,2}\s*STARTED\s*CASH|CASH\w{0,3}\s*STARTED'),
     'cashout_complete': re.compile(r'CASH\w{0,3}\s*COMPLET'),
-    'team_opened_vault': re.compile(r'TEA\w{0,2}\s*OPENED\s*[VM]AULT'),
+    'team_opened_vault': re.compile(r'TEA\w{0,2}\s*OPENED\s*[VM]AULT|[VM]AULT\s*OPENED\s*BONUS'),
     'team_stole_cashout': re.compile(r'TEA\w{0,2}\s*STOLE\s*A?\s*CASH|CASH\w{0,3}\s*STOLEN'),
 }
 TEAM = re.compile(r'\bTHE\s?[A-Z][A-Z\']{2,}(?:\s[A-Z][A-Z\']{2,})?')
@@ -286,7 +288,7 @@ def main():
     frames = read(tsv, a, b)
 
     modes = collections.OrderedDict()
-    timers, respawn, solo, deaths, finish = [], [], [], [], collections.defaultdict(list)
+    timers, respawn, solo, deaths, ourkills, finish = [], [], [], [], [], collections.defaultdict(list)
     banners, places, squad, feed, markers = collections.defaultdict(list), [], collections.Counter(), [], []
     for t, boxes in frames.items():
         for box in boxes:
@@ -304,6 +306,9 @@ def main():
                 solo.append(t)
             if s == 'ELIMINATED':
                 deaths.append(t)
+            # Our own kill / assist pop-up ("ELIMINATED <name>", "ASSIST"; ELIMINATED alone is our death).
+            if 0.25 < x < 0.75 and 0.6 < y < 0.78 and re.match(r'ELIMINATED\s+\S|ASSIST\b', s):
+                ourkills.append(t)
             m = FINISH.search(s)
             if m:
                 finish[m.group(0)].append(t)
@@ -315,6 +320,11 @@ def main():
                 for typ, rx in BANNERS.items():
                     if rx.search(s):
                         banners[typ].append(t)
+                # VAULT OPENED with its BONUS read as a separate box on the same line. (VAULT OPENED
+                # with no BONUS is the score line under it, "+500": not a pop-up.)
+                if re.search(r'[VM]AULT\s*OPENED$', s) and any(
+                        'BONUS' in s2 and abs(y2 - y) < 0.015 and x2 > x for x2, y2, w2, h2, s2 in boxes):
+                    banners['team_opened_vault'].append(t)
             if x < 0.15 and 0.64 < y < 0.73:
                 team = norm_team(s)
                 if team:
@@ -355,6 +365,13 @@ def main():
     timers = [(t, v) for t, v in timers
               if any(0 < abs(t2 - t) <= 5 and (abs((t2 + v2) - (t + v)) <= 2 or v2 == v) for t2, v2 in timers)]
     if timers:
+        # A counting-down clock keeps t + v the same. Readings higher than the highest of the
+        # biggest such group are misreads, even in pairs (11:50 11:49 read as 17:50 17:49 put an
+        # Appoh final's start 2 min late and dropped its first vault). Readings while the clock
+        # sits at its start value (lower t + v) stay.
+        c = max(timers, key=lambda r: sum(abs((t + v) - (r[0] + r[1])) <= 2 for t, v in timers))
+        ceiling = max(v for t, v in timers if abs((t + v) - (c[0] + c[1])) <= 2)
+        timers = [(t, v) for t, v in timers if v <= ceiling]
         # From the first reading near the clock's highest value: a stray low one before the match
         # (the previous screen's 0:02) isn't the start.
         top = max(v for _, v in timers)
@@ -387,6 +404,12 @@ def main():
     first_of = {typ: [c[0][0] for c in clusters([(t, '') for t in v if lo <= t <= hi], 12)] for typ, v in banners.items()}
     for typ in BANNERS:
         print(f'{typ}: ' + (' '.join(f'{t:.0f}' for t in first_of.get(typ, [])) or 'none'))
+    # Pop-ups left out as before the start / after the finish: lobby cards of the next round, or a
+    # start or finish read wrong. Moving the start or finish by hand doesn't bring these back.
+    left_out = {typ: [c[0][0] for c in clusters([(t, '') for t in v if not lo <= t <= hi], 12)] for typ, v in banners.items()}
+    for typ, v in left_out.items():
+        if v:
+            print(f'  left out (outside {lo:.0f}-{hi:.0f}): {typ} ' + ' '.join(f'{t:.0f}' for t in v))
 
     # Kill-feed team wipes: in one line the killer is left (x < ~0.86) and the wiped team right.
     wipes = []
@@ -423,6 +446,16 @@ def main():
                 if not any(w == typ and abs(t - x) <= 8 for x, w, _ in wipes):
                     wipes.append((t, typ, 'scoreboard countdown'))
                     print(f'{typ}: {t:.0f} (scoreboard countdown only, not in the kill feed)')
+        # Another team's tile starting its countdown just as our own ELIMINATED <name> / ASSIST
+        # pop-up shows: most likely we wiped them, where the kill feed can't be read (under a
+        # stream overlay, or too blurred: Perzzon's VOD). A guess, so "check it".
+        for c in clusters([(t, '') for t, u in countdowns if not u and lo <= t <= hi], 20):
+            t = c[0][0] - 1
+            if any(w == 'team_wipe_enemy' and abs(t - x) <= 10 for x, w, _ in wipes):
+                continue
+            if any(-4 <= k - t <= 3 for k in ourkills):
+                wipes.append((t, 'team_wipe_enemy', 'scoreboard countdown + our kill, check it'))
+                print(f'team_wipe_enemy: {t:.0f} (scoreboard countdown + our kill pop-up, not in the kill feed: check it)')
         print('phases:')
         for t, e, typ, why in ph:
             print(f'  {typ}: {t:.0f}' + (f'-{e:.0f}' if e is not None else '') + f' ({why})')

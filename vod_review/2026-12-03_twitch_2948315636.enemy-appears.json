@@ -1,0 +1,558 @@
+{
+ "matches": [
+  {
+   "start": 1382,
+   "finish": 1999,
+   "map": "Monaco.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Nullifier",
+     "H+ Infuser",
+     "Gateway"
+    ],
+    "round": "Round 1",
+    "note": "Team The Tough Shells. Pre-match loadout screen showed M11 with ARN-220 in reserve; the in-match HUD shows ARN-220 throughout."
+   },
+   "events": [
+    {
+     "t": 1695.5,
+     "type": "enemy_appears",
+     "why": "kill feed (defend start): nightgain"
+    },
+    {
+     "t": 1863.5,
+     "type": "enemy_appears",
+     "why": "kill feed (defend start): nightgain"
+    }
+   ]
+  },
+  {
+   "start": 2087,
+   "finish": 2649,
+   "map": "Monaco.webp",
+   "result": "4th place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Nullifier",
+     "H+ Infuser",
+     "Gateway"
+    ],
+    "round": "Round 2",
+    "note": "Team The Tough Shells. A performance overlay covers the kill feed for much of the late match."
+   },
+   "events": [
+    {
+     "t": 2244.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 198,101,22 at 959,420"
+    },
+    {
+     "t": 2438.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 45"
+    }
+   ]
+  },
+  {
+   "start": 3042,
+   "finish": 3623,
+   "map": "Skyway Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "M11",
+    "gadgets": [
+     "Nullifier",
+     "H+ Infuser",
+     "Gateway"
+    ],
+    "round": "Round 1",
+    "note": "Team The Live Wires. The match ends as our last cashout completes."
+   },
+   "events": [
+    {
+     "t": 3135.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 125,52,218 at 910,500"
+    },
+    {
+     "t": 3330.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 16"
+    },
+    {
+     "t": 3386.8,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 131,52,224 at 862,544"
+    },
+    {
+     "t": 3504.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 202,32,151 at 959,466"
+    },
+    {
+     "t": 3592.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 206,109,29 at 1210,460"
+    }
+   ]
+  },
+  {
+   "start": 3742,
+   "finish": 4374,
+   "map": "Skyway Stadium.webp",
+   "result": "3rd place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "M11",
+    "gadgets": [
+     "Nullifier",
+     "H+ Infuser",
+     "Gateway"
+    ],
+    "round": "Round 2",
+    "note": "Team The Live Wires."
+   },
+   "events": [
+    {
+     "t": 4136.5,
+     "type": "enemy_appears",
+     "why": "kill feed (defend start): denyynotbubbaatrendysoup"
+    }
+   ]
+  },
+  {
+   "start": 4688,
+   "finish": 5231,
+   "map": "Fangwai City.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Grappling Hook",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Nullifier",
+     "H+ Infuser",
+     "Gateway"
+    ],
+    "round": "Round 1",
+    "note": "Team The Ultra-Rares. Specialization changed from Evasive Dash (previous tournament) to Grappling Hook."
+   },
+   "events": [
+    {
+     "t": 4738,
+     "type": "enemy_appears",
+     "why": "kill feed (defend start): oombreezpro"
+    },
+    {
+     "t": 4817.5,
+     "type": "enemy_appears",
+     "why": "kill feed (after enemy wipe): domisraelsfinest"
+    },
+    {
+     "t": 4922.5,
+     "type": "enemy_appears",
+     "why": "kill feed (defend start): focusedgrenadecrizcapella"
+    },
+    {
+     "t": 4965.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 214,98,25 at 912,448"
+    }
+   ]
+  },
+  {
+   "start": 5349,
+   "finish": 5875,
+   "map": "Fangwai City.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Grappling Hook",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Nullifier",
+     "H+ Infuser",
+     "Gateway"
+    ],
+    "round": "Round 2",
+    "note": "Team The Ultra-Rares. No team wipes of ours this round."
+   },
+   "events": [
+    {
+     "t": 5413.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 158"
+    },
+    {
+     "t": 5438.5,
+     "type": "enemy_appears",
+     "why": "kill feed (after enemy wipe): imetotm"
+    },
+    {
+     "t": 5597.5,
+     "type": "enemy_appears",
+     "why": "kill feed (defend start): dasmekaxdom"
+    },
+    {
+     "t": 5669.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 175 -> 159"
+    },
+    {
+     "t": 5743.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 121"
+    }
+   ]
+  },
+  {
+   "start": 5962,
+   "finish": 6356,
+   "map": "Fangwai City.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Grappling Hook",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Nullifier",
+     "H+ Infuser",
+     "Gateway"
+    ],
+    "round": "Final",
+    "note": "Team The Ultra-Rares. The other team never held a cashout (no Attacks). The match ends as our second cashout fills."
+   },
+   "events": [
+    {
+     "t": 6033.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 126,57,210 at 892,476"
+    },
+    {
+     "t": 6093.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 175 -> 166"
+    },
+    {
+     "t": 6126.5,
+     "type": "enemy_appears",
+     "why": "kill feed (after enemy wipe): matotmmatotmxoomxoom"
+    },
+    {
+     "t": 6272.8,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 123,52,224 at 888,482"
+    },
+    {
+     "t": 6332.5,
+     "type": "enemy_appears",
+     "why": "kill feed (after enemy wipe): neatleaderneatleaderswolewarriorswolewarrior"
+    }
+   ]
+  },
+  {
+   "start": 6688,
+   "finish": 7202,
+   "map": "Monaco.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Grappling Hook",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Nullifier",
+     "Gateway",
+     "H+ Infuser"
+    ],
+    "round": "Round 1",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "Team The Mighty. Gadget names read from HUD text (Nullifier, Gateway, H+ Infuser); icons not matched one by one."
+   },
+   "events": [
+    {
+     "t": 6731.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 144,139,3 at 1012,728"
+    },
+    {
+     "t": 6800.5,
+     "type": "enemy_appears",
+     "why": "kill feed (after enemy wipe): dom"
+    },
+    {
+     "t": 7028.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 151,147,34 at 1839,305"
+    },
+    {
+     "t": 7066.5,
+     "type": "enemy_appears",
+     "why": "kill feed (defend start): bouncycatwalk"
+    },
+    {
+     "t": 7186.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 158,109,48 at 936,810"
+    }
+   ]
+  },
+  {
+   "start": 7293,
+   "finish": 7837,
+   "map": "Monaco.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Grappling Hook",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Nullifier",
+     "Gateway",
+     "H+ Infuser"
+    ],
+    "round": "Round 2",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "Team The Mighty. Same kit as Round 1 (HUD text). AKM/Defibrillator in the HUD only while spectating a teammate."
+   },
+   "events": [
+    {
+     "t": 7452.5,
+     "type": "enemy_appears",
+     "why": "kill feed (defend start): cannywheel"
+    },
+    {
+     "t": 7709.5,
+     "type": "enemy_appears",
+     "why": "kill feed (defend start): xdomcannywheel"
+    },
+    {
+     "t": 7779.5,
+     "type": "enemy_appears",
+     "why": "kill feed (defend start): 1xrnastycannywheel"
+    }
+   ]
+  },
+  {
+   "start": 7930,
+   "finish": 8311,
+   "map": "Monaco.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Grappling Hook",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Nullifier",
+     "Gateway",
+     "H+ Infuser"
+    ],
+    "round": "Final",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "Team The Mighty. Same kit as Rounds 1-2 (HUD text; H+ Infuser read only twice here). Reached $50,000 at ~8297; TOURNAMENT WINNERS banner 8311."
+   },
+   "events": [
+    {
+     "t": 7977,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 127"
+    },
+    {
+     "t": 8092.5,
+     "type": "enemy_appears",
+     "why": "kill feed (defend start): matotmxoomoo"
+    },
+    {
+     "t": 8263.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 80"
+    }
+   ]
+  },
+  {
+   "start": 8457,
+   "finish": 8993,
+   "map": "Skyway Stadium.webp",
+   "result": "6th place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Grappling Hook",
+    "weapon": "ARN-220",
+    "gadgets": [
+     "Nullifier",
+     "Gateway",
+     "H+ Infuser"
+    ],
+    "round": "Round 1",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "Team The Ultra-Rares. Same kit as tournament 4 (HUD text). Wiped by The Vogues at 8990 while their stolen cashout was taken back; knocked out 8993."
+   },
+   "events": [
+    {
+     "t": 8498.5,
+     "type": "enemy_appears",
+     "why": "kill feed (defend start): snugtimerstoutrelic"
+    },
+    {
+     "t": 8663.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 152"
+    },
+    {
+     "t": 8942,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 79"
+    }
+   ]
+  },
+  {
+   "start": 9143,
+   "finish": 9698,
+   "map": "Nozomi-Citadel.webp",
+   "result": "5th place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Grappling Hook",
+    "weapon": "M11",
+    "gadgets": [
+     "Sonar Grenade",
+     "Gateway",
+     "H+ Infuser"
+    ],
+    "round": "Round 1",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "Team The Tough Shells. Weapon now M11 (ARN-220 in tournaments 4-5); first gadget slot changed to Sonar Grenade (HUD text). Gateway and H+ Infuser inferred from the unchanged slot icons."
+   },
+   "events": [
+    {
+     "t": 9288,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 103"
+    },
+    {
+     "t": 9387.5,
+     "type": "enemy_appears",
+     "why": "kill feed (defend start): 2szzynouniqueagent"
+    },
+    {
+     "t": 9680,
+     "type": "enemy_appears",
+     "why": "kill feed (defend start): umubuttadawgxdom"
+    }
+   ]
+  },
+  {
+   "start": 10050,
+   "finish": 10627,
+   "map": "Fangwai City.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "RPG-7",
+     "Dome Shield",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "note": "Team The Boundless. Switched to Heavy for this tournament (HUD icons and names)."
+   },
+   "events": [
+    {
+     "t": 10228.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 219,32,166 at 906,490"
+    },
+    {
+     "t": 10292.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 135,51,223 at 972,464"
+    },
+    {
+     "t": 10338.5,
+     "type": "enemy_appears",
+     "why": "kill feed (after enemy wipe): zschlegspivotalshieid"
+    },
+    {
+     "t": 10386.5,
+     "type": "enemy_appears",
+     "why": "kill feed (after enemy wipe): pivotalshieldxdom"
+    },
+    {
+     "t": 10460.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 193"
+    },
+    {
+     "t": 10563.5,
+     "type": "enemy_appears",
+     "why": "kill feed (after enemy wipe): pivotalshield"
+    }
+   ]
+  },
+  {
+   "start": 10725,
+   "finish": 11287,
+   "map": "Fangwai City.webp",
+   "result": "3rd place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "ShAK-50",
+    "gadgets": [
+     "RPG-7",
+     "Dome Shield",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "note": "Team The Boundless. Weapon changed to ShAK-50 (Lewis Gun in Round 1); gadgets unchanged. Our last cashout ($18,000) completed at the round's end, 11287; knocked out in 3rd."
+   },
+   "events": [
+    {
+     "t": 11189.8,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 128,51,214 at 893,447"
+    },
+    {
+     "t": 11277.5,
+     "type": "enemy_appears",
+     "why": "kill feed (defend start): vividstyletmatomatotm"
+    }
+   ]
+  }
+ ]
+}

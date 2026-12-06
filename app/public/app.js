@@ -41,7 +41,7 @@ const state = {
   measure: { a: null, b: null }, // POIs picked with the measure tool
   cursor: null,          // last pointer position in screen px
   drag: null,
-  showGrid: true,
+  showGrid: false,
   readOnly: false,       // GitHub Pages build: view only, nothing is saved
   remote: false,         // GitHub Pages build opened with ?edit: edits the repo's data (no server)
   page: 'maps',          // 'drills' | 'maps' | 'vod' (map + VOD review panel)
@@ -315,6 +315,20 @@ const visiblePois = () => mapData().pois.filter(isVisible);
 const poiById = (id) => mapData().pois.find((p) => p.id === id);
 
 // "Vault 2" style names so unlabeled POIs of the same type can be told apart.
+// A Cashout Station that only exists in an arena variant, on its extra structures (`variant`;
+// none = in the standard arena). Its map icon gets the variant's badge (icons from the wiki).
+const STATION_VARIANTS = {
+  suspended_structures: { label: 'Suspended Structures', short: 'Suspended', src: 'icons/arena_suspended_structures.png' },
+  moving_platforms: { label: 'Moving Platforms', short: 'Moving', src: 'icons/arena_moving_platforms.png' },
+};
+const variantIcons = Object.fromEntries(Object.entries(STATION_VARIANTS).map(([id, v]) => {
+  const img = new Image();
+  img.onload = () => render();
+  img.src = v.src;
+  return [id, img];
+}));
+const stationVariant = (p) => (p?.type === 'cashout_station' && STATION_VARIANTS[p.variant]) || null;
+
 function poiName(p, mapId = state.currentId) {
   if (p.label) return p.label;
   const t = state.poiTypes.find((t) => t.id === p.type);
@@ -352,6 +366,12 @@ function childName(parent, c) {
   const sameType = children(parent).filter((q) => q.type === c.type);
   return `${secondaryType(c.type)?.label || c.type} ${sameType.indexOf(c) + 1}`;
 }
+
+// Position locks, so a stray drag doesn't move an icon. Spawn / Vault / Cashout Station
+// icons are always locked: unlocking one (Selected POI in the sidebar) lasts until
+// another icon is selected. Secondary icons are unlocked unless their `locked` is set.
+const unlockedPois = new Set();
+const isLocked = (item, isChild) => (isChild ? !!item.locked : !unlockedPois.has(item));
 
 // Move a POI (dragging its children along) or a single child to a new image position.
 function moveItem(item, isChild, u, v) {
@@ -645,6 +665,7 @@ function drawPois(g) {
   const r = settings().iconSize / 2;
   const { a: ma, b: mb } = state.measure;
   const parent = state.selectedPoi && isVisible(state.selectedPoi) ? state.selectedPoi : null;
+  const predicted = shownPrediction()?.map === state.currentId ? shownPrediction() : null;
 
   // Tethers from the selected POI to its secondary icons sit under everything.
   if (parent && children(parent).length) {
@@ -673,6 +694,8 @@ function drawPois(g) {
       : 'rgba(255,255,255,0.5)';
     drawIcon(p, s, r, ring, selected || measured ? 3 : 1.5);
 
+    if (predicted?.poi === p.id) drawPredictedRing(s, r);
+
     if (selected || hover || p.label) {
       const gp = imageToGrid(g, p.imagePos.x, p.imagePos.y);
       const text = (p.label ? p.label + '  ' : '') + `(${Math.round(gp.x)}, ${Math.round(gp.y)})`;
@@ -693,6 +716,19 @@ function drawPois(g) {
     }
     if ((selected || hover) && c.text) drawNote(c.text, s.x, s.y + cr + 24);
   }
+}
+
+// The open Cashout Defend's predicted station (see shownPrediction): a dashed ring and a tag.
+const PREDICTED_COLOR = '#4fc3f7';
+function drawPredictedRing(s, r) {
+  ctx.setLineDash([5, 4]);
+  ctx.lineWidth = 2.5;
+  ctx.strokeStyle = PREDICTED_COLOR;
+  ctx.beginPath();
+  ctx.arc(s.x, s.y, r * 1.6, 0, Math.PI * 2);
+  ctx.stroke();
+  ctx.setLineDash([]);
+  drawLabel('predicted', s.x, s.y - r * 1.6 - 19, PREDICTED_COLOR);
 }
 
 // Multi-line text (e.g. a Question icon's text), wrapped, in a box below the icon.
@@ -739,7 +775,21 @@ function drawIcon(item, s, r, ring, ringWidth) {
     const size = r * 1.5;
     ctx.drawImage(icon, s.x - size / 2, s.y - size / 2, size, size);
   }
+  // On a variant's structure: its badge at the top right.
+  const v = stationVariant(item) && variantIcons[item.variant];
+  if (v) {
+    const br = Math.max(7, r * 0.55), bx = s.x + r * 0.8, by = s.y - r * 0.8;
+    ctx.beginPath();
+    ctx.arc(bx, by, br, 0, Math.PI * 2);
+    ctx.fillStyle = VARIANT_COLOR;
+    ctx.fill();
+    ctx.lineWidth = 1.5;
+    ctx.strokeStyle = '#fff';
+    ctx.stroke();
+    if (v.complete) ctx.drawImage(v, bx - br * 0.7, by - br * 0.7, br * 1.4, br * 1.4);
+  }
 }
+const VARIANT_COLOR = '#7e57c2';
 
 // Which way an enemy is facing / moving: an arrow behind the icon. `deg` is a
 // compass bearing (0 = north = up, clockwise), the same on screen since maps are north-up.
@@ -1168,7 +1218,7 @@ function renderPoiList() {
     li.classList.toggle('selected', p === state.selectedPoi);
     li.innerHTML = '<img alt="" /><span class="name"></span><span class="coords"></span>';
     if (t) li.querySelector('img').src = t.src;
-    li.querySelector('.name').textContent = poiName(p);
+    li.querySelector('.name').textContent = poiName(p) + (stationVariant(p) ? ' · ' + stationVariant(p).short : '');
     const kids = children(p).length;
     li.querySelector('.coords').textContent =
       `${Math.round(p.gridPos.x)}, ${Math.round(p.gridPos.y)}` + (kids ? ` · +${kids}` : '');
@@ -1192,9 +1242,30 @@ function renderSelected() {
     ? `${secondaryType(c.type)?.label || c.type} · on ${poiName(p)}`
     : poiLabel;
   $('sel-delete').textContent = c ? 'Delete secondary icon' : 'Delete POI';
+  const locked = isLocked(item, !!c);
+  $('sel-lock').textContent = locked ? '🔒 Locked' : '🔓 Unlocked';
+  $('sel-lock').classList.toggle('on', locked);
+  $('sel-lock').title = locked ? 'Its position is locked: click to unlock it and move it'
+    : c ? 'Click to lock its position' : 'Unlocked until another icon is selected: click to lock it again';
+  $('sel-x').disabled = $('sel-y').disabled = state.readOnly || locked;
   if (document.activeElement !== $('sel-x')) $('sel-x').value = Math.round(item.gridPos.x);
   if (document.activeElement !== $('sel-y')) $('sel-y').value = Math.round(item.gridPos.y);
   if (document.activeElement !== $('sel-label')) $('sel-label').value = item.label || '';
+  const station = !c && p.type === 'cashout_station';
+  $('sel-variant-field').hidden = !station;
+  if (station) {
+    const opts = Object.fromEntries(Object.entries(STATION_VARIANTS).map(([id, v]) => [id, v.label]));
+    const seg = segmented(opts, p.variant, (v) => {
+      p.variant = v;
+      renderPoiList();
+      renderSelected();
+      render();
+      scheduleSave();
+    }, { suspended_structures: 'On the suspended platforms high above the arena (click again to unset)',
+      moving_platforms: 'On a moving platform (click again to unset)' });
+    for (const b of seg.children) b.insertAdjacentHTML('afterbegin', `<img alt="" src="${STATION_VARIANTS[b.dataset.value].src}" />`);
+    $('sel-variant').replaceChildren(seg);
+  }
   // Drill / Enemy icons have their own fields; other types with a text field
   // (e.g. New Drill, Question) get a multi-line box for the icon's text.
   const custom = !!c && hasIconFields(c);
@@ -1348,7 +1419,6 @@ function renderIconFields(el, c) {
     sel.onchange = () => edit(() => (c.drillId = sel.value || undefined));
     el.append(
       fieldBlock('Drill', sel),
-      fieldBlock('Status', segmented(DRILL_STATUSES, c.status, (v) => edit(() => (c.status = v)))),
       fieldBlock('Comment', text('textarea', c.text, 'How did it go?', (v) => (c.text = v))),
     );
   } else if (c.type === 'enemy') {
@@ -1388,6 +1458,7 @@ function bearingText(deg) {
 }
 
 function selectPoi(p, center = false) {
+  if (p !== state.selectedPoi) unlockedPois.clear(); // locked again
   state.selectedPoi = p;
   state.selectedChild = null;
   if (!p && state.tool.startsWith(CHILD_TOOL_PREFIX)) setTool('select');
@@ -1663,13 +1734,26 @@ function bindControls() {
 
   const moveSelectedTo = () => {
     const item = activeItem();
-    if (!item) return;
+    if (!item || isLocked(item, item === state.selectedChild)) return;
     const gx = Number($('sel-x').value);
     const gy = Number($('sel-y').value);
     if (!Number.isFinite(gx) || !Number.isFinite(gy)) return;
     const ip = gridToImage(geometry(), gx, gy);
     moveItem(item, item === state.selectedChild, ip.u, ip.v);
     poisChanged();
+  };
+  $('sel-lock').onclick = () => {
+    const c = state.selectedChild;
+    if (c) {
+      c.locked = c.locked ? undefined : true;
+      scheduleSave();
+    } else if (state.selectedPoi) {
+      const p = state.selectedPoi;
+      if (unlockedPois.has(p)) unlockedPois.delete(p);
+      else unlockedPois.add(p);
+    }
+    renderSelected();
+    render();
   };
   $('sel-x').onchange = moveSelectedTo;
   $('sel-y').onchange = moveSelectedTo;
@@ -1710,11 +1794,20 @@ function bindControls() {
   bindPhotos();
   window.addEventListener('resize', render);
   new ResizeObserver(render).observe(canvas);
+  // Hide / show the sidebar (remembered).
+  const setSidebar = (hidden) => {
+    document.body.classList.toggle('sidebar-hidden', hidden);
+    localStorage.setItem('sidebarHidden', hidden ? '1' : '0');
+  };
+  setSidebar(localStorage.getItem('sidebarHidden') === '1');
+  $('sidebar-hide').onclick = () => setSidebar(true);
+  $('sidebar-show').onclick = () => setSidebar(false);
   window.addEventListener('keydown', onKey);
   bindCanvas();
 }
 
 function onKey(e) {
+  if ((e.key === 'c' || e.key === 'C') && !e.altKey && state.page !== 'drills' && copyCursorPos(e)) return;
   if (e.target.matches('input, select, textarea')) return;
   if (!$('lightbox').hidden) {
     if (e.key === 'Escape') closeLightbox();
@@ -1827,8 +1920,10 @@ function bindCanvas() {
       start: pos,
       last: pos,
       moved: false,
-      // What a drag moves. Nothing is draggable while measuring or read-only.
-      item: measuring || state.readOnly ? null : hit && (hit.child || hit.poi),
+      // What a drag moves. Nothing is draggable while measuring or read-only, or when
+      // the icon is locked (the drag pans the map instead).
+      item: measuring || state.readOnly || !hit || isLocked(hit.child || hit.poi, !!hit.child) ? null : hit.child || hit.poi,
+      locked: !measuring && !state.readOnly && !!hit && isLocked(hit.child || hit.poi, !!hit.child),
       isChild: !!hit?.child,
       clicked: hit?.poi ?? null,
       button: e.button,
@@ -1872,6 +1967,10 @@ function bindCanvas() {
         renderSelected();
         renderDistance();
       } else if (!d.item && d.moved) {
+        if (d.locked) {
+          d.locked = false; // say it once per drag
+          setSaveState('That icon is locked: unlock it under Selected POI in the menu to move it.');
+        }
         state.view.panX += pos.x - d.last.x;
         state.view.panY += pos.y - d.last.y;
         canvas.classList.add('panning');
@@ -1884,7 +1983,9 @@ function bindCanvas() {
       canvas.classList.toggle('aiming', !!aimHit(pos.x, pos.y));
       if (hover !== state.hoverPoi) {
         state.hoverPoi = hover;
-        canvas.classList.toggle('over-poi', !!hover);
+        const locked = !!hover && (state.readOnly || isLocked(hover, !!hit.child));
+        canvas.classList.toggle('over-poi', !!hover && !locked);
+        canvas.classList.toggle('over-locked', locked);
         render();
       }
       // Keep the live A → cursor line following the mouse.
@@ -1985,11 +2086,41 @@ function updateStatus() {
     $('cursor-pos').textContent = '—';
     return;
   }
+  if (state.copied && Date.now() < state.copied.until) {
+    $('cursor-pos').textContent = 'copied ' + state.copied.text;
+    return;
+  }
+  const gp = cursorGrid();
+  $('cursor-pos').textContent = gp ? `x ${gp.x}  y ${gp.y}` : 'outside map';
+}
+
+// The map position under the mouse (rounded), or null off the map.
+function cursorGrid() {
+  const c = state.cursor;
+  if (!c || !state.img) return null;
   const g = geometry();
   const f = screenToFrame(c.x, c.y);
   const gp = frameToGrid(g, f.x, f.y);
   const inside = gp.x >= 0 && gp.y >= 0 && gp.x <= g.gridW && gp.y <= g.gridH;
-  $('cursor-pos').textContent = inside ? `x ${Math.round(gp.x)}  y ${Math.round(gp.y)}` : 'outside map';
+  return inside ? { x: Math.round(gp.x), y: Math.round(gp.y) } : null;
+}
+
+// C (or ⌘C / Ctrl+C with no text selected, e.g. while typing a note) over the map copies the
+// position under the mouse as "x 2300, y 3000".
+function copyCursorPos(e) {
+  const gp = cursorGrid();
+  if (!gp) return false;
+  const typing = !!e.target.matches?.('input, select, textarea');
+  const mod = e.metaKey || e.ctrlKey;
+  if (mod ? String(window.getSelection()) || (typing && e.target.selectionStart !== e.target.selectionEnd) : typing) return false;
+  const text = `x ${gp.x}, y ${gp.y}`;
+  navigator.clipboard.writeText(text).then(() => {
+    state.copied = { text, until: Date.now() + 1500 };
+    updateStatus();
+    setTimeout(updateStatus, 1600);
+  }, (err) => setSaveState('Could not copy: ' + err.message, true));
+  e.preventDefault();
+  return true;
 }
 
 // ------------------------------- drills -----------------------------------
@@ -2355,7 +2486,7 @@ function clipStrip(clips) {
     tile.className = 'photo-tile clip' + (child.status ? ' status-' + child.status : '');
     const head = document.createElement('div');
     head.className = 'photo-head';
-    const range = fmtTime(ts.t, v?.duration) + (ts.end != null ? '–' + fmtTime(ts.end, v?.duration) : '');
+    const range = fmtTime(ts.t, v?.duration) + (endOf(ts) != null ? '–' + fmtTime(ts.end, v?.duration) : '');
     head.textContent = `▶ ${range}` + (child.status ? ' · ' + DRILL_STATUSES[child.status] : '');
     tile.appendChild(head);
     const photo = ts.photos?.[0] || child.photos?.[0];
@@ -2372,7 +2503,7 @@ function clipStrip(clips) {
       tile.appendChild(note);
     }
     tile.title = [`${mapName(mapId)} · ${poiName(poi, mapId)}`, v?.name || file, child.text].filter(Boolean).join('\n');
-    tile.onclick = () => (ts.end != null ? playClip(file, ts) : playTimestamp(file, ts));
+    tile.onclick = () => (endOf(ts) != null ? playClip(file, ts) : playTimestamp(file, ts));
     strip.appendChild(tile);
   }
   return strip;
@@ -2494,6 +2625,8 @@ const vod = {
   linkNext: false,  // link the next icon placed on the map to the draft
   clipEnd: null,    // playing a clip: pause here
   saving: false,    // saving the draft (taking its screenshot)
+  open: new Set(),  // a creator's VOD: the Starts whose match is listed in full (see matchStart)
+  scrolledTo: null, // the timestamp the list was last scrolled to (see renderTsList)
 };
 const video = $('vod-video');
 
@@ -2503,6 +2636,27 @@ function fmtTime(t, duration = vodDuration()) {
   const mmss = String(Math.floor((s % 3600) / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
   return duration >= 3600 ? Math.floor(s / 3600) + ':' + mmss : mmss;
 }
+
+// A creator's VOD lists only its matches' Starts until one is opened (the ▸ next to
+// a Start). Opening the VOD from Maps, Matches or Drills opens the match it points at.
+// The match a timestamp is in: the last Start at or before it.
+function matchStart(ts, file = vod.file) {
+  let start = null;
+  for (const x of vodEntry(file)?.timestamps || []) {
+    if (x.t > ts.t) break;
+    if (isStart(x.text)) start = x;
+  }
+  return start;
+}
+const openMatchOf = (ts, file = vod.file) => {
+  const start = ts && matchStart(ts, file);
+  if (start) vod.open.add(start);
+};
+// Coming from another view: that match open, every other one collapsed.
+const focusMatchOf = (ts, file) => {
+  vod.open = new Set();
+  openMatchOf(ts, file);
+};
 
 function vodEntry(file, create = false) {
   const vods = (state.data.vods ??= {});
@@ -2524,18 +2678,42 @@ const hasMatches = (file) => ['youtube', 'twitch'].includes(vodEntry(file || '')
 // map is known: { pending: <POI type>, map }, until it's linked to an icon. A match
 // event tagged from the video (see TAGS) has no icon type yet either: { tag, map }.
 const isPending = (ts) => (!!ts?.pending || !!ts?.tag) && !ts.link;
-// Linked to a secondary icon, so it's a clip with a start and an end.
-const isClipLink = (link) => !!link?.child;
+// Linked to a secondary icon: just the moment it happens, with no end. Drill clips
+// made before this keep their `end` (an Enemy's old `end` is ignored).
+const isEnemyLink = (link) => !!link?.child && resolveLink(link)?.child?.type === 'enemy';
+const isClipLink = (link) => !!link?.child && !isEnemyLink(link);
 // Match events tagged from the video, by `tag`. The phases are intervals (`end`).
 const TAGS = {
   team_wipe_enemy: 'Enemy Team Wiped', team_wipe_ours: 'Our Team Wiped',
   team_started_cashout: 'Team Started Cashout', cashout_complete: 'Cashout Complete',
   team_opened_vault: 'Team Opened Vault', team_stole_cashout: 'Team Stole a Cashout',
   cashout_defend: 'Cashout Defend', cashout_attack: 'Cashout Attack',
+  enemy_appears: 'Enemy Appears',
 };
 const INTERVAL_TAGS = ['cashout_defend', 'cashout_attack'];
-// Has a start and an end: a clip, or a tagged phase (it keeps its end once linked).
-const hasEnd = (ts) => isClipLink(ts?.link) || INTERVAL_TAGS.includes(ts?.tag);
+// The icon types a tagged timestamp can be linked to: primary icons, except Enemy Appears, which
+// links to an Enemy (a secondary icon, under the primary icon it was near).
+const TAG_ICONS = {
+  team_opened_vault: ['vault'],
+  team_started_cashout: ['cashout_station'], cashout_complete: ['cashout_station'], team_stole_cashout: ['cashout_station'],
+  cashout_defend: ['cashout_station'], cashout_attack: ['cashout_station'],
+  team_wipe_enemy: ['vault', 'cashout_station'], team_wipe_ours: ['vault', 'cashout_station'],
+  enemy_appears: ['enemy'],
+};
+// A Spawn (tagged as `pending: 'spawn'`, or already linked) only links to a Spawn.
+const allowedIcons = (ts) => !ts ? null
+  : ts.tag ? TAG_ICONS[ts.tag] || null
+  : ts.pending ? [ts.pending]
+  : /^spawn$/i.test(ts.text || '') ? ['spawn'] : null;
+const iconAllowed = (allowed, poi, child) => !allowed || allowed.includes(child ? child.type : poi?.type);
+const allowedLabel = (allowed) =>
+  allowed.map((id) => (state.poiTypes.find((t) => t.id === id) || secondaryType(id))?.label || id).join(' or ');
+// Has a start and an end: an older clip that already has its end, or a tagged phase
+// (it keeps its end once linked).
+const hasEnd = (ts) => (isClipLink(ts?.link) && ts.end != null) || INTERVAL_TAGS.includes(ts?.tag);
+// The end the app plays to. Enemy timestamps made when they were clips keep their
+// `end` in the data, but it's ignored.
+const endOf = (ts) => (hasEnd(ts) ? ts.end ?? null : null);
 const isFinish = (text) => /^finish$/i.test((text || '').trim());
 
 // Add (or reopen) a YouTube VOD to review.
@@ -2671,10 +2849,13 @@ function pendingChip(ts) {
   const check = DOUBTFUL.test(ts.why || '');
   chip.className = 'link-chip pending' + (check ? ' check' : '');
   const type = state.poiTypes.find((t) => t.id === ts.pending);
-  chip.innerHTML = `<img alt="" /><span>${type ? 'location not set' : 'icon not set'}${check ? ' · check it' : ''}</span>`;
+  const none = isEnemyAppears(ts) && ts.verdict === 'false';
+  if (none) chip.classList.add('no-enemy');
+  chip.innerHTML = `<img alt="" /><span>${none ? 'no enemy' : type ? 'location not set' : 'icon not set'}${check && !none ? ' · check it' : ''}</span>`;
   if (type) chip.querySelector('img').src = type.src;
   else chip.querySelector('img').remove();
   if (ts.why) chip.title = 'Tagged from: ' + ts.why;
+  if (ts.predicted?.poi) chip.title += (chip.title ? '\n' : '') + 'Station predicted: open it to see where';
   return chip;
 }
 
@@ -2686,6 +2867,11 @@ function pendingChip(ts) {
 const GAME_MODES = { 'Cashout': 'Cashout', 'Ranked Cashout': 'Ranked Cashout' };
 const LOADOUT_CLASSES = { Light: 'Light', Medium: 'Medium', Heavy: 'Heavy' };
 const ROUNDS = { 'Round 1': 'Round 1', 'Round 2': 'Round 2', 'Final': 'Final' };
+// The arena variants (thefinals.wiki's names and icons, in public/picker/variants/), on a Start as
+// `match.variant`: read from the HUD's top right / the loading screen by the tag-vod skill.
+const ARENA_VARIANTS = ['Standard Issue', 'Duck and Cover', 'Suspended Structures', 'Moving Platforms',
+  'Under Construction', 'High Rise', 'Up Down Left Right', 'Sandstorm'];
+const variantIcon = (v) => 'picker/variants/' + encodeURIComponent(v) + '.png';
 const RESULTS = ['Qualified', 'Winner', '2nd place', '3rd place', '4th place', '5th place', '6th place', '7th place', '8th place'];
 
 function matchSummary(m) {
@@ -2699,7 +2885,8 @@ function matchSummary(m) {
 function matchWhere(ts) {
   const m = ts.match || {};
   const round = m.round && m.round + (m.unsure?.includes('round') ? '?' : '');
-  return [ts.map && mapName(ts.map), round].filter(Boolean).join(' · ');
+  const variant = m.variant && m.variant + (m.unsure?.includes('variant') ? '?' : '');
+  return [ts.map && mapName(ts.map), variant, round, ts.reviewed && '✓ reviewed'].filter(Boolean).join(' · ');
 }
 
 // Every name used in a loadout so far, for the boxes' suggestions.
@@ -2750,15 +2937,27 @@ function renderMatchFields(el, ts) {
       m.gadgets = g.some(Boolean) ? g : undefined;
     }));
   }
+  const variant = document.createElement('select');
+  variant.disabled = state.readOnly;
+  variant.add(new Option('—', ''));
+  for (const v of ARENA_VARIANTS) variant.add(new Option(v, v, false, v === m.variant));
+  if (m.variant && !ARENA_VARIANTS.includes(m.variant)) variant.add(new Option(m.variant, m.variant, false, true));
+  variant.onchange = () => edit('variant', () => (m.variant = variant.value || undefined));
   el.append(
     ...lists,
     fieldBlock('Map', mapSelect(ts)),
+    fieldBlock('Arena variant' + unsure('variant'), variant),
     fieldBlock('Round' + unsure('round'), segmented(ROUNDS, m.round, (v) => edit('round', () => (m.round = v)))),
     fieldBlock('Game mode' + unsure('gameMode'), segmented(GAME_MODES, m.gameMode, (v) => edit('gameMode', () => (m.gameMode = v)))),
     fieldBlock('Class' + unsure('class'), segmented(LOADOUT_CLASSES, m.class, (v) => edit('class', () => (m.class = v)))),
     fieldBlock('Specialization' + unsure('specialization'), box('specialization', m.specialization, 'e.g. Dome Shield', (v) => (m.specialization = v))),
     fieldBlock('Weapon' + unsure('weapon'), box('weapon', m.weapon, 'e.g. KS-23', (v) => (m.weapon = v))),
     fieldBlock('Gadgets' + unsure('gadgets'), gadgets),
+    fieldBlock('Review', segmented({ yes: '✓ Reviewed' }, ts.reviewed ? 'yes' : undefined, (v) => {
+      setReviewed(ts, !!v);
+      renderTsList();
+      renderDraft();
+    }, { yes: 'Mark this match reviewed (the Matches page can hide it)' })),
   );
 }
 
@@ -2804,6 +3003,228 @@ function renderResultField(el, ts) {
   el.append(dl, fieldBlock('Result', input));
 }
 
+// A Cashout Defend's station: my guess (`predicted: { map, poi, why }`, from the tag-vod skill's
+// station.py; poi null = no guess), the actual one (its `link`), and how the user found it
+// (`howFound: { clues, note, moments: [t] }`), which station.py's report reads back to learn from.
+const CLUES = {
+  compass: 'Compass direction', marker: 'Distance to cashout marker', landmark: 'Landmark / sign',
+  zone: 'Zone', route: 'Route from spawn', memory: 'From memory', other_event: 'Earlier / later event',
+};
+const isDefend = (ts) => ts?.tag === 'cashout_defend';
+// The prediction drawn on the map: the open Defend's, until it's linked to that station.
+const shownPrediction = () => {
+  const d = vod.draft;
+  const p = isDefend(d?.editing) && d.editing.predicted;
+  return p?.poi && !(d.link?.map === p.map && d.link?.poi === p.poi) ? p : null;
+};
+
+function renderStationFields(el, ts) {
+  if (el.contains(document.activeElement) && document.activeElement.matches('textarea')) return;
+  el.innerHTML = '';
+  const d = vod.draft;
+  const p = ts.predicted;
+
+  const guess = document.createElement('div');
+  guess.className = 'station-guess';
+  const pLink = p?.poi && { map: p.map, poi: p.poi };
+  if (!p) guess.textContent = 'No prediction for this Defend yet.';
+  else if (!pLink) guess.textContent = 'No guess.';
+  else {
+    const poi = resolveLink(pLink)?.poi;
+    guess.appendChild(poi ? linkChip(pLink) : document.createTextNode('a deleted icon'));
+    const actual = d.link && !d.link.child && resolveLink(d.link) ? d.link : null;
+    if (actual) {
+      const right = actual.map === pLink.map && actual.poi === pLink.poi;
+      const res = document.createElement('span');
+      res.className = 'station-result ' + (right ? 'right' : 'wrong');
+      res.textContent = right ? '✓ right' : '✗ wrong';
+      guess.appendChild(res);
+    } else if (poi && !state.readOnly) {
+      const use = document.createElement('button');
+      use.type = 'button';
+      use.textContent = 'Use prediction';
+      use.title = 'Link this Defend to the predicted station (then save)';
+      use.onclick = () => {
+        d.link = pLink;
+        goToLink(pLink);
+        renderDraft();
+      };
+      guess.appendChild(use);
+    }
+  }
+  const why = document.createElement('p');
+  why.className = 'hint';
+  why.textContent = p?.why || '';
+  el.append(fieldBlock('Predicted station', guess, why));
+
+  el.append(howFoundBlock(ts, CLUES, 'How I found it', 'What gave it away?',
+    'Add the current video time: a moment that shows where the station is'));
+}
+
+// An Enemy Appears from the tag-vod skill's enemy-appears.py: when it was detected (`predicted:
+// { t }`; `why` says how), the user's verdict (`verdict`: right, moved: retimed to the real first
+// sighting, or false: no enemy) and how they spotted it (`howFound`, as on a Defend). Read back
+// by `enemy-appears.py report`.
+const ENEMY_CLUES = {
+  seen: 'Saw them', health_bar: 'Health bar', hit: 'We got hit', kill_feed: 'Kill feed',
+  sound: 'Sound / footsteps', ping: 'Ping / outline', other: 'Something else',
+};
+const isEnemyAppears = (ts) => ts?.tag === 'enemy_appears';
+// Seconds the detector was off (+: it was late), or 0.
+const enemyOffset = (t, p) => (p?.t != null && Math.abs(t - p.t) >= 0.5 ? round1(p.t - t) : 0);
+
+function renderEnemyFields(el, ts) {
+  if (el.contains(document.activeElement) && document.activeElement.matches('input, textarea')) return;
+  el.innerHTML = '';
+  const d = vod.draft;
+  const p = ts.predicted;
+  const off = enemyOffset(d.t, p);
+
+  const det = document.createElement('div');
+  det.className = 'station-guess';
+  if (p?.t != null) {
+    const at = document.createElement('span');
+    at.className = 'link-chip';
+    at.innerHTML = '<span></span>';
+    at.querySelector('span').textContent = fmtTime(p.t);
+    at.title = 'Go to the detected moment';
+    at.onclick = () => seekTo(p.t);
+    det.appendChild(at);
+    if (off) {
+      const res = document.createElement('span');
+      res.className = 'station-result wrong';
+      res.textContent = `${Math.abs(off)} s ${off > 0 ? 'late' : 'early'}` + (round1(d.t) !== ts.t ? ' (save to keep)' : '');
+      det.appendChild(res);
+    } else if (ts.verdict === 'right') {
+      det.insertAdjacentHTML('beforeend', '<span class="station-result right">✓ right</span>');
+    } else if (ts.verdict === 'false') {
+      det.insertAdjacentHTML('beforeend', '<span class="station-result wrong">✗ no enemy</span>');
+    }
+  } else det.textContent = 'Not from the detector.';
+  const why = document.createElement('p');
+  why.className = 'hint';
+  why.textContent = ts.why || '';
+  el.append(fieldBlock('Detected', det, why));
+
+  if (p?.t != null) {
+    // A wrong time (`moved`) is set by moving the timestamp (on save), not picked here.
+    const verdict = segmented({ right: '✓ Right', false: '✗ No enemy' },
+      off ? null : ts.verdict, (v) => {
+        ts.verdict = v;
+        if (v && off) d.t = p.t; // right / no enemy: back to the detected time
+        renderDraft();
+        scheduleSave();
+      }, { right: 'The first enemy shows here (within half a second)', false: 'No enemy here: a false detection' });
+    const now = document.createElement('button');
+    now.type = 'button';
+    now.textContent = 'Actual is now';
+    now.title = 'Move this timestamp to the current video time: the real first sighting (then save)';
+    now.disabled = state.readOnly;
+    now.onclick = () => {
+      d.t = vodTime();
+      if (ts.verdict === 'right') ts.verdict = undefined;
+      renderDraft();
+    };
+    const row = document.createElement('div');
+    row.className = 'enemy-verdict';
+    row.append(verdict, now);
+    el.append(fieldBlock('Is it right?', row));
+  }
+  el.append(howFoundBlock(ts, ENEMY_CLUES, 'How I spotted it', 'What showed the enemy first?',
+    'Add the current video time: a moment that shows the enemy'));
+  const linked = d.link && resolveLink(d.link)?.child;
+  if (linked && hasIconFields(linked)) {
+    const icon = document.createElement('div');
+    el.appendChild(icon);
+    renderIconFields(icon, linked);
+  }
+}
+
+// "How I found it" on a Defend or an Enemy Appears: `howFound: { clues, note, moments: [t] }`, the
+// clue chips (`clueLabels`: { id: label }), a note and the moments that gave it away. Saved at once,
+// like a Finish's result.
+function howFoundBlock(ts, clueLabels, title, placeholder, markTitle) {
+  const h = ts.howFound || {};
+  const tidy = () => {
+    const x = ts.howFound;
+    if (!x) return;
+    if (!x.clues?.length) delete x.clues;
+    if (!x.note) delete x.note;
+    if (!x.moments?.length) delete x.moments;
+    if (!Object.keys(x).length) delete ts.howFound;
+  };
+  const save = (fn) => {
+    fn((ts.howFound ??= {}));
+    tidy();
+    renderDraft();
+    scheduleSave();
+  };
+  const clues = document.createElement('div');
+  clues.className = 'clue-chips';
+  for (const [id, label] of Object.entries(clueLabels)) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = label;
+    b.disabled = state.readOnly;
+    b.classList.toggle('active', !!h.clues?.includes(id));
+    b.onclick = () => save((x) => {
+      const set = new Set(x.clues || []);
+      if (set.has(id)) set.delete(id);
+      else set.add(id);
+      x.clues = Object.keys(clueLabels).filter((c) => set.has(c));
+    });
+    clues.appendChild(b);
+  }
+  const note = document.createElement('textarea');
+  note.rows = 2;
+  note.value = h.note || '';
+  note.placeholder = placeholder;
+  note.readOnly = state.readOnly;
+  note.oninput = () => {
+    (ts.howFound ??= {}).note = note.value.trim() || undefined;
+    scheduleSave();
+  };
+  // Not rebuilt on blur: that would swallow a click on the panel's buttons (e.g. Mark clue moment).
+  note.onblur = tidy;
+  const moments = document.createElement('div');
+  moments.className = 'clue-moments';
+  for (const t of h.moments || []) {
+    const m = document.createElement('span');
+    m.className = 'link-chip';
+    m.innerHTML = '<span></span><button title="Remove">×</button>';
+    m.querySelector('span').textContent = fmtTime(t);
+    m.title = 'Go to this moment';
+    m.onclick = () => seekTo(t);
+    m.querySelector('button').hidden = state.readOnly;
+    m.querySelector('button').onclick = (e) => {
+      e.stopPropagation();
+      save((x) => (x.moments = x.moments.filter((y) => y !== t)));
+    };
+    moments.appendChild(m);
+  }
+  if (!state.readOnly) {
+    const mark = document.createElement('button');
+    mark.type = 'button';
+    mark.textContent = '＋ Mark clue moment';
+    mark.title = markTitle;
+    // The moment also goes into the note, on a new line (HH:mm:ss), ready to say what it shows.
+    mark.onclick = () => {
+      const t = round1(vodTime());
+      const s = Math.floor(t);
+      const stamp = [s / 3600, (s % 3600) / 60, s % 60].map((n) => String(Math.floor(n)).padStart(2, '0')).join(':');
+      save((x) => {
+        x.moments = [...new Set([...(x.moments || []), t])].sort((a, b) => a - b);
+        x.note = (x.note ? x.note.trimEnd() + '\n' : '') + stamp + ' ';
+      });
+      const box = $('draft-fields').querySelector('textarea');
+      box?.focus();
+      box?.setSelectionRange(box.value.length, box.value.length);
+    };
+    moments.appendChild(mark);
+  }
+  return fieldBlock(title, clues, note, moments);
+}
+
 async function goToLink(link) {
   if (!state.maps.some((m) => m.id === link.map)) return;
   if (state.page === 'drills') await setView('maps');
@@ -2815,23 +3236,367 @@ async function goToLink(link) {
   if (r.child) selectChild(r.child);
 }
 
+// ------- match picker
+// Every tagged match of the creators' VODs (a Start with a loadout, from the tag-vod
+// skill), narrowed down by map, then class, specialization and weapon: to find a
+// match played on the map with the kit you're learning, and open it in VOD Review.
+// `reviewed` (the date) on a match's Start marks it done.
+
+const PICK_STEPS = [
+  { key: 'map', label: 'Map', of: (x) => x.map, name: (v) => mapName(v),
+    img: (v) => 'picker/maps/' + encodeURIComponent(v.replace(/\.[^.]+$/, '')) + '.jpg' },
+  { key: 'variant', label: 'Arena variant', of: (x) => x.m.variant, name: (v) => v, img: variantIcon },
+  { key: 'class', label: 'Class', of: (x) => x.m.class, name: (v) => v, img: (v) => 'picker/classes/' + encodeURIComponent(v) + '.png' },
+  { key: 'specialization', label: 'Specialization', of: (x) => x.m.specialization, name: (v) => v, img: (v) => loadoutIcon('specializations', v) },
+  { key: 'weapon', label: 'Weapon', of: (x) => x.m.weapon, name: (v) => v, img: (v) => loadoutIcon('weapons', v) },
+];
+// The thefinals.wiki icons (tools/loadout-icons, copied to public/picker/).
+const loadoutIcon = (cat, name) => `picker/${cat}/${encodeURIComponent(name)}.png`;
+
+const picker = { pick: {}, step: 'map', hideReviewed: false, ...JSON.parse(localStorage.getItem('picker') || '{}') };
+const savePicker = () => localStorage.setItem('picker', JSON.stringify(picker));
+
+// [{ file, vod, start, finish, map, m, result, n: { tag: count } }], newest VOD first.
+function taggedMatches() {
+  const out = [];
+  for (const [file, v] of Object.entries(state.data.vods || {})) {
+    if (!hasMatches(file) || (hosted() && !v.youtube)) continue; // the hosted site only plays YouTube
+    const ts = [...(v.timestamps || [])].sort((a, b) => a.t - b.t);
+    ts.forEach((start, i) => {
+      if (!isStart(start.text) || !start.match?.class || !start.map) return;
+      const next = ts.slice(i + 1).find((x) => isStart(x.text) || isFinish(x.text));
+      const finish = next && isFinish(next.text) ? next : null;
+      const n = {};
+      for (const x of ts) if (x.tag && x.t >= start.t && x.t <= (finish?.t ?? Infinity)) n[x.tag] = (n[x.tag] || 0) + 1;
+      out.push({ file, vod: v, start, finish, map: start.map, m: start.match, result: finish?.result, n });
+    });
+  }
+  return out.sort((a, b) => b.file.localeCompare(a.file) || a.start.t - b.start.t);
+}
+
+// The matches the picks before `upTo` (a step index; all of them by default) leave.
+function pickedMatches(all, upTo = PICK_STEPS.length) {
+  return all.filter((x) => PICK_STEPS.slice(0, upTo).every((s) => !picker.pick[s.key] || s.of(x) === picker.pick[s.key])
+    && (!picker.hideReviewed || !x.start.reviewed));
+}
+
+// An image, or its name in a box when there's no icon for it.
+function pickImg(src, alt, cls) {
+  const img = document.createElement('img');
+  img.className = cls;
+  img.alt = alt;
+  img.title = alt;
+  img.loading = 'lazy';
+  img.src = src;
+  img.onerror = () => {
+    const span = document.createElement('span');
+    span.className = cls + ' pk-noimg';
+    span.textContent = alt;
+    img.replaceWith(span);
+  };
+  return img;
+}
+
+function renderMatches() {
+  if ($('matches-view').hidden) return;
+  const all = taggedMatches();
+  // A pick that no longer has any match (after an earlier pick changed) is dropped.
+  PICK_STEPS.forEach((s, k) => {
+    if (picker.pick[s.key] && !pickedMatches(all, k).some((x) => s.of(x) === picker.pick[s.key])) delete picker.pick[s.key];
+  });
+  const stepAt = Math.max(0, PICK_STEPS.findIndex((s) => s.key === picker.step));
+
+  const steps = $('pk-steps');
+  steps.innerHTML = '';
+  PICK_STEPS.forEach((s, k) => {
+    const b = document.createElement('button');
+    b.className = 'pk-step' + (k === stepAt ? ' active' : '') + (picker.pick[s.key] ? ' picked' : '');
+    const v = picker.pick[s.key];
+    if (v) b.appendChild(pickImg(s.img(v), s.name(v), 'pk-step-img'));
+    const label = document.createElement('span');
+    label.innerHTML = `<small>${k + 1}. ${s.label}</small>`;
+    label.append(v ? s.name(v) : 'Any');
+    b.appendChild(label);
+    b.onclick = () => {
+      picker.step = s.key;
+      savePicker();
+      renderMatches();
+    };
+    steps.appendChild(b);
+  });
+
+  // The current step's choices, with how many matches each leaves (and how many of
+  // those aren't reviewed yet).
+  const step = PICK_STEPS[stepAt];
+  const before = pickedMatches(all, stepAt);
+  const counts = new Map();
+  for (const x of before) {
+    const v = step.of(x);
+    if (!v) continue;
+    const c = counts.get(v) || { total: 0, todo: 0 };
+    c.total++;
+    if (!x.start.reviewed) c.todo++;
+    counts.set(v, c);
+  }
+  const cards = $('pk-cards');
+  cards.innerHTML = '';
+  cards.dataset.step = step.key;
+  const card = (v, name, img, c) => {
+    const b = document.createElement('button');
+    b.className = 'pk-card' + (picker.pick[step.key] === v ? ' active' : '') + (v ? '' : ' any');
+    if (img) b.appendChild(pickImg(img, name, 'pk-card-img'));
+    const label = document.createElement('span');
+    label.className = 'pk-card-name';
+    label.textContent = name;
+    const num = document.createElement('span');
+    num.className = 'pk-card-num';
+    num.textContent = c.todo === c.total ? c.total : `${c.todo} / ${c.total}`;
+    num.title = c.todo === c.total ? `${c.total} matches` : `${c.todo} not reviewed of ${c.total}`;
+    b.append(label, num);
+    b.onclick = () => {
+      if (v) picker.pick[step.key] = v;
+      else delete picker.pick[step.key];
+      picker.step = PICK_STEPS[Math.min(stepAt + 1, PICK_STEPS.length - 1)].key;
+      savePicker();
+      renderMatches();
+    };
+    return b;
+  };
+  cards.appendChild(card(null, 'Any ' + step.label.toLowerCase(), 'picker/the-finals.png', // THE FINALS emblem (thefinals.wiki)
+    { total: before.length, todo: before.filter((x) => !x.start.reviewed).length }));
+  const order = step.key === 'class' ? Object.keys(LOADOUT_CLASSES) : [...counts.keys()].sort((a, b) => counts.get(b).total - counts.get(a).total);
+  for (const v of order) if (counts.has(v)) cards.appendChild(card(v, step.name(v), step.img(v), counts.get(v)));
+
+  // VOD by VOD (newest first), each in the order it was played: a tournament's rounds stay together.
+  const list = pickedMatches(all);
+  $('pk-count').textContent = `${list.length} match${list.length === 1 ? '' : 'es'}`;
+  $('pk-hide-reviewed').checked = picker.hideReviewed;
+  const rows = $('pk-list');
+  rows.innerHTML = '';
+  for (const x of list) rows.appendChild(matchRow(x));
+  if (!list.length) {
+    const empty = document.createElement('div');
+    empty.className = 'fx-empty';
+    empty.textContent = all.length ? 'No match with these picks.' : 'No tagged matches yet: the tag-vod skill adds them.';
+    rows.appendChild(empty);
+  }
+}
+
+function matchRow(x) {
+  const row = document.createElement('div');
+  row.className = 'pk-match' + (x.start.reviewed ? ' reviewed' : '');
+  row.title = 'Open in VOD Review at the Start';
+  row.onclick = () => playTimestamp(x.file, x.start);
+
+  row.appendChild(pickImg(PICK_STEPS[0].img(x.map), mapName(x.map), 'pk-map'));
+
+  const main = document.createElement('div');
+  main.className = 'pk-main';
+  const head = document.createElement('div');
+  head.className = 'pk-head';
+  const round = x.m.round && x.m.round + (x.m.unsure?.includes('round') ? '?' : '');
+  head.textContent = [mapName(x.map), x.m.variant, round].filter(Boolean).join(' · ');
+  if (x.result) {
+    const res = document.createElement('span');
+    res.className = 'pk-result' + (x.result === 'Winner' ? ' win' : x.result === 'Qualified' ? ' ok' : '');
+    res.textContent = x.result;
+    head.appendChild(res);
+  }
+  const sub = document.createElement('div');
+  sub.className = 'pk-sub';
+  const creator = state.creators.find((c) => c.id === x.vod.creator);
+  if (creator) sub.appendChild(pickImg('logos/' + encodeURIComponent(creator.id) + '.png', creator.name, 'pk-logo'));
+  const date = /^\d{4}-\d{2}-\d{2}/.exec(x.file)?.[0];
+  sub.append([creator?.name || x.vod.author, date, fmtTime(x.start.t, x.vod.duration), x.m.gameMode].filter(Boolean).join(' · '));
+  main.append(head, sub);
+
+  // The loadout as wiki icons; a best guess gets a "?".
+  const kit = document.createElement('div');
+  kit.className = 'pk-kit';
+  const icon = (cat, name, key) => {
+    if (!name) return;
+    const wrap = document.createElement('span');
+    wrap.className = 'pk-icon' + (x.m.unsure?.includes(key) ? ' unsure' : '');
+    wrap.appendChild(pickImg(loadoutIcon(cat, name), name + (x.m.unsure?.includes(key) ? ' (best guess)' : ''), 'pk-icon-img'));
+    kit.appendChild(wrap);
+  };
+  icon('specializations', x.m.specialization, 'specialization');
+  icon('weapons', x.m.weapon, 'weapon');
+  for (const g of x.m.gadgets || []) icon('gadgets', g, 'gadgets');
+
+  const n = document.createElement('div');
+  n.className = 'pk-counts';
+  const stat = (label, v, title) => `<span title="${title}"><b>${v || 0}</b> ${label}</span>`;
+  n.innerHTML = stat('Def', x.n.cashout_defend, 'Cashout Defends') + stat('Att', x.n.cashout_attack, 'Cashout Attacks')
+    + stat('Wipes', x.n.team_wipe_enemy, 'Enemy teams wiped') + stat('Wiped', x.n.team_wipe_ours, 'Our team wiped');
+
+  const done = document.createElement('button');
+  done.className = 'pk-done' + (x.start.reviewed ? ' active' : '');
+  done.textContent = x.start.reviewed ? '✓ Reviewed' : 'Mark reviewed';
+  done.title = x.start.reviewed ? `Reviewed ${x.start.reviewed}: click to undo` : 'I already reviewed this match';
+  done.disabled = state.readOnly;
+  done.onclick = (e) => {
+    e.stopPropagation();
+    setReviewed(x.start, !x.start.reviewed);
+    renderMatches();
+  };
+
+  row.append(main, kit, n, done);
+  return row;
+}
+
+function setReviewed(start, on) {
+  if (on) start.reviewed = new Date().toLocaleDateString('sv'); // YYYY-MM-DD
+  else delete start.reviewed;
+  scheduleSave();
+}
+
 // ------- views / loading
 // Drills: the drill list instead of the map. Maps: the map. VOD Review: the map
 // with the VOD panel next to it (same sidebar as Maps).
 
+// ------- shorts
+// Every timestamp marked ★ interesting (`interesting`: when it was marked; `true` from
+// before that sorts last), the latest marked first. `shortCreated` (the date) marks
+// the ones a Short was made from.
+
+const shortsUi = { hideCreated: localStorage.getItem('shortsHideCreated') === '1' };
+
+function interestingTimestamps() {
+  const out = [];
+  for (const [file, v] of Object.entries(state.data.vods || {})) {
+    const ts = [...(v.timestamps || [])].sort((a, b) => a.t - b.t);
+    ts.forEach((x, i) => {
+      if (!x.interesting) return;
+      // The map: the linked icon's, a tagged event's, its match's Start, else the VOD's.
+      const start = ts.slice(0, i + 1).reverse().find((y) => isStart(y.text));
+      const map = x.link?.map || x.map || start?.map || v.map;
+      out.push({ file, vod: v, ts: x, map, start });
+    });
+  }
+  const when = (x) => (typeof x.ts.interesting === 'string' ? x.ts.interesting : '');
+  return out.sort((a, b) => when(b).localeCompare(when(a)) || b.file.localeCompare(a.file) || a.ts.t - b.ts.t);
+}
+
+// What the timestamp is linked to: { src, kind, detail, status }. Usually a Drill or a
+// New Drill; a primary icon, an Enemy, a tagged event or nothing are shown as they are.
+function shortIcon(ts) {
+  if (ts.link) {
+    const r = resolveLink(ts.link);
+    if (!r) return { kind: 'Deleted icon' };
+    const c = r.child;
+    if (!c) {
+      const type = state.poiTypes.find((t) => t.id === r.poi.type);
+      return { src: type?.src, kind: type?.label || r.poi.type, detail: r.poi.label || poiName(r.poi, ts.link.map) };
+    }
+    const src = secondaryType(c.type)?.src;
+    if (c.type === 'drill') {
+      const d = drillById(c.drillId);
+      return { src, kind: d ? drillLabel(d) : 'Drill (not chosen)', detail: c.text, status: DRILL_STATUSES[c.status] };
+    }
+    if (c.type === 'new_drill') return { src, kind: 'New Drill', detail: c.text };
+    if (c.type === 'enemy') return { src, kind: 'Enemy' + (c.situation ? ` (${ENEMY_SITUATIONS[c.situation]})` : ''), detail: c.engagement };
+    return { src, kind: secondaryType(c.type)?.label || c.type, detail: c.text };
+  }
+  if (ts.tag) return { kind: TAGS[ts.tag] || ts.tag, detail: 'icon not set' };
+  const pending = ts.pending && state.poiTypes.find((t) => t.id === ts.pending);
+  if (pending) return { src: pending.src, kind: pending.label, detail: 'location not set' };
+  return { kind: 'No icon' };
+}
+
+const VOD_SOURCES = { youtube: 'YouTube', twitch: 'Twitch' };
+
+function renderShorts() {
+  if ($('shorts-view').hidden) return;
+  const all = interestingTimestamps();
+  const list = all.filter((x) => !shortsUi.hideCreated || !x.ts.shortCreated);
+  $('sh-count').textContent = `${list.length} timestamp${list.length === 1 ? '' : 's'}`;
+  $('sh-hide-created').checked = shortsUi.hideCreated;
+  const rows = $('sh-list');
+  rows.innerHTML = '';
+  for (const x of list) rows.appendChild(shortRow(x));
+  if (!list.length) {
+    const empty = document.createElement('div');
+    empty.className = 'fx-empty';
+    empty.textContent = all.length ? 'Every one has its Short already.' : 'Nothing yet: mark a timestamp ☆ interesting in VOD Review.';
+    rows.appendChild(empty);
+  }
+}
+
+function shortRow(x) {
+  const { ts, vod: v } = x;
+  const row = document.createElement('div');
+  row.className = 'pk-match sh-row' + (ts.shortCreated ? ' reviewed' : '');
+  row.title = 'Open in VOD Review at this timestamp';
+  row.onclick = () => playTimestamp(x.file, ts);
+
+  if (x.map) row.appendChild(pickImg(PICK_STEPS[0].img(x.map), mapName(x.map), 'pk-map'));
+  else row.appendChild(Object.assign(document.createElement('span'), { className: 'pk-map pk-noimg', textContent: 'No map' }));
+
+  const main = document.createElement('div');
+  main.className = 'pk-main';
+  const head = document.createElement('div');
+  head.className = 'pk-head';
+  const icon = shortIcon(ts);
+  if (icon.src) head.appendChild(Object.assign(document.createElement('img'), { className: 'sh-icon', src: icon.src, alt: '' }));
+  head.append(icon.kind);
+  if (icon.status) {
+    const st = document.createElement('span');
+    st.className = 'pk-result' + (icon.status === 'Success' ? ' ok' : '');
+    st.textContent = icon.status;
+    head.appendChild(st);
+  }
+  main.appendChild(head);
+  // The timestamp's description, and the icon's own note when it says something else.
+  const said = [ts.text, icon.detail].map((s) => s?.trim()).filter(Boolean);
+  const desc = document.createElement('div');
+  desc.className = 'sh-desc';
+  desc.textContent = [...new Set(said)].filter((s) => s !== icon.kind).join(' — ');
+  if (desc.textContent) main.appendChild(desc);
+  const sub = document.createElement('div');
+  sub.className = 'pk-sub';
+  const creator = state.creators.find((c) => c.id === v.creator);
+  if (creator) sub.appendChild(pickImg('logos/' + encodeURIComponent(creator.id) + '.png', creator.name, 'pk-logo'));
+  const date = /^\d{4}-\d{2}-\d{2}/.exec(x.file)?.[0];
+  const round = x.start?.match?.round;
+  sub.append([x.map && mapName(x.map), creator?.name || v.author || 'My VOD', VOD_SOURCES[v.source] || 'Local', date,
+    fmtTime(ts.t, v.duration), round].filter(Boolean).join(' · '));
+  main.appendChild(sub);
+
+  const done = document.createElement('button');
+  done.className = 'pk-done' + (ts.shortCreated ? ' active' : '');
+  done.textContent = ts.shortCreated ? '✓ Created' : 'Mark created';
+  done.title = ts.shortCreated ? `Short created ${ts.shortCreated}: click to undo` : 'I made a Short from this one';
+  done.disabled = state.readOnly;
+  done.onclick = (e) => {
+    e.stopPropagation();
+    if (ts.shortCreated) delete ts.shortCreated;
+    else ts.shortCreated = new Date().toLocaleDateString('sv'); // YYYY-MM-DD
+    scheduleSave();
+    renderShorts();
+  };
+
+  row.append(main, done);
+  return row;
+}
+
 const vodNavButton = () => document.querySelector('#view-nav [data-view="vod"]');
 
 async function setView(view) {
-  if (!['drills', 'maps', 'vod'].includes(view) || (view === 'vod' && vodNavButton().hidden)) view = 'maps';
+  if (!['drills', 'maps', 'matches', 'shorts', 'vod'].includes(view) || (view === 'vod' && vodNavButton().hidden)) view = 'maps';
   state.page = view;
   localStorage.setItem('view', view);
   for (const b of document.querySelectorAll('#view-nav [data-view]')) b.classList.toggle('active', b.dataset.view === view);
   document.body.dataset.view = view;
-  $('stage').hidden = view === 'drills';
+  $('stage').hidden = view === 'drills' || view === 'matches' || view === 'shorts';
   $('drills-view').hidden = view !== 'drills';
+  $('matches-view').hidden = view !== 'matches';
+  $('shorts-view').hidden = view !== 'shorts';
   if (view === 'drills') renderDrills();
+  if (view === 'matches') renderMatches();
+  if (view === 'shorts') renderShorts();
   await toggleVodPanel(view === 'vod');
-  if (view !== 'drills') mapShown();
+  if ($('stage').hidden === false) mapShown();
 }
 
 // iPhone held upright: VOD review shows the video on top and the map or the
@@ -2889,9 +3654,9 @@ async function refreshVods() {
 // Ask before throwing away a draft that has something in it.
 function draftDirty(d = vod.draft) {
   if (!d) return false;
-  if (!d.editing) return !!(d.text.trim() || d.link || d.photos.length);
+  if (!d.editing) return !!(d.text.trim() || d.link || d.photos.length || d.interesting);
   const e = d.editing;
-  return d.text !== e.text || d.t !== e.t || (d.end ?? null) !== (e.end ?? null)
+  return d.text !== e.text || d.t !== e.t || (d.end ?? null) !== endOf(e)
     || JSON.stringify(d.link) !== JSON.stringify(e.link ?? null)
     || d.photos.join() !== (e.photos || []).join();
 }
@@ -2905,6 +3670,7 @@ function loadVod(file) {
   }
   discardDraft();
   vod.file = file || null;
+  vod.open = new Set(); // every match collapsed
   localStorage.setItem('lastVod', file || '');
   $('vod-select').value = file || '';
   const yt = hosted() || isYoutubeVod(file);
@@ -3011,7 +3777,7 @@ function onYtState(s) {
   }
   if (s === 2) vod.clipEnd = null;
   if ([-1, 2, 5].includes(s)) ensureDraft();
-  else if (s === 1 && vod.draft && !draftDirty()) {
+  else if (s === 1 && vod.draft && !vod.draft.editing && !draftDirty()) {
     discardDraft();
     renderVod();
   }
@@ -3070,7 +3836,7 @@ function ensureDraft() {
   renderDraft();
 }
 
-const newDraft = (t) => ({ t, end: null, text: '', autoText: '', link: null, photos: [], editing: null });
+const newDraft = (t) => ({ t, end: null, text: '', autoText: '', link: null, photos: [], interesting: false, editing: null });
 
 function discardDraft() {
   const d = vod.draft;
@@ -3091,7 +3857,7 @@ function editTimestamp(ts) {
   if (state.readOnly) {
     // Hosted site: nothing to edit, just play from here and show the icon.
     seekTo(ts.t);
-    vod.clipEnd = ts.end ?? null;
+    vod.clipEnd = endOf(ts);
     vodPlay();
     if (ts.link) goToLink(ts.link);
     return;
@@ -3102,31 +3868,39 @@ function editTimestamp(ts) {
   vodPause();
   seekTo(ts.t);
   vod.draft = {
-    t: ts.t, end: ts.end ?? null, text: ts.text, autoText: autoDescription(ts.link), link: ts.link ?? null,
-    photos: [...(ts.photos || [])], editing: ts,
+    t: ts.t, end: endOf(ts), text: ts.text, autoText: autoDescription(ts.link), link: ts.link ?? null,
+    photos: [...(ts.photos || [])], interesting: !!ts.interesting, editing: ts,
   };
   renderVod();
   if (ts.link) goToLink(ts.link);
   else if (ts.map && ts.map !== state.currentId && state.maps.some((m) => m.id === ts.map)) selectMap(ts.map);
+  if (!ts.link && ts.predicted?.poi) setTypeVisible('cashout_station', true); // to see its ring
 }
 
 async function playTimestamp(file, ts) {
   await setView('vod');
   if (!vod.files.some((f) => f.file === file)) await refreshVods();
   if (!vod.files.some((f) => f.file === file)) return setSaveState('Video not in vod_review/: ' + file, true);
-  if (loadVod(file)) editTimestamp(ts);
+  if (!loadVod(file)) return;
+  focusMatchOf(ts, file);
+  editTimestamp(ts);
 }
 
-// Play a clip (a timestamp with an end) from VOD review, pausing at its end.
-async function playClip(file, ts) {
+// Play a clip (a timestamp with an end) from VOD review, pausing at its end. From
+// another view (not the clip's ▶ in the list: `fromList`), only its match is open.
+async function playClip(file, ts, fromList = false) {
   await setView('vod');
   if (!vod.files.some((f) => f.file === file)) await refreshVods();
   if (!vod.files.some((f) => f.file === file)) return setSaveState('Video not in vod_review/: ' + file, true);
   if (!loadVod(file)) return;
+  if (!fromList) {
+    focusMatchOf(ts, file);
+    renderTsList();
+  }
   if (ts.link) goToLink(ts.link);
   seekTo(ts.t);
   ytEmbed.holdPause = false; // play, even if the embed hadn't started
-  vod.clipEnd = ts.end ?? null;
+  vod.clipEnd = endOf(ts);
   vodPlay();
 }
 
@@ -3145,9 +3919,10 @@ function draftProblem(d) {
   const r = d.link && resolveLink(d.link);
   const c = r?.child;
   if (c?.type === 'drill' && !c.drillId) return 'Choose which drill this is.';
-  if (c?.type === 'drill' && !c.status) return 'Mark the drill Success, Failure or Meh.';
   if (c?.type === 'enemy' && c.direction == null) return "Drag the enemy's arrow on the map to set their direction.";
   if (d.end != null && d.end <= d.t) return 'The end has to be after the start.';
+  const allowed = allowedIcons(d.editing);
+  if (r && !iconAllowed(allowed, r.poi, r.child)) return `This one can only be linked to a ${allowedLabel(allowed)} icon.`;
   return '';
 }
 
@@ -3180,18 +3955,25 @@ async function saveDraft() {
   if (vodDuration()) entry.duration = round1(vodDuration());
   const ts = d.editing || { id: newId() };
   for (const f of ts.photos || []) if (!d.photos.includes(f)) deletePhotoFile(f);
-  const clip = hasEnd(d.editing) || isClipLink(d.link);
+  const clip = hasEnd(d.editing);
   Object.assign(ts, {
     t: round1(d.t), text, link: d.link || undefined, photos: d.photos.length ? d.photos : undefined,
-    end: clip && d.end != null ? round1(d.end) : undefined,
+    interesting: d.interesting ? ts.interesting || new Date().toISOString() : undefined,
+    end: clip ? (d.end != null ? round1(d.end) : undefined) : isEnemyLink(d.link) ? ts.end : undefined,
   });
   // Linked: its icon has the place (and map) now.
   if (ts.link) ts.pending = ts.map = undefined;
+  // An Enemy Appears moved off its detected time: the detector was wrong by that much.
+  if (isEnemyAppears(ts) && ts.predicted?.t != null) {
+    if (enemyOffset(ts.t, ts.predicted)) ts.verdict = 'moved';
+    else if (ts.verdict === 'moved') ts.verdict = undefined;
+  }
   // A New Drill's description is also the icon's text on the map.
   const r = d.link && resolveLink(d.link);
   if (r?.child?.type === 'new_drill' && !r.child.text) r.child.text = text;
   if (!d.editing) entry.timestamps.push(ts);
   entry.timestamps.sort((a, b) => a.t - b.t);
+  openMatchOf(ts); // keep a new timestamp in sight
   vod.draft = null;
   stopLinkNext();
   $('draft-text').blur();
@@ -3209,6 +3991,16 @@ function deleteTimestamp(ts) {
   ensureDraft();
   renderVod();
   renderSelected();
+  scheduleSave();
+}
+
+// A saved timestamp's star saves at once (from its row or the form); a new
+// timestamp's waits in the draft until it's created.
+function toggleInteresting(ts) {
+  ts.interesting = ts.interesting ? undefined : new Date().toISOString();
+  if (vod.draft?.editing === ts) vod.draft.interesting = !!ts.interesting;
+  setSaveState(ts.interesting ? 'Marked as interesting: ' + ts.text : 'Unmarked: ' + ts.text);
+  renderVod();
   scheduleSave();
 }
 
@@ -3275,11 +4067,11 @@ function renderVod() {
   const yt = vod.file && youtubeUrl(vod.file);
   $('vod-youtube-open').hidden = !yt;
   if (yt) $('vod-youtube-open').href = yt;
+  // Only when something's missing: the list keeps the space otherwise.
   $('vod-file-hint').textContent = state.readOnly
     ? vod.file && !yt ? 'No YouTube link for this VOD.' : vod.files.length ? '' : 'No reviewed VODs yet.'
-    : hasMatches(vod.file) ? `Mark each match with Start and Finish. Saved to vod_review/${vod.file.replace(/\.(mp4|m4v|mov|webm)$/i, '')}.txt`
-    : vod.file ? `Saved to vod_review/${vod.file.replace(/\.[^.]+$/, '')}.txt`
-    : vod.files.length ? '' : 'No videos in vod_review/.';
+    : vod.file || vod.files.length ? '' : 'No videos in vod_review/.';
+  $('vod-file-hint').hidden = !$('vod-file-hint').textContent;
   renderVodTime();
   renderTsList();
   renderDraft();
@@ -3302,6 +4094,23 @@ function renderTsList() {
   const items = ((vod.file && vodEntry(vod.file)?.timestamps) || []).filter((ts) => !(state.readOnly && isPending(ts)));
   $('ts-count').textContent = items.length;
   if (!vod.file) return;
+  // A creator's VOD: each Start with how many timestamps its match has, and which are
+  // listed (a collapsed match shows only its Start; the one being edited always shows).
+  const inMatch = new Map();
+  const startOf = new Map();
+  if (hasMatches(vod.file)) {
+    let start = null;
+    for (const ts of items) {
+      if (isStart(ts.text)) {
+        start = ts;
+        inMatch.set(ts, 0);
+      } else if (start) {
+        inMatch.set(start, inMatch.get(start) + 1);
+        startOf.set(ts, start);
+      }
+    }
+  }
+  const shown = (ts) => !startOf.has(ts) || vod.open.has(startOf.get(ts)) || vod.draft?.editing === ts;
   const row = (t, text, ts, into = list) => {
     const li = document.createElement('li');
     li.dataset.t = t;
@@ -3311,6 +4120,20 @@ function renderTsList() {
     li.querySelector('.ts').textContent = fmtTime(t) + (clip ? '–' + (ts.end != null ? fmtTime(ts.end) : '…') : '');
     li.querySelector('.name').textContent = text;
     li.classList.toggle('marker', isMarker(text) && hasMatches(vod.file));
+    if (into === list && inMatch.has(ts) && isStart(text)) {
+      const open = vod.open.has(ts);
+      const toggle = document.createElement('button');
+      toggle.className = 'ts-toggle';
+      toggle.textContent = open ? '▾' : `▸ ${inMatch.get(ts)}`;
+      toggle.title = open ? 'Collapse this match' : `Show this match's ${inMatch.get(ts)} timestamps`;
+      toggle.onclick = (e) => {
+        e.stopPropagation();
+        if (open) vod.open.delete(ts);
+        else vod.open.add(ts);
+        renderTsList();
+      };
+      li.prepend(toggle);
+    }
     if (youtubeUrl(vod.file)) li.prepend(youtubeLink(vod.file, t));
     if (ts) {
       li.title = state.readOnly ? 'Play' : isPending(ts) ? 'Set its location on the map' : 'Edit (and show its icon on the map)';
@@ -3323,7 +4146,7 @@ function renderTsList() {
         play.textContent = '▶';
         play.onclick = (e) => {
           e.stopPropagation();
-          playClip(vod.file, ts);
+          playClip(vod.file, ts, true);
         };
         li.appendChild(play);
       }
@@ -3344,6 +4167,16 @@ function renderTsList() {
         n.textContent = '📷' + ts.photos.length;
         li.appendChild(n);
       }
+      // ★ Interesting: a candidate for a Short.
+      const star = document.createElement('button');
+      star.className = 'star-btn' + (ts.interesting ? ' on' : '');
+      star.title = ts.interesting ? 'Interesting (a Short candidate): click to unmark' : 'Mark as interesting (a Short candidate)';
+      star.textContent = ts.interesting ? '★' : '☆';
+      star.onclick = (e) => {
+        e.stopPropagation();
+        toggleInteresting(ts);
+      };
+      li.appendChild(star);
       const del = document.createElement('button');
       del.title = 'Delete timestamp';
       del.textContent = '×';
@@ -3369,14 +4202,19 @@ function renderTsList() {
     li.onclick = () => (ts ? editTimestamp(ts) : seekTo(0));
     into.appendChild(li);
   };
-  // Clips still waiting for their End get their own list above the draft, so End is in reach.
+  // Phases still waiting for their End get their own list above the draft, so End is in reach.
   const open = items.filter((ts) => hasEnd(ts) && ts.end == null);
   $('ts-open-wrap').hidden = !open.length;
   $('ts-open-count').textContent = open.length;
   for (const ts of open) row(ts.t, ts.text, ts, $('ts-open'));
   if (!hasMatches(vod.file)) row(0, 'Start', null); // a creator's VOD has its own Start timestamps
-  for (const ts of items) if (!open.includes(ts)) row(ts.t, ts.text, ts);
+  for (const ts of items) if (!open.includes(ts) && shown(ts)) row(ts.t, ts.text, ts);
   markCurrentTs();
+  // A newly opened timestamp goes to the top of the list (when the list scrolls on its own).
+  const editing = vod.draft?.editing || null;
+  const sel = editing && editing !== vod.scrolledTo && list.querySelector('li.selected');
+  if (sel && list.scrollHeight > list.clientHeight) list.scrollTop = sel.offsetTop;
+  vod.scrolledTo = editing;
 }
 
 // Highlight the timestamp the playhead is in, without rebuilding the list.
@@ -3392,6 +4230,8 @@ function markCurrentTs() {
 function renderDraft() {
   const d = vod.draft;
   $('vod-draft').hidden = !d || $('vod-panel').hidden;
+  $('vod-draft-empty').hidden = !!d || state.readOnly || !vod.file;
+  render(); // an open Defend's predicted station has a ring on the map
   if (!d) return;
   // The description follows the linked icon (e.g. "Drill 001: …") until it's typed over.
   const auto = autoDescription(d.link);
@@ -3401,8 +4241,11 @@ function renderDraft() {
   }
   $('draft-time').textContent = fmtTime(d.t);
   if (document.activeElement !== $('draft-text')) $('draft-text').value = d.text;
-  const clip = hasEnd(d.editing) || isClipLink(d.link);
+  const clip = hasEnd(d.editing);
   $('draft-end-wrap').hidden = !clip || d.end == null;
+  $('draft-star').textContent = d.interesting ? '★' : '☆';
+  $('draft-star').classList.toggle('on', d.interesting);
+  $('draft-star').title = d.interesting ? 'Interesting (a Short candidate): click to unmark' : 'Mark as interesting (a Short candidate)';
   if (d.end != null) $('draft-end').textContent = fmtTime(d.end);
   const problem = draftProblem(d);
   $('draft-save').textContent = vod.saving ? 'Saving…' : d.editing ? 'Save changes' : 'Create timestamp';
@@ -3417,29 +4260,38 @@ function renderDraft() {
   chip.replaceChildren(d.link ? linkChip(d.link) : document.createTextNode('none'));
   $('draft-unlink').hidden = !d.link;
   const sel = state.selectedPoi;
+  const allowed = allowedIcons(d.editing);
+  const selOk = sel && iconAllowed(allowed, sel, state.selectedChild);
   const selBtn = $('draft-link-selected');
-  selBtn.disabled = !sel;
-  selBtn.title = sel ? 'Link ' + (state.selectedChild ? childName(sel, state.selectedChild) : poiName(sel))
-    : 'Select an icon on the map first';
+  selBtn.disabled = !selOk;
+  selBtn.title = !sel ? 'Select an icon on the map first'
+    : !selOk ? `Only a ${allowedLabel(allowed)} icon can be linked to this one`
+    : 'Link ' + (state.selectedChild ? childName(sel, state.selectedChild) : poiName(sel));
 
   // Setting a tagged icon's location: point at the button for its type.
   const pending = !d.link && d.editing?.pending;
   const tag = !d.link && d.editing?.tag;
   for (const b of document.querySelectorAll('#draft-primary .new-icon, #draft-secondary .new-icon')) {
     const isChild = b.dataset.tool.startsWith(CHILD_TOOL_PREFIX);
-    b.disabled = isChild && !sel;
-    b.title = b.disabled ? 'Select the primary icon (Spawn, Vault or Cashout Station) it belongs to first' : b.dataset.title;
+    const ok = !allowed || allowed.includes(isChild ? b.dataset.tool.slice(CHILD_TOOL_PREFIX.length) : b.dataset.tool);
+    b.disabled = !ok || (isChild && !sel);
+    b.title = !ok ? `Only a ${allowedLabel(allowed)} icon can be linked to this one`
+      : b.disabled ? 'Select the primary icon (Spawn, Vault or Cashout Station) it belongs to first' : b.dataset.title;
     b.classList.toggle('active', vod.linkNext && state.tool === b.dataset.tool);
-    b.classList.toggle('suggested', b.dataset.tool === pending);
+    b.classList.toggle('suggested', b.dataset.tool === pending || (tag === 'enemy_appears' && b.dataset.tool === CHILD_TOOL_PREFIX + 'enemy'));
   }
 
   const linked = d.link && resolveLink(d.link)?.child;
   const fields = $('draft-fields');
   const start = d.editing && hasMatches(vod.file) && isStart(d.editing.text) ? d.editing : null;
   const finish = d.editing && hasMatches(vod.file) && isFinish(d.editing.text) ? d.editing : null;
-  fields.hidden = !start && !finish && (!linked || !hasIconFields(linked));
+  const defend = d.editing && hasMatches(vod.file) && isDefend(d.editing) ? d.editing : null;
+  const enemy = d.editing && hasMatches(vod.file) && isEnemyAppears(d.editing) ? d.editing : null;
+  fields.hidden = !start && !finish && !defend && !enemy && (!linked || !hasIconFields(linked));
   if (start) renderMatchFields(fields, start);
   else if (finish) renderResultField(fields, finish);
+  else if (defend) renderStationFields(fields, defend);
+  else if (enemy) renderEnemyFields(fields, enemy);
   else if (!fields.hidden) renderIconFields(fields, linked);
 
   const photos = $('draft-photos');
@@ -3462,6 +4314,7 @@ function renderDraft() {
   $('draft-hint').textContent = vod.linkNext
     ? 'Click the map to place the new icon — it will be linked to this timestamp.'
     : pendingLabel ? `Location not set: press ${pendingLabel} above and click the map, or select an existing ${pendingLabel} on the map and press Use selected. Then save.`
+    : tag && allowed ? `Icon not set: press ${allowedLabel(allowed)} above and click the map, or select an existing ${allowedLabel(allowed)} on the map and press Use selected. Then save.`
     : tag ? 'Icon not set: press the icon it belongs to above and click the map, or select an existing icon on the map and press Use selected. Then save.'
     : d.text.trim() && problem ? problem
     : clip && !d.editing ? 'Starts here. After saving, play to where it ends and press End on the timestamp.'
@@ -3519,6 +4372,13 @@ function initVod() {
   setVodTab('ts');
   portrait.addEventListener('change', mapShown);
   for (const b of document.querySelectorAll('[data-seek]')) b.onclick = () => seekBy(Number(b.dataset.seek));
+  $('vod-new').onclick = () => {
+    if (!vod.file || !okToDiscard()) return;
+    discardDraft();
+    vodPause();
+    vod.draft = newDraft(vodTime());
+    renderVod();
+  };
 
   video.addEventListener('loadedmetadata', () => {
     const entry = vodEntry(vod.file);
@@ -3534,8 +4394,10 @@ function initVod() {
     ensureDraft();
     renderVodTime();
   });
+  // Playing drops an empty new timestamp (pausing makes another), but a saved one being edited
+  // stays open: play, pause and mark a clue moment. ＋ New or another timestamp replaces it.
   video.addEventListener('play', () => {
-    if (vod.draft && !draftDirty()) {
+    if (vod.draft && !vod.draft.editing && !draftDirty()) {
       discardDraft();
       renderVod();
     }
@@ -3595,6 +4457,12 @@ function initVod() {
     renderDraft();
   };
   $('draft-shot').onclick = takeScreenshot;
+  $('draft-star').onclick = () => {
+    const d = vod.draft;
+    if (d.editing) return toggleInteresting(d.editing);
+    d.interesting = !d.interesting;
+    renderDraft();
+  };
 
   // Drag the panel's left edge to resize it.
   const panel = $('vod-panel');
@@ -3616,6 +4484,16 @@ function initVod() {
 
   // Hosted site: only offer VOD review once there are reviewed VODs.
   if (state.readOnly) vodNavButton().hidden = !Object.values(state.data.vods || {}).some((v) => v.timestamps?.length);
+  $('sh-hide-created').onchange = (e) => {
+    shortsUi.hideCreated = e.target.checked;
+    localStorage.setItem('shortsHideCreated', shortsUi.hideCreated ? '1' : '0');
+    renderShorts();
+  };
+  $('pk-hide-reviewed').onchange = (e) => {
+    picker.hideReviewed = e.target.checked;
+    savePicker();
+    renderMatches();
+  };
   // The embed has no timeupdate event: poll it. A new draft follows the playhead while paused.
   setInterval(() => {
     if ($('vod-panel').hidden || !ytMode() || !ytEmbed.ready) return;
