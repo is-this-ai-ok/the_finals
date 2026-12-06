@@ -15035,6 +15035,32 @@
             "x": 1385.4,
             "y": 2513.1
           }
+        },
+        {
+          "id": "mxb7dw3u8qlf4",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 3694.8,
+            "y": 938.6
+          },
+          "children": [],
+          "gridPos": {
+            "x": 1771.2,
+            "y": 938.6
+          }
+        },
+        {
+          "id": "mxb7nnyapfnjz",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 1252.1,
+            "y": 2266.6
+          },
+          "children": [],
+          "gridPos": {
+            "x": 4213.9,
+            "y": 2266.6
+          }
         }
       ],
       "imageSize": {
@@ -71033,8 +71059,13 @@
           "id": "mx9pxbha210bcec",
           "t": 8457,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Skyway Stadium.webp"
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mwb4l0qkhqb67"
+          },
+          "photos": [
+            "mxb7b9u00r60j.jpg"
+          ]
         },
         {
           "id": "mx9pxbha2114872",
@@ -71057,13 +71088,26 @@
           "t": 8498,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Skyway Stadium.webp",
           "end": 8509,
           "why": "stolen",
           "predicted": {
             "map": "Skyway Stadium.webp",
             "poi": null,
             "why": "Only Cashout Station 1 is linked on Skyway Stadium in any VOD, so a guess by look would always be Cashout Station 1: no guess."
+          },
+          "howFound": {
+            "moments": [
+              8491.4,
+              8497
+            ],
+            "note": "2:21:31 player is jumping towards estate. the big trees and mansion is the clue. the most likely current players position is x 1513, y 1579\nthe player is facing south and the cashout station seems to be inside the building\n\nthere is a huge caveat to the estate zone in Skyway Stadium.\nThere was a recent map update so the estate from the vod has a yellow color but the ape squad map shows the previous red color for the estate building.",
+            "clues": [
+              "zone"
+            ]
+          },
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mxb7dw3u8qlf4"
           }
         },
         {
@@ -71075,7 +71119,20 @@
           "why": "kill feed (defend start): snugtimerstoutrelic",
           "predicted": {
             "t": 8498.5
-          }
+          },
+          "verdict": "right",
+          "howFound": {
+            "clues": [
+              "health_bar"
+            ],
+            "note": "this is correct but not because of the kill feed. the enemies orange health bar is shown at 2:21:38. that is the more important signal",
+            "moments": [
+              8498.9
+            ]
+          },
+          "photos": [
+            "mxb7gtkjxgn3a.jpg"
+          ]
         },
         {
           "id": "mx9pxbha214ea60",
@@ -71098,8 +71155,13 @@
           "id": "mx9pxbha216f81d",
           "t": 8528,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Skyway Stadium.webp"
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mwv687gild0q0"
+          },
+          "photos": [
+            "mxb7hfcd2v2na.jpg"
+          ]
         },
         {
           "id": "mx9pxbha217fd78",
@@ -71137,14 +71199,29 @@
           "t": 8629,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Skyway Stadium.webp",
           "end": 8633,
           "why": "complete",
           "predicted": {
             "map": "Skyway Stadium.webp",
             "poi": null,
             "why": "Only Cashout Station 1 is linked on Skyway Stadium in any VOD, so a guess by look would always be Cashout Station 1: no guess."
-          }
+          },
+          "howFound": {
+            "clues": [
+              "zone"
+            ],
+            "moments": [
+              8615.6
+            ],
+            "note": "2:23:35 shows the construction zone on this map. the most likely player's current position based on this view is x 3982, y 1681"
+          },
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mwbmg6ra3z7f6"
+          },
+          "photos": [
+            "mxb7j9h5cop8y.jpg"
+          ]
         },
         {
           "id": "mx9pxbha222ea5e",
@@ -71182,7 +71259,16 @@
             "map": "Skyway Stadium.webp",
             "poi": null,
             "why": "Only Cashout Station 1 is linked on Skyway Stadium in any VOD, so a guess by look would always be Cashout Station 1: no guess."
-          }
+          },
+          "howFound": {
+            "moments": [
+              8659.5
+            ],
+            "note": "2:24:19 shows the player ziplining through yellow and white stripe cart tents. this is inside market district and the player is located at x 3356, y 463\nthe cashout station is inside the building next to the tents"
+          },
+          "photos": [
+            "mxb7jxdjx75sa.jpg"
+          ]
         },
         {
           "id": "mxa6zyp2037f637",
@@ -71193,7 +71279,16 @@
           "why": "we took a hit (defend start): health 175 -> 152",
           "predicted": {
             "t": 8663.5
-          }
+          },
+          "verdict": "right",
+          "howFound": {
+            "clues": [
+              "hit"
+            ]
+          },
+          "photos": [
+            "mxb7lfea9krkh.jpg"
+          ]
         },
         {
           "id": "mx9pxbha226f454",
@@ -71256,14 +71351,29 @@
           "t": 8942,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Skyway Stadium.webp",
           "end": 8988,
           "why": "stolen",
           "predicted": {
             "map": "Skyway Stadium.webp",
             "poi": null,
             "why": "Only Cashout Station 1 is linked on Skyway Stadium in any VOD, so a guess by look would always be Cashout Station 1: no guess."
-          }
+          },
+          "howFound": {
+            "moments": [
+              8915.1
+            ],
+            "clues": [
+              "zone"
+            ],
+            "note": "2:28:35 shows the construction zone. the crane is facing to the left which means the player is facing north. the most like position of the player is x 4173, y 1870"
+          },
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mxb7nnyapfnjz"
+          },
+          "photos": [
+            "mxb7nj5i0h7wn.jpg"
+          ]
         },
         {
           "id": "mxa6zyp20380341",
@@ -71274,6 +71384,12 @@
           "why": "we took a hit (defend start): health 175 -> 79",
           "predicted": {
             "t": 8942
+          },
+          "verdict": "right",
+          "howFound": {
+            "clues": [
+              "hit"
+            ]
           }
         },
         {
