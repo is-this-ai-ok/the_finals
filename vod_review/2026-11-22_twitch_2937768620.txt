@@ -554,6 +554,7 @@
 6:16:30 Cashout Defend
 6:18:23 Cashout Attack
 6:20:15 Cashout Attack
+6:20:40 Grief
 6:20:59 Team Stole a Cashout
 6:20:59 Cashout Defend
 6:21:07 Finish

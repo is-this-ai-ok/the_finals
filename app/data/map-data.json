@@ -5876,38 +5876,13 @@
           "id": "mwmlshu73gywh",
           "type": "cashout_station",
           "imagePos": {
-            "x": 4158.3,
-            "y": 1278.4
+            "x": 4072.6,
+            "y": 1269.2
           },
-          "children": [
-            {
-              "id": "mwmlt002d4147",
-              "type": "specialization",
-              "imagePos": {
-                "x": 4268.6,
-                "y": 1270.7
-              },
-              "gridPos": {
-                "x": 2233.3,
-                "y": 1197.4
-              }
-            },
-            {
-              "id": "mwmlvbd010inf",
-              "type": "specialization",
-              "imagePos": {
-                "x": 4277.1,
-                "y": 1383.7
-              },
-              "gridPos": {
-                "x": 2120.3,
-                "y": 1188.9
-              }
-            }
-          ],
+          "children": [],
           "gridPos": {
-            "x": 2225.6,
-            "y": 1307.7
+            "x": 2234.8,
+            "y": 1393.4
           }
         },
         {
@@ -6251,6 +6226,32 @@
           "gridPos": {
             "x": 1150.4,
             "y": 1585
+          }
+        },
+        {
+          "id": "mxf8o6jbn5snu",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 4683.1,
+            "y": 1836.3
+          },
+          "children": [],
+          "gridPos": {
+            "x": 1667.7,
+            "y": 782.9
+          }
+        },
+        {
+          "id": "mxfaizjv8uuak",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 1001.3,
+            "y": 1432.4
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2071.6,
+            "y": 4464.7
           }
         }
       ],
@@ -15390,6 +15391,72 @@
             "x": 3349.4,
             "y": 1985
           }
+        },
+        {
+          "id": "mxf8wqaae0690",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2477.9,
+            "y": 3186.9
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2988.1,
+            "y": 3186.9
+          }
+        },
+        {
+          "id": "mxf931lc471a4",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 3598.4,
+            "y": 642.6
+          },
+          "children": [],
+          "gridPos": {
+            "x": 1867.6,
+            "y": 642.6
+          },
+          "variant": "suspended_structures"
+        },
+        {
+          "id": "mxfa1hx1gy7x6",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2117.5,
+            "y": 3204
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3348.5,
+            "y": 3204
+          }
+        },
+        {
+          "id": "mxfa2yp2ua48b",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2124.1,
+            "y": 1585.4
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3341.9,
+            "y": 1585.4
+          }
+        },
+        {
+          "id": "mxfb2uzvnhkeu",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2123.1,
+            "y": 3071.3
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3342.9,
+            "y": 3071.3
+          }
         }
       ],
       "imageSize": {
@@ -16901,7 +16968,21 @@
             "x": 2015.3,
             "y": 1466.8
           },
-          "children": [],
+          "children": [
+            {
+              "id": "mxfbf6ny5fckf",
+              "type": "new_drill",
+              "imagePos": {
+                "x": 1623.6,
+                "y": 1547.2
+              },
+              "gridPos": {
+                "x": 1623.6,
+                "y": 1868.8
+              },
+              "text": "Grief"
+            }
+          ],
           "gridPos": {
             "x": 2015.3,
             "y": 1949.2
@@ -18421,6 +18502,45 @@
           "gridPos": {
             "x": 2058.1,
             "y": 1315.5
+          }
+        },
+        {
+          "id": "mxf9j9h80l1d6",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2862,
+            "y": 1254.5
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2862,
+            "y": 2161.5
+          }
+        },
+        {
+          "id": "mxf9ojtp6z6kv",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 3201.4,
+            "y": 1959.3
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3201.4,
+            "y": 1456.7
+          }
+        },
+        {
+          "id": "mxfacgeyh3fih",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 3424.3,
+            "y": 1724.5
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3424.3,
+            "y": 1691.5
           }
         }
       ],
@@ -21069,6 +21189,32 @@
           "gridPos": {
             "x": 2141.6,
             "y": 1636.3
+          }
+        },
+        {
+          "id": "mxf9yn5aswr5e",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2995.6,
+            "y": 498
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3236.4,
+            "y": 2828.1
+          }
+        },
+        {
+          "id": "mxfaop93bqzql",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 4035,
+            "y": 995.5
+          },
+          "children": [],
+          "gridPos": {
+            "x": 4223.3,
+            "y": 2233.3
           }
         }
       ],
@@ -48519,7 +48665,6 @@
           "t": 18206,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Monaco.webp",
           "end": 18297,
           "why": "stolen",
           "predicted": {
@@ -48533,7 +48678,25 @@
               "y": 2600
             },
             "runnerUp": "mx9fpa3knef99"
-          }
+          },
+          "howFound": {
+            "moments": [
+              18214.3
+            ],
+            "note": "05:03:34 player location x 3790, y 2119 facing south east. cashout marker on the left side of the player",
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ]
+          },
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mxfaop93bqzql"
+          },
+          "photos": [
+            "mxfaoroc4r9zv.jpg"
+          ]
         },
         {
           "id": "mx796bn93637d54",
@@ -48557,7 +48720,6 @@
           "t": 18321,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Monaco.webp",
           "end": 18335,
           "why": "complete",
           "predicted": {
@@ -48571,7 +48733,25 @@
               "y": 2600
             },
             "runnerUp": "mx9fpa3knef99"
-          }
+          },
+          "howFound": {
+            "moments": [
+              18302.2
+            ],
+            "note": "05:05:02 player location x 3871, y 2032 facing north east. cashout marker in front of player's view",
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ]
+          },
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mxfaop93bqzql"
+          },
+          "photos": [
+            "mxfaqc8j5rckf.jpg"
+          ]
         },
         {
           "id": "mx796bn93667ae6",
@@ -48942,7 +49122,6 @@
           "t": 19780,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Skyway Stadium.webp",
           "end": 19910,
           "why": "complete",
           "predicted": {
@@ -48952,7 +49131,25 @@
             "by": "claude",
             "made": 1796625417914,
             "runnerUp": "mwb4q3ydwjsm8"
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              19794.4
+            ],
+            "note": "05:29:54 player location x 2386, y 2991 facing north. cashout marker in front"
+          },
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mxduqwuf51oc7"
+          },
+          "photos": [
+            "mxfaxbpsbp8aw.jpg"
+          ]
         },
         {
           "id": "mx796bn9394324f",
@@ -49335,7 +49532,6 @@
           "t": 21127,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Skyway Stadium.webp",
           "end": 21149,
           "why": "held to the finish (won)",
           "predicted": {
@@ -49345,7 +49541,20 @@
             "by": "claude",
             "made": 1796621021467,
             "runnerUp": "mwbjhzzzt3q7y"
-          }
+          },
+          "howFound": {
+            "moments": [
+              21129.9
+            ],
+            "note": "05:52:09 player location x 1777, y 834 facing north. the cashout station was on a suspended structure in estate zone"
+          },
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mxf931lc471a4"
+          },
+          "photos": [
+            "mxfavs0fp7muc.jpg"
+          ]
         },
         {
           "id": "mx5ngv2c2278f91",
@@ -51183,7 +51392,7 @@
       "author": "Appoh",
       "authorUrl": "https://www.twitch.tv/appoh",
       "creator": "appoh",
-      "map": "Nozomi-Citadel.webp",
+      "map": "Galaxy Estates.webp",
       "duration": 25720,
       "timestamps": [
         {
@@ -51274,9 +51483,23 @@
           "t": 294,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fortune Stadium.webp",
           "end": 424,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwmlk48vzwazj",
+            "why": "Same cashout: the user's own 'Cashout Station' event at 0:04:54 (t=294, same second as the Team Started Cashout pop-up) is linked to S9 (1308, 4332), and the Complete at 424 = 294+130. The user's drill/enemy children for this Defend (drill 015 at 0:05:12 at (1600, 4466); enemy at (1513, 3598) facing N at 0:05:49) fit a station in Sector 6 defended against a push from Sector 5. Frames 0:04:14-0:06:24: Sector 5 vault (1532, 3264) opened ~0:04:28, carried north through blue ISEUL-T rooms. Player spot taken from the user's drill marker. sure",
+            "by": "claude",
+            "made": 1796766661677,
+            "at": {
+              "x": 1308,
+              "y": 4332
+            }
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwmlk48vzwazj"
+          }
         },
         {
           "id": "mx6lgjx0a3fat",
@@ -51423,9 +51646,23 @@
           "t": 539,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fortune Stadium.webp",
           "end": 669,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwjwlz3lo7d7m",
+            "why": "Same cashout: the user's 'Cashout Station' event at 0:09:00 (t=540) is linked to S1 (411, 2380); Complete at 669 = 539+130. Fits the frames 0:08:19-0:10:29 (white/purple ISEUL-T rooms, Sector 4) and the user's drill 019 marker (730, 2476) and enemy at (1050, 2070) for this Defend. Player spot from the drill marker, facing a guess. sure",
+            "by": "claude",
+            "made": 1796766661677,
+            "at": {
+              "x": 411,
+              "y": 2380
+            }
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwjwlz3lo7d7m"
+          }
         },
         {
           "id": "mx5o0e9z0081e04",
@@ -51509,9 +51746,38 @@
           "t": 705,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fortune Stadium.webp",
           "end": 835,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Fortune Stadium.webp",
+            "poi": null,
+            "why": "No linked event in this cashout. 0:11:10: the cashout before it completes as we look down on Sector 4's ringed blue pit. 0:11:15-0:11:38: blue ISEUL-T corridor (purple floor stripe), with vault marker 5 at 23 m, then 3 m. Vault 5 is the Sector 4 vault (1150, 1585): the other vault marker 6 reads 115-126 m to the NNE, which is the distance (1915 u / 16.5 = 116 m) to the Sector 5 vault (1507, 3467). We pick up the box at 0:11:38, facing SE (~135). At 0:11:40 the CASHOUT A marker is 13 m away, upper right (bearing ~155). We break through a wall heading S and drop into an orange room (THE FINALS slab, hexagon logo, big yellow block) at 0:11:44. Here the marker is 2 m off, upper right, facing N, with vault 5 ~10 m to the left/behind. So the station is ~10-13 m S/SE of the vault, around (1260, 1450), at the Sector 4 / Sector 3 border in an orange interior. S6 (1097, 1609) is ~4 m from the vault on its W/NW side, the opposite side, ~13 m from the estimate. S3 (1670, 1283) is ~28 m away. The icons don't fit: none. Runner-up S6, in case its icon or the vault icon is a few metres off. likely (that it isn't S6 / S3 as placed)",
+            "by": "claude",
+            "made": 1796766661677,
+            "runnerUp": "mwk67z9g5io5c",
+            "at": {
+              "x": 1260,
+              "y": 1450
+            }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              707.8
+            ],
+            "note": "00:11:47 player location x 1630, y 1007 facing north. the orange walls are sector 1 or sector 3. the building on the left with black wall is sector 4."
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mxf8o6jbn5snu"
+          },
+          "photos": [
+            "mxf8ofpnjobgz.jpg"
+          ]
         },
         {
           "id": "mx77yhrw017153e",
@@ -52993,7 +53259,6 @@
           "t": 6930,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Skyway Stadium.webp",
           "end": 7060,
           "why": "held to match finish",
           "predicted": {
@@ -53003,7 +53268,27 @@
             "by": "claude",
             "made": 1796626678495,
             "runnerUp": "mwb4q3ydwjsm8"
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              6968.9,
+              6980.1
+            ],
+            "note": "01:56:20 player location x 3120, y 3045 facing south east. roof layout shows business office zone east side roof. cashout marker is behind player\n01:56:08 player location x 3068, y 3216 facing west. right side window shows map edge."
+          },
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mxf8wqaae0690"
+          },
+          "photos": [
+            "mxf8tjac45fdt.jpg",
+            "mxf8vswe1hc6n.jpg"
+          ]
         },
         {
           "id": "mx5o0e9z0994cb5",
@@ -53074,7 +53359,6 @@
           "t": 7318,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Skyway Stadium.webp",
           "end": 7357,
           "why": "complete (steal, no banner read; scoreboard)",
           "predicted": {
@@ -53084,7 +53368,20 @@
             "by": "claude",
             "made": 1796626103123,
             "runnerUp": "mxcwnp4l4jchm"
-          }
+          },
+          "howFound": {
+            "moments": [
+              7274.7
+            ],
+            "note": "02:01:14 player location x 3068, y 3216 facing west. cashout is on a moving platform. the moving platform runs on a path so its not on a stationary position. having a relative position and finding a station on moving platform will be best path to predicting these"
+          },
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mxcwjiff2kdxa"
+          },
+          "photos": [
+            "mxf8zgoibh4cc.jpg"
+          ]
         },
         {
           "id": "mx77yhrw1294ba7",
@@ -53124,7 +53421,6 @@
           "t": 7574,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Skyway Stadium.webp",
           "end": 7704,
           "why": "complete",
           "predicted": {
@@ -53134,7 +53430,25 @@
             "by": "claude",
             "made": 1796626103123,
             "runnerUp": "mxcwjiff2kdxa"
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              7571.3
+            ],
+            "note": "02:06:11 player location x 1777, y 561 facing south east. station is inside a suspended structure"
+          },
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mxf931lc471a4"
+          },
+          "photos": [
+            "mxf93bpd4ssax.jpg"
+          ]
         },
         {
           "id": "mx77yhrw13461cc",
@@ -55077,7 +55391,6 @@
           "t": 16583,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Galaxy Estates.webp",
           "end": 16713,
           "why": "no banner, complete",
           "predicted": {
@@ -55087,6 +55400,10 @@
             "by": "claude",
             "made": 1796627363707,
             "runnerUp": "mwr3qrb50pur0"
+          },
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr3qrb50pur0"
           }
         },
         {
@@ -55118,7 +55435,6 @@
           "t": 16754,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Galaxy Estates.webp",
           "end": 16795,
           "why": "stolen",
           "predicted": {
@@ -55128,7 +55444,25 @@
             "by": "claude",
             "made": 1796627363707,
             "runnerUp": "mwmm5ve40vtz0"
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              16760.1
+            ],
+            "note": "04:39:20 player location x 3866, y 2169 facing south. cashout marker right behind player"
+          },
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mxdlaakpydshm"
+          },
+          "photos": [
+            "mxf9a2cvc056s.jpg"
+          ]
         },
         {
           "id": "mx77yhrw3000d16",
@@ -55328,7 +55662,6 @@
           "t": 17546,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Skyway Stadium.webp",
           "end": 17612,
           "why": "complete",
           "predicted": {
@@ -55338,7 +55671,26 @@
             "by": "claude",
             "made": 1796626542469,
             "runnerUp": "mxcwjiff2kdxa"
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark",
+              "zone"
+            ],
+            "moments": [
+              17572.7
+            ],
+            "note": "04:52:52 player location x 1746, y 793 facing north east. player is on suspended structure in estate zone"
+          },
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mxf931lc471a4"
+          },
+          "photos": [
+            "mxfazyad0lp03.jpg"
+          ]
         },
         {
           "id": "mx77yhrw315a403",
@@ -55549,7 +55901,6 @@
           "t": 18371,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Skyway Stadium.webp",
           "end": 18432,
           "why": "stolen",
           "predicted": {
@@ -55563,7 +55914,27 @@
               "y": 3050
             },
             "runnerUp": "mwb4q3ydwjsm8"
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              18367.5,
+              18370.8
+            ],
+            "note": "05:06:07 player location x 3256, y 2905 facing north. marker indicate its below.\n05:06:10 player location x 3324, y 3049 going down an elevator shaft and cashout marker is right below player"
+          },
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mxfb2uzvnhkeu"
+          },
+          "photos": [
+            "mxfb2zktlkw08.jpg",
+            "mxfb3mnfkmleh.jpg"
+          ]
         },
         {
           "id": "mx77yhrw331ccc7",
@@ -55742,7 +56113,6 @@
           "t": 18834,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Skyway Stadium.webp",
           "end": 18954,
           "why": "held to finish",
           "predicted": {
@@ -55756,7 +56126,25 @@
               "y": 800
             },
             "runnerUp": "mwbjc9qa71qvb"
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              18848.2
+            ],
+            "note": "05:14:08 player location x 2461, y 1592 facing north west. estate zone shown on the left."
+          },
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mwbkz8n12f381"
+          },
+          "photos": [
+            "mxfb5euhl7evt.jpg"
+          ]
         },
         {
           "id": "mx77yhrw34485fe",
@@ -56614,7 +57002,6 @@
           "t": 22590,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Galaxy Estates.webp",
           "end": 22703,
           "why": "stolen",
           "predicted": {
@@ -56628,7 +57015,25 @@
               "y": 2725
             },
             "runnerUp": "mwr3qrb50pur0"
-          }
+          },
+          "howFound": {
+            "moments": [
+              22587.7
+            ],
+            "note": "06:16:27 player location x 3882, y 2985 facing north west. antenna on top of room is noticeable.",
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ]
+          },
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mxdt5k6wvh62r"
+          },
+          "photos": [
+            "mxfb7tbo4z421.jpg"
+          ]
         },
         {
           "id": "mx77yhrw4123610",
@@ -56649,6 +57054,19 @@
           "why": "near station"
         },
         {
+          "id": "mxfbffoh8btg8",
+          "t": 22840.6,
+          "text": "Grief",
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwmmglgld7pw4",
+            "child": "mxfbf6ny5fckf"
+          },
+          "photos": [
+            "mxfbffogyyxsj.jpg"
+          ]
+        },
+        {
           "id": "mx77yhrw414b9d8",
           "t": 22859,
           "text": "Team Stole a Cashout",
@@ -56661,7 +57079,6 @@
           "t": 22859,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Galaxy Estates.webp",
           "end": 22867,
           "why": "held at finish",
           "predicted": {
@@ -56675,7 +57092,25 @@
               "y": 2000
             },
             "runnerUp": "mwmmglgld7pw4"
-          }
+          },
+          "howFound": {
+            "moments": [
+              22840.2
+            ],
+            "note": "06:20:40 player location x 1618, y 1862 facing east. looking at the central landmark in astral port. portal elevator like structure. cashout marker is on the right side of player's view. cashout was dropped from original position into the right",
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ]
+          },
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwmmglgld7pw4"
+          },
+          "photos": [
+            "mxfbd1fknvq9q.jpg"
+          ]
         },
         {
           "id": "mx5o0e9z2868459",
@@ -57787,7 +58222,7 @@
       "author": "impieux",
       "authorUrl": "https://www.twitch.tv/impieux",
       "creator": "impieux",
-      "map": "Monaco.webp",
+      "map": "Fortune Stadium.webp",
       "duration": 26425.3,
       "timestamps": [
         {
@@ -57921,7 +58356,6 @@
           "t": 320,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Monaco.webp",
           "end": 449,
           "why": "complete",
           "predicted": {
@@ -57931,7 +58365,20 @@
             "by": "claude",
             "made": 1796627938691,
             "runnerUp": "mwqrs92a7cp4q"
-          }
+          },
+          "howFound": {
+            "moments": [
+              312.3
+            ],
+            "note": "00:05:12 player location x 3608, y 2679 facing north west. canopy like structure is at the north west corner of the map"
+          },
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mxf9yn5aswr5e"
+          },
+          "photos": [
+            "mxf9yptx3v59c.jpg"
+          ]
         },
         {
           "id": "mx9pn2sp013775e",
@@ -59740,7 +60187,6 @@
           "t": 7331,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Skyway Stadium.webp",
           "end": 7457,
           "why": "stolen",
           "predicted": {
@@ -59749,7 +60195,20 @@
             "why": "New cashout (Team Started 7331). Frames: 7316 (-20) Residential street heading N (yellow/white houses), 7316 Gateway jump onto a white modern office block with a green-turf roof, D marker in it; 7321 inside a white-floored office hallway heading ~N, D 19 m; 7331 start in a dark office by a glass stair, D close; 7336 stairs up, D 18 m; 7341-7356 green-turf roof, D 27-41 m, looking SE (~135 deg) at the Construction block and crane close by. So Business Office, its south/south-east block (around x 3200-3600, y 2650-2900). The only Business Office station on the map is S1 (2586, 3297), ~75+ m NW of there, too far for D at 18-41 m. Not on the map: probably a new station; S1 the runner-up. zone only (station not on the map)",
             "by": "claude",
             "made": 1796620417522
-          }
+          },
+          "howFound": {
+            "moments": [
+              7338.7
+            ],
+            "note": "02:02:18 player location x 3146, y 3108 facing south. marker is left of player"
+          },
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mxfa1hx1gy7x6"
+          },
+          "photos": [
+            "mxfa1krbng8di.jpg"
+          ]
         },
         {
           "id": "mx9pn2sp2043072",
@@ -60222,7 +60681,6 @@
           "t": 8766,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Skyway Stadium.webp",
           "end": 8815,
           "why": "stolen",
           "predicted": {
@@ -60236,7 +60694,20 @@
               "y": 1950
             },
             "runnerUp": "mwbmg6ra3z7f6"
-          }
+          },
+          "howFound": {
+            "moments": [
+              8770.9
+            ],
+            "note": "02:26:10 player location x 3122, y 1445 facing north east. crane in background is from the construction zone"
+          },
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mxfa2yp2ua48b"
+          },
+          "photos": [
+            "mxfa315k0vut0.jpg"
+          ]
         },
         {
           "id": "mx9pn2sp250e5d7",
@@ -61176,7 +61647,6 @@
           "t": 12293,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Galaxy Estates.webp",
           "end": 12422,
           "why": "complete",
           "predicted": {
@@ -61190,7 +61660,27 @@
               "y": 2900
             },
             "runnerUp": "mwr3qrb50pur0"
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              12299.6,
+              12339.4
+            ],
+            "note": "03:24:59 player location x 3616, y 3051 facing south east. station is behind the player x 3595, y 3271 facing east. cashout marker is behind the player\n03:25:39 player location"
+          },
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mxdler89o58k0"
+          },
+          "photos": [
+            "mxfa71tz8edp8.jpg",
+            "mxfa9e97m3vyg.jpg"
+          ]
         },
         {
           "id": "mx9pn2sp3510e1f",
@@ -61535,7 +62025,6 @@
           "t": 13162,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Galaxy Estates.webp",
           "end": 13291,
           "why": "complete (our + $18,000 left at 13291, no other row took it)",
           "predicted": {
@@ -61549,7 +62038,25 @@
               "y": 1400
             },
             "runnerUp": "mx9w3umjbm1ay"
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              13185.7
+            ],
+            "note": "03:39:45 player location x 3388, y 1499 looking south east. cashout marker is behind player"
+          },
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mxfacgeyh3fih"
+          },
+          "photos": [
+            "mxfacku58stos.jpg"
+          ]
         },
         {
           "id": "mx9pn2sp3827e42",
@@ -61698,7 +62205,6 @@
           "t": 13724,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Galaxy Estates.webp",
           "end": 13810,
           "why": "stolen",
           "predicted": {
@@ -61712,7 +62218,25 @@
               "y": 1425
             },
             "runnerUp": "mx9w3umjbm1ay"
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              13729.2
+            ],
+            "note": "03:48:49 player location x 3400, y 1480 facing south east. marker is behind left side"
+          },
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mxfacgeyh3fih"
+          },
+          "photos": [
+            "mxfae9w89mlqn.jpg"
+          ]
         },
         {
           "id": "mx9pn2sp3986bcc",
@@ -64522,9 +65046,24 @@
           "t": 22955,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fortune Stadium.webp",
           "end": 23084,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwmlk48vzwazj",
+            "why": "No event of this cashout is linked (teammate started it: TEAM STARTED CASHOUT at 6:22:35 while impieux is in a stairwell with a purple '3' on the wall, heading ~310; I read the '3' as a floor number, not Sector 3, because B is 183 m to the south and from Sector 3 that would be off the map). 6:22:38: white ISEUL-T room, big grey 'iseul-t' wall logo, purple floor stripe, our A 17 m pinned at the right edge. 6:22:42: facing S (compass 165-S-195), looking down through a window at a blue building with the grid floor below; A 20 m pinned right (so W to NW of us); B 183/184 m almost straight ahead (bearing ~195). Approach 6:22:20: carrying vault box 1 (13 m) heading ~340 with A ahead-left (bearing ~328), i.e. north from the Sector 5 vaults (1507, 3467)/(1532, 3264). Geometry: B ~2700-3000 units S of us. S9 (1308, 4332) with us ~15 m E of it gives B = S3 (178 deg, 183 m at 16.5 u/m) or S6 (190 deg, 165-187 m): the only pairing where both markers land on icons and the approach bearing fits (vault -> S9 = 348 deg). Runner-up S2 (1873, 4714): to S6 198 deg / 197 m fits too, but the approach bearing from the vault would be ~15 deg, not ~330. S7 rejected: from it B 183 m S lands on no station. map.md has nothing about Sector 6. guess",
+            "by": "claude",
+            "made": 1796766661589,
+            "runnerUp": "mwjx3svb7dojq",
+            "at": {
+              "x": 1330,
+              "y": 4320
+            }
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwmlk48vzwazj"
+          }
         },
         {
           "id": "mx9pn2sp62522f8",
@@ -64580,9 +65119,33 @@
           "t": 23159,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fortune Stadium.webp",
           "end": 23192,
-          "why": "stolen"
+          "why": "stolen",
+          "predicted": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwk4u5jauw0fj",
+            "why": "Team Stole a Cashout at 6:25:59; no event linked; the Attack 6:25:43 is the same box. Approach: 6:25:00 inside Sector 4 (big 'SECTOR 4' sign with purple 4), 6:25:26 jumping E toward an orange building with an orange '3', 6:25:35 on an orange ramp next to a 'SECTOR 3' sign on a concrete wall, our C 16 m to the left: we're in Sector 3 (Holtow orange/concrete, 'HOLTOW' lettering, parking-garage ramps), entered from its west side. 6:25:40 heading ~325, C 32 m behind-right; 6:25:50 heading ~70, C ahead-right; 6:25:59 heading ~244 (tiled-wall room, brown floor), C 10 m on the left = bearing ~222, so C is ~165 units SW of us. The other cashout D: ~130 m at bearing ~57 (6:25:40 and 6:25:50), which is S5 (3009, 2079) from S3 (59 deg, 94-107 m from S3 itself, ~20-30 m more from where we were). C 16 m from us right after entering from the west fits the westmost of the Sector 3 row, S3 (1670, 1283). Runner-up S11 (1917, 1273), 15 m east of S3 (map.md: S3/S11/S8/S10 are easy to confuse). Sector 3 is sure; the station is likely / zone only",
+            "by": "claude",
+            "made": 1796766661590,
+            "runnerUp": "mx6lpfzu7ogz2",
+            "at": {
+              "x": 1680,
+              "y": 1290
+            }
+          },
+          "howFound": {
+            "moments": [
+              23168.5
+            ],
+            "note": "06:26:08 player location x 2354, y 1633 facing south. cashout marker is inside the building and very close to the wall"
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwmlshu73gywh"
+          },
+          "photos": [
+            "mxfaghwax7v3j.jpg"
+          ]
         },
         {
           "id": "mx9pn2sp63239c5",
@@ -64646,9 +65209,38 @@
           "t": 23397,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fortune Stadium.webp",
           "end": 23403,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Fortune Stadium.webp",
+            "poi": null,
+            "why": "Team Stole a Cashout at 6:29:57, Complete 6:30:03 (a cashout started ~6:27:53 by another team; not the cashout of the 6:25:59 Defend, which would have completed by ~6:28:09). Nothing linked. 6:29:52-6:29:57: our B 2 m above us, heading ~261-267 (compass 240-255-W-285), the other cashout A 168 m on the left at x 373-413 of 1920 = bearing ~230. 6:30:03: blue ISEUL-T stairwell, blue steps, purple railings, 'DEFEND CASHOUT KIKO' banners. Then we attacked A: 6:30:37 a big blue 'iseul-t' logo on a white wall near A (ISEUL-T, i.e. Sector 4 style), 6:30:47 A just ahead heading ~295, 'FORTUNE STADIUM' lettering and the grid wall beyond. Back-projecting 168 m (2450-2770 units) along ~50 deg from A = S4 (436, 1641) puts B at ~(2300, 3250), the east (cyan) end of Sector 5 / the bridge to Sector 2, where there is no icon; from A = S6 it lands in north Sector 2 (~3100, 3280), also no icon. Nearest icon S7 (1434, 3611) is ~800 units off; it fits only with the bearing 25 deg off and the distance 17-34 m short. S2 (1873, 4714) matches the 168 m from S1 but the bearing is 20 deg off. So: a station with no icon, most likely in Sector 5's east building. Runner-up S7. guess",
+            "by": "claude",
+            "made": 1796766661590,
+            "runnerUp": "mwk6p93eruf76",
+            "at": {
+              "x": 2200,
+              "y": 3300
+            }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              23407.8
+            ],
+            "note": "06:30:07 player location x 1986, y 4302 facing south. building in front over the jump pad is sector 5 zone buildings"
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mxfaizjv8uuak"
+          },
+          "photos": [
+            "mxfaj3lg2r0sh.jpg"
+          ]
         },
         {
           "id": "mx9pn2sp6409c62",
@@ -64713,9 +65305,33 @@
           "t": 23596,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fortune Stadium.webp",
           "end": 23700,
-          "why": "stolen"
+          "why": "stolen",
+          "predicted": {
+            "map": "Fortune Stadium.webp",
+            "poi": null,
+            "why": "No event of this cashout is linked (start 23596, stolen 23700, after-steal Attack 23700-23716 unlinked). Our cashout is marker B ($25,000, yellow); A is another station ~100 m away and the '17m' at the top of the screen at +0 is teammate Lazzaro. Frames: -15 s (6:33:01) teammate Jaczor carrying box '1' 4 m away on a teal ledge; -10 s (6:33:06) heading ~240, B 'CASHOUT' ~32 m slightly right (bearing ~258); +0 (6:33:16) looking WSW down on a rooftop basketball court with a block in its middle and stairs on its right, orange HOLTOW towers beyond; +7 s B 30 m on the left, low, below the HOLTOW tower base; +28 to +44 s B stays 25-46 m, below us, while we move over teal rooftops. Teal everywhere = Sector 2's look on the map; the court with the block matches the map image's court in Sector 2 at about (2780, 2330), and the orange buildings to the west = Sector 1. Player placed NE of that court (not a landmark the user has confirmed). B at ~25-30 m horizontally, bearing ~255 -> about (2560, 2350), Sector 2's west side, ~550 units (~33 m) from S5 (3009, 2079), the only Sector 2 icon, so no icon within 15 m: none. Runner-up S5 only because it's the zone's one icon. Zone from the map image, not from knowledge: guess.",
+            "by": "claude",
+            "made": 1796766661590,
+            "runnerUp": "mwk5wkhamd79w",
+            "at": {
+              "x": 2560,
+              "y": 2350
+            }
+          },
+          "howFound": {
+            "moments": [
+              23603
+            ],
+            "note": "06:33:23 player location x 2947, y 2453 facing south west\nmarker is on the left side of player"
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwk5wkhamd79w"
+          },
+          "photos": [
+            "mxfan2t7rml2u.jpg"
+          ]
         },
         {
           "id": "mx9pn2sp6478acb",
@@ -64802,9 +65418,24 @@
           "t": 23879,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fortune Stadium.webp",
           "end": 23938,
-          "why": "complete"
+          "why": "complete",
+          "predicted": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mx6lpfzu7ogz2",
+            "why": "Our Team Stole a Cashout at 23879, Complete 23938 = 23818 + 120, so it's the cashout attacked from 23818 (Attack unlinked); no linked event, nothing to inherit. Our marker C ($25,000). Frames: -40 s (6:37:19) a big 'SECTOR 3' wall sign next to us; -20 s orange floors with curved white lines (Sector 3's orange track in the map image), C 22 m; -5 s (6:37:54) white-tiled room with a revive statue, heading ~187, C 23 m to the right (bearing ~208); +0 (6:37:59) rubble, a HOLTOW sign, heading ~213, C 18 m (bearing ~221); +40 s (6:38:39) up high over the orange floor with the curved concrete planters (the four ovals of the map image), a SECTOR sign on the left wall, heading ~141, C 32 m straight ahead (bearing ~138) under a roof beyond the ovals. Both bearings put C on the south row of Sector 3's track, SW of us at +0 and SE of us at +40. S11 (1917, 1273) puts us in the white building east of the ovals at -5 / +0 and on the white building's west end at +40; S8 (2095, 1260) puts us at +0 on the orange strip east of it (not white tiles); S3 (1670, 1283) would need the ovals to be east of the view at +40, not in front. map.md: the four Sector 3 stations are within ~40 m and easy to confuse. Sector 3 is clear (the user's sign reading in map.md is [mine] but the SECTOR 3 sign is plain here). zone only.",
+            "by": "claude",
+            "made": 1796766661590,
+            "runnerUp": "mwk6v8pyj3pmb",
+            "at": {
+              "x": 1930,
+              "y": 1290
+            }
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mx6lpfzu7ogz2"
+          }
         },
         {
           "id": "mx9pn2sp65831c4",
@@ -64931,7 +65562,6 @@
           "t": 24381,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 24510,
           "why": "complete",
           "predicted": {
@@ -64945,6 +65575,13 @@
               "y": 3220
             },
             "runnerUp": "mx8nf5cwn70uk"
+          },
+          "howFound": {
+            "note": "location estimate was very good"
+          },
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mxdtxe3ibbzyv"
           }
         },
         {
@@ -66889,7 +67526,6 @@
           "t": 5110,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Galaxy Estates.webp",
           "end": 5240,
           "why": "complete",
           "predicted": {
@@ -66898,7 +67534,25 @@
             "why": "No linked event; chain consistent (Started 5110 + 130 = Complete 5240); marker C. After Defend 1 we open Vault 3 at 5093 on a grassy, rocky slope by the ring road (the vault icon at about (3510, 1010) between Nova Villas east and Orbit Homes on stations.jpg, ~42 m from S10). At 5098, heading ~314, C is 73 m straight ahead (bearing ~313), inside the white building with orange stripes and a glass-dome top across the road: Eden Dome's rim. We take a Gateway and go through a glass corridor into an orange-walled room with a COMETA-framed door, a 'STAFF ONLY' sign, plants and a wood ceiling (5109); 'Cashout Started' at 5111. Then we climb onto the dome's white curved roofs with orange edges and the cupola (5124-5150, C 18-28 m below). At 5170 from the dome top facing N we look down on Cosmo Physique's orange roofs. The vault + 73 m @313 (10.5 units/m) gives about (2950, 1530) +- 250: the S rim of Eden Dome between sp26 (2695, 1527) and sp21 (3355, 1529). No station icon there. S12 (3991, 1240) and S10 (3232, 666) are 85-100 m away and S10 was the cashout before this one. Possibly the same as q61's unmapped SE-rim station (3400-3500, 1350-1450), ~45 m away. Zone sure, station none.",
             "by": "claude",
             "made": 1796628262494
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              5116.3
+            ],
+            "note": "01:25:16 player location x 1813, y 1345 facing east. dome structure on the left is a structure on astral port. one on the north and south. since player is facing east and the right shows the building edge, player is located on the south dome."
+          },
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mxdr0kkqfdq0k"
+          },
+          "photos": [
+            "mxf9es6l3irki.jpg"
+          ]
         },
         {
           "id": "mx9psgge1323226",
@@ -67099,7 +67753,6 @@
           "t": 5661,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Galaxy Estates.webp",
           "end": 5791,
           "why": "complete",
           "predicted": {
@@ -67113,6 +67766,13 @@
               "y": 2100
             },
             "runnerUp": "mwmmglgld7pw4"
+          },
+          "howFound": {
+            "note": "your location prediction was very accurate"
+          },
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mxf9j9h80l1d6"
           }
         },
         {
@@ -70980,7 +71640,6 @@
           "t": 21041,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Galaxy Estates.webp",
           "end": 21123,
           "why": "complete",
           "predicted": {
@@ -70993,6 +71652,13 @@
               "x": 3150,
               "y": 2175
             }
+          },
+          "howFound": {
+            "note": "location estimate was very accurate"
+          },
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mxf9j9h80l1d6"
           }
         },
         {
@@ -71441,7 +72107,6 @@
           "t": 22326,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Galaxy Estates.webp",
           "end": 22369,
           "why": "stolen",
           "predicted": {
@@ -71454,6 +72119,13 @@
               "x": 3125,
               "y": 1425
             }
+          },
+          "howFound": {
+            "note": "location estimate was very accurate"
+          },
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mxf9ojtp6z6kv"
           }
         },
         {
@@ -71478,7 +72150,6 @@
           "t": 22415,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Galaxy Estates.webp",
           "end": 22447,
           "why": "complete",
           "predicted": {
@@ -71491,6 +72162,13 @@
               "x": 3125,
               "y": 1425
             }
+          },
+          "howFound": {
+            "note": "location estimate was very accurate"
+          },
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mxf9ojtp6z6kv"
           }
         },
         {
@@ -76798,6 +77476,469 @@
           "t": 11287,
           "text": "Finish",
           "result": "3rd place"
+        }
+      ]
+    },
+    "2026-12-07_rec_22-15-34.mp4": {
+      "source": "recording",
+      "name": "2026-12-07_rec_22-15-34",
+      "author": "is-this-ai-ok",
+      "creator": "is-this-ai-ok",
+      "map": "Skyway Stadium.webp",
+      "duration": 2300.2,
+      "timestamps": [
+        {
+          "id": "mxf7smhh001815b",
+          "t": 41,
+          "text": "Start",
+          "map": "Skyway Stadium.webp",
+          "match": {
+            "gameMode": "Ranked Cashout",
+            "class": "Heavy",
+            "specialization": "Mesh Shield",
+            "weapon": "Lewis Gun",
+            "gadgets": [
+              "RPG-7",
+              "C4",
+              "Dome Shield"
+            ],
+            "round": "Round 1",
+            "variant": "Up Down Left Right",
+            "note": "Team The Live Wires (ezpain, Breezy, Whips). Recording starts on the Skyway Stadium intro; start is the first HUD second (clock 9:26 at 44)."
+          }
+        },
+        {
+          "id": "mxf7smhh0027ef6",
+          "t": 41,
+          "text": "Spawn",
+          "pending": "spawn",
+          "map": "Skyway Stadium.webp"
+        },
+        {
+          "id": "mxf7smhh003fcc9",
+          "t": 57,
+          "text": "Team Opened Vault",
+          "tag": "team_opened_vault",
+          "map": "Skyway Stadium.webp",
+          "why": "popup"
+        },
+        {
+          "id": "mxf7smhh00405a5",
+          "t": 104,
+          "text": "Cashout Attack",
+          "tag": "cashout_attack",
+          "map": "Skyway Stadium.webp",
+          "end": 223,
+          "why": "2+ other bars"
+        },
+        {
+          "id": "mxf7smhh0054090",
+          "t": 219,
+          "text": "Our Team Wiped",
+          "tag": "team_wipe_ours",
+          "map": "Skyway Stadium.webp",
+          "why": "kill feed + TEAM WIPED"
+        },
+        {
+          "id": "mxf7smhh0064175",
+          "t": 245,
+          "text": "Spawn",
+          "pending": "spawn",
+          "map": "Skyway Stadium.webp"
+        },
+        {
+          "id": "mxf7smhh0078dbd",
+          "t": 343,
+          "text": "Enemy Team Wiped",
+          "tag": "team_wipe_enemy",
+          "map": "Skyway Stadium.webp",
+          "why": "kill feed (The Shock & Awe)"
+        },
+        {
+          "id": "mxf7smhh008d9a3",
+          "t": 370,
+          "text": "Team Started Cashout",
+          "tag": "team_started_cashout",
+          "map": "Skyway Stadium.webp",
+          "why": "popup"
+        },
+        {
+          "id": "mxf7smhh0092f33",
+          "t": 370,
+          "text": "Cashout Defend",
+          "tag": "cashout_defend",
+          "map": "Skyway Stadium.webp",
+          "end": 461,
+          "why": "stolen"
+        },
+        {
+          "id": "mxf7smhh0109ea6",
+          "t": 443,
+          "text": "Our Team Wiped",
+          "tag": "team_wipe_ours",
+          "map": "Skyway Stadium.webp",
+          "why": "kill feed + TEAM WIPED"
+        },
+        {
+          "id": "mxf7smhh011eead",
+          "t": 461,
+          "text": "Cashout Attack",
+          "tag": "cashout_attack",
+          "map": "Skyway Stadium.webp",
+          "end": 499,
+          "why": "after steal"
+        },
+        {
+          "id": "mxf7smhh01275c1",
+          "t": 469,
+          "text": "Spawn",
+          "pending": "spawn",
+          "map": "Skyway Stadium.webp"
+        },
+        {
+          "id": "mxf7smhh01319bb",
+          "t": 514,
+          "text": "Cashout Attack",
+          "tag": "cashout_attack",
+          "map": "Skyway Stadium.webp",
+          "end": 631,
+          "why": "near station"
+        },
+        {
+          "id": "mxf7smhh014822c",
+          "t": 619,
+          "text": "Enemy Team Wiped",
+          "tag": "team_wipe_enemy",
+          "map": "Skyway Stadium.webp",
+          "why": "kill feed (The Powerhouses)"
+        },
+        {
+          "id": "mxf7smhh015e8d5",
+          "t": 620,
+          "text": "Enemy Team Wiped",
+          "tag": "team_wipe_enemy",
+          "map": "Skyway Stadium.webp",
+          "why": "kill feed (The Shock & Awe)"
+        },
+        {
+          "id": "mxf7smhh016f1e7",
+          "t": 631,
+          "text": "Team Stole a Cashout",
+          "tag": "team_stole_cashout",
+          "map": "Skyway Stadium.webp",
+          "why": "popup"
+        },
+        {
+          "id": "mxf7smhh0175a24",
+          "t": 631,
+          "text": "Cashout Defend",
+          "tag": "cashout_defend",
+          "map": "Skyway Stadium.webp",
+          "end": 643,
+          "why": "complete"
+        },
+        {
+          "id": "mxf7smhh0188b92",
+          "t": 643,
+          "text": "Cashout Complete",
+          "tag": "cashout_complete",
+          "map": "Skyway Stadium.webp",
+          "why": "popup"
+        },
+        {
+          "id": "mxf7smhh019e850",
+          "t": 644,
+          "text": "Finish",
+          "result": "Qualified"
+        },
+        {
+          "id": "mxf7smhh0204ee1",
+          "t": 738,
+          "text": "Start",
+          "map": "Skyway Stadium.webp",
+          "match": {
+            "gameMode": "Ranked Cashout",
+            "class": "Heavy",
+            "specialization": "Mesh Shield",
+            "weapon": "Lewis Gun",
+            "gadgets": [
+              "RPG-7",
+              "C4",
+              "Dome Shield"
+            ],
+            "round": "Round 2",
+            "variant": "Standard Issue",
+            "note": "Team The Live Wires. Knocked out in Round 2 (4th place)."
+          }
+        },
+        {
+          "id": "mxf7smhh021aac6",
+          "t": 738,
+          "text": "Spawn",
+          "pending": "spawn",
+          "map": "Skyway Stadium.webp"
+        },
+        {
+          "id": "mxf7smhh0224505",
+          "t": 795,
+          "text": "Our Team Wiped",
+          "tag": "team_wipe_ours",
+          "map": "Skyway Stadium.webp",
+          "why": "TEAM WIPED + kill feed (The Vogues)"
+        },
+        {
+          "id": "mxf7smhh0236cfc",
+          "t": 809,
+          "text": "Cashout Attack",
+          "tag": "cashout_attack",
+          "map": "Skyway Stadium.webp",
+          "end": 912,
+          "why": "2+ other bars"
+        },
+        {
+          "id": "mxf7smhh024e1e9",
+          "t": 821,
+          "text": "Spawn",
+          "pending": "spawn",
+          "map": "Skyway Stadium.webp"
+        },
+        {
+          "id": "mxf7smhh025e77a",
+          "t": 890,
+          "text": "Our Team Wiped",
+          "tag": "team_wipe_ours",
+          "map": "Skyway Stadium.webp",
+          "why": "kill feed (The Vogues)"
+        },
+        {
+          "id": "mxf7smhh026b694",
+          "t": 916,
+          "text": "Spawn",
+          "pending": "spawn",
+          "map": "Skyway Stadium.webp"
+        },
+        {
+          "id": "mxf7smhh0270b9d",
+          "t": 940,
+          "text": "Team Opened Vault",
+          "tag": "team_opened_vault",
+          "map": "Skyway Stadium.webp",
+          "why": "popup"
+        },
+        {
+          "id": "mxf7smhh02857de",
+          "t": 984,
+          "text": "Our Team Wiped",
+          "tag": "team_wipe_ours",
+          "map": "Skyway Stadium.webp",
+          "why": "TEAM RESPAWNING + scoreboard countdown"
+        },
+        {
+          "id": "mxf7smhh0296b47",
+          "t": 1007,
+          "text": "Cashout Attack",
+          "tag": "cashout_attack",
+          "map": "Skyway Stadium.webp",
+          "end": 1137,
+          "why": "2+ other bars"
+        },
+        {
+          "id": "mxf7smhh0301302",
+          "t": 1010,
+          "text": "Spawn",
+          "pending": "spawn",
+          "map": "Skyway Stadium.webp"
+        },
+        {
+          "id": "mxf7smhh031abdf",
+          "t": 1138,
+          "text": "Enemy Team Wiped",
+          "tag": "team_wipe_enemy",
+          "map": "Skyway Stadium.webp",
+          "why": "kill feed (The Socialites)"
+        },
+        {
+          "id": "mxf7smhh032651d",
+          "t": 1228,
+          "text": "Team Started Cashout",
+          "tag": "team_started_cashout",
+          "map": "Skyway Stadium.webp",
+          "why": "popup"
+        },
+        {
+          "id": "mxf7smhh033f4b1",
+          "t": 1228,
+          "text": "Cashout Defend",
+          "tag": "cashout_defend",
+          "map": "Skyway Stadium.webp",
+          "end": 1328,
+          "why": "stolen"
+        },
+        {
+          "id": "mxf7smhh0344dfe",
+          "t": 1328,
+          "text": "Cashout Attack",
+          "tag": "cashout_attack",
+          "map": "Skyway Stadium.webp",
+          "end": 1359,
+          "why": "after steal"
+        },
+        {
+          "id": "mxf7smhh03555d0",
+          "t": 1359,
+          "text": "Finish",
+          "result": "4th place"
+        },
+        {
+          "id": "mxf7smhh036021b",
+          "t": 1487,
+          "text": "Start",
+          "map": "Fangwai City.webp",
+          "match": {
+            "gameMode": "Ranked Cashout",
+            "class": "Heavy",
+            "specialization": "Mesh Shield",
+            "weapon": "Lewis Gun",
+            "gadgets": [
+              "RPG-7",
+              "C4",
+              "Dome Shield"
+            ],
+            "round": "Round 1",
+            "variant": "Standard Issue",
+            "note": "Team The Retros. Knocked out in Round 1 (6th place) while the team was respawning after the 2103 wipe."
+          }
+        },
+        {
+          "id": "mxf7smhh03788c4",
+          "t": 1487,
+          "text": "Spawn",
+          "pending": "spawn",
+          "map": "Fangwai City.webp"
+        },
+        {
+          "id": "mxf7smhh038448b",
+          "t": 1500,
+          "text": "Team Opened Vault",
+          "tag": "team_opened_vault",
+          "map": "Fangwai City.webp",
+          "why": "popup"
+        },
+        {
+          "id": "mxf7smhh03914fd",
+          "t": 1547,
+          "text": "Our Team Wiped",
+          "tag": "team_wipe_ours",
+          "map": "Fangwai City.webp",
+          "why": "kill feed (The High Notes) + TEAM WIPED"
+        },
+        {
+          "id": "mxf7smhh040e18a",
+          "t": 1573,
+          "text": "Spawn",
+          "pending": "spawn",
+          "map": "Fangwai City.webp"
+        },
+        {
+          "id": "mxf7smhh041a664",
+          "t": 1580,
+          "text": "Cashout Attack",
+          "tag": "cashout_attack",
+          "map": "Fangwai City.webp",
+          "end": 1708,
+          "why": "2+ other bars"
+        },
+        {
+          "id": "mxf7smhh042bbae",
+          "t": 1628,
+          "text": "Our Team Wiped",
+          "tag": "team_wipe_ours",
+          "map": "Fangwai City.webp",
+          "why": "TEAM WIPED + kill feed (The High Notes)"
+        },
+        {
+          "id": "mxf7smhh043e93f",
+          "t": 1654,
+          "text": "Spawn",
+          "pending": "spawn",
+          "map": "Fangwai City.webp"
+        },
+        {
+          "id": "mxf7smhh0447bfe",
+          "t": 1780,
+          "text": "Cashout Attack",
+          "tag": "cashout_attack",
+          "map": "Fangwai City.webp",
+          "end": 1908,
+          "why": "2+ other bars"
+        },
+        {
+          "id": "mxf7smhh045be44",
+          "t": 1795,
+          "text": "Our Team Wiped",
+          "tag": "team_wipe_ours",
+          "map": "Fangwai City.webp",
+          "why": "kill feed (The Powerhouses)"
+        },
+        {
+          "id": "mxf7smhh046c078",
+          "t": 1821,
+          "text": "Spawn",
+          "pending": "spawn",
+          "map": "Fangwai City.webp"
+        },
+        {
+          "id": "mxf7smhh047f029",
+          "t": 1914,
+          "text": "Our Team Wiped",
+          "tag": "team_wipe_ours",
+          "map": "Fangwai City.webp",
+          "why": "TEAM WIPED + kill feed"
+        },
+        {
+          "id": "mxf7smhh0482fdf",
+          "t": 1939,
+          "text": "Spawn",
+          "pending": "spawn",
+          "map": "Fangwai City.webp"
+        },
+        {
+          "id": "mxf7smhh049824a",
+          "t": 2027,
+          "text": "Our Team Wiped",
+          "tag": "team_wipe_ours",
+          "map": "Fangwai City.webp",
+          "why": "TEAM RESPAWNING + kill feed (The Powerhouses, partly read)"
+        },
+        {
+          "id": "mxf7smhh050438b",
+          "t": 2049,
+          "text": "Cashout Attack",
+          "tag": "cashout_attack",
+          "map": "Fangwai City.webp",
+          "end": 2105,
+          "why": "2+ other bars, then near station"
+        },
+        {
+          "id": "mxf7smhh051661d",
+          "t": 2053,
+          "text": "Spawn",
+          "pending": "spawn",
+          "map": "Fangwai City.webp"
+        },
+        {
+          "id": "mxf7smhh0524440",
+          "t": 2103,
+          "text": "Our Team Wiped",
+          "tag": "team_wipe_ours",
+          "map": "Fangwai City.webp",
+          "why": "TEAM WIPED popup"
+        },
+        {
+          "id": "mxf7smhh053d7d8",
+          "t": 2118,
+          "text": "Finish",
+          "result": "6th place"
         }
       ]
     }
