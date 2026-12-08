@@ -59,7 +59,7 @@ What keeps it right now:
 | commit, `2026-12-01_yt_bZsmUqUAiNw` | 11:55 | 54 | events |
 | MatoTM, `2026-12-03_twitch_2948315636.mp4` | 3:09 | 14 | events, Enemy Appears (with feedback panel), station predictions |
 | impieux, `2026-12-03_twitch_2948184012.mp4` | 7:20 | 34 | events |
-| carnifexGG, `2026-12-04_twitch_2948777350.mp4` | 7:04 | 34 | events |
+| carnifexGG, `2026-12-04_twitch_2948777350.mp4` | 7:04 | 34 | events, station predictions by reasoning (44, waiting for review) |
 
 "Events" means Start / Finish with round, result and loadout, plus Spawns, match events and phases.
 Copies of what was merged are in `vod_review/<key>.tags.json` (and `.events.json` for the 12-02
@@ -86,9 +86,10 @@ Scripts in `.claude/skills/tag-vod/scripts/`:
 - `events.py`: candidate events for a match (with `--scoreboard`, the phases).
 - `structure.py`: the match list from a quick pass. `frames.py`, `sheets.py`: frames and contact
   sheets to confirm by eye.
-- `enemy-appears.py` + `bars.swift`: Enemy Appears from enemy health bars, hits we take and the
-  kill feed.
-- `station.py` + `fprint.swift`: station predictions (below).
+- `enemy-appears.py` + `bars.swift`: Enemy Appears from enemy health bars and hits we take (the
+  kill feed was dropped 2026-12-05, at the user's request).
+- `station.py` + `fprint.swift`: station predictions (below): predict, report, evidence, todo,
+  frames, set, apply.
 
 Pixel work is Swift fed raw frames by ffmpeg: there's no numpy / PIL, and PyPI is blocked by the
 proxy.
@@ -149,13 +150,13 @@ proxy.
 - **Phases** show as a time range with ▶ and End buttons.
 - **Editing while playing:** a timestamp opened for editing stays open through play / pause (to
   mark clue moments). Another timestamp or **＋ New** (after 10 ») replaces it.
-- **Cashout Defend station panel** (built 2026-12-05, not used by the user yet):
+- **Cashout Defend station panel** (built 2026-12-05; the user reviewed all of MatoTM's Defends with it):
   - **Predicted station:** the guess, its `why`, and **Use prediction**. Once linked, it shows
     ✓ right or ✗ wrong.
   - **On the map:** a dashed blue "predicted" ring, with Cashout Stations made visible.
   - **How I found it:** 7 clue chips, a note and **＋ Mark clue moment**, stored as
     `howFound: { clues, note, moments }`.
-- **Enemy Appears feedback panel** (built 2026-12-05, not used by the user yet):
+- **Enemy Appears feedback panel** (built 2026-12-05; the user checked 47 of MatoTM's 49 with it):
   - **Detected:** the time the detector found (`predicted: { t }`, kept by `vod.py merge` /
     `update`), its `why`, and how far off it is once moved ("3.2 s late").
   - **Is it right?:** ✓ Right, ✗ No enemy (`verdict: right / false`; both put it back at the
@@ -168,8 +169,39 @@ proxy.
     the **misses**: timestamps the user made and linked to an Enemy icon inside a Defend, more
     than 3 s from any detection. `vod.py update` won't re-add one the user moved.
   - MatoTM's 49 got `predicted` backfilled (none were linked yet).
+- **Predictions to review** (built 2026-12-06): a Defend with a predicted station is reviewed once
+  linked; an Enemy Appears once it has a verdict or a link.
+  - In the timestamp list, an unreviewed one has a blue tint and a **REVIEW** badge, and a reviewed
+    one a green ✓. A match's Start shows "N to review" or "✓ predictions".
+  - The Matches tab has a filter (All / Predictions to review / Predictions reviewed) and the same
+    chip on each match. This is separate from "Mark reviewed", which marks a whole match as done.
+  - On 2026-12-06: carnifexGG had 44 to review, and MatoTM 2 (12 of its matches were done).
 
 ## Station of a Cashout Defend
+
+**Knowledge** (built 2026-12-05 from the user's review of MatoTM's 37 Defends):
+`.claude/skills/tag-vod/knowledge/`: `README.md` (how to recall it when predicting and how to
+record new answers), `general.md` (timings, same-cashout rules, the HUD, weak clues), and per
+map `maps/<Map>/map.md` (zones, landmarks with coordinates, every station, mistakes),
+`maps/<Map>/<Variant>.md`, `stations.jpg` (numbered map) and `photos/` (the user's clue frames).
+Predictions are now made by Claude reasoning from it (`station.py todo / frames / set`);
+`station.py predict`'s guess by look is only a hint. `station.py evidence` gathers the user's
+answers per map for the next update.
+
+- **The user's answers (2026-12-05), recorded in the knowledge:** a station on a variant's
+  structure is always its own icon; Monaco's S8 and S9 are in buildings, S6 under a canopy, S12
+  inside the construction building; Up Down Left Right = Suspended Structures + Moving Platforms
+  (a station there is one or the other). Galaxy's duplicate S10 was deleted and its one link moved
+  to the station kept (now S10; the later ones shift down one).
+- **First test, carnifexGG (2026-12-05):** all 44 unlinked Defends on Fangwai (27), Monaco (8)
+  and Skyway (9) predicted by 5 fresh agents, each following `knowledge/README.md` → Recall and
+  writing a JSON file that `station.py apply KEY FILE...` wrote in one go (agents mustn't write
+  `map-data.json` at the same time). Confidence: 1 sure, 13 likely, 17 zone only, 13 guess.
+  Things they noticed are in each map file's **"To check"** section (`[mine]`, unconfirmed):
+  e.g. an office block north-east of Fangwai's temple that may hold a station not on the map,
+  which Skyway Estate station is the mansion (S4 or S9), and HUD metres ≈ map units ÷ 10 on
+  Monaco. Hard parts: night rounds, a small stream layout early on, teammates starting the
+  cashout far away.
 
 **`station.py predict KEY`** writes `predicted: { map, poi, why }` on each unlinked Defend:
 - If another event of the same cashout is linked (the `vod.py` chains), it uses that station.
@@ -196,23 +228,26 @@ notes, and saves a frame of every clue moment.
 
 ## Not committed yet
 
-Everything from 2026-12-04/05:
-- scripts: `enemy-appears.py` (with `report`), `bars.swift`, `fprint.swift`, `station.py`, and
-  the `vod.py` changes;
-- `SKILL.md`, `conventions.md`, `app.js`, `style.css` and `map-data.json`;
-- the new `vod_review/*.tags.json` / `*.enemy-appears.json` files and logos.
+Everything up to the arena variants is in commit `a1d9a28`. Since then (2026-12-05):
+- `.claude/skills/tag-vod/knowledge/` (new, 7.3 MB with photos and maps);
+- `station.py` (evidence, todo, frames, set, apply), `enemy-appears.py` (no kill feed),
+  `SKILL.md`, `conventions.md`, this file;
+- `map-data.json`: Galaxy's duplicate station removed, carnifexGG's 44 predictions.
 
 ## Next
 
-1. **The user reviews MatoTM's Defends** with the station panel. Then run `station.py report`,
-   look at the clue-moment frames, and turn what worked into prediction rules.
+1. **The user reviews carnifexGG's 44 Defend predictions** in VOD Review (link the actual
+   station, "How I found it", notes). Matches → "Predictions to review" lists the matches left.
+   Enemy Appears waits until this is done (the user's call, 2026-12-06). Then **record** (`knowledge/README.md` → Record):
+   `station.py report 2026-12-04_twitch_2948777350.mp4`, `station.py evidence --photos`, look at
+   the photos, update the map files and their "To check" lists, and add the score to the log.
+   Then predict **impieux's** 36 (Fangwai 15, Monaco 11, Skyway 10) with the improved knowledge.
 2. **Compass heading:** find the N / E / S / W letters in the compass strip by pixel template
    (2.2 px per degree, heading at x = 960), then use distance + bearing to the other active
    cashout. Calibrate each map's north from the linked Defends.
-3. **The user checks MatoTM's Enemy Appears** with the feedback panel. Then run
-   `enemy-appears.py report`, look at the wrong ones' frames, and tune the sources (or drop the
-   weak one). Then run it on impieux's and carnifexGG's VODs. It needs their OCR TSVs in `/tmp/tag-vod/<key>/tagger*/`, which won't
-   survive a reboot.
+3. **Enemy Appears on impieux's and carnifexGG's VODs**, now without the kill feed (the user's
+   review of MatoTM's 47: health bars and hits are what they want; `conventions.md`). It needs
+   their OCR TSVs in `/tmp/tag-vod/<key>/tagger*/`, which won't survive a reboot.
 4. **Near-station Attacks:** start at the first marker reading ≤ 30 m after landing (not on the
    respawn camera), and split an Attack when its cashout moves to a third team.
 5. **Decide on `propagate`** (the user's call).

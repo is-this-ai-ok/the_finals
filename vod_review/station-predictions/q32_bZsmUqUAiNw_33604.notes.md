@@ -1,0 +1,8 @@
+## q32 commit bZsmUqUAiNw, Nozomi-Citadel, Standard Issue, Round 1 (Start 33604)
+
+- [mine] Tag error: the 33682 "Team Started Cashout" ("creator added a box to the same cashout") is a second, separate cashout at marker A (the team bar shows two yellow segments, +$16,000 at 33690). It would complete at ~33812; the 33783 Complete belongs to 33652's cashout (B). Don't use the same-cashout rule between 33652 and 33682.
+- [mine] Scale: this match fits ~16-17 map units per HUD metre, not 12. The distances vault (853, 1221) -> S11 167 m, vault -> S14 121 m and S11 -> S14 ~160 m all agree at that scale. The q16/q22 figure of 12 was worked out from stations that were themselves guesses.
+- [mine] A Cybercafe interior: a blue-lit room with stacked glowing CRT monitors, a 'FRESH' sign and a '... SHOWERS' sign (net-cafe shower rooms), ferns and blue light by the station (33966-34045; predicted S14).
+- [mine] A dark room with a red laser grid on the floor held a station ~160 m ESE of a Research Facility station (33705-33780; predicted S14 / Cybercafe). It may be another floor of the same Cybercafe building.
+- [mine] Research Facility: a white atrium with mezzanines and a rectangular pit in the floor, and a 'SECT(OR)' sign next to it (33682-33690). Separately, a white rooftop terrace with large AC fans next to a glass 'SECTOR03' office with VAIIYA desks (34138-34150). Both predicted S11 (runner-up S2), matching q16's 16508.
+- [mine] The neon signs 'シー・エヌ・エス' and '意識の接続に失敗' plus a hanging-whale hologram are at a vault in the Arcade (33618-33623). '記憶の海に / 光の断片が' vertical neon and '回路の迷路' are visible from the rooftops around the Arcade/Cafe (33877-33912).

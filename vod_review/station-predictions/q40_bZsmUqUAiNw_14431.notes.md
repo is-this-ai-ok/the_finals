@@ -1,0 +1,4 @@
+## q40 commit bZsmUqUAiNw, Skyway Stadium, Up Down Left Right, Final (Start 14431)
+- [mine] commit's tournament VOD ('The Big Splash' skin) colours the arena red and white: the UDLR hanging structures are red, not yellow or blue, and the Estate mansion's flat roof is red with big white 'THE FINALS' letters and white balustrades (other VODs: yellow roof). Don't use colours to tell the structures apart in this VOD. [commit 4:00:50, 4:01:32-36, 4:05:00-4:06:20]
+- [mine] The 14490 station (taken as S4) was outside on the mansion's lettered roof terrace, with the stadium's ENCIMO wall close behind (compass about S). If confirmed, S4 = 'on the mansion's flat roof' and S9 = 'inside it'. [commit 4:01:30-36]
+- [mine] Both vaults this match (14450, 14628) were opened inside red hanging containers (cables above, stairs inside, a '214' sign building next to the second one). [commit 4:00:50, 4:04:24-44]

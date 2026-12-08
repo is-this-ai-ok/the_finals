@@ -1,0 +1,6 @@
+## q33 commit bZsmUqUAiNw, Nozomi-Citadel, Standard Issue, Round 2 (Start 34304)
+
+- [mine] A 'NEKO ALLEY APARTMENTS' billboard is in view from the neon rooftops with q22's "Arcade" signs ('シー・エヌ・エス', 'コイン スロット', '回路の迷路', the heart-window building) (34312-34356). Those signs may sit between the Arcade and the Apartments, not only in the Arcade. If the user puts 34355 at S3 / S5, q22's 15241 / 15555 (predicted S8) are probably wrong too.
+- [mine] Station 34706 / 34798 is an indoor blue-lit room with an indoor pool and a staircase over it, plants, a wall of glowing monitors, and glass walls looking out on the pink neon district. Predicted Bathhouse S4. If it's the Cybercafe (S14) instead, the "teal interior with glowing shelves" of q22 is this same room.
+- [mine] 'Defending (Your) Digital Frontier' text shows up in at least two places in one round: the floor at orange's station A (34490) and a vault's glass display (34686). It's VAIIYA branding, not one spot's landmark (see q28).
+- [mine] The 34330 bearing (A 175 m at ~69 from ~35 m E of an Arcade station) points between S1 and the Cybercafe. Neither 12 nor 14 units/m makes every distance in this round fit the listed stations, so some stations may not be in the table yet.

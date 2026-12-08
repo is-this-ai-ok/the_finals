@@ -695,6 +695,7 @@ function drawPois(g) {
     drawIcon(p, s, r, ring, selected || measured ? 3 : 1.5);
 
     if (predicted?.poi === p.id) drawPredictedRing(s, r);
+    else if (predicted?.runnerUp === p.id) drawPredictedRing(s, r, 'runner-up', 1.35);
 
     if (selected || hover || p.label) {
       const gp = imageToGrid(g, p.imagePos.x, p.imagePos.y);
@@ -702,6 +703,8 @@ function drawPois(g) {
       drawLabel(text, s.x, s.y + r + 4, selected ? '#f5c518' : '#fff');
     }
   }
+
+  if (predicted?.at) drawEstimatedSpot(g, predicted.at);
 
   if (!parent) return;
   const cr = r * CHILD_SCALE;
@@ -720,15 +723,28 @@ function drawPois(g) {
 
 // The open Cashout Defend's predicted station (see shownPrediction): a dashed ring and a tag.
 const PREDICTED_COLOR = '#4fc3f7';
-function drawPredictedRing(s, r) {
-  ctx.setLineDash([5, 4]);
+function drawPredictedRing(s, r, text = 'predicted', k = 1.6) {
+  ctx.setLineDash(k === 1.6 ? [5, 4] : [2, 4]);
   ctx.lineWidth = 2.5;
   ctx.strokeStyle = PREDICTED_COLOR;
   ctx.beginPath();
-  ctx.arc(s.x, s.y, r * 1.6, 0, Math.PI * 2);
+  ctx.arc(s.x, s.y, r * k, 0, Math.PI * 2);
   ctx.stroke();
   ctx.setLineDash([]);
-  drawLabel('predicted', s.x, s.y - r * 1.6 - 19, PREDICTED_COLOR);
+  drawLabel(text, s.x, s.y - r * k - 19, PREDICTED_COLOR);
+}
+
+// Where the prediction puts the station (grid x, y): a cross, also when no icon is there.
+function drawEstimatedSpot(g, at) {
+  const f = gridToFrame(g, at.x, at.y);
+  const s = frameToScreen(f.x, f.y);
+  ctx.lineWidth = 2.5;
+  ctx.strokeStyle = PREDICTED_COLOR;
+  ctx.beginPath();
+  ctx.moveTo(s.x - 9, s.y - 9); ctx.lineTo(s.x + 9, s.y + 9);
+  ctx.moveTo(s.x + 9, s.y - 9); ctx.lineTo(s.x - 9, s.y + 9);
+  ctx.stroke();
+  drawLabel(`estimated (${Math.round(at.x)}, ${Math.round(at.y)})`, s.x, s.y + 12, PREDICTED_COLOR);
 }
 
 // Multi-line text (e.g. a Question icon's text), wrapped, in a box below the icon.
@@ -2606,7 +2622,8 @@ function newDrillPicker(merge, sync, heading) {
 // may point at an icon that has since been deleted.
 // A VOD can also be someone else's YouTube video, played in the embedded player:
 // state.data.vods["<date>_yt_<video id>"] = { source: 'youtube', youtube, name,
-// author, authorUrl, creator, ... }. A long video can hold several matches, each
+// author, authorUrl, creator, ... }; with `local` (a path in vod_review/, e.g.
+// "youtube/source/<id>.mp4") it plays that download instead, except on the hosted site. A long video can hold several matches, each
 // marked with "Start" and "Finish" timestamps (a new Start also ends the last
 // match); the map-my-vod skill makes one YouTube upload per match. A creator's
 // Twitch VOD is a download in vod_review/ ({ source: 'twitch', twitch, ... }),
@@ -2668,7 +2685,9 @@ const isYoutubeVod = (file) => vodEntry(file || '')?.source === 'youtube';
 // No server to play videos from or store photos: the GitHub Pages site.
 const hosted = () => state.readOnly || state.remote;
 // The loaded VOD plays in the YouTube embed (always on the hosted site).
-const ytMode = () => hosted() || isYoutubeVod(vod.file);
+const ytMode = () => hosted() || (isYoutubeVod(vod.file) && !localVideo(vod.file));
+// A downloaded copy of a YouTube VOD, played locally (see vodEntry).
+const localVideo = (file) => (!hosted() && vodEntry(file || '')?.local) || null;
 const isMarker = (text) => /^(start|finish)$/i.test((text || '').trim());
 const isStart = (text) => /^start$/i.test((text || '').trim());
 // Someone else's VOD (on YouTube, or a Twitch download in vod_review/): several
@@ -3004,7 +3023,9 @@ function renderResultField(el, ts) {
 }
 
 // A Cashout Defend's station: my guess (`predicted: { map, poi, why }`, from the tag-vod skill's
-// station.py; poi null = no guess), the actual one (its `link`), and how the user found it
+// station.py; poi null = no guess, or with `by: 'claude'`: none of the icons, a new station), its
+// second choice (`runnerUp`, a poi id), where it estimates the station is (`at: { x, y }`, grid),
+// and when (`made`, ms), the actual one (its `link`), and how the user found it
 // (`howFound: { clues, note, moments: [t] }`), which station.py's report reads back to learn from.
 const CLUES = {
   compass: 'Compass direction', marker: 'Distance to cashout marker', landmark: 'Landmark / sign',
@@ -3015,7 +3036,7 @@ const isDefend = (ts) => ts?.tag === 'cashout_defend';
 const shownPrediction = () => {
   const d = vod.draft;
   const p = isDefend(d?.editing) && d.editing.predicted;
-  return p?.poi && !(d.link?.map === p.map && d.link?.poi === p.poi) ? p : null;
+  return (p?.poi || p?.at || p?.runnerUp) && !(d.link?.map === p.map && d.link?.poi === p.poi) ? p : null;
 };
 
 function renderStationFields(el, ts) {
@@ -3027,35 +3048,57 @@ function renderStationFields(el, ts) {
   const guess = document.createElement('div');
   guess.className = 'station-guess';
   const pLink = p?.poi && { map: p.map, poi: p.poi };
+  const rLink = p?.runnerUp && { map: p.map, poi: p.runnerUp };
+  const actual = d.link && !d.link.child && resolveLink(d.link) ? d.link : null;
+  const same = (a, b) => a && b && a.map === b.map && a.poi === b.poi;
+  const useButton = (link, text, title) => {
+    const use = document.createElement('button');
+    use.type = 'button';
+    use.textContent = text;
+    use.title = title;
+    use.onclick = () => {
+      d.link = link;
+      goToLink(link);
+      renderDraft();
+    };
+    return use;
+  };
   if (!p) guess.textContent = 'No prediction for this Defend yet.';
-  else if (!pLink) guess.textContent = 'No guess.';
+  else if (!pLink && p.by === 'claude') {
+    guess.textContent = 'None of the icons: a new station' + (p.at ? ` near (${Math.round(p.at.x)}, ${Math.round(p.at.y)}), the ✕ on the map` : '') + '?';
+    if (actual) {
+      const res = document.createElement('span');
+      // Ids start with the time they were made (newId): an icon placed after the prediction is new.
+      const isNew = p.made && parseInt(actual.poi.slice(0, 8), 36) > p.made;
+      res.className = 'station-result ' + (isNew ? 'right' : p.made ? 'wrong' : '');
+      res.textContent = isNew ? '✓ a new station' : p.made ? '✗ an existing icon' : 'linked';
+      guess.appendChild(res);
+    }
+  } else if (!pLink) guess.textContent = 'No guess.';
   else {
     const poi = resolveLink(pLink)?.poi;
     guess.appendChild(poi ? linkChip(pLink) : document.createTextNode('a deleted icon'));
-    const actual = d.link && !d.link.child && resolveLink(d.link) ? d.link : null;
     if (actual) {
-      const right = actual.map === pLink.map && actual.poi === pLink.poi;
+      const right = same(actual, pLink), second = same(actual, rLink);
       const res = document.createElement('span');
-      res.className = 'station-result ' + (right ? 'right' : 'wrong');
-      res.textContent = right ? '✓ right' : '✗ wrong';
+      res.className = 'station-result ' + (right ? 'right' : second ? 'second' : 'wrong');
+      res.textContent = right ? '✓ right' : second ? '≈ the runner-up' : '✗ wrong';
       guess.appendChild(res);
     } else if (poi && !state.readOnly) {
-      const use = document.createElement('button');
-      use.type = 'button';
-      use.textContent = 'Use prediction';
-      use.title = 'Link this Defend to the predicted station (then save)';
-      use.onclick = () => {
-        d.link = pLink;
-        goToLink(pLink);
-        renderDraft();
-      };
-      guess.appendChild(use);
+      guess.appendChild(useButton(pLink, 'Use prediction', 'Link this Defend to the predicted station (then save)'));
     }
+  }
+  let runner = null;
+  if (rLink && resolveLink(rLink)?.poi) {
+    runner = document.createElement('div');
+    runner.className = 'station-guess';
+    runner.append('Runner-up ', linkChip(rLink));
+    if (!actual && !state.readOnly) runner.appendChild(useButton(rLink, "It's the runner-up", 'Link this Defend to the second choice (then save)'));
   }
   const why = document.createElement('p');
   why.className = 'hint';
   why.textContent = p?.why || '';
-  el.append(fieldBlock('Predicted station', guess, why));
+  el.append(fieldBlock('Predicted station', ...[guess, runner, why].filter(Boolean)));
 
   el.append(howFoundBlock(ts, CLUES, 'How I found it', 'What gave it away?',
     'Add the current video time: a moment that shows where the station is'));
@@ -3072,6 +3115,15 @@ const ENEMY_CLUES = {
 const isEnemyAppears = (ts) => ts?.tag === 'enemy_appears';
 // Seconds the detector was off (+: it was late), or 0.
 const enemyOffset = (t, p) => (p?.t != null && Math.abs(t - p.t) >= 0.5 ? round1(p.t - t) : 0);
+
+// A prediction waiting for the user: 'todo', 'done' (a Defend linked to its station; an Enemy
+// Appears with a verdict, or linked), or null for a timestamp with no prediction. Separate from
+// a match's `reviewed`, which marks the whole match done.
+function predictionReview(ts) {
+  if (isDefend(ts) && (ts.predicted?.poi || ts.predicted?.by === 'claude')) return ts.link ? 'done' : 'todo';
+  if (isEnemyAppears(ts) && ts.predicted?.t != null) return ts.verdict || ts.link ? 'done' : 'todo';
+  return null;
+}
 
 function renderEnemyFields(el, ts) {
   if (el.contains(document.activeElement) && document.activeElement.matches('input, textarea')) return;
@@ -3253,10 +3305,16 @@ const PICK_STEPS = [
 // The thefinals.wiki icons (tools/loadout-icons, copied to public/picker/).
 const loadoutIcon = (cat, name) => `picker/${cat}/${encodeURIComponent(name)}.png`;
 
-const picker = { pick: {}, step: 'map', hideReviewed: false, ...JSON.parse(localStorage.getItem('picker') || '{}') };
+const picker = { pick: {}, step: 'map', hideReviewed: false, pred: 'all', ...JSON.parse(localStorage.getItem('picker') || '{}') };
 const savePicker = () => localStorage.setItem('picker', JSON.stringify(picker));
+// The predictions filter (predictionReview): matches with some still to review, or with all reviewed.
+const PRED_FILTERS = {
+  all: { label: 'All matches', ok: () => true },
+  todo: { label: 'Predictions to review', ok: (x) => x.pred.todo > 0 },
+  done: { label: 'Predictions reviewed', ok: (x) => x.pred.total > 0 && !x.pred.todo },
+};
 
-// [{ file, vod, start, finish, map, m, result, n: { tag: count } }], newest VOD first.
+// [{ file, vod, start, finish, map, m, result, n: { tag: count }, pred: { todo, total } }], newest VOD first.
 function taggedMatches() {
   const out = [];
   for (const [file, v] of Object.entries(state.data.vods || {})) {
@@ -3267,8 +3325,17 @@ function taggedMatches() {
       const next = ts.slice(i + 1).find((x) => isStart(x.text) || isFinish(x.text));
       const finish = next && isFinish(next.text) ? next : null;
       const n = {};
-      for (const x of ts) if (x.tag && x.t >= start.t && x.t <= (finish?.t ?? Infinity)) n[x.tag] = (n[x.tag] || 0) + 1;
-      out.push({ file, vod: v, start, finish, map: start.map, m: start.match, result: finish?.result, n });
+      const pred = { todo: 0, total: 0 };
+      const st = { done: 0, total: 0 }; // the Defends' station predictions
+      for (const x of ts) {
+        if (!x.tag || x.t < start.t || x.t > (finish?.t ?? Infinity)) continue;
+        n[x.tag] = (n[x.tag] || 0) + 1;
+        const r = predictionReview(x);
+        if (r) pred.total++;
+        if (r === 'todo') pred.todo++;
+        if (r && isDefend(x)) st.total++, (st.done += r === 'done');
+      }
+      out.push({ file, vod: v, start, finish, map: start.map, m: start.match, result: finish?.result, n, pred, st });
     });
   }
   return out.sort((a, b) => b.file.localeCompare(a.file) || a.start.t - b.start.t);
@@ -3276,8 +3343,9 @@ function taggedMatches() {
 
 // The matches the picks before `upTo` (a step index; all of them by default) leave.
 function pickedMatches(all, upTo = PICK_STEPS.length) {
+  const pred = ((!state.readOnly && PRED_FILTERS[picker.pred]) || PRED_FILTERS.all).ok;
   return all.filter((x) => PICK_STEPS.slice(0, upTo).every((s) => !picker.pick[s.key] || s.of(x) === picker.pick[s.key])
-    && (!picker.hideReviewed || !x.start.reviewed));
+    && (!picker.hideReviewed || !x.start.reviewed) && pred(x));
 }
 
 // An image, or its name in a box when there's no icon for it.
@@ -3333,9 +3401,11 @@ function renderMatches() {
   for (const x of before) {
     const v = step.of(x);
     if (!v) continue;
-    const c = counts.get(v) || { total: 0, todo: 0 };
+    const c = counts.get(v) || { total: 0, todo: 0, st: { done: 0, total: 0 } };
     c.total++;
     if (!x.start.reviewed) c.todo++;
+    c.st.done += x.st.done;
+    c.st.total += x.st.total;
     counts.set(v, c);
   }
   const cards = $('pk-cards');
@@ -3353,6 +3423,13 @@ function renderMatches() {
     num.textContent = c.todo === c.total ? c.total : `${c.todo} / ${c.total}`;
     num.title = c.todo === c.total ? `${c.total} matches` : `${c.todo} not reviewed of ${c.total}`;
     b.append(label, num);
+    if (c.st?.total && !state.readOnly) {
+      const sn = document.createElement('span');
+      sn.className = 'pk-card-num pk-card-pred';
+      sn.textContent = `${c.st.done} / ${c.st.total}`;
+      sn.title = `Cashout Station predictions: ${c.st.done} evaluated of ${c.st.total} made`;
+      b.appendChild(sn);
+    }
     b.onclick = () => {
       if (v) picker.pick[step.key] = v;
       else delete picker.pick[step.key];
@@ -3363,7 +3440,8 @@ function renderMatches() {
     return b;
   };
   cards.appendChild(card(null, 'Any ' + step.label.toLowerCase(), 'picker/the-finals.png', // THE FINALS emblem (thefinals.wiki)
-    { total: before.length, todo: before.filter((x) => !x.start.reviewed).length }));
+    { total: before.length, todo: before.filter((x) => !x.start.reviewed).length,
+      st: before.reduce((a, x) => ({ done: a.done + x.st.done, total: a.total + x.st.total }), { done: 0, total: 0 }) }));
   const order = step.key === 'class' ? Object.keys(LOADOUT_CLASSES) : [...counts.keys()].sort((a, b) => counts.get(b).total - counts.get(a).total);
   for (const v of order) if (counts.has(v)) cards.appendChild(card(v, step.name(v), step.img(v), counts.get(v)));
 
@@ -3371,6 +3449,8 @@ function renderMatches() {
   const list = pickedMatches(all);
   $('pk-count').textContent = `${list.length} match${list.length === 1 ? '' : 'es'}`;
   $('pk-hide-reviewed').checked = picker.hideReviewed;
+  $('pk-pred').value = PRED_FILTERS[picker.pred] ? picker.pred : 'all';
+  $('pk-pred').hidden = state.readOnly;
   const rows = $('pk-list');
   rows.innerHTML = '';
   for (const x of list) rows.appendChild(matchRow(x));
@@ -3401,6 +3481,15 @@ function matchRow(x) {
     res.className = 'pk-result' + (x.result === 'Winner' ? ' win' : x.result === 'Qualified' ? ' ok' : '');
     res.textContent = x.result;
     head.appendChild(res);
+  }
+  // Its predictions (station / Enemy Appears) still to review; the hosted site doesn't show them.
+  if (x.pred.total && !state.readOnly) {
+    const p = document.createElement('span');
+    p.className = 'review-badge ' + (x.pred.todo ? 'todo' : 'done');
+    p.textContent = x.pred.todo ? `${x.pred.todo} / ${x.pred.total} to review` : '✓ predictions';
+    p.title = x.pred.todo ? `${x.pred.todo} of ${x.pred.total} predictions (Defend stations, Enemy Appears) to review`
+      : `All ${x.pred.total} predictions reviewed`;
+    head.appendChild(p);
   }
   const sub = document.createElement('div');
   sub.className = 'pk-sub';
@@ -3673,12 +3762,13 @@ function loadVod(file) {
   vod.open = new Set(); // every match collapsed
   localStorage.setItem('lastVod', file || '');
   $('vod-select').value = file || '';
-  const yt = hosted() || isYoutubeVod(file);
+  const local = localVideo(file);
+  const yt = hosted() || (isYoutubeVod(file) && !local);
   ytLoad(yt ? file : null);
   if (!hosted()) {
     video.hidden = yt;
     video.removeAttribute('src');
-    if (file && !yt) video.src = 'vods/' + encodeURIComponent(file);
+    if (file && !yt) video.src = 'vods/' + (local ? local.split('/').map(encodeURIComponent).join('/') : encodeURIComponent(file));
     video.load();
   }
 
@@ -3874,7 +3964,7 @@ function editTimestamp(ts) {
   renderVod();
   if (ts.link) goToLink(ts.link);
   else if (ts.map && ts.map !== state.currentId && state.maps.some((m) => m.id === ts.map)) selectMap(ts.map);
-  if (!ts.link && ts.predicted?.poi) setTypeVisible('cashout_station', true); // to see its ring
+  if (!ts.link && (ts.predicted?.poi || ts.predicted?.at)) setTypeVisible('cashout_station', true); // to see its ring
 }
 
 async function playTimestamp(file, ts) {
@@ -4098,18 +4188,47 @@ function renderTsList() {
   // listed (a collapsed match shows only its Start; the one being edited always shows).
   const inMatch = new Map();
   const startOf = new Map();
+  const preds = new Map(); // Start → { todo, total } predictions in its match
   if (hasMatches(vod.file)) {
     let start = null;
     for (const ts of items) {
       if (isStart(ts.text)) {
         start = ts;
         inMatch.set(ts, 0);
+        preds.set(ts, { todo: 0, total: 0 });
       } else if (start) {
         inMatch.set(start, inMatch.get(start) + 1);
         startOf.set(ts, start);
+        const r = predictionReview(ts);
+        if (r) {
+          preds.get(start).total++;
+          if (r === 'todo') preds.get(start).todo++;
+        }
       }
     }
   }
+  // A badge before the name: a prediction to review (or reviewed), or on a Start, how many its match has left.
+  const reviewBadge = (li, ts) => {
+    if (state.readOnly) return;
+    const r = predictionReview(ts);
+    const c = isStart(ts.text) && preds.get(ts);
+    let text, title, cls;
+    if (r === 'todo') {
+      [text, title, cls] = ['Review', isDefend(ts) ? 'Station predicted: link the actual station' : 'Detected: give it a verdict', 'todo'];
+    } else if (r === 'done') {
+      [text, title, cls] = ['✓', 'Prediction reviewed', 'done'];
+    } else if (c?.todo) {
+      [text, title, cls] = [`${c.todo} to review`, `${c.todo} of this match's ${c.total} predictions to review`, 'todo'];
+    } else if (c?.total) {
+      [text, title, cls] = ['✓ predictions', `All ${c.total} predictions reviewed`, 'done'];
+    } else return;
+    li.classList.add('review-' + cls);
+    const b = document.createElement('span');
+    b.className = 'review-badge ' + cls;
+    b.textContent = text;
+    b.title = title;
+    li.insertBefore(b, li.querySelector('.name'));
+  };
   const shown = (ts) => !startOf.has(ts) || vod.open.has(startOf.get(ts)) || vod.draft?.editing === ts;
   const row = (t, text, ts, into = list) => {
     const li = document.createElement('li');
@@ -4136,6 +4255,7 @@ function renderTsList() {
     }
     if (youtubeUrl(vod.file)) li.prepend(youtubeLink(vod.file, t));
     if (ts) {
+      reviewBadge(li, ts);
       li.title = state.readOnly ? 'Play' : isPending(ts) ? 'Set its location on the map' : 'Edit (and show its icon on the map)';
       if (ts.link) li.appendChild(linkChip(ts.link));
       else if (isPending(ts)) li.appendChild(pendingChip(ts));
@@ -4488,6 +4608,12 @@ function initVod() {
     shortsUi.hideCreated = e.target.checked;
     localStorage.setItem('shortsHideCreated', shortsUi.hideCreated ? '1' : '0');
     renderShorts();
+  };
+  $('pk-pred').innerHTML = Object.entries(PRED_FILTERS).map(([k, f]) => `<option value="${k}">${f.label}</option>`).join('');
+  $('pk-pred').onchange = (e) => {
+    picker.pred = e.target.value;
+    savePicker();
+    renderMatches();
   };
   $('pk-hide-reviewed').onchange = (e) => {
     picker.hideReviewed = e.target.checked;

@@ -161,19 +161,34 @@ Enemy Appears (the rules are in `conventions.md`). Look at a few of `OUT/ea_shot
 `vod.py` keeps each one's detected time as `predicted: { t }`. In VOD Review the user marks it
 ✓ right, moves it to the real first sighting (`verdict: moved`) or marks ✗ no enemy (`false`), and
 ticks "How I spotted it" (`howFound`). `enemy-appears.py report <key> --frames DIR` reads that
-back: precision and timing per source (health bar / hit / kill feed), clues, and the misses (the
+back: precision and timing per source (health bar / hit), clues, and the misses (the
 user's own Enemy-linked timestamps in a Defend), with a frame of each wrong one and clue moment.
 
 **Linking the rest of a cashout's events:** once the user has linked some events to stations,
 `vod.py propagate <key> --dry-run` shows what else in each cashout's chain it would link to the same
 station (ask before running it without `--dry-run`).
 
-**Predicted stations:** `station.py predict <key>` writes one guess per unlinked Cashout Defend
-(`predicted: { map, poi, why }`): the station its chain is linked to, else the nearest by look
-(feature prints against every linked station event on that map; weak). The user sees it in VOD
-Review, links the actual station and fills in "How I found it" (`howFound`). `station.py report
-<key> --frames DIR` reads that back: hits / misses, clues, and a frame of every clue moment.
-The first run on a map takes minutes (reference frames); later runs use `~/.cache/tag-vod/station/`.
+**Predicted stations** (`predicted: { map, poi | null, runnerUp, at: { x, y }, why, by: 'claude',
+made }` on an unlinked Cashout Defend; `poi: null` = "none of the icons, a new station"). Done in
+**rounds of 3 matches, all on the same map** (the user's rule), each reviewed and recorded before
+the next starts, so every round
+learns from the last (the 85-match batch of 2026-12-06 repeated the same mistakes everywhere):
+1. **Pick the round:** 3 unpredicted matches on one map (never more, never mixed maps) (`station.py todo <key>` lists a VOD's
+   unlinked Defends with their map, variant and round).
+2. **Predict:** one `station-predictor` agent per match, in parallel, each given the key, map,
+   variant, round, Start time, Defend times and an output file
+   (`vod_review/station-predictions/r<round>_<vod id>_<start>.json`). They answer position
+   first (the player, then the station's spot from the marker, then the icon or "none", plus a
+   runner-up), using `station.py scale <Map>`.
+3. **Apply:** `station.py apply <key> FILE.json ...` writes them. It checks each pick against its
+   estimated spot and adds a "[check: …]" line when they're far apart. The user reloads the tab.
+4. **Review:** the user links the actual station in VOD Review (or "It's the runner-up", or a new
+   icon at the ✕) and fills in "How I found it" (`howFound`). The Matches tab shows
+   `◎ evaluated / made` per map.
+5. **Record:** `station.py evidence <Map> --photos`, then a `station-recorder` agent for the map,
+   then merge its proposed `general.md` lines and score-log line (`knowledge/README.md`) and
+   tell the user what was learned and what's unclear.
+`station.py predict <key>` (the chain link, else a guess by look; 3 right in 37) is only a hint.
 
 ## 6. Report
 
@@ -185,7 +200,8 @@ For each VOD:
 - maps with no icons yet.
 
 Then tell the user to reload the app tab and pick the VOD in VOD Review. Twitch VODs play from
-the file; YouTube ones play in the embed.
+the file; YouTube ones play in the embed, or from the download when the VOD has `local` (a path
+in `vod_review/`, e.g. `youtube/source/<id>.mp4`), which also allows screenshots.
 
 Add anything new you learn (another blocked host, new HUD text, a rule that needed changing) to
 `conventions.md` or `VOD_TAGGING.md`.

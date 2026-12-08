@@ -1,0 +1,8 @@
+## q55 commit bZsmUqUAiNw, Nozomi-Citadel, Standard Issue, Round 2 (Start 7796)
+
+- [mine] One-match geometry that puts everything in the east: B (signs '回路の迷路', '発見', 'センター コイン スロット', 'ゲームセンター', 'シー・エヌ・エス', '意識の接続に失敗', '遊戯場') -> A (white VAIIYA, 'LABORATORY 102') is 168 m at bearing ~14 deg. A -> vault 3 is 96 m due S. Vault 3 -> C (the round TV-pillar / CRT room) is 43 m. C -> D is 198 m at ~331 deg. B is ~54 m SW of C. Predicted B = S14, A = S1, C = S10. That gives ~10 units per HUD metre, close to q42's ~11 for this same VOD. If the user puts B in the Arcade (S8) instead, then 'LABORATORY 102' is the Research Facility and C / D don't fit any listed station.
+- [mine] The 'ゲームセンター / 回路の迷路 / 意識の接続に失敗' signs may be at the Cybercafe's west edge (S14), not the Arcade (q22 / q32 put them at the Arcade, unconfirmed). One answer on 7849 / 8218 settles q22's S8 predictions too.
+- [mine] The round pillar of TV screens room (q48's vault 2 room) held a station here (C, 8029), right by the pillar, with a teal staircase. It's the same building as q29's / q48's CRT rooms; whether it's S14, S6 or S10 is open.
+- [mine] 'LABORATORY 102 / PREPARATION' and an 'ELIMINATION LYCOMMIT' sponsor poster next to station A. If A is S1 (Operations Center), 'LABORATORY 102' is not only in the Research Facility (q16 / q27).
+- [mine] A Gateway jump moved us ~113 m in under 15 s (7848-7863: A 168 m -> 55 m). Distances across a Gateway use don't show walking routes.
+- [mine] Timing: the 7849 Team Started pop-up came with our Complete at 7995 (+146). Orange's CASHOUT! at A was at 7979-7980 (= 7849 + 130). So the 7849 pop-up time may be late or early for our B, or B started ~7865.

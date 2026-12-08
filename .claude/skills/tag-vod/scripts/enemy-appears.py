@@ -8,18 +8,15 @@ TAGS.json: a tagged VOD (vod.py combine's output). Each `cashout_defend` is cut 
 the match events already in it:
   Defend start | Enemy Team Wiped | (Our Team Wiped ... our next Spawn) | Defend end
 and each stretch gets at most one `enemy_appears`: the first moment an enemy's health bar is on
-screen, the first hit we take, or the first kill-feed line of a teammate's fight, whichever is
-first. While we're wiped (until the respawn) nothing is looked for.
+screen or the first hit we take, whichever is first. While we're wiped (until the respawn) nothing
+is looked for. The kill feed is not used: the user wants the enemy on our screen, to place them
+on the map, and a teammate's kill far away doesn't show that (it was real 11 times in 21 on
+MatoTM's VOD, and seconds off when it was).
 
 The hit we take: our health (bottom left, "119/175") going down, from the first pass's OCR text
 (--ocr, the taggers' per-match TSVs). Only readings out of our own maximum count: while we're dead
 the HUD shows a teammate's. A drop needs the next reading to stay down (or us to die), so one
 misread doesn't count.
-
-The kill feed (top right) only shows our team's fights: a line with one of our players' names (read
-from the squad list, bottom left) that wasn't there in the 8 s before is a teammate's kill or
-death, so enemies are there (`why`: kill feed). It's a few seconds late: the kill, not the first
-sighting.
 
 An enemy's bar is a thin solid strip in that team's colour, the colour of its tile on the
 scoreboard (top left); our teammates' bars are green (a pre-made squad) or blue
@@ -42,7 +39,7 @@ sighting (`verdict: moved`), or marks it ✗ no enemy (`false`), and ticks "How 
 Enemy icon inside a Defend with no detection near them. --frames DIR saves a frame of every clue
 moment and of every wrong detection (DIR/<t>_<what>.jpg).
 """
-import argparse, collections, colorsys, difflib, glob, json, math, os, re, subprocess, sys
+import argparse, collections, colorsys, glob, json, math, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -177,37 +174,6 @@ def read_ocr(pattern):
             if x > .7 and .02 < y < .17:
                 feed[t].append((y, x, text))
     return hp, squad, me.most_common(1)[0][0] if me else None, feed
-
-
-def feed_rows(feed, t, names):
-    """The kill-feed lines at second t that have one of our players in them (normalised text)."""
-    rows = []
-    for y, x, text in sorted(feed.get(t, [])):
-        if rows and abs(rows[-1][0] - y) < .012:
-            rows[-1][1].append(text)
-        else:
-            rows.append((y, [text]))
-    out = []
-    for _, texts in rows:
-        n = norm(' '.join(texts))
-        if any(nm in n or difflib.SequenceMatcher(None, nm, w).ratio() > .8
-               for nm in names for w in [norm(x) for x in ' '.join(texts).split()]):
-            out.append(n)
-    return out
-
-
-def first_feed(feed, names, a, b):
-    """The first second in [a, b) a new line with one of our players shows in the kill feed."""
-    recent = collections.deque()
-    for t in sorted(x for x in feed if a - 8 <= x < b):
-        while recent and recent[0][0] < t - 8:
-            recent.popleft()
-        rows = feed_rows(feed, t, names)
-        new = [r for r in rows if not any(difflib.SequenceMatcher(None, r, q).ratio() > .6 for _, q in recent)]
-        recent.extend((t, r) for r in rows)
-        if t >= a and new:
-            return max(a, t - 0.5), new[0]
-    return None
 
 
 def first_hit(hp, a, b, top):
@@ -359,13 +325,7 @@ def main():
         for d in defends:
             for s, e, why in stretches(d, evs):
                 dmg = first_hit(hp, s, e, top) if top else None
-                # After an enemy wipe, the kill that wiped them shows in the feed a moment later.
-                kf = first_feed(feed, names, s + (4 if why == 'after enemy wipe' else 0), e) if names else None
-                if kf and (not dmg or kf[0] < dmg[0]):
-                    dmg = None
-                else:
-                    kf = None
-                hit = scan(a.video, s, (dmg or kf or [e])[0], a.fps, colours, a.dist)
+                hit = scan(a.video, s, (dmg or [e])[0], a.fps, colours, a.dist)
                 if hit:
                     t, x, y, w, h, rgb = hit
                     ev = {'t': round(t, 1), 'type': 'enemy_appears',
@@ -377,9 +337,6 @@ def main():
                     ev = {'t': round(dmg[0], 1), 'type': 'enemy_appears',
                           'why': f'we took a hit ({why}): health {dmg[1]} -> {dmg[2]}'}
                     shot = (dmg[0] + .5, 'scale=640:-1')
-                elif kf:
-                    ev = {'t': round(kf[0], 1), 'type': 'enemy_appears', 'why': f'kill feed ({why}): {kf[1]}'}
-                    shot = (kf[0] + .5, 'scale=640:-1')
                 else:
                     ev = shot = None
                 if ev:
@@ -389,8 +346,7 @@ def main():
                     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{shot[0]:.2f}', '-i', a.video, '-frames:v', '1',
                                     '-vf', shot[1], os.path.join(a.shots, f'{ev["t"]:.1f}.png')], check=True)
                 res = (f'bar {fmt(hit[0])} ({hit[0]:.2f}) {hit[5]} at {hit[1]},{hit[2]}' if hit
-                       else f'hit {fmt(dmg[0])} ({dmg[0]:.1f}) health {dmg[1]} -> {dmg[2]}' if dmg
-                       else f'feed {fmt(kf[0])} ({kf[0]:.1f}) {kf[1]}' if kf else 'none')
+                       else f'hit {fmt(dmg[0])} ({dmg[0]:.1f}) health {dmg[1]} -> {dmg[2]}' if dmg else 'none')
                 print(f'  {fmt(s)}-{fmt(e)} {why:<18} -> {res}', flush=True)
         out.append({**{k: v for k, v in m.items() if k != 'events'}, 'events': new})
     json.dump({'matches': out}, open(a.out, 'w'), indent=1)

@@ -1,0 +1,5 @@
+## q45 commit bZsmUqUAiNw, Fangwai City, Standard Issue, Round 2 (Start 17665)
+- [mine] The night street with '巴士 STOP' (bus stop) road text, a jump pad, cones, stairs up to an elevated walkway and a 'SKILLEDLOCK' LED sign over red-white FINALS walls leads to a ground-level station beside a red wall with a big white FINALS logo (17712-17719, heading SW then NW). It was used twice this round (17719, and the 18154 steal, seen from the spectated teammate at 18161). Predicted S19, the same as q17 18661 / q21 23965: one answer settles all four.
+- [mine] A vault in a dark orange-lit hall with red pillars and hanging lanterns sits ~60-100 m NE of that station (17690-17700).
+- [mine] A Transfer Station office with grey carpet, planters, glass rooms and big red-white 'THE FINALS' wall letters holds a station (C) close by, about 17-21 m (18034-18051); predicted S21. If the user puts it elsewhere, it's an office station I can't place.
+- [mine] In R2 the 'Team Started Cashout' pop-up can come while we're 60+ m away (a teammate deposited the box). The nearest marker at that moment can be a different, inactive station: check which marker later shows our team's $ value.

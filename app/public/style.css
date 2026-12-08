@@ -513,6 +513,17 @@ button.ts { padding: 4px 6px; }
 .ts-list .ts-toggle { min-width: 42px; padding: 1px 6px; font-size: 11px; color: var(--accent); text-align: left; }
 /* The match's loadout, under its Start. */
 .ts-list .match-line { flex: 1 0 100%; font-size: 11px; color: var(--muted); }
+/* A prediction (Defend station, Enemy Appears time) to review, or reviewed (predictionReview). */
+.review-badge {
+  flex: none; padding: 1px 6px; border-radius: 9px; font-size: 10px; font-weight: 700;
+  letter-spacing: .04em; text-transform: uppercase; white-space: nowrap;
+}
+.review-badge.todo { background: #4fc3f7; color: #0b1a24; }
+.review-badge.done { border: 1px solid var(--ok); color: var(--ok); }
+.ts-list li.review-todo { background: rgba(79, 195, 247, .10); box-shadow: inset 3px 0 0 #4fc3f7; }
+.ts-list li.review-todo.selected { background: rgba(245, 197, 24, .15); }
+.ts-list li.review-todo.current { box-shadow: inset 3px 0 0 #4fc3f7, inset 6px 0 0 var(--accent); }
+.ts-list li.review-done:not(.marker) .name { color: var(--muted); }
 #sel-ts-list .name { white-space: normal; }
 .photo-head.link { cursor: pointer; background: rgba(245, 197, 24, .2); }
 .photo-head.link:hover { background: rgba(245, 197, 24, .35); }
@@ -826,8 +837,13 @@ body.remote #vod-video { display: none; }
   position: absolute; top: 6px; right: 6px; padding: 2px 7px 1px; border-radius: 9px;
   background: rgba(13, 11, 24, .85); font: 700 15px var(--fx-font); color: var(--accent);
 }
+.pk-card-pred { top: 34px; color: #4fc3f7; font-size: 13px; }
+.pk-card-pred::before { content: '◎ '; }
 .pk-noimg { display: flex; align-items: center; justify-content: center; font: 600 11px var(--fx-font); color: var(--fx-muted); text-align: center; }
 .pk-list-head { display: flex; align-items: baseline; justify-content: space-between; }
+.pk-filters { display: flex; align-items: baseline; gap: 16px; }
+.pk-pred { font: 600 14px var(--fx-font); letter-spacing: .04em; text-transform: uppercase; }
+.pk-head .review-badge { padding: 2px 8px 1px; border-radius: 3px; font: 700 14px var(--fx-font); }
 .pk-hide { font: 600 14px var(--fx-font); letter-spacing: .06em; text-transform: uppercase; color: var(--fx-muted); cursor: pointer; }
 .pk-list { display: flex; flex-direction: column; gap: 3px; }
 .pk-match {
@@ -876,6 +892,7 @@ body.remote #vod-video { display: none; }
 .station-result { font-size: 12px; font-weight: 600; }
 .station-result.right { color: var(--ok); }
 .station-result.wrong { color: var(--danger); }
+.station-result.second { color: #f0a24b; }
 .icon-fields .station-guess + .hint { margin-top: 4px; }
 .clue-chips { display: flex; flex-wrap: wrap; gap: 4px; }
 /* An Enemy Appears' verdict (renderEnemyFields). */

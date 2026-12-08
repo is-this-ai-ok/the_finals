@@ -1,0 +1,18 @@
+// node next.js I: the agent prompt for queue item I (0-based).
+const q = require('./queue.json'); const i = +process.argv[2]; const m = q[i];
+const names = { '2932592999': 'lamp', '2937768620': 'Appoh', '2940202040': 'Perzzon', 'bZsmUqUAiNw': 'commit', '2948184012': 'impieux', '2948777350': 'carnifexGG', '2948315636': 'MatoTM' };
+const id = m.key.replace(/\.mp4$/, '').split('_').pop();
+const map = m.map.replace(/\.[^.]+$/, '');
+const label = `q${String(i + 1).padStart(2, '0')} ${names[id] || id} ${id}, ${map}, ${m.variant}, ${m.round} (Start ${m.start})`;
+const out = `q${String(i + 1).padStart(2, '0')}_${id}_${m.start}.json`;
+// The map's scale (grid units per HUD metre) comes from `station.py scale`, run by the agent.
+const extra = {}[map] ?? (['Fangwai City', 'Monaco', 'Skyway Stadium', 'Galaxy Estates', 'Nozomi-Citadel', 'Fortune Stadium'].includes(map) ? '' : (['Kyoto', 'Seoul', 'SYS-HORIZON'].includes(map)
+  ? `${map} has NO knowledge folder and NO station icons in the app yet. Every answer is "station": "none"; make the why useful for placing icons later: the zone (name it from on-screen signs / the map image), what the station looks like, and grid coordinates estimated from the map image maps/ape_squad_map/${map}.webp (grid: SW corner = 0,0, north up, as the app; check the map's spawns/vaults in map-data.json for reference points). Note confidence of the location.`
+  : `${map} has NO knowledge folder yet (knowledge/maps/${map}/ doesn't exist): read knowledge/README.md and general.md, skip the map-specific steps. Use the map image maps/ape_squad_map/${map}.webp and the map's cashout_station / vault / spawn icons in app/data/map-data.json (number stations S1.. in the order the app lists them, as station.py station_index does), and its distanceRefs for the HUD-metre scale if any. Linked Defends of other VODs on this map (station.py evidence "${map}") show what known stations look like. Describe zones from on-screen signs.`));
+console.log(`Follow the brief in "/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/BRIEF.md".
+
+Match label: ${label}
+KEY = ${m.key} (${names[id] || id}'s ${id.length === 11 ? 'YouTube VOD; station.py frames finds its video in vod_review/youtube/source/' : 'Twitch VOD'}${id.length === 11 ? '; its chat overlay can cover the left-side HUD' : ''}). Map ${map}, variant ${m.variant}${m.variant && m.variant !== 'Standard Issue' ? ` (read maps/${map}/${m.variant}.md if it exists; a station on a variant's structure is always its own icon)` : ''}, ${m.round}, match Start at t=${m.start} s.
+Defends to predict (start times, seconds): ${m.defends.join(', ')}. Other Defends of this VOD are not yours; leave them.
+Also read the ${map} "To check" section of map.md (unconfirmed). Don't use earlier agents' notes (notes.md, q*.notes.md): they're unconfirmed and misled predictions before. Check first whether another event of each cashout (the Attack before a steal, the start pop-up, the Complete) is already LINKED to a station by the user: then it's that station, sure (never inherit another Defend's unconfirmed prediction). But verify a tag chain against the timing (start + the round's cashout time = Complete) before trusting it: several earlier agents found tagged chains that were different cashouts. When a teammate deposits far away, the nearest marker may be another team's station; on-screen markers with their CASHOUT $N label give reliable bearings, off-screen ones pin to the screen edge. If a Defend is at a place with no station icon, give "station": "none" with the spot in "at". Tricks: a placed Gateway shows its distance in metres on the HUD. ${extra}
+OUTPUT: "/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/${out}"`);

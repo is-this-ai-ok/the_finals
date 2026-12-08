@@ -317,6 +317,7 @@
 3:28:54 Enemy Team Wiped
 3:29:09 Team Started Cashout
 3:29:09 Cashout Defend
+3:29:45 [DEBUG] team started cashout text is not shown b/c player is dead and spectating teammates view. team started cashout for a second station. very difficult situation to correctly apply timestamp
 3:30:06 Cashout Attack
 3:32:22 Team Started Cashout
 3:32:22 Cashout Defend

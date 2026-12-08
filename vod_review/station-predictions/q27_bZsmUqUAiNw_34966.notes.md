@@ -1,0 +1,5 @@
+## q27 commit bZsmUqUAiNw, Nozomi-Citadel, Standard Issue, Final (Start 34966)
+
+- [mine] Connection Center S9 / S13: approached from the Bathhouse side, the route is a blue-lit garden with pampas grass and a tree, a purple tiled room, then straight through the neon/white border into a white building with a VAIIYA wall; two active stations ~10 m apart there ('2' at 4 m, C at 11 m, 9:48:31-9:48:34). A 'LEVEL 03' wall text is by the stations (9:50:18-9:50:24); q16 saw 'LEVEL 04' upstairs.
+- [mine] A big black '3' stairwell wall stands near the 'LABORATORY 102 / PREPARATION' door (Research Facility, 9:43:08-9:43:14), and was passed again 52 m before station A (9:44:38). The station A (predicted S2) was in a ruined part with collapsed ceilings, a white room with blue neon ceiling trim and an 'ELIMINATION STREAK 3' poster corridor (9:45:18-9:45:37).
+- [mine] Respawn in a white indoor room (Administration spawn?) with A 114 m almost due N (9:44:27-9:44:29): if S2, the ~12 units per HUD metre scale gives sp21 (131 m) or sp22 (92 m).

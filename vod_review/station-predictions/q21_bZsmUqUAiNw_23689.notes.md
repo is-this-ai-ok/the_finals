@@ -1,0 +1,5 @@
+## q21 commit bZsmUqUAiNw, Fangwai City, Standard Issue, Round 1 (Start 23689)
+- [mine] The q17 18661 station (red-ringed jump pad + 'BUS STOP' road text below, the long elevated walkway N of it, brick-parapet pink roof above, station ~5 m under the roof) was used again here at 23965: predicted S19 both times, so one answer settles both (and q08's tenement station).
+- [mine] A white concrete roof with a pink floor at the Garden's south-east edge, just NE of the long Residential walkway, seems to hold a station (23752-23757, facing NW toward it with the walkway on the left, Garden trees on the right); predicted S4. If the user puts it at S13 instead, the walkway must be read differently.
+- [mine] S8's building (if right) has a red room with big red drums on stands, a wooden floor and brick walls inside; approached through a moon-gate archway and grey brick lanes with green-glazed caps (24229-24244).
+- [mine] commit's compass is readable cropped from the 1080p source (y 0-60, x 580-1340) with contrast boosted; the chat overlay covers the left-side HUD markers.

@@ -139,8 +139,16 @@ we're wiped). Each stretch gets **at most one**, at the first of:
   colour on the scoreboard, with the player's name under it. Our teammates' bars are green (a
   pre-made squad) or blue (teammates matched at random), and both are ignored. It
   shows once we aim at or hit them;
-- our health going down (we took a hit: the bottom-left "119/175");
-- a new kill-feed line with one of our players in it (a teammate's fight; a few seconds late).
+- our health going down (we took a hit: the bottom-left "119/175").
+
+What the user wants (their review of MatoTM's 47, 2026-12-05): **the enemy on our screen**, so
+they can place them on the map and see where they came from.
+- Health bars (12 of 14 real, 11 to the second) and hits we take (12 of 12) are what they want.
+  A hit counts even when no bar shows (we got shot from off screen).
+- **Never the kill feed alone**: a teammate's kill far away doesn't show where the enemy is. It was
+  real 11 times in 21, and 3–36 s before the enemy was on screen. It's not used any more.
+- The 2 false bars (and 1 early one) were olive / yellow-brown (144,139,3; 151,147,34;
+  158,109,48), low on the screen (y 728, 810) or at its edge (x 1839): check such hits by eye.
 
 None in a stretch is normal (a quick complete, nobody came). It's linked later to an Enemy icon
 (a secondary icon), whose place and direction the user sets. It keeps its detected time as
