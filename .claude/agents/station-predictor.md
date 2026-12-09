@@ -15,7 +15,13 @@ honest about how sure you are. Work from the repo root
 2. `knowledge/general.md`, then `knowledge/maps/<Map>/map.md`, then `knowledge/maps/<Map>/<Variant>.md`
    if it exists, and look at `knowledge/maps/<Map>/stations.jpg` (every icon numbered `S<n>`).
 3. `python3 .claude/skills/tag-vod/scripts/station.py scale "<Map>"`: grid units per HUD metre on
-   this map. Use the "answers" figure; it already includes the HUD's height error.
+   this map. Use the "answers" figure; it already includes the HUD's height error. Never a fixed
+   or remembered number (Galaxy's 10.5 was 8.8). Exception: when "answers" rests on fewer than 6
+   readings (`n=`) and `map.md` gives a scale measured on long distances between confirmed
+   stations, use `map.md`'s (Nozomi: answers 18.1 from n=4 short readings; map.md's 14 fits;
+   Kyoto: the script's 5.7 from n=3, map.md's 2.7). With no scale at all, test 9–20 (and lower on
+   a small image) and never rule out a zone by a fit at one assumed scale. Sanity-check any scale:
+   this match's station-to-station marker distances must fit inside the playable area.
 
 Trust only `[you: …]` and `[data]` entries. `[mine]` entries and earlier agents' notes
 (`vod_review/station-predictions/*.notes.md`) are unconfirmed and have misled predictions before.
@@ -23,21 +29,94 @@ Trust only `[you: …]` and `[data]` entries. `[mine]` entries and earlier agent
 ## Per Defend
 
 1. **Same cashout?** If another event of the same cashout (the start pop-up, the Complete, the
-   Attack before a steal) is **linked by the user** to a station, it's that station: sure. Check
+   Attack before a steal, or a plain timestamp the user linked to a Cashout Station icon at the
+   Defend's start) is **linked by the user** to a station, it's that station: sure. Check
    the timing first: start + 130 s (Rounds 1–2) or 120 s (Final) = Complete, ±2 s. Never inherit
-   another Defend's *prediction*.
+   another Defend's *prediction*, its station or its spot (`at`). Marker letters are reused once a
+   cashout ends: a letter doesn't carry a station from one cashout to the next.
+   **Already at the box?** Look at the frames at the Defend's start: if the player is within
+   ~5 m of the box (the marker reads ≤ 5 m, or "STEAL" / the box in hand), that's the station,
+   whatever later or far readings say. A Team Started Cashout can be a teammate plugging in at
+   another station (two of our cashouts at once): it doesn't move the Defend off the box we're at.
 2. **Frames:** `station.py frames <key> <T>` saves T-40 to T+30 s every 5 s and T+40 to T+90 s
    every 10 s, plus `sheet.jpg`. Open single frames when the sheet is too small.
-3. **Place the player** at the clearest frame, as the user does in their notes: grid x, y and
-   facing, from a landmark you're **at** (not one seen 100 m away) and the compass.
-4. **Place the station:** the marker's distance (HUD metres × the map's scale) along its bearing
-   (compass heading, then left / right / behind by its side of the screen). This is the
-   station's estimated spot.
-5. **Pick the icon** near that spot whose `map.md` entry fits the frames. **No icon within ~15 m
-   of the spot, or none fits: `"none"`.** A station with no icon yet is a real answer: over half
+3. **The zone by its look, first:** match what's on screen (colours, building style, a sector
+   sign *beside* you) to the map's zone table and write it down before any geometry, with the
+   frame you saw it in. If the geometry later lands in a zone that looks different, the geometry
+   is wrong, not the look. "Zone sure" needs a tell the user confirmed (`[you: …]`) in view.
+   Before any route reasoning, list the big landmarks in the clue frames (billboards, towers,
+   domes, signs) and search `map.md`'s station entries for each by its kind and place, not its
+   face: a billboard shows a different picture from each side. A station's landmark with the
+   marker on or under it beats route reasoning. A word on a sign isn't the zone (Seoul's
+   "아파트" block is in the Hospital), and a zone's name isn't its look (bamboo grows in four of
+   Kyoto's zones). On a reworked map, match the image by shape and place, not colour.
+   **On a map with fewer than ~5 answers, check the app's north first**: if the sea or map edge
+   you see is where the app shows land, or the readings fit only with bearings +180°, say so and
+   reason in compass terms (SYS-HORIZON was upside down until 2026-12-09).
+4. **Place the player** at one named frame, as the user does in their notes: grid x, y and
+   facing, from a landmark you're **at** (not one seen 100 m away) and the compass. A landmark
+   more than ~30 m away (a pagoda, a tower) gives a bearing only, never a distance judged by its
+   size: place from two bearings, or one bearing and a marker distance. Never place the player by
+   fitting the markers alone: anchor at least one point on a confirmed landmark first. On a map
+   with few or no icons, list the image's distinctive shapes per zone first (glass grids, logo
+   roofs, wells, bridges, cranes, and how many of each) and anchor only on one you're at. Write down
+   the **anchor** and its tag (`[you: …]`, `[data]`, or `[mine]` / assumed). Never anchor on a
+   vault named from its HUD number, the direction you came from, an earlier agent's notes, or a
+   station (the other cashout's, a teammate's, the previous cashout's) the user hasn't linked.
+   A landmark the map has several of (jump pads, "SECTOR N" signs): write down **which copy**
+   and why, after testing the readings from each.
+   A feature found on the map image (a solar-panel roof, a skylight roof, a fountain, roof
+   lettering) is `[mine]` with an error of ±40 m until you've named its copy and ruled out its
+   twins in the zone and its neighbours. An anchor chosen because it makes the readings fit is
+   backwards reasoning: drop it.
+   After a Gateway, a launch, a death, a redeploy, or while spectating a teammate, place the
+   player again from frames after landing (never mid-air): the last Defend's zone and route
+   don't place you. A landmark that looks right above or
+   below you can still be far: check it against a marker's distance. A view re-found on a wide court
+   or plaza is good to ~10 m: widen the 20 % check below by that. With only a `[mine]` or
+   assumed anchor the confidence is at most "guess", unless the marker is within ~15 m in that
+   frame, or two independent markers / frames fit the same icon within 20 %: then "likely".
+5. **Place the station** from the **same frame**: the marker's distance (HUD metres × the map's
+   "answers" scale) along its bearing (compass heading, then left / right / behind by its side
+   of the screen; a marker behind or beside you is that far in its direction, not where you
+   stand). Take the distance only from a "CASHOUT $N" marker: a circle on a teammate's name
+   label is his distance. Prefer the frame nearest the Defend's start where the box is
+   ≤ 25 m away; later frames (after fights) and long back-projections are only cross-checks.
+   With no anchor at the Defend, place from frames within ~30 s of it, not from the match start. This is the station's estimated spot. Skip readings that jump (71 → 14 m in 2 s),
+   markers pinned at the screen edge (a side only), a big "VAULT N" headline marker with an
+   arrow beside it (pinned to the screen centre: a distance only), and free-camera distances after a wipe
+   (they include its height). Cross-check with a second marker or frame, **against each
+   candidate icon separately**; a miss of more than ~20 % means the anchor is wrong: re-place,
+   don't explain it away; so is a fit that needs a scale more than ~15 % off the map's
+   "answers" figure, and a bearing more than ~15° off (a bottom-band marker's bearing
+   is only good to ~30°). Never confirm a candidate with positions worked out backwards from it. One reading that fits an icon from
+   an assumed anchor isn't a confirmation. When the screen side and the distance point to
+   different icons, trust the distance. Two candidates within ~15° of each other from the
+   player are decided only by distance from the placed spot; otherwise name the other as the
+   runner-up, with no side-of-screen tie-breaker from a frame where the player isn't placed.
+   When distance can't decide, the station's own prior in `map.md` (how often it was the
+   answer) breaks the tie.
+6. **Pick the icon** near that spot whose `map.md` entry fits the frames. **`"none"`** only when
+   no icon fits or the nearest is farther than your placing error: **about 5 m + 20 % of the
+   HUD distance you projected** (a 14 m reading: ~8 m; a long back-projection: 30–70 m).
+   Inside that, the icon is the pick or the runner-up. Never widen the allowance by the
+   anchor's own error to keep an icon. An icon nearer the player than the marker reads, in
+   another direction, is ruled out. On a map with fewer than ~10 Defends the user has checked,
+   the icon list is far from complete: when your spot is clear, lean to `"none"`. Also look at other variants' icons
+   within ~15 m (a ground station can sit under a suspended one), and on a moving-platform
+   variant take the zone's platform icon even 40–50 m off. Never break a tie between
+   neighbours with a `[mine]` description: use a close-marker frame and the marker's side. A
+   zone with no icon is still the answer's zone: if its look and a sign beside you say so,
+   answer `"none"` there, not the nearest icon next door. A station with no icon yet is a real answer: over half
    of the misses on 2026-12-07 were at stations the user added later. Don't fall back on a
    zone's only icon, or on the one icon whose entry happens to describe the zone's look.
-6. A **runner-up**: your second choice of icon, if any.
+7. A **runner-up**: your second choice of icon, if any. Not the pick's twin (an icon within
+   ~12 m is the same station to the user): if the zone isn't confirmed, take it from the other
+   zone that fits the look. Never drop a candidate by travel time or distance worked out from
+   an assumed spot. Two candidates closer than your placing error are decided only by a
+   close-marker frame (≤ 25 m) where you've placed yourself. "The same hall" isn't the same
+   station: one look can hold two stations 25–30 m apart, so a repeat needs the box within ~5 m
+   of the same placed spot.
 
 ## Don't
 
@@ -51,11 +130,13 @@ The output file is a JSON list, one entry per Defend you were given:
 
 ```json
 [{"t": 5261, "station": "14", "runner_up": "9", "at": [2900, 2050],
-  "player": {"t": "1:27:31", "x": 3082, "y": 3007, "facing": "W"},
+  "player": {"t": "1:27:31", "x": 3082, "y": 3007, "facing": "W", "zone": "Sector 2",
+             "anchor": "the court on the roof [you: impieux 6:33:23]"},
   "why": "frames seen (with times), the knowledge entry it matches, the runner-up, and: sure / likely / zone only / guess"}]
 ```
 
-`station` is the number on `stations.jpg` or `"none"`. Always give `at` and `player`: a rough
+`station` is the number on `stations.jpg` or `"none"`. Always give `at` (`apply` refuses a
+`"none"` without it) and `player`: a rough
 spot beats nothing, and the app draws `at` for the user. Then write any unconfirmed observations
 (things the map's knowledge doesn't have) to the output path with `.json` replaced by
 `.notes.md`, headed `## <match label>`.

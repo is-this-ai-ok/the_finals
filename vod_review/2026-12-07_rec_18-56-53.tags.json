@@ -1,0 +1,1010 @@
+{
+ "matches": [
+  {
+   "start": 343,
+   "finish": 914,
+   "map": "Fortune Stadium.webp",
+   "result": "6th place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "RPG-7",
+     "Healing Emitter",
+     "Dome Shield"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Jet Setters. Unranked tournament, knocked out in Round 1."
+   },
+   "events": [
+    {
+     "t": 343,
+     "type": "spawn",
+     "why": "match start (timer 9:28)"
+    },
+    {
+     "t": 389,
+     "end": 473,
+     "type": "cashout_attack",
+     "why": "near station"
+    },
+    {
+     "t": 458,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 473,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 473,
+     "end": 517,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 517,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 579,
+     "type": "team_wipe_ours",
+     "why": "scoreboard countdown + TEAM RESPAWNING (not in kill feed)"
+    },
+    {
+     "t": 606,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 642,
+     "end": 693,
+     "type": "cashout_attack",
+     "why": "near station"
+    },
+    {
+     "t": 689,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 715,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 763,
+     "end": 911,
+     "type": "cashout_attack",
+     "why": "near station"
+    }
+   ]
+  },
+  {
+   "start": 1226,
+   "finish": 1854,
+   "map": "Skyway Stadium.webp",
+   "result": "6th place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "RPG-7",
+     "C4",
+     "Dome Shield"
+    ],
+    "round": "Round 1",
+    "variant": "High Rise",
+    "note": "Team The Overdogs. Unranked tournament, knocked out in Round 1. Healing Emitter swapped for C4 since the last match."
+   },
+   "events": [
+    {
+     "t": 1226,
+     "type": "spawn",
+     "why": "match start (timer 9:29)"
+    },
+    {
+     "t": 1240,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 1271,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 1303,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 1303,
+     "end": 1403,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 1388,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 1403,
+     "end": 1433,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 1414,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 1470,
+     "end": 1578,
+     "type": "cashout_attack",
+     "why": "near station"
+    },
+    {
+     "t": 1570,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 1576,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 1602,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 1642,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 1668,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 1668,
+     "end": 1741,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 1741,
+     "end": 1797,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 1790,
+     "type": "team_wipe_ours",
+     "why": "TEAM RESPAWNING countdown (kill feed hidden by respawn screen)"
+    },
+    {
+     "t": 1816,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 1820,
+     "end": 1854,
+     "type": "cashout_attack",
+     "why": "near station"
+    },
+    {
+     "t": 1849,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 2145,
+   "finish": 2747,
+   "map": "Nozomi-Citadel.webp",
+   "result": "5th place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "RPG-7",
+     "C4",
+     "Dome Shield"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Overdogs. Unranked tournament, knocked out in Round 1."
+   },
+   "events": [
+    {
+     "t": 2145,
+     "type": "spawn",
+     "why": "match start (timer 9:27 at 2146)"
+    },
+    {
+     "t": 2169,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 2240,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2240,
+     "end": 2370,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 2367,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 2370,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 2415,
+     "end": 2541,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 2539,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 2565,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 2608,
+     "end": 2747,
+     "type": "cashout_attack",
+     "why": "near station, then 2+ other bars"
+    },
+    {
+     "t": 2666,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 2673,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 2699,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 2730,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 2922,
+   "finish": 3554,
+   "map": "Fangwai City.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "RPG-7",
+     "C4",
+     "Dome Shield"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Socialites. Unranked tournament; qualified for Round 2."
+   },
+   "events": [
+    {
+     "t": 2922,
+     "type": "spawn",
+     "why": "match start (timer 9:28 at 2923)"
+    },
+    {
+     "t": 3000,
+     "end": 3042,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 3042,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3042,
+     "end": 3086,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 3086,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 3105,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3125,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 3145,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3145,
+     "end": 3243,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 3243,
+     "end": 3275,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 3282,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 3308,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 3330,
+     "end": 3363,
+     "type": "cashout_attack",
+     "why": "near station"
+    },
+    {
+     "t": 3382,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 3408,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 3427,
+     "end": 3472,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 3460,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3472,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3472,
+     "end": 3553,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 3553,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read)"
+    }
+   ]
+  },
+  {
+   "start": 3656,
+   "finish": 4219,
+   "map": "Fangwai City.webp",
+   "result": "3rd place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "RPG-7",
+     "C4",
+     "Dome Shield"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Socialites. Unranked tournament. Start from the timer (9:29 at 3656)."
+   },
+   "events": [
+    {
+     "t": 3656,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 3691,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Retros)"
+    },
+    {
+     "t": 3724,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3724,
+     "end": 3854,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 3782,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Retros)"
+    },
+    {
+     "t": 3837,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Powerhouses)"
+    },
+    {
+     "t": 3854,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 3869,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 3898,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3898,
+     "end": 4006,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 3910,
+     "type": "team_wipe_enemy",
+     "why": "creator's kill on last Powerhouses player + scoreboard countdown"
+    },
+    {
+     "t": 3926,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Retros) + TEAM WIPE BONUS popup"
+    },
+    {
+     "t": 4006,
+     "end": 4017,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 4017,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4017,
+     "end": 4029,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 4029,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 4084,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Powerhouses) + TEAM RESPAWNING"
+    },
+    {
+     "t": 4094,
+     "end": 4219,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 4110,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 4172,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Retros)"
+    },
+    {
+     "t": 4195,
+     "type": "spawn",
+     "why": "team respawn"
+    }
+   ]
+  },
+  {
+   "start": 4495,
+   "finish": 5126,
+   "map": "Monaco.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "RPG-7",
+     "Anti-Gravity Cube",
+     "Dome Shield"
+    ],
+    "round": "Round 1",
+    "variant": "Suspended Structures",
+    "note": "Team The Tough Shells (events.py misread the team as The Powerhouses; kill-feed sides corrected by hand). Unranked tournament. Round ran into overtime; our last cashout was still ours at the finish."
+   },
+   "events": [
+    {
+     "t": 4495,
+     "type": "spawn",
+     "why": "match start (timer 9:28 at 4496)"
+    },
+    {
+     "t": 4507,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 4536,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Powerhouses) + TEAM WIPE popup"
+    },
+    {
+     "t": 4564,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4564,
+     "end": 4694,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 4627,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Powerhouses)"
+    },
+    {
+     "t": 4690,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Powerhouses)"
+    },
+    {
+     "t": 4694,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 4726,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 4760,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Powerhouses) + TEAM RESPAWNING"
+    },
+    {
+     "t": 4786,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 4810,
+     "end": 4905,
+     "type": "cashout_attack",
+     "why": "2+ other bars, then near station (we stole it)"
+    },
+    {
+     "t": 4905,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4905,
+     "end": 4939,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 4939,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 4941,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Powerhouses)"
+    },
+    {
+     "t": 4953,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 4997,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Powerhouses)"
+    },
+    {
+     "t": 4999,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4999,
+     "end": 5125,
+     "type": "cashout_defend",
+     "why": "match finish (still ours)"
+    },
+    {
+     "t": 5081,
+     "type": "team_wipe_enemy",
+     "why": "creator's kills + scoreboard countdown (no team line)"
+    },
+    {
+     "t": 5115,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Big Splash)"
+    },
+    {
+     "t": 5118,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Powerhouses)"
+    },
+    {
+     "t": 5120,
+     "type": "team_wipe_ours",
+     "why": "scoreboard countdown + TEAM RESPAWNING (kill feed not read)"
+    }
+   ]
+  },
+  {
+   "start": 5215,
+   "finish": 5833,
+   "map": "Monaco.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "RPG-7",
+     "Explosive Mine",
+     "Dome Shield"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "Team The Tough Shells. Unranked tournament. Gadget 2 is a mine with a knob on top (Explosive Mine by icon; Pyro Mine also named in the HUD text). Our last team respawn would have been at 5833, the same second as the QUALIFIED banner, so it isn't tagged."
+   },
+   "events": [
+    {
+     "t": 5215,
+     "type": "spawn",
+     "why": "match start (timer 9:29)"
+    },
+    {
+     "t": 5229,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 5275,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Big Splash) + TEAM RESPAWNING"
+    },
+    {
+     "t": 5292,
+     "end": 5343,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 5301,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 5343,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5343,
+     "end": 5422,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 5350,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Big Splash)"
+    },
+    {
+     "t": 5422,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 5434,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Big Splash)"
+    },
+    {
+     "t": 5464,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 5495,
+     "type": "team_wipe_ours",
+     "why": "kill feed (our name on the right, killer unread) + TEAM RESPAWNING"
+    },
+    {
+     "t": 5521,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 5528,
+     "end": 5567,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 5557,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Steamrollers)"
+    },
+    {
+     "t": 5567,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5567,
+     "end": 5623,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 5623,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 5642,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 5670,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5670,
+     "end": 5800,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 5734,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Steamrollers)"
+    },
+    {
+     "t": 5800,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 5807,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Steamrollers) + TEAM RESPAWNING"
+    }
+   ]
+  },
+  {
+   "start": 5925,
+   "finish": 6607,
+   "map": "Monaco.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "RPG-7",
+     "Explosive Mine",
+     "Dome Shield"
+    ],
+    "round": "Final",
+    "variant": "Duck and Cover",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "Team The Tough Shells vs The Mighty. Unranked tournament, but the Final's clock started at 14:00 (13:58 at 5927), not 20:00. Gadget 2 is a mine with a knob on top (Explosive Mine by icon). Our last cashout's complete has no pop-up read; TOURNAMENT WINNERS shows the same second."
+   },
+   "events": [
+    {
+     "t": 5925,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 5941,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 5998,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Mighty) + TEAM RESPAWNING"
+    },
+    {
+     "t": 6023,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 6031,
+     "end": 6089,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 6063,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Mighty) + scoreboard countdown"
+    },
+    {
+     "t": 6089,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 6089,
+     "end": 6152,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 6152,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 6268,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 6268,
+     "end": 6323,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 6324,
+     "end": 6388,
+     "type": "cashout_attack",
+     "why": "after steal (their + $25,000 gone at 6388)"
+    },
+    {
+     "t": 6339,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Mighty) + TEAM RESPAWNING"
+    },
+    {
+     "t": 6364,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 6401,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Mighty) + TEAM RESPAWNING"
+    },
+    {
+     "t": 6427,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 6457,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Mighty)"
+    },
+    {
+     "t": 6488,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 6488,
+     "end": 6607,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 6538,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Mighty)"
+    },
+    {
+     "t": 6593,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Mighty)"
+    },
+    {
+     "t": 6607,
+     "type": "cashout_complete",
+     "why": "scoreboard + TOURNAMENT WINNERS (no pop-up read)"
+    }
+   ]
+  }
+ ]
+}

@@ -23,6 +23,9 @@ Marked by the user (the station's `variant` toggle in the app): **S1** (946, 108
   on the left, the yellow boxes ahead. [you: carnifex 4:27:57; photo]
 - From up on a structure the sea and the backdrop city are visible on several sides: the sea
   in view doesn't mean the south coast (S1 / S4). [data: S24 guessed S4 twice]
+- **A ground station can sit right under a structure's icon**: S31 (Standard Issue, Pocket
+  Park's garden) is 53 units from S24. In a match without the structures, a box on the ground
+  there is S31, not S24. [you: Perzzon 5:03:34, 5:05:02; data]
 - Which zone is *below* the structure (or what's around it on the horizon) is what tells the
   five apart; the inside looks alike. [data]
 

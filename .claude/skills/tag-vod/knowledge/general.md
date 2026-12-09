@@ -29,7 +29,18 @@ The surest way to the station. Check these before looking at any frame:
   Complete isn't that start + 130 / 120 ± 2 s. [you: Perzzon 4:31:51 (S15, not S9)]
 - **Only inherit a station the user linked.** Matching a Defend to an earlier *prediction* copies
   its error: Fangwai's two "sure" misses and Perzzon 4:24:57 / 4:27:44 inherited a wrong pick.
-  The rule itself held every time it started from a linked event. [you: 2026-12-07 review]
+  The rule itself held every time it started from a linked event. [you: 2026-12-07 review] The
+  same for the spot: never copy another Defend's `at` unless the user linked it, even with the
+  same HUD letter and view. [you: carnifex 2:41:35 (Seoul S3, not 2:35's S1)]
+- **Marker letters are reused within a round** once a cashout ends: a letter doesn't carry a
+  station from one cashout to the next. [you: impieux 2:38:20 B = Kyoto S5, 2:46:01 B = S4]
+- **At the station when the Defend starts = that station.** If the box is within ~5 m at the
+  start pop-up, that's the answer, whatever later or far readings say. [you: Perzzon 3:42:54
+  (Fortune S12; the predictor's own frames had the box 2 m away and it still picked S7)]
+- **A Team Started Cashout can be a teammate plugging in at another station**: we can hold two
+  cashouts at once. The Defend is at the box the player is at; the pop-up doesn't make the
+  Defend a new station. [you: Perzzon 3:42:54 (the pop-up was a teammate at another station; our
+  Defend, from the 3:42:57 steal, was at S12)]
 
 ## What the frames show
 
@@ -46,7 +57,23 @@ The surest way to the station. Check these before looking at any frame:
   1:35:38]
 - **Map updates**: the Ape Squad map image can be older than the VOD (Monaco, Skyway Stadium):
   colours and some buildings differ. Trust the layout and landmarks over colours. [you: Mato
-  1:56:56, 2:21:31]
+  1:56:56, 2:21:31] Match the image by shape and place, not colour: Seoul's yellow logo roof is
+  now red, but the glass grid, wells and logo are where the image has them. [you: commit 6:05:26,
+  6:09:15, 11:37:29 (Seoul ✕ 186 / 128 / 105 m)]
+- **Season 12 reworked Monaco, Seoul and Skyway Stadium** (live 2026-10-20): each of their
+  `map.md` has a "Season 12 rework (what changed)" section from Embark's before / after images
+  (`maps-rework/`, camera spots from the user): read it before placing anything on those maps. A
+  building there can be new (Seoul's 101 tower at (3708, 1053) is empty ground on the image) or
+  reshaped (Skyway's mansion, S4; the Estate's new west wing, S9; Monaco's S20 villa), and a
+  look can now repeat elsewhere (Monaco: a yellow vertical zipline, an orange round gazebo).
+  [you: coordinates.csv; mine: the images]
+  **When Embark's images and the VODs disagree, the VODs win** (colours especially: Skyway's
+  mansion is yellow in the VODs, cream in Embark's image; Seoul's S5 block red / pink, not blue).
+  [you: 2026-12-09 answers]
+- **A word on a sign isn't the zone, and a zone's name isn't its look**: Seoul's "새빛 아파트 101"
+  (apartment) block is in the Hospital; bamboo grows in four of Kyoto's zones, not only Bamboo
+  Forest. [you: carnifex 2:35:33, 2:41:35 (✕ 106 / 114 m); Appoh 4:06:47, impieux 2:41:32
+  (Kyoto: Hillside, Admin)]
 
 ## The station list is incomplete
 
@@ -56,8 +83,34 @@ that had no icon yet**: the user added them while reviewing (Monaco 18 of 24 mis
 "likely". When Claude wrote "maybe a station that isn't in the app", it was right nearly every
 time (Monaco 3 of 4; Galaxy S17, S18). [you: 2026-12-07 review]
 
-- **If the frames put the station away from every icon (more than ~150 units), or the scene fits
-  none of the station entries, answer `none` and give the estimated x, y in `why`.** Don't pick a
+- **If the frames put the station away from every icon (more than ~15 m × the map's scale from
+  `station.py scale`: ~150 units on Monaco, ~250 on Fortune), or the scene fits none of the
+  station entries, answer `none` and give the estimated spot (`at`, always).** But only when the
+  nearest icon is farther than your placing error, which grows with the projection: **about
+  5 m + 20 % of the HUD distance you projected** (a 14 m reading: ~8 m; a 150 m one from an
+  assumed spot: 30–70 m). Inside that, the icon is the pick or the runner-up. [you: Perzzon
+  0:46:39 (Fortune: 14 m reading, the new S14 21 m from S5, "none" was right); Fortune round 1
+  (✕ 48 / 71 m off after long back-projections)]
+- **Don't widen the allowance by the anchor's own error to keep an icon**: when the nearest icon
+  is outside 5 m + 20 % of a short reading (under ~25 m), answer `none` with the spot. **An icon
+  nearer the player than the marker reads, in another direction, is ruled out.** [you: Appoh
+  1:24:04, 1:23:41 (Las Vegas: ✕ 1 m from the new S21; S6 kept 19 m off, 8 m from the player
+  with the marker 20 m ahead)]
+- **On a map with fewer than ~10 Defends checked, the icon list is far from complete**: lean to
+  `none` when the spot is clear. [data: Las Vegas round 1, 4 of 8 answers were new icons]
+- **A station the user knows of but that has no icon yet** is a "(no icon)" row in the map's
+  station table: a spot landing there is `none`, not the nearest icon. [you: Bernal, the middle
+  of the Theater (2026-12-09)]
+- **A zone with no icon is still the answer's zone**: if its look and a sign beside you say
+  zone Z, answer `none` in Z rather than the nearest icon in the next zone. [you: Appoh 3:01:04,
+  Perzzon 1:05:28 (Fortune Sector 1: the new S15, S16)]
+- **Old "none" predictions go stale**: an icon the user adds later (from another Defend) can be
+  the one a "none" meant. Before the user reviews old predictions, run `station.py stale` and
+  re-predict what it lists. [data, 2026-12-08: Galaxy S13 / S18 19 / 32 m from the ✕, Fangwai
+  S31 ~32 m, all added the day after the prediction]
+- **A right "none" still needs a good spot**: the user places the new icon from it. Skyway's 7
+  right "none"s were 2–66 m off; the close ones came from a structure the user had described.
+  [you: Skyway, Galaxy, Monaco 2026-12-08] Don't pick a
   zone's only icon, or the one icon whose entry happens to describe the zone's look (Fangwai S25
   picked 4 times, 0 right; S16 5 times, 0 right). [you: 2026-12-07 review]
 
@@ -70,19 +123,115 @@ S16".) [you: Monaco 8 notes; carnifex 2:10:43, 1:29:49]
 - **A big landmark in view isn't where you are**: cranes, LED walls, cathedral fronts, the sea,
   the arena's lettering and sponsor walls are seen from 50–200 m. The Royal Plaza ring sent
   Monaco's S20 to S16 three times; the crane sent S25 and S5 to S12; "SKYWAY STADIUM" lettering
-  sent Residential stations to S3. [you: Monaco, Skyway reviews]
+  sent Residential stations to S3. Skyway's crane jib looks overhead from Residential's east roofs
+  and close from the Business Office towers: it pulled three ✕s 37–120 m toward Construction.
+  Check a landmark that looks right above or below you against the marker's distance. [you:
+  Monaco, Skyway reviews; impieux 2:26:06, 2:02:11, Perzzon 5:29:40 (Skyway)]
+- **A tall landmark seen from everywhere gives a bearing, not a distance**: never judge its
+  distance from how big it looks. [you: Perzzon 7:30:23, 7:33:12, 7:35:58 (Kyoto's pagoda: 12–26 m
+  judged, 90–140 m real)]
+- **On a map with fewer than ~5 answers, check the app's north first**: if the sea or map edge
+  you see is where the app shows land, or the readings only fit with bearings +180°, flag the
+  rotation and reason in compass terms. [you: SYS-HORIZON 2026-12-09 (rotation 90 → 270; the R1 /
+  R2 ✕s 49–155 m off, the Final's 25 / 60 m)]
 - **From high up (a suspended structure, a roof) the sea shows on several sides**: it doesn't
   put you on a coast. [you: Monaco S24, guessed S4 twice]
-- **A big zone sign or number seen far off is usually the next zone, not ours.** [you: impieux
-  6:11:07 (Fortune)]
+- **A big zone sign or number seen far off is usually the next zone, not ours; a sector sign on
+  the wall right beside you is yours.** [you: impieux 6:11:07 (far: the next sector), 6:30:07
+  (beside: Sector 6) (Fortune)]
+- **Read the zone from its look first** (the map's zone table) and write it down before any
+  geometry. When the geometry lands in a zone that doesn't look like what's on screen, the
+  geometry is wrong, even for a guess. [you: Appoh 0:11:47 (Fortune: orange = Sector 1 or 3; the
+  ✕ went on Sector 4's edge); impieux 0:05:20 (Monaco: Forest dirt and poppies, a Park spot
+  180 m off)] "Zone sure" needs a tell the user confirmed in the zone table; "a dome" isn't one
+  (Galaxy has several). [you: carnifex 1:25:10 (Galaxy)]
 - **Anchor bearings and distances on a confirmed landmark**, never on an assumed start point,
   an unlinked spawn, or the other cashout's marker assumed to be at some station. The bearings
   were right; the start points were 300+ units off. [you: Appoh 6:24:07, 6:08:21, carnifex
   1:47:44]
+  The same on Fortune (2026-12-08): a vault named from its HUD number, "we came in from the
+  west", and the other cashout assumed at S4 put the player 35–63 m off in 3 of 4 placings.
+- **A repeated landmark: name which one before anchoring on it** (jump pads, "SECTOR N" signs,
+  vaults): find every copy on the map, test the readings from each, keep the one where all
+  fit. A triangle on `stations.jpg` taken for the jump pad, and the indoor "SECTOR 6" sign taken
+  for the outdoor one, put the player 33 and 19 m off. [you: Appoh 3:01:04, Perzzon 1:07:50
+  (Fortune S16, S2)]
+- **Never name a vault from its HUD number** or from one distance that happens to fit: vault
+  numbers (like the A / B / C on stations) aren't tied to a vault, and the app's vault icons can
+  be incomplete. [you: Appoh 0:11:47 (Fortune S12); Galaxy S16, S18 (2026-12-08)]
+- **A previous cashout's or a teammate's station is an anchor only if the user linked it**:
+  Appoh 5:13:54 started from a predicted S3 (really S19) and landed 105 m off. [you: Skyway
+  2026-12-08]
+- **After a Gateway (or any teleport / launch), place the player again**: readings from before it
+  don't carry over. [you: carnifex 1:25:10 (Galaxy)] **The same after a death, a redeploy or
+  while spectating a teammate**: the last Defend's zone and route don't place you; read the zone
+  from the frames after landing, never mid-air. [you: commit 9:35:13 (Nozomi S11, ✕ 85 m off);
+  Appoh 1:12:37 (Las Vegas S18, placed mid-launch, ✕ 37 m off)]
+- **A feature found on the map image is an anchor only after you've checked it has no other
+  copy** in the zone and its neighbours (solar-panel roofs, skylight roofs, fountains, logo walls,
+  roof lettering); until then it's `[mine]`, ±40 m. [you: commit 7:19:50, 7:25:19, 7:27:36
+  (Bernal: ✕ 44 / 44 / 31 m)]
+- **Match a station's landmark by its kind and place, not its face**: a billboard shows a
+  different picture from each side (Nozomi S11: the VAIIYA logo from the NW, a grey photo from the
+  S). Before writing "no tell", check every big landmark in view against the station entries.
+  [you: Appoh 3:46:52, commit 9:35:13]
+- **A fit that needs a scale more than ~15 % off the map's "answers" figure has the wrong
+  anchor**, and an anchor picked because it makes the readings fit is backwards reasoning.
+  [data: Appoh 1:06:21, 1:14:10 (Las Vegas: fits at 11–13 u/m, really 14.7)]
+- **Never rule out a candidate by travel time or distance from an assumed spot.** [you: commit
+  7:27:36 (Bernal S8 dropped as "55 m in 5 s"; it was the answer)]
+- **Two candidates closer together than your placing error are decided only by a close-marker
+  frame (≤ 25 m) where you've placed yourself**, never by a long back-projection; place from the
+  frame nearest the Defend's start with the box that close, and use later frames only as
+  cross-checks. [you: commit 7:37:17, 7:25:19 (Bernal S14, S2)]
+- **Icons within ~12 m of each other are one station to the user** (Nozomi S7 / S12, S9 / S13, merged 2026-12-09 into S7 and S9):
+  don't spend the runner-up on the pick's twin; take it from the other zone that fits the look.
+  [you: commit 9:32:35, 9:50:24]
+- **Take the position and the marker's direction from the same frame**, the one with a
+  landmark you can place, and name it. Mixing a −10 s bearing with a +7 s position put the
+  marker on the wrong side. [you: impieux 6:33:23 (Fortune S5)]
+- **A cross-check that misses by more than ~20 % means the anchor is wrong**: drop it instead of
+  explaining the gap away (the other marker read 130 m where the pick gave ~95 m). [data:
+  impieux 6:25:59 (Fortune S10, not S3)] **Don't confirm a candidate with positions worked out backwards
+  from it**: they fit by construction. [data: Perzzon 3:42:54 (S7)] **A bearing more than ~15° off the pick fails the
+  check too**, and one reading that fits an icon from an assumed anchor isn't a confirmation.
+  [you: Appoh 3:01:04 (24° off; S16, not S10)]
+- **Two candidates within ~15° of each other from where you stand** (one behind the other) are
+  told apart only by distance from a placed spot, never by the marker's side in a frame where
+  the player isn't placed: give the other as the runner-up. [you: Perzzon 1:07:50 (Fortune S2,
+  not S13: 5 % vs 33 % long from the user's spot)] Check each candidate icon separately; when the
+  screen-side bearing and the HUD distance point to different icons, trust the distance. [you:
+  Perzzon 0:43:23 (Fortune S3: the distance fitted it, 19 % long, not S11, 38 %)]
+- **Bad marker readings**: a marker pinned at the screen edge gives only a side, not a bearing
+  or a distance check [Appoh 6:20:59 (Galaxy)]; a big "VAULT N" headline marker with an arrow
+  beside it is pinned to the screen centre: a distance, not a bearing [Perzzon 7:17:29
+  (SYS-HORIZON)]; a distance that jumps (71 → 14 m in 2 s) is a
+  misread, keep the steady reading [Appoh 4:36:23 (Galaxy)]; from the free camera after a team
+  wipe the distance includes the camera's height (26 m on the HUD, 12 m on the grid) [Perzzon
+  (Fortune)]. Our marker is the yellow one in every round. [you: 2026-12-08 reviews]
+- **A circle on a teammate's name label is his distance**, not a station's. Take a station's
+  distance only from a "CASHOUT $N" marker. [data: Perzzon 3:42:54 (Fortune: 175 m off
+  EvasiveWager's label matched S7 by chance)]
+- **A re-found view on a wide court or plaza is good to ~10 m, and a bottom-band marker's
+  bearing to ~30°**: don't reject an icon for being 20–30 % off from such a spot; prefer the frame
+  with the box closest. [you: Perzzon 3:42:03 (Fortune S2: the box was 4 m ahead at 3:41:40,
+  unused; S2 dropped as 27 % short from a court spot 12 s later)]
+- **A marker behind or beside you**: put the ✕ that far from you in its direction, not where you
+  stand. [you: Galaxy S22 (✕ 30–33 m off)]
+- **A landmark in a station's clue photo isn't that station's spot**: place the station from the
+  photo's marker. The court in the user's S5 photo is where S14 is. [you: Perzzon 0:46:39 vs
+  impieux 6:33:23 (Fortune)]
 - **HUD metres → grid units differ by map; use the map's own figure** from `station.py scale
   MAP` (the user's distanceRefs, and their answers: note position vs the marker metres in the
   clue photo). 2026-12-07: answers give Galaxy 8.7, Fangwai 10.8 (refs 13.8), Monaco 11.0, Skyway
-  11.4 (refs 12.4); Nozomi and Fortune have too few readings. The answers come out ~10–20 % below
+  11.4 (refs 12.4); 2026-12-08: Fortune 16.4 (refs 14.6), Galaxy 8.8 (10.5 was used before:
+  wrong); Nozomi has too few readings; 2026-12-09: Nozomi 14.2, Las Vegas 14.7 (fits at 11–13
+  were wrong anchors), Bernal 14.2 from one answer (refs 11.6), SYS-HORIZON 18.9 (11–12 was
+  assumed), Seoul 14.2 (11 assumed), Kyoto **2.7** from the user's spots in `map.md` (the script's
+  answers come from 3 readings; 4.5–5 was assumed). Units per metre follow the image's
+  resolution, not the map's size. With no scale yet, test 9–20 (lower on a small image) and never
+  rule out a zone by a fit at one assumed scale; this match's station-to-station marker distances
+  must fit inside the playable area. **Always run `station.py scale`; never use a fixed number.** The answers come out ~10–20 % below
   the refs, likely the height in the HUD distance; for placing a station from the HUD, use the
   answers' figure. The HUD distance
   includes height, so short distances and readings from high up come out long. Measure on
@@ -96,7 +245,16 @@ S16".) [you: Monaco 8 notes; carnifex 2:10:43, 1:29:49]
   (Galaxy's S2, S3, S5 haven't come up yet), and some were reviewed before Defends were tagged
   (Skyway S1). No Defends is no evidence against it. [you, 2026-12-07]
 - **A station can be knocked out of place**: destruction drops the box into the street or
-  through a floor, so the marker isn't at the icon. [you: carnifex 1:58:11]
+  through a floor, so the marker isn't at the icon. [you: carnifex 1:58:11] The icon is still
+  right: with destruction in the frames, a box ~10 m off its icon is that station, not `none`.
+  [you: Appoh 1:33:00 (Las Vegas S3, knocked west in that match only)]
+- **Two stations can share nearly the same x, y at different heights or indoors / outdoors**
+  (Bernal S3 in a ground-level hut, S11 on the suspended structure, 9 m apart; Las Vegas S6 on a
+  canopy ledge, S21 inside the building next to it): tell them apart by height and inside /
+  outside, not position alone. [you: 2026-12-09 answers] **One look can hold two stations 25–30 m
+  apart** (SYS-HORIZON's gold Museum hall: S1, S4; its Library: S2, S5): "the same hall" isn't the
+  same station unless the box is within ~5 m of the same placed spot. [you: Perzzon 7:17:31 (S1,
+  not S4)]
 
 ## Weak or useless clues
 
@@ -107,7 +265,7 @@ S16".) [you: Monaco 8 notes; carnifex 2:10:43, 1:29:49]
   what's outside (tents, crane, towers, roads) and room-specific signs. [you: 2026-12-07 review]
 - **The HUD's marker letters (A / B / C) aren't tied to a station**: "B" was a Temple station in
   one match and a Residential one in the next. [carnifex 3:32, 3:36; you: Appoh 6:01:39]
-- **Claude's own notes** (`vod_review/station-predictions/q*.notes.md`) are not knowledge: two
+- **Claude's own notes** (`vod_review/station-predictions/*.notes.md`) are not knowledge: two
   Galaxy misses came from relying on them. Only `[you: …]` and `[data]` entries count. [data]
 
 - **The spawn we came from**: the Defend's station was the nearest station to that spawn in only
@@ -125,6 +283,13 @@ S16".) [you: Monaco 8 notes; carnifex 2:10:43, 1:29:49]
   marked as on a variant's structure has `variant` on its icon (the app's toggle) and a badge.
 - **A station on a variant's structure is always its own station** (its own icon), never a
   version of a ground station below it. [you, 2026-12-05]
+- **A ground station can sit right under a variant's icon**: Monaco's S31 is 53 units from S24
+  (Suspended Structures only). Consider icons of other variants within ~15 m of the spot: in a
+  variant without that structure the answer is the ground icon, or none. [you: Perzzon 5:03:34,
+  5:05:02 (Monaco)]
+- **A moving-platform station**: pick the variant's platform icon in that zone even 40–50 m from
+  the spot (the platform moves); a yellow structure can be a platform, not a roof. [you: Appoh
+  2:01:58 (Skyway S12)]
 - Ground stations are still used in a variant: on Monaco's Suspended Structures, 6 of 10 Defends
   were at ordinary stations in buildings or under cover. [data; you: see
   `maps/Monaco/Suspended Structures.md`]
@@ -140,8 +305,17 @@ S16".) [you: Monaco 8 notes; carnifex 2:10:43, 1:29:49]
 - `station.py todo KEY`, `frames KEY T`, `set KEY T STATION --why`: the reasoning stage
   (`README.md`).
 - `station.py evidence [MAP] --photos`: everything the user has answered, per map.
+- `station.py stale [MAP]`: old predictions a newer icon may answer (re-predict them before a review).
 - `stations.jpg` in each map folder came from the app on a copy (`/tmp/apptest`, every station
   labelled `S<n>` and spawn `sp<n>`, zones on, Fit, a 2200 × 1800 headless Chrome window).
+  Redo it whenever stations are added or moved: copy `app/public`, `server.js` and
+  `app/data/*.json` to `/tmp/apptest/app`, symlink `maps`; set the labels in the copy's
+  map-data.json (numbered in the pois' order, as `station.py` numbers them); put
+  `localStorage.setItem("lastMap", "<Map>.webp")` (and `view` = maps, `sidebarHidden` = 1) in a
+  script before app.js in the copy's index.html; set the copy's `settings` to
+  `{hiddenTypes: [], showZones: true}` (the user may hide spawns / zones in the real app); run it on `PORT=5199`; then `Google Chrome
+  --headless=new --hide-scrollbars --window-size=2200,1800 --virtual-time-budget=15000
+  --screenshot=… http://localhost:5199/` and save it as JPEG. [2026-12-08]
 
 ## To check [mine]
 

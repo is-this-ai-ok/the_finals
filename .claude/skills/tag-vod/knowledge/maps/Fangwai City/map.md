@@ -78,7 +78,7 @@ easy to confuse: they're grouped.
 | S28 | 3647, 1608 | Temple (south-west, the side facing Construction) | 4 | **The first temple building coming east from Construction**: from the bridge at (3337, 1912) facing east, "the marker shows it's the first building inside the temple zone" [you: impieux 7:03:37; photo]. On its roofs at (3700, 1603) facing south, Construction is on the right [you: impieux 5:54:05; photo]; from (3825, 1851) facing south-west, Construction is in the background [you: impieux 7:09:55; photo]; from (3791, 1542) facing west, a courtyard with white balustrades and lions and the marker in the red hall ahead [you: carnifex 6:35:43; photo]. A red hall with a red floor and red-railed stairs, the street and Construction just west [mine; your links: impieux 5:54:01, 7:04:03, 7:10:00]. Respawns in Construction come here often (impieux 3×). |
 | S29 | 3924, 1359 | Temple (south, by the sea) | 1 | From the roofs at (4089, 1717) facing south: the sea, the beach and the city skyline across the water ahead, the marker below on the roofs [you: carnifex 6:51:27; photo]. A damaged hall with red walls and a sand / rubble floor [mine; your link: carnifex 6:51:33]. |
 | S30 | 1768, 4024 | Garden (west) | 2 | From (1757, 4137) facing north-east, "the building in front is distinctive in the Garden zone"; the marker is to the right [you: impieux 5:47:05; photo]: a white courtyard with planters in front of grey tile-roofed houses. The approach in that match came up banyan-root stone stairs with a white railing; a bonsai courtyard and a moon gate nearby [mine; your link: impieux 5:47:02]. |
-| S31 | 4074, 3062 | Transfer Station (south edge, facing the temple) | 1 | On a glass skylight roof looking across the street straight at the temple's north wall and main hall: at (4094, 2960) facing south-west, the marker is behind you and close [you: impieux 5:49:49; photo]. Reached along elevated walkways with glass railings and red walls, past a red-and-white painted roof [mine; your link: impieux 5:49:47]. |
+| S31 | 4074, 3062 | Transfer Station (south edge, facing the temple) | 2 | On a glass skylight roof looking across the street straight at the temple's north wall and main hall: at (4094, 2960) facing south-west, the marker is behind you and close [you: impieux 5:49:49; photo]. Reached along elevated walkways with glass railings and red walls, past a red-and-white painted roof [mine; your link: impieux 5:49:47]. **From the temple** (impieux 6:46:21, vault opened in the temple): north across the street past a glass building with red walls, over the round paved plaza with the "城市轉乘站 City Transfer Station" sign (marker 43 m, up), up white stairs with glass / steel railings, to the box on an open white-walled rooftop next to a red roof with a giant red-and-white FINALS logo floor print; facing S from it you look down over a glass canopy at the temple, a huge THE FINALS facade and a "方外 FANGWAI" sign on the right [mine; your link: impieux 6:46:21]. Claude's spot for it, ~32 m WNW: "location estimate was very good" [you: impieux 6:46:21]. Two Defends in two impieux matches (Final, R1). [data] |
 
 ## Mistakes made here
 
@@ -150,6 +150,16 @@ Each miss (guessed → was: what tells them apart):
   the Garden's south edge. [you]
 - carnifex 6:51:33: **S26 → S29**: facing south with the sea ahead from (4089, 1717). [you]
 
+### impieux R1 6:46:21 (Claude's reasoning 2026-12-06; reviewed 2026-12-08)
+
+- **none → S31**: not a misreading. The prediction was made on 2026-12-06 22:33; S31's icon was
+  added on 2026-12-07 14:15 from another Defend (impieux 5:49:47). The why already said
+  "probably the same rooftop station as 5:49:47" (the white-walled roof, skylight, temple across
+  the street): once 5:49:47 was linked to S31 this one should have been re-pointed to it before
+  the review. Runner-up S11 (wrong). The ✕ (3770, 3220) was **343 units, ~32 m** WNW of S31: it
+  was put on the FINALS-logo roof as printed on the Ape Squad map, not from the marker; the user
+  still called it "very good". [you: impieux 6:46:21; data]
+
 ## To check
 
 - The Transfer Station's south-east block has the big glass-grid roof on `stations.jpg`; impieux
@@ -164,6 +174,10 @@ Each miss (guessed → was: what tells them apart):
   [mine]
 - "FIGHT. FALL. RISE." red-text wall: S13 at 6:47:07 [your link]; also seen at carnifex 3:28:54,
   3:37:01 (not linked to it): one room, or the same wall in several? [mine]
+- *Answered 2026-12-08*: the red FINALS-logo roof the user saw is ~30 m **east** of S31's
+  roof, not right beside it [you]. (Claude had put it ~32 m WNW, from the Ape Squad map image.)
+- The round paved plaza with the "城市轉乘站 City Transfer Station" sign, ~43 m from S31 (the
+  marker read there); its coordinates aren't known. [impieux 6:46:11] [mine]
 - Night rounds (carnifex R1 and the Final at night, R2 by day): neon makes the Garden and the
   Residential Area look alike; the compass and the green-glazed wall caps still tell them apart.
   [mine]

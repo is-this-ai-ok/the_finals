@@ -9,6 +9,7 @@
   station.py set KEY T STATION --why TEXT [--runner-up N] [--at X,Y]
   station.py apply KEY FILE.json ...
   station.py scale [MAP ...]
+  station.py stale [MAP ...]
 
 KEY: a VOD in map-data.json (e.g. 2026-12-03_twitch_2948315636.mp4), its video in vod_review/.
 
@@ -49,6 +50,9 @@ reads the knowledge for the map and variant, looks at the frames and decides.
   apply: the same for many at once, from agents that can't write map-data.json at the same time:
     each FILE is [{"t": "1:55:59", "station": "21" | "none", "runner_up": "9", "at": [x, y],
     "player": {...}, "why": "..."}, ...] (runner_up, at and player optional).
+  stale: unlinked Defends whose prediction is out of date: a "none" with an icon added since it
+    was made within ~35 m of its estimated spot, or a pick with a newer icon nearer the spot than
+    the pick. Run it before the user reviews old predictions, and re-predict what it lists.
   scale: grid units per HUD metre on each map, from the user's distanceRefs (app's Measure tool)
     and from their answers: the position in a Defend's note ("x 3926, y 1898") against the marker
     distances OCR reads in the clue photo, taking the reading that fits the linked station.
@@ -502,6 +506,8 @@ def cmd_set(key, t, station, why, data=None, runner_up=None, at=None):
     poi = None if none else resolve(station)
     runner = resolve(runner_up) if runner_up not in (None, '', 'none') else None
     xy = parse_xy(at)
+    if none and not xy:
+        sys.exit('"none" needs the estimated spot (--at X,Y / "at"): the app draws it, and `stale` checks it')
     if xy:
         # The nearest icon to the estimated spot: a pick far from it (or "none" right by one) is suspect.
         mp = data['maps'][d['map']]
@@ -541,6 +547,38 @@ def cmd_apply(key, files):
                 print(f'{x["t"]}: skipped ({e})')
     vodlib.write_data(data)
     print(f'{n} predictions written')
+
+
+STALE_M = 35  # a new icon this close to a "none"'s spot: likely the station it meant
+
+
+def cmd_stale(maps):
+    data = json.load(open(vodlib.DATA))
+    stations = station_index(data)
+    born = lambda pid: int(pid[:8], 36)  # ids start with the time they were made (the app's newId)
+    n = 0
+    for key, v in data['vods'].items():
+        for d in sorted(v.get('timestamps', []), key=lambda x: x['t']):
+            p = d.get('predicted') or {}
+            if d.get('tag') != 'cashout_defend' or d.get('link') or p.get('by') != 'claude' or not p.get('at'):
+                continue
+            mp = data['maps'].get(p.get('map')) or {}
+            if maps and map_label(p.get('map')) not in maps:
+                continue
+            upm = map_scale(data, p['map']) or 12
+            xy = (p['at']['x'], p['at']['y'])
+            dist = lambda q: math.dist(grid_xy(q), xy) / upm
+            newer = [q for q in mp.get('pois', []) if q['type'] == 'cashout_station' and born(q['id']) > (p.get('made') or 0)]
+            near = min(newer, key=dist, default=None)
+            if not near:
+                continue
+            pick = next((q for q in mp.get('pois', []) if q['id'] == p.get('poi')), None)
+            if (pick is None and dist(near) < STALE_M) or (pick is not None and dist(near) < dist(pick)):
+                n += 1
+                was = stations[pick['id']][1] if pick else 'none'
+                print(f'{key} {hms(d["t"])} {map_label(p["map"])}: predicted {was}; {stations[near["id"]][1]} '
+                      f'(added since) is ~{dist(near):.0f} m from its spot' + (f', the pick ~{dist(pick):.0f} m' if pick else ''))
+    print(f'{n} stale predictions')
 
 
 def cmd_scale(maps):
@@ -589,9 +627,12 @@ def cmd_scale(maps):
                     if 3 <= int(mm) <= 400:
                         reads[int(f[:3])].append(int(mm))
             per = [[units / mm for mm in reads[i]] for i, (_, units) in enumerate(cands) if reads[i]]
-            # Several markers are on screen: per answer, the reading closest to the consensus.
-            flat = sorted(r for rs in per for r in rs if 6 <= r <= 20)  # every map so far: 8-17 units/m
-            guess = refs or (flat[len(flat) // 2] if flat else None)
+            # Several markers are on screen: per answer, the reading closest to the consensus. The
+            # first guess is the densest cluster (most readings within ±25 %), not a fixed range:
+            # units/m follow the image's resolution (Kyoto ~2.7, most maps 8-19).
+            flat = sorted(r for rs in per for r in rs if 1 <= r <= 40)
+            dense = max(flat, key=lambda r: sum(abs(math.log(s / r)) < math.log(1.25) for s in flat), default=None)
+            guess = refs or dense
             per = per if guess else []
             for _ in range(3):
                 if not per:
@@ -606,7 +647,7 @@ def cmd_scale(maps):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('cmd', choices=('predict', 'report', 'evidence', 'todo', 'frames', 'set', 'apply', 'scale'))
+    ap.add_argument('cmd', choices=('predict', 'report', 'evidence', 'todo', 'frames', 'set', 'apply', 'scale', 'stale'))
     ap.add_argument('--why')
     ap.add_argument('--runner-up')
     ap.add_argument('--at')
@@ -629,6 +670,8 @@ def main():
         return cmd_apply(a.key[0], a.key[1:])
     if a.cmd == 'todo':
         return cmd_todo(a.key[0])
+    if a.cmd == 'stale':
+        return cmd_stale(a.key)
     if a.cmd == 'scale':
         return cmd_scale(a.key)
     if len(a.key) != 1:

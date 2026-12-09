@@ -666,6 +666,7 @@ function drawPois(g) {
   const { a: ma, b: mb } = state.measure;
   const parent = state.selectedPoi && isVisible(state.selectedPoi) ? state.selectedPoi : null;
   const predicted = shownPrediction()?.map === state.currentId ? shownPrediction() : null;
+  const defends = state.page === 'stations' ? defendCounts(state.currentId) : null;
 
   // Tethers from the selected POI to its secondary icons sit under everything.
   if (parent && children(parent).length) {
@@ -693,6 +694,7 @@ function drawPois(g) {
       : hover ? '#ffffff'
       : 'rgba(255,255,255,0.5)';
     drawIcon(p, s, r, ring, selected || measured ? 3 : 1.5);
+    if (defends?.has(p.id)) drawCount(defends.get(p.id), s, r);
 
     if (predicted?.poi === p.id) drawPredictedRing(s, r);
     else if (predicted?.runnerUp === p.id) drawPredictedRing(s, r, 'runner-up', 1.35);
@@ -719,6 +721,21 @@ function drawPois(g) {
     }
     if ((selected || hover) && c.text) drawNote(c.text, s.x, s.y + cr + 24);
   }
+}
+
+// Stations: how many Defends a station has, in a badge on its top left (the top right is the
+// variant's badge; blue: some are predictions not checked yet).
+function drawCount(c, s, r) {
+  const x = s.x - r * 0.8, y = s.y - r * 0.8, br = 9;
+  ctx.fillStyle = c.todo && !state.readOnly ? PREDICTED_COLOR : '#f5c518';
+  ctx.beginPath();
+  ctx.arc(x, y, br, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.font = '700 11px -apple-system, system-ui, sans-serif';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillStyle = '#111317';
+  ctx.fillText(String(c.n), x, y + 0.5);
 }
 
 // The open Cashout Defend's predicted station (see shownPrediction): a dashed ring and a tag.
@@ -958,6 +975,7 @@ async function selectMap(id) {
   vodMapChanged(id);
   renderMapList();
   renderPhotos();
+  renderStationClips();
 
   const map = state.maps.find((m) => m.id === id);
   $('loading').hidden = false;
@@ -1248,6 +1266,7 @@ function renderSelected() {
   $('selected-panel').hidden = !p;
   renderPhotos();
   renderDraft();
+  renderStationClips();
   if (!p) return;
   const c = state.selectedChild;
   const item = c || p;
@@ -2123,20 +2142,53 @@ function cursorGrid() {
 
 // C (or ⌘C / Ctrl+C with no text selected, e.g. while typing a note) over the map copies the
 // position under the mouse as "x 2300, y 3000".
+// C: the position under the mouse into the open "How I found it" note (see howFoundBlock), or
+// else to the clipboard (always for Cmd/Ctrl-C). A toast says which, or that nothing was copied.
 function copyCursorPos(e) {
-  const gp = cursorGrid();
-  if (!gp) return false;
   const typing = !!e.target.matches?.('input, select, textarea');
   const mod = e.metaKey || e.ctrlKey;
   if (mod ? String(window.getSelection()) || (typing && e.target.selectionStart !== e.target.selectionEnd) : typing) return false;
+  const gp = cursorGrid();
+  if (!gp) {
+    if (mod || !state.img || $('stage').hidden) return false;
+    toast('Not copied: point at the map', true);
+    e.preventDefault();
+    return true;
+  }
   const text = `x ${gp.x}, y ${gp.y}`;
+  const note = !mod && vod.draft?.editing && $('draft-fields').querySelector('textarea.howfound-note');
+  if (note && !note.readOnly) {
+    note.addPosition(gp);
+    toast('Added to the note: ' + text);
+    e.preventDefault();
+    return true;
+  }
   navigator.clipboard.writeText(text).then(() => {
     state.copied = { text, until: Date.now() + 1500 };
     updateStatus();
     setTimeout(updateStatus, 1600);
+    toast('Copied ' + text);
   }, (err) => setSaveState('Could not copy: ' + err.message, true));
   e.preventDefault();
   return true;
+}
+
+// A short message by the mouse (or at the bottom of the map when it's elsewhere).
+function toast(text, error = false) {
+  let el = $('toast');
+  if (!el) {
+    el = document.createElement('div');
+    el.id = 'toast';
+    document.body.appendChild(el);
+  }
+  el.textContent = text;
+  el.classList.toggle('error', error);
+  const r = canvas.getBoundingClientRect(), c = state.cursor;
+  el.style.left = `${c ? r.left + c.x : r.left + r.width / 2}px`;
+  el.style.top = `${c ? r.top + c.y - 16 : r.bottom - 24}px`;
+  el.classList.add('show');
+  clearTimeout(toast.timer);
+  toast.timer = setTimeout(() => el.classList.remove('show'), 2000);
 }
 
 // ------------------------------- drills -----------------------------------
@@ -2627,6 +2679,7 @@ function newDrillPicker(merge, sync, heading) {
 // marked with "Start" and "Finish" timestamps (a new Start also ends the last
 // match); the map-my-vod skill makes one YouTube upload per match. A creator's
 // Twitch VOD is a download in vod_review/ ({ source: 'twitch', twitch, ... }),
+// and the user's own long screen recording, tagged the same way, is { source: 'recording', ... },
 // played locally, with the same Start / Finish timestamps. A Start can have the
 // match's loadout (`match`, see matchSummary), and timestamps tagged from the
 // video can wait for their icon's place on the map (`pending`, see isPending).
@@ -2692,7 +2745,7 @@ const isMarker = (text) => /^(start|finish)$/i.test((text || '').trim());
 const isStart = (text) => /^start$/i.test((text || '').trim());
 // Someone else's VOD (on YouTube, or a Twitch download in vod_review/): several
 // matches, each between its own Start and Finish timestamps.
-const hasMatches = (file) => ['youtube', 'twitch'].includes(vodEntry(file || '')?.source);
+const hasMatches = (file) => ['youtube', 'twitch', 'recording'].includes(vodEntry(file || '')?.source);
 // A Spawn / Vault / Cashout Station tagged from the video before its place on the
 // map is known: { pending: <POI type>, map }, until it's linked to an icon. A match
 // event tagged from the video (see TAGS) has no icon type yet either: { tag, map }.
@@ -3228,16 +3281,40 @@ function howFoundBlock(ts, clueLabels, title, placeholder, markTitle) {
     clues.appendChild(b);
   }
   const note = document.createElement('textarea');
+  note.className = 'howfound-note';
   note.rows = 2;
   note.value = h.note || '';
   note.placeholder = placeholder;
   note.readOnly = state.readOnly;
+  // A position already in another note of this VOD was most likely pasted twice.
+  const dup = document.createElement('p');
+  dup.className = 'hint dup-warn';
+  const checkDup = () => {
+    const other = samePositionAs(ts, note.value);
+    dup.hidden = !other;
+    if (other) dup.textContent = `⚠ Same position as ${fmtTime(other.ts.t)} (x ${other.x}, y ${other.y}): copied twice?`;
+  };
+  checkDup();
   note.oninput = () => {
     (ts.howFound ??= {}).note = note.value.trim() || undefined;
     scheduleSave();
+    checkDup();
   };
   // Not rebuilt on blur: that would swallow a click on the panel's buttons (e.g. Mark clue moment).
   note.onblur = tidy;
+  // Esc leaves the note, so the next C on the map is a position again, not a typed "c".
+  note.onkeydown = (e) => {
+    if (e.key === 'Escape') note.blur();
+  };
+  // C on the map (copyCursorPos): the position on the clue moment's line ("07:19:43 ") or a new
+  // one, ready for the facing.
+  note.addPosition = (gp) => {
+    const v = note.value, line = `player location x ${gp.x}, y ${gp.y} facing `;
+    note.value = !v.trim() ? line : /[ \t]$/.test(v) ? v + line : v.trimEnd() + '\n' + line;
+    note.oninput();
+    note.focus();
+    note.setSelectionRange(note.value.length, note.value.length);
+  };
   const moments = document.createElement('div');
   moments.className = 'clue-moments';
   for (const t of h.moments || []) {
@@ -3274,7 +3351,23 @@ function howFoundBlock(ts, clueLabels, title, placeholder, markTitle) {
     };
     moments.appendChild(mark);
   }
-  return fieldBlock(title, clues, note, moments);
+  return fieldBlock(title, clues, note, dup, moments);
+}
+
+// "x 1489, y 4010" positions in a note.
+const positionsIn = (text) =>
+  [...(text || '').matchAll(/\bx\s*(-?\d+(?:\.\d+)?)\s*,?\s*y\s*(-?\d+(?:\.\d+)?)/gi)].map((m) => [+m[1], +m[2]]);
+
+// Another timestamp of this VOD whose note has one of `text`'s positions: { ts, x, y }, or null.
+function samePositionAs(ts, text) {
+  const mine = new Set(positionsIn(text).map(String));
+  if (!mine.size) return null;
+  for (const x of vodEntry(vod.file)?.timestamps || []) {
+    if (x === ts) continue;
+    const hit = positionsIn(x.howFound?.note).find((p) => mine.has(String(p)));
+    if (hit) return { ts: x, x: hit[0], y: hit[1] };
+  }
+  return null;
 }
 
 async function goToLink(link) {
@@ -3593,13 +3686,14 @@ function shortIcon(ts) {
   return { kind: 'No icon' };
 }
 
-const VOD_SOURCES = { youtube: 'YouTube', twitch: 'Twitch' };
+const VOD_SOURCES = { youtube: 'YouTube', twitch: 'Twitch', recording: 'My recording' };
 
 function renderShorts() {
   if ($('shorts-view').hidden) return;
+  renderShortIdeas();
   const all = interestingTimestamps();
   const list = all.filter((x) => !shortsUi.hideCreated || !x.ts.shortCreated);
-  $('sh-count').textContent = `${list.length} timestamp${list.length === 1 ? '' : 's'}`;
+  $('sh-count').textContent = `★ ${plural(list.length, 'interesting timestamp')}`;
   $('sh-hide-created').checked = shortsUi.hideCreated;
   const rows = $('sh-list');
   rows.innerHTML = '';
@@ -3669,10 +3763,569 @@ function shortRow(x) {
   return row;
 }
 
+// ------- stations
+// Every Cashout Defend at a station, from all the VODs: click a station on the map to see how
+// each creator defended it, and play their Defends in the VOD player. A Defend is at the station
+// you linked it to (Correct), or else the one Claude predicted (Predicted). "Check" opens the
+// Defend in VOD review's form, on the left (saving its station there is the review station.py reads).
+
+// playing: the Defend last played from the list. shown: the station listed. noStation: listing
+// the Defends predicted at no station icon.
+const stationsUi = { playing: null, shown: null, noStation: false };
+
+// The station a Defend is at: its link, else Claude's prediction (`predicted: true`), else null.
+function defendStation(x) {
+  if (x.link) return x.link.child ? null : { map: x.link.map, poi: x.link.poi, predicted: false };
+  const p = x.predicted;
+  return p?.map && (p.poi || p.by === 'claude') ? { map: p.map, poi: p.poi || null, predicted: true } : null;
+}
+
+// How many Defends each station on the map has: Map(poi id, or null for "no station icon" → { n, todo }).
+function defendCounts(mapId) {
+  const n = new Map();
+  for (const v of Object.values(state.data.vods || {})) {
+    if (hosted() && !v.youtube) continue; // the hosted site only plays YouTube
+    for (const x of v.timestamps || []) {
+      const at = isDefend(x) && defendStation(x);
+      if (!at || at.map !== mapId) continue;
+      const c = n.get(at.poi) || { n: 0, todo: 0 };
+      c.n++;
+      c.todo += at.predicted;
+      n.set(at.poi, c);
+    }
+  }
+  return n;
+}
+
+// The station's Defends (poiId null: those predicted at no station icon) with their match's
+// Start and Finish: [{ file, vod, ts, start, finish, predicted }], newest VOD first.
+function stationDefends(mapId, poiId) {
+  const out = [];
+  for (const [file, v] of Object.entries(state.data.vods || {})) {
+    if (hosted() && !v.youtube) continue;
+    const ts = [...(v.timestamps || [])].sort((a, b) => a.t - b.t);
+    ts.forEach((x, i) => {
+      const at = isDefend(x) && defendStation(x);
+      const here = at && at.map === mapId && at.poi === poiId;
+      if (!here) return;
+      const start = ts.slice(0, i + 1).reverse().find((y) => isStart(y.text)) || null;
+      const next = ts.slice(i + 1).find((y) => isStart(y.text) || isFinish(y.text));
+      out.push({ file, vod: v, ts: x, start, finish: next && isFinish(next.text) ? next : null, predicted: at.predicted });
+    });
+  }
+  return out.sort((a, b) => b.file.localeCompare(a.file) || a.ts.t - b.ts.t);
+}
+
+const stationTitle = (p) => poiName(p) + (stationVariant(p) ? ` · ${stationVariant(p).label}` : '');
+
+// The button under the compass: how many of the map's Defends are predicted at no station icon.
+function renderNoStation(counts) {
+  const b = $('no-station');
+  const c = state.page === 'stations' && counts.get(null);
+  b.hidden = !c;
+  if (!c) return;
+  b.querySelector('img').src = state.poiTypes.find((t) => t.id === 'cashout_station')?.src || '';
+  b.querySelector('.count').textContent = c.n;
+  b.title = `${plural(c.n, 'Cashout Defend')} predicted at no station icon (a new station?): click to list them`;
+  b.classList.toggle('active', stationsUi.noStation);
+}
+
+function renderStationClips() {
+  renderNoStation(state.page === 'stations' ? defendCounts(state.currentId) : new Map());
+  if (state.page !== 'stations') return;
+  const list = $('st-list');
+  list.innerHTML = '';
+  const p = state.selectedPoi?.type === 'cashout_station' ? state.selectedPoi : null;
+  if (p) stationsUi.noStation = false;
+  renderStationShorts(p);
+  if (!p && !stationsUi.noStation) {
+    // No station picked: the map's stations that have Defends, the most first.
+    const counts = defendCounts(state.currentId);
+    const stations = mapData().pois.filter((q) => q.type === 'cashout_station' && counts.has(q.id))
+      .sort((a, b) => counts.get(b.id).n - counts.get(a.id).n || poiName(a).localeCompare(poiName(b)));
+    $('st-title').textContent = 'Stations with Cashout Defends';
+    $('st-count').textContent = stations.length;
+    $('st-hint').textContent = stations.length || counts.has(null) ? 'Click a station on the map (or here) to see its Defends.'
+      : 'No Cashout Defend is linked to (or predicted at) a station on this map yet.';
+    const src = state.poiTypes.find((t) => t.id === 'cashout_station')?.src || '';
+    const overviewRow = (name, c, onClick) => {
+      const li = document.createElement('li');
+      li.innerHTML = '<img alt="" class="st-icon" /><span class="name"></span><span class="val"></span>';
+      li.querySelector('img').src = src;
+      li.querySelector('.name').textContent = name;
+      li.querySelector('.val').textContent = c.n;
+      if (c.todo && !state.readOnly) {
+        const b = document.createElement('span');
+        b.className = 'review-badge todo';
+        b.textContent = `${c.todo} predicted`;
+        b.title = `${c.todo} of its ${c.n} Defends are Claude's predictions, not checked yet`;
+        li.insertBefore(b, li.querySelector('.val'));
+      }
+      li.title = 'Show its Defends';
+      li.onclick = onClick;
+      list.appendChild(li);
+    };
+    for (const q of stations) overviewRow(stationTitle(q), counts.get(q.id), () => selectPoi(q, true));
+    if (counts.has(null)) {
+      overviewRow('Predicted at no station icon', counts.get(null), () => {
+        stationsUi.noStation = true;
+        renderStationClips();
+      });
+    }
+    return;
+  }
+  // iPhone upright: a newly picked station brings up its list.
+  if (p && p !== stationsUi.shown && vodTabs()) setVodTab('ts');
+  stationsUi.shown = p;
+  const defends = stationDefends(state.currentId, p ? p.id : null);
+  $('st-title').textContent = p ? 'Cashout Defends at ' + stationTitle(p) : 'Defends predicted at no station icon';
+  $('st-count').textContent = defends.length;
+  $('st-hint').textContent = defends.length ? ''
+    : p ? 'No Cashout Defend is linked to (or predicted at) this station yet.' : 'None left.';
+  if (!p) {
+    const back = document.createElement('li');
+    back.innerHTML = '<span class="name">‹ All stations</span>';
+    back.onclick = () => {
+      stationsUi.noStation = false;
+      renderStationClips();
+    };
+    list.appendChild(back);
+  }
+  for (const x of defends) list.appendChild(stationClipRow(x));
+}
+
+function stationClipRow(x) {
+  const { ts, vod: v, start, finish } = x;
+  const li = document.createElement('li');
+  li.classList.toggle('current', stationsUi.playing === ts);
+  li.classList.toggle('selected', vod.draft?.editing === ts);
+  li.classList.toggle('review-todo', x.predicted && !state.readOnly);
+  li.title = 'Play this Defend';
+  li.onclick = () => playStationClip(x.file, ts);
+  li.innerHTML = '<span class="ts"></span><span class="name"></span>';
+  li.querySelector('.ts').textContent = fmtTime(ts.t, v.duration) + '–' + (ts.end != null ? fmtTime(ts.end, v.duration) : '…');
+  const creator = state.creators.find((c) => c.id === v.creator);
+  const date = /^\d{4}-\d{2}-\d{2}/.exec(x.file)?.[0];
+  li.querySelector('.name').textContent = [creator?.name || v.author || 'My VOD', date].filter(Boolean).join(' · ');
+  if (creator) li.insertBefore(pickImg('logos/' + encodeURIComponent(creator.id) + '.png', creator.name, 'st-logo'), li.querySelector('.name'));
+  if (youtubeUrl(x.file)) li.prepend(youtubeLink(x.file, ts.t));
+  if (!state.readOnly) {
+    const b = document.createElement('span');
+    b.className = 'review-badge ' + (x.predicted ? 'todo' : 'done');
+    b.textContent = x.predicted ? 'Predicted' : 'Correct';
+    b.title = x.predicted ? "Claude's prediction: not checked by you yet" : 'You linked it to this station';
+    li.insertBefore(b, li.querySelector('.name'));
+  }
+  if (finish?.result) {
+    const res = document.createElement('span');
+    res.className = 'pk-result' + (finish.result === 'Winner' ? ' win' : finish.result === 'Qualified' ? ' ok' : '');
+    res.textContent = finish.result;
+    li.appendChild(res);
+  }
+  if (ts.interesting) li.appendChild(Object.assign(document.createElement('span'), { className: 'val', textContent: '★', title: 'Interesting (a Short candidate)' }));
+  if (!state.readOnly) {
+    const open = vod.draft?.editing === ts;
+    const check = document.createElement('button');
+    check.className = 'st-check' + (open ? ' active' : x.predicted ? ' todo' : '');
+    check.textContent = open ? 'Close' : 'Check';
+    check.title = open ? 'Close its form' : 'Open it in the form on the left, as in VOD review: check (or correct) its station';
+    check.onclick = (e) => {
+      e.stopPropagation();
+      if (open) closeStationCheck();
+      else checkStationDefend(x.file, ts);
+    };
+    li.appendChild(check);
+  }
+  // The match (variant, round, loadout) and how long the Defend lasted.
+  const m = start?.match;
+  const line = document.createElement('div');
+  line.className = 'match-line';
+  line.textContent = [m?.variant, m?.round, m && matchSummary(m), ts.end != null && `${Math.round(ts.end - ts.t)} s`].filter(Boolean).join(' · ');
+  if (line.textContent) li.appendChild(line);
+  if (ts.text && ts.text !== TAGS.cashout_defend) li.appendChild(Object.assign(document.createElement('div'), { className: 'match-line', textContent: ts.text }));
+  return li;
+}
+
+// Play a Defend in the player, pausing at its end, without leaving Stations (or this map).
+async function playStationClip(file, ts) {
+  stationsUi.playing = ts;
+  if (await playRange(file, ts.t, endOf(ts))) renderStationClips();
+}
+
+// Check a Defend: its VOD in the player and the Defend in VOD review's form, on the left.
+async function checkStationDefend(file, ts) {
+  if (!(await loadVodHere(file))) return;
+  closeCapture();
+  stationsUi.playing = ts;
+  editTimestamp(ts);
+  renderStationClips();
+}
+
+function closeStationCheck() {
+  if (!okToDiscard()) return;
+  discardDraft();
+  renderVod();
+}
+
+// Load a VOD in the player, staying in this view (Stations keeps its map too).
+async function loadVodHere(file) {
+  if (!vod.files.some((f) => f.file === file)) await refreshVods();
+  if (!vod.files.some((f) => f.file === file)) {
+    setSaveState('Video not in vod_review/: ' + file, true);
+    return false;
+  }
+  return loadVod(file);
+}
+
+// Load a VOD in the player (staying in this view) and play `t`–`end`, or pause at `t` (no end).
+async function playRange(file, t, end) {
+  if (!(await loadVodHere(file))) return false;
+  seekTo(t);
+  if (end == null) {
+    vod.clipEnd = null;
+    vodPause();
+    return true;
+  }
+  ytEmbed.holdPause = false; // play, even if the embed hadn't started
+  vod.clipEnd = end;
+  vodPlay();
+  return true;
+}
+
+// ------- Short ideas
+// A Short being planned, in `state.data.shorts`: { id, title, map, poi (its station, when made from
+// Stations), made (date), shortCreated (date), items }. Its items, in the Short's order, are
+// { id, kind: 'clip' | 'shot', file (VOD key), t, end (a clip), text (the point it makes),
+// photo (a screenshot: the full-size frame, in photos/) }. Captured from the video in VOD review
+// or Stations (the panel under the player); the positioning-short skill builds the Short from them.
+
+const shortIdeas = () => (state.data.shorts ??= []);
+// The idea new clips go to (this device), and the clip's In / Out in the loaded VOD.
+// `open`: the Shorts form is showing, in the form column on the left (the Shorts button).
+const capture = { open: false, active: localStorage.getItem('activeShort') || null, file: null, in: null, out: null, busy: false };
+const activeIdea = () => shortIdeas().find((s) => s.id === capture.active) || null;
+const ideaKinds = { clip: 'Clip', shot: 'Screenshot' };
+
+function setActiveIdea(id) {
+  capture.active = id || null;
+  localStorage.setItem('activeShort', capture.active || '');
+  renderCapture();
+  renderShorts();
+  renderStationClips();
+}
+
+function createShortIdea(station = null) {
+  const map = mapName(state.currentId);
+  const title = prompt('Short idea:', station ? `Defensive position at ${map} ${poiName(station)}` : `${map}: `)?.trim();
+  if (!title) return null;
+  const idea = { id: newId(), title, map: state.currentId, ...(station && { poi: station.id }), made: new Date().toLocaleDateString('sv'), items: [] };
+  shortIdeas().push(idea);
+  scheduleSave();
+  setActiveIdea(idea.id);
+  return idea;
+}
+
+function deleteShortIdea(idea) {
+  if (!confirm(`Delete the Short idea "${idea.title}" and its ${plural(idea.items.length, 'clip / screenshot')}?`)) return;
+  for (const it of idea.items) if (it.photo) deletePhotoFile(it.photo);
+  state.data.shorts = shortIdeas().filter((s) => s !== idea);
+  if (capture.active === idea.id) capture.active = null;
+  scheduleSave();
+  setActiveIdea(capture.active);
+}
+
+function removeIdeaItem(idea, it) {
+  if (!confirm(`Remove this ${ideaKinds[it.kind].toLowerCase()} from "${idea.title}"?`)) return;
+  if (it.photo) deletePhotoFile(it.photo);
+  idea.items = idea.items.filter((x) => x !== it);
+  scheduleSave();
+  renderCapture();
+  renderShorts();
+  renderStationClips();
+}
+
+function moveIdeaItem(idea, it, by) {
+  const i = idea.items.indexOf(it), j = i + by;
+  if (j < 0 || j >= idea.items.length) return;
+  [idea.items[i], idea.items[j]] = [idea.items[j], idea.items[i]];
+  scheduleSave();
+  renderCapture();
+  renderShorts();
+}
+
+const ideaItemTime = (it) => {
+  const d = vodEntry(it.file)?.duration;
+  return it.kind === 'clip' ? `${fmtTime(it.t, d)}–${fmtTime(it.end, d)} (${Math.round(it.end - it.t)} s)` : fmtTime(it.t, d);
+};
+const vodCredit = (file) => {
+  const v = vodEntry(file) || {};
+  const creator = state.creators.find((c) => c.id === v.creator);
+  return [creator?.name || v.author || 'My VOD', /^\d{4}-\d{2}-\d{2}/.exec(file)?.[0]].filter(Boolean).join(' · ');
+};
+
+// Play a clip (or show a screenshot's frame) in the player; from the Shorts tab, in VOD review.
+async function playIdeaItem(it) {
+  if (state.page !== 'vod' && state.page !== 'stations') await setView('vod');
+  await playRange(it.file, it.t, it.kind === 'clip' ? it.end : null);
+}
+
+function toggleCapture() {
+  capture.open = !capture.open;
+  renderCapture();
+  renderDraft();
+  if (capture.open && vodTabs()) setVodTab('ts');
+}
+
+function closeCapture() {
+  if (!capture.open) return;
+  capture.open = false;
+  renderCapture();
+  renderDraft();
+}
+
+function setCaptureIn() {
+  if (!vod.file) return;
+  if (!capture.open) toggleCapture();
+  capture.in = round1(vodTime());
+  if (capture.out != null && capture.out <= capture.in) capture.out = null;
+  renderCapture();
+}
+
+function setCaptureOut() {
+  if (!vod.file) return;
+  if (!capture.open) toggleCapture();
+  capture.out = round1(vodTime());
+  if (capture.in != null && capture.in >= capture.out) capture.in = null;
+  renderCapture();
+}
+
+function saveCaptureClip() {
+  const idea = activeIdea();
+  const text = $('cap-text').value.trim();
+  if (!idea || capture.in == null || capture.out == null) return;
+  if (!text) return $('cap-text').focus();
+  idea.items.push({ id: newId(), kind: 'clip', file: vod.file, t: capture.in, end: capture.out, text });
+  capture.in = capture.out = null;
+  $('cap-text').value = '';
+  scheduleSave();
+  setSaveState('Clip saved to ' + idea.title);
+  renderCapture();
+}
+
+// The frame at the current time, full size, from the video file (the server's ffmpeg).
+async function saveCaptureShot() {
+  const idea = activeIdea();
+  const text = $('cap-text').value.trim();
+  if (!idea || !vod.file || capture.busy) return;
+  if (!text) return $('cap-text').focus();
+  vodPause();
+  const file = vod.file, t = round1(vodTime());
+  capture.busy = true;
+  renderCapture();
+  try {
+    setSaveState('Saving screenshot…');
+    const res = await fetch('api/frame', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ file, t }) });
+    const j = await res.json();
+    if (!res.ok) throw new Error(j.error || res.statusText);
+    idea.items.push({ id: newId(), kind: 'shot', file, t, text, photo: j.file });
+    if ($('cap-text').value.trim() === text) $('cap-text').value = '';
+    scheduleSave();
+    setSaveState('Screenshot saved to ' + idea.title);
+  } catch (e) {
+    setSaveState('Screenshot failed: ' + e.message, true);
+  } finally {
+    capture.busy = false;
+    renderCapture();
+  }
+}
+
+// The capture panel under the player: the Short idea, In / Out, the point, and the idea's items.
+function renderCapture() {
+  const el = $('short-capture');
+  $('vod-shorts').classList.toggle('active', capture.open);
+  $('vod-shorts').hidden = state.readOnly;
+  el.hidden = !capture.open || state.readOnly || (state.page !== 'vod' && state.page !== 'stations');
+  if (el.hidden) return;
+  if (capture.file !== vod.file) Object.assign(capture, { file: vod.file, in: null, out: null }); // another VOD
+  const sel = $('cap-short');
+  sel.innerHTML = '';
+  sel.add(new Option('— choose a Short idea —', ''));
+  for (const s of [...shortIdeas()].reverse()) sel.add(new Option(`${s.title} (${s.items.length})`, s.id));
+  const idea = activeIdea();
+  sel.value = idea?.id || '';
+  $('cap-in').textContent = 'In ' + (capture.in != null ? fmtTime(capture.in) : '—');
+  $('cap-out').textContent = 'Out ' + (capture.out != null ? fmtTime(capture.out) : '—');
+  const clipReady = capture.in != null && capture.out != null;
+  $('cap-clip').disabled = !idea || !clipReady || !vod.file;
+  $('cap-shot').disabled = !idea || !vod.file || capture.busy;
+  $('cap-shot').textContent = capture.busy ? 'Saving…' : '📷 Save screenshot';
+  $('cap-hint').textContent = !idea ? 'Choose or make a Short idea first.' : !vod.file ? 'Play a clip first.' : !clipReady ? 'A clip: set In and Out (I / O).' : '';
+
+  const list = $('cap-items');
+  list.innerHTML = '';
+  for (const it of idea?.items || []) {
+    const li = document.createElement('li');
+    li.innerHTML = '<span class="ts"></span><span class="name"></span><button title="Remove">×</button>';
+    li.querySelector('.ts').textContent = (it.kind === 'shot' ? '📷 ' : '▶ ') + ideaItemTime(it);
+    li.querySelector('.name').textContent = it.text;
+    li.title = `${ideaKinds[it.kind]} from ${vodCredit(it.file)}: click to ${it.kind === 'clip' ? 'play it' : 'go to it'}`;
+    li.classList.toggle('other-vod', it.file !== vod.file);
+    li.onclick = () => playIdeaItem(it);
+    li.querySelector('button').onclick = (e) => {
+      e.stopPropagation();
+      removeIdeaItem(idea, it);
+    };
+    list.appendChild(li);
+  }
+}
+
+// Stations: the selected station's Short ideas (click one to capture into it) and a new one.
+function renderStationShorts(p) {
+  const el = $('st-shorts');
+  el.innerHTML = '';
+  el.hidden = !p || state.readOnly;
+  if (el.hidden) return;
+  for (const s of shortIdeas().filter((s) => s.map === state.currentId && s.poi === p.id)) {
+    const b = document.createElement('button');
+    b.className = 'st-short' + (s.id === capture.active ? ' active' : '');
+    b.textContent = `${s.title} (${s.items.length})`;
+    b.title = s.id === capture.active ? 'New clips and screenshots go to this Short idea' : 'Capture into this Short idea';
+    b.onclick = () => setActiveIdea(s.id);
+    el.appendChild(b);
+  }
+  const add = document.createElement('button');
+  add.textContent = '＋ Short idea for this station';
+  add.title = 'A new Short idea about this station: the clips and screenshots you save go to it';
+  add.onclick = () => createShortIdea(p);
+  el.appendChild(add);
+}
+
+// The Shorts tab: each Short idea with its clips and screenshots, in order.
+function renderShortIdeas() {
+  const ideas = [...shortIdeas()].reverse();
+  $('si-count').textContent = plural(ideas.length, 'Short idea');
+  const rows = $('si-list');
+  rows.innerHTML = '';
+  for (const idea of ideas) rows.appendChild(shortIdeaRow(idea));
+  if (!ideas.length) {
+    const empty = document.createElement('div');
+    empty.className = 'fx-empty';
+    empty.textContent = 'No Short ideas yet: make one here, or from a station in Stations.';
+    rows.appendChild(empty);
+  }
+}
+
+function shortIdeaRow(idea) {
+  const row = document.createElement('div');
+  row.className = 'pk-match si-idea' + (idea.shortCreated ? ' reviewed' : '') + (idea.id === capture.active ? ' active' : '');
+  if (idea.map) row.appendChild(pickImg(PICK_STEPS[0].img(idea.map), mapName(idea.map), 'pk-map'));
+  else row.appendChild(Object.assign(document.createElement('span'), { className: 'pk-map pk-noimg', textContent: 'No map' }));
+  const main = document.createElement('div');
+  main.className = 'pk-main';
+  const title = document.createElement('input');
+  title.className = 'si-title';
+  title.value = idea.title;
+  title.readOnly = state.readOnly;
+  title.onchange = () => {
+    idea.title = title.value.trim() || idea.title;
+    scheduleSave();
+    renderCapture();
+  };
+  const station = idea.poi && state.data.maps[idea.map]?.pois?.find((q) => q.id === idea.poi);
+  const sub = document.createElement('div');
+  sub.className = 'pk-sub';
+  sub.textContent = [idea.map && mapName(idea.map), station && stationTitle(station), idea.made,
+    plural(idea.items.filter((x) => x.kind === 'clip').length, 'clip'), plural(idea.items.filter((x) => x.kind === 'shot').length, 'screenshot')]
+    .filter(Boolean).join(' · ');
+  main.append(title, sub);
+
+  const items = document.createElement('div');
+  items.className = 'si-items';
+  idea.items.forEach((it, i) => {
+    const r = document.createElement('div');
+    r.className = 'si-item';
+    r.title = it.kind === 'clip' ? 'Play the clip' : 'Go to this frame';
+    r.onclick = () => playIdeaItem(it);
+    if (it.photo) {
+      const img = Object.assign(document.createElement('img'), { className: 'si-thumb', src: photoUrl(it.photo), alt: '', loading: 'lazy' });
+      img.onclick = (e) => {
+        e.stopPropagation();
+        openLightbox(it.photo);
+      };
+      r.appendChild(img);
+    } else r.appendChild(Object.assign(document.createElement('span'), { className: 'si-thumb si-clip', textContent: '▶' }));
+    const body = document.createElement('div');
+    body.className = 'si-body';
+    const head = document.createElement('div');
+    head.className = 'si-head';
+    head.textContent = `${i + 1}. ${ideaKinds[it.kind]} ${ideaItemTime(it)} · ${vodCredit(it.file)}`;
+    const text = document.createElement('textarea');
+    text.rows = 2;
+    text.value = it.text;
+    text.readOnly = state.readOnly;
+    text.placeholder = it.kind === 'clip' ? 'The point this clip makes' : 'What to explain at this pause';
+    text.onclick = (e) => e.stopPropagation();
+    text.oninput = () => {
+      it.text = text.value;
+      scheduleSave();
+    };
+    body.append(head, text);
+    r.appendChild(body);
+    if (!state.readOnly) {
+      const tools = document.createElement('div');
+      tools.className = 'si-tools';
+      for (const [label, title, fn] of [['↑', 'Earlier in the Short', () => moveIdeaItem(idea, it, -1)],
+        ['↓', 'Later in the Short', () => moveIdeaItem(idea, it, 1)], ['×', 'Remove', () => removeIdeaItem(idea, it)]]) {
+        const b = document.createElement('button');
+        b.textContent = label;
+        b.title = title;
+        b.onclick = (e) => {
+          e.stopPropagation();
+          fn();
+        };
+        tools.appendChild(b);
+      }
+      r.appendChild(tools);
+    }
+    items.appendChild(r);
+  });
+  if (!idea.items.length) items.appendChild(Object.assign(document.createElement('div'), { className: 'si-none',
+    textContent: 'No clips yet: open a VOD (VOD Review or Stations), choose this idea under the player, and save clips and screenshots.' }));
+  main.appendChild(items);
+
+  const side = document.createElement('div');
+  side.className = 'si-side';
+  if (!state.readOnly) {
+    const use = document.createElement('button');
+    use.className = 'pk-done' + (idea.id === capture.active ? ' active' : '');
+    use.textContent = idea.id === capture.active ? '● Capturing' : 'Capture into';
+    use.title = idea.id === capture.active ? 'New clips and screenshots go here' : 'Make this the idea new clips and screenshots go to';
+    use.onclick = () => setActiveIdea(idea.id === capture.active ? null : idea.id);
+    const done = document.createElement('button');
+    done.className = 'pk-done' + (idea.shortCreated ? ' active' : '');
+    done.textContent = idea.shortCreated ? '✓ Created' : 'Mark created';
+    done.title = idea.shortCreated ? `Short created ${idea.shortCreated}: click to undo` : 'I made this Short';
+    done.onclick = () => {
+      if (idea.shortCreated) delete idea.shortCreated;
+      else idea.shortCreated = new Date().toLocaleDateString('sv');
+      scheduleSave();
+      renderShorts();
+    };
+    const del = document.createElement('button');
+    del.className = 'pk-done';
+    del.textContent = 'Delete';
+    del.onclick = () => deleteShortIdea(idea);
+    side.append(use, done, del);
+  }
+  row.append(main, side);
+  return row;
+}
+
 const vodNavButton = () => document.querySelector('#view-nav [data-view="vod"]');
 
 async function setView(view) {
-  if (!['drills', 'maps', 'matches', 'shorts', 'vod'].includes(view) || (view === 'vod' && vodNavButton().hidden)) view = 'maps';
+  if (!['drills', 'maps', 'matches', 'shorts', 'stations', 'vod'].includes(view)
+    || (['vod', 'stations'].includes(view) && vodNavButton().hidden)) view = 'maps';
   state.page = view;
   localStorage.setItem('view', view);
   for (const b of document.querySelectorAll('#view-nav [data-view]')) b.classList.toggle('active', b.dataset.view === view);
@@ -3684,14 +4337,22 @@ async function setView(view) {
   if (view === 'drills') renderDrills();
   if (view === 'matches') renderMatches();
   if (view === 'shorts') renderShorts();
-  await toggleVodPanel(view === 'vod');
+  // Stations: the same player, with the selected station's Defends in place of the VOD's timestamps.
+  const stations = view === 'stations';
+  $('station-col').hidden = !stations;
+  $('vod-ts-col').hidden = stations; // the form column stays: Check and Shorts open there
+  // An untouched form from VOD review (not a Defend) would sit in Stations' form column.
+  if (stations && vod.draft && !isDefend(vod.draft.editing) && !draftDirty()) discardDraft();
+  if (stations && settings().hiddenTypes.includes('cashout_station')) setTypeVisible('cashout_station', true);
+  renderStationClips();
+  await toggleVodPanel(view === 'vod' || stations);
   if ($('stage').hidden === false) mapShown();
 }
 
 // iPhone held upright: VOD review shows the video on top and the map or the
 // timestamps (with the draft) below it, in tabs.
 const portrait = matchMedia('(orientation: portrait) and (max-width: 820px)');
-const vodTabs = () => portrait.matches && state.page === 'vod';
+const vodTabs = () => portrait.matches && (state.page === 'vod' || state.page === 'stations');
 
 function setVodTab(tab) {
   document.body.dataset.vodTab = tab;
@@ -3785,14 +4446,14 @@ function loadVod(file) {
       state.data.vods[file] = { map: mapId, timestamps: imported };
       scheduleSave();
     }
-    if (mapId !== state.currentId) selectMap(mapId);
+    if (mapId !== state.currentId && state.page !== 'stations') selectMap(mapId);
   }
   renderVod();
   return true;
 }
 
 function vodMapChanged(id) {
-  if (state.readOnly) return;
+  if (state.readOnly || state.page === 'stations') return;
   const entry = vod.file && vodEntry(vod.file);
   if (entry && entry.map !== id) {
     entry.map = id;
@@ -3909,6 +4570,10 @@ function onVodKey(e) {
     seekBy(e.key === 'ArrowLeft' ? -step : step);
   } else if (state.readOnly) {
     return;
+  } else if ((e.key === 'i' || e.key === 'I') && !mod) setCaptureIn(); // a Short's clip
+  else if ((e.key === 'o' || e.key === 'O') && !mod) setCaptureOut();
+  else if (state.page === 'stations') {
+    return;
   } else if (e.key === 'Enter' && !mod && vodPaused()) {
     ensureDraft();
     $('draft-text').focus();
@@ -3921,7 +4586,8 @@ function onVodKey(e) {
 // ------- draft
 
 function ensureDraft() {
-  if (vod.draft || !vod.file || !vodPaused() || !vodLoaded()) return renderDraft();
+  // Stations only opens Defends (Check), no new timestamps.
+  if (vod.draft || !vod.file || !vodPaused() || !vodLoaded() || state.page === 'stations') return renderDraft();
   vod.draft = newDraft(vodTime());
   renderDraft();
 }
@@ -3955,6 +4621,7 @@ function editTimestamp(ts) {
   if (vod.draft?.editing === ts) return seekTo(ts.t);
   if (!okToDiscard()) return;
   discardDraft();
+  capture.open = false;
   vodPause();
   seekTo(ts.t);
   vod.draft = {
@@ -4165,6 +4832,8 @@ function renderVod() {
   renderVodTime();
   renderTsList();
   renderDraft();
+  renderCapture();
+  renderStationClips();
 }
 
 function renderVodTime() {
@@ -4349,8 +5018,12 @@ function markCurrentTs() {
 
 function renderDraft() {
   const d = vod.draft;
-  $('vod-draft').hidden = !d || $('vod-panel').hidden;
-  $('vod-draft-empty').hidden = !!d || state.readOnly || !vod.file;
+  // The Shorts form takes the form's place while it's open.
+  $('vod-draft').hidden = !d || $('vod-panel').hidden || capture.open;
+  $('vod-draft-empty').hidden = !!d || state.readOnly || capture.open || (!vod.file && state.page !== 'stations');
+  $('vod-draft-empty').textContent = state.page === 'stations'
+    ? 'Click Check on a Defend to check its station here, or Shorts to save clips and screenshots.'
+    : 'Pause the video to add a timestamp, or click one to edit it.';
   render(); // an open Defend's predicted station has a ring on the map
   if (!d) return;
   // The description follows the linked icon (e.g. "Drill 001: …") until it's typed over.
@@ -4468,6 +5141,25 @@ function initVod() {
   }
 
   $('vod-close').onclick = () => setView('maps');
+  // A Short idea's clips and screenshots.
+  $('vod-shorts').onclick = toggleCapture;
+  $('no-station').onclick = () => {
+    stationsUi.noStation = !stationsUi.noStation;
+    if (stationsUi.noStation && state.selectedPoi) selectPoi(null); // renders the list
+    else renderStationClips();
+  };
+  $('cap-close').onclick = closeCapture;
+  $('cap-short').onchange = (e) => setActiveIdea(e.target.value);
+  $('cap-new').onclick = () => createShortIdea(state.page === 'stations' && state.selectedPoi?.type === 'cashout_station' ? state.selectedPoi : null);
+  $('cap-in').onclick = setCaptureIn;
+  $('cap-out').onclick = setCaptureOut;
+  $('cap-clip').onclick = saveCaptureClip;
+  $('cap-shot').onclick = saveCaptureShot;
+  $('cap-text').onkeydown = (e) => {
+    if (e.key === 'Enter' && !$('cap-clip').disabled) saveCaptureClip();
+    if (e.key === 'Escape') e.target.blur();
+  };
+  $('si-new').onclick = () => createShortIdea();
   $('vod-refresh').onclick = refreshVods;
   $('vod-add-yt').onclick = addYoutubeVod;
   $('vod-creator').onchange = (e) => {

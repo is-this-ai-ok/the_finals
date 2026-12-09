@@ -33,7 +33,8 @@ spawns `sp<n>` and the zones, as in the app) and `photos/` (the user's clue-mome
   - `[you: Mato 1:29:59]`: the user said it (their note on that VOD's Defend); `photo` when
     there's one in `photos/`. VOD short names: Mato = MatoTM `2026-12-03_twitch_2948315636`,
     Appoh `2026-11-22_twitch_2937768620`, Perzzon `2026-11-25_twitch_2940202040`, impieux
-    `2026-12-03_twitch_2948184012`, carnifexGG `2026-12-04_twitch_2948777350`.
+    `2026-12-03_twitch_2948184012`, carnifexGG `2026-12-04_twitch_2948777350`, commit
+    (lycommit) `2026-12-01_yt_bZsmUqUAiNw`.
   - `[data]`: counted from the linked timestamps (`station.py evidence`).
   - `[mine]`: Claude's reading of a frame or an inference: **not confirmed**; the user's
     answers confirm or correct it.
@@ -96,9 +97,17 @@ of one VOD and repeated the same mistakes across maps.
    answer that confirms one moves it into the zone / landmark / station entries as `[you: …]`;
    one that contradicts it removes it.
 4. Add new stations (the user links Defends to new icons) to the map's station table, and make
-   a fresh `stations.jpg` if many changed (see `general.md` → "Tools").
-5. Add a line to the score log below.
-6. Tell the user what was learned, briefly, and what's still unclear (questions for them).
+   a fresh `stations.jpg` **whenever a station was added or moved** (see `general.md` →
+   "Tools"): the predictors number stations from it, and a missing icon can't be picked.
+5. **What could the predictors do better?** For every miss, and every right answer with a
+   badly placed spot (`at` far from the actual icon), find what in the frames or the process
+   led to it (an assumed anchor, a zone read wrong, mixed frames, the scale, a cross-check
+   explained away, a far sign taken for ours). Turn the patterns into concrete, testable changes
+   to the predictor's steps (`.claude/agents/station-predictor.md`) and to `general.md`, and
+   make them.
+6. Add a line to the score log below.
+7. Tell the user what was learned, what changed in the predictor's steps, briefly, and what's
+   still unclear (questions for them).
 
 ## Score log
 
@@ -113,3 +122,16 @@ of one VOD and repeated the same mistakes across maps.
 | 2026-12-07 | · Galaxy Estates | 30 | 13 | 10 of 17 misses at new S13–S19 |
 | 2026-12-07 | · Nozomi-Citadel | 15 | 3 | Perzzon 1 of 10; scale was 12 u/m, really ~14 |
 | 2026-12-07 | · Fortune Stadium | 2 | 0 | first map.md |
+| 2026-12-08 | · Fortune Stadium round 1 (Appoh R1, impieux R2 + Final) | 8 | 6 | sure 2/2, likely 1/1, zone only 1/2, guess 2/3; both "none" right but ✕ 48 / 71 m off; scale 16.4 u/m |
+| 2026-12-08 | · Fortune Stadium round 2 (Appoh R2 + Final, Perzzon R1) | 8 | 6 | likely 3/3, guess 3/5; zone 8/8; both misses' runner-up right (S3, "none" = new S14); ✕ 13 / 17 m off |
+| 2026-12-08 | · Galaxy Estates (Appoh, impieux, carnifexGG; 12 old "none"s from 12-06) | 12 | 6 | sure 1/1, likely 2/3, zone only 2/3, guess 1/5; 6 right at new S20–S22 (✕ 9–33 m); 4 of 6 misses at icons added after the prediction; scale 8.8 |
+| 2026-12-08 | · Skyway Stadium (Appoh, Perzzon, impieux; 10 old "none"s from 12-06) | 10 | 7 | likely 1/2, zone only 6/8; 7 right at new S21–S25 (✕ 2–66 m); misses S12, S5, S17 (S17 made after the prediction) |
+| 2026-12-08 | · Monaco + Fangwai City (Perzzon, impieux; old "none"s) | 4 | 3 | Monaco 3/3 at new S30, S31 (✕ 42 / 42 / 180 m off); Fangwai "none" → S31, added after the prediction from another Defend |
+| 2026-12-08 | · Fortune Stadium round 3 (Perzzon R2 + Final, Appoh R1 2:55) | 10 | 7 | likely 4/6, zone only 1/1, guess 2/3; zone 9/10; 4 "none"s right (new S15, S17; ✕ 31 / 14 m); misses S16 (new; ✕ 36 m, wrong jump pad) and S2 ×2 (runner-up; two SECTOR 6 signs) |
+| 2026-12-08 | · Fortune Stadium round 4 (Perzzon R1 3:34, R2 3:46, Final 3:58) | 12 | 10 | likely 7/8, zone only 1/1, guess 2/3; zone 11/12; 2 "none"s right (new S18, ✕ 15 m); misses S2 (runner-up; S13 a third time) and S12 at 3:42:54 (S7, ✕ 172 m: distance read off a teammate's label) |
+| 2026-12-09 | · Nozomi-Citadel (commit R1, R2, Final) | 11 | 10 | rescored after the twin merge (old S12 into S7, S13 into S9; 7/11 before): likely 4/4, zone only 4/4, guess 2/3; S11 at 9:35:26 ✕ 85 m off: zone carried over a redeploy, S11's billboard seen but not matched; scale 14.2 |
+| 2026-12-09 | · Bernal round 1 (commit R1, R2, Final) | 8 | 5 | likely 2/2, zone only 1/1, guess 2/5; zone 8/8; 2 "none"s right (new S16, S17; ✕ 44 / 0 m); 3 misses all runner-up (S2, S8, S14; ✕ 44 / 31 / 16 m), all from map-image anchors on repeated features; S11 = Suspended Structures; scale 14.2 (n=1) |
+| 2026-12-09 | · Las Vegas round 1 (Appoh R1, R2, Final) | 8 | 3 | likely 0/1, guess 3/7; zone 7/8; 3 misses at new S18, S19, S21 (✕ 37 / 35 / 1 m), 2 runner-up right (S4, S3; ✕ 37 / 25 m); "none" right at new S20 (✕ 12 m); scale 14.7 u/m |
+| 2026-12-09 | · Kyoto round 1 (Perzzon, Appoh, impieux R1) | 10 | 10 | all "none" (no icons; new S1–S7), all guess; ✕ 0–181 m off, only S6 placed right (red pavilion); scale assumed 4.5–5 u/m, really 2.7; pagoda distances judged 3–7× short |
+| 2026-12-09 | · SYS-HORIZON round 1 (Perzzon R1, R2, Final) | 9 | 9 | all "none" (no icons; new S1–S7); sure 1/1, likely 1/1, zone only 1/1, guess 6/6; zone 4/9; ✕ 19–155 m (7 over 45 m): map 180° off, scale assumed 11–12 (really ~19), a pinned VAULT marker read as a bearing; scale 18.9 |
+| 2026-12-09 | · Seoul round 1 (commit R2 6:04, R2 11:36, carnifexGG R1 2:34) | 9 | 9 | all "none" (no icons; new S1–S6); guess 9/9; zone 5/9; ✕ 14–186 m (median 105): colour-matched anchors on the pre-rework image, "아파트 101" read as Apartments, 2:41 copied 2:35's spot; scale 14.2 (11 assumed) |

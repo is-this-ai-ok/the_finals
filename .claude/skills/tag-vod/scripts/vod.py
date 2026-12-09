@@ -10,6 +10,9 @@
                                exits 1 if a check fails
   vod.py merge TAGS.json URL   add the VOD to app/data/map-data.json (refuses if it already has
                                timestamps)
+  vod.py merge TAGS.json FILE [CREATOR]
+                               the same for the user's own screen recording, a video in vod_review/
+                               (source 'recording', key = its file name; CREATOR: a logo's name)
   vod.py update TAGS.json KEY [--dry-run]
                                add a tagging pass to a VOD that's already in map-data.json (KEY:
                                its id there): each match is found by its existing Start, which
@@ -38,6 +41,7 @@ URL: a twitch.tv/videos/<id> or YouTube (watch / live / youtu.be) link.
 Twitch VODs are saved as vod_review/<upload date>_twitch_<id>.mp4 and reviewed from that file
 (source 'twitch'). YouTube VODs go to vod_review/youtube/source/<id>.mp4 (only for tagging; the
 app plays the YouTube embed) and get the key <date added>_yt_<id> (source 'youtube').
+The user's own recordings are linked into vod_review/ as <date>_rec_<time>.mp4 (source 'recording').
 """
 import collections, datetime, json, os, re, subprocess, sys, urllib.request
 
@@ -199,7 +203,7 @@ def cmd_check(keys):
     data = json.load(open(DATA))
     vods = data.get('vods') or {}
     changed = False
-    for key in keys or [k for k, v in vods.items() if v.get('source') in ('twitch', 'youtube')]:
+    for key in keys or [k for k, v in vods.items() if v.get('source') in ('twitch', 'youtube', 'recording')]:
         v = vods.get(key)
         if not v:
             sys.exit(key + ' is not in map-data.json')
@@ -263,7 +267,7 @@ def cmd_variants(keys, dry):
     vods = data.get('vods') or {}
     fmt = lambda s: f'{int(s) // 3600}:{int(s) % 3600 // 60:02d}:{int(s) % 60:02d}'
     n = 0
-    for key in keys or [k for k, v in vods.items() if v.get('source') in ('twitch', 'youtube')]:
+    for key in keys or [k for k, v in vods.items() if v.get('source') in ('twitch', 'youtube', 'recording')]:
         v = vods.get(key)
         if not v:
             sys.exit(key + ' is not in map-data.json')
@@ -436,8 +440,18 @@ def write_data(data):
     os.replace(tmp, DATA)
 
 
-def cmd_merge(tags_file, url):
-    i = info(url)
+def recording_info(path, creator):
+    """merge's info() for the user's own screen recording, already in vod_review/."""
+    path = os.path.abspath(path)
+    if os.path.dirname(path) != VOD_DIR:
+        sys.exit('put the recording in vod_review/ first (a hard link is enough): ' + path)
+    key = os.path.basename(path)
+    return {'source': 'recording', 'url': None, 'title': os.path.splitext(key)[0], 'author': creator,
+            'login': creator, 'authorUrl': None, 'key': key, 'file': path}
+
+
+def cmd_merge(tags_file, url, creator=None):
+    i = recording_info(url, creator or '') if os.path.isfile(url) else info(url)
     tags = json.load(open(tags_file))
     data = json.load(open(DATA))
     errs, _ = check(tags['matches'], data['maps'])
@@ -467,9 +481,12 @@ def cmd_merge(tags_file, url):
             fin['result'] = m['result']
         ts.append(fin)
     ts.sort(key=lambda x: x['t'])
-    entry = {'source': i['source'], i['source']: i['url'], 'name': i['title'], 'author': i['author'],
+    entry = {'source': i['source'], 'name': i['title'], 'author': i['author'],
              'authorUrl': i['authorUrl'], 'creator': creator_id(i), 'map': tags['matches'][0]['map'] if tags['matches'] else None,
              'duration': r1(length), 'timestamps': ts}
+    if i['url']:
+        entry[i['source']] = i['url']
+    entry = {k: x for k, x in entry.items() if x is not None}
     data.setdefault('vods', {})[i['key']] = entry
     write_data(data)
     print(f'{i["key"]}: {len(tags["matches"])} matches, {len(ts)} timestamps -> {os.path.relpath(DATA, ROOT)}')
@@ -618,8 +635,8 @@ def main():
         {'probe': cmd_probe, 'download': cmd_download, 'avatar': cmd_avatar}[cmd](args[0])
     elif cmd == 'combine' and len(args) >= 2:
         cmd_combine(args[0], args[1:])
-    elif cmd == 'merge' and len(args) == 2:
-        cmd_merge(args[0], args[1])
+    elif cmd == 'merge' and len(args) in (2, 3):
+        cmd_merge(*args)
     elif cmd == 'update' and len(args) in (2, 3):
         cmd_update(args[0], args[1], '--dry-run' in args[2:])
     elif cmd == 'check':

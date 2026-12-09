@@ -28,7 +28,8 @@ const MAX_PHOTO_BYTES = 15 * 1024 * 1024;
 // else's YouTube video (`source: 'youtube'`), with "Start" / "Finish" timestamps
 // around each match; its key is "<date added>_yt_<video id>". A creator's Twitch
 // VOD is downloaded into vod_review/ instead (`source: 'twitch'`, `twitch` link),
-// with the same Start / Finish timestamps.
+// with the same Start / Finish timestamps. So is the user's own long screen
+// recording tagged that way (`source: 'recording'`).
 const VOD_DIR = path.join(APP_DIR, '..', 'vod_review');
 // Content creators' logos, <creator id>.png (used by the map-my-vod skill).
 const LOGO_DIR = path.join(VOD_DIR, 'logos');
@@ -160,7 +161,7 @@ function writeVodTxts(vods) {
       .sort((a, b) => a.t - b.t)
       .map((ts) => `${fmtTimestamp(ts.t, v.duration)} ${(ts.text || '').replace(/\s+/g, ' ').trim()}`);
     // A creator's VOD (YouTube or Twitch) has its own Start / Finish timestamps.
-    const head = ['youtube', 'twitch'].includes(v.source) ? [] : [`${fmtTimestamp(0, v.duration)} Start`];
+    const head = ['youtube', 'twitch', 'recording'].includes(v.source) ? [] : [`${fmtTimestamp(0, v.duration)} Start`];
     const txt = [...head, ...lines].join('\n') + '\n';
     const out = vodTxtPath(file);
     let current = null;
@@ -367,6 +368,28 @@ function staleTab(req) {
 }
 const STALE_ERROR = JSON.stringify({ error: 'The data was updated (from GitHub or a script) since this page loaded. Reload the page.' });
 
+const run = (cmd, args, timeout) =>
+  new Promise((resolve, reject) =>
+    execFile(cmd, args, { timeout, maxBuffer: 4 * 1024 * 1024 }, (err, stdout, stderr) =>
+      err ? reject(new Error((stderr || err.message).trim().split('\n').pop())) : resolve(stdout)));
+
+// A frame of a VOD at `t` seconds, full size, saved as a photo (a Short's screenshot). From the
+// video in vod_review/ (a downloaded YouTube VOD's `local` copy), else the YouTube stream (yt-dlp).
+async function grabFrame(key, t) {
+  const v = readData().vods?.[key];
+  if (!v) throw new Error('unknown VOD ' + key);
+  const local = [v.local, key].filter(Boolean).map((f) => safeJoin(VOD_DIR, f)).find((f) => f && fs.existsSync(f));
+  let input = local;
+  if (!input) {
+    if (!v.youtube) throw new Error('no video file in vod_review/ for ' + key);
+    input = (await run('yt-dlp', ['-g', '-f', 'bv*[height<=1080]/b', v.youtube], 60000)).trim().split('\n')[0];
+  }
+  const file = Date.now().toString(36) + Math.random().toString(36).slice(2, 7) + '.jpg';
+  fs.mkdirSync(PHOTO_DIR, { recursive: true });
+  await run('ffmpeg', ['-v', 'error', '-ss', String(t), '-i', input, '-frames:v', '1', '-q:v', '2', '-y', path.join(PHOTO_DIR, file)], 90000);
+  return file;
+}
+
 // Title and channel of a YouTube video, from its public oEmbed endpoint.
 async function youtubeInfo(url) {
   const res = await fetch('https://www.youtube.com/oembed?format=json&url=' + encodeURIComponent(url));
@@ -457,6 +480,26 @@ const server = http.createServer((req, res) => {
       fs.mkdirSync(PHOTO_DIR, { recursive: true });
       fs.writeFileSync(path.join(PHOTO_DIR, file), Buffer.concat(chunks));
       send(res, 200, JSON.stringify({ file }));
+    });
+    return;
+  }
+
+  // { file: VOD key, t } -> { file: photo }
+  if (pathname === '/api/frame' && req.method === 'POST') {
+    let body = '';
+    req.on('data', (c) => (body += c));
+    req.on('end', () => {
+      let q;
+      try {
+        q = JSON.parse(body);
+        if (typeof q.file !== 'string' || !Number.isFinite(q.t) || q.t < 0) throw new Error('needs file and t');
+      } catch (e) {
+        return send(res, 400, JSON.stringify({ error: e.message }));
+      }
+      grabFrame(q.file, q.t).then(
+        (file) => send(res, 200, JSON.stringify({ file })),
+        (e) => send(res, 500, JSON.stringify({ error: e.message })),
+      );
     });
     return;
   }

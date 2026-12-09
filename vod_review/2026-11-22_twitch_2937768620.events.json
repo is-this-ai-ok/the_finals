@@ -1809,12 +1809,6 @@
      "why": "popup"
     },
     {
-     "t": 14768,
-     "end": 14813,
-     "type": "cashout_attack",
-     "why": "near station ($18,000, ~13-22 m)"
-    },
-    {
      "t": 14782,
      "type": "team_opened_vault",
      "why": "popup"

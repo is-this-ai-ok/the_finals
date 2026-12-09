@@ -28,6 +28,7 @@
         <button data-view="drills" title="Drills you're practicing">Drills</button>
         <button data-view="maps" title="Map markers">Maps</button>
         <button data-view="matches" title="Pick a creator's match to review, by map and loadout">Matches</button>
+        <button data-view="stations" title="Cashout Defends at the station you click on the map">Stations</button>
         <button data-view="shorts" title="Timestamps marked interesting: candidates for a Short">Shorts</button>
         <button data-view="vod" title="Review a VOD next to the map (R)">VOD Review</button>
         <!-- Commits the review data to GitHub (the Mac and the iPhone sync through it). -->
@@ -131,6 +132,8 @@
       <div class="needle"></div>
       <span>N</span>
     </div>
+    <!-- Stations: the Defends predicted at no station icon, fixed under the compass. -->
+    <button id="no-station" hidden><img alt="" /><span class="count"></span></button>
     <div id="loading" hidden>Loading…</div>
     <!-- Photos of the selected POI and its secondary icons. Uploads go to the
          selected item (the POI, or the selected secondary icon). -->
@@ -193,6 +196,12 @@
   <main id="shorts-view" hidden>
     <div class="fx-board pk-board">
       <h1 class="fx-title"><span>Shorts</span></h1>
+      <!-- Short ideas: the clips and screenshots a Short is built from, in its order. -->
+      <div class="pk-list-head">
+        <h2 class="fx-sub" id="si-count"></h2>
+        <button id="si-new" class="pk-done edit-only" title="Start a new Short idea">＋ New Short idea</button>
+      </div>
+      <div class="pk-list si-list" id="si-list"></div>
       <div class="pk-list-head">
         <h2 class="fx-sub" id="sh-count"></h2>
         <label class="pk-hide"><input type="checkbox" id="sh-hide-created" /> Hide created</label>
@@ -225,6 +234,7 @@
       <button data-seek="3" title="Forward 3 s (Shift → or ⌃⌘→)">3 ›</button>
       <button data-seek="10" title="Forward 10 s (→)">10 »</button>
       <button id="vod-new" class="edit-only" title="New timestamp at the current time (closes the one being edited)">＋ New</button>
+      <button id="vod-shorts" class="edit-only" title="Save clips and screenshots for a Short (opens the form on the left)">✂ Shorts</button>
       <span id="vod-time" class="mono"></span>
     </div>
 
@@ -238,6 +248,28 @@
          list doesn't move as the form grows and shrinks. -->
     <div id="vod-lower">
       <div id="vod-edit-col">
+        <!-- A Short idea's clips and screenshots, captured from the video (VOD review and Stations).
+             Opened with the Shorts button; it takes the form's place on the left. -->
+        <div id="short-capture" class="edit-only" hidden>
+          <div class="row">
+            <span class="draft-label">Short</span>
+            <select id="cap-short" title="The Short idea new clips and screenshots go to"></select>
+            <button id="cap-new" title="New Short idea">＋ New</button>
+            <button id="cap-close" title="Close the Shorts form">×</button>
+          </div>
+          <div class="row">
+            <button id="cap-in" class="ts" title="The clip starts at the current time (I)"></button>
+            <button id="cap-out" class="ts" title="The clip ends at the current time (O)"></button>
+            <input id="cap-text" type="text" placeholder="The point it makes in the Short" />
+          </div>
+          <div class="row">
+            <button id="cap-clip" class="primary" title="Save the clip In → Out to the Short idea">Save clip</button>
+            <button id="cap-shot" class="server-only" title="Save the current frame to the Short idea, to pause on it and explain">📷 Save screenshot</button>
+            <span id="cap-hint" class="hint"></span>
+          </div>
+          <ul id="cap-items" class="dist-list ts-list"></ul>
+        </div>
+
         <!-- Holds the form's place while the video plays (no draft then). -->
         <div id="vod-draft-empty" hidden>Pause the video to add a timestamp, or click one to edit it.</div>
         <div id="vod-draft" hidden>
@@ -291,6 +323,14 @@
         <h2 class="vod-ts-head">Timestamps <span id="ts-count" class="pill"></span></h2>
         <ul id="ts-list" class="dist-list ts-list"></ul>
         <p class="hint" id="vod-file-hint" hidden></p>
+      </div>
+
+      <!-- Stations: every Cashout Defend linked to the station selected on the map, from all VODs. -->
+      <div id="station-col" hidden>
+        <h2 class="vod-ts-head"><span id="st-title">Cashout Defends</span> <span id="st-count" class="pill"></span></h2>
+        <div class="row" id="st-shorts"></div>
+        <p class="hint" id="st-hint"></p>
+        <ul id="st-list" class="dist-list ts-list"></ul>
       </div>
     </div>
   </aside>

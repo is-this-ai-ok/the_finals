@@ -57,6 +57,15 @@ voice returns, so silences aren't dead air but the music stays under the voice l
 
 ## Steps
 
+0. **Short idea (from 2026-12-08).** The user plans a Short in the app as a Short idea:
+   `map-data.json` `shorts[]` = `{ id, title, map, poi (the station, if made from the
+   Stations tab), made, shortCreated?, items }`. `items` are in the Short's order:
+   `{ kind: 'clip', file (VOD key), t, end, text }` or `{ kind: 'shot', file, t, text,
+   photo }`. Times are seconds in that VOD (the app's clock), `text` is the point the
+   clip makes or what to explain at that pause, and `photo` is the full-size frame in
+   `app/data/photos/`. When the user names an idea, start from its items: they're the
+   storyboard (the clips can come from several VODs). Don't ask for times again.
+
 1. **Pick the VOD and spot.** The VOD must be reviewed in the map app (timestamps
    linked to icons in `app/data/map-data.json`) and downloaded by map-my-vod
    (`vod_review/youtube/source/<id>_<start>-<end>.mp4`; if missing, run map-my-vod's

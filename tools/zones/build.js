@@ -124,8 +124,10 @@ for (const [id, cfg] of Object.entries(CONFIG)) {
   // Only ever rotate the Ape Squad image by multiples of 90°. A few images are
   // themselves tilted (Monaco, Fangwai City); their zones keep the true angle.
   // Exception: align.freeRotation (Kyoto's image is far off any 90° step).
+  // align.rotation overrides it when the official overview itself isn't north-up
+  // (SYS-HORIZON's is upside down: the in-game compass put north at the bottom).
   const north = -tf.theta;
-  m.rotation = normalizeAngle(cfg.align?.freeRotation ? north : Math.round(north / 90) * 90);
+  m.rotation = cfg.align?.rotation ?? normalizeAngle(cfg.align?.freeRotation ? north : Math.round(north / 90) * 90);
   m.northLocked = true;
   m.zones = zones;
   const pts = zones.reduce((n, z) => n + z.polygons.reduce((s, p) => s + p.length, 0), 0);

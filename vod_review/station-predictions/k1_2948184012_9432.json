@@ -1,0 +1,18 @@
+[
+ {"t": 9500, "station": "none", "runner_up": null, "at": [510, 1066],
+  "player": {"t": "2:38:20", "x": 510, "y": 1066, "facing": "ESE (105)", "zone": "Pavilion (west edge; guess)",
+             "anchor": "no confirmed landmark; placed from a fit of the four markers (A-B 262 m at 104 deg, D-B ~150 m, C-D ~190 m) into the map outline at ~2.0 u/m, plus a red five-tier pagoda ~85 m at bearing ~100 from the 2:37:50 roof (taken to be the square Pavilion roof at ~(677,1095)) [mine]"},
+  "why": "Already at the box: impieux carries the box himself (2:38:14-2:38:18) and plugs in; at 2:38:20 'CASHOUT STARTED' (his own), marker A 5 m, so the Defend is at A. Look: wooden veranda over a sandy courtyard, red maples, a red-painted hall with red/white sun banners (2:38:14), grass slope with stone wall (2:38:10), tatami rooms with gold mountain murals (2:39:06). Geometry: B 260 m dead ahead at heading 105 (2:38:20); at 2:39:06 A 51 m @307 and B 216 m @99 (2:39:08) give A->B 262 m @104, so A is at the map's far west. No icons on Kyoto: none. Zone not confirmed (no user tell). guess"},
+ {"t": 9692, "station": "none", "runner_up": null, "at": [1164, 1026],
+  "player": {"t": "2:41:32", "x": 1145, "y": 1015, "facing": "N (354)", "zone": "Bamboo Forest (guess)",
+             "anchor": "marker fit only [mine]; C 11-17 m to the right (pinned edge) at 2:41:32-2:41:34"},
+  "why": "Teammate ChicPerk's Team Started Cashout at 2:41:32 at marker C (ours, $12000), 11 m right of us on a covered wooden veranda; 2:41:27 bamboo grove with a red carpet path, C 57 m ahead; 2:41:37-42 dark tiled roofs, C 18 m ahead then 15 m below, a big mossy stone retaining wall with bamboo and red/white sponsor banner. D (Defend 3's station) 188 m behind-left (2:41:32); at 2:43:30 C 69 m behind with D 123 m ahead at 196 => C ~190 m NNE of D. Bamboo look -> Bamboo Forest, but bamboo may not be unique to that zone. Spot from the 4-marker fit at ~2.0 u/m. guess"},
+ {"t": 9850, "station": "none", "runner_up": null, "at": [1098, 648],
+  "player": {"t": "2:44:10", "x": 1117, "y": 681, "facing": "SSW (210)", "zone": "Villa Compound (guess)",
+             "anchor": "2:43:30 spot just NW of a red five-tier pagoda (taken to be the square Cliffside roof with a finial at ~(1157,872)) [mine], then D 123 m @190"},
+  "why": "Same station as the Cashout Attack at 2:43:43 (near station $12000): marker D. At 2:43:49 D 5 m (dark tatami room, inside a building); steal pop-up at 2:44:10 with D 19 m ahead at heading 210, garden with a stone lantern and stepping stones in front of a dark shoji building. Complete 2:44:37 = enemy start ~2:42:27 + 130 s. At 2:43:30 D 123 m @~190 from a spot beside a pagoda with a stone wall; B 143-157 m roughly N of D (2:43:49, 2:44:05). Gardens + shoji houses fit Villa Compound, unconfirmed. guess"},
+ {"t": 9961, "station": "none", "runner_up": null, "at": [1020, 938],
+  "player": {"t": "2:46:01", "x": 1010, "y": 950, "facing": "unknown (compass unreadable)", "zone": "Cliffside / Bamboo Forest border (guess)",
+             "anchor": "marker fit only [mine]; B 15 m ahead at 2:46:01"},
+  "why": "Steal at 2:46:01 after the 2:45:20 Attack: marker B ($18000) 15 m ahead-right, under the eaves of a long low building; we're on its roof with bamboo, a big mossy stone wall and a red/white sponsor banner on the left (2:46:01), a pagoda to the right (2:46:03). Complete 2:47:03 = enemy start ~2:44:53 + 130. B is 262 m ESE of A and ~150 m N of D; same stone-wall-and-bamboo look as Defend 2's C but ~80 m from it by the markers, so a different station. guess"}
+]

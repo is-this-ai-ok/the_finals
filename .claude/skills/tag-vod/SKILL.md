@@ -29,6 +29,13 @@ Scripts are in `.claude/skills/tag-vod/scripts/`. Run them from the repo root:
 - `ocr-scan.py`, `scoreboard.py`, `events.py`, `structure.py`, `frames.py`, `sheets.py`: used by
   the agents.
 
+**The user's own screen recordings** (a long OBS session in `screen_recording/`, 4K30) are tagged
+the same way, without steps 1–2: hard-link each into `vod_review/<date>_rec_<HH-MM-SS>.mp4`
+(`ln`, no extra space; the original stays for `edit-match-recordings`), check it starts at 0, and
+merge with `vod.py merge OUT/tags.json vod_review/<key> is-this-ai-ok` (source `recording`; the
+user's logo is `vod_review/logos/is-this-ai-ok.png`). Tell the agents the frames are 4K, so they
+scale them down.
+
 ## 1. Probe every link (one message to the user)
 
 ```sh
@@ -182,12 +189,19 @@ learns from the last (the 85-match batch of 2026-12-06 repeated the same mistake
    runner-up), using `station.py scale <Map>`.
 3. **Apply:** `station.py apply <key> FILE.json ...` writes them. It checks each pick against its
    estimated spot and adds a "[check: …]" line when they're far apart. The user reloads the tab.
-4. **Review:** the user links the actual station in VOD Review (or "It's the runner-up", or a new
+4. **Review:** before the user reviews predictions made a while ago, run `station.py stale`: a
+   "none" (or a pick) that an icon added since may answer is re-predicted first. Then the user
+   links the actual station in VOD Review (or "It's the runner-up", or a new
    icon at the ✕) and fills in "How I found it" (`howFound`). The Matches tab shows
    `◎ evaluated / made` per map.
 5. **Record:** `station.py evidence <Map> --photos`, then a `station-recorder` agent for the map,
-   then merge its proposed `general.md` lines and score-log line (`knowledge/README.md`) and
-   tell the user what was learned and what's unclear.
+   then, in the main session:
+   - merge its proposed `general.md` lines and score-log line (`knowledge/README.md`);
+   - make its proposed changes to the predictor's steps (`.claude/agents/station-predictor.md`):
+     what the predictors could do better, from the misses and the badly placed spots;
+   - redraw the map's `stations.jpg` if any station was added or moved (`general.md` → "Tools");
+   - tell the user what was learned, what changed in the predictor's steps, and what's unclear,
+     and record their answers in the map's `map.md`.
 `station.py predict <key>` (the chain link, else a guess by look; 3 right in 37) is only a hint.
 
 ## 6. Report

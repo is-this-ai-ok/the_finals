@@ -126,7 +126,7 @@
   },
   "Seoul.webp": {
     "official": "SeoulOverview_Hi-Res.jpg",
-    "align": {"theta":180,"lockTheta":true,"scale":1.5714,"anchor":[[1375.5,1323],[2757,1962]],"window":0.05},
+    "align": {"theta":180,"lockTheta":true,"scale":1.5714,"anchor":[[1375.5,1323],[2757,1962]],"window":0.05,"repaint":[{"zone":"Hospital","polygon":[[1626,940],[1886,940],[1886,1580],[1626,1580]],"note":"Season 12: the new 101 tower south of the Hospital (grid ~3708, 1053), the user 2026-12-09"}]},
     "zones": {
       "Data Center": [[813,696]],
       "Under Construction": [[1027,1440]],
@@ -137,7 +137,7 @@
   },
   "SYS-HORIZON.webp": {
     "official": "SYSHORIZON_mapOverview.jpg",
-    "align": {"theta":270,"lockTheta":true,"scale":2.3925,"anchor":[[1024,1024],[2966,1668]],"window":0.05,"zoneFix":{"Library":{"u":[1.0924,-453.5],"v":[1.1249,-225.9]},"Work Space":{"u":[1.1075,-521],"v":[1.0664,-70.1]},"Art Gallery":{"u":[1.1615,-664.6],"v":[1.1258,-218.7]},"Museum":{"u":[1.162,-660.7],"v":[1.0814,-165.3]},"Campus":{"u":[1.1227,-540.4],"v":[1.1398,-255]}}},
+    "align": {"theta":270,"lockTheta":true,"rotation":270,"scale":2.3925,"anchor":[[1024,1024],[2966,1668]],"window":0.05,"zoneFix":{"Library":{"u":[1.0924,-453.5],"v":[1.1249,-225.9]},"Work Space":{"u":[1.1075,-521],"v":[1.0664,-70.1]},"Art Gallery":{"u":[1.1615,-664.6],"v":[1.1258,-218.7]},"Museum":{"u":[1.162,-660.7],"v":[1.0814,-165.3]},"Campus":{"u":[1.1227,-540.4],"v":[1.1398,-255]}}},
     "zones": {
       "Library": [[923,419]],
       "Work Space": [[482,855]],
