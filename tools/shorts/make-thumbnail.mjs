@@ -14,7 +14,8 @@
 //   background: { at | image, x?, blur? }   the frame (or image, e.g. a map's loading
 //               screen in shorts/image/) to blur; x = left edge of its 9:16 crop
 //               (default centred); blur = gaussian sigma (default 30)
-//   lines:      ["Where to", "*Position", ...]   one line each; a leading * makes it yellow
+//   lines:      ["Where to", "*Position", ...]   one line each; a leading * makes it yellow;
+//               a line can be { text, size } to set its own px (e.g. a huge map name)
 //   label?:     "Nozomi Citadel"
 //   size?:      text px (default 178)
 // `at` is a time in the source YouTube video ("24:29.5", the creator's clock) or
@@ -43,7 +44,8 @@ const cfg = JSON.parse(fs.readFileSync(path.join(dir, 'thumbnail.json'), 'utf8')
 const vod = JSON.parse(fs.readFileSync(path.join(ROOT, 'app/data/map-data.json'), 'utf8')).vods[spec.vod];
 const starts = vod.timestamps.filter((t) => /^start$/i.test(t.text.trim())).map((t) => t.t).sort((a, b) => a - b);
 const matchStart = starts[(spec.match || 1) - 1] ?? 0;
-const src = sourceVideo();
+// Only needed when the object or background comes from the footage.
+const src = cfg.subject.image && cfg.background.image ? null : sourceVideo();
 // Seconds into the downloaded clip (which starts at the match's Start).
 const toClip = (at) => {
   if (typeof at === 'number') return at;
@@ -89,10 +91,15 @@ try {
     '-frames:v', '1', path.join(out, 'bg.png'));
 
   const esc = (s) => s.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c]);
-  const lines = cfg.lines.map((l) => (l.startsWith('*') ? `<div class="y">${esc(l.slice(1))}</div>` : `<div>${esc(l)}</div>`));
   const size = cfg.size || 178;
+  const items = cfg.lines.map((l) => (typeof l === 'string' ? { text: l } : l));
+  const lines = items.map(({ text, size: px }) => {
+    const y = text.startsWith('*'), t = esc(y ? text.slice(1) : text);
+    return `<div${y ? ' class="y"' : ''}${px ? ` style="font-size: ${px}px"` : ''}>${t}</div>`;
+  });
   // Text centred a little above the middle: Shorts shelves crop the top and sides.
-  const top = Math.round(H / 2 - (cfg.lines.length * size * 0.98 + (cfg.label ? 140 : 0)) / 2 - 70);
+  const textH = items.reduce((n, l) => n + (l.size || size) * 0.98, 0);
+  const top = Math.round(H / 2 - (textH + (cfg.label ? 140 : 0)) / 2 - 70);
   fs.writeFileSync(path.join(out, 'thumb.html'), `<!doctype html><html><head><style>
   html, body { margin: 0; width: ${W}px; height: ${H}px; overflow: hidden; background: #111317; }
   .bg { position: absolute; inset: 0; width: ${W}px; height: ${H}px; }

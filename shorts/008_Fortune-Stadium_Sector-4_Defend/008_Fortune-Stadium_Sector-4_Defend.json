@@ -1,0 +1,757 @@
+{
+  "vod": "2026-11-22_twitch_2937768620.mp4",
+  "match": 1,
+  "map": "Fortune Stadium.webp",
+  "types": [],
+  "volume": 0,
+  "music": "shorts/music/079-Annihilator.mp3",
+  "musicVolume": 0.16,
+  "musicGapVolume": 0.45,
+  "musicNote": "Annihilator, THE FINALS soundtrack (Embark Studios): https://youtube.com/playlist?list=PLBO2h-GzDvIay21NXskw5g6s9k7tBkhOY",
+  "captionTop": 1380,
+  "captionSize": 68,
+  "headers": {
+    "appoh": {
+      "logo": "vod_review/logos/appoh.png",
+      "round": true,
+      "text": "Clips from Appoh",
+      "sub": "twitch.tv/appoh"
+    },
+    "perzzon": {
+      "logo": "vod_review/logos/perzzon.png",
+      "round": true,
+      "text": "Clips from Perzzon",
+      "sub": "twitch.tv/perzzon"
+    },
+    "commit": {
+      "logo": "vod_review/logos/lycommit.png",
+      "round": true,
+      "text": "Clips from commit",
+      "sub": "youtube.com/@lycommit"
+    },
+    "map": {
+      "logo": "vod_review/logos/ape-squad.png",
+      "text": "Map by Ape Squad",
+      "sub": "apesquad.org/maps"
+    }
+  },
+  "views": {
+    "overview": {
+      "x0": -1752,
+      "x1": 1752,
+      "y0": -1973,
+      "y1": 1973
+    },
+    "station": {
+      "x0": -1752,
+      "x1": -752,
+      "y0": -210,
+      "y1": 916
+    },
+    "routes": {
+      "x0": -1752,
+      "x1": -152,
+      "y0": -700,
+      "y1": 1102
+    }
+  },
+  "labels": {
+    "station": {},
+    "routes": {
+      "Sector 5": [
+        -820,
+        -600
+      ],
+      "Sector 1": [
+        -300,
+        330
+      ],
+      "Sector 4": [
+        -1480,
+        780
+      ]
+    },
+    "overview": {
+      "Sector 3": [
+        0,
+        1050
+      ]
+    }
+  },
+  "arrows": {
+    "northeast": {
+      "from": [
+        -450,
+        -550
+      ],
+      "to": [
+        -1230,
+        240
+      ]
+    },
+    "11-1": {
+      "from": [
+        -710,
+        662
+      ],
+      "to": [
+        -957,
+        661
+      ]
+    },
+    "11-2": {
+      "from": [
+        -764,
+        330
+      ],
+      "to": [
+        -1069,
+        332
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "type": "map",
+      "show": [
+        "mwjwlz3lo7d7m"
+      ],
+      "hilite": "mwjwlz3lo7d7m",
+      "view": "overview",
+      "dur": 2.5,
+      "note": "Scene 1: Fortune Stadium overview, Cashout Station 1 (Sector 4, north)",
+      "vo": [
+        [
+          0.4,
+          2.39
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.25
+    },
+    {
+      "type": "zoom",
+      "dur": 3,
+      "move": 2,
+      "from": "overview",
+      "to": "station",
+      "show": [
+        "mwjwlz3lo7d7m"
+      ],
+      "hilite": "mwjwlz3lo7d7m",
+      "note": "Scene 2: zoom into Cashout Station 1",
+      "vo": [
+        [
+          2.98,
+          4.61
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.68
+    },
+    {
+      "type": "clip",
+      "vod": "2026-11-22_twitch_2937768620.mp4",
+      "match": 1,
+      "header": "appoh",
+      "t": 288.5,
+      "pre": 0,
+      "post": 3.5,
+      "note": "Scene 3: Appoh 0:09:04–0:09:08, where the station is",
+      "inset": [
+        {
+          "crop": [
+            60,
+            915,
+            400,
+            105
+          ],
+          "at": [
+            16,
+            1557
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1510,
+            872,
+            350,
+            148
+          ],
+          "at": [
+            626,
+            1502
+          ],
+          "scale": 1.25
+        }
+      ],
+      "vo": [
+        [
+          5.23,
+          8.41
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.16
+    },
+    {
+      "type": "clip",
+      "vod": "2026-11-25_twitch_2940202040.mp4",
+      "match": 5,
+      "header": "perzzon",
+      "t": 64.4,
+      "pre": 0,
+      "post": 7,
+      "still": true,
+      "pop": [
+        {
+          "crop": [
+            1550,
+            18,
+            330,
+            75
+          ],
+          "from": [
+            732,
+            377,
+            328
+          ],
+          "to": [
+            40,
+            880,
+            1000
+          ],
+          "show": [
+            1.7,
+            3
+          ],
+          "move": 0.5
+        },
+        {
+          "crop": [
+            50,
+            45,
+            240,
+            230
+          ],
+          "from": [
+            20,
+            377,
+            257
+          ],
+          "to": [
+            130,
+            553,
+            820
+          ],
+          "show": [
+            3.1
+          ],
+          "move": 0.5,
+          "highlight": [
+            18,
+            178,
+            170,
+            52
+          ]
+        }
+      ],
+      "note": "Scene 4: Perzzon still 0:54:42: team-wipe kill feed grows, then the scoreboard with The Retros row 4 (spawn timer) boxed",
+      "inset": [
+        {
+          "crop": [
+            60,
+            930,
+            400,
+            105
+          ],
+          "at": [
+            16,
+            1557
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1505,
+            895,
+            355,
+            145
+          ],
+          "at": [
+            620,
+            1509
+          ],
+          "scale": 1.25
+        }
+      ],
+      "vo": [
+        [
+          8.74,
+          14.22
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.76
+    },
+    {
+      "type": "clip",
+      "vod": "2026-11-22_twitch_2937768620.mp4",
+      "match": 1,
+      "header": "appoh",
+      "t": 290.2,
+      "pre": 0,
+      "post": 6.5,
+      "still": true,
+      "rings": [
+        {
+          "at": 4.2,
+          "c": [
+            714,
+            802
+          ],
+          "rx": 61,
+          "ry": 58
+        },
+        {
+          "at": 5.2,
+          "c": [
+            113,
+            1021
+          ],
+          "rx": 59,
+          "ry": 59
+        }
+      ],
+      "note": "Scene 5: Appoh still 0:09:06: a low-rank player like me stays inside this room; your rings on the two ways in",
+      "inset": [
+        {
+          "crop": [
+            60,
+            915,
+            400,
+            105
+          ],
+          "at": [
+            16,
+            1557
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1510,
+            872,
+            350,
+            148
+          ],
+          "at": [
+            626,
+            1502
+          ],
+          "scale": 1.25
+        }
+      ],
+      "vo": [
+        [
+          14.53,
+          18.93
+        ]
+      ],
+      "full": true,
+      "voDelay": 1.05
+    },
+    {
+      "type": "clip",
+      "vod": "2026-11-22_twitch_2937768620.mp4",
+      "match": 1,
+      "header": "appoh",
+      "t": 293.2,
+      "pre": 0,
+      "post": 10.9,
+      "note": "Scene 6: Appoh 0:09:09–0:09:20, moves to his defensive position, watching for enemies crossing from Sector 5",
+      "inset": [
+        {
+          "crop": [
+            60,
+            915,
+            400,
+            105
+          ],
+          "at": [
+            16,
+            1557
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1510,
+            872,
+            350,
+            148
+          ],
+          "at": [
+            626,
+            1502
+          ],
+          "scale": 1.25
+        }
+      ],
+      "vo": [
+        [
+          19.81,
+          24.8
+        ]
+      ],
+      "full": true,
+      "voDelay": 2.95
+    },
+    {
+      "type": "clip",
+      "vod": "2026-11-25_twitch_2940202040.mp4",
+      "match": 5,
+      "header": "perzzon",
+      "t": 57.4,
+      "pre": 0,
+      "post": 5,
+      "note": "Scene 7: Perzzon 0:54:35–0:54:40, goo on the jump pad, then to the ledge to spot Sector 5",
+      "inset": [
+        {
+          "crop": [
+            60,
+            930,
+            400,
+            105
+          ],
+          "at": [
+            16,
+            1557
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1505,
+            895,
+            355,
+            145
+          ],
+          "at": [
+            620,
+            1509
+          ],
+          "scale": 1.25
+        }
+      ],
+      "vo": [
+        [
+          25.27,
+          30.1
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.08
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-01_yt_bZsmUqUAiNw",
+      "match": 1,
+      "header": "commit",
+      "t": 513.2,
+      "pre": 0,
+      "post": 5.7,
+      "note": "Scene 8: commit 0:37:21–0:37:27, after the second box goes in, to the ledge to scout Sector 5",
+      "inset": [
+        {
+          "crop": [
+            65,
+            905,
+            310,
+            125
+          ],
+          "at": [
+            16,
+            1532
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1515,
+            860,
+            365,
+            150
+          ],
+          "at": [
+            608,
+            1500
+          ],
+          "scale": 1.25
+        }
+      ],
+      "vo": [
+        [
+          31.13,
+          34.34
+        ]
+      ],
+      "full": true,
+      "voDelay": 1.24
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-01_yt_bZsmUqUAiNw",
+      "match": 1,
+      "header": "commit",
+      "t": 519.5,
+      "pre": 0,
+      "post": 13,
+      "note": "Scene 9: commit 0:37:27–0:37:40, patrols between the ledge and the jump pad",
+      "inset": [
+        {
+          "crop": [
+            65,
+            905,
+            310,
+            125
+          ],
+          "at": [
+            16,
+            1532
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1515,
+            860,
+            365,
+            150
+          ],
+          "at": [
+            608,
+            1500
+          ],
+          "scale": 1.25
+        }
+      ],
+      "vo": [
+        [
+          35.15,
+          40.09
+        ]
+      ],
+      "full": true,
+      "voDelay": 4.02
+    },
+    {
+      "type": "map",
+      "show": [
+        "mwjwlz3lo7d7m"
+      ],
+      "hilite": "mwjwlz3lo7d7m",
+      "view": "routes",
+      "dur": 4,
+      "arrows": [
+        {
+          "id": "northeast",
+          "draw": [
+            1.9,
+            2.6
+          ]
+        },
+        {
+          "id": "11-1",
+          "draw": [
+            2.9,
+            3.4
+          ],
+          "color": "#f5c518"
+        },
+        {
+          "id": "11-2",
+          "draw": [
+            3.4,
+            3.9
+          ],
+          "color": "#f5c518"
+        }
+      ],
+      "note": "Scene 10: the ways in: Sector 5 (north-east, red) and your two arrows from the east",
+      "vo": [
+        [
+          40.57,
+          44.16
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.21
+    },
+    {
+      "type": "map",
+      "show": [
+        "mwjwlz3lo7d7m"
+      ],
+      "hilite": "mwjwlz3lo7d7m",
+      "view": "routes",
+      "dur": 3,
+      "arrows": [
+        {
+          "id": "northeast",
+          "dim": true
+        },
+        {
+          "id": "11-1",
+          "hot": true,
+          "color": "#f5c518"
+        },
+        {
+          "id": "11-2",
+          "hot": true,
+          "color": "#f5c518"
+        }
+      ],
+      "note": "Scene 11: your east arrows highlighted: where the enemies came from",
+      "vo": [
+        [
+          45.2,
+          47.44
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.39
+    },
+    {
+      "type": "clip",
+      "vod": "2026-11-22_twitch_2937768620.mp4",
+      "match": 1,
+      "header": "appoh",
+      "t": 317.1,
+      "pre": 0,
+      "post": 10.4,
+      "vo": [],
+      "note": "Scene 12: Appoh 0:09:33–0:09:43, enemy from the east inside Sector 4",
+      "inset": [
+        {
+          "crop": [
+            60,
+            915,
+            400,
+            105
+          ],
+          "at": [
+            16,
+            1557
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1510,
+            872,
+            350,
+            148
+          ],
+          "at": [
+            626,
+            1502
+          ],
+          "scale": 1.25
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "vod": "2026-11-25_twitch_2940202040.mp4",
+      "match": 5,
+      "header": "perzzon",
+      "t": 122.1,
+      "pre": 0,
+      "post": 8.4,
+      "vo": [],
+      "note": "Scene 13: Perzzon 0:55:40–0:55:48, enemy from the east",
+      "inset": [
+        {
+          "crop": [
+            60,
+            930,
+            400,
+            105
+          ],
+          "at": [
+            16,
+            1557
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1505,
+            895,
+            355,
+            145
+          ],
+          "at": [
+            620,
+            1509
+          ],
+          "scale": 1.25
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-01_yt_bZsmUqUAiNw",
+      "match": 20,
+      "header": "commit",
+      "t": 374.1,
+      "pre": 0,
+      "post": 18.1,
+      "note": "Scene 14: commit 4:28:42–4:29:00, enemy from below (likely in from the east): outro over it",
+      "inset": [
+        {
+          "crop": [
+            65,
+            905,
+            310,
+            125
+          ],
+          "at": [
+            16,
+            1532
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1515,
+            860,
+            365,
+            150
+          ],
+          "at": [
+            608,
+            1500
+          ],
+          "scale": 1.25
+        }
+      ],
+      "vo": [
+        [
+          49.6,
+          66.09
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.8
+    }
+  ],
+  "voiceover": {
+    "file": "shorts/008_Fortune-Stadium_Sector-4_Defend/voiceover_post.wav",
+    "words": "shorts/008_Fortune-Stadium_Sector-4_Defend/words.json",
+    "gap": 0.15,
+    "tail": 0.8
+  }
+}

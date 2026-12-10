@@ -6,14 +6,21 @@
 // big for one DevTools message piece by piece.
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
+import net from 'node:net';
 import os from 'node:os';
 import path from 'node:path';
 
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
-const PORT = 9333;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+// A port nothing listens on, so renders running at the same time each get their own Chrome.
+export const freePort = () => new Promise((ok, fail) => {
+  const s = net.createServer().once('error', fail);
+  s.listen(0, '127.0.0.1', () => { const { port } = s.address(); s.close(() => ok(port)); });
+});
+
 export async function render({ url, w, h, dpr = 1, scripts = [], cfg = {}, screenshot, pull }) {
+  const PORT = await freePort();
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'mmv-chrome-'));
   const chrome = spawn(CHROME, [
     '--headless=new', `--remote-debugging-port=${PORT}`, `--user-data-dir=${profile}`,

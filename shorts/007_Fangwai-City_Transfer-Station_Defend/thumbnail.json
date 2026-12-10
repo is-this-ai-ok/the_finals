@@ -1,0 +1,6 @@
+{
+  "subject": { "image": "shorts/image/Cashout_Station_HD.png", "height": 1150, "shift": -50, "rotate": 0 },
+  "background": { "image": "shorts/image/Fangwai_City_Standard_Day.png", "blur": 8 },
+  "lines": [{ "text": "*Fangwai", "size": 215 }, { "text": "*City", "size": 215 }, { "text": "Positioning", "size": 150 }, { "text": "Guide", "size": 150 }],
+  "label": "Transfer Station"
+}

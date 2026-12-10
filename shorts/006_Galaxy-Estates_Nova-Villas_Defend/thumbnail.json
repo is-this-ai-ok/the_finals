@@ -1,0 +1,6 @@
+{
+  "subject": { "image": "shorts/image/Cashout_Station_HD.png", "height": 1150, "shift": -50, "rotate": 0 },
+  "background": { "image": "shorts/image/Galaxy_Estates_Standard_Day.png", "blur": 8 },
+  "lines": [{ "text": "*Galaxy", "size": 250 }, { "text": "*Estates", "size": 250 }, { "text": "Positioning", "size": 150 }, { "text": "Guide", "size": 150 }],
+  "label": "Nova Villas"
+}

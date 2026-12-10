@@ -28,6 +28,15 @@ middle: Shorts shelves crop the top and sides.
    node tools/shorts/make-thumbnail.mjs shorts/NNN_...     # → thumbnail.png + thumbnail_src/
    ```
 
+   **Map-name layout (since 006, the user's pick):** the map name is the biggest text
+   (yellow, two lines), then a smaller white "Positioning / Guide", and the zone as the
+   label. Lines take `{ "text", "size" }`: 250 px for the map, 150 for the phrase (007's
+   "Fangwai" needed 215 to stay off the edges):
+   ```json
+   "lines": [{ "text": "*Galaxy", "size": 250 }, { "text": "*Estates", "size": 250 },
+             { "text": "Positioning", "size": 150 }, { "text": "Guide", "size": 150 }], "label": "Nova Villas"
+   ```
+
 2. **From the footage** (001, 002; when there's no image of the object). Find a frame
    where it's big and unblocked, e.g. one frame a second:
    ```bash

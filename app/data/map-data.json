@@ -34486,7 +34486,7 @@
       "authorUrl": "https://www.youtube.com/@lycommit",
       "creator": "lycommit",
       "duration": 42899.6,
-      "map": "SYS-HORIZON.webp",
+      "map": "Fortune Stadium.webp",
       "timestamps": [
         {
           "id": "mx5mex5700gbc",
@@ -34729,7 +34729,6 @@
           "t": 2246,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fortune Stadium.webp",
           "end": 2334,
           "why": "held to the match finish (frames)",
           "predicted": {
@@ -34743,6 +34742,10 @@
               "x": 400,
               "y": 2370
             }
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwjwlz3lo7d7m"
           }
         },
         {
@@ -39208,7 +39211,6 @@
           "t": 16076,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fortune Stadium.webp",
           "end": 16144,
           "why": "complete, scoreboard unreadable",
           "predicted": {
@@ -39221,6 +39223,10 @@
               "x": 480,
               "y": 2760
             }
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwjwlz3lo7d7m"
           }
         },
         {
@@ -39685,7 +39691,6 @@
           "t": 17302,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 17374,
           "why": "complete",
           "predicted": {
@@ -39699,6 +39704,10 @@
               "x": 4520,
               "y": 3600
             }
+          },
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mxb21linmihsi"
           }
         },
         {
@@ -40008,7 +40017,6 @@
           "t": 18446,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 18504,
           "why": "stolen",
           "predicted": {
@@ -40022,6 +40030,10 @@
               "x": 4260,
               "y": 3600
             }
+          },
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8nf5cwn70uk"
           }
         },
         {
@@ -40061,7 +40073,6 @@
           "t": 18541,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 18567,
           "why": "complete",
           "predicted": {
@@ -40075,6 +40086,10 @@
               "x": 4260,
               "y": 3600
             }
+          },
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8nf5cwn70uk"
           }
         },
         {
@@ -41706,7 +41721,6 @@
           "t": 22839,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Seoul.webp",
           "end": 22958,
           "why": "complete",
           "predicted": {
@@ -41719,6 +41733,10 @@
               "x": 1830,
               "y": 3200
             }
+          },
+          "link": {
+            "map": "Seoul.webp",
+            "poi": "mxgdoy4v438d5"
           }
         },
         {
@@ -86460,6 +86478,387 @@
           "t": 4963.2,
           "text": "set up the situtaion. blue team wiped out pink team. top right feed shows pink team is wiped. top left scoreboard shows pink's spawn timer started. this is the situation to now set up for defensive position",
           "photo": "mxhse2wfmrgra.jpg"
+        },
+        {
+          "id": "mxhtpeavxtnop",
+          "kind": "clip",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 4965.4,
+          "end": 4972,
+          "text": "player takes defensive position after team wipe. gets ready for the next wave"
+        },
+        {
+          "id": "mxhtuj02a6zz1",
+          "kind": "clip",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 6330.2,
+          "end": 6336.7,
+          "text": "enemy appears from north side while scouting on roof"
+        },
+        {
+          "id": "mxhtwnyq6hqnw",
+          "kind": "clip",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 6386,
+          "end": 6398.4,
+          "text": "enemy appears from north side while scouting on roof"
+        },
+        {
+          "id": "mxhtyl9ptf72c",
+          "kind": "shot",
+          "file": "2026-12-03_twitch_2948184012.mp4",
+          "t": 12150.2,
+          "text": "Situation before defensive position. top right corner shows enemy team is wiped. top left corner scoreboard shows timer until orange team spawns back",
+          "photo": "mxhtykxsfbxmn.jpg"
+        },
+        {
+          "id": "mxhtzw2pk2aup",
+          "kind": "clip",
+          "file": "2026-12-03_twitch_2948184012.mp4",
+          "t": 12149.2,
+          "end": 12169,
+          "text": "moving into defensive position. roof and cutting off ziplines to access roof. same as carnifexgg did"
+        },
+        {
+          "id": "mxhu2le4c69wn",
+          "kind": "clip",
+          "file": "2026-11-22_twitch_2937768620.mp4",
+          "t": 16794,
+          "end": 16799.2,
+          "text": "showing where the cashout station is from game footage. I want the viewers to be able to translate the map into actual game footage"
+        },
+        {
+          "id": "mxhu3puzgf44q",
+          "kind": "shot",
+          "file": "2026-11-22_twitch_2937768620.mp4",
+          "t": 16822.3,
+          "text": "enemy team wiped. top right corner shows orange team is wiped. top left scoreboard starts spawn timer for orange",
+          "photo": "mxhu3poxfgh13.jpg"
+        },
+        {
+          "id": "mxhu6kp9zxjf1",
+          "kind": "clip",
+          "file": "2026-11-22_twitch_2937768620.mp4",
+          "t": 16837,
+          "end": 16856,
+          "text": "cashout station is yanked out into the open. Appoh hides himself in the garage. different defensive position from other players."
+        },
+        {
+          "id": "mxhu7o8149nu5",
+          "kind": "clip",
+          "file": "2026-11-22_twitch_2937768620.mp4",
+          "t": 16864.7,
+          "end": 16871.9,
+          "text": "Appoh moves to the roof as defensive position"
+        },
+        {
+          "id": "mxhuac9l7hnd2",
+          "kind": "clip",
+          "file": "2026-12-01_yt_bZsmUqUAiNw",
+          "t": 4558.4,
+          "end": 4572.4,
+          "text": "moving into defensive position as soon as box is deposited. moved to same spot all the other players do. roof"
+        },
+        {
+          "id": "mxhubf6leq67p",
+          "kind": "clip",
+          "file": "2026-12-01_yt_bZsmUqUAiNw",
+          "t": 4584,
+          "end": 4590.3,
+          "text": "enemy appears from south side in a jump pad."
+        },
+        {
+          "id": "mxhud8tzk4rv8",
+          "kind": "clip",
+          "file": "2026-12-01_yt_bZsmUqUAiNw",
+          "t": 4596.9,
+          "end": 4611.3,
+          "text": "team battle using dematerializer. good to use as outro clip when main point of the tutorial is done"
+        },
+        {
+          "id": "mxhure8xkirc2",
+          "kind": "shot",
+          "file": "2026-12-01_yt_bZsmUqUAiNw",
+          "t": 4560.1,
+          "text": "low rank player like me would probably just stay in the room where the station is. maybe get a bit sneaky and hide on the right behind the wall from the station.",
+          "photo": "mxhurdxzucyff.jpg"
+        }
+      ],
+      "shortCreated": "2026-12-10"
+    },
+    {
+      "id": "mxhuv19qykb7z",
+      "title": "Seoul Defend Data Center Part 1",
+      "map": "Seoul.webp",
+      "poi": "mxgdoy4v438d5",
+      "made": "2026-12-10",
+      "items": []
+    },
+    {
+      "id": "mxhv0fo2fef9k",
+      "title": "Fangwai City Defend Transfer Station Part 1",
+      "map": "Fangwai City.webp",
+      "poi": "mx8nf5cwn70uk",
+      "made": "2026-12-10",
+      "items": [
+        {
+          "id": "mxhv14508ajs1",
+          "kind": "shot",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 23967,
+          "text": "set up. enemy team is wiped. top right corner team wipe kill feed. top left corner shows pink team spawn timer started.",
+          "photo": "mxhv13x66aebk.jpg"
+        },
+        {
+          "id": "mxhv2smo08xj2",
+          "kind": "clip",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 23966.6,
+          "end": 23995.8,
+          "text": "defensive position is pushed forward to the highest ledge."
+        },
+        {
+          "id": "mxhv3yu8lrdsj",
+          "kind": "clip",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 24001.1,
+          "end": 24014.3,
+          "text": "enemy appears from  south side"
+        },
+        {
+          "id": "mxhv5ndmdngkr",
+          "kind": "clip",
+          "file": "2026-12-01_yt_bZsmUqUAiNw",
+          "t": 18443.7,
+          "end": 18446.9,
+          "text": "showing where the station is located in Fangwai City"
+        },
+        {
+          "id": "mxhv83smk6chx",
+          "kind": "clip",
+          "file": "2026-11-25_twitch_2940202040.mp4",
+          "t": 5924.1,
+          "end": 5928.4,
+          "text": "another clip showing where the station is"
+        },
+        {
+          "id": "mxhv96q12dgbl",
+          "kind": "clip",
+          "file": "2026-11-25_twitch_2940202040.mp4",
+          "t": 5937.2,
+          "end": 5948.6,
+          "text": "different defensive position. stays inside the same building as the station but goes to an upper level"
+        },
+        {
+          "id": "mxhvdiq4gs9zt",
+          "kind": "clip",
+          "file": "2026-11-22_twitch_2937768620.mp4",
+          "t": 24551.3,
+          "end": 24569.5,
+          "text": "break the stairs so that enemy cant come up easily"
+        },
+        {
+          "id": "mxhveeklyhw3e",
+          "kind": "shot",
+          "file": "2026-11-22_twitch_2937768620.mp4",
+          "t": 24578,
+          "text": "low rank player like me would set up mine and cans and stay pretty close to where the station is",
+          "photo": "mxhveee4edal3.jpg"
+        },
+        {
+          "id": "mxhvi02ys7qzl",
+          "kind": "clip",
+          "file": "2026-12-03_twitch_2948315636.mp4",
+          "t": 6017.9,
+          "end": 6032.1,
+          "text": "different defensive position from other players. very far awy"
+        },
+        {
+          "id": "mxhvj8nzd28nm",
+          "kind": "clip",
+          "file": "2026-12-03_twitch_2948315636.mp4",
+          "t": 6032.7,
+          "end": 6049,
+          "text": "enemy appears from south west and eliminated before they are able to reach the station"
+        },
+        {
+          "id": "mxhvkat9al4m4",
+          "kind": "clip",
+          "file": "2026-12-03_twitch_2948184012.mp4",
+          "t": 20337.4,
+          "end": 20351.8,
+          "text": "moving into defensive position"
+        },
+        {
+          "id": "mxhvld925945o",
+          "kind": "clip",
+          "file": "2026-12-03_twitch_2948184012.mp4",
+          "t": 20353,
+          "end": 20361.8,
+          "text": "scouting around west to east"
+        },
+        {
+          "id": "mxhvp9kyhuv3g",
+          "kind": "clip",
+          "file": "2026-12-01_yt_bZsmUqUAiNw",
+          "t": 17331.9,
+          "end": 17342.2,
+          "text": "enemy appear from the west while scouting"
+        }
+      ],
+      "shortCreated": "2026-12-10"
+    },
+    {
+      "id": "mxi2vss1v1eix",
+      "title": "Defensive position at Fortune Stadium Cashout Station 1",
+      "map": "Fortune Stadium.webp",
+      "poi": "mwjwlz3lo7d7m",
+      "made": "2026-12-10",
+      "items": [
+        {
+          "id": "mxi2w922iz1j0",
+          "kind": "clip",
+          "file": "2026-11-22_twitch_2937768620.mp4",
+          "t": 544.5,
+          "end": 548,
+          "text": "showing where the cashout station is located"
+        },
+        {
+          "id": "mxi2x9sjo5yaw",
+          "kind": "clip",
+          "file": "2026-11-22_twitch_2937768620.mp4",
+          "t": 549.2,
+          "end": 560.1,
+          "text": "Appoh moves to a defensive position. view to see enemy crossing over from Sector 5"
+        },
+        {
+          "id": "mxi2ycac2ivaa",
+          "kind": "clip",
+          "file": "2026-11-22_twitch_2937768620.mp4",
+          "t": 573.1,
+          "end": 583.5,
+          "text": "enemy appears from the east inside sector 4"
+        },
+        {
+          "id": "mxi2z4ffsl56d",
+          "kind": "shot",
+          "file": "2026-11-22_twitch_2937768620.mp4",
+          "t": 546.2,
+          "text": "low rank player like me will stay inside this room waiting for the enemy to come",
+          "photo": "mxi2z49huo4tj.jpg",
+          "size": [
+            1920,
+            1080
+          ],
+          "marks": [
+            {
+              "id": "mxi4yt5031vwo",
+              "type": "ring",
+              "c": [
+                1099,
+                359
+              ],
+              "rx": 49,
+              "ry": 46,
+              "color": "#f5c518"
+            },
+            {
+              "id": "mxi4yxvm2bop2",
+              "type": "ring",
+              "c": [
+                618,
+                534
+              ],
+              "rx": 47,
+              "ry": 47,
+              "color": "#f5c518"
+            }
+          ]
+        },
+        {
+          "id": "mxi31djycy36u",
+          "kind": "clip",
+          "file": "2026-11-25_twitch_2940202040.mp4",
+          "t": 3275.4,
+          "end": 3280.4,
+          "text": "use goo grenade to stop enemy from using the jump pad. moves to the ledge to spot enemy coming from sector 5"
+        },
+        {
+          "id": "mxi328hxqsyzw",
+          "kind": "shot",
+          "file": "2026-11-25_twitch_2940202040.mp4",
+          "t": 3282.4,
+          "text": "set up. enemy team is wiped (show kill feed and scoreboard)",
+          "photo": "mxi328bf53t8i.jpg",
+          "size": [
+            1920,
+            1080
+          ]
+        },
+        {
+          "id": "mxi34dcl7dzsl",
+          "kind": "clip",
+          "file": "2026-12-01_yt_bZsmUqUAiNw",
+          "t": 2241.2,
+          "end": 2246.9,
+          "text": "After plugging in the second cashbox, goes to the ledge to scout enemies coming from sector 5"
+        },
+        {
+          "id": "mxi365inn8bk0",
+          "kind": "clip",
+          "file": "2026-12-01_yt_bZsmUqUAiNw",
+          "t": 2247.5,
+          "end": 2260.5,
+          "text": "patrols between ledge and jump pad to spot enemies coming"
+        },
+        {
+          "id": "mxi38lwib4byx",
+          "kind": "clip",
+          "file": "2026-11-25_twitch_2940202040.mp4",
+          "t": 3340.1,
+          "end": 3348.5,
+          "text": "enemy appears from the east"
+        },
+        {
+          "id": "mxi3cu3akde5q",
+          "kind": "clip",
+          "file": "2026-12-01_yt_bZsmUqUAiNw",
+          "t": 16122.1,
+          "end": 16140.2,
+          "text": "enemy appears from below most likely entered through the east. we can use this clip as the outro scene."
+        },
+        {
+          "id": "mxi4xgvgs7k0l",
+          "kind": "map",
+          "text": "",
+          "marks": [
+            {
+              "id": "mxi4xsdwagoqw",
+              "type": "arrow",
+              "from": [
+                -710,
+                662
+              ],
+              "to": [
+                -957,
+                661
+              ],
+              "color": "#f5c518"
+            },
+            {
+              "id": "mxi4y0f9w0qyd",
+              "type": "arrow",
+              "from": [
+                -764,
+                330
+              ],
+              "to": [
+                -1069,
+                332
+              ],
+              "color": "#f5c518"
+            }
+          ]
         }
       ]
     }

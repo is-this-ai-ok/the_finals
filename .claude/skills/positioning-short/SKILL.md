@@ -50,7 +50,9 @@ as `NNN-<title>.mp3` in playlist order. 001 and 002 use the older copies
 `node tools/shorts/pick-music.mjs` when making the spec: it prints a random song no
 Short has used yet; once all 92 are used it starts a new round and picks at random
 again until each is used once more. Name the song and its link in `musicNote` for the
-upload credit. `"musicVolume": 0.16` keeps it about 12 dB
+upload credit. If the song is shorter than the Short, set `"musicLoop": [a, b]` (s in
+the song) to repeat only its loud middle, crossfaded; a plain loop runs through its
+quiet ending and intro (007: an 8 s near-silence under two silent clips). `"musicVolume": 0.16` keeps it about 12 dB
 under the voice; `"musicGapVolume": 0.45` raises it wherever the voice pauses for
 1.5 s or more (quiet clip openings and endings), easing back down 0.4 s before the
 voice returns, so silences aren't dead air but the music stays under the voice level.
@@ -59,12 +61,33 @@ voice returns, so silences aren't dead air but the music stays under the voice l
 
 0. **Short idea (from 2026-12-08).** The user plans a Short in the app as a Short idea:
    `map-data.json` `shorts[]` = `{ id, title, map, poi (the station, if made from the
-   Stations tab), made, shortCreated?, items }`. `items` are in the Short's order:
+   Stations tab), made, shortCreated?, description?, items }`. `description` is the
+   user's own notes on what the Short is and how each clip is used: follow it. `items` are in the Short's order:
    `{ kind: 'clip', file (VOD key), t, end, text }` or `{ kind: 'shot', file, t, text,
    photo }`. Times are seconds in that VOD (the app's clock), `text` is the point the
    clip makes or what to explain at that pause, and `photo` is the full-size frame in
-   `app/data/photos/`. When the user names an idea, start from its items: they're the
+   `app/data/photos/`. When the user names an idea, start from its description and items: they're the
    storyboard (the clips can come from several VODs). Don't ask for times again.
+
+   **Drawings (from 2026-12-10).** In the Shorts tab the user draws circles and arrows on
+   a screenshot (`marks` on the shot item, in the frame's px, `size` [w, h]) or on the
+   idea's map (a `{ kind: 'map', text, marks }` item, frame px). The photo is never
+   changed: the Short draws the shapes in over the clean frame, **one after another in
+   the `marks` order** (the user sets it). Colours are THE FINALS ones the app offers:
+   yellow `#f5c518` (default), pink `#ff2d9b`, red `#ff6b81` (enemies; the map arrows'
+   default), cyan `#3cc8ff`, white. Use the user's shapes where they drew them; don't
+   invent rings or arrows of your own for those items. Convert them with
+   ```bash
+   node tools/shorts/idea-marks.mjs <idea id or part of its title>
+   ```
+   - A screenshot's drawing becomes its still clip's `rings` / `arrows` (output px, the
+     centre 4:5 crop; `t` = `vodT` − the match's Start). `outside` counts shapes the crop
+     cuts off: tell the user. Each `at` is a placeholder (0.8 s apart, in order); retime
+     them to the words (step 7), keeping the order.
+   - A map drawing gives `arrows` (merge into the spec's `arrows`, keeping the names) and
+     a map `scene` entry (`arrows` with `draw` windows, `rings` with `draw`), in order;
+     `bounds` is the box around the drawing, a start for that scene's view. Its `text`
+     says what it's for (e.g. where enemies come from).
 
 1. **Pick the VOD and spot.** The VOD must be reviewed in the map app (timestamps
    linked to icons in `app/data/map-data.json`) and downloaded by map-my-vod
@@ -155,16 +178,23 @@ voice returns, so silences aren't dead air but the music stays under the voice l
    - To play a clip in full whatever its voice length (002's scenes 3 and 8), give it
      `"full": true`: it keeps `pre` + `post`, and after the voice only the music plays
      (the last caption clears 0.6 s after the voice).
+   - A scene the user leaves quiet ("let the clip do the talking") is written
+     `**Say:** (silent)` in script.md: voice-cuts gives it `"vo": []` and it plays its
+     clip in full under the music.
    - `"voDelay": <s>` opens a scene with that many quiet seconds before its voice
      (002: 9 s into scene 3, 4 s into 8, 3 s into 10), to let the action play first.
      On a non-`full` clip it lengthens the scene.
+   - To keep every scene's length with its line centred (007): give each voiced scene
+     `"full": true` (maps too: a `full` map keeps its `dur`) and `"voDelay": (length −
+     voice) / 2`. A line longer than its scene still lengthens it.
    - To stop a clip and point at something, give it `"freeze": [{ "at", "dur",
      "arrow": { "from", "to" } }]` (`at` s into the clip, arrow in output px, drawn in
      yellow); to drop dead time (003: commit standing still), `"cut": [[a, b]]`. Both
      use clip seconds as in the render before the edit, so user times convert as
      `Short time − scene start`. The voice plays on through them.
    - Time each arrow's `draw` to the word naming its route:
-     `word t − the scene's vo start` (from words.json), plus its `voDelay`.
+     `word t − the scene's vo start` (from words.json), plus its `voDelay`. The same for
+     a drawing's still `at`s and map rings' `draw`, keeping the user's order.
    - With a voiceover, `dur`/`post` are ignored (except on `full` clips): the voice
      sets them.
 
@@ -181,5 +211,6 @@ Remind the user to get the creator's OK before publishing their footage.
 - `tools/shorts/make-short.mjs`: the renderer (map frames in the read-only app via
   map-my-vod's `cdp.mjs`/`setup.js`, scenes encoded one by one and concatenated,
   captions and the voice/music mix in a final pass). Spec format in its header.
-- `tools/shorts/mapframes.js`: in-page map drawing (zones, POIs, arrows, labels).
+- `tools/shorts/mapframes.js`: in-page map drawing (zones, POIs, arrows, rings, labels).
+- `tools/shorts/idea-marks.mjs`: a Short idea's drawings (Shorts tab) as spec entries.
 - `tools/shorts/voice-cuts.mjs`, `transcribe.swift`, `script-skeleton.mjs`.

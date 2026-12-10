@@ -6,7 +6,8 @@
 // The folder holds <name>.json (the spec), script.md (one "**Say:** ..." line under
 // each "## N. ..." heading) and voiceover.wav, recorded from the script in order.
 // Section N narrates spec scene N; sections past the last scene (an outro without
-// its own picture) run on under the last scene.
+// its own picture) run on under the last scene. A "**Say:** (silent)" scene has no
+// narration: it gets `vo: []` and plays its clip in full under the music.
 //
 // Word times come from transcribe.swift (cached in words.raw.txt); pauses from
 // ffmpeg silencedetect at SILENCE_DB. A scene starts and ends in the pause around
@@ -38,8 +39,10 @@ const wav = path.join(dir, 'voiceover.wav');
 if (!fs.existsSync(wav)) throw new Error(`no ${path.relative(ROOT, wav)}`);
 
 // ---- inputs ----
+const silent = new Set();
 const sections = [...fs.readFileSync(path.join(dir, 'script.md'), 'utf8')
-  .matchAll(/^## (\d+)\..*\n(?:(?!## )[\s\S])*?\*\*Say:\*\*\s*(.+)$/gm)].map((m) => ({ n: +m[1], say: m[2].trim() }));
+  .matchAll(/^## (\d+)\..*\n(?:(?!## )[\s\S])*?\*\*Say:\*\*\s*(.+)$/gm)].map((m) => ({ n: +m[1], say: m[2].trim() }))
+  .filter((sec) => !/^\(silent\)$/i.test(sec.say) || !silent.add(sec.n));
 if (!sections.length) throw new Error('no "## N." sections with a **Say:** line in script.md');
 
 const rawFile = path.join(dir, 'words.raw.txt');
@@ -122,7 +125,7 @@ sections.forEach((sec, k) => {
   if (prev && Math.abs(prev[1] - r[0]) < 1e-6) prev[1] = r[1]; // read straight on: one range
   else scenes[i].push(r);
 });
-if (scenes.some((s) => !s.length)) throw new Error('some scenes have no section in script.md');
+if (scenes.some((s, i) => !s.length && !silent.has(i + 1))) throw new Error('some scenes have no section in script.md');
 
 const clip = (k) => words.slice(starts[k], starts[k + 1] ?? words.length).map((x) => x.w).join(' ');
 sections.forEach((sec, k) => {

@@ -23,15 +23,19 @@ const spec = JSON.parse(fs.readFileSync(path.join(dir, `${name}.json`), 'utf8'))
 const out = path.join(dir, 'script.md');
 if (fs.existsSync(out) && !flags.includes('--force')) throw new Error(`${path.relative(ROOT, out)} exists (--force to replace)`);
 
-const vod = JSON.parse(fs.readFileSync(path.join(ROOT, 'app/data/map-data.json'), 'utf8')).vods[spec.vod];
-const starts = vod.timestamps.filter((t) => /^start$/i.test(t.text.trim())).map((t) => t.t).sort((a, b) => a - b);
-const matchStart = starts[(spec.match || 1) - 1] ?? 0;
+const vods = JSON.parse(fs.readFileSync(path.join(ROOT, 'app/data/map-data.json'), 'utf8')).vods;
+// A clip's own `vod`/`match` override the spec's.
+const clipVod = (s) => {
+  const vod = vods[s.vod || spec.vod];
+  const starts = vod.timestamps.filter((t) => /^start$/i.test(t.text.trim())).map((t) => t.t).sort((a, b) => a - b);
+  return { vod, matchStart: starts[(s.match || spec.match || 1) - 1] ?? 0 };
+};
 const clock = (s) => `${Math.floor(s / 60)}:${(s % 60).toFixed(s % 1 ? 1 : 0).padStart(s % 1 ? 4 : 2, '0')}`;
-const vodClock = (t) => {
+const vodClock = (t, matchStart) => {
   const s = Math.round(t + matchStart), h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), ss = String(s % 60).padStart(2, '0');
   return h ? `${h}:${String(m).padStart(2, '0')}:${ss}` : `${m}:${ss}`;
 };
-const credit = (s) => spec.headers?.[s.type === 'clip' ? 'clip' : 'map']?.text;
+const credit = (s) => spec.headers?.[s.header || (s.type === 'clip' ? 'clip' : 'map')]?.text;
 
 let at = 0;
 const parts = spec.scenes.map((s, i) => {
@@ -40,7 +44,12 @@ const parts = spec.scenes.map((s, i) => {
   const from = at;
   at += dur;
   let what;
-  if (s.type === 'clip') what = `${vod.author || 'The creator'}'s VOD, ${vodClock(s.t - s.pre)}–${vodClock(s.t + s.post)}.`;
+  if (s.type === 'clip') {
+    const { vod, matchStart } = clipVod(s);
+    what = s.still
+      ? `${vod.author || 'The creator'}'s VOD, still at ${vodClock(s.t, matchStart)}.`
+      : `${vod.author || 'The creator'}'s VOD, ${vodClock(s.t - s.pre, matchStart)}–${vodClock(s.t + s.post, matchStart)}.`;
+  }
   else if (s.type === 'zoom') what = `Zooms from the ${s.from} view to the ${s.to} view.`;
   else {
     const arrows = (s.arrows || []).map((a) => `${a.id}${a.hot ? ' highlighted' : a.dim ? ' dimmed' : a.draw ? ' draws in' : ''}`);

@@ -14,6 +14,8 @@
 //     route with corners; cross: [x, y] and crossK 0..1 an X there with the rest
 //     faded and dashed; marks: [{at: [x, y], icon: 'up'}] badges along it,
 //     markGlow 0..1 highlighting the first.
+//   opts.rings: [{c: [x, y], rx, ry, color, p}] ellipses in frame px (yellow unless
+//     `color`), drawn round to fraction p.
 //   opts.labels: {zone name: [x, y]} frame px to draw a zone's name at instead of
 //     its usual spot (for zones only partly in view); opts.labelMix 0..1 blends there
 //     from opts.labelsFrom (a zoom's starting view) or the usual spot.
@@ -70,7 +72,24 @@
       if (label) iconLabel(label, s.x, s.y + size + 6, parent ? CHILD_COLOR : '#fff');
     }
     for (const a of opts.arrows || []) arrow(a);
+    for (const r of opts.rings || []) ring(r);
   };
+
+  // An ellipse (frame px) with a dark outline, drawn clockwise from the top up to fraction p.
+  function ring({ c, rx, ry, color = '#f5c518', p = 1 }) {
+    if (p <= 0) return;
+    const s = frameToScreen(...c), z = state.view.zoom;
+    ctx.save();
+    ctx.lineCap = 'round';
+    for (const [lw, col] of [[9, 'rgba(17,19,23,0.9)'], [5, color]]) {
+      ctx.beginPath();
+      ctx.ellipse(s.x, s.y, rx * z, ry * z, 0, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * p);
+      ctx.lineWidth = lw;
+      ctx.strokeStyle = col;
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
 
   // A name under a shown icon, larger than the app's labels so it reads on a phone.
   function iconLabel(text, x, y, color) {

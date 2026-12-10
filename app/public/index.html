@@ -335,6 +335,32 @@
     </div>
   </aside>
 
+  <!-- Drawing on a Short idea's screenshot or map: circles and arrows, kept as shapes. -->
+  <div id="annotator" hidden>
+    <div class="an-bar">
+      <span id="an-title"></span>
+      <div id="an-tools" class="an-group">
+        <button data-tool="ring" title="Circle: drag corner to corner, Shift for a round one (R)">◯ Circle</button>
+        <button data-tool="arrow" title="Arrow: drag from where it starts to where it points (A)">➜ Arrow</button>
+        <button data-tool="pan" title="Move: drag shapes, or drag the picture to pan (H; Space-drag with any tool)">✋ Move</button>
+      </div>
+      <div id="an-colors" class="an-group" title="Colour (1–5)"></div>
+      <label id="an-crop-row" class="an-group" title="The part of the frame the Short shows (centre 4:5)"><input type="checkbox" id="an-crop-on" checked /> 4:5 crop</label>
+      <span class="an-spacer"></span>
+      <button id="an-undo" title="Undo (⌘Z)">↶ Undo</button>
+      <button id="an-fit" title="See all of it (F); scroll to zoom">Fit</button>
+      <button id="an-done" class="primary" title="Close (Esc): every change is already saved">Done</button>
+    </div>
+    <div class="an-main">
+      <svg id="an-svg" xmlns="http://www.w3.org/2000/svg"></svg>
+      <aside class="an-side">
+        <h3>Order in the Short</h3>
+        <ol id="an-list"></ol>
+        <p class="hint">Shapes appear one after another in this order. Draw everything, then use ↑ ↓ to set it.</p>
+      </aside>
+    </div>
+  </div>
+
   <script src="app.js"></script>
 </body>
 </html>

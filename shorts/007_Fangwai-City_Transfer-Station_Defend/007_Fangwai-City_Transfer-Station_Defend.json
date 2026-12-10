@@ -1,0 +1,861 @@
+{
+  "vod": "2026-12-04_twitch_2948777350.mp4",
+  "match": 33,
+  "map": "Fangwai City.webp",
+  "types": [],
+  "volume": 0,
+  "music": "shorts/music/018-The Big League.mp3",
+  "musicVolume": 0.16,
+  "musicGapVolume": 0.45,
+  "musicNote": "The Big League, THE FINALS soundtrack (Embark Studios): https://youtube.com/playlist?list=PLBO2h-GzDvIay21NXskw5g6s9k7tBkhOY",
+  "captionTop": 1380,
+  "captionSize": 68,
+  "headers": {
+    "carnifex": {
+      "logo": "vod_review/logos/carnifexgg.png",
+      "round": true,
+      "text": "Clips from carnifexGG",
+      "sub": "twitch.tv/carnifexgg"
+    },
+    "commit": {
+      "logo": "vod_review/logos/lycommit.png",
+      "round": true,
+      "text": "Clips from commit",
+      "sub": "youtube.com/@lycommit"
+    },
+    "perzzon": {
+      "logo": "vod_review/logos/perzzon.png",
+      "round": true,
+      "text": "Clips from Perzzon",
+      "sub": "twitch.tv/perzzon"
+    },
+    "appoh": {
+      "logo": "vod_review/logos/appoh.png",
+      "round": true,
+      "text": "Clips from Appoh",
+      "sub": "twitch.tv/appoh"
+    },
+    "matotm": {
+      "logo": "vod_review/logos/matotm.png",
+      "round": true,
+      "text": "Clips from MatoTM",
+      "sub": "twitch.tv/matotm"
+    },
+    "impieux": {
+      "logo": "vod_review/logos/impieux.png",
+      "round": true,
+      "text": "Clips from impieux",
+      "sub": "twitch.tv/impieux"
+    },
+    "map": {
+      "logo": "vod_review/logos/ape-squad.png",
+      "text": "Map by Ape Squad",
+      "sub": "apesquad.org/maps"
+    }
+  },
+  "views": {
+    "overview": {
+      "x0": -2100,
+      "x1": 1620,
+      "y0": -2282,
+      "y1": 1908
+    },
+    "station": {
+      "x0": 300,
+      "x1": 1700,
+      "y0": -1260,
+      "y1": 317
+    },
+    "routes": {
+      "x0": -245,
+      "x1": 1645,
+      "y0": -1316,
+      "y1": 813
+    }
+  },
+  "scenes": [
+    {
+      "type": "map",
+      "view": "overview",
+      "dur": 2.5,
+      "show": [
+        "mx8nf5cwn70uk"
+      ],
+      "hilite": "mx8nf5cwn70uk",
+      "note": "Scene 1: full Fangwai City, Cashout Station 11 (Transfer Station)",
+      "vo": [
+        [
+          0.52,
+          3.01
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.01
+    },
+    {
+      "type": "zoom",
+      "dur": 3,
+      "move": 2,
+      "from": "overview",
+      "to": "station",
+      "show": [
+        "mx8nf5cwn70uk"
+      ],
+      "hilite": "mx8nf5cwn70uk",
+      "note": "Scene 2: zoom into Cashout Station 11",
+      "vo": [
+        [
+          3.66,
+          5.37
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.65
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-04_twitch_2948777350.mp4",
+      "match": 33,
+      "header": "carnifex",
+      "t": 258,
+      "pre": 0,
+      "post": 7,
+      "still": true,
+      "pop": [
+        {
+          "crop": [
+            1490,
+            18,
+            365,
+            82
+          ],
+          "from": [
+            732,
+            377,
+            328
+          ],
+          "to": [
+            40,
+            880,
+            1000
+          ],
+          "show": [
+            1.4,
+            2.7
+          ],
+          "move": 0.5
+        },
+        {
+          "crop": [
+            50,
+            48,
+            285,
+            272
+          ],
+          "from": [
+            20,
+            377,
+            257
+          ],
+          "to": [
+            130,
+            553,
+            820
+          ],
+          "show": [
+            2.9
+          ],
+          "move": 0.5,
+          "highlight": [
+            22,
+            212,
+            160,
+            58
+          ]
+        }
+      ],
+      "note": "Scene 3: carnifexGG still 6:39:27: team-wipe kill feed grows, then the scoreboard with pink's row (spawn timer) boxed",
+      "vo": [
+        [
+          6.51,
+          11.11
+        ]
+      ],
+      "full": true,
+      "voDelay": 1.2,
+      "inset": [
+        {
+          "crop": [
+            70,
+            905,
+            460,
+            115
+          ],
+          "at": [
+            16,
+            1552
+          ],
+          "scale": 1.186
+        },
+        {
+          "crop": [
+            1450,
+            860,
+            410,
+            170
+          ],
+          "at": [
+            578,
+            1486
+          ],
+          "scale": 1.186
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-01_yt_bZsmUqUAiNw",
+      "match": 24,
+      "header": "commit",
+      "t": 94.7,
+      "pre": 0,
+      "post": 3.2,
+      "note": "Scene 4: commit 5:07:24–5:07:27, carrying the box in over the skylight to the station",
+      "vo": [
+        [
+          12.12,
+          14.79
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.27,
+      "inset": [
+        {
+          "crop": [
+            65,
+            905,
+            310,
+            125
+          ],
+          "at": [
+            16,
+            1532
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1515,
+            860,
+            365,
+            150
+          ],
+          "at": [
+            608,
+            1500
+          ],
+          "scale": 1.25
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "vod": "2026-11-25_twitch_2940202040.mp4",
+      "match": 8,
+      "header": "perzzon",
+      "t": 462.1,
+      "pre": 0,
+      "post": 4.3,
+      "note": "Scene 5: Perzzon 1:38:44–1:38:48, another look at where the station is",
+      "vo": [
+        [
+          15.3,
+          16.37
+        ]
+      ],
+      "full": true,
+      "voDelay": 1.61,
+      "inset": [
+        {
+          "crop": [
+            60,
+            930,
+            400,
+            105
+          ],
+          "at": [
+            16,
+            1557
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1505,
+            895,
+            355,
+            145
+          ],
+          "at": [
+            620,
+            1509
+          ],
+          "scale": 1.25
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "vod": "2026-11-22_twitch_2937768620.mp4",
+      "match": 33,
+      "header": "appoh",
+      "t": 252,
+      "pre": 0,
+      "post": 5,
+      "still": true,
+      "rings": [
+        {
+          "at": 1,
+          "c": [
+            520,
+            1040
+          ],
+          "rx": 230,
+          "ry": 70
+        }
+      ],
+      "note": "Scene 6: Appoh still 6:49:38: a low-rank player like me puts mines and cans down and stays close to the station (ring)",
+      "vo": [
+        [
+          16.83,
+          21.59
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.12,
+      "inset": [
+        {
+          "crop": [
+            60,
+            915,
+            400,
+            105
+          ],
+          "at": [
+            16,
+            1557
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1510,
+            872,
+            350,
+            148
+          ],
+          "at": [
+            626,
+            1502
+          ],
+          "scale": 1.25
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "vod": "2026-11-22_twitch_2937768620.mp4",
+      "match": 33,
+      "header": "appoh",
+      "t": 225.3,
+      "pre": 0,
+      "post": 6,
+      "note": "Scene 7: Appoh 6:49:11–6:49:17, breaks the stairs so enemies can't come up easily",
+      "vo": [
+        [
+          21.9,
+          27.51
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.19,
+      "inset": [
+        {
+          "crop": [
+            60,
+            915,
+            400,
+            105
+          ],
+          "at": [
+            16,
+            1557
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1510,
+            872,
+            350,
+            148
+          ],
+          "at": [
+            626,
+            1502
+          ],
+          "scale": 1.25
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-04_twitch_2948777350.mp4",
+      "match": 33,
+      "header": "carnifex",
+      "t": 257.6,
+      "pre": 0,
+      "post": 8.8,
+      "note": "Scene 8: carnifexGG 6:39:27–6:39:36, pushes forward to the highest ledge",
+      "vo": [
+        [
+          28.06,
+          34.6
+        ]
+      ],
+      "full": true,
+      "voDelay": 1.13,
+      "inset": [
+        {
+          "crop": [
+            70,
+            905,
+            460,
+            115
+          ],
+          "at": [
+            16,
+            1552
+          ],
+          "scale": 1.186
+        },
+        {
+          "crop": [
+            1450,
+            860,
+            410,
+            170
+          ],
+          "at": [
+            578,
+            1486
+          ],
+          "scale": 1.186
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "vod": "2026-11-25_twitch_2940202040.mp4",
+      "match": 8,
+      "header": "perzzon",
+      "t": 478.8,
+      "pre": 0,
+      "post": 6,
+      "note": "Scene 9: Perzzon 1:39:01–1:39:07, stays in the station's building but goes up a level",
+      "vo": [
+        [
+          35.58,
+          39.71
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.93,
+      "inset": [
+        {
+          "crop": [
+            60,
+            930,
+            400,
+            105
+          ],
+          "at": [
+            16,
+            1557
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1505,
+            895,
+            355,
+            145
+          ],
+          "at": [
+            620,
+            1509
+          ],
+          "scale": 1.25
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-03_twitch_2948315636.mp4",
+      "match": 7,
+      "header": "matotm",
+      "t": 64.1,
+      "pre": 0,
+      "post": 6,
+      "note": "Scene 10: MatoTM 1:40:26–1:40:32, a very different spot, far from the station",
+      "vo": [
+        [
+          40.02,
+          44.28
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.87,
+      "inset": [
+        {
+          "crop": [
+            60,
+            935,
+            400,
+            100
+          ],
+          "at": [
+            16,
+            1563
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1500,
+            880,
+            360,
+            155
+          ],
+          "at": [
+            614,
+            1496
+          ],
+          "scale": 1.25
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-03_twitch_2948184012.mp4",
+      "match": 27,
+      "header": "impieux",
+      "t": 260.6,
+      "pre": 0,
+      "post": 6,
+      "note": "Scene 11: impieux 5:39:14–5:39:20, scouting from west to east",
+      "vo": [
+        [
+          45.05,
+          49.48
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.79,
+      "inset": [
+        {
+          "crop": [
+            65,
+            925,
+            300,
+            110
+          ],
+          "at": [
+            16,
+            1550
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1500,
+            760,
+            360,
+            275
+          ],
+          "at": [
+            779,
+            1470
+          ],
+          "scale": 0.793
+        }
+      ]
+    },
+    {
+      "type": "map",
+      "view": "routes",
+      "dur": 3,
+      "show": [
+        "mx8nf5cwn70uk"
+      ],
+      "hilite": "mx8nf5cwn70uk",
+      "arrows": [
+        {
+          "id": "southwest",
+          "draw": [
+            0.3,
+            1
+          ]
+        },
+        {
+          "id": "west",
+          "draw": [
+            1.4,
+            2.1
+          ]
+        }
+      ],
+      "note": "Scene 12: where the enemies showed up while they held their spots",
+      "vo": [
+        [
+          50.12,
+          52.52
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.3
+    },
+    {
+      "type": "map",
+      "view": "routes",
+      "dur": 2.5,
+      "show": [
+        "mx8nf5cwn70uk"
+      ],
+      "hilite": "mx8nf5cwn70uk",
+      "arrows": [
+        {
+          "id": "southwest",
+          "hot": true
+        },
+        {
+          "id": "west",
+          "dim": true
+        }
+      ],
+      "note": "Scene 13: south-west route highlighted",
+      "vo": [
+        [
+          53.52,
+          55.11
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.46
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-04_twitch_2948777350.mp4",
+      "match": 33,
+      "header": "carnifex",
+      "t": 292.1,
+      "pre": 0,
+      "post": 9.3,
+      "note": "Scene 14: carnifexGG 6:40:01–6:40:10, enemy comes from the south, part of the south-west push",
+      "vo": [],
+      "inset": [
+        {
+          "crop": [
+            70,
+            905,
+            460,
+            115
+          ],
+          "at": [
+            16,
+            1552
+          ],
+          "scale": 1.186
+        },
+        {
+          "crop": [
+            1450,
+            860,
+            410,
+            170
+          ],
+          "at": [
+            578,
+            1486
+          ],
+          "scale": 1.186
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-03_twitch_2948315636.mp4",
+      "match": 7,
+      "header": "matotm",
+      "t": 70.7,
+      "pre": 0,
+      "post": 16.3,
+      "note": "Scene 15: MatoTM 1:40:33–1:40:37 and 1:40:44–1:40:49 (cut between), enemy from the south-west, eliminated before they reach the station",
+      "vo": [],
+      "cut": [
+        [
+          4.1,
+          11.1
+        ]
+      ],
+      "inset": [
+        {
+          "crop": [
+            60,
+            935,
+            400,
+            100
+          ],
+          "at": [
+            16,
+            1563
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1500,
+            880,
+            360,
+            155
+          ],
+          "at": [
+            614,
+            1496
+          ],
+          "scale": 1.25
+        }
+      ]
+    },
+    {
+      "type": "map",
+      "view": "routes",
+      "dur": 2.5,
+      "show": [
+        "mx8nf5cwn70uk"
+      ],
+      "hilite": "mx8nf5cwn70uk",
+      "arrows": [
+        {
+          "id": "southwest",
+          "dim": true
+        },
+        {
+          "id": "west",
+          "hot": true
+        }
+      ],
+      "note": "Scene 16: west route highlighted",
+      "vo": [
+        [
+          56.87,
+          58.01
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.68
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-01_yt_bZsmUqUAiNw",
+      "match": 22,
+      "header": "commit",
+      "t": 342.9,
+      "pre": 0,
+      "post": 10.3,
+      "note": "Scene 17: commit 4:48:52–4:49:02, enemy from the west while scouting: outro over it",
+      "vo": [
+        [
+          59.41,
+          62.06
+        ],
+        [
+          67.89,
+          74.29
+        ]
+      ],
+      "full": true,
+      "inset": [
+        {
+          "crop": [
+            65,
+            905,
+            310,
+            125
+          ],
+          "at": [
+            16,
+            1532
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1515,
+            860,
+            365,
+            150
+          ],
+          "at": [
+            608,
+            1500
+          ],
+          "scale": 1.25
+        }
+      ],
+      "voDelay": 0.82
+    }
+  ],
+  "arrows": {
+    "southwest": {
+      "from": [
+        300,
+        -80
+      ],
+      "to": [
+        900,
+        -700
+      ]
+    },
+    "west": {
+      "from": [
+        180,
+        -870
+      ],
+      "to": [
+        880,
+        -800
+      ]
+    }
+  },
+  "labels": {
+    "station": {
+      "Transfer Station": [
+        760,
+        -260
+      ]
+    },
+    "routes": {}
+  },
+  "voiceover": {
+    "file": "shorts/007_Fangwai-City_Transfer-Station_Defend/voiceover_post.wav",
+    "words": "shorts/007_Fangwai-City_Transfer-Station_Defend/words.json",
+    "gap": 0.15,
+    "tail": 0.8
+  },
+  "musicLoop": [
+    8,
+    121
+  ]
+}

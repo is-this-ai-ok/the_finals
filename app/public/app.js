@@ -2741,6 +2741,11 @@ const hosted = () => state.readOnly || state.remote;
 const ytMode = () => hosted() || (isYoutubeVod(vod.file) && !localVideo(vod.file));
 // A downloaded copy of a YouTube VOD, played locally (see vodEntry).
 const localVideo = (file) => (!hosted() && vodEntry(file || '')?.local) || null;
+// The URL the <video> plays a VOD from (its downloaded copy, if any).
+const vodSrc = (file) => {
+  const local = localVideo(file);
+  return 'vods/' + (local ? local.split('/').map(encodeURIComponent).join('/') : encodeURIComponent(file));
+};
 const isMarker = (text) => /^(start|finish)$/i.test((text || '').trim());
 const isStart = (text) => /^start$/i.test((text || '').trim());
 // Someone else's VOD (on YouTube, or a Twitch download in vod_review/): several
@@ -3994,17 +3999,27 @@ async function playRange(file, t, end) {
 
 // ------- Short ideas
 // A Short being planned, in `state.data.shorts`: { id, title, map, poi (its station, when made from
-// Stations), made (date), shortCreated (date), items }. Its items, in the Short's order, are
+// Stations), made (date), shortCreated (date), description (what the Short is and how its clips are
+// used), items }. Its items, in the Short's order, are
 // { id, kind: 'clip' | 'shot', file (VOD key), t, end (a clip), text (the point it makes),
-// photo (a screenshot: the full-size frame, in photos/) }. Captured from the video in VOD review
-// or Stations (the panel under the player); the positioning-short skill builds the Short from them.
+// photo (a screenshot: the full-size frame, in photos/), marks (circles and arrows drawn on a
+// screenshot) }, or a map drawing { id, kind: 'map', text, marks } (see markBackdrop). Captured
+// from the video in VOD review or Stations (the panel under the player); the positioning-short
+// skill builds the Short from them.
 
 const shortIdeas = () => (state.data.shorts ??= []);
 // The idea new clips go to (this device), and the clip's In / Out in the loaded VOD.
 // `open`: the Shorts form is showing, in the form column on the left (the Shorts button).
 const capture = { open: false, active: localStorage.getItem('activeShort') || null, file: null, in: null, out: null, busy: false };
 const activeIdea = () => shortIdeas().find((s) => s.id === capture.active) || null;
-const ideaKinds = { clip: 'Clip', shot: 'Screenshot' };
+const ideaKinds = { clip: 'Clip', shot: 'Screenshot', map: 'Map drawing' };
+// The Shorts tab's ideas showing their description, clips and screenshots (this device); the rest are collapsed.
+const expandedIdeas = new Set(JSON.parse(localStorage.getItem('expandedShorts') || '[]'));
+function toggleIdeaExpanded(idea) {
+  if (!expandedIdeas.delete(idea.id)) expandedIdeas.add(idea.id);
+  localStorage.setItem('expandedShorts', JSON.stringify([...expandedIdeas]));
+  renderShorts();
+}
 
 function setActiveIdea(id) {
   capture.active = id || null;
@@ -4054,6 +4069,7 @@ function moveIdeaItem(idea, it, by) {
 }
 
 const ideaItemTime = (it) => {
+  if (it.kind === 'map') return '';
   const d = vodEntry(it.file)?.duration;
   return it.kind === 'clip' ? `${fmtTime(it.t, d)}–${fmtTime(it.end, d)} (${Math.round(it.end - it.t)} s)` : fmtTime(it.t, d);
 };
@@ -4166,11 +4182,11 @@ function renderCapture() {
   for (const it of idea?.items || []) {
     const li = document.createElement('li');
     li.innerHTML = '<span class="ts"></span><span class="name"></span><button title="Remove">×</button>';
-    li.querySelector('.ts').textContent = (it.kind === 'shot' ? '📷 ' : '▶ ') + ideaItemTime(it);
+    li.querySelector('.ts').textContent = it.kind === 'map' ? '🗺 Map' : (it.kind === 'shot' ? '📷 ' : '▶ ') + ideaItemTime(it);
     li.querySelector('.name').textContent = it.text;
-    li.title = `${ideaKinds[it.kind]} from ${vodCredit(it.file)}: click to ${it.kind === 'clip' ? 'play it' : 'go to it'}`;
+    li.title = it.kind === 'map' ? 'Map drawing: click to open it' : `${ideaKinds[it.kind]} from ${vodCredit(it.file)}: click to ${it.kind === 'clip' ? 'play it' : 'go to it'}`;
     li.classList.toggle('other-vod', it.file !== vod.file);
-    li.onclick = () => playIdeaItem(it);
+    li.onclick = () => (it.kind === 'map' ? openAnnotator(idea, it) : playIdeaItem(it));
     li.querySelector('button').onclick = (e) => {
       e.stopPropagation();
       removeIdeaItem(idea, it);
@@ -4203,10 +4219,18 @@ function renderStationShorts(p) {
 // The Shorts tab: each Short idea with its clips and screenshots, in order.
 function renderShortIdeas() {
   const ideas = [...shortIdeas()].reverse();
+  if (sp.mode && !ideas.includes(sp.idea)) spStop(); // deleted
+  if (sp.mode === 'all') {
+    // Clips moved or removed while playing: the playing one keeps playing.
+    const at = sp.idea.items.filter((x) => x.kind === 'clip').indexOf(sp.queue[sp.at]);
+    if (at < 0) spStop();
+    else Object.assign(sp, { queue: sp.idea.items.filter((x) => x.kind === 'clip'), at });
+  }
   $('si-count').textContent = plural(ideas.length, 'Short idea');
   const rows = $('si-list');
   rows.innerHTML = '';
   for (const idea of ideas) rows.appendChild(shortIdeaRow(idea));
+  spControls(); // the player's In / Out, clips
   if (!ideas.length) {
     const empty = document.createElement('div');
     empty.className = 'fx-empty';
@@ -4235,22 +4259,73 @@ function shortIdeaRow(idea) {
   const sub = document.createElement('div');
   sub.className = 'pk-sub';
   sub.textContent = [idea.map && mapName(idea.map), station && stationTitle(station), idea.made,
-    plural(idea.items.filter((x) => x.kind === 'clip').length, 'clip'), plural(idea.items.filter((x) => x.kind === 'shot').length, 'screenshot')]
+    plural(idea.items.filter((x) => x.kind === 'clip').length, 'clip'), plural(idea.items.filter((x) => x.kind === 'shot').length, 'screenshot'),
+    idea.items.some((x) => x.kind === 'map') && plural(idea.items.filter((x) => x.kind === 'map').length, 'map drawing')]
     .filter(Boolean).join(' · ');
-  main.append(title, sub);
+  const open = expandedIdeas.has(idea.id);
+  const expand = document.createElement('button');
+  expand.className = 'si-expand';
+  expand.textContent = open ? '▾' : '▸';
+  expand.title = open ? 'Hide the description, clips and screenshots' : 'Show the description, clips and screenshots';
+  expand.onclick = () => toggleIdeaExpanded(idea);
+  const head = document.createElement('div');
+  head.className = 'si-titlerow';
+  head.append(expand, title);
+  sub.onclick = () => toggleIdeaExpanded(idea);
+  sub.classList.add('si-toggle');
+  main.append(head, sub);
+  if (!open) {
+    if (sp.idea === idea) spStop();
+    row.appendChild(main);
+    row.appendChild(shortIdeaSide(idea));
+    return row;
+  }
+
+  const desc = document.createElement('textarea');
+  desc.className = 'si-desc';
+  desc.rows = 3;
+  desc.value = idea.description || '';
+  desc.readOnly = state.readOnly;
+  desc.placeholder = 'What this Short is, and how each clip and screenshot is used';
+  desc.oninput = () => {
+    if (desc.value.trim()) idea.description = desc.value;
+    else delete idea.description;
+    scheduleSave();
+  };
+  main.appendChild(desc);
 
   const items = document.createElement('div');
   items.className = 'si-items';
+  if (sp.idea === idea && (sp.mode === 'all' || !idea.items.includes(sp.item))) {
+    if (sp.mode === 'all') items.appendChild(sp.el);
+    else spStop(); // its clip was removed
+  }
+  const trim = !hosted(); // the player plays the video files in vod_review/
   idea.items.forEach((it, i) => {
     const r = document.createElement('div');
-    r.className = 'si-item';
-    r.title = it.kind === 'clip' ? 'Play the clip' : 'Go to this frame';
-    r.onclick = () => playIdeaItem(it);
-    if (it.photo) {
+    const editing = sp.mode === 'edit' && sp.item === it;
+    r.className = 'si-item' + (editing ? ' editing' : '') + (sp.mode === 'all' && sp.idea === idea && sp.queue[sp.at] === it ? ' playing' : '');
+    r.dataset.id = it.id;
+    const clip = it.kind === 'clip' && trim;
+    const drawable = it.kind === 'map' || (it.kind === 'shot' && it.photo);
+    r.title = clip ? (editing ? 'Close the player' : 'Play and trim the clip here') : it.kind === 'clip' ? 'Play the clip'
+      : it.kind === 'map' ? 'Draw circles and arrows on the map' : 'Go to this frame';
+    r.onclick = () => (clip ? spEdit(idea, it) : it.kind === 'map' ? openAnnotator(idea, it) : playIdeaItem(it));
+    if (drawable && (it.marks?.length || it.kind === 'map')) {
+      const thumb = markThumb(idea, it);
+      thumb.onclick = (e) => {
+        e.stopPropagation();
+        openAnnotator(idea, it);
+      };
+      thumb.appendChild(svgEl('title')).textContent = state.readOnly ? 'See the drawing' : 'Draw circles and arrows on it';
+      r.appendChild(thumb);
+    } else if (it.photo) {
       const img = Object.assign(document.createElement('img'), { className: 'si-thumb', src: photoUrl(it.photo), alt: '', loading: 'lazy' });
+      img.title = state.readOnly ? 'See it full size' : 'Draw circles and arrows on it';
       img.onclick = (e) => {
         e.stopPropagation();
-        openLightbox(it.photo);
+        if (state.readOnly) openLightbox(it.photo);
+        else openAnnotator(idea, it);
       };
       r.appendChild(img);
     } else r.appendChild(Object.assign(document.createElement('span'), { className: 'si-thumb si-clip', textContent: '▶' }));
@@ -4258,12 +4333,13 @@ function shortIdeaRow(idea) {
     body.className = 'si-body';
     const head = document.createElement('div');
     head.className = 'si-head';
-    head.textContent = `${i + 1}. ${ideaKinds[it.kind]} ${ideaItemTime(it)} · ${vodCredit(it.file)}`;
+    head.textContent = it.kind === 'map' ? `${i + 1}. ${ideaKinds.map} · ${mapName(idea.map)}` : `${i + 1}. ${ideaKinds[it.kind]} ${ideaItemTime(it)} · ${vodCredit(it.file)}`;
+    if (it.marks?.length) head.textContent += ` · ✎ ${plural(it.marks.length, 'shape')}`;
     const text = document.createElement('textarea');
     text.rows = 2;
     text.value = it.text;
     text.readOnly = state.readOnly;
-    text.placeholder = it.kind === 'clip' ? 'The point this clip makes' : 'What to explain at this pause';
+    text.placeholder = it.kind === 'clip' ? 'The point this clip makes' : it.kind === 'map' ? 'What the drawing shows (e.g. where enemies come from)' : 'What to explain at this pause';
     text.onclick = (e) => e.stopPropagation();
     text.oninput = () => {
       it.text = text.value;
@@ -4275,7 +4351,8 @@ function shortIdeaRow(idea) {
       const tools = document.createElement('div');
       tools.className = 'si-tools';
       for (const [label, title, fn] of [['↑', 'Earlier in the Short', () => moveIdeaItem(idea, it, -1)],
-        ['↓', 'Later in the Short', () => moveIdeaItem(idea, it, 1)], ['×', 'Remove', () => removeIdeaItem(idea, it)]]) {
+        ['↓', 'Later in the Short', () => moveIdeaItem(idea, it, 1)], ...(drawable ? [['✎', 'Draw circles and arrows', () => openAnnotator(idea, it)]] : []),
+        ['×', 'Remove', () => removeIdeaItem(idea, it)]]) {
         const b = document.createElement('button');
         b.textContent = label;
         b.title = title;
@@ -4288,11 +4365,23 @@ function shortIdeaRow(idea) {
       r.appendChild(tools);
     }
     items.appendChild(r);
+    if (editing) items.appendChild(sp.el);
   });
   if (!idea.items.length) items.appendChild(Object.assign(document.createElement('div'), { className: 'si-none',
     textContent: 'No clips yet: open a VOD (VOD Review or Stations), choose this idea under the player, and save clips and screenshots.' }));
   main.appendChild(items);
+  if (!state.readOnly && idea.map) {
+    const add = Object.assign(document.createElement('button'), { className: 'si-addmap', textContent: '＋ Map drawing',
+      title: `Draw circles and arrows on ${mapName(idea.map)} for this Short` });
+    add.onclick = () => addMapDrawing(idea);
+    main.appendChild(add);
+  }
+  row.append(main, shortIdeaSide(idea));
+  return row;
+}
 
+// A Short idea's buttons: capture into it, mark it created, delete it.
+function shortIdeaSide(idea) {
   const side = document.createElement('div');
   side.className = 'si-side';
   if (!state.readOnly) {
@@ -4317,8 +4406,739 @@ function shortIdeaRow(idea) {
     del.onclick = () => deleteShortIdea(idea);
     side.append(use, done, del);
   }
-  row.append(main, side);
-  return row;
+  if (!hosted()) {
+    const all = sp.mode === 'all' && sp.idea === idea;
+    const play = document.createElement('button');
+    play.className = 'pk-done' + (all ? ' active' : '');
+    play.textContent = all ? '■ Stop' : '▶ Play all';
+    play.title = all ? 'Close the player' : "Play the idea's clips one after another, with no break";
+    play.disabled = !idea.items.some((x) => x.kind === 'clip');
+    play.onclick = () => spPlayAll(idea);
+    side.prepend(play);
+  }
+  return side;
+}
+
+// ------- Shorts tab player
+// Under a clip (`edit`): trim its In / Out and split it. At the top of an idea's clips (`all`):
+// play them back to back. Two <video>s: in `all` the next clip waits, loaded and paused at its
+// start, in the hidden one, so the cut to it has no gap (even to another VOD).
+const sp = { mode: null, idea: null, item: null, queue: [], at: 0, cur: 0, stopAt: null, win: null, el: null, raf: 0 };
+const fmtTenth = (t, d) => {
+  const r = round1(t);
+  return fmtTime(r, d) + '.' + (Math.round(r * 10) % 10);
+};
+const spVideo = () => sp.videos[sp.cur];
+
+function spInit() {
+  if (sp.el) return;
+  sp.el = document.createElement('div');
+  sp.el.className = 'si-player';
+  sp.el.onclick = (e) => e.stopPropagation();
+  const stage = document.createElement('div');
+  stage.className = 'si-stage';
+  sp.videos = [0, 1].map(() => {
+    const v = document.createElement('video');
+    v.preload = 'auto';
+    v.playsInline = true;
+    v.hidden = true;
+    // A seek asked for before the video was loaded.
+    v.addEventListener('loadedmetadata', () => v.wantT != null && (v.currentTime = v.wantT));
+    v.onplay = v.onpause = () => spControls();
+    v.onerror = () => v.dataset.file && setSaveState('Could not play ' + v.dataset.file, true);
+    stage.appendChild(v);
+    return v;
+  });
+  sp.bar = document.createElement('div');
+  sp.bar.className = 'si-bar';
+  sp.bar.onpointerdown = (e) => {
+    sp.bar.setPointerCapture(e.pointerId);
+    spScrub(e);
+    sp.bar.onpointermove = spScrub;
+  };
+  sp.bar.onpointerup = () => (sp.bar.onpointermove = null);
+  sp.controls = document.createElement('div');
+  sp.controls.className = 'si-controls';
+  sp.el.append(stage, sp.bar, sp.controls);
+}
+
+// Load `file` in `v` and seek it to `t`, paused.
+function spCue(v, file, t) {
+  if (v.dataset.file !== file) {
+    v.dataset.file = file;
+    v.src = vodSrc(file);
+  }
+  v.pause();
+  v.wantT = t;
+  if (v.readyState > 0) v.currentTime = t;
+}
+
+function spShow(i) {
+  sp.cur = i;
+  sp.videos[i].hidden = false;
+  sp.videos[1 - i].hidden = true;
+  sp.videos[1 - i].pause();
+}
+
+function spOpen(mode, idea, item = null) {
+  spInit();
+  Object.assign(sp, { mode, idea, item, stopAt: null });
+  if (!expandedIdeas.has(idea.id)) {
+    expandedIdeas.add(idea.id);
+    localStorage.setItem('expandedShorts', JSON.stringify([...expandedIdeas]));
+  }
+  cancelAnimationFrame(sp.raf);
+  sp.raf = requestAnimationFrame(spFrame);
+}
+
+function spStop() {
+  if (!sp.mode) return;
+  cancelAnimationFrame(sp.raf);
+  for (const v of sp.videos) v.pause();
+  Object.assign(sp, { mode: null, idea: null, item: null, queue: [] });
+  sp.el.remove();
+}
+
+// Click a clip: the player under it (click again to close it), playing the clip once.
+function spEdit(idea, it) {
+  if (sp.mode === 'edit' && sp.item === it) {
+    spStop();
+    return renderShorts();
+  }
+  spOpen('edit', idea, it);
+  sp.win = null;
+  spWindow();
+  spCue(sp.videos[0], it.file, it.t);
+  spShow(0);
+  sp.videos[0].controls = true;
+  renderShorts();
+  spPlayClip();
+}
+
+// The scrub bar's span: the clip and 10 s either side, growing as the clip's In / Out move.
+function spWindow() {
+  const it = sp.item;
+  const [a, b] = sp.win || [Infinity, -Infinity];
+  sp.win = [Math.max(0, Math.min(a, it.t - 10)), Math.max(b, it.end + 10)];
+}
+
+function spPlayClip() {
+  const v = spVideo();
+  if (v.readyState > 0) v.currentTime = sp.item.t;
+  else v.wantT = sp.item.t;
+  sp.stopAt = sp.item.end;
+  v.play().catch(() => {});
+}
+
+function spToggle() {
+  const v = spVideo();
+  if (!v.paused) return v.pause();
+  if (sp.mode === 'all' && sp.done) return spGo(0);
+  sp.stopAt = sp.mode === 'edit' && v.currentTime < sp.item.end - 0.05 ? sp.item.end : null;
+  v.play().catch(() => {});
+}
+
+// Set the clip's In / Out (`which`: 't' or 'end') to `t` and show that frame.
+function spSet(which, t) {
+  const it = sp.item;
+  t = round1(Math.max(0, t));
+  if (which === 't' ? t > it.end - 0.2 : t < it.t + 0.2) return setSaveState(which === 't' ? 'In must be before Out' : 'Out must be after In', true);
+  it[which] = t;
+  spVideo().pause();
+  spVideo().currentTime = t;
+  spWindow();
+  scheduleSave();
+  renderShorts();
+}
+
+// Split the clip at the playhead into two, one after the other in the Short (same point to start).
+function spSplit() {
+  const it = sp.item, idea = sp.idea;
+  const p = round1(spVideo().currentTime);
+  if (!(p >= it.t + 0.2 && p <= it.end - 0.2)) return setSaveState('Move the playhead inside the clip to split it', true);
+  spVideo().pause();
+  idea.items.splice(idea.items.indexOf(it) + 1, 0, { ...it, id: newId(), t: p });
+  it.end = p;
+  scheduleSave();
+  setSaveState(`Split at ${fmtTenth(p)}: two clips`);
+  renderShorts();
+}
+
+// Play All: the idea's clips (not its screenshots), in order, from clip `from`.
+function spPlayAll(idea) {
+  if (sp.mode === 'all' && sp.idea === idea) {
+    spStop();
+    return renderShorts();
+  }
+  const queue = idea.items.filter((x) => x.kind === 'clip');
+  if (!queue.length) return;
+  spOpen('all', idea);
+  sp.queue = queue;
+  for (const v of sp.videos) v.controls = false;
+  renderShorts();
+  spGo(0);
+}
+
+// Play clip `i` from `offset` s in, with the one after it waiting in the other video.
+function spGo(i, offset = 0) {
+  const q = sp.queue[i];
+  sp.at = i;
+  sp.done = false;
+  spCue(spVideo(), q.file, q.t + offset);
+  spShow(sp.cur);
+  const next = sp.queue[i + 1];
+  if (next) spCue(sp.videos[1 - sp.cur], next.file, next.t);
+  spVideo().play().catch(() => {});
+  spMarkPlaying();
+}
+
+function spAdvance() {
+  const next = sp.queue[sp.at + 1];
+  if (!next) {
+    spVideo().pause();
+    sp.done = true;
+    return spControls();
+  }
+  const b = sp.videos[1 - sp.cur];
+  if (b.dataset.file !== next.file || Math.abs(b.currentTime - next.t) > 0.5) spCue(b, next.file, next.t); // a clip changed meanwhile
+  b.play().catch(() => {});
+  spShow(1 - sp.cur);
+  sp.at++;
+  const after = sp.queue[sp.at + 1];
+  if (after) spCue(sp.videos[1 - sp.cur], after.file, after.t);
+  spMarkPlaying();
+}
+
+function spMarkPlaying() {
+  for (const el of document.querySelectorAll('.si-item.playing')) el.classList.remove('playing');
+  if (sp.mode === 'all') document.querySelector(`.si-item[data-id="${sp.queue[sp.at].id}"]`)?.classList.add('playing');
+  spControls();
+}
+
+const spTotal = () => sp.queue.reduce((s, q) => s + q.end - q.t, 0);
+const spElapsed = () => sp.queue.slice(0, sp.at).reduce((s, q) => s + q.end - q.t, 0) + Math.max(0, spVideo().currentTime - sp.queue[sp.at].t);
+
+function spScrub(e) {
+  const r = sp.bar.getBoundingClientRect();
+  const f = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width));
+  if (sp.mode === 'edit') {
+    sp.stopAt = null;
+    spVideo().currentTime = sp.win[0] + f * (sp.win[1] - sp.win[0]);
+    return;
+  }
+  let t = f * spTotal();
+  for (let i = 0; i < sp.queue.length; i++) {
+    const len = sp.queue[i].end - sp.queue[i].t;
+    if (t <= len || i === sp.queue.length - 1) return spGo(i, Math.min(t, len - 0.05));
+    t -= len;
+  }
+}
+
+// Every frame: the playhead, the time, and the clip's end (pause there, or cut to the next clip).
+function spFrame() {
+  sp.raf = requestAnimationFrame(spFrame);
+  const v = spVideo();
+  if (sp.mode === 'all') {
+    const q = sp.queue[sp.at];
+    if (!v.paused && !v.seeking && v.currentTime >= q.end - 0.02) spAdvance();
+  } else if (sp.stopAt != null && !v.paused && v.currentTime >= sp.stopAt) {
+    v.pause();
+    sp.stopAt = null;
+  }
+  spDraw();
+}
+
+function spDraw() {
+  const v = spVideo();
+  const head = sp.bar.querySelector('.si-head-pos'), time = sp.controls.querySelector('.si-now');
+  if (sp.mode === 'edit') {
+    if (head) head.style.left = (100 * (v.currentTime - sp.win[0])) / (sp.win[1] - sp.win[0]) + '%';
+    if (time) time.textContent = fmtTenth(v.currentTime, vodEntry(sp.item.file)?.duration);
+  } else {
+    const total = spTotal(), el = Math.min(spElapsed(), total);
+    if (head) head.style.left = (100 * el) / total + '%';
+    if (time) time.textContent = `Clip ${sp.at + 1} / ${sp.queue.length} · ${fmtTenth(el, 0)} / ${fmtTenth(total, 0)}`;
+  }
+}
+
+// The bar and buttons for the mode.
+function spControls() {
+  if (!sp.mode) return;
+  const c = sp.controls;
+  const btn = (label, title, fn, cls = '') => {
+    const b = document.createElement('button');
+    b.textContent = label;
+    b.title = title;
+    b.className = cls;
+    b.onclick = fn;
+    return b;
+  };
+  const row = (...els) => {
+    const r = document.createElement('div');
+    r.className = 'si-crow';
+    r.append(...els);
+    return r;
+  };
+  const span = (cls, text = '') => Object.assign(document.createElement('span'), { className: cls, textContent: text });
+  const playing = !spVideo().paused;
+  c.innerHTML = '';
+  sp.bar.innerHTML = '';
+  if (sp.mode === 'edit') {
+    const it = sp.item, d = vodEntry(it.file)?.duration, [w0, w1] = sp.win;
+    const pct = (t) => (100 * (t - w0)) / (w1 - w0) + '%';
+    const clip = span('si-bar-clip');
+    clip.style.left = pct(it.t);
+    clip.style.right = `calc(100% - ${pct(it.end)})`;
+    sp.bar.append(clip, span('si-head-pos'), span('si-bar-l', fmtTime(w0, d)), span('si-bar-r', fmtTime(w1, d)));
+    const edge = (which, label) => row(span('si-edge', `${label} ${fmtTenth(it[which], d)}`),
+      btn('−1', '1 s earlier', () => spSet(which, it[which] - 1)), btn('−.1', '0.1 s earlier', () => spSet(which, it[which] - 0.1)),
+      btn(`Set ${label}`, `${label} at the playhead (${label[0]})`, () => spSet(which, spVideo().currentTime), 'primary'),
+      btn('+.1', '0.1 s later', () => spSet(which, it[which] + 0.1)), btn('+1', '1 s later', () => spSet(which, it[which] + 1)));
+    c.append(
+      row(btn(playing ? '⏸ Pause' : '▶ Play', 'Play / pause (Space)', spToggle), btn('↺ Play clip', 'Play the clip from its In to its Out', spPlayClip),
+        span('si-now'), span('si-len', `${round1(it.end - it.t)} s`)),
+      edge('t', 'In'), edge('end', 'Out'),
+      row(btn('✂ Split here', 'Split the clip in two at the playhead (S)', spSplit),
+        btn('Open in VOD Review', 'Go to this clip in VOD Review', () => playIdeaItem(it)), btn('Done', 'Close the player (Esc)', () => (spStop(), renderShorts()))));
+  } else {
+    const total = spTotal();
+    let at = 0;
+    for (const q of sp.queue) {
+      const seg = span('si-bar-seg');
+      seg.style.left = (100 * at) / total + '%';
+      seg.style.width = (100 * (q.end - q.t)) / total + '%';
+      sp.bar.appendChild(seg);
+      at += q.end - q.t;
+    }
+    sp.bar.appendChild(span('si-head-pos'));
+    c.append(row(btn('⏮', 'Previous clip', () => spGo(Math.max(0, sp.at - 1))),
+      btn(playing ? '⏸ Pause' : '▶ Play', 'Play / pause (Space)', spToggle),
+      btn('⏭', 'Next clip', () => sp.at + 1 < sp.queue.length && spGo(sp.at + 1)),
+      span('si-now'), btn('■ Stop', 'Close the player (Esc)', () => (spStop(), renderShorts()))));
+  }
+  spDraw();
+}
+
+// Shorts tab, with the player open: Space, ←→ (1 s; Shift 0.1 s), I / O / S (a clip), Esc.
+function onShortsKey(e) {
+  if (state.page !== 'shorts' || !sp.mode || !$('lightbox').hidden || e.target.matches('input, select, textarea')) return;
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  const v = spVideo(), k = e.key.toLowerCase();
+  if (k === ' ' || k === 'k') spToggle();
+  else if (k === 'escape') spStop(), renderShorts();
+  else if (sp.mode !== 'edit') return;
+  else if (k === 'arrowleft' || k === 'arrowright') {
+    sp.stopAt = null;
+    v.currentTime += (k === 'arrowleft' ? -1 : 1) * (e.shiftKey ? 0.1 : 1);
+  } else if (k === 'i') spSet('t', v.currentTime);
+  else if (k === 'o') spSet('end', v.currentTime);
+  else if (k === 's') spSplit();
+  else return;
+  e.preventDefault();
+  e.stopPropagation();
+}
+
+// ------- Drawings on a Short idea's screenshots and maps
+// Circles and arrows over a screenshot or the idea's map, kept as shapes (the picture
+// stays as it is) so the Short can draw them in, one after another in their order:
+// it.marks = [{ id, type: 'ring', c: [x, y], rx, ry, color } | { id, type: 'arrow', from: [x, y], to, color }].
+// A screenshot's are in its pixels (the VOD frame, it.size = [w, h]); a map's (an item
+// { kind: 'map', text, marks }) in frame px (north-up, origin at the map's centre), like a
+// Short spec's arrows and views. tools/shorts/idea-marks.mjs turns them into spec entries.
+const MARK_COLORS = [['#f5c518', 'Yellow'], ['#ff2d9b', 'Pink'], ['#ff6b81', 'Red (enemies)'], ['#3cc8ff', 'Cyan'], ['#ffffff', 'White']];
+const MARK_DARK = 'rgba(17,19,23,0.9)';
+const SVG_NS = 'http://www.w3.org/2000/svg';
+const svgEl = (tag, attrs = {}) => {
+  const el = document.createElementNS(SVG_NS, tag);
+  for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+  return el;
+};
+const shotSize = (it) => it.size || [1920, 1080];
+
+// What a drawing is drawn on: { box: [x, y, w, h] (all of it), g (the picture), crop (a
+// screenshot: the 4:5 part the Short shows), u (a screenshot: its px per Short px) }.
+function markBackdrop(idea, it) {
+  if (it.kind === 'shot') {
+    const [w, h] = shotSize(it), cw = (h * 4) / 5;
+    const g = svgEl('g');
+    g.appendChild(svgEl('image', { href: photoUrl(it.photo), width: w, height: h }));
+    return { box: [0, 0, w, h], g, crop: [(w - cw) / 2, 0, cw, h], u: cw / 1080 };
+  }
+  const map = state.maps.find((m) => m.id === idea.map), m = state.data.maps[idea.map];
+  const { width: W, height: H } = m.imageSize, { width: gw, height: gh } = m.gridSize;
+  const g = svgEl('g');
+  const img = svgEl('g', { transform: `rotate(${m.rotation || 0}) translate(${-W / 2} ${-H / 2})` });
+  img.appendChild(svgEl('image', { href: 'images/' + encodeURIComponent(map.file), width: W, height: H }));
+  (m.zones || []).forEach((z, i) => {
+    const d = z.polygons.map((poly) => 'M' + poly.map(([x, y]) => `${x} ${y}`).join('L') + 'Z').join('');
+    img.appendChild(svgEl('path', { d, fill: 'none', stroke: `hsla(${(i * 137.5) % 360}, 90%, 65%, 0.7)`, 'stroke-width': 1.5, 'vector-effect': 'non-scaling-stroke' }));
+  });
+  for (const p of m.pois.filter((p) => p.type === 'cashout_station')) {
+    const hot = p.id === idea.poi;
+    img.appendChild(svgEl('circle', { cx: p.imagePos.x, cy: p.imagePos.y, r: hot ? 26 : 16, fill: hot ? 'rgba(245,197,24,0.35)' : 'rgba(255,255,255,0.2)',
+      stroke: hot ? '#f5c518' : '#fff', 'stroke-width': 2, 'vector-effect': 'non-scaling-stroke' }));
+  }
+  g.appendChild(img);
+  return { box: [-gw / 2, -gh / 2, gw, gh], g };
+}
+
+// One shape, `u` units per px of line: a dark outline under the colour, as the Short draws it.
+// On a screenshot the sizes follow make-short's rings and freeze arrows; on a map its route arrows.
+function markShape(m, u, onMap) {
+  const g = svgEl('g', { 'data-id': m.id, class: 'an-mark' });
+  if (m.type === 'ring') {
+    const at = { cx: m.c[0], cy: m.c[1], rx: Math.max(m.rx, 1), ry: Math.max(m.ry, 1), fill: 'none' };
+    const [lw, dark] = onMap ? [5, 9] : [8, 16];
+    g.append(svgEl('ellipse', { ...at, stroke: MARK_DARK, 'stroke-width': dark * u }), svgEl('ellipse', { ...at, stroke: m.color, 'stroke-width': lw * u }));
+    return g;
+  }
+  const [x0, y0] = m.from, [x1, y1] = m.to;
+  const len = Math.hypot(x1 - x0, y1 - y0) || 1, ux = (x1 - x0) / len, uy = (y1 - y0) / len;
+  const [lw, dark, head] = onMap ? [9, 14, 26] : [18, 30, 54];
+  const h = Math.min(head * u, len), nx = x1 - ux * h * 0.8, ny = y1 - uy * h * 0.8;
+  const tip = [[x1, y1], [x1 - ux * h - uy * h * 0.6, y1 - uy * h + ux * h * 0.6], [x1 - ux * h + uy * h * 0.6, y1 - uy * h - ux * h * 0.6]].map((p) => p.join(',')).join(' ');
+  const shaft = { x1: x0, y1: y0, x2: nx, y2: ny, 'stroke-linecap': 'round' };
+  g.append(svgEl('line', { ...shaft, stroke: MARK_DARK, 'stroke-width': dark * u }),
+    svgEl('polygon', { points: tip, fill: MARK_DARK, stroke: MARK_DARK, 'stroke-width': 12 * u, 'stroke-linejoin': 'round' }),
+    svgEl('line', { ...shaft, stroke: m.color, 'stroke-width': lw * u }), svgEl('polygon', { points: tip, fill: m.color }));
+  return g;
+}
+
+const markBounds = (m) => (m.type === 'ring' ? [m.c[0] - m.rx, m.c[1] - m.ry, m.c[0] + m.rx, m.c[1] + m.ry]
+  : [Math.min(m.from[0], m.to[0]), Math.min(m.from[1], m.to[1]), Math.max(m.from[0], m.to[0]), Math.max(m.from[1], m.to[1])]);
+
+// A list thumbnail: the screenshot (or the map around the drawing) with its shapes.
+function markThumb(idea, it) {
+  const bd = markBackdrop(idea, it), marks = it.marks || [];
+  let box = bd.box;
+  if (it.kind === 'map' && marks.length) {
+    const b = marks.map(markBounds).reduce((a, c) => [Math.min(a[0], c[0]), Math.min(a[1], c[1]), Math.max(a[2], c[2]), Math.max(a[3], c[3])]);
+    const pad = Math.max(b[2] - b[0], b[3] - b[1]) * 0.25 + 150;
+    box = [b[0] - pad, b[1] - pad, b[2] - b[0] + 2 * pad, b[3] - b[1] + 2 * pad];
+  }
+  const svg = svgEl('svg', { class: 'si-thumb si-drawn', viewBox: box.join(' '), preserveAspectRatio: 'xMidYMid slice' });
+  svg.appendChild(bd.g);
+  const u = bd.u || box[2] / 128 / 2.5;
+  for (const m of marks) svg.appendChild(markShape(m, u, it.kind === 'map'));
+  return svg;
+}
+
+// The drawing window: tools, colours, the picture to draw on, and the shapes in their order.
+const ann = { idea: null, item: null, tool: 'ring', color: MARK_COLORS[0][0], sel: null, view: null, bd: null, drag: null, undo: [], space: false, edit: false };
+const annOpen = () => !$('annotator').hidden;
+const annMarks = () => (ann.item.marks ??= []);
+
+function openAnnotator(idea, it) {
+  if (it.kind === 'map' && !state.data.maps[idea.map]?.imageSize) return setSaveState('Open this map once in Maps first', true);
+  Object.assign(ann, { idea, item: it, sel: null, drag: null, undo: [], edit: !state.readOnly });
+  $('annotator').hidden = false;
+  $('an-title').textContent = `${idea.title} · ${it.kind === 'map' ? 'Map' : `Screenshot ${ideaItemTime(it)}`}`;
+  $('an-crop-row').hidden = it.kind !== 'shot';
+  $('an-tools').hidden = $('an-colors').hidden = $('an-undo').hidden = !ann.edit;
+  const svg = $('an-svg');
+  svg.innerHTML = '';
+  const start = (bd) => {
+    ann.bd = bd;
+    svg.append(bd.g, svgEl('g', { id: 'an-crop' }), svgEl('g', { id: 'an-marks' }), svgEl('g', { id: 'an-ui' }));
+    if (bd.crop) {
+      const [x, y, w, h] = bd.crop, [, , W] = bd.box;
+      const c = $('an-crop');
+      c.append(svgEl('rect', { x: 0, y, width: x, height: h, class: 'an-out' }), svgEl('rect', { x: x + w, y, width: W - x - w, height: h, class: 'an-out' }),
+        svgEl('rect', { x, y, width: w, height: h, class: 'an-cropline', 'vector-effect': 'non-scaling-stroke' }));
+    }
+    annFit();
+  };
+  if (it.kind !== 'shot') return start(markBackdrop(idea, it));
+  // The screenshot's own size (frames are saved at the VOD's resolution).
+  const img = new Image();
+  img.onload = () => {
+    if (ann.item !== it) return;
+    it.size = [img.naturalWidth, img.naturalHeight];
+    start(markBackdrop(idea, it));
+  };
+  img.onerror = () => start(markBackdrop(idea, it));
+  img.src = photoUrl(it.photo);
+}
+
+function closeAnnotator() {
+  if (!annOpen()) return;
+  $('annotator').hidden = true;
+  const it = ann.item;
+  if (it && !it.marks?.length) delete it.marks;
+  ann.item = null;
+  renderShorts();
+}
+
+function annFit() {
+  const [x, y, w, h] = ann.bd.box, pad = ann.bd.crop ? 0 : 0.02;
+  ann.view = [x - w * pad, y - h * pad, w * (1 + 2 * pad), h * (1 + 2 * pad)];
+  annRender();
+}
+
+// Picture units per screen px (the svg fits the view, keeping its shape).
+function annScale() {
+  const r = $('an-svg').getBoundingClientRect();
+  return Math.max(ann.view[2] / r.width, ann.view[3] / r.height) || 1;
+}
+
+function annPoint(e) {
+  const svg = $('an-svg'), p = svg.createSVGPoint();
+  p.x = e.clientX;
+  p.y = e.clientY;
+  const q = p.matrixTransform(svg.getScreenCTM().inverse());
+  return [q.x, q.y];
+}
+
+function annRender() {
+  const svg = $('an-svg'), px = annScale();
+  svg.setAttribute('viewBox', ann.view.join(' '));
+  $('an-crop').style.display = $('an-crop-on').checked ? '' : 'none';
+  const marks = $('an-marks'), ui = $('an-ui');
+  marks.innerHTML = ui.innerHTML = '';
+  const onMap = ann.item.kind === 'map', u = ann.bd.u || px;
+  annMarks().forEach((m, i) => {
+    marks.appendChild(markShape(m, u, onMap));
+    // Its number in the Short's order (here only), by its start.
+    const [bx, by] = m.type === 'ring' ? [m.c[0] - m.rx * 0.72, m.c[1] - m.ry * 0.72] : m.from;
+    const badge = svgEl('g', { class: 'an-badge' + (m.id === ann.sel ? ' sel' : ''), 'data-id': m.id, transform: `translate(${bx} ${by}) scale(${px})` });
+    badge.append(svgEl('circle', { r: 11 }), Object.assign(svgEl('text', { y: 4.5 }), { textContent: i + 1 }));
+    ui.appendChild(badge);
+  });
+  const sel = annMarks().find((m) => m.id === ann.sel);
+  if (sel && ann.edit) {
+    const handles = sel.type === 'ring' ? { rx: [sel.c[0] + sel.rx, sel.c[1]], ry: [sel.c[0], sel.c[1] + sel.ry] } : { from: sel.from, to: sel.to };
+    const [x0, y0, x1, y1] = markBounds(sel);
+    ui.prepend(svgEl('rect', { x: x0 - 6 * px, y: y0 - 6 * px, width: x1 - x0 + 12 * px, height: y1 - y0 + 12 * px, class: 'an-selbox', 'vector-effect': 'non-scaling-stroke' }));
+    for (const [k, [x, y]] of Object.entries(handles)) ui.appendChild(svgEl('circle', { cx: x, cy: y, r: 7 * px, class: 'an-handle', 'data-handle': k, 'vector-effect': 'non-scaling-stroke' }));
+  }
+  annRenderList();
+}
+
+function annRenderList() {
+  const tools = $('an-tools');
+  for (const b of tools.querySelectorAll('[data-tool]')) b.classList.toggle('active', b.dataset.tool === ann.tool);
+  const colors = $('an-colors');
+  colors.innerHTML = '';
+  for (const [c, name] of MARK_COLORS) {
+    const b = document.createElement('button');
+    b.className = 'an-swatch' + (c === ann.color ? ' active' : '');
+    b.style.background = c;
+    b.title = name + (ann.sel ? ' (and the selected shape)' : '');
+    b.onclick = () => annSetColor(c);
+    colors.appendChild(b);
+  }
+  const list = $('an-list');
+  list.innerHTML = '';
+  const marks = annMarks();
+  marks.forEach((m, i) => {
+    const li = document.createElement('li');
+    li.className = m.id === ann.sel ? 'sel' : '';
+    const sw = Object.assign(document.createElement('span'), { className: 'an-dot' });
+    sw.style.background = m.color;
+    const name = MARK_COLORS.find(([c]) => c === m.color)?.[1].split(' ')[0] || '';
+    li.append(Object.assign(document.createElement('span'), { className: 'an-n', textContent: i + 1 }), sw,
+      Object.assign(document.createElement('span'), { className: 'an-name', textContent: `${name} ${m.type === 'ring' ? 'circle' : 'arrow'}` }));
+    li.onclick = () => annSelect(m.id);
+    if (ann.edit) {
+      for (const [label, title, fn] of [['↑', 'Earlier in the Short', () => annMove(m, -1)], ['↓', 'Later in the Short', () => annMove(m, 1)], ['×', 'Delete (⌫)', () => annDelete(m)]]) {
+        const b = Object.assign(document.createElement('button'), { textContent: label, title });
+        b.disabled = (label === '↑' && i === 0) || (label === '↓' && i === marks.length - 1);
+        b.onclick = (e) => {
+          e.stopPropagation();
+          fn();
+        };
+        li.appendChild(b);
+      }
+    }
+    list.appendChild(li);
+  });
+  if (!marks.length) list.appendChild(Object.assign(document.createElement('li'), { className: 'an-empty',
+    textContent: ann.edit ? 'Nothing drawn yet: drag on the picture to draw a circle or an arrow.' : 'Nothing drawn.' }));
+}
+
+// Before every change: what Undo goes back to.
+function annCheckpoint() {
+  ann.undo.push(JSON.stringify(annMarks()));
+  if (ann.undo.length > 100) ann.undo.shift();
+}
+function annChanged() {
+  scheduleSave();
+  annRender();
+}
+function annUndo() {
+  if (!ann.undo.length) return;
+  ann.item.marks = JSON.parse(ann.undo.pop());
+  if (!annMarks().some((m) => m.id === ann.sel)) ann.sel = null;
+  annChanged();
+}
+function annSelect(id) {
+  ann.sel = id;
+  const m = annMarks().find((x) => x.id === id);
+  if (m) ann.color = m.color;
+  annRender();
+}
+function annSetColor(c) {
+  ann.color = c;
+  const m = annMarks().find((x) => x.id === ann.sel);
+  if (m && ann.edit && m.color !== c) {
+    annCheckpoint();
+    m.color = c;
+    return annChanged();
+  }
+  annRender();
+}
+function annMove(m, by) {
+  const marks = annMarks(), i = marks.indexOf(m), j = i + by;
+  if (j < 0 || j >= marks.length) return;
+  annCheckpoint();
+  [marks[i], marks[j]] = [marks[j], marks[i]];
+  annChanged();
+}
+function annDelete(m) {
+  annCheckpoint();
+  ann.item.marks = annMarks().filter((x) => x !== m);
+  if (ann.sel === m.id) ann.sel = null;
+  annChanged();
+}
+function annSetTool(t) {
+  ann.tool = t;
+  annRender();
+}
+
+const roundPt = ([x, y]) => [Math.round(x), Math.round(y)];
+
+function annPointerDown(e) {
+  const svg = $('an-svg');
+  svg.setPointerCapture(e.pointerId);
+  let p = annPoint(e);
+  const handle = e.target.closest('[data-handle]')?.dataset.handle;
+  const hit = e.target.closest('[data-id]')?.dataset.id;
+  // Middle / right button, Space or no editing: pan. On a shape or a handle: move it.
+  const pan = e.button === 1 || e.button === 2 || ann.space || !ann.edit;
+  if (!pan && (handle || hit)) {
+    annCheckpoint();
+    const m = annMarks().find((x) => x.id === (handle ? ann.sel : hit));
+    if (!handle) annSelect(m.id);
+    ann.drag = { kind: handle ? 'handle' : 'move', handle, m, p, orig: JSON.parse(JSON.stringify(m)), moved: false };
+    return;
+  }
+  if (pan || ann.tool === 'pan') {
+    ann.drag = { kind: 'pan', start: [e.clientX, e.clientY], view: [...ann.view], px: annScale() };
+    svg.classList.add('panning');
+    return;
+  }
+  annCheckpoint();
+  p = roundPt(p);
+  const m = ann.tool === 'ring' ? { id: newId(), type: 'ring', c: p, rx: 0, ry: 0, color: ann.color } : { id: newId(), type: 'arrow', from: p, to: p, color: ann.color };
+  annMarks().push(m);
+  ann.sel = null;
+  ann.drag = { kind: 'new', m, p };
+  annRender();
+}
+
+function annPointerMove(e) {
+  const d = ann.drag;
+  if (!d) return;
+  if (d.kind === 'pan') {
+    ann.view[0] = d.view[0] - (e.clientX - d.start[0]) * d.px;
+    ann.view[1] = d.view[1] - (e.clientY - d.start[1]) * d.px;
+    return annRender();
+  }
+  const p = annPoint(e), m = d.m;
+  const dx = p[0] - d.p[0], dy = p[1] - d.p[1];
+  d.moved = true;
+  if (d.kind === 'new') {
+    if (m.type === 'arrow') m.to = roundPt(p);
+    else {
+      // Corner to corner (Shift: a circle).
+      let rx = Math.abs(dx) / 2, ry = Math.abs(dy) / 2;
+      if (e.shiftKey) rx = ry = Math.max(rx, ry);
+      m.c = roundPt([d.p[0] + Math.sign(dx || 1) * rx, d.p[1] + Math.sign(dy || 1) * ry]);
+      Object.assign(m, { rx: Math.round(rx), ry: Math.round(ry) });
+    }
+  } else if (d.kind === 'move') {
+    if (m.type === 'ring') m.c = roundPt([d.orig.c[0] + dx, d.orig.c[1] + dy]);
+    else Object.assign(m, { from: roundPt([d.orig.from[0] + dx, d.orig.from[1] + dy]), to: roundPt([d.orig.to[0] + dx, d.orig.to[1] + dy]) });
+  } else if (d.handle === 'rx') m.rx = Math.round(Math.abs(p[0] - m.c[0]));
+  else if (d.handle === 'ry') m.ry = Math.round(Math.abs(p[1] - m.c[1]));
+  else m[d.handle] = roundPt(p);
+  annRender();
+}
+
+function annPointerUp() {
+  const d = ann.drag;
+  ann.drag = null;
+  $('an-svg').classList.remove('panning');
+  if (!d || d.kind === 'pan') return;
+  if (d.kind === 'new') {
+    // A click, not a drag: nothing drawn (clicking empty picture deselects).
+    const [x0, y0, x1, y1] = markBounds(d.m), px = annScale();
+    if (Math.max(x1 - x0, y1 - y0) < 8 * px) {
+      ann.undo.pop();
+      ann.item.marks = annMarks().filter((x) => x !== d.m);
+      return annRender();
+    }
+    // Not left selected: the next colour picked is for the next shape (click a shape to change it).
+  } else if (!d.moved) return ann.undo.pop();
+  annChanged();
+}
+
+function annWheel(e) {
+  e.preventDefault();
+  const [px, py] = annPoint(e), [x, y, w, h] = ann.view;
+  const k = Math.exp(e.deltaY * (e.ctrlKey ? 0.01 : 0.0015));
+  const bw = ann.bd.box[2], nw = Math.min(Math.max(w * k, bw / 40), bw * 1.5), f = nw / w;
+  ann.view = [px - (px - x) * f, py - (py - y) * f, w * f, h * f];
+  annRender();
+}
+
+// While the drawing window is open, its keys only (none reach the VOD or Shorts keys):
+// R / A / H tools, 1–5 colours, ⌫ delete, ⌘Z undo, F fit, Space-drag pan, Esc.
+function onAnnotatorKey(e) {
+  if (!annOpen()) return;
+  if (e.target.matches('input, select, textarea') && e.key !== 'Escape') return;
+  const k = e.key.toLowerCase(), mod = e.metaKey || e.ctrlKey;
+  const sel = annMarks().find((m) => m.id === ann.sel);
+  e.stopImmediatePropagation();
+  if (k === ' ') ann.space = e.type === 'keydown';
+  else if (e.type !== 'keydown') return;
+  else if (k === 'escape') sel ? annSelect(null) : closeAnnotator();
+  else if (mod && k === 'z' && ann.edit) annUndo();
+  else if ((k === 'backspace' || k === 'delete') && sel && ann.edit) annDelete(sel);
+  else if (!mod && k === 'r') annSetTool('ring');
+  else if (!mod && k === 'a') annSetTool('arrow');
+  else if (!mod && k === 'h') annSetTool('pan');
+  else if (!mod && k === 'f') annFit();
+  else if (!mod && k >= '1' && k <= String(MARK_COLORS.length)) annSetColor(MARK_COLORS[k - 1][0]);
+  else return;
+  e.preventDefault();
+}
+
+function bindAnnotator() {
+  const svg = $('an-svg');
+  svg.addEventListener('pointerdown', annPointerDown);
+  svg.addEventListener('pointermove', annPointerMove);
+  svg.addEventListener('pointerup', annPointerUp);
+  svg.addEventListener('pointercancel', annPointerUp);
+  svg.addEventListener('wheel', annWheel, { passive: false });
+  svg.addEventListener('contextmenu', (e) => e.preventDefault());
+  for (const b of $('an-tools').querySelectorAll('[data-tool]')) b.onclick = () => annSetTool(b.dataset.tool);
+  $('an-undo').onclick = annUndo;
+  $('an-fit').onclick = annFit;
+  $('an-done').onclick = closeAnnotator;
+  $('an-crop-on').onchange = annRender;
+  new ResizeObserver(() => annOpen() && ann.bd && annRender()).observe(svg);
+  // Before the VOD and Shorts keys, so they don't play or move anything underneath.
+  window.addEventListener('keydown', onAnnotatorKey, true);
+  window.addEventListener('keyup', onAnnotatorKey, true);
+}
+
+// A map drawing in the idea (after its last item), opened to draw on.
+function addMapDrawing(idea) {
+  const it = { id: newId(), kind: 'map', text: '', marks: [] };
+  idea.items.push(it);
+  scheduleSave();
+  openAnnotator(idea, it);
 }
 
 const vodNavButton = () => document.querySelector('#view-nav [data-view="vod"]');
@@ -4327,6 +5147,7 @@ async function setView(view) {
   if (!['drills', 'maps', 'matches', 'shorts', 'stations', 'vod'].includes(view)
     || (['vod', 'stations'].includes(view) && vodNavButton().hidden)) view = 'maps';
   state.page = view;
+  if (view !== 'shorts') spStop();
   localStorage.setItem('view', view);
   for (const b of document.querySelectorAll('#view-nav [data-view]')) b.classList.toggle('active', b.dataset.view === view);
   document.body.dataset.view = view;
@@ -4429,7 +5250,7 @@ function loadVod(file) {
   if (!hosted()) {
     video.hidden = yt;
     video.removeAttribute('src');
-    if (file && !yt) video.src = 'vods/' + (local ? local.split('/').map(encodeURIComponent).join('/') : encodeURIComponent(file));
+    if (file && !yt) video.src = vodSrc(file);
     video.load();
   }
 
@@ -5225,7 +6046,9 @@ function initVod() {
   video.addEventListener('error', () => {
     if (vod.file) setSaveState('Could not play ' + vod.file, true);
   });
+  bindAnnotator();
   window.addEventListener('keydown', onVodKey, true);
+  window.addEventListener('keydown', onShortsKey, true);
 
   $('draft-text').oninput = (e) => {
     vod.draft.text = e.target.value;

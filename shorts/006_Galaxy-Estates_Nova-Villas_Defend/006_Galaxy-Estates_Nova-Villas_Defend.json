@@ -1,0 +1,738 @@
+{
+  "vod": "2026-12-01_yt_bZsmUqUAiNw",
+  "match": 4,
+  "map": "Galaxy Estates.webp",
+  "types": [],
+  "volume": 0,
+  "music": "shorts/music/092-Game On!.mp3",
+  "musicVolume": 0.16,
+  "musicGapVolume": 0.5,
+  "musicNote": "Game On!, THE FINALS soundtrack (Embark Studios): https://youtube.com/playlist?list=PLBO2h-GzDvIay21NXskw5g6s9k7tBkhOY",
+  "captionTop": 1380,
+  "captionSize": 68,
+  "headers": {
+    "carnifex": {
+      "logo": "vod_review/logos/carnifexgg.png",
+      "round": true,
+      "text": "Clips from carnifexGG",
+      "sub": "twitch.tv/carnifexgg"
+    },
+    "impieux": {
+      "logo": "vod_review/logos/impieux.png",
+      "round": true,
+      "text": "Clips from impieux",
+      "sub": "twitch.tv/impieux"
+    },
+    "appoh": {
+      "logo": "vod_review/logos/appoh.png",
+      "round": true,
+      "text": "Clips from Appoh",
+      "sub": "twitch.tv/appoh"
+    },
+    "commit": {
+      "logo": "vod_review/logos/lycommit.png",
+      "round": true,
+      "text": "Clips from commit",
+      "sub": "youtube.com/@lycommit"
+    },
+    "map": {
+      "logo": "vod_review/logos/ape-squad.png",
+      "text": "Map by Ape Squad",
+      "sub": "apesquad.org/maps"
+    }
+  },
+  "views": {
+    "overview": {
+      "x0": -2100,
+      "x1": 2100,
+      "y0": -1708,
+      "y1": 1708
+    },
+    "nova": {
+      "x0": -354,
+      "x1": 746,
+      "y0": 380,
+      "y1": 1620
+    }
+  },
+  "scenes": [
+    {
+      "type": "map",
+      "view": "overview",
+      "dur": 2.5,
+      "show": [
+        "mx9v5i4uqcmx9"
+      ],
+      "hilite": "mx9v5i4uqcmx9",
+      "note": "Scene 1: full Galaxy Estates, Cashout Station 10",
+      "vo": [
+        [
+          0.34,
+          2.54
+        ]
+      ]
+    },
+    {
+      "type": "zoom",
+      "dur": 3,
+      "move": 2,
+      "from": "overview",
+      "to": "nova",
+      "show": [
+        "mx9v5i4uqcmx9"
+      ],
+      "hilite": "mx9v5i4uqcmx9",
+      "note": "Scene 2: zoom into Cashout Station 10 (Nova Villas)",
+      "vo": [
+        [
+          2.92,
+          4.61
+        ]
+      ]
+    },
+    {
+      "type": "clip",
+      "vod": "2026-11-22_twitch_2937768620.mp4",
+      "match": 22,
+      "header": "appoh",
+      "t": 265,
+      "pre": 0,
+      "post": 5.2,
+      "note": "Scene 3: Appoh 4:39:54\u20134:39:59, the station in game footage",
+      "vo": [
+        [
+          4.82,
+          7.74
+        ]
+      ],
+      "inset": [
+        {
+          "crop": [
+            60,
+            915,
+            400,
+            105
+          ],
+          "at": [
+            16,
+            1557
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1510,
+            855,
+            350,
+            165
+          ],
+          "at": [
+            626,
+            1482
+          ],
+          "scale": 1.25
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-04_twitch_2948777350.mp4",
+      "match": 7,
+      "header": "carnifex",
+      "t": 47.2,
+      "pre": 0,
+      "post": 7,
+      "note": "Scene 4: carnifexGG still 1:22:43: the team-wipe feed grows to the middle, then the scoreboard with pink's row (spawn timer) boxed",
+      "still": true,
+      "pop": [
+        {
+          "crop": [
+            1490,
+            18,
+            365,
+            82
+          ],
+          "from": [
+            732,
+            377,
+            328
+          ],
+          "to": [
+            40,
+            880,
+            1000
+          ],
+          "show": [
+            0.8,
+            3.25
+          ],
+          "move": 0.5
+        },
+        {
+          "crop": [
+            50,
+            48,
+            285,
+            272
+          ],
+          "from": [
+            20,
+            377,
+            257
+          ],
+          "to": [
+            130,
+            553,
+            820
+          ],
+          "show": [
+            2.75
+          ],
+          "move": 0.5,
+          "highlight": [
+            22,
+            212,
+            160,
+            58
+          ]
+        }
+      ],
+      "vo": [
+        [
+          8.21,
+          14.48
+        ]
+      ],
+      "voDelay": 1
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-01_yt_bZsmUqUAiNw",
+      "match": 4,
+      "header": "commit",
+      "t": 66.1,
+      "pre": 0,
+      "post": 5,
+      "note": "Scene 5: commit still 1:16:00: rings on the floor where a low-rank player would wait (in the room; behind the wall right of the station)",
+      "still": true,
+      "rings": [
+        {
+          "at": 2.54,
+          "c": [
+            350,
+            1128
+          ],
+          "rx": 110,
+          "ry": 40
+        },
+        {
+          "at": 4.28,
+          "c": [
+            987,
+            1178
+          ],
+          "rx": 80,
+          "ry": 32
+        }
+      ],
+      "vo": [
+        [
+          14.74,
+          19.79
+        ]
+      ]
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-04_twitch_2948777350.mp4",
+      "match": 7,
+      "header": "carnifex",
+      "t": 49.4,
+      "pre": 0,
+      "post": 5.53,
+      "note": "Scene 6: carnifexGG 1:22:45\u20131:22:51, to the roof, breaks the zipline",
+      "vo": [
+        [
+          20.55,
+          22.94
+        ]
+      ],
+      "inset": [
+        {
+          "crop": [
+            70,
+            905,
+            460,
+            115
+          ],
+          "at": [
+            16,
+            1552
+          ],
+          "scale": 1.186
+        },
+        {
+          "crop": [
+            1450,
+            860,
+            410,
+            170
+          ],
+          "at": [
+            578,
+            1486
+          ],
+          "scale": 1.186
+        }
+      ],
+      "full": true,
+      "voDelay": 1.12,
+      "cut": [
+        [
+          1.25,
+          2
+        ]
+      ]
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-03_twitch_2948184012.mp4",
+      "match": 16,
+      "header": "impieux",
+      "t": 109.63,
+      "pre": 0,
+      "post": 15.5,
+      "note": "Scene 7: impieux 3:22:31\u20133:22:47 with 3:22:36\u20133:22:41 cut: to the roof, gateway, breaks the ziplines",
+      "vo": [
+        [
+          23.2,
+          27.78
+        ]
+      ],
+      "inset": [
+        {
+          "crop": [
+            65,
+            925,
+            300,
+            110
+          ],
+          "at": [
+            16,
+            1550
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1500,
+            760,
+            360,
+            275
+          ],
+          "at": [
+            779,
+            1470
+          ],
+          "scale": 0.793
+        }
+      ],
+      "full": true,
+      "cut": [
+        [
+          5,
+          10
+        ]
+      ],
+      "voDelay": 2.88
+    },
+    {
+      "type": "clip",
+      "vod": "2026-11-22_twitch_2937768620.mp4",
+      "match": 22,
+      "header": "appoh",
+      "t": 335.7,
+      "pre": 0,
+      "post": 7.2,
+      "note": "Scene 8: Appoh 4:41:05\u20134:41:12, moves up to the roof",
+      "vo": [
+        [
+          28.23,
+          31.12
+        ]
+      ],
+      "inset": [
+        {
+          "crop": [
+            60,
+            915,
+            400,
+            105
+          ],
+          "at": [
+            16,
+            1557
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1510,
+            855,
+            350,
+            165
+          ],
+          "at": [
+            626,
+            1482
+          ],
+          "scale": 1.25
+        }
+      ],
+      "full": true,
+      "voDelay": 2.08
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-01_yt_bZsmUqUAiNw",
+      "match": 4,
+      "header": "commit",
+      "t": 64.4,
+      "pre": 0,
+      "post": 14,
+      "note": "Scene 9: commit 1:15:58\u20131:16:12, straight to the roof as the box goes in",
+      "vo": [
+        [
+          31.5,
+          34.47
+        ]
+      ],
+      "inset": [
+        {
+          "crop": [
+            65,
+            905,
+            310,
+            125
+          ],
+          "at": [
+            16,
+            1532
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1515,
+            865,
+            345,
+            140
+          ],
+          "at": [
+            633,
+            1513
+          ],
+          "scale": 1.25
+        }
+      ],
+      "full": true,
+      "voDelay": 5.44
+    },
+    {
+      "type": "map",
+      "view": "nova",
+      "dur": 3,
+      "show": [
+        "mx9v5i4uqcmx9"
+      ],
+      "hilite": "mx9v5i4uqcmx9",
+      "note": "Scene 10: where the enemies showed up",
+      "arrows": [
+        {
+          "id": "north",
+          "draw": [
+            0.3,
+            1
+          ]
+        },
+        {
+          "id": "south",
+          "draw": [
+            1.5,
+            2.2
+          ]
+        }
+      ],
+      "vo": [
+        [
+          34.74,
+          38.7
+        ]
+      ]
+    },
+    {
+      "type": "map",
+      "view": "nova",
+      "dur": 2.5,
+      "show": [
+        "mx9v5i4uqcmx9"
+      ],
+      "hilite": "mx9v5i4uqcmx9",
+      "note": "Scene 11: north route highlighted",
+      "arrows": [
+        {
+          "id": "north",
+          "hot": true
+        },
+        {
+          "id": "south",
+          "dim": true
+        }
+      ],
+      "vo": [
+        [
+          39.55,
+          40.6
+        ]
+      ]
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-04_twitch_2948777350.mp4",
+      "match": 9,
+      "header": "carnifex",
+      "t": 89.2,
+      "pre": 0,
+      "post": 6.5,
+      "note": "Scene 12: carnifexGG 1:45:30\u20131:45:37, enemy from the north while he scouts on the roof",
+      "vo": [],
+      "inset": [
+        {
+          "crop": [
+            70,
+            905,
+            460,
+            115
+          ],
+          "at": [
+            16,
+            1552
+          ],
+          "scale": 1.186
+        },
+        {
+          "crop": [
+            1450,
+            860,
+            410,
+            170
+          ],
+          "at": [
+            578,
+            1486
+          ],
+          "scale": 1.186
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-04_twitch_2948777350.mp4",
+      "match": 9,
+      "header": "carnifex",
+      "t": 145,
+      "pre": 0,
+      "post": 12.4,
+      "note": "Scene 13: carnifexGG 1:46:26\u20131:46:38, the next push from the north",
+      "vo": [],
+      "inset": [
+        {
+          "crop": [
+            70,
+            905,
+            460,
+            115
+          ],
+          "at": [
+            16,
+            1552
+          ],
+          "scale": 1.186
+        },
+        {
+          "crop": [
+            1450,
+            860,
+            410,
+            170
+          ],
+          "at": [
+            578,
+            1486
+          ],
+          "scale": 1.186
+        }
+      ]
+    },
+    {
+      "type": "map",
+      "view": "nova",
+      "dur": 2.5,
+      "show": [
+        "mx9v5i4uqcmx9"
+      ],
+      "hilite": "mx9v5i4uqcmx9",
+      "note": "Scene 14: south route highlighted",
+      "arrows": [
+        {
+          "id": "north",
+          "dim": true
+        },
+        {
+          "id": "south",
+          "hot": true
+        }
+      ],
+      "vo": [
+        [
+          44.61,
+          45.87
+        ]
+      ]
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-01_yt_bZsmUqUAiNw",
+      "match": 4,
+      "header": "commit",
+      "t": 90,
+      "pre": 0,
+      "post": 6.3,
+      "note": "Scene 15: commit 1:16:24\u20131:16:30, enemy comes over the south jump pad",
+      "vo": [],
+      "inset": [
+        {
+          "crop": [
+            65,
+            905,
+            310,
+            125
+          ],
+          "at": [
+            16,
+            1532
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1515,
+            865,
+            345,
+            140
+          ],
+          "at": [
+            633,
+            1513
+          ],
+          "scale": 1.25
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-01_yt_bZsmUqUAiNw",
+      "match": 4,
+      "header": "commit",
+      "t": 102.9,
+      "pre": 0,
+      "post": 14.4,
+      "note": "Scene 16: commit 1:16:37\u20131:16:51, team fight with the dematerializer: advice + outro",
+      "vo": [
+        [
+          48.55,
+          66.95
+        ]
+      ],
+      "inset": [
+        {
+          "crop": [
+            65,
+            905,
+            310,
+            125
+          ],
+          "at": [
+            16,
+            1532
+          ],
+          "scale": 1.25
+        },
+        {
+          "crop": [
+            1515,
+            865,
+            345,
+            140
+          ],
+          "at": [
+            633,
+            1513
+          ],
+          "scale": 1.25
+        }
+      ],
+      "bullets": {
+        "at": [
+          50,
+          470
+        ],
+        "items": [
+          {
+            "at": 4.27,
+            "text": "Get to the roof"
+          },
+          {
+            "at": 5.97,
+            "text": "Break the zipline"
+          },
+          {
+            "at": 8.07,
+            "text": "Deal damage before they get close"
+          }
+        ]
+      }
+    }
+  ],
+  "arrows": {
+    "north": {
+      "from": [
+        -3,
+        465
+      ],
+      "to": [
+        136,
+        866
+      ]
+    },
+    "south": {
+      "from": [
+        560,
+        1368
+      ],
+      "to": [
+        229,
+        1137
+      ]
+    }
+  },
+  "labels": {
+    "nova": {}
+  },
+  "voiceover": {
+    "file": "shorts/006_Galaxy-Estates_Nova-Villas_Defend/voiceover_post.wav",
+    "words": "shorts/006_Galaxy-Estates_Nova-Villas_Defend/words.json",
+    "gap": 0.15,
+    "tail": 0.8
+  }
+}
