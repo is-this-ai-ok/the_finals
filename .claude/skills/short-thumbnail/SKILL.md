@@ -7,7 +7,8 @@ description: Make the vertical (1080×1920) thumbnail for a positioning Short in
 
 Style the user picked (from popular THE FINALS Shorts): one sharp object in the
 middle, a blurred background, 3–4 lines of huge uppercase text with thick black outlines, key
-words yellow, and a small "<MAP>" label under the text. The text matches the video's
+words yellow, and a small label under the text (since 006: the map name is the text and
+the zone the label; see the map-name layout below). The text matches the video's
 title keywords (001: "WHERE TO / *POSITION / ON A / *CASHOUT" + "NOZOMI CITADEL", for the
 title "THE FINALS Positioning Tips for Beginners | ..."). Keep text and object in the
 middle: Shorts shelves crop the top and sides.
@@ -28,10 +29,13 @@ middle: Shorts shelves crop the top and sides.
    node tools/shorts/make-thumbnail.mjs shorts/NNN_...     # → thumbnail.png + thumbnail_src/
    ```
 
-   **Map-name layout (since 006, the user's pick):** the map name is the biggest text
-   (yellow, two lines), then a smaller white "Positioning / Guide", and the zone as the
-   label. Lines take `{ "text", "size" }`: 250 px for the map, 150 for the phrase (007's
-   "Fangwai" needed 215 to stay off the edges):
+   **Map-name layout: the default for every Short since 006 (the user's pick); use it
+   without asking.** The map name is the biggest text (yellow, two lines), then a
+   smaller white "Positioning / Guide", and the zone (or station name) as the label.
+   Copy the latest `thumbnail.json` (008's) and change the map art, name and label.
+   Lines take `{ "text", "size" }`: 250 px for a short word ("Galaxy"), 215 for
+   7-letter words ("Fangwai", "Fortune", "Stadium") to stay off the edges, 150 for the
+   phrase. Compare the render side by side with the previous Short's thumbnail:
    ```json
    "lines": [{ "text": "*Galaxy", "size": 250 }, { "text": "*Estates", "size": 250 },
              { "text": "Positioning", "size": 150 }, { "text": "Guide", "size": 150 }], "label": "Nova Villas"

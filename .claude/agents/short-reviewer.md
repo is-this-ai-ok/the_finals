@@ -11,7 +11,9 @@ don't change files or re-render: the parent fixes things. Work from the repo roo
 `words.json` (captions, times in the recording), `script.md`, and maybe
 `voiceover.wav` (the raw recording) and `voiceover_post.wav` (cleaned by the audio-post
 skill; the spec's `voiceover.file` says which one the Short uses). `tools/shorts/make-short.mjs`'s header documents the spec;
-`.claude/skills/positioning-short/SKILL.md` documents the format.
+`.claude/skills/positioning-short/SKILL.md` documents the format. The current model
+is `shorts/008_Fortune-Stadium_Sector-4_Defend/` (006–008: several creators, insets,
+HUD stills, the user's drawings, lines centred in each scene); 001–005 are older.
 
 Check, and measure rather than assume:
 
@@ -29,8 +31,22 @@ Check, and measure rather than assume:
    the spec's `iconLabels` gives one for that icon's id (002: "Take high ground" under
    the drill icon), so flag any spawn icon with a label. Zoom: ends on the target view. Clips: the right
    moment (compare against the spec's `note`) with no stream overlay (face cam, ads)
-   in the crop. For arrow scenes also grab a frame just after each arrow's `draw` end
+   in the crop; also flag partial overlay or chat text cut at the crop's edges (007
+   MatoTM's widget at x 0–55, 008 commit's chat at the top left), as minor. For arrow
+   scenes also grab a frame just after each arrow's `draw` end
    and during `hot` (glowing) / `dim`.
+   - **Insets:** every clip and still (006 on) shows the player's health bar
+     bottom-left and loadout bottom-right (`inset`): grab a bottom strip per VOD and
+     check the bars sit fully inside their boxes, not cut, and not under the captions.
+   - **HUD stills** (`pop`): the kill feed then the scoreboard grow to the centre, the
+     boxed row is the team the kill feed shows as wiped, and its spawn timer is visible.
+   - **The user's drawings** (rings/arrows from the Short idea, see the scene `note`s
+     and `tools/shorts/idea-marks.mjs <idea>`): they appear where drawn, in the drawn
+     order, each timed to its word, and nothing is drawn that the user didn't draw on
+     those items.
+   - **Bullets** (`bullets`): each number appears on its number word ("One", "Two").
+   - Zone labels not hidden under the caption band in any map scene, the overview's too
+     (008: the opening caption covered "Sector 3").
 3. **Header and captions:** clips show the creator's header (round logo, "Clips from
    …"), map/zoom scenes Ape Squad's; nothing else on screen besides captions. With
    `captionTop` set (002 on: 1380), the header sits right above the band (y ≈ 222–346)
@@ -40,7 +56,14 @@ Check, and measure rather than assume:
    y 152. Captions never cover the header, the highlighted POI or an arrow, and match
    `words.json` (no misheard words like "bond", "Kmit", "cash out", "glamour", digits).
    In a `full` clip, the last caption clears within about 0.6 s of the voice ending;
-   no caption hangs over the music-only part or a `voDelay` opening. Make a strip to
+   no caption hangs over the music-only part or a `voDelay` opening. **Captions must
+   not lead the voice by more than ~0.3 s** at any scene start: step through each
+   voiced scene's first second at 10 fps and compare with the voice onset (from
+   `silencedetect=n=-32dB` on the voice file through the `vo` ranges); 006 led by
+   2.2 s and 008 by 0.5–0.9 s from range starts in silence. Also check no range
+   start cuts a first word. **Centred lines** (the default since 006): in each `full`
+   voiced scene the quiet before and after the line should be about equal (within
+   ~0.3 s) unless the line fills the scene. Make a strip to
    read them (y = captionTop − 20, or 250 without it):
    `ffmpeg -i <mp4> -vf "fps=1/1.6,crop=1080:120:0:<y>,scale=540:-1,tile=2x20" -frames:v 1 /tmp/review/caps.png`.
    All text inside TikTok's safe zone (y 152–1528; x < 936 below y 728): measure the
@@ -59,11 +82,18 @@ Check, and measure rather than assume:
    must not start over loud music. The music fades out at the end. The song is new
    for this round: `node tools/shorts/pick-music.mjs <folder>` lists the other Shorts'
    songs and must say its song "is free this round" (no other Short has used it, or
-   in a later round, not since all 92 were used). Look for gaps or clicks
+   in a later round, not since all 92 were used). **The music never goes
+   near-silent** (the user hates dead air): scan short-term loudness for stretches
+   under about −30 LUFS lasting over 1 s outside the final fade, typically a loop seam
+   through the song's quiet end and intro (007: 8 s at a loop) or a quiet intro under
+   the hook; report them with times. Overall integrated loudness around −18 LUFS is
+   normal for these Shorts (006 −17.8, 007 −18.2, 008 −18.3: silent clips and centred
+   gaps pull it down); flag only below about −19. Look for gaps or clicks
    at scene boundaries (`silencedetect=noise=-45dB:d=0.1` should find nothing mid-line).
 6. **Picture faults:** `blackdetect=d=0.1` and `freezedetect=n=0.003:d=1.5` over the
    whole video; a frozen map scene is expected, a frozen clip isn't.
-7. **Script:** script.md's scene times match the render.
+7. **Script:** script.md's scene times and total match the render, and its scene
+   descriptions match the spec (arrows, drawings).
 
 Report as a short list, most serious first. Each item: the time (m:ss.s) and scene
 number, what's wrong, and the evidence (the measurement or what the frame shows).

@@ -14,16 +14,31 @@ Every Short gets one row in each CSV (`shorts/`), modelled on is_this_ai_ok's
   the hashtags are pasted after it)
 
 `file` is the repo-relative `.mp4`. Write the CSVs with Python's `csv` module (the
-description has commas and quotes). The publish date and time are the user's.
+description has commas and quotes).
+
+**Schedule (from 2026-12-10): Tuesdays, Wednesdays and Thursdays at 11:00 AM PT**, YouTube
+and TikTok on the same day (before that it was Wednesday and Saturday). Propose the next
+free Tue/Wed/Thu slot after the rows already in the CSV (check the weekday with
+`python3 -c "import datetime;print(datetime.date(Y,M,D).strftime('%A'))"`), one Short per
+day, in the order the user wants (default: Short number). 008 went on Tue 12-15 beside 006
+Wed 12-16 and 007 Thu 12-17. The user has the final say on dates; don't move a video
+already on YouTube unasked.
 
 ## Writing the row
 
 - **Title** (≤ 100 chars), searched words first; the series template is
-  `THE FINALS Positioning Tips for Beginners | Cashout <Defense|Attack> on <Map>`
-  (001: "... | Cashout Defense on Nozomi Citadel"). Shorts feeds cut titles at ~40 chars.
-- **Description**, lines joined with a literal `\n`: the lesson in one or two
-  sentences; the comment question; then credits in the Map My VOD style:
-  `clips from <creator>: <channel url> (original VOD <youtu.be link>)`,
+  `THE FINALS Positioning Tips for Beginners | Cashout <Defense|Attack> on <Map> <Zone>`
+  (006: "... | Cashout Defense on Galaxy Estates Nova Villas"; 001–005 had the map only).
+  Shorts feeds cut titles at ~40 chars.
+- **Description**, lines joined with a literal `\n`: the lesson in a few sentences in
+  the Short's own story (006–008: "How do top players defend a cashout? Your team just
+  wiped the enemy and you have time to set up at <station/zone> on <Map>. A low-rank
+  player like me would … <each top player> … The enemies come from … <takeaways>");
+  the comment question ("Tell me your advice to low-rank players like me in the
+  comments."); then credits in the Map My VOD style, **one line per creator, in the
+  order they first appear in the Short**:
+  `clips from <creator>: https://www.youtube.com/@<YouTube handle> (original VOD <link>)`
+  (the VOD's Twitch `https://www.twitch.tv/videos/<id>` or `https://youtu.be/<id>`),
   `high-res map made by https://apesquad.org/maps`,
   `tool used for mapping https://is-this-ai-ok.github.io/the_finals/`,
   `music: <track> by Embark Studios`, the track from the spec's `musicNote` (001: "The
@@ -31,13 +46,32 @@ description has commas and quotes). The publish date and time are the user's.
   Edition)");
   last line `#THEFINALS #Shorts`.
 - **Tags** (≤ 500 chars, counted the YouTube way: +2 for a tag with spaces, +1 per
-  comma): THE FINALS, The Finals tips/positioning/guide/beginner/cashout, the map,
-  the zone, Embark Studios, the creator's names.
-- **TikTok caption** (TikTok search reads it, so keywords first): the thumbnail's phrase
-  + "in THE FINALS: a positioning tip for beginners.", then "Cashout <defense|attack> at
-  <Zone> on <Map>:" and the lesson, the comment question, and `Clips: <creator>
-  (<channel>) · Map: Ape Squad (apesquad.org/maps)`; tag the creator's TikTok `@handle`
-  if known. Hashtags (five): `#thefinals #thefinalstips #thefinalsgame #<map, no spaces> #fpstips`.
+  comma): THE FINALS, The Finals tips/positioning/guide/beginner/cashout, cashout
+  defense, defend cashout, the map, the zone, a key idea or two (roof, zipline, jump
+  pad), Embark Studios, and every creator's name and YouTube handle (commit, lycommit;
+  impieux, impieuxLIVE).
+- **TikTok caption** (TikTok search reads it, so keywords first): since 006
+  "<Map> positioning guide in THE FINALS for beginners." (the thumbnail's words), then
+  "Cashout <defense|attack> at <Zone> on <Map>:" and the lesson in a sentence, the
+  question "What's your advice for low-rank players?", and `Clips: <creator>
+  (<TikTok @handle>), … · Map: Ape Squad (apesquad.org/maps)`, creators in order of
+  appearance. Hashtags (five): `#thefinals #thefinalstips #thefinalsgame #<map, no spaces> #fpstips`.
+
+**Handles: each platform gets the creator's handle on that platform** (the user's ask,
+006): YouTube rows link the creator's YouTube channel, TikTok captions tag their TikTok
+`@handle`. With no known TikTok, put their YouTube channel in the TikTok caption
+(`youtube.com/@<handle>`) and tell the user, who may find one. Known handles (add new
+ones here when the user gives them or you find them on the creator's Twitch panels /
+YouTube About links; don't guess a TikTok):
+
+| creator | YouTube | TikTok |
+|---|---|---|
+| Appoh | @Appoh | @appohcustoms |
+| carnifexGG | @carnifexGG | @carnifexgg |
+| commit | @lycommit | @ly.commit |
+| impieux | @impieuxLIVE | none known (youtube.com/@impieuxLIVE) |
+| MatoTM | @MatoTM | @matotm |
+| Perzzon | @Perzzon | none known (youtube.com/@Perzzon) |
 
 ## YouTube
 
@@ -55,7 +89,7 @@ plan shows what YouTube currently has: if the user changed the time in YouTube
 Studio, it's not in the CSV, so update the CSV to match (don't change YouTube unasked).
 Custom thumbnails need a phone-verified channel (a 403 says so).
 
-Remind the user: creator's OK for the footage, and Embark's music can draw a Content
+Remind the user: every creator's OK for the footage, and Embark's music can draw a Content
 ID claim (the video normally stays up).
 
 ## TikTok
