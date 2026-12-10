@@ -98,6 +98,15 @@ time (Monaco 3 of 4; Galaxy S17, S18). [you: 2026-12-07 review]
   with the marker 20 m ahead)]
 - **On a map with fewer than ~10 Defends checked, the icon list is far from complete**: lean to
   `none` when the spot is clear. [data: Las Vegas round 1, 4 of 8 answers were new icons]
+  **The lean expires**: once a round's answers add no new icons, stop leaning (Las Vegas round 2:
+  0 of 12 new, 6 of 7 misses were `none` at existing icons, ✕ 24–62 m). [data, 2026-12-09]
+- **Only answer `none` from a confirmed position**: with an assumed or map-image anchor, pick
+  the nearest icon that fits the zone and the readings, with `none` as runner-up. The HUD
+  readings were right (within ~10 % from the user's spots); the assumed spots were 21–55 m off.
+  [you: commit 2:36:20–2:59:31 (Las Vegas)]
+- **Work out the ✕ from the player and the marker before picking**: an `at` copied from the icon
+  hides a new station. [data: Nozomi round 2, all 3 misses (new S14–S16) ✕ within 5 m of the
+  wrong icon]
 - **A station the user knows of but that has no icon yet** is a "(no icon)" row in the map's
   station table: a spot landing there is `none`, not the nearest icon. [you: Bernal, the middle
   of the Theater (2026-12-09)]
@@ -129,7 +138,32 @@ S16".) [you: Monaco 8 notes; carnifex 2:10:43, 1:29:49]
   Monaco, Skyway reviews; impieux 2:26:06, 2:02:11, Perzzon 5:29:40 (Skyway)]
 - **A tall landmark seen from everywhere gives a bearing, not a distance**: never judge its
   distance from how big it looks. [you: Perzzon 7:30:23, 7:33:12, 7:35:58 (Kyoto's pagoda: 12–26 m
-  judged, 90–140 m real)]
+  judged, 90–140 m real); carnifex 0:51:51 (50–60 judged, 89 m)]
+- **A station's tell, or a view in the user's clue photo, can repeat at another station**: a
+  sign or landmark near the box gives the zone; the marker's distance and bearing from a placed
+  spot give the station. Before "likely" from a matched view, name every building that could
+  give the same view and the reading that rules each out. [you: commit 1:59:03, 2:12:07, 2:16:56
+  (Nozomi S14, S15, S16: the grey photo billboard, LABORATORY 102, the Arcade's neon on the
+  Apartments roof; ✕ 38 / 38 / 56 m); commit 10:17:43, 10:24:17, 10:25:35 (SYS-HORIZON: S2's teal
+  corridor repeats in the Library's west block at S9, 60 m); commit 2:50:15 (Las Vegas S9, not
+  S20's teal-roof view)]
+- **A user's spot is an anchor only from the same side**: the same big building seen from
+  another roof isn't that spot; check the facing and the foreground. [you: Perzzon 0:18:01
+  (Bernal S5: the FINALS wall on the right facing W, not ahead facing N; ✕ 23 m)]
+- **A landmark's coordinate is one point**: "right beside its wall" is at its visible face; for
+  a big block, allow its size. [you: carnifex 2:57:11 (Seoul's 101 tower, 37 m off)]
+- **Calibrate the field of view per stream** before taking a bearing from a marker's place on
+  screen: carnifexGG's offsets were ~0.6 of the real angle with 100° assumed (FOV ~125–130°).
+  [data: carnifex 0:45:50, 0:47:27, 1:00:47 (Kyoto)]
+- **A teammate's plug-in is placed from the frames just before the start**, where the carrier
+  (yellow numbered diamond with the $ amount) is closest. [you: carnifex 1:11:52 (Kyoto S11,
+  ✕ 93 m from a +30 s frame)]
+- **The frame with the box ≤ 10 m decides between an icon and `none`**: if its surroundings
+  contradict the pick's user-linked entry, answer `none`. [you: Perzzon 0:30:19 (Bernal S18, a
+  concrete roof under a metal canopy, 20 m from S14)]
+- **A station placed from another unlinked station's estimated spot carries both errors**
+  (±25 m more), and one wrong reading shared by several Defends makes several misses. [data:
+  Seoul 5:58:40; SYS-HORIZON 10:25:35 on 10:24:17]
 - **On a map with fewer than ~5 answers, check the app's north first**: if the sea or map edge
   you see is where the app shows land, or the readings only fit with bearings +180°, flag the
   rotation and reason in compass terms. [you: SYS-HORIZON 2026-12-09 (rotation 90 → 270; the R1 /
@@ -163,7 +197,9 @@ S16".) [you: Monaco 8 notes; carnifex 2:10:43, 1:29:49]
   Appoh 5:13:54 started from a predicted S3 (really S19) and landed 105 m off. [you: Skyway
   2026-12-08]
 - **After a Gateway (or any teleport / launch), place the player again**: readings from before it
-  don't carry over. [you: carnifex 1:25:10 (Galaxy)] **The same after a death, a redeploy or
+  don't carry over. [you: carnifex 1:25:10 (Galaxy)] Scan T−40 to T for a Gateway prompt ("E USE"
+  glass cube); more than ~6 m/s between two frames means you were moved. [you: Perzzon 0:26:35
+  (Bernal S9, ✕ 103 m)] **The same after a death, a redeploy or
   while spectating a teammate**: the last Defend's zone and route don't place you; read the zone
   from the frames after landing, never mid-air. [you: commit 9:35:13 (Nozomi S11, ✕ 85 m off);
   Appoh 1:12:37 (Las Vegas S18, placed mid-launch, ✕ 37 m off)]
@@ -184,7 +220,7 @@ S16".) [you: Monaco 8 notes; carnifex 2:10:43, 1:29:49]
   frame (≤ 25 m) where you've placed yourself**, never by a long back-projection; place from the
   frame nearest the Defend's start with the box that close, and use later frames only as
   cross-checks. [you: commit 7:37:17, 7:25:19 (Bernal S14, S2)]
-- **Icons within ~12 m of each other are one station to the user** (Nozomi S7 / S12, S9 / S13, merged 2026-12-09 into S7 and S9):
+- **Icons within ~12 m of each other are one station to the user** (Nozomi S7 / S12, S9 / S13, merged 2026-12-09 into S7 and S9; Nozomi S6 / S10 merged 2026-12-09 into S6, at the midpoint):
   don't spend the runner-up on the pick's twin; take it from the other zone that fits the look.
   [you: commit 9:32:35, 9:50:24]
 - **Take the position and the marker's direction from the same frame**, the one with a
@@ -211,7 +247,8 @@ S16".) [you: Monaco 8 notes; carnifex 2:10:43, 1:29:49]
   (Fortune)]. Our marker is the yellow one in every round. [you: 2026-12-08 reviews]
 - **A circle on a teammate's name label is his distance**, not a station's. Take a station's
   distance only from a "CASHOUT $N" marker. [data: Perzzon 3:42:54 (Fortune: 175 m off
-  EvasiveWager's label matched S7 by chance)]
+  EvasiveWager's label matched S7 by chance); you: Perzzon 0:30:19 (Bernal S18: 48 m was
+  FamousReward's label)]
 - **A re-found view on a wide court or plaza is good to ~10 m, and a bottom-band marker's
   bearing to ~30°**: don't reject an icon for being 20–30 % off from such a spot; prefer the frame
   with the box closest. [you: Perzzon 3:42:03 (Fortune S2: the box was 4 m ahead at 3:41:40,
@@ -231,7 +268,11 @@ S16".) [you: Monaco 8 notes; carnifex 2:10:43, 1:29:49]
   answers come from 3 readings; 4.5–5 was assumed). Units per metre follow the image's
   resolution, not the map's size. With no scale yet, test 9–20 (lower on a small image) and never
   rule out a zone by a fit at one assumed scale; this match's station-to-station marker distances
-  must fit inside the playable area. **Always run `station.py scale`; never use a fixed number.** The answers come out ~10–20 % below
+  must fit inside the playable area. **Always run `station.py scale`; never use a fixed number**,
+  but when `map.md` gives a scale from long readings, use it: after 2026-12-09's round 2 the
+  script's answers are pulled by short readings from roofs and spectating (Seoul 10.0 vs 12–14
+  long, Nozomi 10.7 vs 14, Bernal 15.5 vs 12.7, Las Vegas 13.1 vs 14.9; SYS-HORIZON now 15.3, not
+  18.9; Kyoto 2.9). Dropping readings under 25 m in the script left too few (tried). The answers come out ~10–20 % below
   the refs, likely the height in the HUD distance; for placing a station from the HUD, use the
   answers' figure. The HUD distance
   includes height, so short distances and readings from high up come out long. Measure on

@@ -1,14 +1,22 @@
 # SYS-HORIZON
 
 `stations.jpg`: the map north-up with spawns `sp1`–`sp29`, zones and stations `S1`–`S7` (redrawn
-2026-12-09 after round 1's review; on the new, turned grid).
+2026-12-09 after round 1's review; on the new, turned grid). Redrawn 2026-12-10 with S1–S9.
 Variants seen (tagged matches): Standard Issue (15). [data]
+**Lighting changes by match**: Perzzon's matches and commit's R1 / R2 were in daylight (pink-beige
+roofs, blue sky); commit's Final (10:22–10:33) was night / neon (purple-blue exteriors, an
+"ENGIMO OPEN" LED ring, red ENGIMO billboards with 提供). The Library's teal corridors look the same
+in both; outdoor colours don't carry over. [mine: commit frames; the matches' stations are linked]
 
-VOD short name used here: **Perzzon** = `2026-11-25_twitch_2940202040`.
+VOD short names used here: **Perzzon** = `2026-11-25_twitch_2940202040`; **commit** (lycommit) =
+`2026-12-01_yt_bZsmUqUAiNw`.
 
 **Round 1 reviewed (2026-12-09)**: Perzzon R1 (Start 7:00:14), R2 (7:10:50), Final (7:21:04), 9
 Defends. The map had no icons: all 9 predictions were "none"; the user added S1–S7 and linked
 all 9. Everything not tagged `[you: …]` is still Claude's reading.
+
+**Round 2 reviewed (2026-12-09)**: commit R1 (Start 9:59:14), R2 (10:11:14), Final (10:22:32), 10
+Defends, 7 right; the user added S8 (Campus NW) and S9 (Library west block) and linked all 10.
 
 The map is 3504 × 5466 grid units.
 
@@ -24,18 +32,25 @@ are) [data: round 1].
 
 **Layout (north up)**: Campus in the north (y ~3580–4610) with the sea beyond the north edge; the
 Museum (west) and Art Gallery (middle) side by side in the centre, Work Space on the east side; the
-Library's two teal-roofed blocks in the south (y ~1160–1950) on the south edge. Dark
+Library's two teal-roofed blocks in the south (y ~1160–1950) on the south edge: **the west block
+(x ~667–1380) holds S9, the east block (x ~1380–2320) S2 and S5**; S9 is ~60 m W of S2. Dark
 void strips with a purple grid run between the blocks. [you: positions in round 1; the layout from
 `stations.jpg`]
 
 ## Scale
 
-**`station.py scale` gives 18.9 grid units per HUD metre** (answers, n = 4, middle half
-15.3–20.0); no distanceRefs [data, 2026-12-09]. From the user's positions against the clue photos'
+**`station.py scale` gives 15.3 grid units per HUD metre** after round 2 (answers, n = 6 of 14,
+middle half 13.6–18.9); round 1 alone gave 18.9 (n = 4); no distanceRefs [data, 2026-12-09].
+Round 2's readings from the user's positions: 65 m → 1041 units to S7 (16.0) [you: commit
+10:05:13]; 66 m → 945 to S9 (14.3) [you: 10:25:09]; ~61 m (blurred) → 980 to S8 (16.1) [you:
+10:01:23]; a free-camera 17 m → 154 to S9 (camera height) [you: 10:24:41] [the readings mine,
+photos]. Round 2's predictor found 16–16.4 fitted and 18.9 put C off the map's edge: it was right.
+Round 1's figures: From the user's positions against the clue photos'
 markers: 9 m → 138 units at S2 (15.1), 21 m → 302 at S4 (14.4), 12 m → 184 at S5 (15.3),
 9 m → 180 at S1 (20.0), 29 m → 435 at S6 (15.0), 39 m → 770 at S7 (19.7) [you: Perzzon 7:04:01,
-7:11:14, 7:14:35, 7:17:29, 7:22:00, 7:25:17 (positions); photos; the readings mine]. **Treat
-15–19 as fitting and test both ends**; the map is ~185–235 m wide. **Never 11–12**: round 1's
+7:11:14, 7:14:35, 7:17:29, 7:22:00, 7:25:17 (positions); photos; the readings mine]. **Use ~15.5
+for long projections (14–16 fits nearly every reading over 50 m); 19–20 only came from short
+ones**; the map is ~220–230 m wide. **Never 11–12**: round 1's
 predictors assumed that (other maps' middle) and every long projection came out ~40 % short.
 
 ## Zones and how to recognise them
@@ -44,11 +59,11 @@ Zones are the app's (the user's) zone polygons, on the new grid.
 
 | Zone | Where (grid, from the zone polygon) | What it looks like |
 |---|---|---|
-| **Library** | x ~667–2323, y ~1159–1952 (label ~1935, 1544); two teal-roofed blocks, the east one (x ~1380–2320) holds S2 and S5 | **Green / teal interiors with bookshelves, long reading tables and chairs, stairs with black railings, tall windows** [you: Perzzon 7:14:35 "player is inside library"; photo `2940202040_071435`; the description mine]. A dark teal corridor with a long wall of glowing grid glass on its south side = the map's south edge ("grid on the left side indicate edge of map", facing W) [you: Perzzon 7:04:01; photo]. Outside, seen from the Museum facing S: white-lilac buildings with columns and tall windows across a dark void strip [you: Perzzon 7:01:10 "looking out from museum and see library"; photo `2940202040_070110`]. Round 1's predictors took these green shelved rooms for Campus twice: they are the Library. **Two stations, S2 and S5, ~24 m apart.** |
-| **Work Space** | x ~2704–3349, y ~1882–3211 (label ~2981, 2533) | **Orange / warm-wood multi-storey offices**: wood beams and floors, a blue-grid glass skylight roof, desks and chairs, a palm-like plant by a window [you: Perzzon 7:25:17, 7:25:23 ("marker is inside work space zone"); photos `2940202040_072517`, `_072523`; the description mine]. Outside, from the SW: purple-blue facades with orange panels and blue balconies [mine, photo `2940202040_072512`]. **The orange / red-lit building with vaults, wooden slat walls, wide wooden stairs and a glass dome is Work Space: its glass ceiling is at (2994, 2542)** [you: 2026-12-09 answer; seen R1 7:00:17, 7:03:27–52, R2 7:13:28–40, 7:14:20–27]. One station: S7 (NE corner). |
+| **Library** | x ~667–2323, y ~1159–1952 (label ~1935, 1544); two teal-roofed blocks: the west one (x ~667–1380) holds S9, the east one (x ~1380–2320) S2 and S5 | **Green / teal interiors with bookshelves, long reading tables and chairs, stairs with black railings, tall windows** [you: Perzzon 7:14:35 "player is inside library"; photo `2940202040_071435`; the description mine]. A dark teal corridor with a long wall of glowing grid glass on its south side = the map's south edge ("grid on the left side indicate edge of map", facing W) [you: Perzzon 7:04:01; photo]. Outside, seen from the Museum facing S: white-lilac buildings with columns and tall windows across a dark void strip [you: Perzzon 7:01:10 "looking out from museum and see library"; photo `2940202040_070110`]. Round 1's predictors took these green shelved rooms for Campus twice: they are the Library. **Three stations: S9 (west block), S2 and S5 (east block, ~24 m apart).** **Both blocks sit on the south edge and both have the dark teal south corridor with the edge-grid glass on the left when facing W**: the view in S2's photo (`2940202040_070401`) is also the view 5–15 m from S9 (commit 10:17:42–44, 10:24:12–17, linked S9). The corridor doesn't tell the blocks apart; the approach and a placed frame do: S9 was reached heading S from the Museum's south side (commit 10:23:47–52, then B 66 m SSE from (541, 2094) at 10:25:09), S2 from the strip south of the Art Gallery / Work Space heading S then W (Perzzon 7:03:53). [you: commit 10:18:05, 10:24:41, 10:25:09 (positions in the west block / due N of it); photos `bZsmUqUAiNw_101805`, `_102441`, `_102509`; the route reading mine] |
+| **Work Space** | x ~2704–3349, y ~1882–3211 (label ~2981, 2533) | **Orange / warm-wood multi-storey offices**: wood beams and floors, a blue-grid glass skylight roof, desks and chairs, a palm-like plant by a window [you: Perzzon 7:25:17, 7:25:23 ("marker is inside work space zone"); photos `2940202040_072517`, `_072523`; the description mine]. Outside, from the SW: purple-blue facades with orange panels and blue balconies [mine, photo `2940202040_072512`]. **The orange / red-lit building with vaults, wooden slat walls, wide wooden stairs and a glass dome is Work Space: its glass ceiling is at (2994, 2542)** [you: 2026-12-09 answer; seen R1 7:00:17, 7:03:27–52, R2 7:13:28–40, 7:14:20–27]. One station: S7 (NE corner), the answer in all 4 of its Defends so far. Under commit's lighting the inside reads **orange-red rooms with plain salmon walls, glass double doors, a palm plant in a planter, an orange room with stacked cardboard boxes and a pillar**, entered from the NE through a high opening or a window in a purple wall [you: commit 10:12:10, 10:27:07 linked S7; the description mine]. From the Art Gallery's east side (2261, 3105), facing E across the void strip: Work Space's pink facade with orange-lit floors, S7's marker 65 m ahead [you: commit 10:05:13; photo `bZsmUqUAiNw_100513`]. **Red-lit rooms aren't only Work Space**: in commit's Final a red-lit room with a broken south wall, heading S to S9, was north of the Library's west block (10:23:47–52) [mine: frames; S9 linked]. |
 | **Art Gallery** | x ~1431–2313, y ~2356–3388 (label ~1870, 2863) | No answers yet. **Not the gold skeleton hall**: that is the Museum [you: Perzzon 7:11:14, 7:17:29]. **It has a station** that no tagged VOD has used yet, so no icon: a spot that lands here is `none` [you: 2026-12-09 answer]. |
 | **Museum** | x ~230–1412, y ~2349–3330 (label ~742, 2868) | **Gold / mustard-lit exhibition halls** with track spotlights and perforated ceiling panels; **a big whale skeleton (bones, ribcage), "distinct indicator of museum south west corner"** (S1) [you: Perzzon 7:17:29; photo `2940202040_071729`]. A long gold corridor on the west side with windows onto the purple void on the left when facing N; S4 at its north end ("other side of museum") [you: Perzzon 7:11:14; photo `2940202040_071114`]. Outside: pale lavender / purple walls (the team broke in through one at 7:01:03) [you: Perzzon 7:01:01 "looking at museum"; photo `2940202040_070101`]. **The whale skeleton is the only skeleton on the map** [you: 2026-12-09 answer]. Also seen inside: big "WELCO(ME)" letters, an upper gallery with glass railings [mine, round 1 frames]. NE corner: a yellow-lit office behind a dark-glass facade with a yellow grid, next to a bridge to the Art Gallery (S6) [you: Perzzon 7:22:00; photo `2940202040_072200`]. **Three stations: S1 (SW), S4 (W, 28 m N of S1), S6 (NE).** |
-| **Campus** | x ~373–2289, y ~3578–4611 (label ~1903, 3730) | Pink-beige roofs with stepped blocks, gravel, parapets; **the sea over the north parapet** (facing NE it's on the left) [you: Perzzon 7:06:36 (position, facing NE); photo `2940202040_070636`; the description mine]. A sunken courtyard with a jump pad and trees in its middle, a chrome-sphere plaza at its NW (see landmarks) [mine]. Station S3 is just outside its polygon to the E. |
+| **Campus** | x ~373–2289, y ~3578–4611 (label ~1903, 3730) | Pink-beige roofs with stepped blocks, gravel, parapets; **the sea over the north parapet** (facing NE it's on the left) [you: Perzzon 7:06:36 (position, facing NE); photo `2940202040_070636`; the description mine]. A sunken courtyard with a jump pad and trees in its middle, a chrome-sphere plaza at its NW (see landmarks) [mine]. **S8 in its NW part** (1145, 4332), east of the chrome-sphere plaza: a salmon / orange block with a blue-lit stairwell opening, C's marker inside it when facing N with the sphere on the left [you: commit 10:16:29 (position facing N); photo `bZsmUqUAiNw_101629`; the description mine]. Station S3 is just outside its polygon to the E. |
 
 ## Landmarks (coordinates)
 
@@ -64,7 +79,13 @@ Zones are the app's (the user's) zone polygons, on the new grid.
 | Campus north roofs (pink-beige, sea on the left), facing NE: S3 ~19 m ahead on a walking platform (62°, 352 units) | 2139, 4228 | [you: Perzzon 7:06:36; photo `2940202040_070636`] |
 | High in the strip between Campus and the Museum, facing S: S6 29 m ahead, by the bridge between buildings (191°, 435 units) | 1179, 3564 | [you: Perzzon 7:22:00; photo `2940202040_072200`] |
 | Route into Work Space from the SW, facing NE: (2387, 2173) outside; (2800, 2554) S7 39 m ahead (41°); (3254, 3081) the window at the building's NE end, S7 6 m | see x, y | [you: Perzzon 7:25:12, 7:25:17, 7:25:23; photos] |
-| Chrome sphere on a round planter ring, raked purple gravel (blue orb on the map image, Campus NW, by sp24); open sea beyond it when facing ~330; a vault beside it in the Final | ~610, 4330 | [mine, Final predictor 7:21:44–56 (old grid 2885, 1151, converted)] |
+| Chrome sphere on a round planter ring, raked purple gravel (blue orb on the map image, Campus NW, by sp24); open sea beyond it when facing ~330; a vault beside it in the Final | ~610, 4330 | [mine, Final predictor 7:21:44–56 (old grid 2885, 1151, converted)]; fits the user's 10:16:29 spot (sphere on the left, ~32 m at ~307°, facing N) [you: commit 10:16:29 position; photo] |
+| Campus NW, facing N with the chrome sphere on the left (NW): S8's marker ~30–39 m ahead (blurred) in a salmon block's blue-lit stairwell opening | 1000, 4031 | [you: commit 10:16:29; photo `bZsmUqUAiNw_101629`] |
+| Campus roofs by the courtyard's roof opening, facing NW (ENGIMO OPEN ring and a red 提供 billboard ahead): S8's marker ~61 m ahead-left | 1970, 3802 | [you: commit 10:01:23; photo `bZsmUqUAiNw_100123`; the reading mine] |
+| Art Gallery's east side, at a window facing E across the void strip at Work Space's pink facade: S7's marker 65 m ahead | 2261, 3105 | [you: commit 10:05:13; photo `bZsmUqUAiNw_100513`] |
+| High above the Library west block's teal interior, facing NE | 921, 1470 | [you: commit 10:18:05; photo `bZsmUqUAiNw_101805`] |
+| Library west block, free camera after a death, facing S: light-blue pigeonhole shelves, S9's marker 17 m below-right | 1037, 1457 | [you: commit 10:24:41; photo `bZsmUqUAiNw_102441`] |
+| Purple street south of the Museum (night), facing S at a purple building with trees: S9's marker 66 m ahead | 541, 2094 | [you: commit 10:25:09; photo `bZsmUqUAiNw_102509`] |
 | sp23, the Museum's north edge: the Final predictor's assumed spawn (not linked); the S6 spot from it came out 25 m off | 701, 3351 | [data: the app's icon; mine] |
 | Work Space's glass ceiling (dome), over the orange wood building with wide wooden stairs | 2994, 2542 | [you: 2026-12-09 answer] |
 
@@ -79,12 +100,14 @@ No vault icons on this map yet.
 | S1 | 430, 2532 | Museum (SW corner) | 2 | **In the whale skeleton hall, the Museum's SW corner**, at floor level; from the upper level the marker shows 4–9 m below [you: Perzzon 7:17:29 (whale bone), 7:01:01, 7:01:10; photos]. Reached from the south: across the plaza and void strip from the Library, in through the lavender south wall [you: 7:01:01 position; the route mine]. **S1 vs S4**: the same gold look, 28 m apart; S1 is at the skeleton in the SW corner, S4 at the north end of the west corridor. |
 | S4 | 404, 3068 | Museum (W) | 2 | At the north end of the long gold west corridor (void through the windows on the left facing N), "other side of museum" from S1 [you: Perzzon 7:11:14; photo]. 7:12:44 (the steal back, same cashout) was here too [you: linked]. |
 | S6 | 1093, 3138 | Museum (NE) | 1 | In a yellow-lit office behind a dark-glass facade with a yellow grid, "next to bridge between building" (the bridge to the Art Gallery, on the map at ~1210–1410, 3010–3140) [you: Perzzon 7:22:00; photo]. Approached from the north (high in the Campus–Museum strip, facing S) [you]. |
-| S2 | 1973, 1287 | Library (east block, south side) | 1 | In a dark teal room / corridor with long tables and a wall of edge-grid glass on its south side (the map's edge) [you: Perzzon 7:04:01, 7:03:53; photos]. **S2 vs S5**: 24 m apart in the same block; S2 is in the dark teal south corridor by the edge glass, S5 in the pale-green hall with the stairs and shelves further NW. |
+| S2 | 1973, 1287 | Library (east block, south side) | 2 | In a dark teal room / corridor with long tables and a wall of edge-grid glass on its south side (the map's edge) [you: Perzzon 7:04:01, 7:03:53; photos]. **S2 vs S5**: 24 m apart in the same block; S2 is in the dark teal south corridor by the edge glass, S5 in the pale-green hall with the stairs and shelves further NW. Commit 10:03:09: GiantSpark (spectated) 1 m from the box, the edge glass on the right facing ESE [you: linked]. **S2 vs S9**: the same corridor view in the other block, ~60 m W; see S9. |
 | S5 | 1632, 1600 | Library (east block, middle) | 1 | In / by the pale-green hall with reading tables, tall bookshelves, stairs with black railings, tall windows high on the N wall [you: Perzzon 7:14:35; photo; the description mine]. |
-| S3 | 2451, 4392 | — (just E of Campus's polygon) | 1 | "On top of walking platform" over the void strip east of Campus, below the pink-beige Campus roofs, with the sea to the north [you: Perzzon 7:06:36; photo]. Reached over the north roofs heading NE [you]. |
-| S7 | 3302, 3138 | Work Space (NE corner) | 1 | In the orange wood office building's NE end; "window indicate we are at the north east end of the building" [you: Perzzon 7:25:23; photos `_072512`, `_072517`, `_072523`]. Reached from the SW through the building, heading NE [you]. |
+| S3 | 2451, 4392 | — (just E of Campus's polygon) | 2 | "On top of walking platform" over the void strip east of Campus, below the pink-beige Campus roofs, with the sea to the north [you: Perzzon 7:06:36; photo]. Reached over the north roofs heading NE [you]. At night: walking E along a rooftop walkway, dark stepped blocks rising on the left, a red ENGIMO billboard on the right, the box on a raised platform ~20 m ahead at ~82° [you: commit 10:31:24 linked; the description mine]. |
+| S7 | 3302, 3138 | Work Space (NE corner) | 4 | In the orange wood office building's NE end; "window indicate we are at the north east end of the building" [you: Perzzon 7:25:23; photos `_072512`, `_072517`, `_072523`]. Reached from the SW through the building, heading NE [you]. Also reached from the NE through a high opening (commit 10:12:10, heading SE, box in an orange room with stacked cardboard boxes) and by a Gateway into an orange wood office with a window onto the edge skyline (10:05:17) [you: linked]. |
+| S8 | 1145, 4332 | Campus (NW) | 2 | **Added 2026-12-09 (round 2).** East of the chrome-sphere plaza, just N of sp20: a salmon / orange block with a blue-white stairwell inside; the box on a yellow pillar on a blue stairwell landing [you: commit 10:16:29 position; the stairwell mine (10:16:32–36)]. Reached heading N from the Museum's north side (10:16:17–27) or W over the Campus roofs (10:01:14–38) [you: 10:01:23 position; route mine]. Nearest other icons are far: S6 ~78 m S, S3 ~85 m E (at 15.3). |
+| S9 | 1058, 1303 | Library (west block, south side) | 3 | **Added 2026-12-09 (round 2).** In the west block's dark teal south corridor: edge-grid glass on the left facing W, office desks with black chairs at the end, light-blue pigeonhole shelves near the box, a stairwell with black railings beside it [you: commit 10:18:05, 10:24:41 positions; photos; the description mine]. **S9 vs S2**: the same corridor view; S9 is the west block (approach from the Museum's south side heading S; from (541, 2094) the marker reads 66 m SSE (~147°), S2 would be ~107 m ESE (~119°)). Light-blue pigeonholes are a possible S9 tell (`[mine]`, see To check). |
 
-**With 9 Defends checked the icon list is surely incomplete** (the Art Gallery has none yet):
+**With 19 Defends checked the icon list is still incomplete** (the Art Gallery has none yet; round 2 added S8 and S9):
 lean to `none` when the spot is clear and no icon is within your placing error.
 
 ## Mistakes made here
@@ -117,6 +140,25 @@ then made) [data, 2026-12-09]:
   placed 17 m SW of a hall the frames didn't locate. The two Library stations are 24 m apart:
   only a placed close marker tells them apart. [you: Perzzon 7:14:35]
 
+Round 2 (commit, 2026-12-09; ✕ distances at 15.3 u/m):
+
+- **10:17:43, 10:24:17, 10:25:35, guessed S2 "likely" (✕ 60 / 61 / 61 m, runner-up S5), were S9
+  (new, Library west block)**: the dark teal corridor with the edge-grid glass on the left facing
+  W was matched to S2's photo, but the west block has the same corridor on the same south edge.
+  The predictor noted "couldn't rule out a twin corridor there" and still wrote "likely"; the
+  runner-up went to S5, S2's own block, not to the twin. 10:25:35 rested on 10:24:17's unlinked
+  reading, so one error counted three times. The player's assumed spots (2172, 1333) / (2160,
+  1280) were ~70–80 m E of the user's (921, 1470) / (1037, 1457). What told them apart was
+  unused: in the Final the approach ran S from the Museum's south side (10:23:47–52, red-lit room,
+  compass ~190), and the respawn frame at 10:25:09 (Museum south, B 66 m SSE) fits S9, not S2
+  (~107 m ESE). [you: commit 10:18:05, 10:24:41, 10:25:09; photos]
+- **Right but worked back from the icon**: 10:12:10 and 10:27:07 (S7) had no placed anchor; their
+  `at` was S7's own spot (✕ 2 / 8 m), so the ✕ says nothing about the placing. Both were right
+  because Work Space has one icon. [data]
+- **"none" right twice at the new S8**: 10:16:37 ✕ 7 m (projected 74 m N of the Museum's edge,
+  then ~43 m NNE; the player's own spot at 10:16:27 was ~25–35 m S of the user's 10:16:29 one, the errors cancelled), 10:00:01
+  ✕ 22 m (two bearings ~15° apart, no close-marker frame). [you: commit 10:16:29, 10:01:23]
+
 ## To check [mine]
 
 - The Campus courtyard jump pad (dark ring on the map at ~1665, 4050) and pink-blossom trees in
@@ -127,3 +169,12 @@ then made) [data, 2026-12-09]:
 - Bottom-band markers (a row near the bottom of the screen) look like behind-you indicators
   (centre = straight behind) [Final predictor 7:21:44–56].
 - Grey letter circles are inactive stations; ours turns yellow "CASHOUT" with the box in.
+- **Light-blue pigeonhole (cubby) shelves** at the west end of the S9 corridor (commit 10:24:17,
+  10:24:41); S2's photo shows dark shelving and a column there. Could tell the twin corridors
+  apart; needs a second look at S2.
+- **A red-lit building north of the Library's west block** (commit Final 10:23:47–52: a red room
+  with a white padded bench / broken south wall, looking S over a purple street; R2 10:17:17 a
+  pink-red room with a white padded bench before a Gateway to the Library). Which zone? Not Work
+  Space, by the route.
+- At 10:16:29 the S8 marker reads ~30–39 m (blurred) where the user's spot is ~17 m from the
+  icon at 15.3: height (a stairwell up) or a misread.

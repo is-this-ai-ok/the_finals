@@ -1,0 +1,7 @@
+## commit Bernal Round 2, Suspended Structures (Start 10:59:44)
+
+- [mine] In this match the hanging structures are sponsor-branded: a blue / cyan iseul-t glass box (11:01:06-11:01:13; FIRST ELIMINATION billboard, iseul-t wall logos, white stairs, cyan floor stripes), a white / lime-green glass box with black wall lettering (11:04:02-11:04:15, the same look as S11 at 7:41), and a red DISSUN container-like box (11:07:56-11:08:20) where S10's green THE FINALS box was in Perzzon's match. Colour may follow the sponsor, so S10 may look red here; or the red DISSUN box is a separate structure.
+- [mine] A jump pad in a cobbled Hotels garden (red THE FINALS barrier, blue walls) launches you straight into the iseul-t hanging box (11:01:03-11:01:07). From the top of that box (11:02:23, heading ~248) a white / lime-green structure is close on the left (S) and the Theater ring below-left: the iseul-t box seems to hang N of S11's box, between Industrial and Hotels. If the user links 11:01:03 there, that is a new Suspended Structures station.
+- [mine] An orange rope / climb up a big white lettered wall right after a vault (11:03:29-11:03:33) leads into the green-white glass box.
+- [mine] This stream's field of view: from 11:01:03 → 11:01:05 (heading 96 → 127, marker +400 → +116 px at 1920) about 120-140 deg; the compass strip is compressed (~2.2 px per deg at 1920) and doesn't match the screen.
+- [mine] The yellow-umbrella court is seen from the roofs SE of it with the DISSUN box ~54 m W (11:07:40).

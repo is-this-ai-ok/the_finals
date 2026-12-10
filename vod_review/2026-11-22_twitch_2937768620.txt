@@ -348,7 +348,6 @@
 4:03:15 Cashout Defend
 4:04:35 Enemy Team Wiped
 4:05:25 Cashout Complete
-4:06:08 Cashout Attack
 4:06:22 Team Opened Vault
 4:06:47 Team Started Cashout
 4:06:47 Cashout Defend

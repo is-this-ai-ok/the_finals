@@ -1,0 +1,7 @@
+## commit Bernal Round 1 (Standard Issue), start 10:48:12 (38892)
+
+- 10:49:48: the box plugged in inside a round room with a curved wooden balustrade, high in the church (reached carrying the box over the dome's red roof past the yellow arched lantern, facing N); the barrel-vault nave roof next to it has holes showing the chandeliers. If the user links S4, this is S4's room. [mine]
+- 10:53:21: S3's hut: a dark wooden gable shed on dirt ground with cypresses and a pink-leafed tree; a corridor through it heading S; the yellow station against a brick wall with wooden pallets, under a corrugated roof. Reached from Hotels' vault by dropping off the blue roofs to the S in ~36 s. Pink THE FINALS neon lettering is in view from the roofs around it. [mine]
+- 10:56:39: Apartments' THE FINALS building has an upper balcony walkway (red railings, door "33", pink bougainvillea, a courtyard below) and rooms behind the lettering: parquet floor, patterned tile wainscot, red sofas, a THE FINALS crate. A station inside at the "THE" (W) end, maybe ~10 m W of S8: S8 vs a new indoor station isn't settled. [mine]
+- The BAR lettering also shows big on a long yellow wall along a red roof walkway (10:56:18-22), not only on the small BAR building's E face seen in Perzzon 0:18:01: maybe another face of the same building. [mine]
+- This stream's FOV wasn't measured; the screen-offset bearings above assume ~110 deg. [mine]

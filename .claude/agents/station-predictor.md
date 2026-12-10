@@ -16,10 +16,11 @@ honest about how sure you are. Work from the repo root
    if it exists, and look at `knowledge/maps/<Map>/stations.jpg` (every icon numbered `S<n>`).
 3. `python3 .claude/skills/tag-vod/scripts/station.py scale "<Map>"`: grid units per HUD metre on
    this map. Use the "answers" figure; it already includes the HUD's height error. Never a fixed
-   or remembered number (Galaxy's 10.5 was 8.8). Exception: when "answers" rests on fewer than 6
-   readings (`n=`) and `map.md` gives a scale measured on long distances between confirmed
-   stations, use `map.md`'s (Nozomi: answers 18.1 from n=4 short readings; map.md's 14 fits;
-   Kyoto: the script's 5.7 from n=3, map.md's 2.7). With no scale at all, test 9–20 (and lower on
+   or remembered number (Galaxy's 10.5 was 8.8). Exception: when `map.md`'s Scale section gives
+   a figure measured on long readings (over ~25 m) or between confirmed stations, use `map.md`'s:
+   the script's "answers" mix in short readings from roofs and while spectating, where height
+   dominates (2026-12-09: Seoul script 10.0, long readings 12–14; Nozomi 10.7, map.md's 14;
+   Bernal 15.5, the user's long reading 12.7). With no scale at all, test 9–20 (and lower on
    a small image) and never rule out a zone by a fit at one assumed scale. Sanity-check any scale:
    this match's station-to-station marker distances must fit inside the playable area.
 
@@ -38,6 +39,9 @@ Trust only `[you: …]` and `[data]` entries. `[mine]` entries and earlier agent
    ~5 m of the box (the marker reads ≤ 5 m, or "STEAL" / the box in hand), that's the station,
    whatever later or far readings say. A Team Started Cashout can be a teammate plugging in at
    another station (two of our cashouts at once): it doesn't move the Defend off the box we're at.
+   **A teammate plugs in:** place the station from the frames just before the start, where the
+   carrier (the yellow numbered diamond with the $ amount) is closest, never from a frame after
+   the start once we've run off (Kyoto S11: a +30 s frame, ✕ 93 m).
 2. **Frames:** `station.py frames <key> <T>` saves T-40 to T+30 s every 5 s and T+40 to T+90 s
    every 10 s, plus `sheet.jpg`. Open single frames when the sheet is too small.
 3. **The zone by its look, first:** match what's on screen (colours, building style, a sector
@@ -49,7 +53,12 @@ Trust only `[you: …]` and `[data]` entries. `[mine]` entries and earlier agent
    face: a billboard shows a different picture from each side. A station's landmark with the
    marker on or under it beats route reasoning. A word on a sign isn't the zone (Seoul's
    "아파트" block is in the Hospital), and a zone's name isn't its look (bamboo grows in four of
-   Kyoto's zones). On a reworked map, match the image by shape and place, not colour.
+   Kyoto's zones). On a reworked map, match the image by shape and place, not colour. A zone can
+   share a variant's name (Seoul's Under Construction): its own look (scaffolds, a crane) isn't
+   the variant's. **Repeated tells:** before using a landmark, sign or roof look as a tell, check
+   `map.md`'s zone table and Mistakes for other copies and quote what it says; a landmark flagged
+   as repeating can't support "likely" (Nozomi's billboard, "LABORATORY 102" and Arcade neon all
+   recur at other stations; Las Vegas's POP POUR PERFORM, red running-track roofs).
    **On a map with fewer than ~5 answers, check the app's north first**: if the sea or map edge
    you see is where the app shows land, or the readings fit only with bearings +180°, say so and
    reason in compass terms (SYS-HORIZON was upside down until 2026-12-09).
@@ -65,6 +74,21 @@ Trust only `[you: …]` and `[data]` entries. `[mine]` entries and earlier agent
    station (the other cashout's, a teammate's, the previous cashout's) the user hasn't linked.
    A landmark the map has several of (jump pads, "SECTOR N" signs): write down **which copy**
    and why, after testing the readings from each.
+   **Label the anchor `confirmed` (a `[you: …]` / `[data]` spot) or `assumed`**; steps 5–7
+   depend on it. A landmark's coordinate is one point: "right beside its wall" puts you at the
+   face you see, not at the point; give a big block's extent (Seoul's 101 tower: 37 m off).
+   **A user's spot or clue photo is an anchor only from the same side**: the same facing and two
+   matching foreground features, and only after you've named the other buildings that could
+   give the same view (twin blocks, the same building from another roof) and the reading that
+   rules each out. Otherwise it's `assumed`, ±40 m (SYS-HORIZON's two Library corridors, 60 m
+   apart, three misses; Bernal's FINALS wall seen from another roof, 24 m).
+   **Teleport scan:** before placing, look through T−40 to T for a Gateway prompt ("E USE" glass
+   cube), a launch or a redeploy; more than ~6 m/s between two frames means you were moved.
+   Only frames after it place you (Bernal 0:26:42: 85 m in 8 s, ✕ 103 m).
+   **Field of view:** before taking a bearing from a marker's place on screen, measure this
+   stream's field of view (a linked station's marker from a placed spot, or the compass strip's
+   ticks) and write it down. carnifexGG's is ~125–130°, so offsets read with 100° came out ~0.6
+   of the real angle (Kyoto, ✕ 30–45 m sideways). Offsets over ~25° from centre give a side only.
    A feature found on the map image (a solar-panel roof, a skylight roof, a fountain, roof
    lettering) is `[mine]` with an error of ±40 m until you've named its copy and ruled out its
    twins in the zone and its neighbours. An anchor chosen because it makes the readings fit is
@@ -96,13 +120,30 @@ Trust only `[you: …]` and `[data]` entries. `[mine]` entries and earlier agent
    runner-up, with no side-of-screen tie-breaker from a frame where the player isn't placed.
    When distance can't decide, the station's own prior in `map.md` (how often it was the
    answer) breaks the tie.
+   **Work out `at` from the placed player and the marker before looking at icons**, and write the
+   gap from `at` to the pick. Never copy `at` from the picked icon (Nozomi round 2: all three
+   misses had the ✕ within 5 m of the wrong icon). With no anchor placed, say "`at` worked back
+   from the icon". For each distance, say where it came from (the CASHOUT marker or a name label).
+   **Write every cross-check as PASS or FAIL** with its numbers. A FAIL (more than ~10–20 % off)
+   caps the confidence at "zone only", and the runner-up becomes `"none"` at the spot the
+   cross-check gives (Nozomi 2:12:14: 184 m needed 16.5 u/m from S2, fitted the new S15 at 14.9).
+   **Chained estimates:** a station placed from another unlinked station's estimated spot carries
+   both errors (±25 m more). When several Defends rest on one unlinked reading, find an
+   independent placed frame for each (SYS-HORIZON: one wrong corridor match became two misses).
 6. **Pick the icon** near that spot whose `map.md` entry fits the frames. **`"none"`** only when
    no icon fits or the nearest is farther than your placing error: **about 5 m + 20 % of the
    HUD distance you projected** (a 14 m reading: ~8 m; a long back-projection: 30–70 m).
    Inside that, the icon is the pick or the runner-up. Never widen the allowance by the
    anchor's own error to keep an icon. An icon nearer the player than the marker reads, in
-   another direction, is ruled out. On a map with fewer than ~10 Defends the user has checked,
-   the icon list is far from complete: when your spot is clear, lean to `"none"`. Also look at other variants' icons
+   another direction, is ruled out. **`"none"` needs a `confirmed` anchor**: from an `assumed`
+   one, pick the nearest icon that fits the zone and the readings, with `"none"` as runner-up
+   (Las Vegas round 2: 6 of 7 misses were `"none"` from assumed spots 21–55 m off, at icons that
+   existed). With a confirmed anchor and a clear spot away from every icon, `"none"`: lean to it
+   when the map's last recorded round added icons for ~30 % or more of its answers (the score log
+   in `knowledge/README.md`), not when it added none. **Close-box check:** describe the scene in
+   the frame nearest the start with the box ≤ 10 m (roof, canopy, floor, room) and compare it with
+   each candidate's entry; a mismatch with the pick's user-linked entry means `"none"` or the
+   runner-up (Bernal S18: a concrete roof under a metal canopy, not S14's terrace). Also look at other variants' icons
    within ~15 m (a ground station can sit under a suspended one), and on a moving-platform
    variant take the zone's platform icon even 40–50 m off. Never break a tie between
    neighbours with a `[mine]` description: use a close-marker frame and the marker's side. A
@@ -112,7 +153,9 @@ Trust only `[you: …]` and `[data]` entries. `[mine]` entries and earlier agent
    zone's only icon, or on the one icon whose entry happens to describe the zone's look.
 7. A **runner-up**: your second choice of icon, if any. Not the pick's twin (an icon within
    ~12 m is the same station to the user): if the zone isn't confirmed, take it from the other
-   zone that fits the look. Never drop a candidate by travel time or distance worked out from
+   zone that fits the look. When the pick's building has a twin (the same look elsewhere), the
+   runner-up is the twin's icon, or `"none"` in it, not another icon in the pick's own building
+   (SYS-HORIZON: S5 named three times, the answer was the new S9 in the twin block). Never drop a candidate by travel time or distance worked out from
    an assumed spot. Two candidates closer than your placing error are decided only by a
    close-marker frame (≤ 25 m) where you've placed yourself. "The same hall" isn't the same
    station: one look can hold two stations 25–30 m apart, so a repeat needs the box within ~5 m

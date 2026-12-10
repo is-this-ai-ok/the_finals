@@ -1,7 +1,7 @@
 # Seoul
 
 `stations.jpg`: the map north-up with stations `S1`–`S6`, spawns `sp1`–`sp20` and the zones
-(redrawn 2026-12-09 after round 1's review; S6's label sits next to sp2's).
+(redrawn 2026-12-09 after round 1's review; S6's label sits next to sp2's). Redrawn 2026-12-10 with S1–S10.
 Variants seen (tagged matches): Under Construction (3), Standard Issue (3), Moving Platforms (3). [data]
 
 VOD short names used here: **commit** = lycommit `2026-12-01_yt_bZsmUqUAiNw` (YouTube),
@@ -11,6 +11,12 @@ VOD short names used here: **commit** = lycommit `2026-12-01_yt_bZsmUqUAiNw` (Yo
 Standard Issue). All 9 were predicted `none` (no icons then); the user added S1–S6 and linked
 them. The `none`s were right by construction, but the spots were 14–186 m off (median 105 m):
 see Mistakes. Everything not tagged `[you: …]` or `[data]` is still Claude's reading.
+
+**Round 2 reviewed (2026-12-09)**: commit R1 5:52 (Under Construction variant, 4 Defends),
+carnifex R2 2:45 (Under Construction, 2) and Final 2:55 (Moving Platforms, 2). **8 of 8 right**:
+S2 ×2 and S6 picked, five `none`s at the new S7, S8, S9, S10 (S10 twice). The spots were better
+(✕ 0–3 m for S2, S7; 18–26 m for S6, S8, S10; 42 m for S9) and the zone was right in 7 of 8. The
+variants are in `Under Construction.md` and `Moving Platforms.md`.
 
 **"SEOUL 2023"** on the pre-match screen of every Seoul match is the game's name for this arena,
 not another map or variant [you: 2026-12-09 (checked on commit 6:04 and 11:36)].
@@ -37,7 +43,14 @@ Grid ↔ stations.jpg (2200 × 1800 screenshot, Fit): px ≈ 40 + x × 0.388, py
 9.5–14.2) [data]. The readings in the user's photos: S5's D marker 11 m from (2255, 901), 172
 units (15.6) [you: commit 6:09:12; photo]; S3's A marker 14 m from (4045, 2154), 172 units (12.3)
 [you: commit 6:13:09; photo]; S5's D 5 m from (2178, 830), 71 units (14.2) [you: commit 11:44:31;
-photo]. **Round 1's predictors used 11 (another map's median): don't.** Short readings from
+photo]. Round 2's photos: S9's A 44 m from (2332, 1566), 616 units (**14.0**) [you: commit
+5:53:43; photo]; S10's C 27 m from (1978, 1926), 320 units (11.9) [you: commit 5:57:57; photo];
+the short ones come out low: S9 4 m / 40 units (10), S8 12 m / 99 units (8.3, a moving
+platform above), S10 13 m below / 263 units (20) [you: commit 5:53:35, carnifex 2:57:11, commit
+6:00:04; photos]. **After round 2 `station.py scale Seoul` says 10.0** (middle half 9.1–11.9,
+n = 7 of 15): it's pulled down by those short readings, where the HUD's height counts. **For
+markers over ~25 m use 12–14**; under ~15 m the HUD distance is mostly height, use it only as
+"close" [data; the reading mine]. **Round 1's predictors used 11 (another map's median): don't.** Short readings from
 roofs down to a box come out long (S6's A read 16 m below the user on the Data Center roof,
 268 units away [you: commit 11:37:35; photo]).
 
@@ -50,10 +63,10 @@ with the helipad).
 | Zone | Where (grid, from the zone polygon) | What it looks like |
 |---|---|---|
 | **Data Center** | x ~1106–2644, y ~2517–3354 (centre ~2013, 2918) | **Inside: the server hall**, a dark blue-lit hall under ceiling pipes and blue ducts, rows of white server cabinets, red railings, big wall lettering: the box was 11–16 m away there and the user linked S6 [you: commit 6:11:58 (S6); the look mine]. **The roof** of the central building: the user stood on it at (2243, 3067) facing E with S6's marker 16 m below [you: commit 11:37:35; photo `bZsmUqUAiNw_113735`]. In that photo: green-turf roofs and mint / white blocks with red-and-white trim below, and to the E a **red lattice crane** and a **cyan tower with big vertical white lettering** with the Hospital beyond [mine]. Scaffold decks with a mint floor, blue-tarped walls and a red box on stilts by S6 (11:37:19–29) [mine; the predictor took them for Under Construction / Hospital]. **From the south** (the user at (1755, 2314), the Mall's NE corner, facing N): a red-and-white building with a big white "A" graphic, trees to its left (the garden in the zone's W half), a long grey walkway leading N to it [you: commit 6:11:18 (the spot); photo `bZsmUqUAiNw_061118`; the look mine]. One station: S6. |
-| **Under Construction** | x ~1814–2572, y ~1427–2268 (centre ~2213, 1940) | No Defend here yet. Has its own crane on the image (a second one is in the Hospital's west block): **two cranes on this map** [mine, from the image]. |
-| **Hospital** | x ~2820–4689, y ~939–2890 (centre ~3681, 1823); the south edge was stretched on 2026-12-09 (x ~3580–3840, y ~940–1580) to take in the new 101 tower [you: 2026-12-09 answer; data] | **The east block (x ~4000–4700) is the blue-and-white modern tower**: "the building in view is the east side of the Hospital zone", seen from (3669, 1724) facing E with the A marker on it [you: carnifex 2:35:25; photo `2948777350_023525`]. Its look: cyan / light-blue walls with long dark window bands, white blocks, **green-turf rooftop terraces** with white rails [you: same photo; the look mine]. **Inside**: a grey elevator lobby with **"100" signs over the lift doors** ("station is inside elevator", S3) [you: commit 6:13:06; photo `bZsmUqUAiNw_061306`], a blue lobby with a **"안내 데스크" (information desk)** counter and a blue / white petal logo wall (6:12:52), a white room with a curved blue counter and long windows (carnifex 2:41:35), a ward with beds and curtains (carnifex 2:34:22) [mine]. **The bridge** from the west block to the east block is breakable: "broken bridge and marker behind player" at its east end (4045, 2154) facing SW [you: commit 6:13:09; photo `bZsmUqUAiNw_061309`]. **A white block lettered "새빛 아파트 101" (Saebit Apartments 101) with green-turf roofs is in the Hospital zone, not the Apartments**: from (3419, 1824) facing E it is close on the right [you: carnifex 2:41:57 (the spot); photo `2948777350_024157`; the sign mine]. **The block is at (3708, 1053)**, at the Hospital's south edge [you: 2026-12-09 answer]; it is new in Season 12, and the Hospital zone polygon now runs south over it ("yes" to stretching the zone) [you: 2026-12-09 answer; data]. Two stations, both in the east block's NW corner: S1, S3. |
+| **Under Construction** | x ~1814–2572, y ~1427–2268 (centre ~2213, 1940) | **The zone, not the arena variant of the same name** (the variant is `Under Construction.md`; its 6 Defends were at S9, S10, S6, S7, S2: four zones) [data]. Two stations: S9 (2078, 2127), S10 (2273, 1802) [you: commit 5:53:35, 5:57:57, 6:00:04]. **The look: a building site**: open **red scaffold decks** with diamond-plate floors and red railings, a **red lattice crane tower** with its jib overhead, concrete floors and stairs, and **red-walled pens with giant white "THE FINALS" lettering and the red-white "A"** (S9's pen; another such wall at the zone's S edge, (2332, 1566)), the arena stands close beyond [you: the spots; photos `bZsmUqUAiNw_055335`, `_055343`, `_055757`, `_060004`; the look mine]. **The crane**: from (2332, 1566) facing W it is ahead-right (NW), which fits the image's crane base (~1966, 1763) at ~298° [you: commit 5:53:43 (the spot); the crane match mine]. From (1978, 1926) facing E a red lattice tower stands right ahead with a big pink arena billboard behind [you: commit 5:57:57; photo]. Has its own crane on the image (a second one is in the Hospital's west block): **two cranes on this map** [mine, from the image]. |
+| **Hospital** | x ~2820–4689, y ~939–2890 (centre ~3681, 1823); the south edge was stretched on 2026-12-09 (x ~3580–3840, y ~940–1580) to take in the new 101 tower [you: 2026-12-09 answer; data] | **The east block (x ~4000–4700) is the blue-and-white modern tower**: "the building in view is the east side of the Hospital zone", seen from (3669, 1724) facing E with the A marker on it [you: carnifex 2:35:25; photo `2948777350_023525`]. Its look: cyan / light-blue walls with long dark window bands, white blocks, **green-turf rooftop terraces** with white rails [you: same photo; the look mine]. **Inside**: a grey elevator lobby with **"100" signs over the lift doors** ("station is inside elevator", S3) [you: commit 6:13:06; photo `bZsmUqUAiNw_061306`], a blue lobby with a **"안내 데스크" (information desk)** counter and a blue / white petal logo wall (6:12:52), a white room with a curved blue counter and long windows (carnifex 2:41:35), a ward with beds and curtains (carnifex 2:34:22) [mine]. **The bridge** from the west block to the east block is breakable: "broken bridge and marker behind player" at its east end (4045, 2154) facing SW [you: commit 6:13:09; photo `bZsmUqUAiNw_061309`]. **A white block lettered "새빛 아파트 101" (Saebit Apartments 101) with green-turf roofs is in the Hospital zone, not the Apartments**: from (3419, 1824) facing E it is close on the right [you: carnifex 2:41:57 (the spot); photo `2948777350_024157`; the sign mine]. **The block is at (3708, 1053)**, at the Hospital's south edge [you: 2026-12-09 answer]; it is new in Season 12, and the Hospital zone polygon now runs south over it ("yes" to stretching the zone) [you: 2026-12-09 answer; data]. **The SE helipad** (east block's SE corner, ~4474, 1488): a green-turf pad with a white ring line and a red-white windsock on a lamp pole, a parapet and only the arena stands beyond to the S; S7's box on its SW edge [you: carnifex 2:46:16 (S7 linked); the look mine, 2:46:16–17]. From (4326, 1590) facing NW, just W of it: **white skyways / bridges over a glass-roofed atrium**, blue towers beyond ("bridge structures in hospital") [you: carnifex 2:46:19; photo `2948777350_024619`]. **The green walkway N of the 101 tower**: from (3645, 1667) facing E the "새빛 아파트 101" lettering is on the tower to the right (S), teal "THE FINALS" panels on the walls, a glass café with blue tables on the walkway's N side; S8's moving platform is just ahead (E) [you: carnifex 2:57:11; photo `2948777350_025711`; the café 2:57:05 mine]. **So the 101 tower's lettered face looks N onto that walkway, ~600 units (40 m) N of the user's point for the tower (3708, 1053)**: "the 101 wall right beside us" is around y ~1600, not at the point [you: the two spots; the inference mine]. Four stations: S1, S3 in the east block's NW corner, S7 on the SE helipad, S8 on a moving platform (Moving Platforms only) N of the 101 tower. |
 | **Mall** | x ~810–1809, y ~919–2292 (centre ~1300, 1833) | **The long sloped glass grid roof** (the image's big glass roof, still there): the user stood on it at (1464, 1641) facing N slightly W, "marker is inside mall zone" [you: commit 6:05:23; photo `bZsmUqUAiNw_060523`]. From that roof facing N: pink "A" banner buildings and a "TRISTAN" building beyond the Mall, a garden with trees on a roof (the Data Center's W half) [mine, same photo]. An atrium with a blue floor, the white petal logo and a palm (6:06:16) [mine; the same style as the Hospital's lobby: **not a zone tell**]. One station: S4. |
-| **Apartments** | x ~1791–2765, y ~131–1435 (centre ~2407, 966) | **The logo roof** (yellow on the image, with two dark wells / pools): now **red / pink floors and walls with a giant white THE FINALS "A"**, diamond-plate walkways, grey louvred AC blocks, red grating stairs, turbine vents; S5 is a rooftop pen on it [you: commit 6:09:12, 11:44:31 (S5 at (2110, 809)); photos `bZsmUqUAiNw_060912`, `bZsmUqUAiNw_114431`; the look mine]. A "LIVE WIRES" banner in view there [mine]. **East of it**: a grey concrete tower with yellow Korean lettering ("…레지던스", residence) on top and a window with S2 behind it; seen from (2795, 888) facing W, a "SEOUL" banner on the left (the arena edge, S) [you: carnifex 2:38:38 (the spot); photo `2948777350_023838`; the look mine]. Inside the blocks: blue-painted stairwells with big floor numbers, concrete rooms, barred windows, wall AC units; a brick courtyard with trees (the image's south garden) [mine, carnifex 2:38, commit 11:43]. Two stations: S5, S2 (~35 m apart). |
+| **Apartments** | x ~1791–2765, y ~131–1435 (centre ~2407, 966) | **The logo roof** (yellow on the image, with two dark wells / pools): now **red / pink floors and walls with a giant white THE FINALS "A"**, diamond-plate walkways, grey louvred AC blocks, red grating stairs, turbine vents; S5 is a rooftop pen on it [you: commit 6:09:12, 11:44:31 (S5 at (2110, 809)); photos `bZsmUqUAiNw_060912`, `bZsmUqUAiNw_114431`; the look mine]. A "LIVE WIRES" banner in view there [mine]. **East of it**: a grey concrete tower with yellow Korean lettering ("…레지던스", residence) on top and a window with S2 behind it; seen from (2795, 888) facing W, a "SEOUL" banner on the left (the arena edge, S) [you: carnifex 2:38:38 (the spot); photo `2948777350_023838`; the look mine]. Inside the blocks: blue-painted stairwells with big floor numbers, concrete rooms, barred windows, wall AC units; a brick courtyard with trees (the image's south garden) [mine, carnifex 2:38, commit 11:43]. **The "6자유도 레지던스" (6 Degrees of Freedom Residence) sign on S2's tower roof** is seen from much of the south half: a bearing landmark (from the green walkway W of the 101 tower facing W it is ahead; D on that tower's window 55 m ahead at 3:02:42; from the SE helipad at ~250°) [you: S2 linked at carnifex 2:48:55, 3:02:51; the bearings mine]. Two stations: S5, S2 (~35 m apart). |
 
 ## Season 12 rework (what changed)
 
@@ -83,7 +96,8 @@ grid x / y, facing north-up) [you: S12 rework image <id>]; the zone is from the 
   (new building, empty grid there) [you: 2026-12-09 answer (the spot); mine (new)]. The Hospital
   zone polygon was stretched south over it on 2026-12-09 [you: 2026-12-09 answer; data]. A new light-blue bridge reaches its top from the W / N.
 - **Hospital, E of the west block: the red roof pen with a helipad is gone** (where exactly it was on
-  the image isn't certain: it may be the helipad block at the east block's SE, ~4450, 1500).
+  the image isn't certain). **Not the east block's SE helipad (~4474, 1488)**: that one is still
+  there, with S7 on it [you: carnifex 2:46:16 (S7)].
 - **Mall interiors re-dressed** (the shop at S4, the kiosk in the centre, the teal atrium): the roof
   plan on the image is unchanged; possibly the sloped glass roof over the kiosk area changed (5gdmh).
 - **The arena** now has a white canopy roof and blue stands / banners (outside the playable map: a
@@ -105,6 +119,13 @@ grid x / y, facing north-up) [you: S12 rework image <id>]; the zone is from the 
 | Hospital, green terrace by the "새빛 아파트 101" block, facing E: S3's marker on the left (62°, 880 units = 62 m; S1 is at 73°, 54 m) | 3419, 1824 | [you: carnifex 2:41:57; photo `2948777350_024157`] |
 | East end of the broken bridge between the Hospital blocks, facing SW: S3's A marker 14 m behind (61°, 172 units) | 4045, 2154 | [you: commit 6:13:09; photo `bZsmUqUAiNw_061309`] |
 | S3's elevator lobby ("100" signs), facing ESE, the box 2 m ahead | 4212, 2289 | [you: commit 6:13:06; photo `bZsmUqUAiNw_061306`] |
+| Under Construction, S9's red "THE FINALS" pen, facing E: CASHOUT STARTED, A 4 m | 2038, 2123 | [you: commit 5:53:35; photo `bZsmUqUAiNw_055335`] |
+| Under Construction's S edge, on a red wall with giant white "THE FINALS A", facing W: S9's A 44 m ahead-right (336°, 616 units), the red lattice crane ahead-right | 2332, 1566 | [you: commit 5:53:43; photo `bZsmUqUAiNw_055343`] |
+| Under Construction, open concrete deck, facing E: S10's C 27 m ahead (113°, 320 units), a red lattice crane tower right ahead | 1978, 1926 | [you: commit 5:57:57; photo `bZsmUqUAiNw_055757`] |
+| Under Construction, red-railed ledge, facing W: S10's C 13 m below-left (S10 at 147°, 263 units) | 2129, 2022 | [you: commit 6:00:04; photo `bZsmUqUAiNw_060004`] |
+| Hospital, just W of the SE helipad, facing NW: white skyways over a glass-roofed atrium; S7's B just below (S7 at 125°, 180 units) | 4326, 1590 | [you: carnifex 2:46:19; photo `2948777350_024619`] |
+| Hospital, green walkway N of the 101 tower, facing E: the "새빛 아파트 101" lettering on the right, S8's A 12 m ahead on the moving platform (S8's icon at 87°, 99 units) | 3645, 1667 | [you: carnifex 2:57:11; photo `2948777350_025711`] |
+| Apartments, between S5 and S2, facing W: D 22 m ahead-left (S2's icon is 15 m behind at 113°, S5 21 m at 251°: see To check) | 2396, 906 | [you: carnifex 3:03:06; photo `2948777350_030306`] |
 | The "새빛 아파트 101" (Saebit Apartments 101) block, Hospital's south edge: a sign, not the Apartments zone; new in Season 12, inside the Hospital zone since the 2026-12-09 stretch | 3708, 1053 | [you: 2026-12-09 answer; data] |
 
 **Repeated features: don't anchor on them** [you: the answers; Mistakes]:
@@ -113,7 +134,16 @@ grid x / y, facing north-up) [you: S12 rework image <id>]; the zone is from the 
   Center roof is the Hospital's [mine].
 - **Red / pink walls with a big white "A"**: the Apartments' logo roof (S5), the Data Center's
   red-white building (seen from the S at 6:11:18), pink "A" banners on towers beyond the Mall
-  (6:05:23) [mine, photos].
+  (6:05:23) [mine, photos]; and **red pens with giant white "THE FINALS" lettering in Under
+  Construction** (S9, and a wall at (2332, 1566)) [you: commit 5:53:35, 5:53:43; photos]; the
+  Data Center's red THE FINALS roof in video 0:27 [you: 2026-12-09 answer]. **Three zones have
+  them: never a zone tell.** Round 2 read S9's pen as the Data Center's (video 0:27) [you: S9].
+- **Red lattice cranes and red scaffold decks**: Under Construction's own (S9, S10) and the
+  Hospital's; seen far off from the Data Center roof too. A crane **right beside the box** (jib
+  overhead) is Under Construction [you: S10 at commit 5:57:57; the rule mine].
+- **"…레지던스" (residence) signs**: the yellow "6자유도 레지던스" on S2's tower roof, and a red
+  "…레지던스" banner at the foot of a billboard tower seen from Under Construction (5:57:20) that
+  round 2 took for S2's tower [mine, not confirmed which tower it is].
 - **Blue floors and walls with the white petal logo**: the Mall's atrium and the Hospital's
   lobby [mine].
 - **Green-turf roofs**: Hospital terraces, Data Center roofs, Apartments [mine].
@@ -122,17 +152,22 @@ grid x / y, facing north-up) [you: S12 rework image <id>]; the zone is from the 
 
 ## Cashout Stations
 
-`Defends` = linked Defends in all VODs [data]. All six were added by the user in round 1's
-review (2026-12-09).
+`Defends` = linked Defends in all VODs [data]. S1–S6 were added by the user in round 1's
+review, S7–S10 in round 2's (2026-12-09). S8 is a Moving Platforms station (the app's variant
+toggle); the rest are ground stations, used in every variant seen.
 
 | Station | x, y | Zone | Defends | What's known |
 |---|---|---|---|---|
 | S1 | 4158, 2051 | Hospital | 1 | East block's NW part: the box on a **green rooftop terrace against a blue wall with an AC unit** (9 m ahead at 2:36:03) [mine, carnifex 2:36:03; S1 linked]. Seen from (3669, 1724) facing E, the A marker on the blue-white block ahead [you: carnifex 2:35:25; photo]. **S1 vs S3**: 190 units (13 m) apart, S3 inside on the lift lobby, S1 outdoors on the terrace; from the W (the 101 block, x ~3400–3700) they are within ~10–15° of each other: only the distance from a placed spot and indoors / outdoors tell them apart. |
-| S2 | 2600, 821 | Apartments | 1 | Inside the grey residence tower E of the logo roof, behind a window, beside spawn sp18 (2618, 790): from (2795, 888) facing W it is ahead (15 m) [you: carnifex 2:38:38; photo]. Reached carrying the box from a vault on a green terrace, up a blue stairwell with a big "1"; the D marker 8 m straight below through a hole in the floor at 2:38:34 [mine]. |
+| S2 | 2600, 821 | Apartments | 3 | Inside the grey residence tower E of the logo roof, behind a window, beside spawn sp18 (2618, 790): from (2795, 888) facing W it is ahead (15 m) [you: carnifex 2:38:38; photo]. **The yellow "6자유도 레지던스" sign is on this tower's roof**: the round-2 predictor stood under it at 2:49:27 with C 14 m below, and saw D on the tower's window under the sign at 3:02:42; both linked S2 [you: carnifex 2:48:55, 3:02:51 (S2); the frames mine]. Reached carrying the box from a vault on a green terrace, up a blue / teal stairwell with a big "1"; the D marker 8 m straight below through a hole in the floor at 2:38:34 [mine]. The room: white walls, a teal floor with white stripes, windows S and E, the box against a white wall (2:48:55) [mine; S2 linked]. Also used in the Under Construction and Moving Platforms variants [data]. |
 | S3 | 4196, 2237 | Hospital | 2 | **Inside an elevator** in the east block's NW corner: a grey lift lobby with "100" signs over the doors [you: commit 6:13:06 ("station is inside elevator"); photo]. The broken bridge's east end is 12 m to its SW [you: commit 6:13:09]. Reached through the blue lobby with the "안내 데스크" counter (6:12:52) [mine]; carnifex 2:41:35: a white room with a curved blue counter and long windows, the box 6 m away [mine; S3 linked]. Same HUD letter (A) as S1 in the same round: not the same station. |
 | S4 | 1014, 1696 | Mall | 1 | Under / in the Mall's glass grid roof, W half. From (1464, 1641) on the glass roof it's ~32 m W [you: commit 6:05:23; photo]. Our teammate plugged in there after we came through a Gateway onto a green roof (6:05:19–20) [mine]. |
 | S5 | 2110, 809 | Apartments | 2 | **A rooftop pen on the Apartments' red "A" logo roof**, at its south edge below the two wells: pink / red walls with the giant white "A", diamond-plate floor, red gratings, louvred AC blocks [you: commit 6:09:12, 11:44:31; photos]. Reached by climbing a red pole / wall from the W side (11:44:18–29) [mine]. Spawn sp19 (2264, 775) is 11 m E. |
-| S6 | 2012, 3202 | Data Center | 2 | In the central (mint-roofed) building, by spawn sp2 (2129, 3246). One Defend's box was in the **server hall** (6:11:58), the other's on / under the **roof** with scaffold decks (11:37:29) [mine; both linked S6]. The user: "station could be at similar x, y but could be on the ground floor or on the roof" [you: commit 11:37:35]. **Both levels are S6**: the server hall and the roof are one icon, as their x, y are nearly the same [you: 2026-12-09 answer]. |
+| S6 | 2012, 3202 | Data Center | 3 | In the central (mint-roofed) building, by spawn sp2 (2129, 3246). One Defend's box was in the **server hall** (6:11:58), the other's on / under the **roof** with scaffold decks (11:37:29) [mine; both linked S6]. The user: "station could be at similar x, y but could be on the ground floor or on the roof" [you: commit 11:37:35]. **Both levels are S6**: the server hall and the roof are one icon, as their x, y are nearly the same [you: 2026-12-09 answer]. Third Defend: a steal in the Under Construction variant on a green-floored roof under a steel lattice, a red-white sign below (commit 5:58:38–40) [mine; S6 linked at commit 5:58:40]. |
+| S7 | 4474, 1488 | Hospital | 1 | **On the SE helipad** of the east block: a green-turf pad with a white ring line, a red-white windsock on a lamp pole, a S-facing parapet with only the arena stands beyond; the box on the pad's SW edge, 8 m ahead facing SW at the start [you: carnifex 2:46:16 (S7); the look mine, frames 2:46:16–17]. From (4326, 1590) facing NW (13 m W), white skyways over a glass-roofed atrium [you: carnifex 2:46:19; photo]. The predictor picked the helipad copy by the bearing to S2's "레지던스" sign (~250°): ✕ 3 m [data]. S1 is 46 m NNW [data]. Seen in the Under Construction variant (blue holo blocks below) [data]. |
+| S8 | 3744, 1672 | Hospital | 1 | **Moving Platforms only: on a moving platform**, just E of the green walkway N of the 101 tower: "marker is on moving platform. moving platforms move in a path. so the position will vary" [you: carnifex 2:57:11; photo]. The icon is one point on the path; **the box can be well off it** (round 2's ✕ was 26 m off, the path isn't known). From (3645, 1667) facing E: A 12 m ahead on a teal "THE FINALS" panelled structure, the 101 tower's lettering to the right [you: same; photo]. See `Moving Platforms.md`. |
+| S9 | 2078, 2127 | Under Construction | 1 | The zone's N part: **a red-walled pen with giant white "THE FINALS" lettering and the red-white "A"**, grey concrete stairs, a concrete floor; from (2038, 2123) facing E the box is 4 m ahead [you: commit 5:53:35 (S9); photo]. From the zone's S edge (2332, 1566) facing W it's 44 m ahead-right [you: commit 5:53:43; photo]. Approached from the Mall's N side (a "VEIN 정원" garden vault at 5:52:56; A 50 m at ~88° at 5:53:25) [mine]. **Not the Data Center's or S5's red "A" walls**: same look, different zones. S10 is 27 m SSE. |
+| S10 | 2273, 1802 | Under Construction | 2 | The zone's centre: **open red scaffold decks with diamond-plate floors, a red lattice crane tower right beside it** (jib overhead at 5:57:56), green-turf floor nearby; from (1978, 1926) facing E, C 27 m ahead [you: commit 5:57:57 (S10); photo]. At the box (5:59:40, 2 m) a dark concrete room by a staircase, so the box is under or inside the scaffolds [mine; S10 linked]. Both Defends are one cashout (planted 5:58:03, stolen, stolen back 5:59:44, Complete 6:00:12) [you: both linked S10]. From the ledge at (2129, 2022) facing W, C 13 m below-left [you: commit 6:00:04; photo]. |
 
 ## Mistakes made here
 
@@ -171,6 +206,32 @@ Round 1 (all predicted `none`, all right as `none`; the spots were off):
   same HUD letter and view made it "the same station", but S3 is 13 m from S1, inside, and the
   earlier spot was wrong anyway. Never copy an unlinked Defend's spot. [you: carnifex 2:41:57]
 
+Round 2 (8 of 8 right; no wrong station, but four spots were 18–42 m off):
+
+- **commit 5:53:35**: `none` at (2350, 2650) in the Data Center, runner-up S6, was **new S9 in
+  Under Construction, ✕ 42 m off, the zone wrong**. The red pen with giant "THE FINALS" lettering
+  was matched to video 0:27 (the Data Center's red roof), and the red scaffolds and crane around
+  it were put down to the variant; they're Under Construction's own. The player was placed from
+  Claude's own anchor (vault 2 "~50 m N" of the Mall atrium, a garden below to the NE) at (1640,
+  2625), 46 m NW of where the user stood 10 s later; the 50 m at ~88° then pushed the ✕ N of the
+  zone. The A marker's distance was right (47 m from that spot), its direction wasn't. [you:
+  commit 5:53:35, 5:53:43]
+- **commit 5:58:03 / 5:59:44**: `none` at (2550, 1850) / (2530, 1830), was **new S10, ✕ 20 / 18 m
+  off**. Zone right, from the crane right beside the box. The player at 5:58:00 was put at (2340,
+  1870), 26 m E of the user's spot 3 s earlier (1978, 1926), from a "레지던스" banner tower taken
+  for S2's tower; then C "15 m E" added on top. [you: commit 5:57:57]
+- **commit 5:58:40**: S6, right, but **✕ 24 m off** (2250, 2970): D was placed from C's
+  *estimated* spot by two markers in one frame (D 13 m at 144°, C 94 m at 162°). Even from S10's
+  true spot that vector lands 20 m from S6, so a 94 m marker carries ~20 m of error. [data]
+- **carnifex 2:57:05**: `none` at (3900, 1350), was **new S8 on a moving platform, ✕ 26 m**
+  (the box moves, so the ✕ can't be judged exactly). The player at 2:57:08 was put at (3570,
+  1150), right on the user's point for the 101 tower, 37 m S of the user's spot 3 s later (3645,
+  1667): "the 101 wall right beside us" was taken as standing at the tower's point, but its
+  lettered N face is ~40 m N of it. The variant (Moving Platforms) wasn't weighed: no icon was
+  near, and a platform station was the likeliest kind of new one. [you: carnifex 2:57:11]
+- Right and close: **carnifex 2:46:16** S7 ✕ 3 m (helipad anchor, the copy picked by a bearing to
+  a [you] sign); **2:48:55** and **3:02:51** S2 ✕ 0 / 1 m (the [you] tower). [data]
+
 ## To check [mine]
 
 - The cyan / light-blue tower with big vertical white lettering seen E from the Data Center
@@ -178,10 +239,17 @@ Round 1 (all predicted `none`, all right as `none`; the spots were off):
   Hospital's east block (S3's)? The answers put S3 inside the east block, and the user called
   the blue-white block "the east side of the Hospital" (carnifex 2:35:25); not yet confirmed
   that the lettered tower is the same building.
-- Under Construction: no Defend yet; its look after the rework is unknown.
+- **carnifex 3:02:51 (linked S2)**: at 3:03:06 the user is at (2396, 906) facing W with D 22 m
+  ahead-left. From there S2's icon is 15 m *behind* (113°); S5 is 21 m at 251°, which fits the
+  side and distance. Was the box at S5, or was the facing E? (At 3:02:41–42 D was on the
+  "레지던스" tower's window, 50–55 m W.) Ask the user.
+- Which tower has the red "…레지던스" banner and the contestant billboard seen from Under
+  Construction (commit 5:57:20, 5:57:38–45, at 190–239°)? Round 2 took it for S2's; not
+  confirmed.
+- S8's path: where does the moving platform go, and how far from the icon can its box be?
 - Season 12 rework, p9w7: where on the map image was the red-walled roof pen with the green
-  helipad that the rework removed (maybe the helipad block at the east block's SE, ~4450, 1500)?
-  Still open.
+  helipad that the rework removed? **Not the east block's SE helipad**: that one is still there,
+  with S7 on it [you: carnifex 2:46:16 (S7)]. Still open.
 - Video 0:27 (the Data Center's red THE FINALS roof): before or after footage? Not known
   [you: 2026-12-09 answer]. If after, the Data Center kept red branding.
 

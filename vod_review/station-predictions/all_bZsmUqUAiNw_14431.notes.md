@@ -1,0 +1,8 @@
+## all_bZsmUqUAiNw_14431 (commit, Skyway Stadium, Up Down Left Right, Final, Start 4:00:31)
+
+- [mine] This tournament VOD ("The Big Splash" skin) paints red what other VODs show yellow: the market tents are red / white, the UDLR hanging structures are red, and the containers on the roofs are red. Colour can't tell structures or zones apart in this VOD. [commit 4:01:30, 4:01:34, 4:05:12]
+- [mine] The compass ticks on this stream are every 15 deg, about 33 px apart at 1920 px (~2.2 px/deg). Reading them as 5 deg ticks makes headings 3x too far off. [commit 4:01:30, 4:04:58]
+- [mine] Teammate label vs cashout: the larger white number above the blue teammate bar is the teammate's distance. The cashout's is the small yellow number between the bar and the circle (4:04:48: 187 vs 105; 4:04:58: 128 vs ~70). [commit 4:04:48-4:04:58]
+- [mine] The S3 building's flat roof (Market): a big white triangle logo on its W part and a THE FINALS lettering strip on its E part, with white balustrades, containers and a white goal frame. The stadium's ENGIMO wall is ~10-15 m behind it to the S. The box was on that roof, not inside. If the user links this Defend elsewhere, a separate rooftop station is possible. [commit 4:01:34-4:01:39, 4:03:00]
+- [mine] A tall ENGIMO "OPEN" banner tower stands N of the second cashout's hanging structure. From the S3 roof it's at a bearing of ~333, so roughly x 1700-1850, y 3000-3300 (one bearing only). [commit 4:01:39, 4:06:00]
+- [mine] The second box's hanging structure seemed to be ~105 m W of the 코인 파일 클리닉 office, at about (1950, 2720), not at S8 (1385, 2513). Unconfirmed: the player's spot is assumed. [commit 4:04:48-4:05:20]

@@ -1,0 +1,74 @@
+[
+ {
+  "t": 30844,
+  "station": "9",
+  "runner_up": "8",
+  "at": [
+   1797,
+   2308
+  ],
+  "player": {
+   "t": "8:34:29",
+   "x": 1971,
+   "y": 2245,
+   "facing": "W (293°)",
+   "zone": "Astral Port (north)",
+   "anchor": "solar-panel roof N of Astral Port's core, beside a white ball radome on a pedestal with satellite dishes [mine, map-image feature, assumed ±40 m; the south part has solar panels too]"
+  },
+  "why": "No event of this cashout is linked (timing fits: 8:34:04 + 130 = 8:36:14 Complete). Approach: 8:33:24 in a red-maze corridor with 'ASTRAL PORT' lettering outside to the W; 8:33:54 marker A 43 m at ~303°; 8:33:59 rocks with a painted '33', A 24 m at ~327°; 8:34:04 box 5 m ahead (~20°) in a room with a wood floor, orange floor strip, yellow floor lamp, orange round chair. Zone by look: +25 s (8:34:29), on a solar-panel roof facing 293°: a white ball radome on a pedestal with satellite dishes ahead, the same kind of view as the user's S9 photo (impieux 3:36:59, ball dome + dish, 'S9 under the white ball dome'); Astral Port's south dome (S16) is a large curved dome, not a ball. Place: north solar roof (1971, 2245) + 21 m x 8.8 = 185 u at ~290° = (1797, 2308), 4 m from S9. Cross-checks: the south twin (solar roof ~(1993, 1481)) gives (1819, 1544), 15 m from S8 against a 9 m allowance: FAIL for S8. At +90 s (8:35:34), facing 141° on a road, box ~36 m ahead under a saucer-topped tower: player at S9 + 317 u at 321° = (1591, 2520), the Astral Port tower would be at ~160° (seen at ~138°): about 20° off, a weak FAIL; for S8 the tower would be NE, a clear FAIL. Anchor assumed (a map-image solar roof that has a twin), so it can't be 'sure'. Runner-up S8 (south Astral Port: 'radome and solar panels on the roof above' [mine]). Confidence: likely."
+ },
+ {
+  "t": 31021,
+  "station": "7",
+  "runner_up": "14",
+  "at": [
+   2900,
+   3010
+  ],
+  "player": {
+   "t": "8:37:26",
+   "x": 3198,
+   "y": 2990,
+   "facing": "N (0°)",
+   "zone": "Cosmo Physique",
+   "anchor": "south rim of the eastern teal well (round hole in the orange roof, cyan jump pad at its bottom) ~(3198, 3044) [mine, map-image feature; Cosmo has two such wells, assumed ±40 m]"
+  },
+  "why": "No event of this cashout is linked (8:37:01 + 130 = 8:39:11, Complete 8:39:12). Zone by look: Cosmo Physique. At +15 s (8:37:16) an orange roof with an oval hole with teal walls [you: Cosmo tell 'orange roof decks with oval holes']; +10 s a white AC-fan roof with the stands to the N; +60 s a skylight roof with 'COMETA' lettering. Approach: from Eden Dome's NE top (8:36:21, facing 38°, Orbit Homes roofs below), through a red-maze corridor heading 18° (8:36:31), then the vault, a wood-slat room with a COMETA double door (8:36:51, box in hand). At 8:37:01, on an orange roof facing 32°, box C 9 m below (the roof blown through). +20 s: the box room has a dark wood-slat ceiling, teal walls and a white floor, as in S7's deposit room (Appoh 4:36:23 [data]; room description [mine]), and S7's entry describes the same route 'AC-fan roof with a sunken teal well, then down through the roof to the box'. Place: +25 s (8:37:26), facing N at the rim of a teal well, C 34 m at the left screen edge (pinned, so a side only: W). From the eastern well (3198, 2990), 34 m x 8.8 = 300 u W = (2900, 3010), 11 m from S7. From the western well, the box would be W of Cosmo Physique (no icon), and S15 is SE: no fit. S14 (NE of the eastern well) is on the wrong side. Cross-check (8:37:11): facing N on the AC roof, C 22 m at about +40° (NE): FAIL for an eastern-well spot. The readings conflict, and the anchor is a map-image well with a twin. Teal rooms with wood-slat ceilings are also in S18 (map.md), and the AC roof with a teal well came up at S14 (impieux). Runner-up S14. Confidence: guess."
+ },
+ {
+  "t": 31149,
+  "station": "3",
+  "runner_up": "none",
+  "at": [
+   2422,
+   1085
+  ],
+  "player": {
+   "t": "8:39:04",
+   "x": 2466,
+   "y": 970,
+   "facing": "NNW (345°)",
+   "zone": "Nova Villas (north of the west building)",
+   "anchor": "back-projected from our other cashout C (31021's estimated S7 spot (2900, 3010), unlinked) 237 m at ~12°: chained estimate, ±50 m"
+  },
+  "why": "A steal: Cashout Attack 8:38:35, Team Stole 8:39:09, Complete 8:39:35 (so started ~8:37:25). It's the enemy's cashout D, not our C (C completed 8:39:12). Nothing is linked. A launch: at 8:38:29 we were within 15 m of C in Cosmo Physique, and at 8:38:44 we were on grass by a blue jump pad with D 73 m ahead, a move over 10 m/s, so only frames after it place us. 8:38:49: a wooden deck along a wood-walled house, D 43 m at ~228°. 8:39:04 (full-res): D 14 m at ~339°, our C 237 m at ~+25° off a 345° heading (~10–15°). 8:39:09: box 5 m inside a dome shield, orange floor, potted plant, wood/stone walls. Place: 237 m x 8.8 = 2086 u back from C's estimate along ~192° gives the player at ~(2466, 970), and D 14 m at 339° = (2422, 1085). Cross-check: at +40 s (8:39:49), facing ~40°, the tall lit mast (Eden Dome's) is at ~28–36°. From the estimate the dome centre is at 36°: PASS. From the alternative (C = S14, giving D ≈ (2922, 1294) on the dome's S rim) it would be at 8°: FAIL. The wood-and-stone villa look fits Nova Villas [you]. S3 (2402, 739) is 39 m from the spot, inside the 52 m allowance for a 237 m chained projection, so it's the pick. S19 (Astral Port, 49 m) doesn't fit the wooden look. The anchor is a chained, unlinked estimate, so the runner-up is 'none' (a station on the villa's N side or by the wooden deck, between the dome's S ring and the west building). S11 is further S (58 m). Confidence: guess."
+ },
+ {
+  "t": 31235,
+  "station": "4",
+  "runner_up": "none",
+  "at": [
+   4270,
+   1324
+  ],
+  "player": {
+   "t": "8:40:25",
+   "x": 4130,
+   "y": 1050,
+   "facing": "N (3°)",
+   "zone": "Orbit Homes (south)",
+   "anchor": "grey house roof; Eden Dome's saucer rim + cupola seen at ~306° (8:40:30) and the orange 'THE FINALS' road lettering ahead-N below (8:40:35): two bearings, no landmark I'm at [assumed, ±40 m]"
+  },
+  "why": "No event of this cashout is linked (8:40:35 + 130 = 8:42:45 Complete). Zone by look: Orbit Homes. Grey pitched house roofs, the orange 'THE FINALS' road lettering [you: photos Appoh 6:08:21]; +20 s (8:40:55): an orange living room with a white bucket chair, carpet and a plant; +15 s: an orange hall with stairs, lattice windows, a retro TV. 8:40:25 (full-res): facing 3°, station B (white, not started) 35 m at ~+24° (~27°). 8:40:30: facing 312°, Eden Dome's orange-ringed rim with stairs and a glass cupola ahead at ~306°. 8:40:35: on the roof facing N, the lettering ahead below a house. The start pop-up is a teammate plugging in (we hold a pyro mine), so the station is placed from the frame just before. Place: on the dome-bearing line, with the lettering's south arc (x ~4200–4280) ahead-N, the player is at ~(4130, 1050). B = +308 u at 27° = (4270, 1324), 18 m from S4 (4227, 1475), outside the 12 m allowance. The anchor is assumed, so the pick is the nearest icon, with 'none' as runner-up. Cross-check: placing back from S4, the player would be at (4087, 1201) and the dome at 302° (seen 306°): PASS. From S12, the dome would be at 317° (11° off) and the lettering wouldn't be ahead: FAIL. From S13, the dome would be at 262°: FAIL. +10 s: B 37 m at ~107°, then down through an orange house heading SE/E to the box. The S4 entry matches: a grey roof facing N, lettering just E, an orange living room [you: Appoh 6:08:21; room mine]. S12 is the next-nearest icon. Confidence: guess (leaning likely)."
+ }
+]
