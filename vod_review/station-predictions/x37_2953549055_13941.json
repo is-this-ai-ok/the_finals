@@ -1,0 +1,38 @@
+[
+ {
+  "t": 14000,
+  "station": "4",
+  "runner_up": "1",
+  "at": [
+   530,
+   842
+  ],
+  "player": {
+   "t": "3:54:00",
+   "x": 520,
+   "y": 846,
+   "facing": "SE (131)",
+   "zone": "Training Quarters",
+   "anchor": "assumed: on the bearing line to the Temples pagoda (813, 735) [you], distance not measured"
+  },
+  "why": "Teammate BouncyVote plugged in (TEAM STARTED CASHOUT 3:53:20, A 51 m, his label on the marker; no linked event, Complete 3:55:20 = +120 s). Look first: +40..+70 s (3:54:00-3:54:30) thatched roofs round the box, the pink KYOTO boundary wall close to the W/WSW (+50 s, heading ~310), sand/dirt ground, stone steps and a stone wall (+60, +90 s), lots of red THE FINALS-branded slabs (likely the variant's moving platforms) = Training Quarters by the rule 'thatch + the W edge wall' [you]. Entrance NW (S9's thatch, also by the edge) ruled out: from there the pagoda is NE (~40 deg), here it is ESE: +30 s heading ~88 with the pagoda ~20 deg right (~109), +40 s heading ~131 with it ~20 deg left (~111), FOV assumed ~125 deg (not calibrated on this stream). Box 11 m at ~101 deg at +40 s, 5 m at ~322 at +50 s, 4 m at +70 s. The pagoda line (291 deg back from (813, 735)) passes over S4 at ~100 m and ~10 m from S1 at ~140 m: distance along it not measured, so S4 vs S1 is not decided by geometry; S4 for the stone wall / veranda look in its [mine] entry, S1 (the box in a dark tatami room right by the edge wall) runner-up. B marker readings jump (184 m @~107 at +30 s, 208 m @~355 at +50 s): not used; the box itself may have been on/next to a moving platform (red branded slabs around it), so 'none' (a platform station) is also possible. Guess."
+ },
+ {
+  "t": 14277,
+  "station": "7",
+  "runner_up": "none",
+  "at": [
+   950,
+   1160
+  ],
+  "player": {
+   "t": "3:57:57",
+   "x": 945,
+   "y": 1150,
+   "facing": "SE (131)",
+   "zone": "Hillside",
+   "anchor": "assumed: beside the pink KYOTO boundary wall (seen to the NNE at -10 s, to the E/ENE at +0 s); not on a confirmed landmark"
+  },
+  "why": "Steal of the enemy's cashout C (Cashout Attack 3:57:21, BEING STOLEN at 3:57:52 with the box 3 m ahead, Complete 3:59:21 = 3:57:21 + 120 s); no linked event, and a new cashout (A in the first Defend, C here), so nothing inherited. Player had died and respawned (spectating BouncyVote in tall forest trunks at -25 s), so placed only from -20 s on: -20 s (3:57:37) on straw ground with a green bamboo pole lying across it, a dark hut ahead, C 45 m (the look of the user's S7 photo, Appoh 4:07:34 [you]); -10 s heading ~350, C 19 m ~30 deg left, the pink boundary wall through a doorway to the NNE; box at -5 s on dirt under a wooden floor, stone foundation wall beside it (+10 s); +0 s heading ~131 with the pink KYOTO (京都) boundary wall close on the left (E/ENE), again beside the box at +80 s (13 m). The boundary on the NE side = the island's NE edge (Hillside / Bamboo Forest / Cliffside), not the W edge of the first Defend. S7's entry: a small hut in Hillside by the north boundary, the pink boundary banner close, straw-and-bamboo-pole ground [you]. Runner-up 'none' in Bamboo Forest (no icon, same NE edge and bamboo; the boundary wall repeats along every edge). Player spot not placed on a confirmed landmark; `at` worked back from the icon. Guess."
+ }
+]

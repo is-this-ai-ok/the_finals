@@ -1,0 +1,38 @@
+[
+ {
+  "t": 2937,
+  "station": "11",
+  "runner_up": "5",
+  "at": [
+   2693,
+   4008
+  ],
+  "player": {
+   "t": "0:48:32",
+   "x": 1563,
+   "y": 3596,
+   "facing": "E (~100)",
+   "zone": "Zaraby District (east edge, by the Stage street)",
+   "anchor": "assumed: vault 2 (45 m, ~11-15 deg left) taken as the Eastwood vault (2193, 3629) [data icon] on the white red-ledged TRADITION MEETS MODERNITY building across the Stage street (0:48:34)"
+  },
+  "why": "No event of this cashout is linked. Approach: 0:48:32 teal ENGIMO slot room with a SECTOR 2 sign (Zaraby look), out of a door E at 0:48:34 onto the Stage street facing the white red-ledged building with vault 2; a jump pad launches us onto Eastwood's red roofs (0:48:37), we open vault 2 and FunkyPerk carries its box to B (B 17 m pinned left at 0:48:52 facing ~E, so B to the N; Team Started Cashout at 0:48:57, B 26 m pinned right). From 0:49:34 to 0:49:47 the box (B CASHOUT $8000) is 2-11 m away inside a multi-level parking garage (red/white concrete columns, ramps with painted arrows, cones, a blue LED glass wall): Parking's look, not Eastwood's. Placing: at 0:48:32 (compass ~100) B 86 m ~25-32 deg left of centre -> ~70 deg, 86 m x 14 = (2693, 4008). Cross-checks from that spot: S11 83 m at 67 deg PASS (3 %); S5 99 m at 58 deg (15 % long, 12 deg off) marginal FAIL; S8 76 m at 75 deg (12 % short) PASS but S8 is in Eastwood, 14 m from S11, and the box sat in a garage. S11 is 6 m from the spot. Runner-up S5 (the other Parking icon, below the red running-track roof [you: commit 2:38:47]). Anchor is an assumed vault identity, so: guess."
+ },
+ {
+  "t": 3115,
+  "station": "2",
+  "runner_up": "15",
+  "at": [
+   3067,
+   1380
+  ],
+  "player": {
+   "t": "0:51:30",
+   "x": 2668,
+   "y": 2366,
+   "facing": "SSE (~163)",
+   "zone": "Glamor District (north, by Fremont)",
+   "anchor": "assumed: the vault we opened at 0:51:27 (red room, EXIT door) taken as the Glamor vault (2668, 2366) [data icon]; reached from the Fremont canopy mesh (0:51:15) down a street"
+  },
+  "why": "No event of this cashout is linked (Defend 1's B was a different, completed cashout). 0:51:15 on the Fremont canopy's steel mesh, C 90 m; vault opened 0:51:27; at 0:51:30 (compass ~163) C 76 m ahead, slightly left -> ~158 deg. Passing an Alla acia 'ULTIMATE HOME SECURITY' showroom interior at 0:51:50 (C 11 m above, facing ~151), then at the start 0:51:55 (facing S, ~178) C CASHOUT $12000 8 m ahead-left on an outdoor red running-track roof (floor prints 'OVERW...', later '...DITION MEETS ...TALITY'), a tall pink-white hotel tower with a vertical Alla acia sign straight ahead to the S: fits S2's 'tall hotel tower with an Alla acia sign just beyond the south edge' [you: commit 2:31:04-2:44:54 zone; look mine]. Projection 76 m x 14 from the vault spot = (3067, 1380): S2 9 m off (PASS), S15 16 m off, S19 47 m. Cross-check C 90 m from the canopy (y ~2600-2900): S2 93-107 m PASS; S19 43-64 m FAIL. Alternative vault (2777, 2263) gives S2 17 m. If the vault was instead Eastwood's (2671, 3040) the spot lands on S19, but S19 is a grand indoor hall and the 90 m reading fails. Close-box: the box is outdoors on the roof, while S2's entry (indoor catwalk room, mine) is unconfirmed; S15, 14 m N, has no description, so it's the runner-up. Assumed vault anchor: guess."
+ }
+]

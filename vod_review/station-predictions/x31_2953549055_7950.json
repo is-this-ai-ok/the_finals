@@ -1,0 +1,56 @@
+[
+ {
+  "t": 8092,
+  "station": "10",
+  "runner_up": "none",
+  "at": [
+   461,
+   2746
+  ],
+  "player": {
+   "t": "2:14:52",
+   "x": 470,
+   "y": 2740,
+   "facing": "E",
+   "zone": "Small Park [DISSUN] (suspended)",
+   "anchor": "inside the green hanging box, the CASHOUT A marker 5 m right [assumed: S10's look, the user linked S10 at Perzzon 0:12:09; the description mine]"
+  },
+  "why": "At the start (2:14:52) the player is inside a green-walled structure with a black floor with green stripes, marker A 5 m right (CASHOUT marker): at the box. 2:14:42-47 concrete stairs with green walls; 2:15:12 facing ~NNE out of an opening, high above haze; 2:16:12 (spectating) a big wall lettered '...NALS' with cables. 2:16:25 (next Defend's frames, same cashout) shows the hanging green box lettered THE FINALS from outside, a glass grid roof beside it after, and the chapel tower with a yellow-umbrella terrace to the E: all S10's entry in Suspended Structures.md (green container box, glass grid roof beside it, umbrella court and chapel to the E). No geometric placing: at worked back from the icon. Runner-up none: a second green hanging box elsewhere (not known). likely"
+ },
+ {
+  "t": 8195,
+  "station": "10",
+  "runner_up": "none",
+  "at": [
+   461,
+   2746
+  ],
+  "player": {
+   "t": "2:16:25",
+   "x": 500,
+   "y": 2720,
+   "facing": "E",
+   "zone": "Small Park [DISSUN] (suspended)",
+   "anchor": "beside the green hanging box lettered THE FINALS, marker A 31 m [assumed: S10's look]"
+  },
+  "why": "Same cashout as 2:14:52: Team Started Cashout 8092, stolen 8159, our steal 8195, Cashout Complete 8213 = 8092 + 121 s (Final 120 +/- 2), so the same station; no event of it is linked by the user. Frames: 2:16:25 the green hanging box with white 'THE FINALS' lettering, marker A on it 31 m; 2:16:35 green walls, broken concrete; 2:16:45-50 a glass grid roof; 2:16:55 Cashout Complete with the chapel tower and yellow umbrellas ahead (E). Matches S10's entry. at worked back from the icon. likely"
+ },
+ {
+  "t": 8332,
+  "station": "17",
+  "runner_up": "6",
+  "at": [
+   2524,
+   3588
+  ],
+  "player": {
+   "t": "2:18:42",
+   "x": 2524,
+   "y": 3395,
+   "facing": "N",
+   "zone": "Hotels [ISEUL-T]",
+   "anchor": "assumed: ~15 m S of the box (marker B 15 m ahead in an upper window of a blue building with the iseul-t logo); no confirmed landmark, worked back from S17"
+  },
+  "why": "Zone: Hotels [ISEUL-T] by its look (blue buildings with the iseul-t logo, the user's tell): 2:18:12 indoors by an iseul-t wall, 2:18:22-32 blue roofs, 2:18:42 facing ~N, a blue building with a big iseul-t logo and pink flowering trees, marker B 15 m ahead in an upper window. At the steal 2:18:52 the box 2 m away (CASHOUT marker), indoors in a blue room with a square skylight light, white tiled floor, facing ~S. 2:19:12 the same blue room (corrugated ceiling, fluorescent lights, glass railings, B 9 m); 2:19:42 from an empty pool facing the iseul-t building, B on its upper floor, an ELIMINATION STREAK billboard on a blue wall to the right. Indoors by a pool fits S17's entry (indoors under a skylight, iseul-t logo beside the box, by the pool); S13 and S16 are on open blue roofs. No placed anchor: at worked back from the icon. C marker (another team, 72-91 m, pinned at edges) gives sides only. Runner-up S6 (no description; S13 is its twin, 15 m). zone only"
+ }
+]

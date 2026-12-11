@@ -1,0 +1,38 @@
+[
+ {
+  "t": 11320,
+  "station": "5",
+  "runner_up": "9",
+  "at": [
+   1640,
+   1585
+  ],
+  "player": {
+   "t": "3:08:45",
+   "x": 1350,
+   "y": 1750,
+   "facing": "ENE (~75)",
+   "zone": "Library (outside, the purple strip between the west and east blocks)",
+   "anchor": "assumed: outside between two green-interior blocks (green interior behind glass on the W at 3:08:40 facing ~200, the green building with C ahead to the E/SE at 3:08:45-3:09:00); the strip between the Library blocks from the map image [mine]"
+  },
+  "why": "Team Started Cashout 3:08:40 (Complete 3:10:47, 127 s). C is ours (CASHOUT $12000 at 3:08:45, teammates 19/25 m from it). Look: 3:08:30 a pale-green hall with green pigeonhole shelves and reading tables = Library [you: zone table], C 33 m ahead (~248, heading ~260); 3:08:35 broke out W through a purple wall; 3:08:40 outside facing ~200 with a green interior behind glass on the right (W); 3:08:45 facing ~75 C 22 m right of centre (~120, FOV ~120 assumed, offset only a side-ish bearing); 3:09:00 facing ~85, C 14 m right (~130) seen through windows into a green room. So green blocks on both sides = the strip between the Library's two blocks, and C in the east block's west edge: S5's spot (1632, 1600). at from the assumed strip spot + 22 m at ~120: (1640, 1585), 2 m from S5. Cross-checks: 3:08:00 (previous cashout's CASHOUT! in the gold hall with a chrome bone sculpture = whale skeleton, Museum SW by S1 [you: landmark], facing W) C 90 m pinned left (S-SE side): from (450, 2530) the at is 99 m at ~128 -> -10 %, side right: PASS. S9 (twin block) would need the player at ~(766, 1471) at 3:08:45, inside the west block, not outside: FAIL for the outdoor view; S2 ~40 m ESE of the strip vs 14-22 m readings: FAIL. Movement 3:08:30 -> 3:08:45 ~54 m WSW in 15 s with a Translocator: plausible. likely (assumed anchor, two independent frames fit S5 within ~10 %); runner-up S9 (the twin block)."
+ },
+ {
+  "t": 11516,
+  "station": "3",
+  "runner_up": "none",
+  "at": [
+   2310,
+   4525
+  ],
+  "player": {
+   "t": "3:11:59",
+   "x": 2500,
+   "y": 4800,
+   "facing": "S (~170)",
+   "zone": "Campus north roofs / the void strip E of Campus, by the north sea edge",
+   "anchor": "assumed: back-projected from the enemy's B (CASHOUT $18000) 128 m at ~155 taken as S7 (we attack B in orange-wood Work Space rooms at 3:13:06-26 [you: Work Space look]; B = S7 not linked), plus the rainbow tower at ~85 as in S3's photo [you: Perzzon 7:06:36 position, facing NE]"
+  },
+  "why": "Team Started Cashout 3:11:56 (stolen 3:13:48, attack after); ours is A (NiftyNinja pings 'move to Cashout A' 3:11:46, then 'attack Cashout B' 3:12:16; B is the other team's $18000). NiftyNinja plugged in: frames before the start have A 21 m (3:11:53, left), on an open pink roof terrace between two glass-sided blocks with the sea and the edge grid floor straight ahead facing N (3:11:54), 19 m below (3:11:55); after the start A 19-22 m pinned behind-right (3:11:57 heading ~120, 3:11:59 heading ~170): A ~20 m S-SW of the player at the north edge. Look: pink-beige roofs with the sea over the north edge = Campus north [you: zone table]; the stepped beige tiered block on the right and the rainbow tower at ~85 (3:11:56-57) as in S3's photo (stepped blocks + rainbow tower NE of the Campus north roofs). at from the back-projected spot + 22 m at ~215: (2310, 4525), 13 m from S3. Cross-checks: B 128 m at ~155 vs S7 from the placed spot: 113 m at 154 -> -12 %, PASS (but built on B = S7, assumed). Runner-up 'none' in Campus north-centre (~1650, 4500): at 3:11:53 a dark ring (jump-pad-like) in a sunken courtyard with a blossom tree just below, which on the map image would be the courtyard pad at ~(1657, 4054) [mine, map-image feature, \u00b140 m]; from there A sits ~33 m from S8 and ~52 m from S3. S8 (stairwell landing indoors) doesn't fit the open terrace. guess."
+ }
+]

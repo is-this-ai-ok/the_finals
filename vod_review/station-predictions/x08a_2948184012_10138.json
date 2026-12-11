@@ -1,0 +1,56 @@
+[
+ {
+  "t": 10203,
+  "station": "5",
+  "runner_up": "none",
+  "at": [
+   1085,
+   660
+  ],
+  "player": {
+   "t": "2:50:08",
+   "x": 1080,
+   "y": 655,
+   "facing": "W (285)",
+   "zone": "Villa Compound",
+   "anchor": "bearing only on the Temples five-tier pagoda (813, 735) [you: Perzzon 7:33:42 / 2026-12-09 answer], almost at screen centre while heading ~285 = pagoda at ~287 from us; distance not measured (placed on that bearing line at ~100 m), assumed"
+  },
+  "why": "impieux carried the box in (2:49:59-2:50:02: box in hand, dark tatami hall with a staircase, shoji, a gold ornament on a pillar, then an upstairs gallery with B 8 m) and plugged in himself at 2:50:03 (B 'CASHOUT' 1 m, CASHOUT STARTED). At 2:50:08 on the grey tiled roof beside it, B 6 m on the right, heading ~285 (compass W at 285), the Temples five-tier pagoda straight ahead (bearing ~287). The line 107 deg from the pagoda passes ~12 m from S5 (1116, 679; S5 is at 100 deg, 110 m from the pagoda); S8 and every other icon are far off that line. S5's entry: upstairs in a Villa Compound house, dark tatami hall, the pagoda W at ~280 deg / 114 m through a window [mine entries, S5 linked 4x]. Approach 2:49:38: the pink boundary close on the right (east edge) and red FINALS ramps; 2:49:53 big red FINALS logo wall, grey roofs, red maples (Villa Compound look [you: Perzzon 7:35:50]). Distance along the bearing is unmeasured, so a new station farther/closer on the line is the runner-up ('none'); `at` is 13 m from S5. likely"
+ },
+ {
+  "t": 10444,
+  "station": "10",
+  "runner_up": "none",
+  "at": [
+   688,
+   1036
+  ],
+  "player": {
+   "t": "2:54:19",
+   "x": 670,
+   "y": 1000,
+   "facing": "N (not read; compass unreadable)",
+   "zone": "Pavilion",
+   "anchor": "the red pavilion over its pond (S6, 678, 1098) [you: Appoh 4:04:12 photo] seen ahead-left across the water; distance judged, assumed"
+  },
+  "why": "One cashout throughout: we attacked it from 2:52:56 and took the bar at 2:54:04 (Complete 2:54:58 = start ~2:52:48 + 130). Our marker is C ($12,000; 'DEFEND CASHOUT' headline at 2:54:24). 2:53:29: on a grey tiled roof among red maples, shooting FeistyShotgun inside a red box-frame suspended structure with the CASHOUT marker in it, ~15 m. 2:54:19 (after a revive): on a dirt path by a pond, a red two-storey building on stilts with red railings and a white vertical banner over the water on the left (the red pavilion, S6), C pinned high above it to the upper left. 2:54:24 / 2:54:44: up on the red structure (red walls, white floor, ramps), C 19 m ahead (CASHOUT marker) at a heading of ~135. This matches S10 [you: carnifex 1:00:35]: a red structure above the Pavilion pond ~24 m S of the pavilion. No compass in the key frames, so `at` is worked back from the icon. Runner-up 'none' (another red structure near the pond). likely"
+ },
+ {
+  "t": 10540,
+  "station": "1",
+  "runner_up": "none",
+  "at": [
+   415,
+   814
+  ],
+  "player": {
+   "t": "2:55:40",
+   "x": 533,
+   "y": 814,
+   "facing": "SSE (150)",
+   "zone": "Training Quarters",
+   "anchor": "assumed: Training Quarters by look (thatched roofs with bamboo-pole ridges at 2:55:50 / 2:56:05, wooden veranda over a sandy courtyard with red/white sun banners at 2:55:45 [you: TQ look]); spot fixed by the A marker (145 m at ~154) if A is S3 (unlinked: chained, +-25 m)"
+  },
+  "why": "A teammate plugged in (TEAM STARTED CASHOUT at 2:55:40 with impieux in bushes); our marker is B (pulsing ring at the start): 42 m pinned at the right edge while heading ~150 (compass), 28 m pinned right at 2:55:45 (heading ~174), 35 m behind-right at 2:55:50 while he runs on a thatched roof toward A. 2:55:35: bamboo path with the pink 'KYOTO' boundary wall close on the right (the W edge). 2:55:30: a red-railed bridge, B 87 m ahead. From the assumed spot (533, 814), B 42 m (118 units at 2.8) at ~240-300 lands at (415-431, 755-873), 13-17 m from S1 (436, 845), at the edge wall [you: impieux 2:39:18; S1 'pink Kyoto boundary wall beyond' mine: carnifex]. S4 (542, 832) is ~7 m from that spot while B reads 42 m: ruled out. Cross-check B 28 m at 2:55:45: no placed spot for that frame (not checked). `at` from the player + marker, 13 m from S1. Assumed anchor, one reading: guess. Runner-up 'none' (a new station in Training Quarters' W part / Guest House NW by the edge wall)."
+ }
+]

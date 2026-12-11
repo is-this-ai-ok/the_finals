@@ -1,0 +1,56 @@
+[
+ {
+  "t": 7472,
+  "station": "4",
+  "runner_up": "none",
+  "at": [
+   1855,
+   3660
+  ],
+  "player": {
+   "t": "2:04:46",
+   "x": 1830,
+   "y": 3890,
+   "facing": "up / S",
+   "zone": "Chapel",
+   "anchor": "inside the church's orange dome drum (balustrade) at +14 s, box 20 m below-behind [assumed: the dome from the map image (1830, 3900), S4 linked there by the user]"
+  },
+  "why": "Steal (cashout started 7376 by another team, Complete 7506 = +34 s, timing fits). 2:04:12 (-20): on a pink terracotta barrel roof facing ~168 with a brown ball finial and the blue iseul-t sign far left (E), A 22 m ahead-below; -15 broke through the roof (A 16 m); -5 / 0: box 4 m ahead facing ~195 inside a hall with green-trimmed arches, balconies with balustrades, chandeliers, 'THE FINALS' on the pillars, a bright pointed doorway beyond (SSW) = the church nave [mine; map.md: church interior 'chandeliers, arches, balconies']. +9 to +11 retreating N up the nave, box 6-11 m behind facing ~166; +14 (2:04:46) inside the orange dome drum, box 20 m away below. So the box is in the nave ~15-20 m S of the dome: at ~(1855, 3660), ~240 units (19 m at 12.7) S of S4 (1826, 3898). Outside 5 m + 20 % of a 20 m reading, but the anchor (the dome's spot) is from the map image, so S4 (the church's only icon, 'on / in the dome') is the pick with 'none' in the nave as runner-up. S15 (gazebo outside, W) ruled out: indoors. Cross-check -20 roof reading (22 m at ~162 from the nave roof just S of the dome) also lands ~(1900, 3610): PASS for the nave spot, FAIL for S4 (S4 would be behind/below, not 22 m ahead S). Zone sure-ish (church interior), station: zone only, leaning none."
+ },
+ {
+  "t": 7534,
+  "station": "9",
+  "runner_up": "none",
+  "at": [
+   2266,
+   1557
+  ],
+  "player": {
+   "t": "2:05:44",
+   "x": 2266,
+   "y": 1560,
+   "facing": "NNW (~342)",
+   "zone": "Residential [VAIIYA]",
+   "anchor": "spectating DaringGuess on S9's roof (green container, billboard back frame) [assumed: matched to the linked S9 Defend's own frames, Perzzon 0:27:05; at worked back from the icon]"
+  },
+  "why": "Team Started Cashout 7534, Complete 7664 (+130: fits). We died at the start (2:05:34 respawn 28): teammate DaringGuess plugged in at C. Spectating him 2:05:39-2:05:54: a white concrete roof with a big green container ('RICU ...' / '63.580 LBS 67.6 CU.M' lettering) and the steel X-braced back frame of a billboard, C $12000 marker 5-6 m by him; after respawning, 2:05:59-2:06:04 on the same roofs (C 13 m below the green container); 2:07:04 (+90) under a green corrugated canopy beside a white water tank, box 5 m below-right facing ~45, pink buildings below to the N. This is the same scene as the linked S9 Defend (Perzzon 0:26:49-0:27:05: white roof, billboard back frame, green THE FINALS container, box 12 m) and S9's entry (white water tanks on a steel frame, billboard frame above, pink buildings N). Outdoors by the tank, not S2's white room with lime-green tape. Before dying we were in a green-floored plaza with arcades and a round fountain (2:05:24-29, C 48-63 m): no placed anchor, so no geometry cross-check; at worked back from the icon. S2 (9 m W) is S9's twin, so runner-up 'none'. Likely."
+ },
+ {
+  "t": 7725,
+  "station": "16",
+  "runner_up": "13",
+  "at": [
+   2900,
+   3160
+  ],
+  "player": {
+   "t": "2:08:55",
+   "x": 2850,
+   "y": 3110,
+   "facing": "WNW (~303)",
+   "zone": "Hotels [ISEUL-T]",
+   "anchor": "bearing ~310 to the church dome (1830, 3900) with its bell tower just left, box 6 m ahead-right [assumed: one bearing only, the dome's spot from the map image; at worked back from the icon along that line]"
+  },
+  "why": "Team Started Cashout 7725 = we plugged in ('CASHOUT STARTED' bonus, box 4 m, 2:08:45); Complete 7854 (+129, the round's end: fits). Zone by look: blue plaster buildings and a cobbled blue street at -10 s (2:08:35), then a jump onto blue roofs with solar-panel fields and white 'THE FINALS' benches; iseul-t logo rooms (+40 to +80) = Hotels [you: blue buildings = Hotels]. +5 (2:08:50): from a window, a glass grid roof below, B 13 m below; +10 (2:08:55, heading ~303): box 6 m ahead-right on a blue roof by solar panels, the church's dome and bell tower on the horizon a few degrees right of centre (~310); +15 (heading ~172): box 5 m ahead in front of a tall grey panelled billboard back / wall. The dome bearing from S16 is 302, from S13 295, S6 287, S17 294: S16 fits within ~8 deg, S13 ~15 deg (FOV not calibrated on this stream: about +-8 deg). S16's entry (blue roof with solar panels, glass skylight roof beside it, tall grey billboard) fits what's seen, but solar-panel blue roofs and skylight roofs repeat in Hotels (map.md), so they don't confirm it. Cross-check: the line at 310 from the dome passes 14 m from S16, 22 m from S13: weak PASS for S16. No second marker reading usable (other cashouts pinned at the screen edge). Runner-up S13. Guess."
+ }
+]

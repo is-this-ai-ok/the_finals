@@ -1,0 +1,38 @@
+[
+ {
+  "t": 7026,
+  "station": "none",
+  "runner_up": "1",
+  "at": [
+   2830,
+   1860
+  ],
+  "player": {
+   "t": "1:56:54 (7014 s)",
+   "x": 2715,
+   "y": 1820,
+   "facing": "ENE (~75)",
+   "zone": "Theater",
+   "anchor": "the Theater's round stage (dark disc with a centre ring, raised blue rim), centre ~(2785, 1866) from the map image = the Theater vault icon [data: vault (2784, 1872)]; that the blue bowl is the stage is [mine] (earlier notes: 'the stage is now a blue curved skate-bowl-like surface'); assumed"
+  },
+  "why": "Steal at 7026 after our Attack 6990-7026; not linked, no other linked event of this cashout (it completes 7113 in another team's hands). Zone by look (7012-7018 s): a raised round blue-rimmed drum we climb (7012, facing ~165, its curved blue wall on the left), then on top a dark reflective round floor with a blue disc and pole (7014), the big BERNAL lettering wall on the right (the top of the stone seats on the Theater's E half, [mine] from earlier notes), the stadium ring overhead: Theater, the stage. Approach: script frames -25/-20 (heading ~75-90) over red-tile roofs, through a green arch gate with a blue fence beyond (a blue fence runs by the Theater's W side [you: Perzzon 0:26:35]); B 96 -> 48 -> 20 m (heading ~135, over the drum's rim) -> 10 m (7014, ahead, facing ~75) -> 5 m -> 2 m 'E STEAL' at the start. So we were at the box at the start: sure of the spot being on the stage. Placing: from the stage's centre disc ~7 m ahead-left, the player at ~(2715, 1820); B 10 m (CASHOUT marker) at ~77 deg x 12.7 u/m -> (2840, 1850); at ~(2830, 1860) ~6 m from the no-icon 'Theater middle' spot (~2810, 1910 +-15 m, map.md: 'predict none here, not S1'). S1 (2985, 1715) is ~16 m SE of `at`, outside 5 m + 20 % of a 10 m reading (~7 m). Close-box check (the start, box 2 m): a dark stage floor with a blue rim inside our Dome Shield, no ring-top walkway or low yellow walls: doesn't match S1's entry (SE ring-top walkway between low yellow walls). Cross-check: no independent one (the 48 m and 20 m readings are from unplaced spots); the box was 2 m away at the start, so the spot is the stage whatever the cross-checks. Runner-up S1 (the Theater's only icon). Anchor assumed, but the box is on the stage the user named as a station: likely."
+ },
+ {
+  "t": 7083,
+  "station": "none",
+  "runner_up": "18",
+  "at": [
+   1390,
+   1460
+  ],
+  "player": {
+   "t": "1:58:03 (7083 s, the start)",
+   "x": 1715,
+   "y": 1850,
+   "facing": "SW (~224)",
+   "zone": "Backyards / Residential edge",
+   "anchor": "the W end of a long covered arcade (arches, string lights, hay bales, brick floor) opening SW onto a wet green-floored plaza; matched to the long roofed building at ~(1710-2000, 1880) on the map image E of the round well (1580, 1835) [mine, +-40 m]; cross-placed from B (this match's 7026 Theater-stage box, my estimate (2830, 1860), unlinked: chained) 89 m at ~85 deg -> ~(1705, 1760); assumed"
+  },
+  "why": "A teammate (FastLock, the carrier with the yellow '6 $22000' diamond, 31 m at 7075 while we were being revived in the arcade) plugged in a new cashout A while we were attacking the stolen B; the start pop-up at 7083. No linked event for this cashout (stolen 7141). Zone by look: we're under a long arcade with arches and string lights (7075-7083), looking SW through an arch onto a green-floored plaza (map.md: the Backyards / Residential edge plaza with a bright green floor, a round well and an arcade [mine]); not a confirmed tell. Compass: heading ~93 at 7078 (B 78 m ahead), ~224 at 7083. Placing: at 7083 the 'CASHOUT $18000' A marker 40 m near the screen centre (~4 deg left) -> bearing ~220; from (1715, 1850) at 12.7 u/m -> A at ~(1390, 1460), Backyards' SE corner near the south edge (~18 m W of the user's white-curved-markings street spot (1623, 1481)). Cross-checks: +15 s (7098) placed from B (26 m at ~117 deg -> (2536, 2010)): A should be ~100 m, read 106 m: PASS (6 %, but chained on B's unlinked spot); +20 s A 113 m, still moving away: consistent. Icons: S18 (1146, 1811) is ~34 m from `at` and from the player 45 m at ~265 deg, 45 deg off the read bearing: FAIL; for S18 to sit at 220 deg / 40 m we'd be at ~(1475, 2200), 110 m from B where 89 m was read (24 % at 12.7): FAIL. S2 (2156, 1569) is E, ruled out by the bearing. No icon within the ~13 m (5 m + 20 % of 40 m) placing error, so none at ~(1390, 1460), runner-up S18 (the nearest icon). The box was never seen (we stayed at the Theater). Anchor assumed and chained: guess."
+ }
+]

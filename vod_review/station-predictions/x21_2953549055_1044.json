@@ -1,0 +1,56 @@
+[
+ {
+  "t": 1194,
+  "station": "7",
+  "runner_up": "8",
+  "at": [
+   705,
+   1285
+  ],
+  "player": {
+   "t": "0:19:59",
+   "x": 790,
+   "y": 1290,
+   "facing": "ENE",
+   "zone": "Arcade",
+   "anchor": "the purple game-centre room with arcade cabinets, seen from its west end facing E; the user's spot in it (1107, 1308) faces W [you: lycommit 2:10:44] - other side, so assumed (+-40 m)"
+  },
+  "why": "Steal at 0:19:54 with the box 2-3 m ahead in a dark blue room with a checkered tile floor, a fern planter and a cyan grid-lit wall (0:19:39-0:19:51, heading 180). Approach 0:19:24 over neon roofs facing SW with the pink tower carrying the round 回路の迷路 / シー・エヌ・エス signs ahead-right (those signs also seen from the Apartments roof: zone hint only). +5 s (0:19:59): a purple hall with ceiling light panels and rows of glowing arcade cabinets, facing ~70, A marker 6 m behind; +15 s 14 m behind facing E, by an escalator and a big pixel screen. That hall matches the user's S7 photo (lycommit 2:10:44, purple game-centre room, facing W, S7 26 m ahead) from the other side, so the box is at the room's west end = S7 (Arcade; grid-lit walls [you: Perzzon 4:13:53]). at worked from the room match and the user's 26 m reading, ~2 m from S7. Cross-check: the other cashout B read 204-207 m at ~65-72 from here; no linked station to test (S6 183 m / 81, S1 221 m / 55: both ~10 % and ~12 deg off) - not used. Runner-up S8 (Arcade NE, 40 m off). Anchor assumed (room seen from the other side), marker <= 3 m at the start: likely."
+ },
+ {
+  "t": 1271,
+  "station": "10",
+  "runner_up": "14",
+  "at": [
+   950,
+   3860
+  ],
+  "player": {
+   "t": "0:20:41",
+   "x": 1370,
+   "y": 3340,
+   "facing": "N",
+   "zone": "Research Facility",
+   "anchor": "assumed: the vault at (1690, 3913) taken as HUD 'vault 3' (47 m at ~29 deg, being opened) after testing every vault icon; only this copy puts C near any station (selected by fit, so assumed, +-40 m)"
+  },
+  "why": "Team Started Cashout 0:21:11 (Complete 0:23:21 = +130, same cashout). Approach 0:20:31-0:20:56 north through white VAIIYA halls (LABORATORY 102 sign at 0:20:41: repeats at S2 / S15, not used as a tell), the C station marker 94 m ahead at 0:20:31, 53 m NW and high at 0:20:41, 26 m W at 0:20:56; TrendyPlay (yellow carrier) plugged it in at 0:21:11. Close-box frames 0:21:21-0:21:31: the box 8-14 m ahead/above on a steel catwalk inside a big steel truss frame on a white roof, rows of round AC fans below, an ELIMINATION STREAK billboard on the tower beyond (Research Facility roofs [data: lycommit 9:28:58, 9:35:26]). That is S10's tell, the marker 'inside the big billboard' [you: lycommit 9:35:13; photo]. Geometry (from the assumed vault anchor): at 0:20:31 C lands (998, 3841), 7 m from S10, with a ~100 deg FOV; at 0:20:41 (846, 3862), 15 m from S10; with a ~125 deg FOV both shift to ~(690, 3860), 25-30 m from S10 and S14 - FOV not calibrated on this stream. Cross-check FAIL-ish: HUD vault 4 (119 m / 104 m) doesn't fit one spot from both frames. The other cashout D read 221-222 m to the E-SE (S10 -> S6 226 m at 14 u/m; unlinked, not used). Runner-up S14 (38 m WSW, roof by two containers, a grey billboard read near it [mine]). at between the two estimates, ~9 m from S10. Also at 0:23:20 (end of this cashout, after it) C read 60 m behind-right from a round jump pad at a street crossing; if that pad is the round icon at ~(1418, 2970) [mine], C lands ~(878, 3613), 16 m from S14 and 25 m from S10 - so S14 stays a real runner-up. Confidence: zone only (cross-checks don't agree; the billboard-frame look picks S10)."
+ },
+ {
+  "t": 1440,
+  "station": "13",
+  "runner_up": "none",
+  "at": [
+   2068,
+   2988
+  ],
+  "player": {
+   "t": "0:23:45",
+   "x": 3095,
+   "y": 2713,
+   "facing": "W",
+   "zone": "Operations Center (south side), carrying the vault box",
+   "anchor": "assumed: HUD vault 6 7 m to the left, taken as the vault icon at (3095, 2615) after testing every vault icon (only it and (1880, 1269) give a station ~76 m W; (1880, 1269) -> S8 is ruled out by the look); blue-white voxel blocks at 0:23:25 fit the Operations Center's south side [data: lycommit 9:38:20, 2:22:39]"
+  },
+  "why": "Team Started Cashout 0:24:00 (we plugged the vault box in; Complete at the 0:26:10 scoreboard = +130). Vault opened 0:23:38; 0:23:25 a blue-white voxel canyon with the VAULT 6 headline 94 m (distance only); 0:23:35 station A 72 m, pinned left facing NE (side only: W); 0:23:45 vault 6 7 m left, A 76 m ahead ~15 deg right of a W heading (bearing ~285); 0:23:55 down a white stairwell facing S, A 16 m below; 0:24:00 the box 4 m ahead in a white VAIIYA office (dark floor, desk monitors, glass wall), 0:24:05 the box 5 m ahead at the window edge facing N over a street canyon of white and dark towers. Look = white corporate north; office + stairwell + north window fits S13's entry (Administration [you: Perzzon 4:38:21; mine: stairwell]). Geometry: 76 m x 14 = 1064 units at ~285 from (3095, 2713) -> (2068, 2988), 23 m N of S13 (placing error ~20 m: borderline). PASS: S13 is 76 m at 273 from the vault itself. Cross-check with the other cashout B (148-161 m, SSW to SW at 0:23:55 / 0:24:00): S7 from S13 138 m at 223 (7-14 % short, PASS-ish; B unlinked). Runner-up 'none' at the computed spot (Administration's north edge). likely (zone), station from an assumed vault anchor."
+ }
+]

@@ -1,0 +1,518 @@
+[
+ {
+  "key": "2026-11-22_twitch_2937768620.mp4",
+  "start": 20598,
+  "map": "Kyoto",
+  "variant": "Suspended Structures",
+  "round": "Final",
+  "defends": [
+   20688,
+   20976,
+   21147
+  ],
+  "out": "vod_review/station-predictions/x01_2937768620_20598.json",
+  "prompt": "Match: x01 Appoh's Twitch VOD 2937768620, Kyoto, Suspended Structures, Final.\nKEY = 2026-11-22_twitch_2937768620.mp4\nMap = Kyoto, variant = Suspended Structures, round = Final, match Start at t=20598 s.\nDefends to predict (start times, seconds): 20688, 20976, 21147. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x01_2937768620_20598.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-03_twitch_2948184012.mp4",
+  "start": 2584,
+  "map": "SYS-HORIZON",
+  "variant": "Standard Issue",
+  "round": "Round 1",
+  "defends": [
+   2645,
+   2918,
+   3079
+  ],
+  "out": "vod_review/station-predictions/x02_2948184012_2584.json",
+  "prompt": "Match: x02 impieux's Twitch VOD 2948184012, SYS-HORIZON, Standard Issue, Round 1.\nKEY = 2026-12-03_twitch_2948184012.mp4\nMap = SYS-HORIZON, variant = Standard Issue, round = Round 1, match Start at t=2584 s.\nDefends to predict (start times, seconds): 2645, 2918, 3079. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x02_2948184012_2584.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-03_twitch_2948184012.mp4",
+  "start": 3276,
+  "map": "SYS-HORIZON",
+  "variant": "Standard Issue",
+  "round": "Round 2",
+  "defends": [
+   3517,
+   3760
+  ],
+  "out": "vod_review/station-predictions/x03_2948184012_3276.json",
+  "prompt": "Match: x03 impieux's Twitch VOD 2948184012, SYS-HORIZON, Standard Issue, Round 2.\nKEY = 2026-12-03_twitch_2948184012.mp4\nMap = SYS-HORIZON, variant = Standard Issue, round = Round 2, match Start at t=3276 s.\nDefends to predict (start times, seconds): 3517, 3760. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x03_2948184012_3276.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-03_twitch_2948184012.mp4",
+  "start": 3906,
+  "map": "SYS-HORIZON",
+  "variant": "Standard Issue",
+  "round": "Final",
+  "defends": [
+   4016,
+   4170,
+   4281,
+   4383
+  ],
+  "out": "vod_review/station-predictions/x04_2948184012_3906.json",
+  "prompt": "Match: x04 impieux's Twitch VOD 2948184012, SYS-HORIZON, Standard Issue, Final.\nKEY = 2026-12-03_twitch_2948184012.mp4\nMap = SYS-HORIZON, variant = Standard Issue, round = Final, match Start at t=3906 s.\nDefends to predict (start times, seconds): 4016, 4170, 4281, 4383. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x04_2948184012_3906.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-03_twitch_2948184012.mp4",
+  "start": 4915,
+  "map": "Las Vegas",
+  "variant": "Standard Issue",
+  "round": "Round 1",
+  "defends": [
+   5013,
+   5165,
+   5238,
+   5291
+  ],
+  "out": "vod_review/station-predictions/x05_2948184012_4915.json",
+  "prompt": "Match: x05 impieux's Twitch VOD 2948184012, Las Vegas, Standard Issue, Round 1.\nKEY = 2026-12-03_twitch_2948184012.mp4\nMap = Las Vegas, variant = Standard Issue, round = Round 1, match Start at t=4915 s.\nDefends to predict (start times, seconds): 5013, 5165, 5238, 5291. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x05_2948184012_4915.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-03_twitch_2948184012.mp4",
+  "start": 5549,
+  "map": "Las Vegas",
+  "variant": "Sandstorm",
+  "round": "Round 2",
+  "defends": [
+   5621,
+   5777,
+   5944
+  ],
+  "out": "vod_review/station-predictions/x06_2948184012_5549.json",
+  "prompt": "Match: x06 impieux's Twitch VOD 2948184012, Las Vegas, Sandstorm, Round 2.\nKEY = 2026-12-03_twitch_2948184012.mp4\nMap = Las Vegas, variant = Sandstorm, round = Round 2, match Start at t=5549 s.\nDefends to predict (start times, seconds): 5621, 5777, 5944. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x06_2948184012_5549.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-03_twitch_2948184012.mp4",
+  "start": 6167,
+  "map": "Las Vegas",
+  "variant": "Sandstorm",
+  "round": "Final",
+  "defends": [
+   6241,
+   6323,
+   6456,
+   6576,
+   6633,
+   6739
+  ],
+  "out": "vod_review/station-predictions/x07_2948184012_6167.json",
+  "prompt": "Match: x07 impieux's Twitch VOD 2948184012, Las Vegas, Sandstorm, Final.\nKEY = 2026-12-03_twitch_2948184012.mp4\nMap = Las Vegas, variant = Sandstorm, round = Final, match Start at t=6167 s.\nDefends to predict (start times, seconds): 6241, 6323, 6456, 6576, 6633, 6739. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x07_2948184012_6167.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-03_twitch_2948184012.mp4",
+  "start": 10138,
+  "map": "Kyoto",
+  "variant": "Suspended Structures",
+  "round": "Round 2",
+  "defends": [
+   10203,
+   10444,
+   10540,
+   10628,
+   10708
+  ],
+  "out": "vod_review/station-predictions/x08_2948184012_10138.json",
+  "prompt": "Match: x08 impieux's Twitch VOD 2948184012, Kyoto, Suspended Structures, Round 2.\nKEY = 2026-12-03_twitch_2948184012.mp4\nMap = Kyoto, variant = Suspended Structures, round = Round 2, match Start at t=10138 s.\nDefends to predict (start times, seconds): 10203, 10444, 10540, 10628, 10708. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x08_2948184012_10138.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-03_twitch_2948184012.mp4",
+  "start": 10809,
+  "map": "Kyoto",
+  "variant": "Moving Platforms",
+  "round": "Final",
+  "defends": [
+   10875,
+   10967,
+   11220,
+   11424
+  ],
+  "out": "vod_review/station-predictions/x09_2948184012_10809.json",
+  "prompt": "Match: x09 impieux's Twitch VOD 2948184012, Kyoto, Moving Platforms, Final.\nKEY = 2026-12-03_twitch_2948184012.mp4\nMap = Kyoto, variant = Moving Platforms, round = Final, match Start at t=10809 s.\nDefends to predict (start times, seconds): 10875, 10967, 11220, 11424. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x09_2948184012_10809.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-03_twitch_2948184012.mp4",
+  "start": 14350,
+  "map": "Bernal",
+  "variant": "Standard Issue",
+  "round": "Round 1",
+  "defends": [
+   14406,
+   14666,
+   14764
+  ],
+  "out": "vod_review/station-predictions/x10_2948184012_14350.json",
+  "prompt": "Match: x10 impieux's Twitch VOD 2948184012, Bernal, Standard Issue, Round 1.\nKEY = 2026-12-03_twitch_2948184012.mp4\nMap = Bernal, variant = Standard Issue, round = Round 1, match Start at t=14350 s.\nDefends to predict (start times, seconds): 14406, 14666, 14764. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x10_2948184012_14350.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-03_twitch_2948184012.mp4",
+  "start": 14987,
+  "map": "Bernal",
+  "variant": "Standard Issue",
+  "round": "Round 2",
+  "defends": [
+   15048,
+   15254,
+   15423
+  ],
+  "out": "vod_review/station-predictions/x11_2948184012_14987.json",
+  "prompt": "Match: x11 impieux's Twitch VOD 2948184012, Bernal, Standard Issue, Round 2.\nKEY = 2026-12-03_twitch_2948184012.mp4\nMap = Bernal, variant = Standard Issue, round = Round 2, match Start at t=14987 s.\nDefends to predict (start times, seconds): 15048, 15254, 15423. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x11_2948184012_14987.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-04_twitch_2948777350.mp4",
+  "start": 11520,
+  "map": "SYS-HORIZON",
+  "variant": "Standard Issue",
+  "round": "Round 1",
+  "defends": [
+   11765,
+   11904
+  ],
+  "out": "vod_review/station-predictions/x12_2948777350_11520.json",
+  "prompt": "Match: x12 carnifexGG's Twitch VOD 2948777350, SYS-HORIZON, Standard Issue, Round 1.\nKEY = 2026-12-04_twitch_2948777350.mp4\nMap = SYS-HORIZON, variant = Standard Issue, round = Round 1, match Start at t=11520 s.\nDefends to predict (start times, seconds): 11765, 11904. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x12_2948777350_11520.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-04_twitch_2948777350.mp4",
+  "start": 16822,
+  "map": "SYS-HORIZON",
+  "variant": "Standard Issue",
+  "round": "Round 1",
+  "defends": [
+   16878,
+   17022
+  ],
+  "out": "vod_review/station-predictions/x13_2948777350_16822.json",
+  "prompt": "Match: x13 carnifexGG's Twitch VOD 2948777350, SYS-HORIZON, Standard Issue, Round 1.\nKEY = 2026-12-04_twitch_2948777350.mp4\nMap = SYS-HORIZON, variant = Standard Issue, round = Round 1, match Start at t=16822 s.\nDefends to predict (start times, seconds): 16878, 17022. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x13_2948777350_16822.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-04_twitch_2948777350.mp4",
+  "start": 17496,
+  "map": "SYS-HORIZON",
+  "variant": "Standard Issue",
+  "round": "Round 2",
+  "defends": [
+   17535,
+   17696
+  ],
+  "out": "vod_review/station-predictions/x14_2948777350_17496.json",
+  "prompt": "Match: x14 carnifexGG's Twitch VOD 2948777350, SYS-HORIZON, Standard Issue, Round 2.\nKEY = 2026-12-04_twitch_2948777350.mp4\nMap = SYS-HORIZON, variant = Standard Issue, round = Round 2, match Start at t=17496 s.\nDefends to predict (start times, seconds): 17535, 17696. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x14_2948777350_17496.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-04_twitch_2948777350.mp4",
+  "start": 18083,
+  "map": "SYS-HORIZON",
+  "variant": "Standard Issue",
+  "round": "Final",
+  "defends": [
+   18139,
+   18319,
+   18391
+  ],
+  "out": "vod_review/station-predictions/x15_2948777350_18083.json",
+  "prompt": "Match: x15 carnifexGG's Twitch VOD 2948777350, SYS-HORIZON, Standard Issue, Final.\nKEY = 2026-12-04_twitch_2948777350.mp4\nMap = SYS-HORIZON, variant = Standard Issue, round = Final, match Start at t=18083 s.\nDefends to predict (start times, seconds): 18139, 18319, 18391. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x15_2948777350_18083.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-04_twitch_2948777350.mp4",
+  "start": 18786,
+  "map": "Kyoto",
+  "variant": "Standard Issue",
+  "round": "Round 1",
+  "defends": [
+   18848,
+   19012,
+   19180
+  ],
+  "out": "vod_review/station-predictions/x16_2948777350_18786.json",
+  "prompt": "Match: x16 carnifexGG's Twitch VOD 2948777350, Kyoto, Standard Issue, Round 1.\nKEY = 2026-12-04_twitch_2948777350.mp4\nMap = Kyoto, variant = Standard Issue, round = Round 1, match Start at t=18786 s.\nDefends to predict (start times, seconds): 18848, 19012, 19180. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x16_2948777350_18786.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-04_twitch_2948777350.mp4",
+  "start": 19484,
+  "map": "Kyoto",
+  "variant": "Suspended Structures",
+  "round": "Round 2",
+  "defends": [
+   19513,
+   19808
+  ],
+  "out": "vod_review/station-predictions/x17_2948777350_19484.json",
+  "prompt": "Match: x17 carnifexGG's Twitch VOD 2948777350, Kyoto, Suspended Structures, Round 2.\nKEY = 2026-12-04_twitch_2948777350.mp4\nMap = Kyoto, variant = Suspended Structures, round = Round 2, match Start at t=19484 s.\nDefends to predict (start times, seconds): 19513, 19808. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x17_2948777350_19484.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-04_twitch_2948777350.mp4",
+  "start": 20126,
+  "map": "Kyoto",
+  "variant": "Suspended Structures",
+  "round": "Final",
+  "defends": [
+   20220,
+   20416,
+   20579
+  ],
+  "out": "vod_review/station-predictions/x18_2948777350_20126.json",
+  "prompt": "Match: x18 carnifexGG's Twitch VOD 2948777350, Kyoto, Suspended Structures, Final.\nKEY = 2026-12-04_twitch_2948777350.mp4\nMap = Kyoto, variant = Suspended Structures, round = Final, match Start at t=20126 s.\nDefends to predict (start times, seconds): 20220, 20416, 20579. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x18_2948777350_20126.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-03_twitch_2948315636.mp4",
+  "start": 3042,
+  "map": "Skyway Stadium",
+  "variant": "Standard Issue",
+  "round": "Round 1",
+  "defends": [
+   3493
+  ],
+  "out": "vod_review/station-predictions/x19_2948315636_3042.json",
+  "prompt": "Match: x19 MatoTM's Twitch VOD 2948315636, Skyway Stadium, Standard Issue, Round 1.\nKEY = 2026-12-03_twitch_2948315636.mp4\nMap = Skyway Stadium, variant = Standard Issue, round = Round 1, match Start at t=3042 s.\nDefends to predict (start times, seconds): 3493. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x19_2948315636_3042.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-09_twitch_2953549055.mp4",
+  "start": 341,
+  "map": "Nozomi-Citadel",
+  "variant": "Standard Issue",
+  "round": "Round 1",
+  "defends": [
+   389,
+   626,
+   785
+  ],
+  "out": "vod_review/station-predictions/x20_2953549055_341.json",
+  "prompt": "Match: x20 digcron's Twitch VOD 2953549055, Nozomi-Citadel, Standard Issue, Round 1.\nKEY = 2026-12-09_twitch_2953549055.mp4\nMap = Nozomi-Citadel, variant = Standard Issue, round = Round 1, match Start at t=341 s.\nDefends to predict (start times, seconds): 389, 626, 785. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x20_2953549055_341.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-09_twitch_2953549055.mp4",
+  "start": 1044,
+  "map": "Nozomi-Citadel",
+  "variant": "Standard Issue",
+  "round": "Round 2",
+  "defends": [
+   1194,
+   1271,
+   1440
+  ],
+  "out": "vod_review/station-predictions/x21_2953549055_1044.json",
+  "prompt": "Match: x21 digcron's Twitch VOD 2953549055, Nozomi-Citadel, Standard Issue, Round 2.\nKEY = 2026-12-09_twitch_2953549055.mp4\nMap = Nozomi-Citadel, variant = Standard Issue, round = Round 2, match Start at t=1044 s.\nDefends to predict (start times, seconds): 1194, 1271, 1440. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x21_2953549055_1044.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-09_twitch_2953549055.mp4",
+  "start": 1655,
+  "map": "Nozomi-Citadel",
+  "variant": "Standard Issue",
+  "round": "Final",
+  "defends": [
+   1764,
+   1960
+  ],
+  "out": "vod_review/station-predictions/x22_2953549055_1655.json",
+  "prompt": "Match: x22 digcron's Twitch VOD 2953549055, Nozomi-Citadel, Standard Issue, Final.\nKEY = 2026-12-09_twitch_2953549055.mp4\nMap = Nozomi-Citadel, variant = Standard Issue, round = Final, match Start at t=1655 s.\nDefends to predict (start times, seconds): 1764, 1960. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x22_2953549055_1655.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-09_twitch_2953549055.mp4",
+  "start": 2205,
+  "map": "Las Vegas",
+  "variant": "Sandstorm",
+  "round": "Round 1",
+  "defends": [
+   2295,
+   2494,
+   2674
+  ],
+  "out": "vod_review/station-predictions/x23_2953549055_2205.json",
+  "prompt": "Match: x23 digcron's Twitch VOD 2953549055, Las Vegas, Sandstorm, Round 1.\nKEY = 2026-12-09_twitch_2953549055.mp4\nMap = Las Vegas, variant = Sandstorm, round = Round 1, match Start at t=2205 s.\nDefends to predict (start times, seconds): 2295, 2494, 2674. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x23_2953549055_2205.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-09_twitch_2953549055.mp4",
+  "start": 2904,
+  "map": "Las Vegas",
+  "variant": "Standard Issue",
+  "round": "Round 2",
+  "defends": [
+   2937,
+   3115
+  ],
+  "out": "vod_review/station-predictions/x24_2953549055_2904.json",
+  "prompt": "Match: x24 digcron's Twitch VOD 2953549055, Las Vegas, Standard Issue, Round 2.\nKEY = 2026-12-09_twitch_2953549055.mp4\nMap = Las Vegas, variant = Standard Issue, round = Round 2, match Start at t=2904 s.\nDefends to predict (start times, seconds): 2937, 3115. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x24_2953549055_2904.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-09_twitch_2953549055.mp4",
+  "start": 3533,
+  "map": "Las Vegas",
+  "variant": "Standard Issue",
+  "round": "Final",
+  "defends": [
+   3693,
+   3793,
+   3929
+  ],
+  "out": "vod_review/station-predictions/x25_2953549055_3533.json",
+  "prompt": "Match: x25 digcron's Twitch VOD 2953549055, Las Vegas, Standard Issue, Final.\nKEY = 2026-12-09_twitch_2953549055.mp4\nMap = Las Vegas, variant = Standard Issue, round = Final, match Start at t=3533 s.\nDefends to predict (start times, seconds): 3693, 3793, 3929. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x25_2953549055_3533.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-09_twitch_2953549055.mp4",
+  "start": 4260,
+  "map": "Galaxy Estates",
+  "variant": "Standard Issue",
+  "round": "Round 1",
+  "defends": [
+   4311,
+   4480,
+   4638
+  ],
+  "out": "vod_review/station-predictions/x26_2953549055_4260.json",
+  "prompt": "Match: x26 digcron's Twitch VOD 2953549055, Galaxy Estates, Standard Issue, Round 1.\nKEY = 2026-12-09_twitch_2953549055.mp4\nMap = Galaxy Estates, variant = Standard Issue, round = Round 1, match Start at t=4260 s.\nDefends to predict (start times, seconds): 4311, 4480, 4638. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x26_2953549055_4260.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-09_twitch_2953549055.mp4",
+  "start": 4897,
+  "map": "Galaxy Estates",
+  "variant": "Standard Issue",
+  "round": "Round 2",
+  "defends": [
+   5051,
+   5246,
+   5293,
+   5506
+  ],
+  "out": "vod_review/station-predictions/x27_2953549055_4897.json",
+  "prompt": "Match: x27 digcron's Twitch VOD 2953549055, Galaxy Estates, Standard Issue, Round 2.\nKEY = 2026-12-09_twitch_2953549055.mp4\nMap = Galaxy Estates, variant = Standard Issue, round = Round 2, match Start at t=4897 s.\nDefends to predict (start times, seconds): 5051, 5246, 5293, 5506. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x27_2953549055_4897.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-09_twitch_2953549055.mp4",
+  "start": 5612,
+  "map": "Galaxy Estates",
+  "variant": "Standard Issue",
+  "round": "Final",
+  "defends": [
+   5754,
+   5879
+  ],
+  "out": "vod_review/station-predictions/x28_2953549055_5612.json",
+  "prompt": "Match: x28 digcron's Twitch VOD 2953549055, Galaxy Estates, Standard Issue, Final.\nKEY = 2026-12-09_twitch_2953549055.mp4\nMap = Galaxy Estates, variant = Standard Issue, round = Final, match Start at t=5612 s.\nDefends to predict (start times, seconds): 5754, 5879. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x28_2953549055_5612.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-09_twitch_2953549055.mp4",
+  "start": 6574,
+  "map": "Bernal",
+  "variant": "Standard Issue",
+  "round": "Round 1",
+  "defends": [
+   6649,
+   6801,
+   7026,
+   7083
+  ],
+  "out": "vod_review/station-predictions/x29_2953549055_6574.json",
+  "prompt": "Match: x29 digcron's Twitch VOD 2953549055, Bernal, Standard Issue, Round 1.\nKEY = 2026-12-09_twitch_2953549055.mp4\nMap = Bernal, variant = Standard Issue, round = Round 1, match Start at t=6574 s.\nDefends to predict (start times, seconds): 6649, 6801, 7026, 7083. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x29_2953549055_6574.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-09_twitch_2953549055.mp4",
+  "start": 7295,
+  "map": "Bernal",
+  "variant": "Standard Issue",
+  "round": "Round 2",
+  "defends": [
+   7472,
+   7534,
+   7725
+  ],
+  "out": "vod_review/station-predictions/x30_2953549055_7295.json",
+  "prompt": "Match: x30 digcron's Twitch VOD 2953549055, Bernal, Standard Issue, Round 2.\nKEY = 2026-12-09_twitch_2953549055.mp4\nMap = Bernal, variant = Standard Issue, round = Round 2, match Start at t=7295 s.\nDefends to predict (start times, seconds): 7472, 7534, 7725. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x30_2953549055_7295.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-09_twitch_2953549055.mp4",
+  "start": 7950,
+  "map": "Bernal",
+  "variant": "Suspended Structures",
+  "round": "Final",
+  "defends": [
+   8092,
+   8195,
+   8332
+  ],
+  "out": "vod_review/station-predictions/x31_2953549055_7950.json",
+  "prompt": "Match: x31 digcron's Twitch VOD 2953549055, Bernal, Suspended Structures, Final.\nKEY = 2026-12-09_twitch_2953549055.mp4\nMap = Bernal, variant = Suspended Structures, round = Final, match Start at t=7950 s.\nDefends to predict (start times, seconds): 8092, 8195, 8332. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x31_2953549055_7950.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-09_twitch_2953549055.mp4",
+  "start": 10417,
+  "map": "SYS-HORIZON",
+  "variant": "Standard Issue",
+  "round": "Round 1",
+  "defends": [
+   10480,
+   10643,
+   10803
+  ],
+  "out": "vod_review/station-predictions/x32_2953549055_10417.json",
+  "prompt": "Match: x32 digcron's Twitch VOD 2953549055, SYS-HORIZON, Standard Issue, Round 1.\nKEY = 2026-12-09_twitch_2953549055.mp4\nMap = SYS-HORIZON, variant = Standard Issue, round = Round 1, match Start at t=10417 s.\nDefends to predict (start times, seconds): 10480, 10643, 10803. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x32_2953549055_10417.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-09_twitch_2953549055.mp4",
+  "start": 11107,
+  "map": "SYS-HORIZON",
+  "variant": "Standard Issue",
+  "round": "Round 2",
+  "defends": [
+   11148,
+   11220,
+   11320,
+   11516
+  ],
+  "out": "vod_review/station-predictions/x33_2953549055_11107.json",
+  "prompt": "Match: x33 digcron's Twitch VOD 2953549055, SYS-HORIZON, Standard Issue, Round 2.\nKEY = 2026-12-09_twitch_2953549055.mp4\nMap = SYS-HORIZON, variant = Standard Issue, round = Round 2, match Start at t=11107 s.\nDefends to predict (start times, seconds): 11148, 11220, 11320, 11516. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x33_2953549055_11107.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-09_twitch_2953549055.mp4",
+  "start": 11739,
+  "map": "SYS-HORIZON",
+  "variant": "Standard Issue",
+  "round": "Final",
+  "defends": [
+   11857,
+   12180,
+   12295
+  ],
+  "out": "vod_review/station-predictions/x34_2953549055_11739.json",
+  "prompt": "Match: x34 digcron's Twitch VOD 2953549055, SYS-HORIZON, Standard Issue, Final.\nKEY = 2026-12-09_twitch_2953549055.mp4\nMap = SYS-HORIZON, variant = Standard Issue, round = Final, match Start at t=11739 s.\nDefends to predict (start times, seconds): 11857, 12180, 12295. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x34_2953549055_11739.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-09_twitch_2953549055.mp4",
+  "start": 12610,
+  "map": "Kyoto",
+  "variant": "Standard Issue",
+  "round": "Round 1",
+  "defends": [
+   12666,
+   12868,
+   13090
+  ],
+  "out": "vod_review/station-predictions/x35_2953549055_12610.json",
+  "prompt": "Match: x35 digcron's Twitch VOD 2953549055, Kyoto, Standard Issue, Round 1.\nKEY = 2026-12-09_twitch_2953549055.mp4\nMap = Kyoto, variant = Standard Issue, round = Round 1, match Start at t=12610 s.\nDefends to predict (start times, seconds): 12666, 12868, 13090. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x35_2953549055_12610.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-09_twitch_2953549055.mp4",
+  "start": 13241,
+  "map": "Kyoto",
+  "variant": "Suspended Structures",
+  "round": "Round 2",
+  "defends": [
+   13719
+  ],
+  "out": "vod_review/station-predictions/x36_2953549055_13241.json",
+  "prompt": "Match: x36 digcron's Twitch VOD 2953549055, Kyoto, Suspended Structures, Round 2.\nKEY = 2026-12-09_twitch_2953549055.mp4\nMap = Kyoto, variant = Suspended Structures, round = Round 2, match Start at t=13241 s.\nDefends to predict (start times, seconds): 13719. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x36_2953549055_13241.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ },
+ {
+  "key": "2026-12-09_twitch_2953549055.mp4",
+  "start": 13941,
+  "map": "Kyoto",
+  "variant": "Moving Platforms",
+  "round": "Final",
+  "defends": [
+   14000,
+   14277
+  ],
+  "out": "vod_review/station-predictions/x37_2953549055_13941.json",
+  "prompt": "Match: x37 digcron's Twitch VOD 2953549055, Kyoto, Moving Platforms, Final.\nKEY = 2026-12-09_twitch_2953549055.mp4\nMap = Kyoto, variant = Moving Platforms, round = Final, match Start at t=13941 s.\nDefends to predict (start times, seconds): 14000, 14277. Other Defends of this VOD are not yours.\nOUTPUT: \"/Users/eugine_kang/Documents/hobby/The Finals/vod_review/station-predictions/x37_2953549055_13941.json\"\nFollow your agent instructions. Don't run station.py set/apply or edit map-data.json or knowledge files. Final reply short: one line per Defend (time, station, confidence)."
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "t": 4311,
+  "station": "10",
+  "runner_up": "11",
+  "at": [
+   3230,
+   680
+  ],
+  "player": {
+   "t": "1:11:51",
+   "x": 3235,
+   "y": 690,
+   "facing": "NNW",
+   "zone": "Nova Villas",
+   "anchor": "assumed: at the box (B 3 m) in a Nova Villas villa room; S10 roof look (striped umbrellas, stone chimney) is [mine]"
+  },
+  "why": "Approach: 1:11:31 dead on Eden Dome's orange rim, revived 1:11:41 on a pitched roof over a suburban street (Orbit Homes-style houses), B 68 m ahead; 1:11:46 facing ~S on a modern villa terrace, B 'CASHOUT' 22 m ahead in a flat-roofed wood villa, arena stands behind. 1:11:51 (start, teammate plugs in the $10,000 box) B 3 m: a wood-ceiling room with an orange 'THE FINALS ARENA' wall, rough stone column, white cabinet = S10's room entry [mine] (also like S11's). 1:12:01 solar-panel roof; 1:12:16 on the roof with striped umbrellas and a stone chimney, B 2 m below, facing ~NE: a white curved building (Eden Dome S rim) close on the left, suburban houses ahead = the Nova Villas east building. Coming from the Orbit Homes side fits S10, not the west building (S11/S3). 68 m at 8.8 u/m = ~600 u from a street by Orbit Homes' SW houses, consistent with S10 (no placed anchor, so not a strict check). at worked back from the icon. Runner-up S11 (same room look, west building). Box within 5 m at the start. likely"
+ },
+ {
+  "t": 4480,
+  "station": "11",
+  "runner_up": "3",
+  "at": [
+   2420,
+   610
+  ],
+  "player": {
+   "t": "1:15:00 (+10 s, after a Gateway)",
+   "x": 2585,
+   "y": 560,
+   "facing": "NNW (~327)",
+   "zone": "Nova Villas (west building)",
+   "anchor": "assumed: a grey roof with Astral Port's white ball radomes straight ahead and a glass-domed white building at the right edge (Eden Dome side) [mine]"
+  },
+  "why": "Approach 1:14:00-1:14:35 on Astral Port-style orange decks with white 'A' lettering heading SW/WSW, D pinned at the screen edge 61-70 m (side only). Teleport: 1:14:37 a Gateway glass cube ('E USE'); 1:14:38 in a wood-slat-ceiling room with glass walls, wooden floor, a planter, rocks outside the window, the box in hand, D 0-3 m; 1:14:39-40 C4 blows the room apart, CASHOUT STARTED, D 3 m. So the box was within 5 m at the start. Placed only from frames after the Gateway: 1:15:00 on a grey roof facing ~327, Astral Port's ball radomes ahead and Eden Dome's glass-roofed side at the right edge = Nova Villas' WEST building (from S10 the dome would be dead ahead); D 22 m below-left (bearing ~295, side ~30 deg, rough). 1:15:20 facing ~257 with the stands ahead, D 37 m left; 1:15:30-40 striped umbrella, stone chimney, wood decks (Nova Villas). S11 vs S3 (19 m apart) not decided by any placed close-marker frame: S11 from its prior (4 Defends, S3 none) and the rocks outside the room's window (S11 sits over the rock shaft, [mine]). at worked back from the icon. Runner-up S3. zone only"
+ },
+ {
+  "t": 4638,
+  "station": "7",
+  "runner_up": "15",
+  "at": [
+   2860,
+   3080
+  ],
+  "player": {
+   "t": "1:17:20 (+2 s, after a Gateway)",
+   "x": 2900,
+   "y": 3090,
+   "facing": "WNW (~295)",
+   "zone": "Cosmo Physique (west / centre)",
+   "anchor": "assumed: inside a teal-walled room with a wood-slat ceiling and oval light panels (S7's room look, [mine] description of [data]-linked S7 Defends); no confirmed landmark"
+  },
+  "why": "Approach: 1:16:58-1:17:13 covered white walkways with orange floors, A 60 m (facing ~260) then 23 m ahead at ~45 deg (1:17:13, facing NE, grass/park on the left); 1:17:15-17 a Gateway (glass-cube burst, teleport distortion), so later frames are placed fresh. 1:17:18-20 in a room with teal walls, a dark wood-slat ceiling, oval light panels and wooden pillars, box in hand, A 8 m ahead (facing ~295); 1:17:19.5 CASHOUT STARTED, A 5 m. This room is the one described at the user-linked S7 Defends (Appoh 4:36:23, carnifex 6:16:17), but map.md says such rooms also exist in the east wing (S18): repeated look. 1:17:33 (facing ~244) its windows look W/WSW over a lawn with trees and the stands = west side, not S18. 1:17:38 on an orange roof deck with white AC blocks, facing ~140, Eden Dome's mast ahead at ~157 deg (S15 would give ~165, S7 ~175: both fit) = Cosmo Physique with the dome to the S. S7 vs S15 (36 m apart) not decided by a placed close-marker frame; the -5 s reading from an assumed walkway spot leaned toward S15's side, the room toward S7. at worked back from the icon. Runner-up S15. zone only"
+ }
+]

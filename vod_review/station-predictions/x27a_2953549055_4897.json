@@ -1,0 +1,38 @@
+[
+ {
+  "t": 5051,
+  "station": "15",
+  "runner_up": "none",
+  "at": [
+   2867,
+   2720
+  ],
+  "player": {
+   "t": "1:24:16",
+   "x": 2817,
+   "y": 2851,
+   "facing": "S (~169)",
+   "zone": "Cosmo Physique",
+   "anchor": "assumed: the S15 roof view of carnifex 6:02:22 [you] (facing S, Eden Dome top middle, horizontal panels on the left, oval hole), matched by look only, +-40 m"
+  },
+  "why": "Night match. No linked event in this cashout (our Attack 5007, steal 5051, thief completed 5137). Route: respawn, COMETA door (-35 s, marker 77 m), teal room with wood floor and oval ceiling lights (-30), a blue speed tube (-25, 48 m), high orange deck facing SW with Astral Port's ringed tower ahead-left (-20, ~215 deg; from S15 Astral's tower is at 223 deg). At -5 / +0 the STEAL prompt with the box 2 m away in smoke: we were at the station. Zone by look at +5 (1:24:16, facing ~169): orange roof deck, grey horizontal panels on the left, a round hole / planter, Eden Dome's saucer and mast top middle (bearing to the dome from S15's roof 165-169 deg): Cosmo Physique's [you] tells and the same view as S15's carnifex 6:02:22 photo. +15 (1:24:26): white AC-fan blocks on an orange roof, box 25 m ahead facing ~77. The box sits on the open roof, matching S15's entry ('on the roof'), not S7's indoor wood-slat room 30 m N. at projected from the assumed photo spot + 16 m at ~159 deg: 16 m from S15 (inside the anchor's error, not confirmed). Runner-up none (assumed anchor), then S7. likely (zone sure from [you] tells; station from the close-box scene, the anchor assumed)."
+ },
+ {
+  "t": 5246,
+  "station": "19",
+  "runner_up": "16",
+  "at": [
+   1975,
+   1299
+  ],
+  "player": {
+   "t": "1:27:06",
+   "x": 2550,
+   "y": 850,
+   "facing": "NW (~325)",
+   "zone": "Nova Villas (west building, north side)",
+   "anchor": "assumed: a wood-and-stone villa room (rock wall, glass wall, orange bench, plants) = Nova Villas by its [you] zone look; which villa and room not known, +-40 m"
+  },
+  "why": "Steal pop-up 5246, Complete 5248 (a cashout started ~5118 by another team; no linked event). Respawned after our wipe (spectating AwesomePeak to ~5224). -20 s (1:27:06): a villa room with a rock wall, glass walls, an orange bench and plants (Nova Villas look), marker C 83 m at ~300-308 deg (heading 325, marker left of centre; this stream's FOV not measured). -15: a wooden deck heading W, orange lift pole, 64 m at ~284. 1:27:13: elevated over a ring-road crosswalk, facing ~271, 51 m dead ahead. Then a fast drop / launch W (51 -> 23 m in 2 s) onto a white building with glass and orange trim, inside past a round teal-framed window and a plant (7 m), STEAL with the box 3 m on a grey floor at -5 / +0: we were at the station. +10: an orange 'A1' wall sign (A1 signs repeat in Cosmo Physique / Nova Villas, so not a tell alone). From the assumed villa spot, S19 is 77 m at 313 deg (reading 83: 7 % short, PASS within the anchor's error), S16 97 m at 299 (17 % long), S8 112 m at 306 (35 %, FAIL). at projected 730 u at 308 deg: 10 m from S19, 19 m from S16. Route matches S19's entry (approached heading W/SW from the dome side, orange lift pole, A1 signs). Runner-up S16 (29 m W, not separable from an assumed anchor). guess."
+ }
+]

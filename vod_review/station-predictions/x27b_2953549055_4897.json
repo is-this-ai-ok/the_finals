@@ -1,0 +1,38 @@
+[
+ {
+  "t": 5293,
+  "station": "7",
+  "runner_up": "15",
+  "at": [
+   2831,
+   3114
+  ],
+  "player": {
+   "t": "1:27:58",
+   "x": 2320,
+   "y": 2670,
+   "facing": "NE (~39)",
+   "zone": "bridge Astral Port -> Cosmo Physique",
+   "anchor": "assumed: the enclosed glass corridor (orange floor, 'THE FINALS ARENA BOX' board, Vault 5 tube) matched to the pink Astral->Cosmo bridge on stations.jpg [mine, +-40 m]"
+  },
+  "why": "Teammate DreamyLock ($22000 carrier) plugged in at B while we were 38 m away (1:28:13). B read 170 m @~35 (1:27:33, aquarium room), 123 m @~35 (1:27:48, orange 'SA' lettering room), 77 m @~49 (1:27:58, glass corridor at Vault 5), 61 m @~49 (1:28:05, stands on the left), 49 m @~54 (1:28:10), 37-38 m at start; teal-walled ruined room with wood floor at 1:28:16 (Cosmo-like teal rooms, [data] S7's room is teal). FOV assumed ~120 (not measured). Cross-check: enemy cashout D 233 m @~71 (1:27:33) and 180 m @~102 (1:28:10) triangulate consistently (PASS, 6 %) and put B 145 m at ~297 from D: fits D=S17 -> B=S7 (11 m, 9.5 u/m) and D=S13 -> B=S15 (2 m, 8.7 u/m), both inside 15 % of 8.8. From the bridge spot, 77 m x 8.8 @49 gives at (2831, 3114): S7 6 m, S15 35 m. Bridge anchor is a map-image match, not confirmed; the teal room at the start leans Cosmo's interior over S15's roof. Runner-up S15 (SW-end roof). guess"
+ },
+ {
+  "t": 5506,
+  "station": "11",
+  "runner_up": "10",
+  "at": [
+   2430,
+   560
+  ],
+  "player": {
+   "t": "1:31:46",
+   "x": 2440,
+   "y": 585,
+   "facing": "SSE (~148)",
+   "zone": "Nova Villas",
+   "anchor": "assumed: none placed; Nova Villas from the look only, at worked back from the icon"
+  },
+  "why": "Our steal at the box: A 3 m (STEAL prompt) at 1:31:41 and 1:31:46, a different cashout from 5293 (5293+130=5423; this one completes 5528). Zone by look: wood-ceilinged villa room with orange carpet, glass walls, a black/gold circles wall picture, wooden stairs and a 'THE FINALS' sign outside (1:31:26, box 25 m to the S side); white/orange-striped room with a door, box 15 m S (1:31:06); box 20 m W of us at 1:31:31. The box lies tilted on rocky rubble outside a glass window by a brown wooden wall (destruction), then 13 m above us NNE while we stand on grass below (1:31:51) and 16 m past a big rough stone wall (1:32:00): a box up on a rock ledge beside a Nova Villas building. Fits S11's [mine] 'rock shaft under it' and its room note, but that room note also fits S10 (map.md To check), so runner-up S10 (the twin room, the pool building). S5 (south, by the stands) also possible. No placed anchor, no bearing to a second marker: guess"
+ }
+]

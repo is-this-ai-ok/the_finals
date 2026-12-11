@@ -1,0 +1,56 @@
+[
+ {
+  "t": 11857,
+  "station": "7",
+  "runner_up": "none",
+  "at": [
+   3318,
+   3061
+  ],
+  "player": {
+   "t": "3:17:02",
+   "x": 2994,
+   "y": 2542,
+   "facing": "NNE",
+   "zone": "Work Space",
+   "anchor": "under Work Space's glass ceiling, the skylit wood atrium with a palm planter [you: 2026-12-09 answer (2994, 2542)]; assumed within ~15 m (wide atrium)"
+  },
+  "why": "Steal of the enemy's cashout (Attack 3:16:39, Complete 3:18:38 = enemy start 3:16:38 + 120 s). 3:16:57 outside a purple wall facing E at a glass door into an orange wood interior, A 54 m at ~66 deg; Gateway thrown; 3:17:02 inside the tall wood atrium under a white-lit skylight with diagonal beams and a palm planter (Work Space's glass-ceiling atrium, user-confirmed tell), A 40 m at ~32 deg (FOV ~125 assumed) -> 612 u -> (3318, 3061), 82 u (5 m) from S7; from the dome S7 is 44 m at 27 deg: distance PASS (9 %), bearing PASS (5 deg). 3:17:12 facing E A 21 m ahead, 3:17:22 facing S A 14 m on the left (E), 3:17:32 facing N 'STEAL' A 3 m in an orange office with desks, chairs and a window onto purple blocks ahead (N), 3:17:37 CASHOUT STOLEN, box 3 m. Matches S7's entry (orange wood office, NE end, window). Work Space has one icon. Other station B 124-177 m W (Museum side). Runner-up none (a second Work Space station). Likely."
+ },
+ {
+  "t": 12180,
+  "station": "none",
+  "runner_up": "5",
+  "at": [
+   2307,
+   2554
+  ],
+  "player": {
+   "t": "3:22:45",
+   "x": 3167,
+   "y": 1599,
+   "facing": "NNW (~340)",
+   "zone": "Work Space (south end)?",
+   "anchor": "assumed: worked back from C = S7 (unlinked other station) 101 m at ~5 deg; red-lit room with a skylight and a long padded bench [mine]"
+  },
+  "why": "Our Team Started Cashout at D (3:23:00, box 3 m, yellow terminal). Gateway used at 3:22:50 ('E USE', white flash), so only later frames place the box. Look by itself: a pale white / light-blue hall with white light strips, white benches and pillars (3:22:55 facing W, D 30 m ahead; 3:23:00; 3:23:15 seen through an opening facing ~315, D 29 m) - looks like a gallery, unlike the Library's teal / shelves, Work Space's orange wood, the Museum's gold or Campus's pink: Art Gallery by look [mine, no user-confirmed tell]. Through the glass on the E side at 3:23:00 (facing ~160): the void's blue grid; at 3:24:50 (Defend 12295) the dropped box lay on a dark purple-grid void floor, so the hall sits by a void strip. Other station C read 90-126 m, always NE-E of D (3:22:55 right edge facing W, 3:23:00 left edge facing ~160, 3:23:30 ahead-left facing ~95 at 126 m). Geometry (chained, assumed): 3:22:45 D 84 m at ~318 and C 101 m at ~5 (FOV ~125 assumed); taking C = S7 puts the player at (3167, 1599) and D at (2307, 2554), the Art Gallery's SE corner by the Work Space void strip; D->S7 then 75 m at 34 deg vs the 90-112 m read at D: FAIL (~25 %), so the spot is +-40 m. 3:22:30 (Library-like green corridor, facing N) D 35 m at ~350: D lies ~35 m N of a green room, consistent with the Art Gallery's south part above the Library / strip. No icon fits: nearest S5 (Library) ~76 m, S7 ~75 m, S6 ~92 m; map.md: the Art Gallery has a station with no icon [you: 2026-12-09]. Picked none despite an assumed anchor because no icon fits the readings or the look; runner-up S5 (if the white hall is the Library's north part). Guess."
+ },
+ {
+  "t": 12295,
+  "station": "none",
+  "runner_up": "5",
+  "at": [
+   2307,
+   2554
+  ],
+  "player": {
+   "t": "3:24:15",
+   "x": 2533,
+   "y": 2265,
+   "facing": "NW (~330)",
+   "zone": "Art Gallery? (roof)",
+   "anchor": "assumed: D 24 m at ~322 from a roof with a rectangular skylight, placed back from 12180's estimated D (unconfirmed)"
+  },
+  "why": "Same cashout as 12180 by the timer: Team Started 3:23:00 + 120 s = Complete 3:25:00 (Final), stolen 3:23:43, stolen back 3:24:55 by a teammate while digcron was being revived. Its frames: 3:24:15 on a roof with a rectangular skylight under a big LETHAL_Z_WOLF hologram, facing ~330, D 24 m ahead-left, C 96 m right edge (NE-E, as in 12180); 3:24:50 spectating BrightGold: the box knocked out of its terminal, lying on a dark floor with purple grid lines beside a dark block, D 1 m. Not independently placed: the spot is 12180's estimate (Art Gallery SE corner by the void strip), so it carries that error; if 12180 is wrong this is wrong too. Runner-up S5. Guess."
+ }
+]

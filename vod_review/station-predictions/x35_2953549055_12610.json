@@ -1,0 +1,56 @@
+[
+ {
+  "t": 12666,
+  "station": "4",
+  "runner_up": "1",
+  "at": [
+   525,
+   868
+  ],
+  "player": {
+   "t": "3:30:46",
+   "x": 678,
+   "y": 1098,
+   "facing": "S",
+   "zone": "Pavilion",
+   "anchor": "inside the red pavilion (red corridor and stairs, vault 1 there) [you: Appoh 4:04:12 = S6's building] confirmed (point \u00b115 u)"
+  },
+  "why": "We plugged in ourselves. 3:30:41 on the red pavilion's railings (white banners, pond, red bridge), A 81 m; 3:30:46 inside the all-red pavilion facing S (compass), vault box picked up, CASHOUT A 96 m ahead-right (~27-40 deg right of centre: bearing ~207-220, FOV unknown on this stream). 96 m x 2.9 = 278 u at 207-220 deg lands (499-550, 851-885): S4 13 m off, S1 32 m. Distance cross-check: pavilion->S4 299 u = 103 m at 2.9 (read 96, 7 % PASS); ->S1 350 u = 121 m (21 % FAIL). Readings fall 96 -> 59 -> 29 -> 6 m over 15 s (3:30:51 pond, 3:30:56 bamboo and straw path, 3:31:01 shoji room, box 6 m). Close-box check 3:31:06-3:31:11: the box on an open wooden veranda, shoji wall, red maples, the pink boundary wall beyond to the W (facing ~285 at the plug-in, ~15 deg at +5); 3:31:16 on a thatched roof with bamboo-pole ridge, A ~14 m below, pagoda to the right. Matches S4 (veranda of a thatched building, bamboo by the roof [mine]) better than S1 (dark tatami room with gold murals). Runner-up S1. likely"
+ },
+ {
+  "t": 12868,
+  "station": "2",
+  "runner_up": "none",
+  "at": [
+   845,
+   1022
+  ],
+  "player": {
+   "t": "3:35:18",
+   "x": 875,
+   "y": 1015,
+   "facing": "SW (~230)",
+   "zone": "Admin",
+   "anchor": "inside Admin by the gold crane wall painting [you: Admin's look, Perzzon 7:33:24 / impieux 2:41:32] confirmed zone, spot assumed \u00b125 u"
+  },
+  "why": "A teammate stole the enemy's D cashout ($24,000) while digcron died on a zipline (3:34:23, heading ~195, D 48 m ahead-below, the Temples pagoda beyond: on the bearing from Hillside over Admin). Approach: 3:34:03 covered walkway along a stone wall heading NE (the Admin-Hillside platform [you]), 3:34:13 top of stone steps by a gate tower, 3:34:18 a plaza before a big red-railed hall, D ~82 m. Free camera +15 s (3:34:43): D in a tatami room with shoji, vases, a lantern, a crane folding screen. The attack after the steal (same station): 3:35:08 down a bamboo slope, D 38 m ahead; 3:35:18 inside a wooden building with the gold crane painting (Admin tell [you]), heading ~230, D 12 m at the right edge (side only, bearing ~280-300); 3:35:28 bamboo with a small red torii (Hillside look) above it, D 31 m. Spot 12 m W/NW of a placed Admin spot lands ~8 m from S2 (PASS within ~7 m allowance+spot error; spot assumed). Cross-check -5 s: 48 m x 2.9 = 139 u NNE of S2 = (900, 1145), Hillside, pagoda bearing 192 from there vs heading ~195 PASS. Runner-up none (a second Admin room). likely"
+ },
+ {
+  "t": 13090,
+  "station": "5",
+  "runner_up": "none",
+  "at": [
+   1110,
+   682
+  ],
+  "player": {
+   "t": "3:37:50",
+   "x": 1090,
+   "y": 535,
+   "facing": "N (~10)",
+   "zone": "Villa Compound",
+   "anchor": "assumed: worked back from B 51 m straight ahead; no landmark placed"
+  },
+  "why": "Our steal of the B cashout ($36,000; complete 3:38:46 = start 3:36:36 + 130). 3:37:50 a big dark wooden tatami hall with a staircase and shoji, B 51 m ahead (heading ~10); 3:37:55 B 26-30 m; 3:38:00 inside a tatami room with a painting of a woman in a red kimono and a round window, B 10 m right; 3:38:10 B 6 m in smoke; 3:38:20 outside on a tiled eave over a stepping-stone path with a stone lantern and red maples, B 19 m; 3:38:25-30 a crawlspace under the floor, B 21-22 m. The kimono mural and the round window match S5's house entry (red/gold murals of women in kimono, a red-lit room with a round window [mine, S5 right 3 times with them]); not flagged as repeating, but unconfirmed. Cross-check with the other active station C: 175 m at ~232-245 deg (3:38:25, heading ~280, C 48/35 deg left at FOV 125/100) from S5 lands 29/20 m from S3 (Entrance) PASS-ish (C unlinked); from S8 it lands off the island FAIL, so not S8. at worked back from the icon (no placed anchor). Runner-up none (another Villa Compound house). likely"
+ }
+]

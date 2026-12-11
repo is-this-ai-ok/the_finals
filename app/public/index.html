@@ -196,9 +196,13 @@
   <main id="shorts-view" hidden>
     <div class="fx-board pk-board">
       <h1 class="fx-title"><span>Shorts</span></h1>
-      <!-- Short ideas: the clips and screenshots a Short is built from, in its order. -->
+      <!-- Short ideas: the clips and screenshots a Short is built from, in its order; the ones
+           marked created are under their own tab. -->
       <div class="pk-list-head">
-        <h2 class="fx-sub" id="si-count"></h2>
+        <div class="si-tabs" id="si-tabs">
+          <button data-tab="ideas" title="Short ideas still being made"></button>
+          <button data-tab="created" title="Short ideas marked created"></button>
+        </div>
         <button id="si-new" class="pk-done edit-only" title="Start a new Short idea">＋ New Short idea</button>
       </div>
       <div class="pk-list si-list" id="si-list"></div>

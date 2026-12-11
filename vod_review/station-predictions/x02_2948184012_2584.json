@@ -1,0 +1,56 @@
+[
+ {
+  "t": 2645,
+  "station": "1",
+  "runner_up": "none",
+  "at": [
+   377,
+   2490
+  ],
+  "player": {
+   "t": "0:44:21",
+   "x": 650,
+   "y": 2390,
+   "facing": "S",
+   "zone": "Museum",
+   "anchor": "assumed: the Museum's SW window view facing S at the Library's white columned building (black doorway, trees, dark void path) [you: Perzzon 7:01:10 photo 2940202040_070110, spot (599, 2367)]; same facing and foreground look, but the Library blocks could be twins, so ±40 m"
+  },
+  "why": "Nothing linked in this match; no same-cashout event. Team Started Cashout 2645, Complete 2775 (130 s): Mrsack plugged in at B. T-40..T-5 (0:43:25-0:44:00): green / teal shelved rooms (Library look [you]); at 0:44:00 facing W, B 'CASHOUT' 60 m to the right (~314), Mrsack 48 m. 0:44:02 the player goes out a doorway and drops outside (no Gateway seen; ~45 m closure in 6 s with a fall). 0:44:04-0:44:08 facing ~160-165: the white columned Library facade with a black doorway, stairs and trees across the void, the view in the user's Museum SW-window photo 070110; 0:44:09 inside a gold / mustard-lit hall (the Museum look [you]). 0:44:09-0:44:10 B reads 9 m (CASHOUT marker), its bearing jumping between W and SSW as the player turns: the box mostly below us, as S1's entry has from the upper level (4-9 m below [you]). 0:44:14 facing ~240: B CASHOUT 23 m ahead-right (~270), up a wide staircase; 0:44:16-0:44:22 facing S at the windows: B 18-20 m pinned at the right edge (behind-right, WNW), as S1 is behind-right in the 070110 photo. at = 19 m (291 u at 15.3) at ~290 from the window spot (650, 2390), 4 m from S1. Cross-checks: S1 from the spot = 17 m at ~303 vs 18-20 m read: PASS (~10 %). S4 (404, 3068) = 47 m: FAIL. B 60 m at ~314 from the green room puts that room at ~(1090, 1894), the Library west block's north side, consistent with the route NW: PASS (screen bearing with an assumed ~105 deg FOV, not measured for this stream). No whale skeleton seen in the frames I opened. Runner-up 'none': the Art Gallery's known iconless station, if this gold building is the Art Gallery's south side looking at the Library east block (the twin view); the route from the Library and the 9 m reading near the window favour the Museum. likely"
+ },
+ {
+  "t": 2918,
+  "station": "none",
+  "runner_up": "8",
+  "at": [
+   448,
+   4290
+  ],
+  "player": {
+   "t": "0:48:39",
+   "x": 456,
+   "y": 4520,
+   "facing": "SSE (164)",
+   "zone": "Campus (NW)",
+   "anchor": "assumed: the chrome sphere on raked gravel, Campus NW ~(610, 4330) [mine; the map image's blue orb; fits the user's 10:16:29 spot (sphere on the left facing N) [you: commit 10:16:29]]"
+  },
+  "why": "Team Stole a Cashout 2918 after the Cashout Attack 2831-2918; Complete 2939 (the cashout started ~2809, not ours, no linked event). Frames: 0:48:33 facing ~62 with the sea on the left (N) over raked purple gravel and pink-beige roof blocks (Campus look [you]); 0:48:39 (the steal) facing 164: the chrome sphere ahead-left (~141), D 'CASHOUT $12000' 15 m ahead-right (~182) on a raised block; 0:48:45 the box on a yellow pillar on the gravel roof 7 m ahead-right (~197), facing ~172; 0:48:46 facing ~115 the sphere ahead at ~101, i.e. the sphere is E-ENE of the box. Triangulating 0:48:39 (sphere ~141) and 0:48:46 (sphere ~101) puts the sphere ~8-16 m ENE of the box: at = sphere + (-10.6 m, -2.6 m). S8 (1145, 4332) is ~35 m E of the sphere (the user's 10:16:29 view: facing N, sphere on the left, S8 ahead): from our box the sphere would be W, it reads E: FAIL; S8 is ~45 m (697 u) from at, beyond the ~8 m allowance of a 7-15 m reading. No other icon within 60 m. The S8 entry's stairwell landing in a salmon block isn't this open gravel roof either. The anchor is [mine] (only one chrome sphere found on the image; not checked in game), but the box-west-of-sphere relation holds wherever the sphere is. Runner-up S8 in case the sphere has a twin. likely"
+ },
+ {
+  "t": 3079,
+  "station": "9",
+  "runner_up": "2",
+  "at": [
+   790,
+   1318
+  ],
+  "player": {
+   "t": "0:50:04",
+   "x": 700,
+   "y": 2370,
+   "facing": "S (161)",
+   "zone": "Museum (south window)",
+   "anchor": "assumed: the same Museum S-window view as 0:44:04 (white columned Library facade with a black doorway) [you: Perzzon 7:01:10 photo, (599, 2367)]; ±40 m"
+  },
+  "why": "Team Stole a Cashout 3079 after the Cashout Attack 3004-3077, to the match finish 3135. Route: after Defend 2 in Campus NW (0:48:45) the player is in gold-lit rooms by 0:49:01 (vault 0:49:12) heading S-SW, a red room with a white padded bench (0:49:45), gold halls again (0:49:45-0:50:00), then at 0:50:04 at a gold building's window facing 161 at the white columned Library facade: A (grey) 69 m at ~175 with Mrsack's diamond 69 m beside it. Then down into the void strip (0:50:05-0:50:12, facing ~240, A on the white building ahead-left), into teal Library interiors from 0:50:22 (light-blue pigeonhole shelves 0:50:43, 0:51:04). 0:51:15-0:51:17 the box 5-6 m away ('PICK UP'); 0:51:19-0:51:20 facing W in a dark teal corridor, tall windows on the left (S), black office chairs ahead, A CASHOUT 11 m ahead-right: the S9 / S2 corridor look (repeats in both blocks [you]). at = 69 m (1056 u) at 175 from the 0:50:04 spot, 17.5 m from S9, inside the ~19 m allowance. Cross-checks: S9 from the spot = 76 m at 157 (distance PASS, bearing 18 deg off: borderline FAIL, and x of the spot is only known to ±40 m); S2 = 114 m at 128: FAIL from the Museum. S2 fits only if this gold building is the Art Gallery's south side (from ~(1900, 2380) S2 is ~70 m at ~176): ruled out by the route, not a reading: from the Campus NW box (~450, 4290) to gold rooms in 16 s is ~63 m to the Museum, ~95 m to the Art Gallery. Light-blue pigeonholes and office desks with black chairs match S9's entry [mine there]. The red bench room fits map.md's 'red-lit building north of the Library west block' [mine]. Runner-up S2 (the twin corridor in the east block). The borderline bearing FAIL caps this: zone only (Library west block by the route; S9 vs a new spot ~24 m W of it, at the block's SW corner, can't be told apart from this anchor)."
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "t": 5754,
+  "station": "17",
+  "runner_up": "13",
+  "at": [
+   4075,
+   2503
+  ],
+  "player": {
+   "t": "1:35:14",
+   "x": 3930,
+   "y": 2420,
+   "facing": "ENE (~60°)",
+   "zone": "Orbit Homes (north end)",
+   "anchor": "assumed: high roof SE of the white tunnel (tunnel close on the left, orange THE FINALS road lettering ahead); no user-linked spot from this side"
+  },
+  "why": "Same cashout? No linked event (Attack 5690–5753 then Team Stole at 5754, Complete 5810 = 5690+120, so the enemy's cashout we stole; Attack unlinked). Look first: Orbit Homes north end [you: 'its north end is the houses next to the white tunnel']: 1:35:14 (−40) on a roof facing ~60° with the long white tunnel right on the left and the orange 'THE F…' road lettering ahead, houses below, CASHOUT B 19 m straight ahead and below; 1:35:19 (−35) inside an upstairs orange bedroom (bed, lamps, sloped wall), facing ~240°, the box 8 m away; 1:35:29 (−25) a yard with a white picket fence and a brick house, Eden Dome's mast WSW ahead, B 10 m up-right; 1:35:54 (+0) by a brick wall facing ~66°, B 7 m above; 1:35:59–1:36:04 (+5/+10) at the box in an orange room with a broken wall; 1:36:14 (+20) wood-panelled room with diamond-pane windows, B 19 m. So the box is upstairs in a north Orbit Homes house (the stolen box, ≤ 8 m at −35 s). Placement: anchor assumed (the tunnel is a long structure, no confirmed spot), the B 19 m at ~60° from it gives at (4075, 2503), ~5 m from S17 (4102, 2468) and ~30 m from S13 (3885, 2264). Cross-check: −25 s B 10 m NW-up from a yard and +0 B 7 m NE-up both put us beside the house, consistent but not placed independently (no PASS/FAIL possible). S13's [mine] room (orange walls, wood, lattice windows, attic) fits the +20 room as well as S17's brick house fits the walls outside, so the room doesn't decide; distance from an assumed spot does, weakly. Runner-up S13 (34 m away; would need us ~30 m further SW, away from the tunnel). Guess."
+ },
+ {
+  "t": 5879,
+  "station": "2",
+  "runner_up": "none",
+  "at": [
+   2324,
+   2001
+  ],
+  "player": {
+   "t": "1:37:59",
+   "x": 2324,
+   "y": 2001,
+   "facing": "SW (~227°)",
+   "zone": "Astral Port east / the walkway to Eden Dome (not sure)",
+   "anchor": "assumed: no landmark placed; spot from marker A read 207 m at ~254° at 1:35:19 from the north Orbit Homes house of the 5754 Defend (itself assumed, ±30 m), × 8.8 u/m; at +0 the box is ~2 m ahead so player ≈ station"
+  },
+  "why": "Same cashout? No: Team Started Cashout 5879 (we carried Vault 2's box, opened 5840), stolen 5903; nothing linked. At the box at the start: 1:37:59 (+0) the yellow station with marker A right in front (~2 m), facing ~227°, in an orange-walled lounge with a big white 'A'-logo wall, triangle floor print, orange planters, grey sofas and white oval tables (1:37:54). Approach: 1:37:19 (−40) red maze-pattern floor corridor, motion-blurred (moving fast, not used to place); 1:37:24 (−35) grey hall with a 'B3' sign and a departures board, A 12 m ahead-left facing N; 1:37:29 'C3' sign; 1:37:34–39 (−25/−20) a curved white balcony facing ~120°, a tall ringed column with light beams ahead-left and an orange court with a small goal beyond, A 18 m pinned right; 1:38:04 (+5) 'COMETA' wall lettering and 'C3'; 1:38:19 (+20) an outdoor orange deck facing ~142°, arena stands ahead, A 18 m below. Zone by look: not sure. Red maze corridors are S20's dome ring [mine], 'C3' signs were seen at S9 [mine], COMETA lettering repeats map-wide (map.md: weak). Geometry: the only usable distance is A = 198–207 m at ~250–254° during the 5754 Defend (1:35:19, 1:35:54), assuming the same A letter (no cashout at A ended in between). Cross-checks per icon from that spot: S2 (2015, 1949) bearing 255° PASS, distance needs 10.3 u/m (+17 % on 8.8) borderline FAIL; S9 bearing 264° (10° off), 11.1 u/m (+26 %) FAIL; S6 11.8 u/m FAIL; S19 bearing 240° (14° off), 11.3 FAIL; S20 5.9 u/m FAIL. At 8.8 the spot is (2324, 2001), 35 m E of S2, near Astral Port's east facade / the walkway to the dome; no icon there. Chained from another unlinked Defend's assumed spot (±25 m more), so the nearest fitting icon is the pick and 'none' at (2324, 2001) the runner-up. S9 next if the C3 / COMETA signs place it. Guess."
+ }
+]

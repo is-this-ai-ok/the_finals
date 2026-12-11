@@ -1,0 +1,56 @@
+[
+ {
+  "t": 10480,
+  "station": "8",
+  "runner_up": "none",
+  "at": [
+   1145,
+   4332
+  ],
+  "player": {
+   "t": "2:55:00",
+   "x": 1145,
+   "y": 3858,
+   "facing": "N",
+   "zone": "Campus",
+   "anchor": "assumed: 31 m S of the A box (worked back from S8); no confirmed landmark in view"
+  },
+  "why": "Foggy Night lighting (scoreboard), everything blue-lit, so the zone looks don't carry over. No linked event in this cashout. At the start we're at the box: 2:54:39 the box on a yellow pillar 5 m ahead beside a white rooftop AC unit with a big fan, open sky; 2:54:40 CASHOUT STARTED, A 4 m left, so this is the station. The other cashout B reads 209 m almost dead ahead with compass ~175 at 2:54:39, so A is the north end of the map and B the south end: A in Campus / the north edge. 2:55:00 facing N, A 31 m dead ahead on a gravel roof, B 170 m bottom band right (behind-right, ~SSE). 2:54:30 heading ~107, A 77 m behind (W), on a gravel roof with satellite dishes: from S3 that spot would be at or past the east edge, from S8 it is Campus's east roofs (fits the gravel-roof Campus look). Cross-checks with B, all from an assumed spot: if B = S2 then A = S8 fits (209 m vs 206 m, bearing 174 vs 165; at 2:55:00 S2 at 162 = behind-right, 177 vs 170 m PASS), A = S3 puts B behind-left (190) FAIL on side; but B's station is not linked, so this is chained. S8's entry (box on a yellow pillar on a blue stairwell landing in a block's opening) is compatible with the narrow walled, open-sky spot at 2:54:40 but not confirmed; S3 (raised walking platform east of Campus) is the runner-up. Translocator used repeatedly (2:54:10-2:54:36), A readings jump. at worked back from the icon. guess"
+ },
+ {
+  "t": 10643,
+  "station": "none",
+  "runner_up": "8",
+  "at": [
+   400,
+   4020
+  ],
+  "player": {
+   "t": "2:57:32",
+   "x": 548,
+   "y": 4500,
+   "facing": "S (~160-180)",
+   "zone": "Campus (NW)",
+   "anchor": "the chrome sphere on its round dais ~12 m ahead (~610, 4330: the map image's only orb, [mine], fits the user's S8 spot [you: commit 10:16:29]); assumed, not a user spot"
+  },
+  "why": "No linked event; a teammate (NotedHint, 9-10 m) plugged in D at 2:57:23 while we stood ~7 m above it on a roof of cubes (vault 4 91 m to the E). Approach: vault 3 in a red-pink hall with pink cloud sculptures and quilted walls (2:56:58-2:57:03), Gateway, then W along a tree-lined dark street with D ahead-right 128 -> 64 m (2:57:07-2:57:11), then a launch / Translocator up to it. 2:57:32-33: facing S (~160-180), the chrome sphere on a round dais on raked gravel ~12 m dead ahead, D's CASHOUT marker 36 m on the right (~+27-44 deg, 190-225), so D ~36 m SSW of a spot N of the sphere: ~(300-450, 3950-4110), the Campus's W / sp25 block. S8 is ~41 m ESE of that spot, the opposite side: FAIL for S8 (bearing ~105 vs ~205, gap from at 49 m > 5 m + 20 % of 36 m). Cross-checks: 2:57:38 facing W, D 19 m ahead; 2:57:43 facing ~230, D 24 m just right: both put D W / SW of the sphere side, PASS. The grey C station reads 190-208 m at ~135-150: from at, S2 is 205 m at 150 (PASS), consistent but C isn't linked. Box on a raised block among cubes on a gravel roof, a tall grid wall to the ENE. at from the player and the marker, not from an icon. none (new station, Campus W), runner-up S8; anchor only [mine]: guess"
+ },
+ {
+  "t": 10803,
+  "station": "4",
+  "runner_up": "6",
+  "at": [
+   390,
+   3090
+  ],
+  "player": {
+   "t": "3:00:58",
+   "x": 200,
+   "y": 3200,
+   "facing": "SE (~137)",
+   "zone": "Museum (outside its W facade)",
+   "anchor": "assumed: outside a tall pink-framed glass facade with gold-lit halls behind it on the left, read as the Museum's west corridor seen from outside (S4's corridor [you: Perzzon 7:11:14] from the other side); after the 3:00:57 Gateway"
+  },
+  "why": "No linked event; BlueDawn carried vault 5's box and plugged in B at 3:00:03 while we were a floor below. Zone by look: gold / mustard exhibition halls with track lighting, glass cases, an animal (deer) diorama on rocks, big white lettering on a wall, wide stairs with black railings (3:00:03-3:00:36): the Museum's gold look [you: Perzzon 7:17:29], not Work Space (no wood beams, desks or blue-grid skylight). Approach: E along a tree-lined street (2:59:58, heading ~95, gold-lit windows on the right), over a purple void grid heading ~120 (3:00:00), straight into the halls with B 12-17 m above (3:00:03, heading ~50; 2:59:59 26 m): we came in from the N, so the north half (S4 or S6), not S1 (SW, whale skeleton, not seen). 3:00:58 (after a Gateway at 3:00:57): outside, facing ~137 along a tall glass facade on the left with gold-lit halls behind, B 14 m ahead-left and high; a building on the left (E) when facing S fits the Museum's W side = the west corridor (S4), not S6's NE office. Cross-check, chained on an unlinked station: the other cashout A at 3:01:00 reads 150 m at ~52 deg; if A = S3, from S4 it is 159 m at 57 deg (PASS), from S6 121 m at 47 deg (19 % short, FAIL). S6's entry (yellow-lit office behind dark glass, approached from the N) also fits the look, so S6 is the runner-up. at worked back near S4 from an assumed spot. zone only (Museum sure by the user's gold-hall tell), leaning S4"
+ }
+]

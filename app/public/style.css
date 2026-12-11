@@ -566,6 +566,11 @@ body[data-view="stations"] .vod-head, body[data-view="stations"] #vod-new { disp
 
 /* Shorts tab: the Short ideas, each with its clips and screenshots in order. */
 .si-list { margin-bottom: 26px; }
+.si-tabs { display: flex; gap: 2px; margin: 14px 0 6px; }
+.si-tabs button { padding: 4px 12px; border: 0; border-bottom: 2px solid transparent; border-radius: 0; background: transparent;
+  font: 700 14px var(--fx-font); letter-spacing: .08em; text-transform: uppercase; color: var(--fx-muted); }
+.si-tabs button:hover { color: #fff; }
+.si-tabs button.active { color: #fff; border-bottom-color: var(--accent); }
 .pk-match.si-idea { grid-template-columns: 112px 1fr 140px; align-items: start; cursor: default; }
 .pk-match.si-idea:hover { background: var(--fx-row); }
 .si-idea.active { border-left-color: var(--accent); }

@@ -1,0 +1,6 @@
+{
+  "subject": { "image": "shorts/image/Cashout_Station_HD.png", "height": 1150, "shift": -50, "rotate": 0 },
+  "background": { "image": "shorts/image/Fortune_Stadium_Standard_Issue_Sunny_day.png", "blur": 8 },
+  "lines": [{ "text": "*Fortune", "size": 215 }, { "text": "*Stadium", "size": 215 }, { "text": "Positioning", "size": 150 }, { "text": "Guide", "size": 150 }],
+  "label": "Sector 4"
+}

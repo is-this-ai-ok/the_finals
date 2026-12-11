@@ -1,0 +1,4 @@
+[{"t": 3493, "station": "2", "runner_up": "none", "at": [1307, 2090],
+  "player": {"t": "0:58:13", "x": 1307, "y": 2090, "facing": "?", "zone": "Open Office",
+             "anchor": "not placed from frames; at the box by the chain (assumed), worked back from S2, linked by the user on this cashout's 3590 Defend [you: Mato 0:59:34]"},
+  "why": "Same cashout: Team Started Cashout 3493 (0:58:13), stolen 3535, Cashout Attack 'after steal' 3535-3590, Team Stole a Cashout 3590, Cashout Complete 3623 = 3493 + 130 s exactly (Round 1). The user linked this chain's 3590 Defend to S2 (1307, 2090), Open Office [you: Mato 0:59:34, 'jumping into open office' at ~(1751, 1815)]. Frames not examined; at worked back from the icon by the chain rule. sure"}]

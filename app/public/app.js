@@ -4035,6 +4035,8 @@ function createShortIdea(station = null) {
   if (!title) return null;
   const idea = { id: newId(), title, map: state.currentId, ...(station && { poi: station.id }), made: new Date().toLocaleDateString('sv'), items: [] };
   shortIdeas().push(idea);
+  ideaTab.tab = 'ideas'; // where the new one shows
+  localStorage.setItem('shortIdeasTab', 'ideas');
   scheduleSave();
   setActiveIdea(idea.id);
   return idea;
@@ -4216,9 +4218,19 @@ function renderStationShorts(p) {
   el.appendChild(add);
 }
 
+// Which Short ideas the Shorts tab lists (this device): 'ideas' (not made yet) or 'created'.
+const ideaTab = { tab: localStorage.getItem('shortIdeasTab') === 'created' ? 'created' : 'ideas' };
+function setIdeaTab(tab) {
+  ideaTab.tab = tab;
+  localStorage.setItem('shortIdeasTab', tab);
+  renderShorts();
+}
+
 // The Shorts tab: each Short idea with its clips and screenshots, in order.
 function renderShortIdeas() {
-  const ideas = [...shortIdeas()].reverse();
+  const all = [...shortIdeas()].reverse();
+  const created = all.filter((s) => s.shortCreated);
+  const ideas = ideaTab.tab === 'created' ? created : all.filter((s) => !s.shortCreated);
   if (sp.mode && !ideas.includes(sp.idea)) spStop(); // deleted
   if (sp.mode === 'all') {
     // Clips moved or removed while playing: the playing one keeps playing.
@@ -4226,7 +4238,11 @@ function renderShortIdeas() {
     if (at < 0) spStop();
     else Object.assign(sp, { queue: sp.idea.items.filter((x) => x.kind === 'clip'), at });
   }
-  $('si-count').textContent = plural(ideas.length, 'Short idea');
+  for (const b of $('si-tabs').querySelectorAll('[data-tab]')) {
+    b.classList.toggle('active', b.dataset.tab === ideaTab.tab);
+    b.textContent = b.dataset.tab === 'created' ? `Created (${created.length})` : `Short ideas (${all.length - created.length})`;
+    b.onclick = () => setIdeaTab(b.dataset.tab);
+  }
   const rows = $('si-list');
   rows.innerHTML = '';
   for (const idea of ideas) rows.appendChild(shortIdeaRow(idea));
@@ -4234,7 +4250,8 @@ function renderShortIdeas() {
   if (!ideas.length) {
     const empty = document.createElement('div');
     empty.className = 'fx-empty';
-    empty.textContent = 'No Short ideas yet: make one here, or from a station in Stations.';
+    empty.textContent = ideaTab.tab === 'created' ? 'No Short created yet: mark an idea created once its Short is made.'
+      : 'No Short ideas yet: make one here, or from a station in Stations.';
     rows.appendChild(empty);
   }
 }

@@ -1,0 +1,38 @@
+[
+ {
+  "t": 1764,
+  "station": "2",
+  "runner_up": "10",
+  "at": [
+   1400,
+   4240
+  ],
+  "player": {
+   "t": "0:29:24",
+   "x": 1400,
+   "y": 4240,
+   "facing": "SW (225)",
+   "zone": "Research Facility",
+   "anchor": "assumed: at the box (B 3 m, STEAL at 0:29:04), placed from the LABORATORY 102 sign seen 0:29:50 [you: Appoh 3:44:08, Perzzon 4:35:08 (S2)] and the A-marker projection; not a placed landmark"
+  },
+  "why": "Same cashout: none linked (Attack 1713-1764 unlinked, steal at 1764, Complete 1833 = start+69 fits a steal). At the box at the start: B marker 3 m, box in hand at 0:29:04 (-20 s) in a smashed white VAIIYA office with desks. Look: white VAIIYA interiors throughout; +10 s (0:29:34) a white SECTOR 03 / 03 pillar by a wide stairwell, B 22 m behind-right; +25 s giant wall numbers 3 and 2; +26 s (0:29:50) a LABORATORY 102 sign on a corridor wall ~20 m from the box, matching S2's entry (lab sign 15-23 m from the box, SECTOR 03 stairwell, giant 3). The SECTOR / wall-number signs repeat (map.md Mistakes) and the lab sign was once read near S15 [mine], so the sign alone isn't proof. Geometry cross-check (scale 14 from map.md, script 10.7 not used): marker A (another cashout) read 217-225 m at bearing ~150 (on screen 0:29:34 at heading ~171, ~20 deg left; pinned right facing 75, pinned left facing 225). From S2: S11 208 m at 151 deg PASS (6 %), S6 224 m at 143 PASS. From S10: S11 205 m at 142 PASS, S3 208 m at 160 PASS. From S15: S11 167 m FAIL, S6 182 m FAIL -> S15 out. From S12 / S1 / S9 a station 220 m SSE is off the map -> out. Respawn at 0:28:32: B ~109 m to the NNE (on screen at heading 47), A 177 m; for S2 that puts the spawn by sp27 (896, 2898), A=S11 168 m PASS; for S10 by sp1, A=S11 183 m PASS: both fit, so S2 vs S10 rests on the lab sign. at worked back from the S2 icon nudged toward the A projection (1289, 4325, chained on unlinked A, +-25 m). Runner-up S10 (same geometry, giant 1/2 wall numbers in its entry). zone only."
+ },
+ {
+  "t": 1960,
+  "station": "16",
+  "runner_up": "3",
+  "at": [
+   1519,
+   1427
+  ],
+  "player": {
+   "t": "0:32:40",
+   "x": 1519,
+   "y": 1427,
+   "facing": "E (96)",
+   "zone": "Apartments (assumed)",
+   "anchor": "assumed: at the box (C 2 m, STEAL prompt at 0:32:40); spot projected back from marker A (95 m at ~78 deg) taken as S11, an unlinked station: chained, +-25 m"
+  },
+  "why": "Same cashout: none linked (Attack 1895-1960 unlinked; steal at 1960, Complete 2014 = start+54 fits a steal). At the box at the start: C 2 m with STEAL. Look: pink / blue neon south. -30 s (0:32:10) facing W (278) along a white-tiled pink-lit walkway with the 遊戯場 sign to the NW, C 26 m to the S-ish; -15 s (0:32:25) a lavender rooftop with ゲームセンター / エヌ・エス / 記憶の海に signs ahead (SE), C 13 m behind-left (N-NE); -10 s (0:32:30) down a blue stairwell, C 13 m E; box in a blue-lit room under a ceiling with a window onto a glowing blue grid facade, +30 s a 記憶を発見 vertical neon sign outside. The signs repeat over the Arcade and the Apartments (map.md zone table), so the zone is from the look + geometry, not sure. Marker A (another cashout): 107 m at ~80 deg at -10 s, 95 m at ~78 deg at 0:32:40 (on screen 135 px left at heading 96), pinned left at heading 218 (+10 s) PASS for an ENE bearing. Station pairs ~95 m at ~70-80 deg: S16->S11 102 m at 71 deg (15.0 u/m, 7 %) PASS; S3->S6 100 m at 68 deg (14.7 u/m, 5 %) PASS; S5->S11 102 m at 63 deg PASS (bearing 15 deg off); S4->S13 107 m at 69 deg (11 %, borderline; S4's Bathhouse is north of the border-street look seen here and the -30 s view facing W had the Arcade signs NW, which doesn't fit the Bathhouse); S7->(no station) FAIL, S8->(no station) FAIL. So S16 or S3, separated only by which station A is (unknown). Close-box check: the box is indoors, reached down a stairwell from the roof, while S16's entry says 'on top of apartments roof' [you: lycommit 2:16:56] -> a mismatch, which weakens S16 (S5, 13 m away and with no Defends, may be the lower level). Anchor assumed, so no 'none'. at projected from A=S11 (17 m from S16); with A=S6 the spot is (2011, 1468), 21 m from S3. guess."
+ }
+]

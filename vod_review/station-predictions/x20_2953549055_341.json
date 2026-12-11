@@ -1,0 +1,56 @@
+[
+ {
+  "t": 389,
+  "station": "16",
+  "runner_up": "7",
+  "at": [
+   1475,
+   1205
+  ],
+  "player": {
+   "t": "0:06:36.5",
+   "x": 1470,
+   "y": 1140,
+   "facing": "N",
+   "zone": "Apartments (roof)",
+   "anchor": "assumed: bearings to the big pink 回路の迷路 sign (~278°, its spot ~(735, 1362) is [mine]) and the 意識の接続に失敗 sign (~40°; the user saw it due E from (1591, 1340) [you: lycommit 2:16:56]); a 'NEKO ... APARTMENTS' sign close on the right at 0:06:44"
+  },
+  "why": "Teammate FundedPeak plugged in (TEAM STARTED CASHOUT 0:06:29, Complete 0:08:39 = +130). Route: white VAIIYA interiors (0:05:54-0:06:19), a blue-tiled stairwell at 0:06:29 heading ~195 with the A CASHOUT $8000 marker 49 m slightly left, then up onto lavender neon rooftops; 48->42->21->12 m in 0:06:30-0:06:33 (zipline / jump pad, height in the reading). 0:06:34 facing NW: big 回路の迷路 sign on the left (W), 'エヌ・エス' above, box 14 m ahead-right below; 0:06:36.5 facing N: round 回路の迷路/発見 sign ahead, 意識の接続に失敗 to the NE, box 8 m straight below on a lavender roof with AC units; 0:06:44 facing NNE: 'NEKO APARTMENTS' sign on the right, box 8 m below-left. The view looks like the user's S7 photo (lycommit 9:33:33) AND S16's (2:16:56): map.md flags these signs as repeating, so they can't make it likely. What favours S16: from the Arcade (S7) the 意識 sign would be to the N, not ~40° with the 回路 sign due W; the bearings fit only east of the 回路 sign at y ~1200-1300, i.e. the Apartments' west roof; the NEKO APARTMENTS sign beside us. at = 5 m N of the 0:06:36.5 spot, which itself rests on assumed sign bearings, so the at is close to S16 by construction (gap ~5 m). S5 (13 m SE, ground) possible too. Runner-up S7 (Arcade roof room, the twin view). Confidence: guess."
+ },
+ {
+  "t": 626,
+  "station": "6",
+  "runner_up": "11",
+  "at": [
+   3270,
+   1860
+  ],
+  "player": {
+   "t": "0:10:06",
+   "x": 3050,
+   "y": 2080,
+   "facing": "SE",
+   "zone": "Cybercafe",
+   "anchor": "assumed: beside a wall of glowing CRT monitors, taken for the Cybercafe's NE CRT-monitor room [you: Appoh 3:38:30 (3102, 2128)]; CRT stacks also stand by S6 itself [you: lycommit 2:26:06], so the copy isn't proven"
+  },
+  "why": "Team Stole a Cashout at 0:10:26 with the box in hand (STEAL prompt, 2 m) in a teal-lit office: desks, chairs, ceiling light panels, white walls (0:10:21-0:10:26), like the blue office rooms by S6 [data: lycommit 2:26:03; you: lycommit 2:13:57 photo]. Complete 0:11:22 = an enemy cashout started ~0:09:12 (not linked). Approach: outside by the 意識の接続に失敗 / シー・エヌ signs (0:09:12), D CASHOUT $12000 37 m at ~120 facing S (0:09:24), a balcony over a room with walls of glowing CRT monitors and plants (0:09:36, box 13 m), teal stairs (0:09:48, 23 m at ~115), 0:10:06 facing ~125 past a CRT wall with the box 22 m ahead slightly right -> at = 22 m x 14 u/m at ~135 from the assumed CRT-room spot, 12 m from S6 (3321, 1699), ~9 m from its old east icon. 0:10:14 heading ~200 box 12 m ahead down a teal office corridor; 0:10:21 heading ~225, 2 m. Zone Cybercafe from the CRT walls [you: zone table]. Runner-up S11 (Cybercafe west, ~34 m SW of the CRT room): the final approach heading 200-225 could also fit it if the 0:10:06 spot is wrong. Scale 14 (map.md; script 10.7 from short readings). Confidence: zone only."
+ },
+ {
+  "t": 785,
+  "station": "7",
+  "runner_up": "8",
+  "at": [
+   710,
+   1290
+  ],
+  "player": {
+   "t": "0:13:00",
+   "x": 715,
+   "y": 1305,
+   "facing": "S",
+   "zone": "Arcade (rooftops)",
+   "anchor": "assumed: none placed; the spot is worked back from the S7 icon (box 1 m ahead facing S). Zone from blue grid-lit walls [you: Perzzon 4:13:53, Arcade rooftop]"
+  },
+  "why": "Enemy cashout (Attack 0:12:24 near the station, Complete 0:14:36 = start ~0:12:26 + 130); we stole it at 0:13:05 and died seconds later. 0:12:25-0:12:50 heading W (compass 265-275) from the east, the A CASHOUT $18000 marker 30-36 m (0:12:25-0:12:30) -> 14 m (0:12:40) -> 10 m (0:12:45-0:12:50) ahead to the W, winching up past the big pink 3D 'ゲームセンター' lettering (0:12:35) into a canyon of blue grid-lit walls; 0:12:56 the box 17 m below in that canyon, 0:13:00 facing S on a purple roof ledge with blue grid walls, the box 1 m ahead (STEAL). The box seems knocked about (0:13:10: 6 m from the spectated teammate in a dark alley with plants), so its spot isn't the icon's. Blue / pink grid-lit walls are the Arcade's look [you: Perzzon 4:13:53, 4:24:54]; ゲームセンター is an Arcade roof sign but map.md says these signs are seen from other zones, and the route from the Cybercafe (previous cashout, 0:11:22) westward fits the Arcade. No placed anchor, so S7 vs S8 (Arcade NE, 0 Defends) can't be split by distance: S7 by its prior (4 Defends, a roof room on the Arcade's grid-lit roofs). 'at' worked back from the icon. Confidence: guess."
+ }
+]

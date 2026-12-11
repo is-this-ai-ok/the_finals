@@ -1,0 +1,38 @@
+[
+ {
+  "t": 6649,
+  "station": "2",
+  "runner_up": "9",
+  "at": [
+   2156,
+   1569
+  ],
+  "player": {
+   "t": "1:50:29",
+   "x": 2170,
+   "y": 1540,
+   "facing": "NW",
+   "zone": "Residential [VAIIYA]",
+   "anchor": "assumed: the box's room look only, no landmark placed; spot worked back from the icon"
+  },
+  "why": "Steal of a cashout we attacked from 6624; Complete 6752. 1:50:19 (-30 s): indoors, a white room with a black wall lettered 'Real Fruit But Better', a 'trentia' wall sign, green-framed doors and a green floor band; B marker 16 m (CASHOUT marker). 1:50:29 (-20 s): the yellow box 3 m ahead with the STEAL prompt, facing ~322; then died and was revived beside it (1:50:39, 'THE FINALS ARENA BOX' panels, B 10 m); at the start (1:50:49) the box 12 m below through a hole in the goo-covered floor. Same box all along, so the station is this room. 'Real Fruit' decor is at both S2 (commit 7:25:17, [mine]: white room with lime-green floor tape) and S9 (Perzzon 0:27:10 frame: a 'Real Fruit ... Anytime' poster, grey floor, no green tape). The lime-green floor band matches S2's entry better. 1:50:14 (-35 s): white tanks on a steel frame (S9's [mine] tell), but the box was 33 m to the W of there, so those tanks don't put the box at S9. No confirmed anchor; S2 and S9 are 9 m apart and the frames don't place me well enough to tell them apart by distance. A at ~207 m on a bearing of ~340 fits a Chapel or Apartments station from here (rough). Zone fairly clear (Residential), station from the room look ([mine] entries): zone only."
+ },
+ {
+  "t": 6801,
+  "station": "5",
+  "runner_up": "8",
+  "at": [
+   930,
+   3242
+  ],
+  "player": {
+   "t": "1:54:11",
+   "x": 890,
+   "y": 3242,
+   "facing": "E",
+   "zone": "Apartments",
+   "anchor": "assumed: zone look only; spot worked back from the icon (box 4 m ahead facing E)"
+  },
+  "why": "Team Started Cashout 6801, Complete 6932 (131 s): our own new cashout, D marker; not the 6649 box. Approach: a vault opened at ~1:53:00 in a plaza with an octagonal vault kiosk and a 'TERRAZZA' sign (1:52:56-1:53:01, D 103 then 90 m); heading W at 1:53:06 across a lamp-lit plaza; at 1:53:16 (-5 s) climbing an ochre wall, heading ~325, D 36 m on the far left (W). At the start (1:53:21) facing S beside a huge yellow wall with white 'THE FINALS' lettering, D 12 m pinned right (W). 1:53:26: heading ~44, D 11 m ahead through a brick-framed doorway into a room with terracotta floor tiles; 1:53:31: on a maroon roof with ochre parapets and two satellite dishes, D 7 m below at ~65. 1:54:11 (+50): facing E, the box knocked onto its side 4 m ahead on the maroon roof, white tanks in cages and a cylinder tank by an ochre building with an arched door, 'NALS' lettering on a wall to the left. 1:54:31 (+70): heading ~40, a church bell tower ahead-right (~57), D 23 m behind-left. That fits Apartments' look: yellow walls with white THE FINALS lettering, red roofs with yellow parapets [you: commit 7:27:31, Perzzon 0:18:01]. The arched-door building with tanks on its roof is like S5's BAR building, but no 'BAR' lettering was read. But the lettering wall repeats (Town Center has one too, map.md), and Town Center (orange roofs, gas tanks, bell towers, [mine]) has no icon, so this could be a new station east of Apartments. No confirmed anchor, so no 'none'. The church tower's bearing at +70 (~57 from ~23 m NE of the box) fits S5 better than S8 (about 55 against 86, using a rough tower spot of about (1700, 3850) [mine]). S5 also has more prior Defends (2 against 1). Runner-up S8 (31 m NNW); 'none' in Town Center is the third option. guess."
+ }
+]

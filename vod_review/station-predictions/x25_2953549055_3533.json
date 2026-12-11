@@ -1,0 +1,56 @@
+[
+ {
+  "t": 3693,
+  "station": "21",
+  "runner_up": "3",
+  "at": [
+   2195,
+   3110
+  ],
+  "player": {
+   "t": "1:01:16",
+   "x": 2150,
+   "y": 2850,
+   "facing": "N",
+   "zone": "Fremont Street",
+   "anchor": "under the Fremont canopy (yellow canopy panels, ELIMINATION banner arch, POP POUR PERFORM pillar banners, red-white striped walls) [you: the canopy is Fremont's; x along the strip assumed]"
+  },
+  "why": "Revived (statue) on Fremont at ~1:01:13 (A 49 m); 1:01:16 under the canopy facing the north side, A ahead-left in the building; 1:01:20 facing ~345 at a red-white striped facade with a RISK. FIREPOWER. print and a red door, A 26 m; 1:01:23 inside, heading ~57, A 12 m above; 1:01:28 heading 225, the box (yellow THE FINALS crate) 3 m right, FunLoss plugs in. Inside: dark hall, red neon floor line, red doors, Alfa Acta logo, a 'SECTOR 3' sign beside the box (1:01:38), MINIMIZE RISK MAXIMIZE FIREPOWER mural and red stairs (1:01:43). Matches S21's entry (indoors in the building right on Fremont at Eastwood's SW, red doors, dark floors, SECTOR 3 sign) [you: 2026-12-09 'inside the white-wall, red-roof building']. S3's hall has the same red neon / MINIMIZE RISK / SECTOR 3 look (repeated decor, map.md To check) but is ~60 m N of Fremont, too far for a box 26-49 m from a Fremont spot: runner-up. S6 (canopy ledge, outdoors) doesn't fit the indoor box. Anchor assumed (x along Fremont not fixed), at worked roughly from the 26 m reading and close to the icon. likely"
+ },
+ {
+  "t": 3793,
+  "station": "21",
+  "runner_up": "3",
+  "at": [
+   2195,
+   3110
+  ],
+  "player": {
+   "t": "1:03:18",
+   "x": 2190,
+   "y": 3110,
+   "facing": "ESE",
+   "zone": "Eastwood District",
+   "anchor": "on the roof above the box, 16 m below through a hole; same building as 1:01:33 (assumed, from the 1:01:16 Fremont spot)"
+  },
+  "why": "Same cashout as 1:01:33: our Team Started Cashout 3693, stolen 3779, our steal back 3793, and the enemy's completion at 3813 = 3693 + 120 (Final). Neither event is linked, so this rests on the 1:01:33 pick. The frames from 1:02:33 to 1:03:13 stay in the same dark red building (MINIMIZE RISK mural, red stairs, SECTOR 3 sign). At 1:03:18 we're on a concrete roof facing ~115 (a red 'PHARMACY 24 HR' building ahead-left) with the box 16 m below through a blasted hole. Matches S21 (indoors in the building on Fremont at Eastwood's SW). Runner-up S3, the building with the same look. likely only if 1:01:33 is right; guess otherwise."
+ },
+ {
+  "t": 3929,
+  "station": "10",
+  "runner_up": "none",
+  "at": [
+   530,
+   1895
+  ],
+  "player": {
+   "t": "1:05:03",
+   "x": 720,
+   "y": 2080,
+   "facing": "SW (~225)",
+   "zone": "Argon District",
+   "anchor": "on a yellow roof beside a big black OZE / OSP floor print, assumed to be the NW print (600, 2009) on the map image [mine; two other OZE prints in Argon: east (1578, 1893), south (1169, 1374)]"
+  },
+  "why": "Look: Argon (yellow roofs with black lanes, OZE prints [you: Argon zone entry]). 1:04:54 heading ~235, B 45 m ahead (the enemy carrier plugged in there, their start 3898). 1:05:03 heading ~225, B 19 m over the print; 1:05:04 heading ~250, B 19 m slightly left; 1:05:14 heading 255, B 18 m; 1:05:19 heading ~205, B 13 m below; 1:05:24 at the box (STEAL, 2 m), facing N. The box sits in a yellow hall with OSPUZE logos, POP POUR PERFORM wall text, big black floor letters and an EXIT sign. From the NW print, 19 m (x14 u/m) at ~240 puts the box at ~(530, 1895), 9 m from S10 (the hall with POP POUR PERFORM lettering beside the box [you: commit 2:36:23]). Twins: the east OZE print gives ~(1390, 1800), no icon within 35 m: runner-up 'none' there. The OZE lettering read upright facing ~250 at 1:05:04 and the long view W over lower yellow roofs at 1:05:14 fit the east print a little better, by my reading of the map image. The south print gives S1 / S12 (~12 m), but the south edge and the S1 photo's ENGIMO pillar weren't seen close. Anchor not confirmed: guess"
+ }
+]

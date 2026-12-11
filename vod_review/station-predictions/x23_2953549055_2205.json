@@ -1,0 +1,56 @@
+[
+ {
+  "t": 2295,
+  "station": "15",
+  "runner_up": "2",
+  "at": [
+   2900,
+   1625
+  ],
+  "player": {
+   "t": "0:38:40",
+   "x": 2830,
+   "y": 1640,
+   "facing": "ESE",
+   "zone": "Glamor District",
+   "anchor": "the walkable MINIMIZE RISK / MAXIMIZE FIREPOWER floor print on Glamor's south roof, at the '...WER' end of FIREPOWER (map image; the roof itself [mine], S2 entries [you: commit 2:31:04, 2:43:04]); assumed"
+  },
+  "why": "Redeploy at 0:37:35-0:37:50, landed on a steel-mesh deck at 0:37:55 (B ahead), then an AC-fan roof facing N at 0:38:00 with B 38 m ahead and below (on a sand-covered court with curved lines, palms beyond). 0:38:05 B 11 m ahead in a lane between beige walls; 0:38:20 B 8 m below through a blasted roof; 0:38:25 facing SW: the white building with red ledges, the red Alla acia banner tower and LAS VEGAS STADIUM lettering beyond (map.md S2: Alla acia tower just beyond Glamor's south edge). 0:38:35 facing S on the big black floor print ('RISK.', 'FIRE'); 0:38:40 facing ~122 deg, box 5 m ahead-left, outdoors beside an AC unit, next to the '...WER' letters of FIREPOWER. Print's E end on the image ~(2800-2870, 1646); box ~5 m E of it -> at (2900, 1625): S15 (2948, 1577) ~4-5 m (PASS within 5 m + 20 %), S2 (2945, 1364) ~18 m (FAIL for the 5 m reading). Cross-check 0:38:00: B 38 m N puts the AC roof at y~1070-1130, on the stadium edge south of Glamor's polygon (the redeploy landing): consistent with Glamor's south edge, not a precise check. Box outdoors on the roof, not in S2's red-neon catwalk room. Anchor is a map-image print (assumed, possible copies elsewhere), but the marker is 5 m in the placing frame. Runner-up S2. Likely."
+ },
+ {
+  "t": 2494,
+  "station": "5",
+  "runner_up": "none",
+  "at": [
+   2250,
+   4390
+  ],
+  "player": {
+   "t": "0:40:59",
+   "x": 2850,
+   "y": 4220,
+   "facing": "W (283)",
+   "zone": "Parking",
+   "anchor": "inside the Parking garage (red track-lane floor under a concrete deck) plus the north map-edge barrier ahead-right facing WNW at 0:41:29; assumed"
+  },
+  "why": "Our steal (0:41:34) of another team's D. 0:40:59 facing ~283 inside a concrete-decked garage with red running-track lanes, D 43 m ahead (~287). 0:41:09 facing W in the same structure, D 17 m at ~310; 0:41:24 facing ~290, D 20 m ahead out of an opening. 0:41:29 facing ~296: the out-of-bounds grid wall ahead-right with palms and street lamps beyond it, D 5 m to the left: the box is at the map edge, and facing WNW with the wall running E-W ahead-right that is the north edge (y ~4487). 0:41:34 steal, box 1 m beside a red pillar, palms; 0:41:39 the box on a red sloped edge right by the grid wall; 0:41:49 box 5 m on a red running-track roof with curved lanes beside a red 'Alfa COVE' wall; 0:42:44 facing N, D 21 m ahead past a low wall, palms and lamps beyond; 0:43:04 facing S over a mesh lattice roof (Parking's central rectangle on the image, mine). Zone by look: red running-track roof with palms = Parking [you: commit 2:38:47 photo (S5)], but red track roofs repeat in Glamor and Eastwood; the north edge is what puts it in Parking. Spot: box within ~10 m of the north edge; x from the 0:40:59 reading with the player inside the garage (x 2200-3065 on the image) gives x <= ~2460, likely the track's west curve: at (2250, 4390), S5 (2746, 4322) ~34 m E (FAIL against the 43 m reading unless the player was in the block east of the garage), S11 (2634, 4061) ~34 m and not at the edge. Anchor only assumed, so the nearest Parking icon S5 (11 m from the north edge, by the track's curve and the A-logo building) is the pick, with 'none' at the NW of Parking (by the vault 2093, 4279) as runner-up. Guess."
+ },
+ {
+  "t": 2674,
+  "station": "10",
+  "runner_up": "12",
+  "at": [
+   501,
+   2013
+  ],
+  "player": {
+   "t": "0:45:04",
+   "x": 295,
+   "y": 1625,
+   "facing": "NNE (34)",
+   "zone": "Argon District",
+   "anchor": "none: worked back from the S10 icon (A 30 m at ~28 deg); no confirmed landmark in view"
+  },
+  "why": "We plugged in at A at 0:44:34 (+$4,000 started; a vault was opened at 0:43:11, 9 s after the previous Complete). The station is where we were: A 11 m at 0:43:54 (yellow corridor, facing ~134, a 'breathe' wall slogan and a big 'SECTOR 6' sign), 7 m at 0:44:24-0:44:29 (a yellow-lit bar with bottle shelves), and above-left (NE, up) at the start facing ~100. Inside: sand on the floors, slot machines and a DOUBLE JEOPARDY pop-up at 0:44:54, an EXIT sign, black floor lettering under the sand, big windows, a wall with '...UR ...RM.' (POP POUR PERFORM) lettering at 0:44:54 and again beside the box in the free camera at 0:46:04 (A 14 m, yellow corridor with rock-textured walls). Zone: POP POUR PERFORM lettering is printed all over Argon [you: commit 2:36:23, 2:59:29 photos] -> Argon, with yellow interiors; not confirmed by a zone tell beside the box. No landmark places the player: headings only (0:44:54 facing ~323, A 18 m at ~348; 0:45:04 facing ~34, A 30 m at ~28). Pick by the entries: S10's yellow hall has the huge POP POUR PERFORM wall lettering beside the box (map.md; but its 'SECTOR 1' sign ~15 m off doesn't match the SECTOR 6 sign here, both [mine]); runner-up S12 (yellow corridor with an EXIT sign and big black floor letters [mine], 2 Defends; S1 17 m from it). at worked back from the icon. Guess."
+ }
+]
