@@ -52312,7 +52312,19 @@
           "t": 15862,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Nozomi-Citadel.webp"
+          "map": "Nozomi-Citadel.webp",
+          "predicted": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo3lskrur9qh",
+            "why": "Zone only (the area fits; sp3 vs sp29, 11 m apart, is a pick). White VAIIYA corporate buildings with dark towers and a street lamp below (Research Facility's west edge / Connection Center look). At +1 s (9:27) compass N, vault 1 pinned at the centre, 65 m, with its arrow pointing behind us (south); +2 s facing SE onto a zipline down. Route: white VAIIYA offices with \"02\"/\"03\" wall numbers, vault opened at +11 s (9:17), then blue-tiled Bathhouse rooms (+26 s), the neon \"回路の迷路\" street and Arcade roofs, our Team Started Cashout at S7 (linked by you) at +35 s. So the vault is the one just north of the Connection Center, (711, 3089) (the only vault on that line to S7, 128 m), and the spawn ~65 m north of it. sp3 (616, 3824) and sp29 (457, 3804) are both 52-53 m N of that vault (the HUD's 65-70 m ~25 % long: we're on a high ledge, and height counts); lycommit's linked start at sp3 is the prior. Scale 14.2.",
+            "by": "claude",
+            "made": 1797372028790,
+            "runnerUp": "mwv686hf486jz",
+            "at": {
+              "x": 540,
+              "y": 3850
+            }
+          }
         },
         {
           "id": "mx796bn9310975d",
@@ -52509,7 +52521,19 @@
           "t": 16272,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Nozomi-Citadel.webp"
+          "map": "Nozomi-Citadel.webp",
+          "predicted": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwv686hfuytl2",
+            "why": "Likely. Team-wipe respawn (4:30:50-4:31:10 is free camera, TEAM RESPAWNING IN 21...1) onto a pink neon street with orange-leaved trees: the Cybercafe. +0.5 s: our B \"CASHOUT STATION\" 88 m (pinned headline, arrow right: a distance only). +5 s (1:40): compass ~2 (N), B \"CASHOUT $18,000\" ~65 m straight ahead beside the tall black THE FINALS banner (the Operations Center's west side), A pinned at the left edge 162 m. B = S12 (2903, 2875), stolen there at 4:31:51 (+39 s, linked by you): 65 m due S of it is (2903, 1950); 88 m back along the run puts the landing at ~(2880, 1640). A = S9 (711, 2783), the box stolen from us at 4:30:48: from (2900, 1950) it is 164 m at 291, off-screen left: fits. sp14 (2784, 1710) is ~7-11 m from the landing; S12 is 82 m from it. Runner-up sp10 (3312, 1670, Cybercafe east), ~30 m off, S12 90 m at 341.",
+            "by": "claude",
+            "made": 1797372028889,
+            "runnerUp": "mwv686hfvruns",
+            "at": {
+              "x": 2850,
+              "y": 1660
+            }
+          }
         },
         {
           "id": "mx796bn93247685",
