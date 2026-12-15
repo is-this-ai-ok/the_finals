@@ -210,7 +210,7 @@ def stretches(defend, events):
 
 
 def report(key, frames):
-    data = json.load(open(vodlib.DATA))
+    data = vodlib.load_data()
     v = (data.get('vods') or {}).get(key)
     if not v:
         sys.exit(key + ' is not in map-data.json')

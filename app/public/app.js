@@ -66,19 +66,10 @@ function scheduleSave() {
   saveTimer = setTimeout(save, SAVE_DEBOUNCE_MS);
 }
 
-const putJson = (url, body) =>
-  fetch(url, {
-    method: 'PUT',
-    headers: { 'Content-Type': 'application/json', 'X-Data-Rev': String(sync.rev) },
-    body: JSON.stringify(body),
-  });
-
 async function save() {
   saveTimer = null;
   try {
-    const res = await putJson('api/data', state.data);
-    if (!res.ok) throw new Error((await res.json()).error || res.statusText);
-    setSaveState('Saved');
+    await saveDoc('data');
   } catch (e) {
     setSaveState('Save failed: ' + e.message, true);
   }
@@ -98,9 +89,7 @@ function scheduleDrillSave() {
 async function saveDrills() {
   drillSaveTimer = null;
   try {
-    const res = await putJson('api/drills', state.drills);
-    if (!res.ok) throw new Error((await res.json()).error || res.statusText);
-    setSaveState('Saved');
+    await saveDoc('drills');
   } catch (e) {
     setSaveState('Save failed: ' + e.message, true);
   }
@@ -113,6 +102,108 @@ async function flushSaves() {
   await Promise.all([saveTimer && save(), drillSaveTimer && saveDrills()]);
 }
 
+// ------- Working alongside scripts and other tabs
+// The tag-vod scripts (and other tabs, and a pull from GitHub) change the same
+// files while this tab has them open. So a save sends only the edits since the
+// data this tab last got from the server (merge.js: the server applies them to
+// the file as it is now), and every few seconds the tab checks api/rev and, when
+// the files changed, gets them again and merges what changed into its own data.
+// Where both changed the same thing, this tab's edit wins (and says so).
+
+const DOC_URLS = { data: 'api/data', drills: 'api/drills' };
+const docOf = (key) => (key === 'data' ? state.data : state.drills);
+const server = {
+  base: { data: null, drills: null }, // the files as this tab last got / saved them
+  queue: Promise.resolve(),           // one save or refresh at a time
+};
+const serverQueue = (fn) => (server.queue = server.queue.catch(() => {}).then(fn));
+
+const keptNotice = (conflicts, whose) =>
+  conflicts.length && setSaveState(`Kept your change where ${whose} changed it too: ${conflicts[0]}` + (conflicts.length > 1 ? ` (+${conflicts.length - 1} more)` : ''));
+
+const saveDoc = (key) =>
+  serverQueue(async () => {
+    const sent = Merge.clone(docOf(key));
+    const edits = Merge.diff(server.base[key], sent);
+    if (!edits.length) return setSaveState('Saved');
+    const res = await fetch(DOC_URLS[key], {
+      method: 'PATCH',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ rev: sync.rev, edits }),
+    });
+    const r = await res.json();
+    if (!res.ok) throw new Error(r.error || res.statusText);
+    server.base[key] = sent;
+    setSaveState('Saved');
+    keptNotice(r.conflicts, 'a script or another tab');
+    if (r.stale) await refreshNow();
+    else sync.rev = r.rev;
+  });
+
+// Get both files again and merge in what changed since server.base.
+async function refreshNow() {
+  const got = await Promise.all(
+    Object.entries(DOC_URLS).map(async ([key, url]) => {
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(url + ': ' + res.status);
+      return { key, doc: await res.json(), rev: Number(res.headers.get('X-Data-Rev')) };
+    }),
+  );
+  const vodsBefore = Object.keys(state.data.vods || {}).join('\n');
+  let changed = false;
+  const conflicts = [];
+  for (const { key, doc } of got) {
+    const edits = Merge.diff(server.base[key], doc);
+    if (!edits.length) continue;
+    changed = true;
+    conflicts.push(...Merge.apply(docOf(key), edits, { ours: false }).map((c) => c.text));
+    server.base[key] = doc;
+  }
+  sync.rev = Math.min(...got.map((g) => g.rev)); // one changed again in between: refreshed next time
+  keptNotice(conflicts, 'a script or another tab');
+  if (changed) redrawData(Object.keys(state.data.vods || {}).join('\n') !== vodsBefore);
+}
+
+// Typing in a field or dragging an icon: a refresh now would redraw it under the cursor; wait.
+const typing = () => {
+  const el = document.activeElement;
+  return !!el && (el.isContentEditable || el.tagName === 'TEXTAREA' || (el.tagName === 'INPUT' && !['checkbox', 'radio', 'range', 'button'].includes(el.type)));
+};
+
+async function pollServer() {
+  if (hosted() || document.hidden || typing() || state.drag) return;
+  try {
+    const { rev } = await fetch('api/rev').then((r) => r.json());
+    if (rev !== sync.rev) await serverQueue(refreshNow);
+  } catch {} // the server is restarting: next time
+}
+
+function startServerSync() {
+  server.base = { data: Merge.clone(state.data), drills: Merge.clone(state.drills) };
+  setInterval(pollServer, 2000);
+  document.addEventListener('visibilitychange', pollServer);
+}
+
+// Everything showing the data, after a refresh changed it.
+function redrawData(vodsChanged) {
+  const p = state.selectedPoi;
+  if (p && !mapData().pois.includes(p)) Object.assign(state, { selectedPoi: null, selectedChild: null });
+  else if (state.selectedChild && !children(p).includes(state.selectedChild)) state.selectedChild = null;
+  renderMapList();
+  renderPoiList();
+  renderSelected();
+  renderDistance();
+  render();
+  if (state.page === 'drills') renderDrills();
+  if (state.page === 'matches') renderMatches();
+  if (state.page === 'shorts') renderShorts();
+  if (!$('vod-panel').hidden) {
+    if (vodsChanged) refreshVods();
+    renderTsList();
+    renderStationClips();
+  }
+}
+
 // ------- Save button: sync with the repo on GitHub
 // The Mac commits app/data (and the VOD .txt files) and pushes (server.js does
 // the git work). The iPhone, on the GitHub Pages site opened with ?edit, commits
@@ -121,7 +212,7 @@ async function flushSaves() {
 
 const sync = {
   mode: null,       // 'git' (Mac) | 'github' (iPhone) | null
-  rev: 0,           // server's data revision: a save from an older one is refused
+  rev: 0,           // the server's data revision server.base is from (see refreshNow)
   unsynced: false,  // changes GitHub doesn't have yet
   saving: false,
 };
@@ -163,8 +254,8 @@ async function gitSave() {
   if (!res.ok) throw new Error(r.error || res.statusText);
   sync.unsynced = false;
   if (r.pulled) {
-    setSaveState('Saved, with the changes from GitHub. Reloading…');
-    return location.reload();
+    await serverQueue(refreshNow);
+    return setSaveState('Saved, with the changes from GitHub');
   }
   setSaveState(r.pushed ? 'Saved to GitHub' : 'Nothing new to save');
 }
@@ -6409,14 +6500,21 @@ function initVod() {
 // --------------------------------- init -----------------------------------
 
 async function init() {
-  const getJson = (url) => fetch(url).then((r) => (r.ok ? r.json() : Promise.reject(new Error(url + ': ' + r.status))));
+  const revs = [];
+  const getJson = (url) =>
+    fetch(url).then((r) => {
+      if (!r.ok) throw new Error(url + ': ' + r.status);
+      if (r.headers.has('X-Data-Rev')) revs.push(Number(r.headers.get('X-Data-Rev')));
+      return r.json();
+    });
   // Local server first (after getting what the iPhone saved to GitHub); the
   // GitHub Pages build ships static files instead.
   const pull = await fetch('api/pull', { method: 'POST' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
   let [config, data, drills] = await Promise.all([getJson('api/config'), getJson('api/data'), getJson('api/drills')]).catch(() =>
     Promise.all([getJson('config.json'), getJson('map-data.json'), getJson('drills.json').catch(() => ({ version: 1, drills: [] }))]),
   );
-  if (config.git && pull && !pull.off) Object.assign(sync, { mode: 'git', rev: pull.rev, unsynced: pull.unsynced });
+  if (revs.length) sync.rev = Math.min(...revs);
+  if (config.git && pull && !pull.off) Object.assign(sync, { mode: 'git', unsynced: pull.unsynced });
   // The hosted site opened with ?edit (e.g. from the iPhone's Home Screen): edit the repo's data.
   if (config.readOnly && config.github && new URLSearchParams(location.search).has('edit')) {
     gh.repo = config.github;
@@ -6449,6 +6547,7 @@ async function init() {
   state.creators = config.creators || [];
   state.data = data;
   state.drills = drills;
+  if (!hosted()) startServerSync();
   for (const t of [...state.poiTypes, ...state.secondaryTypes]) {
     const img = new Image();
     img.onload = render;

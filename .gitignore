@@ -40,3 +40,6 @@ shorts/*/thumbnail_src/
 # Python
 __pycache__/
 *.pyc
+
+# Lock taken while map-data.json is written (server.js withLock, vod.py data_lock)
+app/data/*.lock

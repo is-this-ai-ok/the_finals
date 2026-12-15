@@ -206,7 +206,7 @@ def map_label(m):
 
 
 def cmd_predict(key, dry, k):
-    data = json.load(open(vodlib.DATA))
+    data = vodlib.load_data()
     v = (data.get('vods') or {}).get(key)
     if not v:
         sys.exit(key + ' is not in map-data.json')
@@ -238,7 +238,7 @@ def cmd_predict(key, dry, k):
 
 
 def cmd_report(key, frames_dir):
-    data = json.load(open(vodlib.DATA))
+    data = vodlib.load_data()
     v = (data.get('vods') or {}).get(key)
     if not v:
         sys.exit(key + ' is not in map-data.json')
@@ -315,7 +315,7 @@ def hms(t):
 
 
 def cmd_evidence(maps, out, photos):
-    data = json.load(open(vodlib.DATA))
+    data = vodlib.load_data()
     stations = station_index(data)
     os.makedirs(out, exist_ok=True)
     by_map = collections.defaultdict(list)
@@ -423,7 +423,7 @@ def defend_at(v, t):
 
 
 def cmd_todo(key):
-    data = json.load(open(vodlib.DATA))
+    data = vodlib.load_data()
     v = data['vods'][key]
     stations = station_index(data)
     ts = sorted(v['timestamps'], key=lambda x: x['t'])
@@ -487,7 +487,7 @@ CHECK_M = 15  # an estimated spot this far (HUD metres) from the picked icon is 
 
 def cmd_set(key, t, station, why, data=None, runner_up=None, at=None):
     write = data is None
-    data = data or json.load(open(vodlib.DATA))
+    data = data or vodlib.load_data()
     v = data['vods'][key]
     d = defend_at(v, secs(t))
     if d.get('link'):
@@ -536,7 +536,7 @@ def cmd_set(key, t, station, why, data=None, runner_up=None, at=None):
 
 
 def cmd_apply(key, files):
-    data = json.load(open(vodlib.DATA))
+    data = vodlib.load_data()
     n = 0
     for f in files:
         for x in json.load(open(f)):
@@ -553,7 +553,7 @@ STALE_M = 35  # a new icon this close to a "none"'s spot: likely the station it 
 
 
 def cmd_stale(maps):
-    data = json.load(open(vodlib.DATA))
+    data = vodlib.load_data()
     stations = station_index(data)
     born = lambda pid: int(pid[:8], 36)  # ids start with the time they were made (the app's newId)
     n = 0
@@ -584,7 +584,7 @@ def cmd_stale(maps):
 def cmd_scale(maps):
     """Grid units per HUD metre, per map: the user's distanceRefs and their Defend answers."""
     import re
-    data = json.load(open(vodlib.DATA))
+    data = vodlib.load_data()
     stations = station_index(data)
     pos_re = re.compile(r'x\s*(\d{2,4})\s*,?\s*y\s*(\d{2,4})', re.I)
     for map_id in sorted(data['maps']):

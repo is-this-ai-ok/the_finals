@@ -109,7 +109,7 @@ def first_station(data, rest, x):
 
 
 def cmd_todo(key, only_map):
-    data = json.load(open(vodlib.DATA))
+    data = vodlib.load_data()
     v = data['vods'][key]
     spawns = spawn_index(data)
     for start, rest in matches(v):
@@ -125,7 +125,7 @@ def cmd_todo(key, only_map):
 
 
 def cmd_context(key, t):
-    data = json.load(open(vodlib.DATA))
+    data = vodlib.load_data()
     v = data['vods'][key]
     x, start, rest = find(v, st.secs(t))
     m_id = spawn_map(x, start)
@@ -183,7 +183,7 @@ def cmd_frames(key, t, out):
 
 def cmd_set(key, t, spawn, why, data=None, runner_up=None, at=None):
     write = data is None
-    data = data or json.load(open(vodlib.DATA))
+    data = data or vodlib.load_data()
     v = data['vods'][key]
     x, start, _ = find(v, st.secs(t))
     if x.get('link'):
@@ -225,7 +225,7 @@ def cmd_set(key, t, spawn, why, data=None, runner_up=None, at=None):
 
 
 def cmd_apply(key, files):
-    data = json.load(open(vodlib.DATA))
+    data = vodlib.load_data()
     n = 0
     for f in files:
         for x in json.load(open(f)):
@@ -254,7 +254,7 @@ def verdict(data, x):
 
 
 def cmd_report(key):
-    data = json.load(open(vodlib.DATA))
+    data = vodlib.load_data()
     v = data['vods'][key]
     spawns = spawn_index(data)
     tally = collections.Counter()
@@ -280,7 +280,7 @@ def cmd_report(key):
 
 
 def cmd_evidence(maps, out, photos):
-    data = json.load(open(vodlib.DATA))
+    data = vodlib.load_data()
     spawns = spawn_index(data)
     stations = st.station_index(data)
     os.makedirs(out, exist_ok=True)

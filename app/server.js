@@ -9,6 +9,7 @@ const fs = require('fs');
 const path = require('path');
 const { execFile } = require('child_process');
 const crypto = require('crypto');
+const Merge = require('./public/merge.js');
 
 const PORT = Number(process.env.PORT) || 5174;
 const APP_DIR = __dirname;
@@ -141,8 +142,52 @@ function writeData(data) {
   // removes one: a tab loaded before that keeps them too.
   for (const [file, v] of Object.entries(onDisk.vods || {})) if (!data.vods?.[file]) (data.vods ??= {})[file] = v;
   writeJsonAtomic(DATA_FILE, data);
-  dataHash = fileHash(DATA_FILE);
+  noticeChanges();
   writeVodTxts(data.vods || {});
+}
+
+// The tag-vod scripts (vod.py write_data) take the same lock while they merge
+// their changes into map-data.json, so the two never write it at once.
+const LOCK_FILE = DATA_FILE + '.lock';
+const sleep = (ms) => Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
+function withLock(fn) {
+  for (const until = Date.now() + 5000; ; sleep(20)) {
+    try {
+      fs.closeSync(fs.openSync(LOCK_FILE, 'wx'));
+      break;
+    } catch (e) {
+      if (e.code !== 'EEXIST') throw e;
+      // A script that died holding it: its writes take well under a second.
+      if (Date.now() - (fs.statSync(LOCK_FILE, { throwIfNoEntry: false })?.mtimeMs ?? Date.now()) > 10000) fs.rmSync(LOCK_FILE, { force: true });
+      else if (Date.now() > until) throw new Error('map-data.json is locked by a script (' + LOCK_FILE + ')');
+    }
+  }
+  try {
+    return fn();
+  } finally {
+    fs.rmSync(LOCK_FILE, { force: true });
+  }
+}
+
+// A tab's edits (merge.js) applied to the file as it is now: its own edit wins
+// where a script or another tab changed the same thing. `stale`: the file had
+// changed since the tab's `rev`, so it should get the data again (api/data).
+const DOCS = {
+  '/api/data': { read: readData, write: writeData, check: (d) => typeof d.maps === 'object' },
+  '/api/drills': { read: readDrills, write: (d) => (writeJsonAtomic(DRILLS_FILE, d), noticeChanges()), check: (d) => Array.isArray(d.drills) },
+};
+function patchDoc(doc, { rev, edits }) {
+  if (!Array.isArray(edits)) throw new Error('missing "edits"');
+  return withLock(() => {
+    noticeChanges();
+    const stale = Number(rev) !== dataRev;
+    if (!edits.length) return { rev: dataRev, stale, conflicts: [] };
+    const data = doc.read();
+    const conflicts = Merge.apply(data, edits, { ours: true });
+    if (!doc.check(data)) throw new Error('the edits would break the file');
+    doc.write(data);
+    return { rev: dataRev, stale, conflicts: conflicts.map((c) => c.text) };
+  });
 }
 
 // "MM:SS", or "H:MM:SS" once the video is an hour or longer (YouTube's format).
@@ -258,9 +303,9 @@ const SYNC_PATHS = ['app/data', ':(glob)vod_review/*.txt'];
 const DATA_PATHS = ['app/data/map-data.json', 'app/data/drills.json'];
 const HAS_GIT = fs.existsSync(path.join(REPO_DIR, '.git'));
 
-// Bumped when a pull changes the data files, or something else writes
-// map-data.json (vod.py adding tags to a VOD): a tab loaded before that has stale
-// data, so its saves are refused until it reloads.
+// Bumped whenever map-data.json or drills.json changes: a save from a tab, a pull,
+// or a script (vod.py adding tags to a VOD). A tab polls it (api/rev) and gets the
+// data again when it moves, merging in what changed (see sync in app.js).
 let dataRev = 0;
 const fileHash = (file) => {
   try {
@@ -269,12 +314,19 @@ const fileHash = (file) => {
     return null;
   }
 };
-let dataHash = fileHash(DATA_FILE); // map-data.json as this server last wrote or saw it
-function noticeOutsideWrite() {
-  const h = fileHash(DATA_FILE);
-  if (h !== dataHash) {
-    dataHash = h;
-    dataRev++;
+// The files as this server last saw them; hashed again only when stat says they changed.
+const watched = [DATA_FILE, DRILLS_FILE].map((file) => ({ file, stat: null, hash: fileHash(file) }));
+function noticeChanges() {
+  for (const w of watched) {
+    const st = fs.statSync(w.file, { throwIfNoEntry: false });
+    const stat = st && `${st.ino}:${st.size}:${st.mtimeMs}`;
+    if (stat === w.stat) continue;
+    w.stat = stat;
+    const h = fileHash(w.file);
+    if (h !== w.hash) {
+      w.hash = h;
+      dataRev++;
+    }
   }
 }
 
@@ -315,8 +367,7 @@ async function pullRebase() {
   }
   if (!remoteData) return false;
   for (const f of DATA_PATHS) JSON.parse(fs.readFileSync(path.join(REPO_DIR, f), 'utf8')); // a merge mustn't break them
-  dataRev++;
-  dataHash = fileHash(DATA_FILE);
+  noticeChanges();
   writeVodTxts(readData().vods || {});
   return true;
 }
@@ -329,7 +380,7 @@ const unsynced = async () =>
 // On page load: get what the iPhone saved. If this Mac has changes to the same
 // files that aren't saved yet, leave the merge to Save.
 async function pullOnLoad() {
-  noticeOutsideWrite(); // a tab loading now gets the data as it is now
+  noticeChanges(); // a tab loading now gets the data as it is now
   if (!(await onBranch())) return { rev: dataRev, off: true }; // e.g. a contributor's branch: git is up to them
   let warning = null;
   try {
@@ -360,9 +411,10 @@ async function saveToGitHub() {
   return { committed, pulled, pushed: ahead > 0, rev: dataRev };
 }
 
-// Saves from a tab that loaded the data before a pull or a script changed it are refused.
+// Whole-file saves (a tab still running the app from before api/data PATCH) from a tab
+// that loaded the data before something else changed it are refused.
 function staleTab(req) {
-  noticeOutsideWrite();
+  noticeChanges();
   return HAS_GIT && req.headers['x-data-rev'] !== undefined && Number(req.headers['x-data-rev']) !== dataRev;
 }
 const STALE_ERROR = JSON.stringify({ error: 'The data was updated (from GitHub or a script) since this page loaded. Reload the page.' });
@@ -420,9 +472,30 @@ const server = http.createServer((req, res) => {
     return;
   }
 
-  if (pathname === '/api/data' && req.method === 'GET') {
-    noticeOutsideWrite();
-    return send(res, 200, JSON.stringify(readData()));
+  if (pathname === '/api/rev' && req.method === 'GET') {
+    noticeChanges();
+    return send(res, 200, JSON.stringify({ rev: dataRev }));
+  }
+
+  if (DOCS[pathname] && req.method === 'GET') {
+    noticeChanges();
+    const rev = dataRev;
+    const body = JSON.stringify(DOCS[pathname].read());
+    res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', 'X-Data-Rev': String(rev) });
+    return res.end(body);
+  }
+
+  if (DOCS[pathname] && req.method === 'PATCH') {
+    let body = '';
+    req.on('data', (c) => (body += c));
+    req.on('end', () => {
+      try {
+        send(res, 200, JSON.stringify(patchDoc(DOCS[pathname], JSON.parse(body))));
+      } catch (e) {
+        send(res, 400, JSON.stringify({ error: e.message }));
+      }
+    });
+    return;
   }
 
   if (pathname === '/api/data' && req.method === 'PUT') {
@@ -433,17 +506,13 @@ const server = http.createServer((req, res) => {
       try {
         const data = JSON.parse(body);
         if (!data || typeof data.maps !== 'object') throw new Error('missing "maps"');
-        writeData(data);
+        withLock(() => writeData(data));
         send(res, 200, JSON.stringify({ ok: true }));
       } catch (e) {
         send(res, 400, JSON.stringify({ error: e.message }));
       }
     });
     return;
-  }
-
-  if (pathname === '/api/drills' && req.method === 'GET') {
-    return send(res, 200, JSON.stringify(readDrills()));
   }
 
   if (pathname === '/api/drills' && req.method === 'PUT') {
@@ -454,7 +523,7 @@ const server = http.createServer((req, res) => {
       try {
         const data = JSON.parse(body);
         if (!data || !Array.isArray(data.drills)) throw new Error('missing "drills"');
-        writeJsonAtomic(DRILLS_FILE, data);
+        DOCS['/api/drills'].write(data);
         send(res, 200, JSON.stringify({ ok: true }));
       } catch (e) {
         send(res, 400, JSON.stringify({ error: e.message }));

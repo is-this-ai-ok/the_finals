@@ -43,7 +43,9 @@ Twitch VODs are saved as vod_review/<upload date>_twitch_<id>.mp4 and reviewed f
 app plays the YouTube embed) and get the key <date added>_yt_<id> (source 'youtube').
 The user's own recordings are linked into vod_review/ as <date>_rec_<time>.mp4 (source 'recording').
 """
-import collections, datetime, json, os, re, subprocess, sys, urllib.request
+import collections, contextlib, datetime, json, os, re, subprocess, sys, time, urllib.request
+
+import datamerge
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..', '..'))
@@ -200,7 +202,7 @@ def timeline_problems(path, times, exit_on_error=True):
 
 def cmd_check(keys):
     """Every VOD tagged from a local file (or the ones given): do its tags line up with the app's clock?"""
-    data = json.load(open(DATA))
+    data = load_data()
     vods = data.get('vods') or {}
     changed = False
     for key in keys or [k for k, v in vods.items() if v.get('source') in ('twitch', 'youtube', 'recording')]:
@@ -263,7 +265,7 @@ def read_variant(path, a, b):
 
 
 def cmd_variants(keys, dry):
-    data = json.load(open(DATA))
+    data = load_data()
     vods = data.get('vods') or {}
     fmt = lambda s: f'{int(s) // 3600}:{int(s) % 3600 // 60:02d}:{int(s) % 60:02d}'
     n = 0
@@ -382,7 +384,7 @@ def check(matches, maps):
 
 
 def cmd_combine(out, parts):
-    data = json.load(open(DATA))
+    data = load_data()
     maps = data['maps']
     matches = []
     for p in parts:
@@ -433,11 +435,64 @@ def id_maker():
 r1 = lambda x: round(float(x), 1)
 
 
+_loaded = {}  # DATA -> its text as load_data read it
+
+
+def load_data():
+    with open(DATA) as f:
+        text = f.read()
+    _loaded[DATA] = text
+    return json.loads(text)
+
+
+@contextlib.contextmanager
+def data_lock():
+    """The lock server.js takes too (withLock), so the app and a script never write map-data.json at once."""
+    lock, until = DATA + '.lock', time.time() + 10
+    while True:
+        try:
+            os.close(os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY))
+            break
+        except FileExistsError:
+            try:
+                if time.time() - os.stat(lock).st_mtime > 10:  # left by a process that died
+                    os.remove(lock)
+                    continue
+            except FileNotFoundError:
+                continue
+            if time.time() > until:
+                sys.exit(lock + ' is held (the app saving?): remove it if nothing is writing')
+            time.sleep(0.02)
+    try:
+        yield
+    finally:
+        try:
+            os.remove(lock)
+        except FileNotFoundError:
+            pass
+
+
 def write_data(data):
-    tmp = DATA + '.tmp'
-    with open(tmp, 'w') as f:
-        f.write(json.dumps(data, indent=2, ensure_ascii=False))  # as server.js writes it
-    os.replace(tmp, DATA)
+    """Write map-data.json. If it changed since load_data (the app saved an edit, another script wrote),
+    only this script's changes go in, onto the file as it is now (datamerge.py), and `data` becomes that.
+    Where both changed the same thing the file's stays (the user's edit in the app wins), reported."""
+    with data_lock():
+        with open(DATA) as f:
+            now = f.read()
+        base = _loaded.get(DATA)
+        if base is not None and now != base:
+            edits = datamerge.diff(json.loads(base), data)
+            merged = json.loads(now)
+            for c in datamerge.apply(merged, edits, ours=False):
+                print('map-data.json changed meanwhile (an edit in the app?): kept its value at', c, file=sys.stderr)
+            data.clear()
+            data.update(merged)
+        text = json.dumps(data, indent=2, ensure_ascii=False)  # as server.js writes it
+        tmp = DATA + '.tmp'
+        with open(tmp, 'w') as f:
+            f.write(text)
+        os.replace(tmp, DATA)
+        _loaded[DATA] = text
 
 
 def recording_info(path, creator):
@@ -453,7 +508,7 @@ def recording_info(path, creator):
 def cmd_merge(tags_file, url, creator=None):
     i = recording_info(url, creator or '') if os.path.isfile(url) else info(url)
     tags = json.load(open(tags_file))
-    data = json.load(open(DATA))
+    data = load_data()
     errs, _ = check(tags['matches'], data['maps'])
     if errs:
         sys.exit('fix these first (vod.py combine shows them):\n' + '\n'.join(errs))
@@ -494,7 +549,7 @@ def cmd_merge(tags_file, url, creator=None):
 
 def cmd_update(tags_file, key, dry):
     tags = json.load(open(tags_file))
-    data = json.load(open(DATA))
+    data = load_data()
     vod = (data.get('vods') or {}).get(key)
     if not vod or not vod.get('timestamps'):
         sys.exit(key + ' has no timestamps in map-data.json: use merge for a new VOD')
@@ -604,7 +659,7 @@ def chains(ts):
 
 
 def cmd_propagate(key, dry):
-    data = json.load(open(DATA))
+    data = load_data()
     vod = (data.get('vods') or {}).get(key)
     if not vod:
         sys.exit(key + ' is not in map-data.json')
