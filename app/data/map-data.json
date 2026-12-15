@@ -1580,6 +1580,19 @@
             "x": 1476.2,
             "y": 1520.3
           }
+        },
+        {
+          "id": "mxoy9j53dobhw",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 1625.5,
+            "y": 2852.9
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2852.9,
+            "y": 1625.5
+          }
         }
       ],
       "imageSize": {
@@ -18987,6 +19000,19 @@
             "x": 3424.3,
             "y": 1691.5
           }
+        },
+        {
+          "id": "mxoyf35y6ih4v",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 3235.4,
+            "y": 609.7
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3235.4,
+            "y": 2806.3
+          }
         }
       ],
       "zones": [
@@ -24773,6 +24799,47 @@
             "x": 696.9,
             "y": 600.1
           }
+        },
+        {
+          "id": "mxoypbevwupge",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 855.4,
+            "y": 480.4
+          },
+          "children": [],
+          "gridPos": {
+            "x": 951.2,
+            "y": 900.4
+          },
+          "variant": "suspended_structures"
+        },
+        {
+          "id": "mxoyqn9exxsv0",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 408.3,
+            "y": 378.9
+          },
+          "children": [],
+          "gridPos": {
+            "x": 557,
+            "y": 666.3
+          }
+        },
+        {
+          "id": "mxoyw5cft1tbr",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 655.2,
+            "y": 694.5
+          },
+          "children": [],
+          "gridPos": {
+            "x": 953.3,
+            "y": 607.3
+          },
+          "variant": "suspended_structures"
         }
       ],
       "distanceRefs": [],
@@ -34512,7 +34579,7 @@
       "authorUrl": "https://www.youtube.com/@lycommit",
       "creator": "lycommit",
       "duration": 42899.6,
-      "map": "Bernal.webp",
+      "map": "Galaxy Estates.webp",
       "timestamps": [
         {
           "id": "mx5mex5700gbc",
@@ -35827,7 +35894,6 @@
           "t": 5960,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Galaxy Estates.webp",
           "end": 6080,
           "why": "complete",
           "predicted": {
@@ -35841,7 +35907,25 @@
               "x": 3200,
               "y": 2800
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              5969.6
+            ],
+            "note": "01:39:29 player location x 3211, y 2853 facing south east (127°)"
+          },
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mxoyf35y6ih4v"
+          },
+          "photos": [
+            "mxoyflartqcv3.jpg"
+          ]
         },
         {
           "id": "mx79brwg108187e",
@@ -39858,7 +39942,6 @@
           "t": 17719,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 17849,
           "why": "complete",
           "predicted": {
@@ -39872,7 +39955,21 @@
               "x": 3070,
               "y": 2440
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "landmark",
+              "zone"
+            ],
+            "note": "underneath construction zone"
+          },
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8nooq3i9fd2"
+          },
+          "photos": [
+            "mxoybag60pwh0.jpg"
+          ]
         },
         {
           "id": "mx79brwg4075c10",
@@ -39957,7 +40054,6 @@
           "t": 18154,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fangwai City.webp",
           "end": 18267,
           "why": "stolen per scoreboard (no pop-up read), complete",
           "predicted": {
@@ -39971,7 +40067,25 @@
               "x": 3055,
               "y": 2453
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              18165.6
+            ],
+            "note": "05:02:45 player location x 3439, y 1445 facing west slight north (300°)"
+          },
+          "link": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8p78eankz7j"
+          },
+          "photos": [
+            "mxoyczrpgmzxy.jpg"
+          ]
         },
         {
           "id": "mx79brwg416461d",
@@ -47111,7 +47225,7 @@
       "author": "Perzzon",
       "authorUrl": "https://www.twitch.tv/perzzon",
       "creator": "perzzon",
-      "map": "Bernal.webp",
+      "map": "Kyoto.webp",
       "duration": 28989.8,
       "timestamps": [
         {
@@ -50450,7 +50564,6 @@
           "t": 10955,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Bernal.webp",
           "end": 11085,
           "why": "complete",
           "predicted": {
@@ -50464,7 +50577,25 @@
               "x": 530,
               "y": 2830
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              10974.9
+            ],
+            "note": "03:02:54 player location x 518, y 2545 facing north (359°)"
+          },
+          "link": {
+            "map": "Bernal.webp",
+            "poi": "mx2rtm5lbx2d6"
+          },
+          "photos": [
+            "mxoy7epmsokdc.jpg"
+          ]
         },
         {
           "id": "mx796bn9201a3bc",
@@ -55735,7 +55866,6 @@
           "t": 28182,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Kyoto.webp",
           "end": 28312,
           "why": "match finish, still ours",
           "predicted": {
@@ -55749,7 +55879,25 @@
               "x": 845,
               "y": 990
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              28190.6
+            ],
+            "note": "07:49:50 player location x 892, y 1028 facing north east (35°)"
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxgd8t7f6q9cz"
+          },
+          "photos": [
+            "mxoyyzcv718ug.jpg"
+          ]
         },
         {
           "id": "mx796bn955517d7",
@@ -55951,7 +56099,7 @@
       "author": "Appoh",
       "authorUrl": "https://www.twitch.tv/appoh",
       "creator": "appoh",
-      "map": "Kyoto.webp",
+      "map": "Bernal.webp",
       "duration": 25720,
       "timestamps": [
         {
@@ -58754,7 +58902,6 @@
           "t": 9387,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Bernal.webp",
           "end": 9516,
           "why": "complete",
           "predicted": {
@@ -58768,7 +58915,25 @@
               "x": 2840,
               "y": 1620
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              9448.9
+            ],
+            "note": "02:37:28\nplayer location x 2933, y 1687 facing north slight west (340°)"
+          },
+          "link": {
+            "map": "Bernal.webp",
+            "poi": "mxoy9j53dobhw"
+          },
+          "photos": [
+            "mxoy9xz9jmus4.jpg"
+          ]
         },
         {
           "id": "mx77yhrw168e07d",
@@ -72074,7 +72239,7 @@
       "author": "carnifexGG",
       "authorUrl": "https://www.twitch.tv/carnifexgg",
       "creator": "carnifexgg",
-      "map": "Seoul.webp",
+      "map": "Kyoto.webp",
       "duration": 25443.7,
       "timestamps": [
         {
@@ -77818,7 +77983,6 @@
           "t": 20220,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Kyoto.webp",
           "end": 20340,
           "why": "complete",
           "predicted": {
@@ -77832,7 +77996,25 @@
               "x": 935,
               "y": 893
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              20227.8
+            ],
+            "note": "05:37:07 player location x 1000, y 883 facing west slight south (237°)"
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxoypbevwupge"
+          },
+          "photos": [
+            "mxoypzxozlxzz.jpg"
+          ]
         },
         {
           "id": "mx9psgge509c098",
@@ -77887,7 +78069,6 @@
           "t": 20416,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Kyoto.webp",
           "end": 20516,
           "why": "stolen",
           "predicted": {
@@ -77901,7 +78082,25 @@
               "x": 545,
               "y": 690
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              20416
+            ],
+            "note": "05:40:16 player location x 550, y 798 facing south slight east (159°)"
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxoyqn9exxsv0"
+          },
+          "photos": [
+            "mxoyr96ozyhlf.jpg"
+          ]
         },
         {
           "id": "mx9psgge516fbf1",
@@ -77956,7 +78155,6 @@
           "t": 20579,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Kyoto.webp",
           "end": 20699,
           "why": "complete",
           "predicted": {
@@ -77970,7 +78168,25 @@
               "x": 950,
               "y": 640
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              20575.6
+            ],
+            "note": "05:42:55 player location x 989, y 597 facing north west (318°)\nstation is on suspended structure"
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxoyw5cft1tbr"
+          },
+          "photos": [
+            "mxoywudelkhv3.jpg"
+          ]
         },
         {
           "id": "mx9psgge523c2be",
