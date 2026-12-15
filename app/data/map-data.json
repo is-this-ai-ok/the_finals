@@ -14122,6 +14122,32 @@
             "x": 1058.4,
             "y": 1302.7
           }
+        },
+        {
+          "id": "mxp8o3h1olnwu",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 4450.4,
+            "y": 247.2
+          },
+          "children": [],
+          "gridPos": {
+            "x": 247.2,
+            "y": 4450.4
+          }
+        },
+        {
+          "id": "mxp8r66f1wokb",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 3741.4,
+            "y": 517.1
+          },
+          "children": [],
+          "gridPos": {
+            "x": 517.1,
+            "y": 3741.4
+          }
         }
       ],
       "imageSize": {
@@ -24840,6 +24866,34 @@
             "y": 607.3
           },
           "variant": "suspended_structures"
+        },
+        {
+          "id": "mxp84gm853eml",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 460.9,
+            "y": 707.9
+          },
+          "children": [],
+          "gridPos": {
+            "x": 821.6,
+            "y": 463.9
+          },
+          "variant": "moving_platforms"
+        },
+        {
+          "id": "mxp89que9x7vs",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 816.6,
+            "y": 402
+          },
+          "children": [],
+          "gridPos": {
+            "x": 869.1,
+            "y": 930.6
+          },
+          "variant": "moving_platforms"
         }
       ],
       "distanceRefs": [],
@@ -34166,7 +34220,6 @@
           "t": 310,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Kyoto.webp",
           "end": 423,
           "why": "stolen",
           "predicted": {
@@ -34180,7 +34233,25 @@
               "x": 770,
               "y": 690
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              369.7
+            ],
+            "note": "00:06:09 player location x 672, y 519 facing north slight west (328°)\nstation is on moving platform and has a very wide area it moves around in entrance zone and villa compound zone. if the station is on a moving platform in this area, it will be S15"
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxp84gm853eml"
+          },
+          "photos": [
+            "mxp86f2ux80ni.jpg"
+          ]
         },
         {
           "id": "mx77dygq0043077",
@@ -34319,7 +34390,6 @@
           "t": 773,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Kyoto.webp",
           "end": 860,
           "why": "complete (scoreboard: $49,675 + $18,000 -> $68,175 at 860); we stole it (CASHOUT STOLEN reward)",
           "predicted": {
@@ -34333,7 +34403,25 @@
               "x": 690,
               "y": 1045
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              838.1
+            ],
+            "note": "00:13:58 player location x 915, y 1008 facing east slight north (74°)\nStation is on moving platform circling admin and temples zone. if cashout station is on a moving platform in this area, its most likely s16"
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxp89que9x7vs"
+          },
+          "photos": [
+            "mxp8ah52760mo.jpg"
+          ]
         },
         {
           "id": "mx77dygq0174da0",
@@ -34421,7 +34509,6 @@
           "t": 1067,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Kyoto.webp",
           "end": 1090,
           "why": "stolen",
           "predicted": {
@@ -34435,6 +34522,13 @@
               "x": 890,
               "y": 930
             }
+          },
+          "howFound": {
+            "note": "suspended structure in this area"
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxoypbevwupge"
           }
         },
         {
@@ -34467,7 +34561,6 @@
           "t": 1233,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Kyoto.webp",
           "end": 1304,
           "why": "stolen",
           "predicted": {
@@ -34481,6 +34574,13 @@
               "x": 866,
               "y": 585
             }
+          },
+          "howFound": {
+            "note": "suspended structure in this area"
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxoyw5cft1tbr"
           }
         },
         {
@@ -34536,7 +34636,6 @@
           "t": 1522,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Kyoto.webp",
           "end": 1554,
           "why": "match finish (still ours); we stole it (CASHOUT STOLEN reward, no TEAM STOLE pop-up)",
           "predicted": {
@@ -34550,7 +34649,25 @@
               "x": 765,
               "y": 620
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              1525.3
+            ],
+            "note": "00:25:25 player location x 707, y 535 facing north slight west (339°)\non suspended structure in this area"
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxh0te73hnkwu"
+          },
+          "photos": [
+            "mxp8i81fb3b1w.jpg"
+          ]
         },
         {
           "id": "mx77dygq0324d2e",
@@ -34576,7 +34693,7 @@
       "authorUrl": "https://www.youtube.com/@lycommit",
       "creator": "lycommit",
       "duration": 42899.6,
-      "map": "Galaxy Estates.webp",
+      "map": "Seoul.webp",
       "timestamps": [
         {
           "id": "mx5mex5700gbc",
@@ -41821,7 +41938,6 @@
           "t": 22652,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Seoul.webp",
           "end": 22772,
           "why": "complete",
           "predicted": {
@@ -41835,7 +41951,25 @@
               "x": 4150,
               "y": 1680
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              22644.4
+            ],
+            "note": "06:17:24 player location x 4025, y 1988 facing east slight south (122°)"
+          },
+          "link": {
+            "map": "Seoul.webp",
+            "poi": "mxh201m96x08h"
+          },
+          "photos": [
+            "mxp8ly3p1mxpk.jpg"
+          ]
         },
         {
           "id": "mx79brwg54820cb",
@@ -47222,7 +47356,7 @@
       "author": "Perzzon",
       "authorUrl": "https://www.twitch.tv/perzzon",
       "creator": "perzzon",
-      "map": "Kyoto.webp",
+      "map": "Fortune Stadium.webp",
       "duration": 28989.8,
       "timestamps": [
         {
@@ -47868,8 +48002,6 @@
           "id": "mx5ngv2c0214196",
           "t": 2534,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fortune Stadium.webp",
           "predicted": {
             "map": "Fortune Stadium.webp",
             "poi": "mwjwi271g3yh0",
@@ -47881,6 +48013,15 @@
               "x": 1990,
               "y": 600
             }
+          },
+          "howFound": {
+            "moments": [
+              2534.7
+            ]
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwjwi271g3yh0"
           }
         },
         {
@@ -47941,8 +48082,6 @@
           "id": "mx5ngv2c0223d3f",
           "t": 2621,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fortune Stadium.webp",
           "predicted": {
             "map": "Fortune Stadium.webp",
             "poi": "mwv686rz7f8qg",
@@ -47954,7 +48093,14 @@
               "x": 1290,
               "y": 3450
             }
-          }
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwv686rz7f8qg"
+          },
+          "photos": [
+            "mxp8298w9d2nt.jpg"
+          ]
         },
         {
           "id": "mx796bn9046a38b",
@@ -48236,7 +48382,19 @@
           "t": 3826,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Fortune Stadium.webp"
+          "map": "Fortune Stadium.webp",
+          "predicted": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwk6fmk33wred",
+            "why": "Likely (zone sure, icon a pick). At +0 s (1:03:46, game clock 13:56) we stand at the round blue jump pad at the bottom of Sector 4's central pit: concentric blue curved railings / balconies all round, as in your pit photo (Perzzon 4:03:52); compass ~95 (E). Markers: A 67 m ahead-left (~69), B 108 m pinned at the left edge (side only), vault 1 50 m ahead-right (~113). No station was linked before this spawn, so I fitted every icon: A = S15 (a cashout there, stolen at 1:05:11) and vault 1 = the Sector 4 vault (1150, 1585) put us at ~(500-840, 2020-2240); the pit's pad is ~(770, 2060). Then up through blue ISEUL-T rooms and out of a window onto Sector 3's orange \"3\" building, Team Opened Vault at +8 s. Nearest icons: sp4 (406, 2103) ~24 m W of the pad, sp25 (787, 1646) ~27 m S. sp4 because the fit lands 11-25 m from it, sp25 40+ m. If the team really spawns in the pit, it may be a spawn of its own (none).",
+            "by": "claude",
+            "made": 1797371789292,
+            "runnerUp": "mwv686rzr6li0",
+            "at": {
+              "x": 700,
+              "y": 2060
+            }
+          }
         },
         {
           "id": "mx796bn9065a12a",
@@ -48260,7 +48418,19 @@
           "t": 3877,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Fortune Stadium.webp"
+          "map": "Fortune Stadium.webp",
+          "predicted": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwv686rzxxhe9",
+            "why": "Likely. Respawn into Sector 2: dark teal rooms with the ENGIMO lettering on the glass (read backwards from inside), teal court by +7.5 s. At +1 s (13:04) facing W, marker A 108 m (pinned at the centre under the CASHOUT STATION headline: a distance only); at +4 s (13:02) compass 283, A \"CASHOUT $25,000\" (the pink team's box, $25,000 on the scoreboard) ~5 deg left of centre, 90 m. A = S15: we steal it there at 1:05:11 (+34 s, linked by you). Back along 98 from S15: 108 m puts us at (3236, 2380), 6 m from sp8 (3237, 2436); from sp8 S15 is 108 m at 276. Runner-up sp3 (3212, 1989): 113 m at 291, the bearing ~15 deg off.",
+            "by": "claude",
+            "made": 1797371789399,
+            "runnerUp": "mwk4slclr94ui",
+            "at": {
+              "x": 3236,
+              "y": 2380
+            }
+          }
         },
         {
           "id": "mx796bn90672264",
@@ -63786,7 +63956,7 @@
       "author": "impieux",
       "authorUrl": "https://www.twitch.tv/impieux",
       "creator": "impieux",
-      "map": "Seoul.webp",
+      "map": "Las Vegas.webp",
       "duration": 26425.3,
       "timestamps": [
         {
@@ -65520,7 +65690,6 @@
           "t": 5944,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Las Vegas.webp",
           "end": 6074,
           "why": "complete",
           "predicted": {
@@ -65534,7 +65703,25 @@
               "x": 2450,
               "y": 1710
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              5944
+            ],
+            "note": "01:39:04 player location x 2656, y 1575 facing west slight north (303°)"
+          },
+          "link": {
+            "map": "Las Vegas.webp",
+            "poi": "mwh30vnxce1ni"
+          },
+          "photos": [
+            "mxp8kci8gvi3q.jpg"
+          ]
         },
         {
           "id": "mx9pn2sp160bf5c",
@@ -84234,7 +84421,7 @@
       "author": "digcron",
       "authorUrl": "https://www.twitch.tv/digcron",
       "creator": "digcron",
-      "map": "Bernal.webp",
+      "map": "SYS-HORIZON.webp",
       "duration": 14431,
       "timestamps": [
         {
@@ -87025,7 +87212,6 @@
           "t": 10643,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "SYS-HORIZON.webp",
           "end": 10773,
           "why": "complete",
           "predicted": {
@@ -87039,7 +87225,25 @@
               "x": 400,
               "y": 4020
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              10643.5
+            ],
+            "note": "02:57:23 player location x 320, y 4335 facing east (97°)"
+          },
+          "link": {
+            "map": "SYS-HORIZON.webp",
+            "poi": "mxp8o3h1olnwu"
+          },
+          "photos": [
+            "mxp8o8zueb4rc.jpg"
+          ]
         },
         {
           "id": "mxhbqtsm268815a",
