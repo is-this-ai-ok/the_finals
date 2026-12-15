@@ -22,7 +22,7 @@ npm-debug.log*
 # Full-size source map PNGs (web app uses the WebP copies)
 maps/ape_squad_map/original/
 
-# Static GitHub Pages build (node app/build-static.js)
+# Public GitHub Pages site build (node site/build.js)
 _site/
 
 # Soundtracks for shorts (copyrighted audio)

@@ -237,7 +237,6 @@ function listCreators() {
     .map((id) => ({ id, name: id.split(/[-_]/).map((w) => w[0].toUpperCase() + w.slice(1)).join(' ') }));
 }
 
-// Also used by build-static.js, which adds `readOnly: true` for GitHub Pages.
 function buildConfig() {
   return {
     maps: listMaps(),

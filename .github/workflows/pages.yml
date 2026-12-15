@@ -1,9 +1,12 @@
-name: Deploy map tool to GitHub Pages
+name: Deploy the public site to GitHub Pages
 
 on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Shorts go public at 11:00 AM PT: rebuild after that so a scheduled one shows up.
+  schedule:
+    - cron: '30 19 * * *'
 
 permissions:
   contents: read
@@ -25,7 +28,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node app/build-static.js _site
+      - run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg)
+      - run: node site/build.js _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -4,7 +4,7 @@
 
 A browser tool for marking up THE FINALS arenas: spawns, vaults, cashout stations, enemies, zones, and distances. You can also review your own VODs: play the video, record YouTube-style timestamps, link each one to an icon on the map, and keep a prioritised list of drills to practise with clips from your VODs.
 
-You can view it online (read-only) at https://is-this-ai-ok.github.io/the_finals/.
+The public site at https://is-this-ai-ok.github.io/the_finals/ is built from the same data (`site/`): the maps with their spawns, vaults and cashout stations, the positioning Shorts linked to each station, and the creators' tagged matches. It's a separate front end for visitors; the tool itself only runs on your computer.
 
 To add your own notes you run the tool on your computer. The more people add, the better the maps get, so please send your changes back as a pull request (see [Contributing](#contributing)).
 
@@ -27,7 +27,7 @@ A YouTube video on how to use the tool will be made on request. [Open an issue](
 - Git, to download the project and send your changes back.
 - A web browser (Chrome, Edge, Safari or Firefox).
 
-Without Node.js you can still browse the [online version](https://is-this-ai-ok.github.io/the_finals/), but adding notes needs it. It's a free installer that takes a couple of minutes, and the steps below cover it.
+Without Node.js you can still browse the [public site](https://is-this-ai-ok.github.io/the_finals/), but adding notes needs it. It's a free installer that takes a couple of minutes, and the steps below cover it.
 
 ## Mac
 
@@ -144,26 +144,21 @@ node app\server.js
   - **Space** plays and pauses. **← →** skip 10 s. **Shift ← →** skip 3 s; on a Mac, **⌃⌘← ⌃⌘→** also skip 3 s.
   - While paused, type a description and press **Enter** to save a `MM:SS` timestamp. Link it to an icon with **Use selected**, or place a new one from the **Primary** / **Secondary** rows. A primary icon's description is filled in for you. New timestamps get a screenshot automatically, and **S** adds another.
   - A timestamp for a secondary icon is a clip: after saving it, play to where it ends and press **End** on it. **▶** plays the clip.
-  - Paste the video's YouTube link in the box under the video picker. The online version then plays it from YouTube, and every timestamp links to the right moment.
+  - Paste the video's YouTube link in the box under the video picker, so every timestamp links to the right moment.
   - Timestamps are also written to `vod_review/<video name>.txt`, ready to paste into a YouTube description.
   - Reviewing someone else's YouTube video: click **＋ YouTube**, paste the link, and pick the content creator (their logo goes in `vod_review/logos/<creator>.png`). Mark each match with the **Start** and **Finish** buttons; a long video can hold several matches.
 
 Everything saves automatically to `app/data/map-data.json`, `app/data/drills.json` and `app/data/photos/`. Clips still waiting for their **End** are listed first, under **Clips to end**.
 
-### Save: syncing your Mac and iPhone
+### Save
 
-The copy on GitHub is where your Mac and your iPhone meet:
-- **Mac:** opening the tool gets what the iPhone saved. **Save** (top left, yellow when there's something new) commits `app/data/` and the VOD `.txt` files, and pushes them. Nothing else is committed. This only runs on the `main` branch.
-- **iPhone:** open the online version with `?edit` at the end (for example `https://is-this-ai-ok.github.io/the_finals/?edit`). Then use Share → **Add to Home Screen** so it opens like an app. The first time, it asks for a GitHub token: create a [fine-grained token](https://github.com/settings/personal-access-tokens/new) with access to only this repo and **Contents: Read and write**. The token stays on the phone. Your changes stay on the phone too, until you tap **Save**, which makes one commit.
-- Held upright, VOD review shows the video on top, with **Map** and **Timestamps** tabs below it. Pinch to zoom the map.
-- The iPhone can't add or remove photos, and only plays VODs that have a YouTube link.
-- Save on one device before you switch to the other. If both changed the same thing, Save stops instead of overwriting anything.
+**Save** (top left, yellow when there's something new) commits `app/data/` and the VOD `.txt` files, and pushes them. Nothing else is committed. This only runs on the `main` branch. Opening the tool pulls what's on GitHub first.
 
 If you'd like a video walkthrough of any of this, [open an issue](https://github.com/is-this-ai-ok/the_finals/issues/new?title=Video%20walkthrough%20request) and one will be made.
 
 ## Contributing
 
-Pull requests with new icons, photos, zone fixes and VOD timestamps are very welcome. Every accepted PR shows up on the online version.
+Pull requests with new icons, photos, zone fixes and VOD timestamps are very welcome. Every accepted PR shows up on the public site.
 
 The commands below are the same on Mac and Windows. Run them from inside the `the_finals` folder.
 
@@ -204,8 +199,10 @@ Tips:
 
 ## Publish your own copy (optional)
 
-Your fork can have its own read-only site:
+Your fork can have its own public site:
 1. On GitHub, open your fork's **Actions** tab and click **I understand my workflows, go ahead and enable them** (GitHub turns workflows off on forks).
 2. Go to **Settings → Pages** and, under **Source**, choose **GitHub Actions**.
 
-Every push to your fork's `main` then publishes it at `https://YOUR-USERNAME.github.io/the_finals/`.
+Every push to your fork's `main` then publishes it at `https://YOUR-USERNAME.github.io/the_finals/`. It also rebuilds once a day, so a scheduled Short appears on the site after its publish time.
+
+To preview the site locally: `node site/build.js --serve`, then open http://localhost:5175. Channel links and the promo image are set in `site/site.json`.

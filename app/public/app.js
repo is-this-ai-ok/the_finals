@@ -3388,8 +3388,8 @@ async function goToLink(link) {
 
 // ------- match picker
 // Every tagged match of the creators' VODs (a Start with a loadout, from the tag-vod
-// skill), narrowed down by map, then class, specialization and weapon: to find a
-// match played on the map with the kit you're learning, and open it in VOD Review.
+// skill), narrowed down by map, then class, specialization, weapon and up to three gadgets:
+// to find a match played on the map with the kit you're learning, and open it in VOD Review.
 // `reviewed` (the date) on a match's Start marks it done.
 
 const PICK_STEPS = [
@@ -3399,7 +3399,11 @@ const PICK_STEPS = [
   { key: 'class', label: 'Class', of: (x) => x.m.class, name: (v) => v, img: (v) => 'picker/classes/' + encodeURIComponent(v) + '.png' },
   { key: 'specialization', label: 'Specialization', of: (x) => x.m.specialization, name: (v) => v, img: (v) => loadoutIcon('specializations', v) },
   { key: 'weapon', label: 'Weapon', of: (x) => x.m.weapon, name: (v) => v, img: (v) => loadoutIcon('weapons', v) },
+  // Up to `multi` gadgets (the pick is a list); a match is left if its loadout has all of them.
+  { key: 'gadgets', label: 'Gadgets', multi: 3, of: (x) => (x.m.gadgets || []).filter(Boolean), name: (v) => v, img: (v) => loadoutIcon('gadgets', v) },
 ];
+// Whether a match fits a step's pick.
+const fitsPick = (s, x, v) => (s.multi ? v.every((g) => s.of(x).includes(g)) : s.of(x) === v);
 // The thefinals.wiki icons (tools/loadout-icons, copied to public/picker/).
 const loadoutIcon = (cat, name) => `picker/${cat}/${encodeURIComponent(name)}.png`;
 
@@ -3442,7 +3446,7 @@ function taggedMatches() {
 // The matches the picks before `upTo` (a step index; all of them by default) leave.
 function pickedMatches(all, upTo = PICK_STEPS.length) {
   const pred = ((!state.readOnly && PRED_FILTERS[picker.pred]) || PRED_FILTERS.all).ok;
-  return all.filter((x) => PICK_STEPS.slice(0, upTo).every((s) => !picker.pick[s.key] || s.of(x) === picker.pick[s.key])
+  return all.filter((x) => PICK_STEPS.slice(0, upTo).every((s) => !picker.pick[s.key] || fitsPick(s, x, picker.pick[s.key]))
     && (!picker.hideReviewed || !x.start.reviewed) && pred(x));
 }
 
@@ -3468,7 +3472,9 @@ function renderMatches() {
   const all = taggedMatches();
   // A pick that no longer has any match (after an earlier pick changed) is dropped.
   PICK_STEPS.forEach((s, k) => {
-    if (picker.pick[s.key] && !pickedMatches(all, k).some((x) => s.of(x) === picker.pick[s.key])) delete picker.pick[s.key];
+    const v = picker.pick[s.key];
+    if (v && (s.multi ? !Array.isArray(v) || !v.length : false)) delete picker.pick[s.key];
+    else if (v && !pickedMatches(all, k).some((x) => fitsPick(s, x, v))) delete picker.pick[s.key];
   });
   const stepAt = Math.max(0, PICK_STEPS.findIndex((s) => s.key === picker.step));
 
@@ -3478,10 +3484,11 @@ function renderMatches() {
     const b = document.createElement('button');
     b.className = 'pk-step' + (k === stepAt ? ' active' : '') + (picker.pick[s.key] ? ' picked' : '');
     const v = picker.pick[s.key];
-    if (v) b.appendChild(pickImg(s.img(v), s.name(v), 'pk-step-img'));
+    const vs = v ? (s.multi ? v : [v]) : [];
+    for (const one of vs) b.appendChild(pickImg(s.img(one), s.name(one), 'pk-step-img'));
     const label = document.createElement('span');
     label.innerHTML = `<small>${k + 1}. ${s.label}</small>`;
-    label.append(v ? s.name(v) : 'Any');
+    label.append(vs.length ? vs.map(s.name).join(' + ') : 'Any');
     b.appendChild(label);
     b.onclick = () => {
       picker.step = s.key;
@@ -3490,28 +3497,49 @@ function renderMatches() {
     };
     steps.appendChild(b);
   });
+  // Every step back to "Any".
+  const clear = document.createElement('button');
+  clear.className = 'pk-clear';
+  clear.textContent = '✕ Clear filters';
+  clear.disabled = !Object.keys(picker.pick).length;
+  clear.onclick = () => {
+    picker.pick = {};
+    picker.step = PICK_STEPS[0].key;
+    savePicker();
+    renderMatches();
+  };
+  steps.appendChild(clear);
 
   // The current step's choices, with how many matches each leaves (and how many of
-  // those aren't reviewed yet).
+  // those aren't reviewed yet). On the gadgets step a choice is added to the ones already
+  // picked, so it's counted among the matches that have those.
   const step = PICK_STEPS[stepAt];
   const before = pickedMatches(all, stepAt);
+  const chosen = step.multi ? picker.pick[step.key] || [] : null;
+  const left = step.multi ? before.filter((x) => fitsPick(step, x, chosen)) : before;
+  const tally = (list) => ({ total: list.length, todo: list.filter((x) => !x.start.reviewed).length,
+    st: list.reduce((a, x) => ({ done: a.done + x.st.done, total: a.total + x.st.total }), { done: 0, total: 0 }) });
   const counts = new Map();
-  for (const x of before) {
-    const v = step.of(x);
-    if (!v) continue;
-    const c = counts.get(v) || { total: 0, todo: 0, st: { done: 0, total: 0 } };
-    c.total++;
-    if (!x.start.reviewed) c.todo++;
-    c.st.done += x.st.done;
-    c.st.total += x.st.total;
-    counts.set(v, c);
+  for (const x of left) {
+    for (const v of step.multi ? step.of(x).filter((g) => !chosen.includes(g)) : [step.of(x)]) {
+      if (!v) continue;
+      const c = counts.get(v) || { total: 0, todo: 0, st: { done: 0, total: 0 } };
+      c.total++;
+      if (!x.start.reviewed) c.todo++;
+      c.st.done += x.st.done;
+      c.st.total += x.st.total;
+      counts.set(v, c);
+    }
   }
   const cards = $('pk-cards');
   cards.innerHTML = '';
   cards.dataset.step = step.key;
   const card = (v, name, img, c) => {
     const b = document.createElement('button');
-    b.className = 'pk-card' + (picker.pick[step.key] === v ? ' active' : '') + (v ? '' : ' any');
+    const on = step.multi ? (v ? chosen.includes(v) : !chosen.length) : picker.pick[step.key] === v;
+    b.className = 'pk-card' + (on ? ' active' : '') + (v ? '' : ' any');
+    // All the gadgets picked: another one can only come in after one is taken out.
+    b.disabled = !!step.multi && !!v && !on && chosen.length >= step.multi;
     if (img) b.appendChild(pickImg(img, name, 'pk-card-img'));
     const label = document.createElement('span');
     label.className = 'pk-card-name';
@@ -3529,17 +3557,23 @@ function renderMatches() {
       b.appendChild(sn);
     }
     b.onclick = () => {
-      if (v) picker.pick[step.key] = v;
-      else delete picker.pick[step.key];
-      picker.step = PICK_STEPS[Math.min(stepAt + 1, PICK_STEPS.length - 1)].key;
+      if (step.multi) {
+        // A gadget is added or taken out, and the step stays open for the next one.
+        const next = !v ? [] : chosen.includes(v) ? chosen.filter((g) => g !== v) : [...chosen, v];
+        if (next.length) picker.pick[step.key] = next;
+        else delete picker.pick[step.key];
+      } else {
+        if (v) picker.pick[step.key] = v;
+        else delete picker.pick[step.key];
+        picker.step = PICK_STEPS[Math.min(stepAt + 1, PICK_STEPS.length - 1)].key;
+      }
       savePicker();
       renderMatches();
     };
     return b;
   };
-  cards.appendChild(card(null, 'Any ' + step.label.toLowerCase(), 'picker/the-finals.png', // THE FINALS emblem (thefinals.wiki)
-    { total: before.length, todo: before.filter((x) => !x.start.reviewed).length,
-      st: before.reduce((a, x) => ({ done: a.done + x.st.done, total: a.total + x.st.total }), { done: 0, total: 0 }) }));
+  cards.appendChild(card(null, 'Any ' + step.label.toLowerCase(), 'picker/the-finals.png', tally(before))); // THE FINALS emblem (thefinals.wiki)
+  if (step.multi) for (const g of chosen) cards.appendChild(card(g, step.name(g), step.img(g), tally(left)));
   const order = step.key === 'class' ? Object.keys(LOADOUT_CLASSES) : [...counts.keys()].sort((a, b) => counts.get(b).total - counts.get(a).total);
   for (const v of order) if (counts.has(v)) cards.appendChild(card(v, step.name(v), step.img(v), counts.get(v)));
 

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>THE FINALS Positioning Maps</title>
+  <meta name="description" content="Interactive THE FINALS maps: spawns, vaults and cashout stations, with short positioning guides for each station." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#/" title="Home">
+      <span class="brand-mark">▲</span>
+      <span class="brand-text"><b>THE FINALS</b> Positioning Maps</span>
+    </a>
+    <span class="proto" title="This site is a prototype: things will change, and some links may break">Prototype</span>
+    <nav class="tabs">
+      <a href="#/" data-tab="maps">Maps</a>
+      <a href="#/shorts" data-tab="shorts">Shorts</a>
+      <a href="#/matches" data-tab="matches">Matches</a>
+    </nav>
+    <div class="top-right">
+      <a id="ch-youtube" class="ch" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube" hidden></a>
+      <a id="ch-tiktok" class="ch" target="_blank" rel="noopener" title="TikTok" aria-label="TikTok" hidden></a>
+      <button id="help-btn" class="help-btn" title="How to use this site">?</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <main>
+      <!-- Home: pick a map -->
+      <section id="home-view" class="view">
+        <div class="hero">
+          <h1>Know where to stand before the fight starts</h1>
+          <p>Pick a map to see its <b>spawns</b>, <b>vaults</b> and <b>cashout stations</b>. Stations with a
+            <span class="has-short-chip">▶</span> have a short video guide on how to hold or take them.</p>
+        </div>
+        <h2 class="section-title">Maps</h2>
+        <div id="map-grid" class="map-grid"></div>
+        <h2 class="section-title">Latest Shorts</h2>
+        <div id="home-shorts" class="short-grid"></div>
+      </section>
+
+      <!-- One map -->
+      <section id="map-view" class="view" hidden>
+        <div class="map-bar">
+          <a class="back" href="#/">‹ Maps</a>
+          <select id="map-select" aria-label="Map"></select>
+          <span id="map-shorts-count" class="map-bar-note"></span>
+        </div>
+        <div class="map-wrap">
+          <canvas id="canvas"></canvas>
+          <div id="beacons" class="beacons"></div>
+          <div id="peek" class="peek" hidden><img alt="" /><div class="peek-text"></div></div>
+          <div class="legend" id="legend">
+            <button data-focus="spawn" title="Bring the spawns forward"><img src="icons/spawn.svg" alt="" />Spawn</button>
+            <button data-focus="vault" title="Bring the vaults forward"><img src="icons/vault.png" alt="" />Vault</button>
+            <button data-focus="cashout_station" title="Bring the cashout stations forward"><img src="icons/cashout_station.png" alt="" />Station</button>
+            <button data-focus="short" title="Bring the stations with a Short forward"><i class="legend-short">▶</i>Short</button>
+            <button data-focus="shots" title="Bring the icons with screenshots forward"><i class="legend-cam"></i>Screenshots</button>
+            <button data-focus="views" title="Bring the station views forward"><i class="view-chip"></i>Station views</button>
+          </div>
+          <div class="zoom">
+            <button id="zoom-in" title="Zoom in">+</button>
+            <button id="zoom-out" title="Zoom out">−</button>
+            <button id="zoom-fit" title="Fit the map">⤢</button>
+          </div>
+          <div id="map-hint" class="map-hint">Tap an icon to learn more</div>
+        </div>
+      </section>
+
+      <!-- All Shorts -->
+      <section id="shorts-view" class="view" hidden>
+        <div class="hero small">
+          <h1>Positioning Shorts</h1>
+          <p>Under a minute each: one cashout station, how top players hold or take it, and what to avoid.</p>
+        </div>
+        <div id="shorts-filter" class="chips"></div>
+        <div id="shorts-grid" class="short-grid"></div>
+      </section>
+
+      <!-- Matches (prototype) -->
+      <section id="matches-view" class="view" hidden>
+        <div class="hero small">
+          <h1>Find a top player's match</h1>
+          <p>Pick a map, class, specialization, weapon and up to three gadgets, then watch the VOD from the start of that match.
+            Twitch only keeps past broadcasts for a while, so older Twitch links may no longer work.</p>
+        </div>
+        <div id="pk-steps" class="pk-steps"></div>
+        <div id="pk-cards" class="pk-cards"></div>
+        <div class="pk-list-head"><span id="pk-count"></span></div>
+        <div id="pk-list" class="pk-list"></div>
+      </section>
+    </main>
+
+    <!-- The side panel: what was clicked, or help for the page; the promo slot at its foot -->
+    <aside id="side" class="side">
+      <div class="sheet-handle" id="sheet-handle"></div>
+      <div id="panel" class="panel"></div>
+      <a id="promo" class="promo" target="_blank" rel="noopener" hidden>
+        <span class="promo-label"></span>
+        <img alt="" />
+      </a>
+    </aside>
+  </div>
+
+  <!-- Short player -->
+  <div id="player" class="modal" hidden>
+    <div class="modal-card player-card">
+      <button class="modal-close" data-close title="Close">×</button>
+      <div class="player-frame"><iframe id="player-frame" title="Short" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+      <div class="player-side">
+        <div id="player-info"></div>
+        <div class="player-actions" id="player-actions"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Photo viewer -->
+  <div id="lightbox" class="modal" hidden>
+    <div class="lightbox-card">
+      <button class="modal-close" data-close title="Close">×</button>
+      <div class="lightbox-frame">
+        <img id="lightbox-img" alt="" />
+        <button id="lightbox-prev" class="lightbox-nav prev" title="Previous (←)">‹</button>
+        <button id="lightbox-next" class="lightbox-nav next" title="Next (→)">›</button>
+        <span id="lightbox-count" class="lightbox-count"></span>
+      </div>
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <!-- First visit: how the site works -->
+  <div id="help" class="modal" hidden>
+    <div class="modal-card help-card">
+      <button class="modal-close" data-close title="Close">×</button>
+      <h2>How this works</h2>
+      <ol class="help-steps">
+        <li><b>Pick a map.</b> Each one shows only three kinds of icons:
+          <div class="help-icons">
+            <span><img src="icons/spawn.svg" alt="" /> Spawn: where teams drop in</span>
+            <span><img src="icons/vault.png" alt="" /> Vault: where the cash box appears</span>
+            <span><img src="icons/cashout_station.png" alt="" /> Cashout Station: where it's cashed out</span>
+            <span>The brighter the icon, the more it has to show.</span>
+          </div>
+        </li>
+        <li><b>Tap an icon</b> to see what it is, screenshots, and how top players play it.</li>
+        <li><b>Stations with <span class="has-short-chip">▶</span></b> have a short video guide. Tap it to watch.</li>
+        <li><b><span class="view-chip"></span> Purple dots</b> are station views: screenshots from creators' VODs that show where a station is. The dot is where the creator was, the cone the way they were looking. Hover to see the screenshot, click or tap to enlarge it.</li>
+      </ol>
+      <p class="help-foot">Drag to move the map, scroll or pinch to zoom.</p>
+      <button class="btn primary" data-close>Got it</button>
+    </div>
+  </div>
+
+  <script src="site.js"></script>
+</body>
+</html>
