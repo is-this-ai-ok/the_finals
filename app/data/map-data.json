@@ -26258,10 +26258,7 @@
   },
   "settings": {
     "iconSize": 32,
-    "hiddenTypes": [
-      "spawn",
-      "vault"
-    ],
+    "hiddenTypes": [],
     "showZones": true
   },
   "vods": {
@@ -47872,7 +47869,19 @@
           "t": 2534,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Fortune Stadium.webp"
+          "map": "Fortune Stadium.webp",
+          "predicted": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwjwi271g3yh0",
+            "why": "Likely. Sector 3 south: at +0 s (0:42:14) in a bare concrete room with orange doors and a big orange \"3\" painted on the wall beside us (Sector 3's sign), facing N (compass N) through a doorway onto a courtyard of trees in round white planters; +7.5 s in that courtyard (HOLTOW lettering, white walls with orange trim): Sector 3's tree side is its south (map.md). Markers at +0 s facing N: B 52 m slightly left (~337-345), A 160 m further left (~320-335), vaults 108 m slightly right and 198 m slightly left. From sp1, S3 (where the user linked our Team Started Cashout 50 s later) is 46 m at 330, S1 152 m at 317, a Sector 5 vault 184 m at 349: all fit; S3 at 52 m is ~13 % long. sp1 is the only spawn icon in Sector 3's south. Runner-up sp13 (Sector 3 east): B/A only fit there with other stations (S16, S7) and the vault bearings don't. Spot from B = S3 back along ~337.",
+            "by": "claude",
+            "made": 1797370281527,
+            "runnerUp": "mwv686rz8wbln",
+            "at": {
+              "x": 1990,
+              "y": 600
+            }
+          }
         },
         {
           "id": "mx796bn9043cd7c",
@@ -47933,7 +47942,19 @@
           "t": 2621,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Fortune Stadium.webp"
+          "map": "Fortune Stadium.webp",
+          "predicted": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwv686rz7f8qg",
+            "why": "Likely. Team-wipe respawn into Sector 5: at +2.5 s (0:43:43) a big purple \"SECTOR 5\" sign on the blue ISEUL-T wall right beside us, teammate 2 m away; compass ~190 (S slightly W). Our marker B (= S3, the cashout we were defending until 0:45:14, linked by you) 139 m slightly left (~173-181); marker A 82 m right (~212-221). From sp21 (1295, 3408): S3 132-139 m at 170, S1 83-88 m at 221: both fit, and A = S1 is the same A as at the match start (160 m from sp1). The two readings cross at ~(1290, 3450), 3 m from sp21. Runner-up sp15 (1984, 3504, Sector 5 east): S3 137-145 m at 188 fits, but A would have to be S18 (93-98 m, 15-20 % long), which doesn't fit the start's A.",
+            "by": "claude",
+            "made": 1797370281629,
+            "runnerUp": "mwv686rzxy7pf",
+            "at": {
+              "x": 1290,
+              "y": 3450
+            }
+          }
         },
         {
           "id": "mx796bn9046a38b",
@@ -56052,7 +56073,6 @@
           "t": 28668,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Kyoto.webp",
           "end": 28787,
           "why": "complete (scoreboard: $50,000 at 28788)",
           "predicted": {
@@ -56066,7 +56086,25 @@
               "x": 920,
               "y": 930
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              28679.3
+            ],
+            "note": "07:57:59 player location x 877, y 852 facing north slight east (23°)"
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxoypbevwupge"
+          },
+          "photos": [
+            "mxp7p4vj8pz0d.jpg"
+          ]
         },
         {
           "id": "mx796bn9567929f",
@@ -56099,7 +56137,7 @@
       "author": "Appoh",
       "authorUrl": "https://www.twitch.tv/appoh",
       "creator": "appoh",
-      "map": "Bernal.webp",
+      "map": "Kyoto.webp",
       "duration": 25720,
       "timestamps": [
         {
@@ -60355,7 +60393,6 @@
           "t": 15160,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Kyoto.webp",
           "end": 15200,
           "why": "complete",
           "predicted": {
@@ -60369,7 +60406,25 @@
               "x": 585,
               "y": 875
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              15187
+            ],
+            "note": "04:13:07 player location x 535, y 879 facing south slight east (164°)"
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxgdjpb6sx5mz"
+          },
+          "photos": [
+            "mxp7qp111ws51.jpg"
+          ]
         },
         {
           "id": "mx77yhrw265cbd3",
@@ -60539,7 +60594,6 @@
           "t": 15741,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Kyoto.webp",
           "end": 15768,
           "why": "stolen",
           "predicted": {
@@ -60553,7 +60607,25 @@
               "x": 868,
               "y": 612
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              15749.1
+            ],
+            "note": "04:22:29 player location x 813, y 610 facing south (172°)"
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxoyw5cft1tbr"
+          },
+          "photos": [
+            "mxp7rw311h58f.jpg"
+          ]
         },
         {
           "id": "mx77yhrw2790675",
@@ -60600,7 +60672,6 @@
           "t": 15860,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Kyoto.webp",
           "end": 15862,
           "why": "complete",
           "predicted": {
@@ -60614,7 +60685,17 @@
               "x": 875,
               "y": 620
             }
-          }
+          },
+          "howFound": {
+            "note": "suspended structure dropped but it was original on top"
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxoyw5cft1tbr"
+          },
+          "photos": [
+            "mxp7t12a73qlr.jpg"
+          ]
         },
         {
           "id": "mx77yhrw28485bc",
@@ -61815,7 +61896,6 @@
           "t": 20176,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Kyoto.webp",
           "end": 20199,
           "why": "stolen",
           "predicted": {
@@ -61829,6 +61909,13 @@
               "x": 905,
               "y": 640
             }
+          },
+          "howFound": {
+            "note": "on suspended structure inside villa compound zone"
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxoyw5cft1tbr"
           }
         },
         {
@@ -62038,7 +62125,6 @@
           "t": 20976,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Kyoto.webp",
           "end": 21021,
           "why": "complete",
           "predicted": {
@@ -62052,6 +62138,13 @@
               "x": 946,
               "y": 589
             }
+          },
+          "howFound": {
+            "note": "on suspended structure inside villa compound"
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxoyw5cft1tbr"
           }
         },
         {
