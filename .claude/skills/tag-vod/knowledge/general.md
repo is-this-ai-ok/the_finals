@@ -297,6 +297,41 @@ S16".) [you: Monaco 8 notes; carnifex 2:10:43, 1:29:49]
   same station unless the box is within ~5 m of the same placed spot. [you: Perzzon 7:17:31 (S1,
   not S4)]
 
+## Spawns
+
+Predicting which Spawn icon a `Spawn` timestamp is (`README.md` → "Spawns"). First review
+(2026-12-15, Perzzon Fortune R1): 2 right of 2 with the method below, ✕ 3–5 m off.
+- **The first frame on the ground is the user's clue moment** too: their clue moment was +1 s
+  at the start and their photo the first frame of the respawn. [you: Perzzon 0:42:14, 0:43:41
+  (Fortune)]
+- **Where the frames are**: the match start's Spawn is at the Start; by +0 s the player is
+  already on the ground (the deploy cinematic ends just before). A team-wipe respawn's Spawn is
+  when `TEAM RESPAWNING IN n` hits zero: +0 s is a white flash, by +2.5 s we're on the ground
+  with the team. [mine, Perzzon 0:42:14, 0:43:41 (Fortune)]
+- **A zone sign or painted number on the wall right beside us at +0–3 s gives the zone** (the
+  same rule as for stations): an orange "3" (Fortune Sector 3), "SECTOR 5" (Sector 5). [mine]
+- **The markers on the ground give the spawn** (worked 2 of 2; [you: Perzzon 0:42:14, 0:43:41]): at the spawn the HUD shows the active cashouts
+  (A / B, with distances) and the vaults (numbered diamonds). Read each marker's distance and
+  screen side at full resolution in the first frame, with the compass heading, then test every
+  Spawn icon on the map: a spawn fits when the stations the user linked in that match lie at
+  those distances and bearings. One marker fits several spawns (with another station for it);
+  two markers that both fit, or the same letter fitting the same station from the match start
+  and from a respawn, single one out. [mine, Perzzon 0:42:14, 0:43:41 (Fortune: sp1 and sp21)]
+- **Vaults**: the same "never name a vault from its HUD number" as for stations; a vault
+  reading is a weak cross-check only. [mine]
+- **The first frame on the ground often shows a pinned headline marker** ("VAULT" / "CASHOUT
+  STATION" with an arrow beside it): a distance only. Take the bearing from a frame 2–5 s later
+  with the compass readable, and walk the distance back to the landing. [mine, Perzzon 1:04:37
+  (Fortune), 4:24:22, 4:31:12 (Nozomi)]
+- **No station linked yet** (a match start whose first Defend comes after a respawn): fit the
+  markers against every station and vault, and follow the route to the first station the user
+  linked, even after a vault (Nozomi 4:24:22: vault at +11 s, S7 at +35 s). [mine]
+- **A Spawn tagged while the team is still dead is a tagging error**: check for `TEAM
+  RESPAWNING IN n` / FREE CAMERA around it (Perzzon 4:30:54, 6 s after our wipe; the real
+  respawn was 4:31:12). Report it to the user; don't predict it. [mine]
+- **Teammates' labels (a green / blue bar and a name) carry their own distance**: at a spawn
+  they're 2–30 m away and easily taken for a vault or station distance. [mine, Perzzon 0:42:21]
+
 ## Weak or useless clues
 
 - **Decor that repeats across a map**: THE FINALS logo walls, floor prints and banners; COMETA
@@ -347,6 +382,8 @@ S16".) [you: Monaco 8 notes; carnifex 2:10:43, 1:29:49]
   (`README.md`).
 - `station.py evidence [MAP] --photos`: everything the user has answered, per map.
 - `station.py stale [MAP]`: old predictions a newer icon may answer (re-predict them before a review).
+- `spawn.py todo / context / frames / set / apply / report / evidence`: the same for Spawn timestamps
+  (`README.md` → "Spawns").
 - `stations.jpg` in each map folder came from the app on a copy (`/tmp/apptest`, every station
   labelled `S<n>` and spawn `sp<n>`, zones on, Fit, a 2200 × 1800 headless Chrome window).
   Redo it whenever stations are added or moved: copy `app/public`, `server.js` and

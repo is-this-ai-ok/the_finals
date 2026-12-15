@@ -99,6 +99,26 @@ S2 (5 % long), not S13 (33 %). [you: Perzzon 1:07:50; the user may merge them] *
 **S15 / S16** in Sector 1 are ~45 m apart: S16 in the south-east corner (the building with the
 SECTOR 1 sign), S15 north of the vault. [you: Appoh 3:01:04, Perzzon 1:05:28]
 
+## Spawns
+
+28 Spawn icons (`sp1`–`sp28` on `stations.jpg`; `spawn.py evidence "Fortune Stadium"` lists them
+with zones). Linked before predictions began: EkaZo 1:50:41 at sp1, 1:53:16 at sp7; Appoh 0:04:18
+(match start) at sp4 [data]. Seen while predicting (not confirmed yet):
+- **sp1 (2031, 665), Sector 3's south end**: a bare concrete room with orange perforated doors, a
+  security camera and a big orange "3" painted on the wall; facing N a doorway opens onto a
+  courtyard of trees in round white planters (HOLTOW lettering, white walls with orange trim).
+  From it facing N: S3 ~46–52 m slightly left, S1 ~152–160 m further left. [you: Perzzon 0:42:14
+  (match start, sp1; clue moment +1 s, the first frame on the ground); the description mine;
+  predicted right, ✕ 5 m off]
+- **sp21 (1295, 3408), Sector 5's west side**: on landing, a white ISEUL-T room with a pink floor
+  runner, three posters on the wall ahead, an EXIT sign over a door on the right; a few metres on,
+  a blue wall with a big purple "SECTOR 5" right beside us and a "CASHOUT STATION" plaza ahead.
+  Facing ~190: S3 ~139–144 m ahead-left, S1 ~82 m ahead-right. Within ~5 s an orange alley south
+  of it (Sector 1). [you: Perzzon 0:43:41 (respawn, sp21; photo `photos/spawns/mxp8298w9d2nt.jpg`,
+  the first frame on the ground); the description mine; predicted right, ✕ 3 m off]
+
+Spawn predictions here: 2 right of 2 (Perzzon R1 0:42:12, both likely) [data].
+
 ## Mistakes made here
 
 impieux, by reasoning (2026-12-05 predictions, answered 2026-12-07): 0 right of 2 (likely 0 of

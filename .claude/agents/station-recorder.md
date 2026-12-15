@@ -35,7 +35,9 @@ You turn the user's answers into knowledge for the next predictions. Work from t
 8. Edit only files under `knowledge/maps/<Map>/`. Not general.md, README.md, map-data.json or
    other maps (the main session merges those). Don't regenerate `stations.jpg`.
 
-Treat the coordinates and facings in the user's notes as ground truth. Write plain, concise
+Treat the coordinates and facings in the user's notes as ground truth. A facing with degrees,
+"facing south slight east (165°)", was aimed with a cone on the map: the degrees are the exact
+compass bearing (0 = north, clockwise; maps are north-up) and win over the words. Write plain, concise
 prose in the existing style.
 
 Final reply (under ~500 words): hits / misses by confidence (sure / likely / zone only / guess),

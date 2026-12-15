@@ -204,6 +204,11 @@ learns from the last (the 85-match batch of 2026-12-06 repeated the same mistake
      and record their answers in the map's `map.md`.
 `station.py predict <key>` (the chain link, else a guess by look; 3 right in 37) is only a hint.
 
+**Predicted spawns** (the same `predicted` fields on an unlinked `Spawn`; green in the app, and
+the Matches tab's `⤓ evaluated / made`, with its own filters): `spawn.py todo / context / frames /
+set / apply / report / evidence` (`knowledge/README.md` → "Spawns"). **One match at a time** for now
+(2026-12-15): predict it, the user reviews, record what they taught, then the next.
+
 ## 6. Report
 
 For each VOD:

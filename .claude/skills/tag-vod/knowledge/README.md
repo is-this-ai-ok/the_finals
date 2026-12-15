@@ -109,6 +109,39 @@ of one VOD and repeated the same mistakes across maps.
 7. Tell the user what was learned, what changed in the predictor's steps, briefly, and what's
    still unclear (questions for them).
 
+## Spawns: predicting a Spawn's icon
+
+Every `Spawn` timestamp (the match start and each team-wipe respawn) is tagged with no place
+(`pending: 'spawn'`); the user links it to a Spawn icon (`sp<n>` on `stations.jpg`, "Spawn N" in
+the app). Claude predicts it the same way as a station, with `spawn.py` (same fields:
+`predicted: { map, poi | null, runnerUp, at, why, by: 'claude', made }`; green in the app).
+Started 2026-12-15 with **one match at a time**, reviewed before the next.
+
+Recall, for each unlinked Spawn (`spawn.py todo KEY [MAP]`):
+1. `spawn.py context KEY T`: the events after it and the first station event the user linked
+   (its distance from every Spawn icon). That station is where a cashout marker points, not
+   where we spawned.
+2. `spawn.py frames KEY T`: T-5 to T+60 s. **The first ~3 s on the ground decide it**: the zone
+   sign right beside us (`general.md` → "Spawns"), the compass, and every marker's distance
+   and screen side, read at full resolution.
+3. Fit the readings against every Spawn icon on the map (bearing and distance to each cashout
+   marker the user has linked, `station.py scale` for metres). A marker letter stays on one
+   station until its cashout ends, so the same letter at the start and at a respawn is a second
+   check.
+4. `spawn.py set KEY T <n | none> --runner-up N --at X,Y --why "..."`, with sure / likely /
+   zone only / guess as for stations.
+
+Record, after the user's answers: `spawn.py report KEY`, `spawn.py evidence <Map> --photos`
+(the user's spawn photos go to `maps/<Map>/photos/spawns/`), then each map's `## Spawns` section
+in `map.md`, `general.md` → "Spawns", and a line in the spawn score log below.
+
+### Spawn score log
+
+| Date | VOD | Spawns checked | Right | Note |
+|---|---|---|---|---|
+| 2026-12-15 | Perzzon Fortune R1 0:42:12 | 2 (likely 2) | 2 | start sp1 ✕ 5 m, respawn sp21 ✕ 3 m; zone sign beside us + two markers fitted against every icon; A = S1 from both spawns |
+| 2026-12-15 | Perzzon Fortune Final 1:03:44 + Nozomi R2 4:24:20 | 4 (likely 3, zone only 1) | ? | Fortune start at Sector 4's pit (sp4, 24 m from the pad); Nozomi start sp3 vs sp29 (twins); 4:30:54 not a spawn (free camera) |
+
 ## Score log
 
 | Date | VOD | Defends checked | Right | Note |

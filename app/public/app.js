@@ -38,6 +38,7 @@ const state = {
   selectedPoi: null,
   selectedChild: null,   // a secondary icon of selectedPoi
   hoverPoi: null,        // POI or secondary icon under the cursor
+  hoverCone: null,       // the clue cone (its note offset) whose tip is under the cursor
   measure: { a: null, b: null }, // POIs picked with the measure tool
   cursor: null,          // last pointer position in screen px
   drag: null,
@@ -532,6 +533,7 @@ function draw() {
   if (state.showGrid) drawGrid(g);
   drawMeasure(g);
   drawPois(g);
+  drawClueCones(g);
 }
 
 // Zones (from tools/zones/build.js) are polygons in image px, drawn in the
@@ -696,8 +698,8 @@ function drawPois(g) {
     drawIcon(p, s, r, ring, selected || measured ? 3 : 1.5);
     if (defends?.has(p.id)) drawCount(defends.get(p.id), s, r);
 
-    if (predicted?.poi === p.id) drawPredictedRing(s, r);
-    else if (predicted?.runnerUp === p.id) drawPredictedRing(s, r, 'runner-up', 1.35);
+    if (predicted?.poi === p.id) drawPredictedRing(s, r, 'predicted', 1.6, predicted.color);
+    else if (predicted?.runnerUp === p.id) drawPredictedRing(s, r, 'runner-up', 1.35, predicted.color);
 
     if (selected || hover || p.label) {
       const gp = imageToGrid(g, p.imagePos.x, p.imagePos.y);
@@ -706,7 +708,7 @@ function drawPois(g) {
     }
   }
 
-  if (predicted?.at) drawEstimatedSpot(g, predicted.at);
+  if (predicted?.at) drawEstimatedSpot(g, predicted.at, predicted.color);
 
   if (!parent) return;
   const cr = r * CHILD_SCALE;
@@ -738,30 +740,31 @@ function drawCount(c, s, r) {
   ctx.fillText(String(c.n), x, y + 0.5);
 }
 
-// The open Cashout Defend's predicted station (see shownPrediction): a dashed ring and a tag.
-const PREDICTED_COLOR = '#4fc3f7';
-function drawPredictedRing(s, r, text = 'predicted', k = 1.6) {
+// The open Cashout Defend's predicted station, or Spawn's predicted spawn (see shownPrediction):
+// a dashed ring and a tag, blue for a station, green for a spawn.
+const PREDICTED_COLOR = '#4fc3f7', SPAWN_PREDICTED_COLOR = '#7ee081';
+function drawPredictedRing(s, r, text = 'predicted', k = 1.6, color = PREDICTED_COLOR) {
   ctx.setLineDash(k === 1.6 ? [5, 4] : [2, 4]);
   ctx.lineWidth = 2.5;
-  ctx.strokeStyle = PREDICTED_COLOR;
+  ctx.strokeStyle = color;
   ctx.beginPath();
   ctx.arc(s.x, s.y, r * k, 0, Math.PI * 2);
   ctx.stroke();
   ctx.setLineDash([]);
-  drawLabel(text, s.x, s.y - r * k - 19, PREDICTED_COLOR);
+  drawLabel(text, s.x, s.y - r * k - 19, color);
 }
 
-// Where the prediction puts the station (grid x, y): a cross, also when no icon is there.
-function drawEstimatedSpot(g, at) {
+// Where the prediction puts the station / spawn (grid x, y): a cross, also when no icon is there.
+function drawEstimatedSpot(g, at, color = PREDICTED_COLOR) {
   const f = gridToFrame(g, at.x, at.y);
   const s = frameToScreen(f.x, f.y);
   ctx.lineWidth = 2.5;
-  ctx.strokeStyle = PREDICTED_COLOR;
+  ctx.strokeStyle = color;
   ctx.beginPath();
   ctx.moveTo(s.x - 9, s.y - 9); ctx.lineTo(s.x + 9, s.y + 9);
   ctx.moveTo(s.x + 9, s.y - 9); ctx.lineTo(s.x - 9, s.y + 9);
   ctx.stroke();
-  drawLabel(`estimated (${Math.round(at.x)}, ${Math.round(at.y)})`, s.x, s.y + 12, PREDICTED_COLOR);
+  drawLabel(`estimated (${Math.round(at.x)}, ${Math.round(at.y)})`, s.x, s.y + 12, color);
 }
 
 // Multi-line text (e.g. a Question icon's text), wrapped, in a box below the icon.
@@ -878,6 +881,162 @@ function drawAimHandle(c, s, r) {
   ctx.strokeStyle = 'rgba(17,19,23,0.9)';
   ctx.stroke();
   if (c.direction == null) drawLabel('drag to aim', tip.x, tip.y - 26, '#f5c518');
+}
+
+// ------- clue cones
+// The open Defend's (or Enemy Appears') "How I found it" note, as on the site's station views:
+// each "player location x …, y … facing …" in it is a purple cone where the player stood, turned
+// the way their screen faces. Dragging the cone's tip rewrites the facing in the note
+// ("facing north slight east (20°)"), which stays what's saved and read back.
+const VIEW_COLOR = '#c06bff', VIEW_RGB = '192,107,255';
+const CONE_LEN = 3.6; // in icon radii
+const FACING_WORDS = /\b(facing|looking)\b[ \t]*((?:(?:north|south|souh|east|west|slight(?:ly)?)[ \t-]*)*)(?:\(\s*(\d+)\s*°\s*\))?/i;
+const COMPASS = { north: [0, 1], south: [0, -1], souh: [0, -1], east: [1, 0], west: [-1, 0] };
+
+// "facing north slight west" / "facing south (170°)" -> a compass bearing (0 = north, clockwise), or null.
+function facingDeg(text) {
+  const m = FACING_WORDS.exec(text || '');
+  if (!m) return null;
+  if (m[3] != null) return +m[3] % 360;
+  let dx = 0, dy = 0, k = 1;
+  for (const w of m[2].toLowerCase().split(/[\s-]+/).filter(Boolean)) {
+    if (w.startsWith('slight')) k = 0.4;
+    else if (COMPASS[w]) (dx += COMPASS[w][0] * k), (dy += COMPASS[w][1] * k), (k = 1);
+  }
+  return dx || dy ? Math.round(((Math.atan2(dx, dy) * 180) / Math.PI + 360) % 360) : null;
+}
+
+// A bearing in the words the notes use: 16 points, e.g. "north east", "east slight north".
+function facingWords(deg) {
+  const main = ['north', 'north east', 'east', 'south east', 'south', 'south west', 'west', 'north west'];
+  const i = Math.round((((deg % 360) + 360) % 360) / 22.5) % 16;
+  if (i % 2 === 0) return main[i / 2];
+  // Between a cardinal and an intercardinal point: "<cardinal> slight <the other way>".
+  const a = Math.floor(i / 2), b = (a + 1) % 8;
+  const card = a % 2 === 0 ? main[a] : main[b], diag = a % 2 === 0 ? main[b] : main[a];
+  return `${card} slight ${diag.replace(card, '').trim()}`;
+}
+
+// The note's player positions: [{ x, y, deg, at, end }] (grid; `at`/`end`: where "x …, y …" is in
+// the text). As the site reads them: a position in a sentence about the player, its facing the first
+// one after it (up to the next position), else the last one before it.
+function noteViews(note) {
+  const all = [...(note || '').matchAll(/\bx\s*(-?\d+(?:\.\d+)?)\s*,?\s*y\s*(-?\d+(?:\.\d+)?)/gi)];
+  return all.flatMap((f, i) => {
+    const sentence = note.slice(0, f.index).split(/\.\s|\n/).pop();
+    if (!/player|position|possible location/i.test(sentence)) return [];
+    const end = f.index + f[0].length;
+    const after = note.slice(end, all[i + 1]?.index);
+    const before = note.slice(all[i - 1] ? all[i - 1].index + all[i - 1][0].length : 0, f.index);
+    const lastBefore = [...before.matchAll(new RegExp(FACING_WORDS.source, 'gi'))].pop()?.[0];
+    // A bare "facing " (just added with C) has no facing yet, rather than the one before it.
+    const deg = FACING_WORDS.test(after) ? facingDeg(after) : facingDeg(lastBefore);
+    return [{ x: +f[1], y: +f[2], deg, at: f.index, end }];
+  });
+}
+
+// The open note's timestamp and textarea, when its positions are on the map shown: { ts, box, views }.
+function clueCones() {
+  const ts = vod.draft?.editing;
+  if (!ts?.howFound?.note || !state.img || state.page === 'drills') return null;
+  const map = matchStart(ts)?.map || ts.map || state.currentId;
+  if (map !== state.currentId) return null;
+  const views = noteViews(ts.howFound.note);
+  return views.length ? { ts, box: $('draft-fields').querySelector('textarea.howfound-note'), views } : null;
+}
+
+const coneScreenPos = (g, v) => {
+  const f = gridToFrame(g, v.x, v.y);
+  return frameToScreen(f.x, f.y);
+};
+// The cone's tip handle, dragged to turn it (maps are north-up, so a bearing is the same on screen).
+function coneTip(s, deg) {
+  const rad = ((deg ?? 0) * Math.PI) / 180, len = (settings().iconSize / 2) * CONE_LEN;
+  return { x: s.x + Math.sin(rad) * len, y: s.y - Math.cos(rad) * len };
+}
+
+function drawClueCones(g) {
+  const c = clueCones();
+  if (!c) return;
+  const len = (settings().iconSize / 2) * CONE_LEN;
+  const editable = !state.readOnly && c.box && !c.box.readOnly;
+  c.views.forEach((v, i) => {
+    const s = coneScreenPos(g, v);
+    const active = state.drag?.cone?.at === v.at || state.hoverCone === v.at;
+    const ghost = v.deg == null;
+    // The facing cone: 90° wide (a 90° FOV), with a bold outline (dashed while it has no facing yet).
+    const a = (((v.deg ?? 0) - 90) * Math.PI) / 180;
+    ctx.save();
+    ctx.beginPath();
+    ctx.moveTo(s.x, s.y);
+    ctx.arc(s.x, s.y, len, a - Math.PI / 4, a + Math.PI / 4);
+    ctx.closePath();
+    ctx.fillStyle = `rgba(${VIEW_RGB},${ghost ? 0.15 : active ? 0.5 : 0.32})`;
+    ctx.fill();
+    ctx.setLineDash(ghost ? [5, 4] : []);
+    ctx.lineJoin = 'round';
+    ctx.lineWidth = 5;
+    ctx.strokeStyle = 'rgba(0,0,0,0.7)';
+    ctx.stroke();
+    ctx.lineWidth = active ? 3.5 : 2.5;
+    ctx.strokeStyle = active ? '#fff' : VIEW_COLOR;
+    ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.beginPath();
+    ctx.arc(s.x, s.y, 7, 0, Math.PI * 2);
+    ctx.fillStyle = VIEW_COLOR;
+    ctx.fill();
+    ctx.lineWidth = 2.5;
+    ctx.strokeStyle = '#111';
+    ctx.stroke();
+    if (c.views.length > 1) drawLabel(String(i + 1), s.x, s.y + 10, VIEW_COLOR);
+    if (editable) {
+      const tip = coneTip(s, v.deg);
+      ctx.beginPath();
+      ctx.arc(tip.x, tip.y, 7, 0, Math.PI * 2);
+      ctx.fillStyle = active ? '#fff' : VIEW_COLOR;
+      ctx.fill();
+      ctx.lineWidth = 2;
+      ctx.strokeStyle = 'rgba(17,19,23,0.9)';
+      ctx.stroke();
+      if (ghost) drawLabel('drag to aim', tip.x, tip.y - 26, VIEW_COLOR);
+      else if (active) drawLabel(`${facingWords(v.deg)} (${v.deg}°)`, tip.x, tip.y - 26, '#fff');
+    }
+    ctx.restore();
+  });
+}
+
+// The cone whose tip handle is under the mouse: its view, or null.
+function coneHit(sx, sy) {
+  const c = clueCones();
+  if (!c || state.readOnly || !c.box || c.box.readOnly) return null;
+  const g = geometry();
+  return c.views.find((v) => {
+    const tip = coneTip(coneScreenPos(g, v), v.deg);
+    return (tip.x - sx) ** 2 + (tip.y - sy) ** 2 <= 11 ** 2;
+  }) || null;
+}
+
+// Turn the cone of the position at `at` in the note to `deg`: its facing (on the same line, after the
+// position) is rewritten, or added right after the position.
+function aimClueCone(at, deg) {
+  const c = clueCones();
+  const v = c?.views.find((x) => x.at === at);
+  if (!v || !c.box) return;
+  const note = c.box.value;
+  const lineEnd = note.indexOf('\n', v.end) < 0 ? note.length : note.indexOf('\n', v.end);
+  const next = c.views.find((x) => x.at > v.at)?.at ?? Infinity;
+  const stop = Math.min(lineEnd, next);
+  const rest = note.slice(v.end, stop);
+  const facing = `${facingWords(deg)} (${deg}°)`;
+  const m = FACING_WORDS.exec(rest);
+  let line;
+  if (m) {
+    const tail = /\s$/.test(m[0]) && rest.slice(m.index + m[0].length).trim() ? ' ' : '';
+    line = rest.slice(0, m.index) + `${m[1]} ${facing}` + tail + rest.slice(m.index + m[0].length);
+  } else line = ` facing ${facing}` + rest;
+  c.box.value = note.slice(0, v.end) + line + note.slice(stop);
+  c.box.oninput();
 }
 
 function drawMeasure(g) {
@@ -1942,6 +2101,12 @@ function bindCanvas() {
       if (touches.size > 2) return;
     }
     const pos = eventPos(e);
+    const cone = e.button === 0 ? coneHit(pos.x, pos.y) : null;
+    if (cone) {
+      canvas.setPointerCapture(e.pointerId);
+      state.drag = { start: pos, last: pos, moved: false, cone };
+      return;
+    }
     const aim = e.button === 0 ? aimHit(pos.x, pos.y) : null;
     if (aim) {
       canvas.setPointerCapture(e.pointerId);
@@ -1984,7 +2149,12 @@ function bindCanvas() {
     state.cursor = pos;
     const d = state.drag;
 
-    if (d?.aim) {
+    if (d?.cone) {
+      const s = coneScreenPos(geometry(), d.cone);
+      const deg = Math.round(((Math.atan2(pos.x - s.x, s.y - pos.y) * 180) / Math.PI + 360) % 360);
+      d.moved = true;
+      if (deg !== d.cone.deg) aimClueCone(d.cone.at, (d.cone.deg = deg));
+    } else if (d?.aim) {
       const s = poiScreenPos(geometry(), d.aim);
       const before = { ...d.aim };
       d.aim.direction = Math.round(((Math.atan2(pos.x - s.x, s.y - pos.y) * 180) / Math.PI + 360) % 360);
@@ -2015,7 +2185,12 @@ function bindCanvas() {
     } else {
       const hit = hitTest(pos.x, pos.y);
       const hover = hit ? hit.child || hit.poi : null;
-      canvas.classList.toggle('aiming', !!aimHit(pos.x, pos.y));
+      const cone = coneHit(pos.x, pos.y)?.at ?? null;
+      if (cone !== state.hoverCone) {
+        state.hoverCone = cone;
+        render();
+      }
+      canvas.classList.toggle('aiming', cone != null || !!aimHit(pos.x, pos.y));
       if (hover !== state.hoverPoi) {
         state.hoverPoi = hover;
         const locked = !!hover && (state.readOnly || isLocked(hover, !!hit.child));
@@ -2049,7 +2224,10 @@ function bindCanvas() {
     canvas.classList.remove('panning');
     if (!d) return;
 
-    if (d.aim) {
+    if (d.cone) {
+      if (!d.moved && d.cone.deg == null) aimClueCone(d.cone.at, 0); // a click on the ghost cone: facing north
+      render();
+    } else if (d.aim) {
       if (d.aim.direction == null) d.aim.direction = 0; // a click on the ghost arrow: facing north
       poisChanged();
     } else if (d.item && d.moved) {
@@ -2932,7 +3110,9 @@ function pendingChip(ts) {
   if (type) chip.querySelector('img').src = type.src;
   else chip.querySelector('img').remove();
   if (ts.why) chip.title = 'Tagged from: ' + ts.why;
-  if (ts.predicted?.poi) chip.title += (chip.title ? '\n' : '') + 'Station predicted: open it to see where';
+  if (ts.predicted?.poi || (isSpawnTs(ts) && ts.predicted?.at)) {
+    chip.title += (chip.title ? '\n' : '') + (isSpawnTs(ts) ? 'Spawn' : 'Station') + ' predicted: open it to see where';
+  }
   return chip;
 }
 
@@ -3090,11 +3270,21 @@ const CLUES = {
   zone: 'Zone', route: 'Route from spawn', memory: 'From memory', other_event: 'Earlier / later event',
 };
 const isDefend = (ts) => ts?.tag === 'cashout_defend';
-// The prediction drawn on the map: the open Defend's, until it's linked to that station.
+// A Spawn (match start or team-wipe respawn) can have a prediction too, in the same shape:
+// `predicted: { map, poi | null (a new spawn), runnerUp, at, why, by: 'claude', made }`, from the
+// tag-vod skill's spawn.py.
+const SPAWN_CLUES = {
+  drop: 'Drop-in view', compass: 'Compass direction', marker: 'Distance to cashout marker',
+  landmark: 'Landmark / sign', zone: 'Zone', other_event: 'Earlier / later event', memory: 'From memory',
+};
+const isSpawnTs = (ts) => !!ts && !ts.tag && /^spawn$/i.test((ts.text || '').trim());
+// The prediction drawn on the map: the open Defend's or Spawn's, until it's linked to that icon.
 const shownPrediction = () => {
   const d = vod.draft;
-  const p = isDefend(d?.editing) && d.editing.predicted;
-  return (p?.poi || p?.at || p?.runnerUp) && !(d.link?.map === p.map && d.link?.poi === p.poi) ? p : null;
+  const ts = d?.editing;
+  const p = (isDefend(ts) || isSpawnTs(ts)) && ts.predicted;
+  if (!(p?.poi || p?.at || p?.runnerUp) || (d.link?.map === p.map && d.link?.poi === p.poi)) return null;
+  return { ...p, color: isSpawnTs(ts) ? SPAWN_PREDICTED_COLOR : PREDICTED_COLOR };
 };
 
 function renderStationFields(el, ts) {
@@ -3102,9 +3292,11 @@ function renderStationFields(el, ts) {
   el.innerHTML = '';
   const d = vod.draft;
   const p = ts.predicted;
+  const spawn = isSpawnTs(ts);
+  const what = spawn ? 'spawn' : 'station';
 
   const guess = document.createElement('div');
-  guess.className = 'station-guess';
+  guess.className = 'station-guess' + (spawn ? ' spawn' : '');
   const pLink = p?.poi && { map: p.map, poi: p.poi };
   const rLink = p?.runnerUp && { map: p.map, poi: p.runnerUp };
   const actual = d.link && !d.link.child && resolveLink(d.link) ? d.link : null;
@@ -3121,15 +3313,15 @@ function renderStationFields(el, ts) {
     };
     return use;
   };
-  if (!p) guess.textContent = 'No prediction for this Defend yet.';
+  if (!p) guess.textContent = `No prediction for this ${spawn ? 'Spawn' : 'Defend'} yet.`;
   else if (!pLink && p.by === 'claude') {
-    guess.textContent = 'None of the icons: a new station' + (p.at ? ` near (${Math.round(p.at.x)}, ${Math.round(p.at.y)}), the ✕ on the map` : '') + '?';
+    guess.textContent = `None of the icons: a new ${what}` + (p.at ? ` near (${Math.round(p.at.x)}, ${Math.round(p.at.y)}), the ✕ on the map` : '') + '?';
     if (actual) {
       const res = document.createElement('span');
       // Ids start with the time they were made (newId): an icon placed after the prediction is new.
       const isNew = p.made && parseInt(actual.poi.slice(0, 8), 36) > p.made;
       res.className = 'station-result ' + (isNew ? 'right' : p.made ? 'wrong' : '');
-      res.textContent = isNew ? '✓ a new station' : p.made ? '✗ an existing icon' : 'linked';
+      res.textContent = isNew ? `✓ a new ${what}` : p.made ? '✗ an existing icon' : 'linked';
       guess.appendChild(res);
     }
   } else if (!pLink) guess.textContent = 'No guess.';
@@ -3143,23 +3335,23 @@ function renderStationFields(el, ts) {
       res.textContent = right ? '✓ right' : second ? '≈ the runner-up' : '✗ wrong';
       guess.appendChild(res);
     } else if (poi && !state.readOnly) {
-      guess.appendChild(useButton(pLink, 'Use prediction', 'Link this Defend to the predicted station (then save)'));
+      guess.appendChild(useButton(pLink, 'Use prediction', `Link this ${spawn ? 'Spawn' : 'Defend'} to the predicted ${what} (then save)`));
     }
   }
   let runner = null;
   if (rLink && resolveLink(rLink)?.poi) {
     runner = document.createElement('div');
-    runner.className = 'station-guess';
+    runner.className = 'station-guess' + (spawn ? ' spawn' : '');
     runner.append('Runner-up ', linkChip(rLink));
     if (!actual && !state.readOnly) runner.appendChild(useButton(rLink, "It's the runner-up", 'Link this Defend to the second choice (then save)'));
   }
   const why = document.createElement('p');
   why.className = 'hint';
   why.textContent = p?.why || '';
-  el.append(fieldBlock('Predicted station', ...[guess, runner, why].filter(Boolean)));
+  el.append(fieldBlock(`Predicted ${what}`, ...[guess, runner, why].filter(Boolean)));
 
-  el.append(howFoundBlock(ts, CLUES, 'How I found it', 'What gave it away?',
-    'Add the current video time: a moment that shows where the station is'));
+  el.append(howFoundBlock(ts, spawn ? SPAWN_CLUES : CLUES, 'How I found it', 'What gave it away?',
+    `Add the current video time: a moment that shows where the ${what} is`));
 }
 
 // An Enemy Appears from the tag-vod skill's enemy-appears.py: when it was detected (`predicted:
@@ -3178,7 +3370,7 @@ const enemyOffset = (t, p) => (p?.t != null && Math.abs(t - p.t) >= 0.5 ? round1
 // Appears with a verdict, or linked), or null for a timestamp with no prediction. Separate from
 // a match's `reviewed`, which marks the whole match done.
 function predictionReview(ts) {
-  if (isDefend(ts) && (ts.predicted?.poi || ts.predicted?.by === 'claude')) return ts.link ? 'done' : 'todo';
+  if ((isDefend(ts) || isSpawnTs(ts)) && (ts.predicted?.poi || ts.predicted?.by === 'claude')) return ts.link ? 'done' : 'todo';
   if (isEnemyAppears(ts) && ts.predicted?.t != null) return ts.verdict || ts.link ? 'done' : 'todo';
   return null;
 }
@@ -3304,6 +3496,7 @@ function howFoundBlock(ts, clueLabels, title, placeholder, markTitle) {
     (ts.howFound ??= {}).note = note.value.trim() || undefined;
     scheduleSave();
     checkDup();
+    render(); // the clue cones
   };
   // Not rebuilt on blur: that would swallow a click on the panel's buttons (e.g. Mark clue moment).
   note.onblur = tidy;
@@ -3409,14 +3602,20 @@ const loadoutIcon = (cat, name) => `picker/${cat}/${encodeURIComponent(name)}.pn
 
 const picker = { pick: {}, step: 'map', hideReviewed: false, pred: 'all', ...JSON.parse(localStorage.getItem('picker') || '{}') };
 const savePicker = () => localStorage.setItem('picker', JSON.stringify(picker));
-// The predictions filter (predictionReview): matches with some still to review, or with all reviewed.
+// The predictions filter (predictionReview): matches with some still to review, or with all reviewed;
+// any prediction, or only the Defends' stations (x.st) or the Spawns' (x.sp).
 const PRED_FILTERS = {
   all: { label: 'All matches', ok: () => true },
   todo: { label: 'Predictions to review', ok: (x) => x.pred.todo > 0 },
   done: { label: 'Predictions reviewed', ok: (x) => x.pred.total > 0 && !x.pred.todo },
+  st_todo: { label: 'Station predictions to review', ok: (x) => x.st.done < x.st.total },
+  st_done: { label: 'Station predictions reviewed', ok: (x) => x.st.total > 0 && x.st.done === x.st.total },
+  sp_todo: { label: 'Spawn predictions to review', ok: (x) => x.sp.done < x.sp.total },
+  sp_done: { label: 'Spawn predictions reviewed', ok: (x) => x.sp.total > 0 && x.sp.done === x.sp.total },
 };
 
-// [{ file, vod, start, finish, map, m, result, n: { tag: count }, pred: { todo, total } }], newest VOD first.
+// [{ file, vod, start, finish, map, m, result, n: { tag: count }, pred: { todo, total }, st / sp: { done, total } }],
+// newest VOD first.
 function taggedMatches() {
   const out = [];
   for (const [file, v] of Object.entries(state.data.vods || {})) {
@@ -3429,15 +3628,17 @@ function taggedMatches() {
       const n = {};
       const pred = { todo: 0, total: 0 };
       const st = { done: 0, total: 0 }; // the Defends' station predictions
+      const sp = { done: 0, total: 0 }; // the Spawns' spawn predictions
       for (const x of ts) {
-        if (!x.tag || x.t < start.t || x.t > (finish?.t ?? Infinity)) continue;
-        n[x.tag] = (n[x.tag] || 0) + 1;
+        if ((!x.tag && !isSpawnTs(x)) || x.t < start.t || x.t > (finish?.t ?? Infinity)) continue;
+        if (x.tag) n[x.tag] = (n[x.tag] || 0) + 1;
         const r = predictionReview(x);
         if (r) pred.total++;
         if (r === 'todo') pred.todo++;
         if (r && isDefend(x)) st.total++, (st.done += r === 'done');
+        if (r && isSpawnTs(x)) sp.total++, (sp.done += r === 'done');
       }
-      out.push({ file, vod: v, start, finish, map: start.map, m: start.match, result: finish?.result, n, pred, st });
+      out.push({ file, vod: v, start, finish, map: start.map, m: start.match, result: finish?.result, n, pred, st, sp });
     });
   }
   return out.sort((a, b) => b.file.localeCompare(a.file) || a.start.t - b.start.t);
@@ -3517,17 +3718,17 @@ function renderMatches() {
   const before = pickedMatches(all, stepAt);
   const chosen = step.multi ? picker.pick[step.key] || [] : null;
   const left = step.multi ? before.filter((x) => fitsPick(step, x, chosen)) : before;
+  const sum = (list, k) => list.reduce((a, x) => ({ done: a.done + x[k].done, total: a.total + x[k].total }), { done: 0, total: 0 });
   const tally = (list) => ({ total: list.length, todo: list.filter((x) => !x.start.reviewed).length,
-    st: list.reduce((a, x) => ({ done: a.done + x.st.done, total: a.total + x.st.total }), { done: 0, total: 0 }) });
+    st: sum(list, 'st'), sp: sum(list, 'sp') });
   const counts = new Map();
   for (const x of left) {
     for (const v of step.multi ? step.of(x).filter((g) => !chosen.includes(g)) : [step.of(x)]) {
       if (!v) continue;
-      const c = counts.get(v) || { total: 0, todo: 0, st: { done: 0, total: 0 } };
+      const c = counts.get(v) || { total: 0, todo: 0, st: { done: 0, total: 0 }, sp: { done: 0, total: 0 } };
       c.total++;
       if (!x.start.reviewed) c.todo++;
-      c.st.done += x.st.done;
-      c.st.total += x.st.total;
+      for (const k of ['st', 'sp']) (c[k].done += x[k].done), (c[k].total += x[k].total);
       counts.set(v, c);
     }
   }
@@ -3549,11 +3750,16 @@ function renderMatches() {
     num.textContent = c.todo === c.total ? c.total : `${c.todo} / ${c.total}`;
     num.title = c.todo === c.total ? `${c.total} matches` : `${c.todo} not reviewed of ${c.total}`;
     b.append(label, num);
-    if (c.st?.total && !state.readOnly) {
+    // Under the match count: the station predictions (blue), then the spawn ones (green).
+    let top = 34;
+    for (const [k, cls, what] of [['st', '', 'Cashout Station'], ['sp', ' spawn', 'Spawn']]) {
+      if (!c[k]?.total || state.readOnly) continue;
       const sn = document.createElement('span');
-      sn.className = 'pk-card-num pk-card-pred';
-      sn.textContent = `${c.st.done} / ${c.st.total}`;
-      sn.title = `Cashout Station predictions: ${c.st.done} evaluated of ${c.st.total} made`;
+      sn.className = 'pk-card-num pk-card-pred' + cls;
+      sn.style.top = top + 'px';
+      top += 26;
+      sn.textContent = `${c[k].done} / ${c[k].total}`;
+      sn.title = `${what} predictions: ${c[k].done} evaluated of ${c[k].total} made`;
       b.appendChild(sn);
     }
     b.onclick = () => {
@@ -3614,12 +3820,12 @@ function matchRow(x) {
     res.textContent = x.result;
     head.appendChild(res);
   }
-  // Its predictions (station / Enemy Appears) still to review; the hosted site doesn't show them.
+  // Its predictions (station / spawn / Enemy Appears) still to review; the hosted site doesn't show them.
   if (x.pred.total && !state.readOnly) {
     const p = document.createElement('span');
     p.className = 'review-badge ' + (x.pred.todo ? 'todo' : 'done');
     p.textContent = x.pred.todo ? `${x.pred.todo} / ${x.pred.total} to review` : '✓ predictions';
-    p.title = x.pred.todo ? `${x.pred.todo} of ${x.pred.total} predictions (Defend stations, Enemy Appears) to review`
+    p.title = x.pred.todo ? `${x.pred.todo} of ${x.pred.total} predictions (Defend stations, Spawns, Enemy Appears) to review`
       : `All ${x.pred.total} predictions reviewed`;
     head.appendChild(p);
   }
@@ -5503,7 +5709,7 @@ function editTimestamp(ts) {
   renderVod();
   if (ts.link) goToLink(ts.link);
   else if (ts.map && ts.map !== state.currentId && state.maps.some((m) => m.id === ts.map)) selectMap(ts.map);
-  if (!ts.link && (ts.predicted?.poi || ts.predicted?.at)) setTypeVisible('cashout_station', true); // to see its ring
+  if (!ts.link && (ts.predicted?.poi || ts.predicted?.at)) setTypeVisible(isSpawnTs(ts) ? 'spawn' : 'cashout_station', true); // to see its ring
 }
 
 async function playTimestamp(file, ts) {
@@ -5755,7 +5961,8 @@ function renderTsList() {
     const c = isStart(ts.text) && preds.get(ts);
     let text, title, cls;
     if (r === 'todo') {
-      [text, title, cls] = ['Review', isDefend(ts) ? 'Station predicted: link the actual station' : 'Detected: give it a verdict', 'todo'];
+      [text, title, cls] = ['Review', isDefend(ts) ? 'Station predicted: link the actual station'
+        : isSpawnTs(ts) ? 'Spawn predicted: link the actual spawn' : 'Detected: give it a verdict', 'todo'];
     } else if (r === 'done') {
       [text, title, cls] = ['✓', 'Prediction reviewed', 'done'];
     } else if (c?.todo) {
@@ -5766,6 +5973,7 @@ function renderTsList() {
     li.classList.add('review-' + cls);
     const b = document.createElement('span');
     b.className = 'review-badge ' + cls;
+    if (r && isSpawnTs(ts)) li.classList.add('spawn-pred'), b.classList.add('spawn');
     b.textContent = text;
     b.title = title;
     li.insertBefore(b, li.querySelector('.name'));
@@ -5952,10 +6160,12 @@ function renderDraft() {
   const finish = d.editing && hasMatches(vod.file) && isFinish(d.editing.text) ? d.editing : null;
   const defend = d.editing && hasMatches(vod.file) && isDefend(d.editing) ? d.editing : null;
   const enemy = d.editing && hasMatches(vod.file) && isEnemyAppears(d.editing) ? d.editing : null;
-  fields.hidden = !start && !finish && !defend && !enemy && (!linked || !hasIconFields(linked));
+  // A Spawn has the fields once it has a prediction (or the user's "How I found it").
+  const spawn = d.editing && hasMatches(vod.file) && isSpawnTs(d.editing) && (d.editing.predicted || d.editing.howFound) ? d.editing : null;
+  fields.hidden = !start && !finish && !defend && !enemy && !spawn && (!linked || !hasIconFields(linked));
   if (start) renderMatchFields(fields, start);
   else if (finish) renderResultField(fields, finish);
-  else if (defend) renderStationFields(fields, defend);
+  else if (defend || spawn) renderStationFields(fields, defend || spawn);
   else if (enemy) renderEnemyFields(fields, enemy);
   else if (!fields.hidden) renderIconFields(fields, linked);
 

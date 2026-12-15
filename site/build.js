@@ -157,10 +157,12 @@ function gridToImage(m, gx, gy) {
   return { x: x * cos + y * sin + W / 2, y: -x * sin + y * cos + H / 2 };
 }
 // "facing north east" / "looking south" / "facing north slight west" -> a bearing (0 = north), or null.
+// A cone aimed in the app adds the exact bearing: "facing south slight east (165°)".
 const BEARING = { north: [0, 1], south: [0, -1], east: [1, 0], west: [-1, 0], souh: [0, -1] };
 function facingOf(text) {
-  const m = /(?:facing|looking)\s+((?:(?:north|south|souh|east|west|slight(?:ly)?|-)\s*)+)/i.exec(text || '');
+  const m = /(?:facing|looking)\s+((?:(?:north|south|souh|east|west|slight(?:ly)?|-)\s*)+)(?:\(\s*(\d+)\s*°\s*\))?/i.exec(text || '');
   if (!m) return null;
+  if (m[2] != null) return { deg: +m[2] % 360, text: m[1].trim() };
   let dx = 0, dy = 0, k = 1;
   for (const w of m[1].toLowerCase().split(/[\s-]+/).filter(Boolean)) {
     if (w.startsWith('slight')) k = 0.4;

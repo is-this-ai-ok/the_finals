@@ -535,6 +535,11 @@ button.ts { padding: 4px 6px; }
 .ts-list li.review-todo { background: rgba(79, 195, 247, .10); box-shadow: inset 3px 0 0 #4fc3f7; }
 .ts-list li.review-todo.selected { background: rgba(245, 197, 24, .15); }
 .ts-list li.review-todo.current { box-shadow: inset 3px 0 0 #4fc3f7, inset 6px 0 0 var(--accent); }
+/* A Spawn's prediction: green, as its ring on the map (SPAWN_PREDICTED_COLOR). */
+.review-badge.todo.spawn { background: #7ee081; color: #0d200f; }
+.ts-list li.review-todo.spawn-pred { background: rgba(126, 224, 129, .10); box-shadow: inset 3px 0 0 #7ee081; }
+.ts-list li.review-todo.spawn-pred.selected { background: rgba(245, 197, 24, .15); }
+.ts-list li.review-todo.spawn-pred.current { box-shadow: inset 3px 0 0 #7ee081, inset 6px 0 0 var(--accent); }
 .ts-list li.review-done:not(.marker) .name { color: var(--muted); }
 #sel-ts-list .name { white-space: normal; }
 
@@ -937,6 +942,8 @@ body.remote #vod-video { display: none; }
 }
 .pk-card-pred { top: 34px; color: #4fc3f7; font-size: 13px; }
 .pk-card-pred::before { content: '◎ '; }
+.pk-card-pred.spawn { color: #7ee081; }
+.pk-card-pred.spawn::before { content: '⤓ '; }
 .pk-noimg { display: flex; align-items: center; justify-content: center; font: 600 11px var(--fx-font); color: var(--fx-muted); text-align: center; }
 .pk-list-head { display: flex; align-items: baseline; justify-content: space-between; }
 .pk-filters { display: flex; align-items: baseline; gap: 16px; }
@@ -987,6 +994,7 @@ body.remote #vod-video { display: none; }
 /* A Cashout Defend's predicted station and "How I found it" (renderStationFields). */
 .station-guess { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 .station-guess .link-chip { border: 1px dashed #4fc3f7; }
+.station-guess.spawn .link-chip { border-color: #7ee081; }
 .station-result { font-size: 12px; font-weight: 600; }
 .station-result.right { color: var(--ok); }
 .station-result.wrong { color: var(--danger); }
