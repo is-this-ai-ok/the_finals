@@ -11,7 +11,11 @@
 //
 // Scenes:
 //   { type: "map",  dur, view, hilite? (id or ids), show?, arrows?: [{ id, draw?: [start, end], hot?, dim?, color? }],
-//     rings?: [{ c: [x, y], rx, ry (frame px), color?, draw?: [start, end] }] }
+//     rings?: [{ c: [x, y], rx, ry (frame px), color?, draw?: [start, end] }],
+//     cones?: [{ c: [x, y] (the player), to (where they look; its length the cone's), color?, draw? }] }
+//       cones are 90° purple (or `color`) player views, growing out from c over `draw`;
+//     shapes?: [{ pts: [[x, y], …] (frame px), color?, draw? }] closed yellow (or `color`)
+//       outlines (boxes, polygons), traced round over `draw`
 //       show lists POI or secondary-icon ids drawn whatever spec.types says (map
 //       and zoom scenes); spec.iconLabels ({ id: text }) names them
 //       arrows are named in spec.arrows ({ id: { from, to } or { path: [[x, y], …] },
@@ -21,18 +25,20 @@
 //       puts an X at its cross point and fades the rest to a dashed line, `pause` (s)
 //       stops a drawing arrow that long at its first mark, highlighting it
 //   { type: "zoom", dur, move, from, to, hilite? }    eases from one view to the other over `move` s
-//   { type: "clip", t, pre, post, full?, inset?, hold?, still?, vod?, match?, header? }
+//   { type: "clip", t, pre, post, full?, inset?, hold?, still?, vod?, match?, header?, crop? }
 //       the VOD from t - pre to t + post, its audio at spec.volume (default 1);
 //       vod/match take it from another VOD than spec.vod/spec.match; header names the
-//       spec.headers entry above it (default "clip"); still shows the frame at t,
+//       spec.headers entry above it (default "clip"); crop: [x, y, w, h] (VOD px, 4:5) is
+//       the part it shows (default the centre, full height; smaller zooms in); still shows the frame at t,
 //       silent, for pre + post s; on a still, pop: [{ crop: [x, y, w, h] VOD px, from: [x, y, w],
 //       to: [x, y, w] (output px, w its width), show: [grow, back?], move, highlight?: [x, y, w, h]
 //       crop px }] shows a piece of the VOD at `from`, grows it to `to` (dimming the
 //       picture) over `move` s from `grow` and eases it back by `back` (scene s), its
 //       highlight boxed in pink once grown; rings: [{ at, c: [x, y], rx, ry, color? }] draws a
 //       yellow (or `color`) ellipse (output px) in at `at` s; arrows: [{ at, from, to, color? }]
-//       grows a yellow (or `color`) arrow (output px) in at `at` s (both from the Shorts tab's
-//       drawings: tools/shorts/idea-marks.mjs); bullets: { at: [x, y], gap?, items: [{ at, text }] }
+//       grows a yellow (or `color`) arrow (output px) in at `at` s; shapes: [{ at, pts: [[x, y], …],
+//       color? }] traces a closed yellow (or `color`) outline (a box or polygon, output px) in
+//       at `at` s (all three from the Shorts tab's drawings: tools/shorts/idea-marks.mjs); bullets: { at: [x, y], gap?, items: [{ at, text }] }
 //       numbers the items in a list (top left at `at`, output px), each fading in `at` s
 //       into the clip; inset (one or a list) = { crop: [x, y, w, h] VOD px,
 //       at: [x, y] output px, scale } puts a piece the 4:5 crop drops (e.g. the
@@ -388,7 +394,7 @@ async function mapFrames() {
           if (s.type === 'clip') continue;
           const dir = path.join(tmp, `map${i}`);
           fs.mkdirSync(dir);
-          const moving = s.type === 'zoom' || s.arrows?.some((a) => a.draw || a.hot || Array.isArray(a.cross)) || s.rings?.some((r) => r.draw);
+          const moving = s.type === 'zoom' || s.arrows?.some((a) => a.draw || a.hot || Array.isArray(a.cross)) || [s.rings, s.cones, s.shapes].some((l) => l?.some((x) => x.draw));
           const n = moving ? Math.round(s.dur * FPS) : 1;
           for (let f = 0; f < n; f++) {
             const png = await evaluate(`shortFrame(${JSON.stringify(mapView(s, f / FPS))}, ${JSON.stringify(mapOpts(s, f / FPS))})`);
@@ -432,6 +438,8 @@ function mapOpts(s, t) {
       crossK: Array.isArray(a.cross) ? ease((t - a.cross[0]) / (a.cross[1] - a.cross[0])) : a.cross ? 1 : 0,
     })),
     rings: (s.rings || []).map((r) => ({ ...r, p: r.draw ? ease((t - r.draw[0]) / (r.draw[1] - r.draw[0])) : 1 })),
+    cones: (s.cones || []).map((c) => ({ ...c, p: c.draw ? ease((t - c.draw[0]) / (c.draw[1] - c.draw[0])) : 1 })),
+    shapes: (s.shapes || []).map((x) => ({ ...x, p: x.draw ? ease((t - x.draw[0]) / (x.draw[1] - x.draw[0])) : 1 })),
   };
 }
 
@@ -586,11 +594,11 @@ async function arrowFrames() {
   } });
 }
 
-// A still with `pop`, `rings` or `arrows`: every frame of its 4:5 crop drawn on a canvas — the
+// A still with `pop`, `rings`, `arrows` or `shapes`: every frame of its 4:5 crop drawn on a canvas — the
 // VOD frame, the pieces growing from their corners to the middle over a dimmed
-// picture, pink highlight boxes, and yellow (or coloured) rings and arrows drawn in.
+// picture, pink highlight boxes, and yellow (or coloured) rings, arrows and shapes drawn in.
 async function stillFrames() {
-  const jobs = spec.scenes.map((s, i) => ({ s, i })).filter(({ s }) => s.type === 'clip' && s.still && (s.pop || s.rings || s.arrows));
+  const jobs = spec.scenes.map((s, i) => ({ s, i })).filter(({ s }) => s.type === 'clip' && s.still && (s.pop || s.rings || s.arrows || s.shapes));
   if (!jobs.length) return;
   const ch = W * 5 / 4, top = BAND.top + (BAND.h - ch) / 2;
   for (const { s, i } of jobs) {
@@ -611,8 +619,8 @@ async function stillFrames() {
       const c = document.createElement('canvas');
       c.width = ${W}; c.height = ${ch};
       const g = c.getContext('2d');
-      const sx = (img.width - img.height * 4 / 5) / 2;
-      g.drawImage(img, sx, 0, img.height * 4 / 5, img.height, 0, 0, ${W}, ${ch});
+      const [sx, sy, sw, sh] = s.crop || [(img.width - img.height * 4 / 5) / 2, 0, img.height * 4 / 5, img.height];
+      g.drawImage(img, sx, sy, sw, sh, 0, 0, ${W}, ${ch});
       // Insets as on a played clip: the piece over a dark plate, under the dimming.
       for (const { crop: [cx, cy, cw, chh], at: [ix, iy], scale = 1 } of [s.inset || []].flat()) {
         const iw = Math.round(cw * scale / 2) * 2, ih = Math.round(chh * scale / 2) * 2;
@@ -651,6 +659,27 @@ async function stillFrames() {
         ring(); g.lineWidth = 16; g.strokeStyle = 'rgba(17,19,23,0.9)'; g.stroke();
         ring(); g.lineWidth = 8; g.strokeStyle = r.color || '#f5c518'; g.stroke();
       }
+      // Boxes and polygons traced round from their first point, like the rings.
+      for (const sh of s.shapes || []) {
+        const p = ease((t - sh.at) / ${ARROW_DRAW});
+        if (p <= 0) continue;
+        const loop = [...sh.pts, sh.pts[0]].map(([x, y]) => [x, y - ${top}]);
+        const lens = loop.slice(1).map((q, k) => Math.hypot(q[0] - loop[k][0], q[1] - loop[k][1]));
+        const total = lens.reduce((a, b) => a + b, 0);
+        const trace = () => {
+          let left = total * p;
+          g.beginPath(); g.moveTo(...loop[0]);
+          for (let k = 0; k < lens.length && left > 0; k++) {
+            const f = Math.min(1, left / (lens[k] || 1)), [x0, y0] = loop[k], [x1, y1] = loop[k + 1];
+            g.lineTo(x0 + (x1 - x0) * f, y0 + (y1 - y0) * f);
+            left -= lens[k];
+          }
+          if (p >= 1) g.closePath();
+        };
+        g.lineCap = 'round'; g.lineJoin = 'round';
+        trace(); g.lineWidth = 16; g.strokeStyle = 'rgba(17,19,23,0.9)'; g.stroke();
+        trace(); g.lineWidth = 8; g.strokeStyle = sh.color || '#f5c518'; g.stroke();
+      }
       // Arrows as on a freeze, growing from \`from\` to \`to\`.
       for (const a of s.arrows || []) {
         const p = ease((t - a.at) / ${ARROW_DRAW});
@@ -683,7 +712,7 @@ async function stillFrames() {
       const src = `s${i}`;
       await evaluate(`setImg(${JSON.stringify(src)}, ${JSON.stringify('data:image/png;base64,' + fs.readFileSync(path.join(tmp, `stillsrc${i}.png`)).toString('base64'))})`);
       for (let f = 0; f < n; f++) {
-        const png = await evaluate(`still(${JSON.stringify(src)}, ${JSON.stringify({ pop: s.pop, rings: s.rings, arrows: s.arrows, inset: s.inset })}, ${f / FPS})`);
+        const png = await evaluate(`still(${JSON.stringify(src)}, ${JSON.stringify({ pop: s.pop, rings: s.rings, arrows: s.arrows, shapes: s.shapes, inset: s.inset, crop: s.crop })}, ${f / FPS})`);
         fs.writeFileSync(path.join(dir, `${String(f).padStart(4, '0')}.png`), Buffer.from(png.split(',')[1], 'base64'));
       }
     }
@@ -736,8 +765,8 @@ function segment(s, i) {
     const { file: src, offset } = clipSource(s);
     // A `still` shows the frame at t for the whole scene, without the clip's sound.
     inputs = [...card, '-ss', String(offset + s.t - (s.still ? 0 : s.pre)), '-t', String(s.still ? 1 : dur), '-i', src];
-    // Centre 4:5 crop of the 16:9 VOD, filling the band's width.
-    content = `[1:v]${s.still ? `trim=end_frame=1,setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=${dur},` : ''}fps=${FPS},crop=ih*4/5:ih,scale=${W}:${W * 5 / 4}:flags=lanczos,setsar=1[c]`;
+    // The 4:5 crop of the 16:9 VOD (the centre, or `crop`), filling the band's width.
+    content = `[1:v]${s.still ? `trim=end_frame=1,setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=${dur},` : ''}fps=${FPS},crop=${s.crop ? s.crop.join(':') : 'ih*4/5:ih'},scale=${W}:${W * 5 / 4}:flags=lanczos,setsar=1[c]`;
     audio = s.still
       ? `aevalsrc=0:c=stereo:s=48000:d=${dur}[a]`
       : `[1:a]aresample=48000,volume=${spec.volume ?? 1},afade=t=in:d=0.12,afade=t=out:st=${dur - 0.2}:d=0.2[a]`;

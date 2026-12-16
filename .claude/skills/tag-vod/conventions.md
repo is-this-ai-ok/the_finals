@@ -20,8 +20,8 @@ Break, Quick Cash, Bank It, Power Shift, Terminal Attack, Head2Head, limited-tim
 - **start:** when the match begins, i.e. the deploy just before the first spawn. Use the round
   timer or the first second the in-game HUD appears. A round's clock first reads about 9:28 at
   the deploy, then sits at 9:00 for a while (`events.py` takes the first reading near the top
-  value). A Final's clock starts at 14:00 in Ranked Cashout and 20:00 in an unranked Cashout
-  tournament.
+  value). A Final's clock always starts at 14:00, ranked or not, and a Final is
+  between two teams (the user, 2026-12-16).
   - Some streamers open a match on a small "break" layout (the game in an inset beside chat);
     `events.py` misses the timer there and starts the match 10–45 s late. Read the inset's clock,
     and look for pop-ups (the opening vault) in that stretch.
@@ -69,6 +69,10 @@ reviewing. Vault and cashout station sightings aren't tagged any more (the user 
 - **`spawn`:** the match start, plus every **team-wipe respawn**. The team-wipe respawn's time is
   the second the bottom bar's `TEAM RESPAWNING IN n` countdown reaches zero, not when the team
   lands. `RESPAWN AVAILABLE IN n` is a single player's death: don't tag it.
+  - **A stream banner over the bottom bar** (luiboolin's merch ad, the whole VOD) hides
+    `TEAM RESPAWNING` and `events.py` then drops every real wipe of ours: take the respawn from
+    the second our scoreboard tile's countdown reaches zero (±1 s; it matches the HUD coming
+    back), and keep the wipes the kill feed confirms.
 
 **Moments** (one `t`, first second it shows):
 - **`team_wipe_enemy`** ("Enemy Team Wiped"): our team wiped another team. The kill feed (top
@@ -149,6 +153,19 @@ they can place them on the map and see where they came from.
   real 11 times in 21, and 3–36 s before the enemy was on screen. It's not used any more.
 - The 2 false bars (and 1 early one) were olive / yellow-brown (144,139,3; 151,147,34;
   158,109,48), low on the screen (y 728, 810) or at its edge (x 1839): check such hits by eye.
+- A bar whose colour matches **none of the match's team tiles** (the `teams [...]` line it prints)
+  is false until its shot shows otherwise: 24 of 25 such bars were false across three VODs
+  (2026-12-15). Red scenery on Fangwai City (railing, carpet; 162,28,39); Kyoto's wood and
+  Fortune's orange walls up close (153,108,60; 171,125,40; 201,143,52); Las Vegas's Sandstorm
+  sand and orange interiors, our own HUD, a teammate's blue bar beside an orange object
+  (144–177, 49–108, 3–58: 18 of 18 in notbubbaa_'s VOD). The one real one was a yellow
+  (226,183,51) strip beside a player. Look at every such shot and drop the false ones from
+  `ea.json` before the update.
+- Bars that do match a tile can still be HUD (lostboykaleido, 2026-12-16: 19 of 22 bars false):
+  a yellow strip (184–245, 138–188, 34–49) at the screen centre just under the crosshair
+  (x 910–928, y 602), 11 times, a HUD bar, not a player; our own team-health panel bottom-left
+  (x < 300, y > 800) against orange/red walls; the compass/clock at the top (y < 100); purple
+  scenery on Nozomi matching a purple tile. The real ones had a player name under the bar.
 
 None in a stretch is normal (a quick complete, nobody came). It's linked later to an Enemy icon
 (a secondary icon), whose place and direction the user sets. It keeps its detected time as

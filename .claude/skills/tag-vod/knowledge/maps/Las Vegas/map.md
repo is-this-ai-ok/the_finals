@@ -1,10 +1,11 @@
 # Las Vegas
 
 `stations.jpg`: the map north-up with stations `S1`–`S21`, spawns and zones (redrawn 2026-12-09
-with S18–S21). Variants seen (tagged matches): Standard Issue (6), Sandstorm (3). [data] Round 2's three commit matches were Standard Issue. [data]
+with S18–S21). Variants seen (tagged matches): Standard Issue (6), Sandstorm (3; impieux's R2 too, 2026-12-10). [data] Round 2's three commit matches were Standard Issue. [data]
 
 **Starter file (2026-12-08)**, review round 1 2026-12-09 (Appoh R1 / R2 / Final, 8 Defends),
-round 2 2026-12-09 (commit R1 / R2 / Final, 12 Defends answered, 1 unanswered: 2:35:46).
+round 2 2026-12-09 (commit R1 / R2 / Final, 12 Defends answered, 1 unanswered: 2:35:46),
+round 3 (predicted 2026-12-10: impieux Sandstorm R2 1:39:04, 1 Defend; no new icon).
 Entries without `[you: …]` are still unconfirmed.
 
 The map is 3504 × 5466 grid units. North (larger y) is Parking; the south half is Argon (west)
@@ -52,6 +53,7 @@ Zones are the app's (the user's) zone polygons.
 | Fremont canopy above Argon's NW, looking down on the "OZE PRESENTED BY" floor and two POP POUR PERFORM prints (S10 28 m SW, below; read 32 m) | 764, 2334 | [you: commit 2:36:23, facing E, "marker behind player", photo] |
 | Yellow roof with curved black lanes, Argon's south; ENGIMO pillar ahead-left (S12 16 m E, S1 7 m N) | 882, 1350 | [you: commit 2:47:40, facing E, photo] |
 | Yellow roof in Argon's south; the white ENGIMO pillar (red Chinese banner, MINIMIZE RISK sign) on the right, a black curved duct (S1 8.5 m SW, marker pinned bottom-right) | 965, 1532 | [you: commit 2:59:29, facing NE, photo] |
+| Glamor's south track roof, on the MINIMIZE RISK MAXIMIZE FIREPOWER print ("OVERWHELMING ODDS" under it), looking WNW along the print, a red parapet with a drop on the left: S2 24 m **behind** (126° on the grid), B clamped to the bottom band with no distance | 2656, 1575 | [you: impieux 1:39:04, facing 303°, photo] |
 | Grey solar-panel roof in Zaraby's west; a teal fountain wall with palms beyond, the Fremont canopy and a POP POUR sign to the S (S9 12 m SW, below; read 15 m) | 600, 3639 | [you: commit 2:50:09, facing SW, photo] |
 | Vault (Glamor District) | 2259, 2063 | [data: the app's icon] |
 | Vault (Glamor District) | 3069, 2342 | [data: the app's icon] |
@@ -76,7 +78,7 @@ Zones are the app's (the user's) zone polygons.
 | Station | x, y | Zone | Defends | What's known |
 |---|---|---|---|---|
 | S1 | 872, 1449 | Argon District | 1 | Argon's south, **inside the building under a yellow roof** (a blasted hole in it), by a white ENGIMO pillar with a red Chinese-character banner and a "MINIMIZE RISK MAXIMIZE FIREPOWER" sign, a black curved duct and a tall yellow mural wall. From the roof at (965, 1532) facing NE, B 8.5 m behind-right (pinned bottom-right, 16 m with the height). [you: commit 2:59:29 photo; the inside from the predictor's frames, mine] **S1 vs S12** (17 m apart): from (882, 1350) S1 is 7 m N and S12 16 m E; the marker's side and distance from a placed spot decide. |
-| S2 | 2945, 1364 | Glamor District | 3 | Glamor's south edge, indoors on a red-neon catwalk room (an Alla acia logo) reached E through a door from the red track roof with the MINIMIZE RISK / MAXIMIZE FIREPOWER print; a tall glass hotel tower with an "Alla acia" sign just beyond the south edge. From the print's W end facing ~126, A 42 m ahead. [you: commit 2:31:04, 2:43:04, 2:44:54 (all right, ✕ 1–7 m); the look from the predictor's frames, mine] S15 is 14 m N: no tell yet beyond the distance. |
+| S2 | 2945, 1364 | Glamor District | 4 | Glamor's south edge, indoors on a red-neon catwalk room (an Alla acia logo) reached E through a door from the red track roof with the MINIMIZE RISK / MAXIMIZE FIREPOWER print; a tall glass hotel tower with an "Alla acia" sign just beyond the south edge. From the print's W end facing ~126, A 42 m ahead. [you: commit 2:31:04, 2:43:04, 2:44:54 (all right, ✕ 1–7 m); the look from the predictor's frames, mine] Also in **Sandstorm**: from (2656, 1575) on the print facing WNW (303°), S2 is 24 m behind (ESE); the team carried a vault box (Mrsack, the yellow "6" diamond) and plugged in ~45 s of game time later. [you: impieux 1:39:04 photo] So on that roof S2 is behind you when you read the print forwards. S15 is 14 m N: no tell yet beyond the distance. |
 | S3 | 3061, 3812 | Eastwood District | 4 | In a dark building in Eastwood's east block: red neon lines, a "SECTOR 3" wall sign, "TRADITION MEETS MODERNITY" and "MINIMIZE RISK MAXIMIZE FIREPOWER" walls (the Final, Sandstorm). From (2943, 3607) facing N the marker is 16 m ahead, a little left: the box had been **"yanked to the west from original position"**, so it sat ~10 m W of the icon. [you: Appoh 1:33:00, 1:33:11 photo] **The icon is right**: "S3 was knocked west in just that match" (destruction moved the box in that match only) [you: 2026-12-09 answer]. Confirmed again: from (2960, 3789) facing E in a dark hall with a red neon floor line and a pink MINIMIZE RISK MAXIMIZE FIREPOWER mural, A 7 m ahead [you: commit 2:54:31 photo]; from a red track roof at (2542, 3645) facing E, D 40 m ahead a little left [you: commit 2:46:26 photo]. A route there: the Stage-street jump pad (~1850, 3851) launches you E onto the east block's grey roofs, then down through a roof opening. From the grey AC-fan roof NE of it, looking SW, the white red-ledged "SECTOR 3" building with a red Alfa Acta banner tower stands far off (that's S21's building, ~70–90 m away, not beside you) and the box is 17–21 m below to the S / SSW: twice, both S3. [you: commit 2:46:26, 2:54:35, 2:56:22 answers; the route and roof view from the predictor's frames, mine] |
 | S4 | 731, 3964 | Zaraby District | 1 | Zaraby's NW, in an ENGIMO building (teal walls and floor mats, a huge orange "2" on the wall, escalators, slot machines). From the west teal roof at (327, 3753) facing E, B 31 m ahead-left. [you: Appoh 1:06:21, 1:06:44 photo; the interior from the predictor's frames, mine] S7 is 37 m E on the same latitude: tell them apart by the distance from a placed spot. |
 | S5 | 2746, 4322 | Parking | 1 | Parking's south-centre, below a red running-track roof with palms. From the roof of the tall white red-trimmed building at (2404, 3763) facing N / NE, A 44 m at ~29–31° (fits 14.7 u/m within 2 %). [you: commit 2:38:47 photo] S11 is 19 m SSW. |
@@ -144,6 +146,20 @@ Zones are the app's (the user's) zone polygons.
 - **commit 2:59:31: "none" (runner-up S10), was S1** (✕ 43 m off). Placed from "the" POP POUR
   print on the map image's NW roof; the print seen was another copy in Argon's south: the player
   was at (965, 1532), 48 m away, with S1 8.5 m behind-right. [you: commit 2:59:29 photo]
+- **impieux 1:39:04 (Sandstorm R2): "none" (runner-up S16, guess), was S2** (✕ (2450, 1710),
+  604 units = ~41 m at 14.7). The player was placed right: (2720, 1650) on the print roof facing
+  ~295, 98 units (~7 m) from the user's (2656, 1575) facing 303°. The miss was the bearing: B was
+  clamped to the **bottom band** (at the teammates' labels, no distance, their green off-screen
+  arrows beside it) and read as "19 m at ~285°, below beyond the left parapet"; it was behind,
+  at 126°, 24 m. Every icon was then ruled out "by bearing", S2 included, though S2's own entry
+  says it's reached E through a door from this print roof. The anchor was also written down as a
+  map-image print (±40 m) although the walkable print is in the Glamor zone entry from the user,
+  and "none" was kept from it anyway (against "none needs a confirmed anchor"), with the
+  unanswered commit 2:35:46 note as support. Same lesson as commit 2:36:23 ("marker behind
+  player") and 2:59:29 (B pinned bottom-right = behind-right): **a bottom-band marker is behind
+  you**. [you: impieux 1:39:04 photo]
+  The VOD skips ~45 s of game time at 5944: the photo (and the predictor's frames) show round
+  clock 2:54, the pop-up is at clock 2:09. The spot is 45 s before the plug-in, not at it. [data]
 - **Round 2 overall**: 6 of 7 misses were "none" at an icon that already existed (no new icon
   this round, 21 icons now). Each "none" stood on an unconfirmed anchor 21–55 m off; the HUD
   readings themselves fitted the actual icon from the user's spot within ~10 %. [data: commit
@@ -160,12 +176,15 @@ Zones are the app's (the user's) zone polygons.
   from it.
 - S9 and S13 are 11 m apart (the Nozomi twins merged at under ~12 m): two stations (S9 under the
   solar roof, S13 indoors on casino carpet), or one? Asked 2026-12-09.
-- commit 2:35:46 (unanswered by the user: "I have no idea where the cashout is"): Rai's D, 119 m
+- commit 2:35:46 (unanswered; **not an anchor or support for any pick**, impieux 1:39:04 leaned on it and missed): "I have no idea where the cashout is"): Rai's D, 119 m
   ESE–SE of the player, who was ~15 m from S10 (corrected by the 2:36:20 answer). 119 m × 14 from
   there lands in Glamor's west, ~(2000–2200, 1300–1700), where there is no icon (vaults (2214,
   1773), (2259, 2063); S16 ~45–55 m, S15 ~55 m). Spectating Rai at 2:36:42: D 22 m ahead in a
   red-carpet, pink-walled hall with an EXIT door, white-railed stairs and an Alla acia banner. No
   event of D is linked and nothing chains to it (no Complete in 2:35:46–2:37:56; the 2:38:43 steal
   is A at S5). Not recorded as an answer.
+- A second MINIMIZE RISK / MAXIMIZE FIREPOWER floor print reading N-S (impieux 1:33:31 facing
+  ~32, and 1:36:16 across N-S track lanes beside the box), besides the E-W one on Glamor's south
+  roof (2656, 1575). Where? (Glamor's east track strip is a guess.) [mine: predictor notes x06]
 - Sandstorm: sand inside the buildings and orange haze over everything (1:30–1:35), so the
   zones' colours are unreliable there (see `Sandstorm.md`).

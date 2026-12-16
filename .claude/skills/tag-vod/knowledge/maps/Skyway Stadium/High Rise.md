@@ -14,6 +14,7 @@ to fly between them. [carnifex 0:32:04–34; impieux 2:22:10 photo; mine]
   and S15 (Market). Claude got 8 of the 11 wrong: 3 Residential ones sent to the Market (S3), 4
   to the wrong Residential icon (S5, the only one then), S15 to S7. Start from Residential when
   the frames show houses + a High Rise tower. [data; you: see `map.md` → Mistakes]
+- **S2 in High Rise**: the box was in the Open Office's INFO DESK reception room (teal walls, a desk on a blue rug), reached through a stair atrium and over the blue roof [mine]; the user: "slight variation of the exact station location ... close enough to S2". [you: LostBoy 7:30:48, 2026-12-16]
 - Flying off a yellow block, the HUD distance includes the height: it reads long. [data:
   impieux 2:22:10]
 
@@ -25,6 +26,8 @@ to fly between them. [carnifex 0:32:04–34; impieux 2:22:10 photo; mine]
 | Perzzon 5:35:06, 5:38:07, 5:41:34, 5:42:59 | R2 | S19, S20, S3, S3 |
 | impieux 2:22:16, 2:26:06, 2:28:53, 2:29:30 | Final | S5, S24, S16, S16 |
 | carnifex 0:28:10, 0:32:44 | Final | S15, S5 |
+| lycommit 3:55:28, 3:57:56 | R2 | S2, S5 |
+| LostBoy (`2026-12-07_twitch_2952256378`) 7:30:48 | Final | S2 (the Open Office's INFO DESK reception room) |
 
 [data]
 

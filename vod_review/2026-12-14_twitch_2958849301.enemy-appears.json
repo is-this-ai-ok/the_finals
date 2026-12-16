@@ -1,0 +1,848 @@
+{
+ "matches": [
+  {
+   "start": 34,
+   "finish": 602,
+   "map": "Skyway Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Up Down Left Right",
+    "note": "Team The Tough Shells."
+   },
+   "events": [
+    {
+     "t": 100.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 244"
+    },
+    {
+     "t": 280,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 127 -> 115"
+    },
+    {
+     "t": 451.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 231,51,167 at 876,433"
+    },
+    {
+     "t": 502.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 205 -> 88"
+    },
+    {
+     "t": 549.5,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 224,119,38 at 932,506"
+    }
+   ]
+  },
+  {
+   "start": 742,
+   "finish": 1374,
+   "map": "Skyway Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Tough Shells."
+   },
+   "events": [
+    {
+     "t": 812.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 192,157,65 at 656,662"
+    },
+    {
+     "t": 886.5,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 190,152,58 at 988,386"
+    },
+    {
+     "t": 1031.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 245"
+    },
+    {
+     "t": 1074.2,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 164,105,66 at 1452,789"
+    },
+    {
+     "t": 1112.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 191,147,34 at 60,970"
+    }
+   ]
+  },
+  {
+   "start": 1455,
+   "finish": 1817,
+   "map": "Skyway Stadium.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "High Rise",
+    "note": "Team The Tough Shells; Final vs The Socialites. Won when our second cashout completed (TOURNAMENT WINNERS 1817)."
+   },
+   "events": [
+    {
+     "t": 1512.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 308 -> 136"
+    },
+    {
+     "t": 1615.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 279"
+    },
+    {
+     "t": 1700.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 250"
+    }
+   ]
+  },
+  {
+   "start": 2142,
+   "finish": 2776,
+   "map": "Kyoto.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Moving Platforms",
+    "note": "Team The Vogues."
+   },
+   "events": [
+    {
+     "t": 2228.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 195"
+    },
+    {
+     "t": 2543.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 98"
+    }
+   ]
+  },
+  {
+   "start": 2861,
+   "finish": 3416,
+   "map": "Kyoto.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Vogues."
+   },
+   "events": [
+    {
+     "t": 3006.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 195"
+    },
+    {
+     "t": 3079.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 195"
+    },
+    {
+     "t": 3171.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 240"
+    }
+   ]
+  },
+  {
+   "start": 3506,
+   "finish": 3949,
+   "map": "Kyoto.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "Suspended Structures",
+    "note": "Team The Vogues. TOURNAMENT WINNERS banner 3949, then THE VOGUES shown as winners (3959)."
+   },
+   "events": [
+    {
+     "t": 3619.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 259"
+    },
+    {
+     "t": 3857.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 293"
+    },
+    {
+     "t": 3942.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 299"
+    }
+   ]
+  },
+  {
+   "start": 4206.0,
+   "finish": 4764.0,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Tough Shells."
+   },
+   "events": [
+    {
+     "t": 4268.0,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 248 -> 161"
+    },
+    {
+     "t": 4297.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 314"
+    },
+    {
+     "t": 4682.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 175"
+    },
+    {
+     "t": 4750.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 206"
+    }
+   ]
+  },
+  {
+   "start": 4850.0,
+   "finish": 5439.0,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Tough Shells. Round ended on the clock in overtime; we were wiped 3 s before QUALIFIED."
+   },
+   "events": [
+    {
+     "t": 4899.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 280"
+    },
+    {
+     "t": 5078.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 302"
+    },
+    {
+     "t": 5136.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 195"
+    },
+    {
+     "t": 5350.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 182"
+    }
+   ]
+  },
+  {
+   "start": 5532.0,
+   "finish": 5915.0,
+   "map": "Fortune Stadium.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Tough Shells, vs The Ultra-Rares. TOURNAMENT WINNERS 5915; announcer names The Tough Shells."
+   },
+   "events": [
+    {
+     "t": 5638.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 176"
+    },
+    {
+     "t": 5710.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 274"
+    },
+    {
+     "t": 5834.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 274"
+    },
+    {
+     "t": 5880.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 280"
+    }
+   ]
+  },
+  {
+   "start": 6109.0,
+   "finish": 6653.0,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Socialites."
+   },
+   "events": [
+    {
+     "t": 6163.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 219,59,148 at 890,456"
+    },
+    {
+     "t": 6190.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 301"
+    },
+    {
+     "t": 6238.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 229,62,144 at 870,510"
+    },
+    {
+     "t": 6522.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 250"
+    }
+   ]
+  },
+  {
+   "start": 6845.0,
+   "finish": 7396.0,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Socialites."
+   },
+   "events": [
+    {
+     "t": 6921.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 293"
+    }
+   ]
+  },
+  {
+   "start": 7479.0,
+   "finish": 7837.0,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Socialites. TOURNAMENT WINNERS 7837, 'Congratulations to The Socialites'."
+   },
+   "events": [
+    {
+     "t": 7557.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 274"
+    },
+    {
+     "t": 7734.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 293"
+    },
+    {
+     "t": 7802.5,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 230,136,44 at 876,470"
+    }
+   ]
+  },
+  {
+   "start": 8027.0,
+   "finish": 8650.0,
+   "map": "Las Vegas.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Mighty. Our cashout completed at 8237, the second we were wiped (scoreboard)."
+   },
+   "events": [
+    {
+     "t": 8114.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 267"
+    },
+    {
+     "t": 8167.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 164"
+    },
+    {
+     "t": 8320.0,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 261 -> 164"
+    },
+    {
+     "t": 8446.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 241"
+    },
+    {
+     "t": 8532.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 287"
+    }
+   ]
+  },
+  {
+   "start": 8740.0,
+   "finish": 9284.0,
+   "map": "Las Vegas.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Mighty. Clear Night."
+   },
+   "events": [
+    {
+     "t": 8822.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 287"
+    },
+    {
+     "t": 8878.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 293"
+    },
+    {
+     "t": 8922.2,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 233,126,16 at 886,466"
+    },
+    {
+     "t": 9042.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 275 -> 259"
+    }
+   ]
+  },
+  {
+   "start": 9377.0,
+   "finish": 9727.0,
+   "map": "Las Vegas.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "Sandstorm",
+    "note": "Team The Mighty. TOURNAMENT WINNERS 9727; announcer: 'our winners, The Mighty'."
+   },
+   "events": []
+  },
+  {
+   "start": 9861.0,
+   "finish": 10431.0,
+   "map": "Galaxy Estates.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Big Splash. Clear Night."
+   },
+   "events": [
+    {
+     "t": 10009.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 194"
+    }
+   ]
+  },
+  {
+   "start": 10522.0,
+   "finish": 11116.0,
+   "map": "Galaxy Estates.webp",
+   "result": "3rd place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Big Splash. Knocked out: 3RD PLACE IN THE TOURNAMENT (11116), mid team respawn (wiped 11100)."
+   },
+   "events": [
+    {
+     "t": 10667.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 215 -> 120"
+    },
+    {
+     "t": 10762.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 289"
+    }
+   ]
+  },
+  {
+   "start": 11363,
+   "finish": 11902,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Tough Shells. T7 R1."
+   },
+   "events": [
+    {
+     "t": 11469.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 309"
+    },
+    {
+     "t": 11524.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 301"
+    },
+    {
+     "t": 11666.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 230"
+    }
+   ]
+  },
+  {
+   "start": 12038,
+   "finish": 12580,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Tough Shells. T7 R2."
+   },
+   "events": [
+    {
+     "t": 12121.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 237,124,15 at 884,458"
+    },
+    {
+     "t": 12212.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 261 -> 69"
+    },
+    {
+     "t": 12515.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 267"
+    }
+   ]
+  },
+  {
+   "start": 12666,
+   "finish": 13064,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Tough Shells. T7 Final; announcer: 'spotlight swings to our winners, The Tough Shells'."
+   },
+   "events": [
+    {
+     "t": 12775.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 244"
+    },
+    {
+     "t": 12843.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 144,75,240 at 816,445"
+    },
+    {
+     "t": 13037.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 249"
+    }
+   ]
+  },
+  {
+   "start": 13270,
+   "finish": 13882,
+   "map": "Las Vegas.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Boundless. T8 R1."
+   },
+   "events": [
+    {
+     "t": 13607.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 230"
+    }
+   ]
+  },
+  {
+   "start": 14003,
+   "finish": 14608,
+   "map": "Las Vegas.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Boundless. T8 R2. Creator in the settings menu 14464-14483 (the last cashout was deposited then)."
+   },
+   "events": [
+    {
+     "t": 14074.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 302"
+    },
+    {
+     "t": 14153.5,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 148,77,238 at 914,516"
+    },
+    {
+     "t": 14409.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 288"
+    },
+    {
+     "t": 14531.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 301"
+    },
+    {
+     "t": 14595.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 276"
+    }
+   ]
+  },
+  {
+   "start": 14737,
+   "finish": 15105,
+   "map": "Las Vegas.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "Sandstorm",
+    "note": "Team The Boundless. T8 Final; announcer: 'A win for The Boundless!'. events.py took the subtitle '...emerge as the winners' at 14742 as the finish; the banner is 15105. VOD ends 15170."
+   },
+   "events": []
+  }
+ ]
+}

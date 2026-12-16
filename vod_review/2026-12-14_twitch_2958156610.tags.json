@@ -1,0 +1,1132 @@
+{
+ "matches": [
+  {
+   "start": 420,
+   "finish": 976,
+   "map": "Bernal.webp",
+   "result": "5th place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "Goo Grenade",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Suspended Structures",
+    "note": "Unranked tournament. Team The Mighty... (name cut off in OCR). Knocked out in Round 1, 5th place."
+   },
+   "events": [
+    {
+     "t": 420,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 433,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 478,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 478,
+     "end": 609,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 553,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 609,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 637,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 665,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 665,
+     "end": 795,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 791,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 795,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 845,
+     "end": 975,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 952,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 1279,
+   "finish": 1901,
+   "map": "Las Vegas.webp",
+   "result": "5th place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "Goo Grenade",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Sandstorm",
+    "note": "Unranked tournament. Team The Tough Shells. Knocked out in Round 1, 5th place."
+   },
+   "events": [
+    {
+     "t": 1279,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 1287,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 1330,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 1330,
+     "end": 1460,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 1352,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Shock & Awe)"
+    },
+    {
+     "t": 1434,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Shock & Awe)"
+    },
+    {
+     "t": 1460,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 1460,
+     "end": 1517,
+     "type": "cashout_attack",
+     "why": "near station"
+    },
+    {
+     "t": 1510,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Boundless)"
+    },
+    {
+     "t": 1595,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 1595,
+     "end": 1687,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 1678,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 1687,
+     "end": 1725,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 1704,
+     "type": "spawn",
+     "why": "scoreboard tile countdown reaches 0 (24 at 1680, 4 at 1700)"
+    },
+    {
+     "t": 1770,
+     "end": 1900,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 1896,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 2124,
+   "finish": 2744,
+   "map": "Seoul.webp",
+   "result": "5th place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "BFR Titan",
+    "gadgets": [
+     "Dome Shield",
+     "Goo Grenade",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Ranked tournament. Team The High Notes. Knocked out in Round 1, 5th place."
+   },
+   "events": [
+    {
+     "t": 2124,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 2138,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 2214,
+     "end": 2312,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 2255,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 2312,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2312,
+     "end": 2314,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 2314,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 2358,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 2385,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2385,
+     "end": 2515,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 2412,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Powerhouses)"
+    },
+    {
+     "t": 2515,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 2547,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 2613,
+     "end": 2744,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    }
+   ]
+  },
+  {
+   "start": 2967,
+   "finish": 3525,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Translocator",
+     "Glitch Grenade",
+     "Sonar Grenade"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "unsure": [
+     "specialization"
+    ],
+    "note": "Ranked tournament. Team The Vogues. Specialization from the HUD icon and the pre-match loadout text, never named in the HUD."
+   },
+   "events": [
+    {
+     "t": 2967,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 2983,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 3020,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3020,
+     "end": 3061,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 3061,
+     "end": 3124,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 3113,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3124,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3124,
+     "end": 3150,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 3150,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 3170,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 3186,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3203,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3203,
+     "end": 3332,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 3313,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3332,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 3393,
+     "end": 3459,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 3412,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3437,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3459,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3459,
+     "end": 3522,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 3511,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3522,
+     "type": "cashout_complete",
+     "why": "scoreboard (total $41,500 -> $59,500, no pop-up read)"
+    }
+   ]
+  },
+  {
+   "start": 3639,
+   "finish": 4226,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Translocator",
+     "Glitch Grenade",
+     "Sonar Grenade"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "unsure": [
+     "specialization"
+    ],
+    "note": "Ranked tournament. Team The Vogues. Same loadout as Round 1 (HUD names); specialization never named in the HUD. Sword in the HUD text is a spectated teammate."
+   },
+   "events": [
+    {
+     "t": 3639,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 3645,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 3715,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3731,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3731,
+     "end": 3861,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 3803,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3861,
+     "type": "cashout_complete",
+     "why": "scoreboard (+$8,000 gone by 3862; pop-up read 3864)"
+    },
+    {
+     "t": 3864,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3874,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 3915,
+     "end": 3964,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 3964,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3964,
+     "end": 3995,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 3995,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 3995,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 4011,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 4037,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4037,
+     "end": 4167,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 4066,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 4167,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 4171,
+     "end": 4210,
+     "type": "cashout_attack",
+     "why": "near station (we stole that $18,000 cashout at 4210)"
+    },
+    {
+     "t": 4207,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 4210,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4210,
+     "end": 4225,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 4225,
+     "type": "cashout_complete",
+     "why": "scoreboard (total $62,500 -> $80,500, no pop-up read)"
+    }
+   ]
+  },
+  {
+   "start": 4321,
+   "finish": 4916,
+   "map": "Fortune Stadium.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Translocator",
+     "Glitch Grenade",
+     "Sonar Grenade"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "unsure": [
+     "specialization"
+    ],
+    "note": "Ranked tournament Final, The Vogues vs The Steamrollers; first to $50,000. We (The Vogues) won: TOURNAMENT WINNERS 4916, results card shows The Vogues 1st with $50,000. Breach Charge / Sword in the HUD text are spectated teammates."
+   },
+   "events": [
+    {
+     "t": 4321,
+     "type": "spawn",
+     "why": "match start (timer 13:58)"
+    },
+    {
+     "t": 4330,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 4359,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4359,
+     "end": 4394,
+     "type": "cashout_defend",
+     "why": "stolen (scoreboard frame)"
+    },
+    {
+     "t": 4376,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 4394,
+     "end": 4479,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 4401,
+     "type": "spawn",
+     "why": "our tile countdown reaches 0 (10 at 4391)"
+    },
+    {
+     "t": 4428,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 4453,
+     "type": "spawn",
+     "why": "our tile countdown reaches 0 (23 at 4430, 11 at 4442)"
+    },
+    {
+     "t": 4492,
+     "type": "team_wipe_enemy",
+     "why": "kill feed + TEAM WIPE BONUS pop-up (The Steamrollers)"
+    },
+    {
+     "t": 4509,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 4555,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4555,
+     "end": 4677,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 4630,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Steamrollers)"
+    },
+    {
+     "t": 4677,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 4721,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 4746,
+     "type": "spawn",
+     "why": "our tile countdown reaches 0 (23 at 4723, 11 at 4735)"
+    },
+    {
+     "t": 4796,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4796,
+     "end": 4834,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 4834,
+     "end": 4897,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 4875,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Steamrollers)"
+    },
+    {
+     "t": 4898,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4898,
+     "end": 4916,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 4916,
+     "type": "cashout_complete",
+     "why": "scoreboard (total $25,000 -> $50,000, TOURNAMENT WINNERS)"
+    }
+   ]
+  },
+  {
+   "start": 5191,
+   "finish": 5819,
+   "map": "Fangwai City.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Glitch Grenade",
+     "Sonar Grenade",
+     "Translocator"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Jet Setters. Clear Night, 1:00 AM."
+   },
+   "events": [
+    {
+     "t": 5191,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 5237,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Vogues)"
+    },
+    {
+     "t": 5243,
+     "end": 5315,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 5263,
+     "type": "spawn",
+     "why": "TEAM RESPAWNING reached 0"
+    },
+    {
+     "t": 5305,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Mighty)"
+    },
+    {
+     "t": 5315,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5315,
+     "end": 5370,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 5365,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Mighty)"
+    },
+    {
+     "t": 5370,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 5384,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 5409,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5409,
+     "end": 5539,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 5417,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Boundless)"
+    },
+    {
+     "t": 5497,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Boundless)"
+    },
+    {
+     "t": 5539,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 5581,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Boundless)"
+    },
+    {
+     "t": 5605,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5605,
+     "end": 5735,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 5735,
+     "type": "cashout_complete",
+     "why": "scoreboard: total $38,350 -> $56,350, no pop-up read"
+    },
+    {
+     "t": 5793,
+     "end": 5818,
+     "type": "cashout_attack",
+     "why": "near station (The Mighty's $18,000)"
+    },
+    {
+     "t": 5796,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Vogues)"
+    },
+    {
+     "t": 5811,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Boundless)"
+    }
+   ]
+  },
+  {
+   "start": 5912,
+   "finish": 6528,
+   "map": "Fangwai City.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Glitch Grenade",
+     "Sonar Grenade",
+     "Translocator"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Jet Setters. Sunny, 2:00 PM. Same loadout as Round 1 (HUD names)."
+   },
+   "events": [
+    {
+     "t": 5912,
+     "type": "spawn",
+     "why": "match start (deploy; clock 9:25 at 5915)"
+    },
+    {
+     "t": 5924,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 5960,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Ultra-Rares)"
+    },
+    {
+     "t": 5986,
+     "end": 6067,
+     "type": "cashout_attack",
+     "why": "2+ other bars (round card hid the scoreboard 6012-6018)"
+    },
+    {
+     "t": 6048,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Ultra-Rares)"
+    },
+    {
+     "t": 6067,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 6067,
+     "end": 6092,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 6092,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 6141,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Boundless)"
+    },
+    {
+     "t": 6165,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 6165,
+     "end": 6295,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 6226,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Ultra-Rares)"
+    },
+    {
+     "t": 6277,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Boundless)"
+    },
+    {
+     "t": 6295,
+     "type": "cashout_complete",
+     "why": "scoreboard: $22,000 + $12,000 -> $34,000, no pop-up read"
+    },
+    {
+     "t": 6310,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 6399,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 6399,
+     "end": 6438,
+     "type": "cashout_defend",
+     "why": "stolen (by The Boundless)"
+    },
+    {
+     "t": 6438,
+     "end": 6476,
+     "type": "cashout_attack",
+     "why": "after steal (ends: The Ultra-Rares took it)"
+    },
+    {
+     "t": 6476,
+     "end": 6488,
+     "type": "cashout_attack",
+     "why": "near station (10 m, Ultra-Rares holding; ends: crown team took it)"
+    },
+    {
+     "t": 6488,
+     "end": 6527,
+     "type": "cashout_attack",
+     "why": "near station (crown team holding until the finish)"
+    },
+    {
+     "t": 6520,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Ultra-Rares); round ended before the respawn"
+    }
+   ]
+  },
+  {
+   "start": 6619,
+   "finish": 7212,
+   "map": "Fangwai City.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Glitch Grenade",
+     "Sonar Grenade",
+     "Translocator"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Jet Setters vs The Big Splash. Sunny, 2:00 PM. Same loadout as Rounds 1-2 (HUD names). Result screen: 2ND PLACE IN THE TOURNAMENT."
+   },
+   "events": [
+    {
+     "t": 6619,
+     "type": "spawn",
+     "why": "match start (deploy; clock 13:58 at 6621)"
+    },
+    {
+     "t": 6632,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 6663,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Big Splash)"
+    },
+    {
+     "t": 6686,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 6686,
+     "end": 6805,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 6779,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Big Splash)"
+    },
+    {
+     "t": 6805,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 6872,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Big Splash)"
+    },
+    {
+     "t": 6882,
+     "end": 7002,
+     "type": "cashout_attack",
+     "why": "1 other bar (final); ends: The Big Splash completed"
+    },
+    {
+     "t": 6897,
+     "type": "spawn",
+     "why": "TEAM RESPAWNING reached 0"
+    },
+    {
+     "t": 6964,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 6989,
+     "type": "spawn",
+     "why": "TEAM RESPAWNING reached 0"
+    },
+    {
+     "t": 7041,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Big Splash)"
+    },
+    {
+     "t": 7064,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 7092,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 7092,
+     "end": 7199,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 7107,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Big Splash)"
+    },
+    {
+     "t": 7199,
+     "end": 7212,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 7208,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Big Splash)"
+    }
+   ]
+  }
+ ]
+}

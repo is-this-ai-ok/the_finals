@@ -1,0 +1,343 @@
+[
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Las Vegas",
+"variant": "Standard Issue",
+"round": "Round 1",
+"start": 1647,
+"defends": [
+1772,
+1969,
+2064
+],
+"out": "vod_review/station-predictions/va_2952256378_1647.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Las Vegas",
+"variant": "Standard Issue",
+"round": "Round 2",
+"start": 2364,
+"defends": [
+2833
+],
+"out": "vod_review/station-predictions/va_2952256378_2364.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Monaco",
+"variant": "Suspended Structures",
+"round": "Round 1",
+"start": 7532,
+"defends": [
+7697,
+7915,
+7983
+],
+"out": "vod_review/station-predictions/ma_2952256378_7532.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Monaco",
+"variant": "Standard Issue",
+"round": "Round 2",
+"start": 8250,
+"defends": [
+8336,
+8507,
+8625
+],
+"out": "vod_review/station-predictions/ma_2952256378_8250.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Monaco",
+"variant": "Duck and Cover",
+"round": "Final",
+"start": 8974,
+"defends": [
+9115,
+9224,
+9344
+],
+"out": "vod_review/station-predictions/ma_2952256378_8974.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Nozomi-Citadel",
+"variant": "Standard Issue",
+"round": "Round 1",
+"start": 10174,
+"defends": [
+10235,
+10487
+],
+"out": "vod_review/station-predictions/na_2952256378_10174.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Nozomi-Citadel",
+"variant": "Standard Issue",
+"round": "Round 2",
+"start": 10858,
+"defends": [
+10908,
+11079,
+11248
+],
+"out": "vod_review/station-predictions/na_2952256378_10858.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Nozomi-Citadel",
+"variant": "Standard Issue",
+"round": "Final",
+"start": 11515,
+"defends": [
+11595,
+11808
+],
+"out": "vod_review/station-predictions/na_2952256378_11515.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Las Vegas",
+"variant": "Standard Issue",
+"round": "Round 1",
+"start": 12174,
+"defends": [
+12293,
+12366,
+12489
+],
+"out": "vod_review/station-predictions/va_2952256378_12174.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Las Vegas",
+"variant": "Sandstorm",
+"round": "Round 2",
+"start": 12828,
+"defends": [
+12951,
+13062
+],
+"out": "vod_review/station-predictions/va_2952256378_12828.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Fortune Stadium",
+"variant": "Standard Issue",
+"round": "Round 1",
+"start": 13594,
+"defends": [
+13846,
+14012
+],
+"out": "vod_review/station-predictions/fa_2952256378_13594.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Fortune Stadium",
+"variant": "Standard Issue",
+"round": "Round 2",
+"start": 14303,
+"defends": [
+14367
+],
+"out": "vod_review/station-predictions/fa_2952256378_14303.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Las Vegas",
+"variant": "Standard Issue",
+"round": "Round 1",
+"start": 17419,
+"defends": [
+17565,
+17764,
+17855
+],
+"out": "vod_review/station-predictions/va_2952256378_17419.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Las Vegas",
+"variant": "Standard Issue",
+"round": "Round 2",
+"start": 18152,
+"defends": [
+18280,
+18583,
+18595
+],
+"out": "vod_review/station-predictions/va_2952256378_18152.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Las Vegas",
+"variant": "Sandstorm",
+"round": "Final",
+"start": 18827,
+"defends": [
+18918
+],
+"out": "vod_review/station-predictions/va_2952256378_18827.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Skyway Stadium",
+"variant": "Standard Issue",
+"round": "Round 1",
+"start": 19781,
+"defends": [
+19874
+],
+"out": "vod_review/station-predictions/ka_2952256378_19781.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Nozomi-Citadel",
+"variant": "Standard Issue",
+"round": "Round 1",
+"start": 20812,
+"defends": [
+21336
+],
+"out": "vod_review/station-predictions/na_2952256378_20812.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Bernal",
+"variant": "Suspended Structures",
+"round": "Round 1",
+"start": 21654,
+"defends": [
+22040,
+22106
+],
+"out": "vod_review/station-predictions/ba_2952256378_21654.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Bernal",
+"variant": "Standard Issue",
+"round": "Round 2",
+"start": 22345,
+"defends": [
+22413,
+22854
+],
+"out": "vod_review/station-predictions/ba_2952256378_22345.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Bernal",
+"variant": "Standard Issue",
+"round": "Final",
+"start": 23073,
+"defends": [
+23484,
+23675
+],
+"out": "vod_review/station-predictions/ba_2952256378_23073.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Fortune Stadium",
+"variant": "Standard Issue",
+"round": "Round 1",
+"start": 24478,
+"defends": [
+24915
+],
+"out": "vod_review/station-predictions/fa_2952256378_24478.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Skyway Stadium",
+"variant": "Up Down Left Right",
+"round": "Round 1",
+"start": 25295,
+"defends": [
+25384,
+25679,
+25774
+],
+"out": "vod_review/station-predictions/ka_2952256378_25295.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Skyway Stadium",
+"variant": "Standard Issue",
+"round": "Round 2",
+"start": 26014,
+"defends": [
+26110,
+26304,
+26500
+],
+"out": "vod_review/station-predictions/ka_2952256378_26014.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Skyway Stadium",
+"variant": "High Rise",
+"round": "Final",
+"start": 26724,
+"defends": [
+26831,
+27048,
+27307
+],
+"out": "vod_review/station-predictions/ka_2952256378_26724.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Las Vegas",
+"variant": "Standard Issue",
+"round": "Round 1",
+"start": 28251,
+"defends": [
+28538
+],
+"out": "vod_review/station-predictions/va_2952256378_28251.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Seoul",
+"variant": "Under Construction",
+"round": "Round 1",
+"start": 29008,
+"defends": [
+29095,
+29551,
+29627
+],
+"out": "vod_review/station-predictions/sa_2952256378_29008.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Seoul",
+"variant": "Standard Issue",
+"round": "Round 2",
+"start": 29732,
+"defends": [
+29795,
+30049
+],
+"out": "vod_review/station-predictions/sa_2952256378_29732.json"
+},
+{
+"key": "2026-12-07_twitch_2952256378.mp4",
+"map": "Seoul",
+"variant": "Moving Platforms",
+"round": "Final",
+"start": 30457,
+"defends": [
+30863,
+31002
+],
+"out": "vod_review/station-predictions/sa_2952256378_30457.json"
+}
+]

@@ -33,8 +33,10 @@ spawns `sp<n>` and the zones, as in the app) and `photos/` (the user's clue-mome
   - `[you: Mato 1:29:59]`: the user said it (their note on that VOD's Defend); `photo` when
     there's one in `photos/`. VOD short names: Mato = MatoTM `2026-12-03_twitch_2948315636`,
     Appoh `2026-11-22_twitch_2937768620`, Perzzon `2026-11-25_twitch_2940202040`, impieux
-    `2026-12-03_twitch_2948184012`, carnifexGG `2026-12-04_twitch_2948777350`, commit
-    (lycommit) `2026-12-01_yt_bZsmUqUAiNw`.
+    `2026-12-03_twitch_2948184012`, carnifexGG `2026-12-04_twitch_2948777350`, lamp `2026-11-18_twitch_2932592999`, commit
+    (lycommit) `2026-12-01_yt_bZsmUqUAiNw`, lostboy (LostBoyKaleido) `2026-12-07_twitch_2952256378`,
+    digcron `2026-12-09_twitch_2953549055`, luiboolin `2026-12-10_twitch_2955123035`, aztract
+    (aztracttv) `2026-12-14_twitch_2958156610`, notbubbaa_ `2026-12-14_twitch_2958849301`.
   - `[data]`: counted from the linked timestamps (`station.py evidence`).
   - `[mine]`: Claude's reading of a frame or an inference: **not confirmed**; the user's
     answers confirm or correct it.
@@ -128,6 +130,7 @@ Recall, for each unlinked Spawn (`spawn.py todo KEY [MAP]`):
    marker the user has linked, `station.py scale` for metres). A marker letter stays on one
    station until its cashout ends, so the same letter at the start and at a respawn is a second
    check.
+   Distances aren't exact: an icon 10–20 m off the readings still fits (`general.md` → "Spawns").
 4. `spawn.py set KEY T <n | none> --runner-up N --at X,Y --why "..."`, with sure / likely /
    zone only / guess as for stations.
 
@@ -141,6 +144,8 @@ in `map.md`, `general.md` → "Spawns", and a line in the spawn score log below.
 |---|---|---|---|---|
 | 2026-12-15 | Perzzon Fortune R1 0:42:12 | 2 (likely 2) | 2 | start sp1 ✕ 5 m, respawn sp21 ✕ 3 m; zone sign beside us + two markers fitted against every icon; A = S1 from both spawns |
 | 2026-12-15 | Perzzon Fortune Final 1:03:44 + Nozomi R2 4:24:20 | 4 (likely 3, zone only 1) | ? | Fortune start at Sector 4's pit (sp4, 24 m from the pad); Nozomi start sp3 vs sp29 (twins); 4:30:54 not a spawn (free camera) |
+| 2026-12-15 | Perzzon Monaco R1 6:19:42 + carnifex Galaxy Final 1:44:01 (random) | 2 (likely 2) | 1 | Galaxy sp13 right (✕ 3 m), matched to the user's sp13 photo (departure-board hall); Monaco "none" wrong: sp5, the runner-up (✕ 22 m), whose photo shows the same VAULT 1 at 78–79 m; trilateration alone, the photos not checked |
+| 2026-12-15 | 4 random: digcron Nozomi Final 0:27:35, lycommit Bernal R1 7:12:23, impieux Galaxy R2 3:32:09, Perzzon Bernal R2 0:11:24 | 6 (likely 6) | ? | first round with the photo-first and 10–20 m rules; Nozomi sp3 + Galaxy sp13 by photo, the rest by readings (Bernal has no spawn photos) |
 
 ## Score log
 
@@ -174,3 +179,15 @@ in `map.md`, `general.md` → "Spawns", and a line in the spawn score log below.
 | 2026-12-09 | · SYS-HORIZON round 2 (commit R1, R2, Final) | 10 | 7 | likely 2/5, zone only 1/1, guess 4/4; zone 10/10; 2 "none"s right (new S8; ✕ 7 / 22 m); 3 misses all S2 → new S9 (✕ 60–61 m, runner-up S5 wrong): the S2-photo corridor repeats in the Library's west block; scale 15.3 (was 18.9) |
 | 2026-12-09 | · Seoul round 2 (commit R1 5:52, carnifex R2 2:45 + Final 2:55) | 8 | 8 | likely 3/3, guess 5/5; zone 7/8; 5 "none"s right at new S7–S10 (✕ 3 / 26 (S8 moving) / 42 / 20 / 18 m); S2 ✕ 0–1 m, S6 ✕ 24 m; script scale 10.0 (short readings), long readings 12–14 |
 | 2026-12-09 | · Las Vegas round 2 (commit R1, R2, Final) | 12 (+1 unanswered) | 5 | likely 1/2, zone only 2/2, guess 2/8; zone 11/12; hits ✕ 1–7 m; 6 of 7 misses "none" at existing icons (✕ 24–62 m), runner-up right ×3; assumed anchors 21–55 m off, readings fit within ~10 %; scale 13.1 (n=7), long reading 14.9 |
+| 2026-12-15 | · Kyoto round 3 (lamp R1 + R2, Appoh R2 + Final, Perzzon R2 + Final, carnifex Final; 12-10 predictions) | 15 | 14 | likely 0/1, guess 14/14; zone 12/15; 14 "none"s right at new S12–S17 (✕ 6–80 m; 7:49:42 / 4:12:40 relinked by the user from S2 / S4 to the platforms S16 / new S17); miss S9 (✕ 57 m, pagoda depth); S8 runner-up for all 6 S14s; FOV carnifex ~125°, lamp ~120°; scale 2.9 |
+| 2026-12-15 | · Bernal round 3 (commit R2 11:01 + Final 11:12, Perzzon R1 3:02, Appoh R2 2:36, digcron R1 1:57 + 1:58; 12-10 predictions) | 6 | 4 | likely 1/1, zone only 1/1, guess 2/4; 4 right at new S19–S21 (✕ 1–16 m); 2 misses "none" from assumed anchors at existing icons (S11 runner-up, ✕ 16 m, decor read as another box; S12 never named, ✕ 32 m); ground scale ~12 |
+| 2026-12-15 | · SYS-HORIZON round 3 (digcron R1 2:57, Final 3:23) | 2 | 2 | both "none" at new S10, S11; ✕ 30 / 140 m: spot from a later frame though the box was 7 m away at the start; Campus hall read as Art Gallery, anchor = C assumed at S7 |
+| 2026-12-15 | · Fangwai + Seoul (commit R1 4:48 – Final 5:09; Final 6:17–6:20) | 7 | 4 | likely 3/3, zone only 1/1, guess 0/3; zone 7/7; all 3 misses `none` at existing icons from assumed anchors (Fangwai S12, S14 ✕ 61 / 70 m, one shared wrong tower spot; Seoul S7 ✕ ~29 m); runner-up right 1/3; hits ✕ 3–15 m |
+| 2026-12-15 | · Las Vegas round 3 + Galaxy Estates (impieux Sandstorm R2 1:39:04; commit Final 1:39:20) | 2 | 1 | guess 1/2; zone 2/2; Galaxy "none" right at new S23 (✕ 4 m, five readings agreed); Las Vegas "none" was S2 (✕ ~41 m, runner-up S16 wrong): a bottom-band (behind) marker read as ahead-left |
+| 2026-12-15 | · Fortune Stadium (commit 0:37:26, 4:27:56) | 2 | 2 | both S1, from the chain (Attack / steal timing); ✕ 1 / 24 m; no "How I found it" |
+| 2026-12-15 | **All 6 misses this review: `none` from an assumed anchor at an existing icon** → `station.py apply` now skips such a `none` (`player.anchor_kind`) | 34 | 30 | after the user's Kyoto relinks (28 before) |
+| 2026-12-16 | · Fortune Stadium round 5 (lostboy 3:50:46, luiboolin 1:10:13 + 4:07:48, aztract 1:10:10) | 4 | 2 | likely 1/1, guess 1/3; zone 4/4; both misses "none"-as-runner-up right at new S20 / S19 (✕ 2 / 7 m), the pick forced onto S17 / S7 (41 / 28 m) by the assumed-anchor rule; hits ✕ 2 / 14 m; scale 16.1 |
+| 2026-12-16 | · Kyoto round 4 (digcron R2 3:48:39, luiboolin Final 3:43:48, notbubbaa_ Final 1:03:49) | 3 | 1 | guess 1/3; zone 3/3; both misses' runner-up none right at new S18, S19 (✕ 2 / 9 m), blocked by the assumed-anchor rule (picked S13 37 m, S15 155 m off); S10 right at ✕ 26 m (on a structure); set's check used 12 u/m on Kyoto |
+| 2026-12-16 | · Bernal + Seoul (aztract R1 0:11:05 Suspended Structures; R1 0:39:45) | 2 | 1 | likely 1/2; zone 2/2; Bernal S4 → new S22 (the bell tower, ✕ 32 m; runner-up "none" right, 15 m): S4's own dome seen standing apart, explained away; Seoul S6 ✕ 6 m, the scaffold deck above the roof = S6 (one icon at every height) |
+| 2026-12-16 | · Skyway Stadium (LostBoyKaleido High Rise Final 7:30:48, notBubbaa R2 0:17:02) | 2 | 2 | zone only 2/2; both S2; runner-ups "none" for a second Open Office station: S2's box moves (atrium, INFO DESK room, blue SKYWAY roof), one icon per building; ✕ 25 m (roof, assumed spot) / 0 m (at = icon) |
+| 2026-12-16 | **All 4 misses: a right `none` (runner-up) forced onto an icon by the 2026-12-15 rule** → `apply` accepts `none` with `player.independent_checks`; `set` uses each map's scale | 11 | 6 | 5 of the 5 misses at new icons |

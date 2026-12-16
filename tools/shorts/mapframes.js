@@ -16,6 +16,10 @@
 //     markGlow 0..1 highlighting the first.
 //   opts.rings: [{c: [x, y], rx, ry, color, p}] ellipses in frame px (yellow unless
 //     `color`), drawn round to fraction p.
+//   opts.cones: [{c: [x, y], to: [x, y], color, p}] a player's 90° view in frame px
+//     (purple unless `color`) from c towards `to`, as long as c → to, grown to fraction p.
+//   opts.shapes: [{pts: [[x, y], …], color, p}] closed outlines (boxes, polygons) in frame
+//     px (yellow unless `color`), traced round from the first point to fraction p.
 //   opts.labels: {zone name: [x, y]} frame px to draw a zone's name at instead of
 //     its usual spot (for zones only partly in view); opts.labelMix 0..1 blends there
 //     from opts.labelsFrom (a zoom's starting view) or the usual spot.
@@ -73,7 +77,66 @@
     }
     for (const a of opts.arrows || []) arrow(a);
     for (const r of opts.rings || []) ring(r);
+    for (const c of opts.cones || []) cone(c);
+    for (const x of opts.shapes || []) shape(x);
   };
+
+  // A closed outline with a dark edge, traced from its first point up to fraction p.
+  function shape({ pts, color = '#f5c518', p = 1 }) {
+    if (p <= 0) return;
+    const loop = [...pts, pts[0]].map((q) => frameToScreen(...q));
+    const lens = loop.slice(1).map((q, k) => Math.hypot(q.x - loop[k].x, q.y - loop[k].y));
+    const total = lens.reduce((a, b) => a + b, 0);
+    ctx.save();
+    ctx.lineCap = ctx.lineJoin = 'round';
+    for (const [lw, col] of [[9, 'rgba(17,19,23,0.9)'], [5, color]]) {
+      let left = total * p;
+      ctx.beginPath();
+      ctx.moveTo(loop[0].x, loop[0].y);
+      for (let k = 0; k < lens.length && left > 0; k++) {
+        const f = Math.min(1, left / (lens[k] || 1));
+        ctx.lineTo(loop[k].x + (loop[k + 1].x - loop[k].x) * f, loop[k].y + (loop[k + 1].y - loop[k].y) * f);
+        left -= lens[k];
+      }
+      if (p >= 1) ctx.closePath();
+      ctx.lineWidth = lw;
+      ctx.strokeStyle = col;
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  // A player's view: a see-through 90° wedge with a dark outline and a dot where they
+  // stand, growing out to fraction p of its length.
+  function cone({ c, to, color = '#c06bff', p = 1 }) {
+    if (p <= 0) return;
+    const s = frameToScreen(...c), e = frameToScreen(...to);
+    const r = Math.hypot(e.x - s.x, e.y - s.y) * p, a = Math.atan2(e.y - s.y, e.x - s.x);
+    ctx.save();
+    ctx.globalAlpha = Math.min(1, p * 2);
+    ctx.beginPath();
+    ctx.moveTo(s.x, s.y);
+    ctx.arc(s.x, s.y, r, a - Math.PI / 4, a + Math.PI / 4);
+    ctx.closePath();
+    ctx.fillStyle = color;
+    ctx.globalAlpha *= 0.32;
+    ctx.fill();
+    ctx.globalAlpha = Math.min(1, p * 2);
+    ctx.lineJoin = 'round';
+    for (const [lw, col] of [[9, 'rgba(17,19,23,0.9)'], [5, color]]) {
+      ctx.lineWidth = lw;
+      ctx.strokeStyle = col;
+      ctx.stroke();
+    }
+    ctx.beginPath();
+    ctx.arc(s.x, s.y, 9, 0, Math.PI * 2);
+    ctx.fillStyle = color;
+    ctx.fill();
+    ctx.lineWidth = 4;
+    ctx.strokeStyle = 'rgba(17,19,23,0.9)';
+    ctx.stroke();
+    ctx.restore();
+  }
 
   // An ellipse (frame px) with a dark outline, drawn clockwise from the top up to fraction p.
   function ring({ c, rx, ry, color = '#f5c518', p = 1 }) {

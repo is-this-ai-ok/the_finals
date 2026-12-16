@@ -25,6 +25,7 @@ it's on. [you, 2026-12-05]
 - Yellow in UDLR: a *hanging box* over the Estate = S22; a *flat platform with low walls* over
   the Market = S12. A "flat yellow roof" seen below from a red-tile roof in the Market may be
   S12's platform, not a building. [you: Appoh 2:01:14; photo]
+- **S8 vs S2 on the Open Office roof**: S2's box can stand on the blue SKYWAY roof itself (Standard Issue, notBubbaa 0:17:02) [you: 2026-12-16 "s2 can also be on the roof"]. In UDLR, a box on the blue structure *hanging on cables beside* the roof is S8; a box on the roof's own floor (white SKYWAY letters, AC units, yellow container) is S2. Not yet seen in UDLR. [mine]
 - A blue structure on cables isn't S8 by default: check whether the Open Office roof is beside
   you (S8) or below you to the SW (S18). [you: Appoh 4:54:27]
 

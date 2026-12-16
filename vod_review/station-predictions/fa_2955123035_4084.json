@@ -1,0 +1,30 @@
+[
+  {
+    "t": 4213,
+    "station": "9",
+    "runner_up": "none",
+    "at": [1290, 4360],
+    "player": {
+      "t": "1:09:42 (4182, round clock 7:50)",
+      "x": 1507, "y": 3769, "facing": "N (~6)",
+      "zone": "Sector 5 north edge (jump pad to Sector 6); box in Sector 6",
+      "anchor": "Sector 5 north jump pad facing N, blue glass block with ELIMINATION STREAK screen and a grid window ahead: the same view as the user's pad photo [you: Perzzon 1:07:50, pad (1906, 3632)] and as Appoh 0:28:28 (S9 Defend, linked). Taken as the WEST copy of the pad (~(1507, 3769), the twin triangle on stations.jpg) [mine], because from the user's pad S9 is 56 m at ~322 and this reading is 42 m at ~340",
+      "anchor_kind": "assumed"
+    },
+    "why": "Same cashout? No linked event (steal 4213, Complete 4318). At the box: 4208-4213 (7:24-7:19) the A box 4 m then 2 m, facing ~295, we steal it at 4213; so the station is where we stand. Look: blue ISEUL-T interiors, purple floor stripes, cracked concrete, a REVIVE STREAK LED screen ahead (W), glass ceilings, a blue stairwell with purple '4' and '3' on its walls (4198, floor numbers, like S9's purple '3' [mine, right before]); +25 s (4238) facing S out of a window onto a blue ISEUL-T building with a CASHOUT sign (Sector 5) = S9's [mine] entry ('from its windows facing S you look down on Sector 5's blue building'). Route: revived ~4164, orange Holtow concrete at 4168 (A 112 m N, B 102 m S), blue ISEUL-T halls, then at 4182 on the Sector 5 north jump pad facing N (~6): A 42 m, ~24 deg left (~340; FOV assumed ~120, not measured on this stream). Key cross-check: Appoh 0:28:28, 12 s before his linked S9 Defend, stood at the same pad view and S9's marker read 41-43 m on the left part of the same grid window, exactly where our A sits at 42 m: PASS (same marker place and distance from the same foreground). From the west pad copy (1507, 3769): S9 is 597 u at 341 = 14.2 u/m for 42 m (scale 14.6-16.4: PASS, -13 %), bearing PASS. From the user's east pad (1906, 3632): S9 56 m at 322 (FAIL, 25 % and 18 deg), S13 52 m at 11 (FAIL, 29 deg), S2 66 m (FAIL); that reading would land at ~(1670, 4280), ~22 m from S9 and ~26 m from S13: an unlisted spot, hence runner-up none there. After the pad: 4192 A 13 m at ~169, 4202 A 5 m at ~345, 4208 A 4 m at ~340 (stairs wind round it). B (other cashout) 207-223 m behind, ~S: from S9 S3 is 214 m at 173 (14.3 u/m): PASS. at worked from the pad + marker (42 m x 14.6 at 340), ~2 m from S9. likely (the pad copy is assumed, but a linked S9 frame shows the same marker from the same view)"
+  },
+  {
+    "t": 4535,
+    "station": "8",
+    "runner_up": "10",
+    "at": [2080, 1400],
+    "player": {
+      "t": "1:15:33 (4533, round clock 2:00)",
+      "x": 1460, "y": 1340, "facing": "E (~86)",
+      "zone": "Sector 3",
+      "anchor": "assumed: leaving Sector 4's ISEUL-T rooms eastward into Sector 3 (4520-4529: blue ISEUL-T halls, then a concrete room with the ISEUL-T building behind/W); spot inferred from that border crossing, not a user spot",
+      "anchor_kind": "assumed"
+    },
+    "why": "Teammate The_Chozen_One carried vault box 5 ($22,000; vault opened 4509) east and plugged in at B at 4535 (Team Started Cashout, our team +$18,000). Zone by look: Holtow orange-and-white concrete, orange mesh ceilings, an orange court floor with curved white lines and curved white ramp walls, HOLTOW banners (4545) = Sector 3's row look [you: Perzzon 0:43:23 photo]; a vertical 'SECTOR 3' sign (orange 3) on the wall right beside us at 4541 (1:52) and again ~4547: Sector 3 sure. Readings (all from the CASHOUT B marker): 4533 facing 86, B 42 m at ~102 (high on screen, so above us), carrier 34 m at ~89 in an orange E-W corridor with a THE FINALS block and hexagon floor logo; 4537 facing ~95, B 28 m at ~116; 4540 facing 122, B 19 m ahead and below (~127); 4541 by the SECTOR 3 sign facing 139, B 20 m at ~122; then we walk W: 4545 facing 291, B 23 m in the bottom band (behind, ~111); 4549 facing 281 at a window with Sector 4's blue ISEUL-T building just W, B 42 m behind (~100). So B is ~40 m E of Sector 3's west edge (Sector 4 visible beside it). Per candidate (player put 42 m W / 20 m NW of it): S8 puts the 4549 window at ~(1445, 1375), beside Sector 4's SE corner: PASS; S10 puts it at ~(1585, 1510), ~18 m from Sector 4: PASS (weaker); S11 at (1267, 1388), outside Sector 3: FAIL (borderline); S3 / S12 put us inside Sector 4 or off the map, and B is E not W of us: FAIL; S16 puts the SECTOR 3 sign spot in Sector 1: FAIL; S6 is W of us: FAIL. S8 vs S10 are ~10 m each from the at estimate, inside the error of an assumed anchor; tie broken by S8's prior (3 Defends vs 1) and its [mine] entry 'reached along a low orange E-W corridor facing E' (the 4533 view). No close (<= 15 m) frame with a placed player. guess (zone sure)"
+  }
+]

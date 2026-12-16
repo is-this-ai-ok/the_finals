@@ -1,0 +1,817 @@
+{
+ "matches": [
+  {
+   "start": 1647,
+   "finish": 2217,
+   "map": "Las Vegas.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Retros. Unranked tournament (card KNOCKOUT ROUND 1 CASHOUT)."
+   },
+   "events": [
+    {
+     "t": 1801.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 203"
+    },
+    {
+     "t": 2010.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 295"
+    },
+    {
+     "t": 2071.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 51"
+    }
+   ]
+  },
+  {
+   "start": 2364,
+   "finish": 2921,
+   "map": "Las Vegas.webp",
+   "result": "4th place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Retros. Knocked out at 2921 after a team wipe at 2913."
+   },
+   "events": []
+  },
+  {
+   "start": 7532,
+   "finish": 8133,
+   "map": "Monaco.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Suspended Structures",
+    "unsure": [
+     "start"
+    ],
+    "note": "Team The Retros. Unranked tournament. The stream was on a break scene ('Kaleido is on the way') showing other footage 7532-7697, so the deploy isn't visible: start worked back from the clock (6:43 at 7697 -> 9:28 at 7532), right after the Monaco intro card ends at 7531. Events before 7697 are unknown; at 7697 we already held an $8,000 cashout and were team-wiped."
+   },
+   "events": [
+    {
+     "t": 8010.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 181"
+    },
+    {
+     "t": 8079.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 304"
+    }
+   ]
+  },
+  {
+   "start": 8250,
+   "finish": 8881,
+   "map": "Monaco.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Retros."
+   },
+   "events": [
+    {
+     "t": 8384.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 277"
+    },
+    {
+     "t": 8521.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 250 -> 240"
+    },
+    {
+     "t": 8717.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 304"
+    }
+   ]
+  },
+  {
+   "start": 8974,
+   "finish": 9639,
+   "map": "Monaco.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Final",
+    "variant": "Duck and Cover",
+    "note": "Team The Retros. Card reads FINAL ROUND CASHOUT (no RANKED), though the Final clock started at 14:00. Knocked out by a team wipe at 9637."
+   },
+   "events": [
+    {
+     "t": 9374.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 283"
+    }
+   ]
+  },
+  {
+   "start": 10174,
+   "finish": 10725,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Shock & Awe."
+   },
+   "events": [
+    {
+     "t": 10312.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 302"
+    },
+    {
+     "t": 10522.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 294"
+    }
+   ]
+  },
+  {
+   "start": 10858,
+   "finish": 11430,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Shock & Awe."
+   },
+   "events": [
+    {
+     "t": 10950.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 309"
+    },
+    {
+     "t": 11137.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 165"
+    }
+   ]
+  },
+  {
+   "start": 11515,
+   "finish": 11928,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "Team The Shock & Awe. Won the tournament with the cashout that completed at 11928 (TOURNAMENT WINNERS). Gadgets from the HUD names; the checked HUD crop was partly covered."
+   },
+   "events": [
+    {
+     "t": 11598.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 300"
+    }
+   ]
+  },
+  {
+   "start": 12174,
+   "finish": 12738,
+   "map": "Las Vegas.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Jet Setters. Variant read from the in-match HUD (pre-match screen was on the 'Gone Fishin'' break layout)."
+   },
+   "events": [
+    {
+     "t": 12297.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 297"
+    }
+   ]
+  },
+  {
+   "start": 12828,
+   "finish": 13399,
+   "map": "Las Vegas.webp",
+   "result": "4th place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 2",
+    "variant": "Sandstorm",
+    "note": "Team The Jet Setters. Knocked out (4th place) while team-wiped; the respawn countdown was still running at the finish."
+   },
+   "events": []
+  },
+  {
+   "start": 13594,
+   "finish": 14142,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Shock. The round ended as our second cashout completed (14142)."
+   },
+   "events": [
+    {
+     "t": 14137.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 317"
+    }
+   ]
+  },
+  {
+   "start": 14303,
+   "finish": 14914,
+   "map": "Fortune Stadium.webp",
+   "result": "3rd place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Shock."
+   },
+   "events": [
+    {
+     "t": 14420.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 200"
+    }
+   ]
+  },
+  {
+   "start": 17419,
+   "finish": 18044,
+   "map": "Las Vegas.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Ultra."
+   },
+   "events": []
+  },
+  {
+   "start": 18152,
+   "finish": 18726,
+   "map": "Las Vegas.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Ultra. Two of our cashouts ran at once from 18595 (the extension showed +$30,000); the round ended as the last one completed."
+   },
+   "events": [
+    {
+     "t": 18297.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 225"
+    },
+    {
+     "t": 18364.5,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 224,123,35 at 892,486"
+    }
+   ]
+  },
+  {
+   "start": 18827,
+   "finish": 19399,
+   "map": "Las Vegas.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Final",
+    "variant": "Sandstorm",
+    "note": "Team The Ultra. Final clock started at 14:00 (13:59 first read) although the card says FINAL ROUND CASHOUT (unranked)."
+   },
+   "events": [
+    {
+     "t": 18918,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 262"
+    }
+   ]
+  },
+  {
+   "start": 19781,
+   "finish": 20401,
+   "map": "Skyway Stadium.webp",
+   "result": "6th place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Spear",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Steamrollers. Switched weapon from Sledgehammer (T4-T6) to Spear for this tournament; Spear all match."
+   },
+   "events": [
+    {
+     "t": 19905.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 173"
+    }
+   ]
+  },
+  {
+   "start": 20812,
+   "finish": 21443,
+   "map": "Nozomi-Citadel.webp",
+   "result": "5th place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Spear",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Ultra Rares. Unranked tournament."
+   },
+   "events": [
+    {
+     "t": 21349.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 229,53,157 at 934,366"
+    }
+   ]
+  },
+  {
+   "start": 21654,
+   "finish": 22237,
+   "map": "Bernal.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Spear",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "Lockbolt"
+    ],
+    "round": "Round 1",
+    "variant": "Suspended Structures",
+    "note": "Team The Big Splash. Unranked tournament. Third gadget changed from RPG-7 (previous tournament) to Lockbolt."
+   },
+   "events": [
+    {
+     "t": 22108.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 315"
+    },
+    {
+     "t": 22120.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 315"
+    }
+   ]
+  },
+  {
+   "start": 22345,
+   "finish": 22972,
+   "map": "Bernal.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Spear",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "Lockbolt"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Big Splash. Unranked tournament. Gadgets changed at a respawn ~22577 to Smoke Grenade, Proximity Sensor, Lockbolt."
+   },
+   "events": [
+    {
+     "t": 22466.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 320 -> 209"
+    },
+    {
+     "t": 22915.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 219,116,25 at 969,338"
+    }
+   ]
+  },
+  {
+   "start": 23073,
+   "finish": 23717,
+   "map": "Bernal.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Spear",
+    "gadgets": [
+     "Smoke Grenade",
+     "Proximity Sensor",
+     "Lockbolt"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Big Splash. Unranked tournament; TOURNAMENT WINNERS banner 23717. The '5TH PLACE IN THE TOURNAMENT' summary at ~23845 is on the break layout after the win and isn't this Final's result. Switched to Sledgehammer with Explosive Mine and C4 at the ~23232 respawn screen."
+   },
+   "events": [
+    {
+     "t": 23699.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 288"
+    }
+   ]
+  },
+  {
+   "start": 24478,
+   "finish": 25051,
+   "map": "Fortune Stadium.webp",
+   "result": "6th place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Spear",
+    "gadgets": [
+     "Smoke Grenade",
+     "Proximity Sensor",
+     "Lockbolt"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Kingfish. Unranked tournament."
+   },
+   "events": []
+  },
+  {
+   "start": 25295,
+   "finish": 25921,
+   "map": "Skyway Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Spear",
+    "gadgets": [
+     "Smoke Grenade",
+     "Proximity Sensor",
+     "Lockbolt"
+    ],
+    "round": "Round 1",
+    "variant": "Up Down Left Right",
+    "note": "Team The Powerhouses. Unranked tournament. No team wipes of ours."
+   },
+   "events": [
+    {
+     "t": 25408.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 192"
+    },
+    {
+     "t": 25699.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 225"
+    }
+   ]
+  },
+  {
+   "start": 26014,
+   "finish": 26637,
+   "map": "Skyway Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Spear",
+    "gadgets": [
+     "Smoke Grenade",
+     "Proximity Sensor",
+     "Lockbolt"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Powerhouses. Unranked tournament."
+   },
+   "events": [
+    {
+     "t": 26114.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 308 -> 104"
+    }
+   ]
+  },
+  {
+   "start": 26724,
+   "finish": 27374,
+   "map": "Skyway Stadium.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Spear",
+    "gadgets": [
+     "Smoke Grenade",
+     "Proximity Sensor",
+     "Lockbolt"
+    ],
+    "round": "Final",
+    "variant": "High Rise",
+    "note": "Team The Powerhouses. Unranked tournament; TOURNAMENT WINNERS 27374. Switched to Sledgehammer with Explosive Mine, C4, RPG-7 at the respawn after the 26924 wipe (HUD shows it from ~26926)."
+   },
+   "events": [
+    {
+     "t": 26835.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 304"
+    },
+    {
+     "t": 27076.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 229"
+    },
+    {
+     "t": 27316.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 181"
+    }
+   ]
+  },
+  {
+   "start": 28251,
+   "finish": 28807,
+   "map": "Las Vegas.webp",
+   "result": "6th place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Ultra-Rares. Unranked tournament (card: KNOCKOUT ROUND 1 CASHOUT). Knocked out; 6TH PLACE IN THE TOURNAMENT."
+   },
+   "events": [
+    {
+     "t": 28570.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 277"
+    }
+   ]
+  },
+  {
+   "start": 29008,
+   "finish": 29639,
+   "map": "Seoul.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Under Construction",
+    "note": "Team The Big Splash. Unranked tournament (card: KNOCKOUT ROUND 1 CASHOUT)."
+   },
+   "events": [
+    {
+     "t": 29129.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 259"
+    },
+    {
+     "t": 29564.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 265 -> 180"
+    }
+   ]
+  },
+  {
+   "start": 29732,
+   "finish": 30363,
+   "map": "Seoul.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Big Splash. Unranked tournament (card: KNOCKOUT ROUND 2 CASHOUT). Orbital Lasers event ~30182."
+   },
+   "events": [
+    {
+     "t": 29804.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 307"
+    },
+    {
+     "t": 30169.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 309"
+    }
+   ]
+  },
+  {
+   "start": 30457,
+   "finish": 31125,
+   "map": "Seoul.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Final",
+    "variant": "Moving Platforms",
+    "note": "Team The Big Splash. Card reads FINAL ROUND CASHOUT (no RANKED), though the Final clock started at 14:00 (13:59 first read). Lost the Final to The Socialites (2ND PLACE IN THE TOURNAMENT). Orbital Lasers event active."
+   },
+   "events": [
+    {
+     "t": 31079.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 163 -> 146"
+    }
+   ]
+  }
+ ]
+}

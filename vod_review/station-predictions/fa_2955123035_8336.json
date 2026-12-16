@@ -1,0 +1,97 @@
+[
+ {
+  "t": 8505,
+  "station": "1",
+  "runner_up": "18",
+  "at": [
+   420,
+   2390
+  ],
+  "player": {
+   "t": "2:21:45",
+   "x": 500,
+   "y": 2410,
+   "facing": "WSW (~257)",
+   "zone": "Sector 4",
+   "anchor": "Sector 4's central bowl (ad-board ring, tiered rings seen at 2:21:35) [you: Perzzon 4:03:52 pit], NW side assumed",
+   "anchor_kind": "assumed"
+  },
+  "why": "Team Stole a Cashout 8505, Complete 8514 (start ~8384). Route: Sector 2 teal running track (2:20:47) -> orange/white Holtow halls (2:20:50-53, Sector 1) -> ISEUL-T blue stairwells and white rooms with purple floor stripe and blue counters (2:21:00-2:21:25, heading ~260-270 the whole way, i.e. west into Sector 4); the floor broke and we dropped (2:21:35) beside the bowl's tiered rings onto a white floor ringed by iseul-t / THE FINALS ad boards; box at 2:21:40-45 ~5 m ahead facing ~257 with STEAL (the station fell with the floor). From the stairwell: A 23-27 m at ~240-255 (2:21:05, 2:21:06, 2:21:19, screen-side bearings with FOV ~125), B (next cashout, Defend 8545 in Sector 3's row) 110-118 m at ~131-142 (2:21:05, 2:21:49 on-screen; 2:21:40 122 m bottom band = behind, fits). B minus A = 122 m at ~126. Tested every Sector 4 icon as A: S1 puts B at (2023,1189) at 16.4 u/m, 6 m from S8 / 8 m from S11 = in the row PASS; S18 puts B at (2770,1034) off Sector 3 FAIL; S6 (2709,418) off map FAIL; S4 (2048,450) 31 m S of S12 FAIL. S1's [mine] entry (white room, blue counter, purple floor line) also fits 2:21:10. The bowl spot is assumed and the fit is relative only (chained with B), so: guess. Runner-up S18 (Sector 4 east, same decor). at = 5 m WSW of the assumed spot. Confidence: guess."
+ },
+ {
+  "t": 8545,
+  "station": "8",
+  "runner_up": "11",
+  "at": [
+   2023,
+   1189
+  ],
+  "player": {
+   "t": "2:22:25",
+   "x": 2040,
+   "y": 1180,
+   "facing": "NW (~308)",
+   "zone": "Sector 3",
+   "anchor": "Sector 3 row: orange floor with curved white ramp channels and an orange 3 on a white column (2:22:05) [you: Perzzon 0:43:23 photo, S3/S11 area]; exact spot from the S1->B vector, assumed",
+   "anchor_kind": "assumed"
+  },
+  "why": "Team Stole a Cashout 8545, Complete 8570 (start ~8440). B fell 84 m (2:22:00) -> 20 m (2:22:05) in 5 s: launched (pad). 2:22:05 high above the row facing ~124: curved white ramp channels on an orange floor, big orange 3 on a white column, B 20 m at ~144 (Sector 3, the row's look in the user's S3 photo). Box 2 m ahead at 2:22:20-25 (yellow station, fire, concrete), facing ~305-308. 2:22:27 looking down on autumn trees (Sector 3's south courtyard is right below the row); 2:22:30 an orange room whose windows show trees (S8's [mine] entry: a room whose window shows a tree on an orange terrace). Spot: the B-minus-A vector from Defend 8505 with A = S1 lands at (2023,1189) at 16.4 u/m (S8 6 m, S11 8 m) or (1846,1320) at 14.6 (S11 5 m): S8 vs S11 can't be told apart by distance (chained on an unlinked S1 estimate, +-25 m). Tie by prior (S8 3 Defends, S11 1) and the tree window. Cross-check C (another team) 162 m at the right edge from the box fits the user's Sector 2 north-end station (~146 m) within 11 %: weak PASS. Runner-up S11 (then S3). Confidence: zone only."
+ },
+ {
+  "t": 8603,
+  "station": "2",
+  "runner_up": "13",
+  "at": [
+   1874,
+   4714
+  ],
+  "player": {
+   "t": "2:23:38",
+   "x": 1760,
+   "y": 4728,
+   "facing": "NE (~39)",
+   "zone": "Sector 6",
+   "anchor": "glass wall with big STADIUM lettering + white logo circles on the left, the marker just to the right: the user's S2 view [you: Perzzon 3:41:37 photo 2940202040_034137], re-found from a slightly different facing",
+   "anchor_kind": "assumed"
+  },
+  "why": "Team Started Cashout 8603 by a teammate carrying vault box 4 ($15000, 17 m from us at 2:23:22); D 25 m at the start, then 16 m (2:23:26, up a stairwell with a big purple 4 = floor number, as at S9's purple 3), 3 m (2:23:33) and 7 m at ~97 (2:23:38). Gateway at 2:23:18 (E USE glass cube; D 108 m -> 42 m in 4 s), so only frames after it place us. After it: an indoor ISEUL-T hall under a glass ceiling with a blue iseul-t court print and an LED screen (STOLE CASHOUT LUIBOOLIN): Sector 6's indoor glass-ceiling hall in the S9 / S2 entries [mine]. At 2:23:38 facing ~39 the left window shows big STADIUM lettering with the logo circles after it, the marker 7 m to the right: the same layout as the user's S2 photo (facing E, glass with ...UM + logo on the left, S2 ~6 m ESE). Not counted as confirmed: the foreground differs (blue floor and bench here, cracked concrete there) and FORTUNE STADIUM glass lettering also rings Sector 4's north end. at = 7 m at ~97 from the spot, 0 m from S2 (worked back near the user's spot). Cross-check: C 107 m pinned at the right edge (E-SE) fits the user's Sector 2 north-end station from S2 (95 m at ~140, 12 %) PASS; from S7 88 m (21 %) weaker. Runner-up S13 (19 m SE; prior S2 3 of 4). Confidence: likely."
+ },
+ {
+  "t": 8777,
+  "station": "18",
+  "runner_up": "6",
+  "at": [
+   1150,
+   2215
+  ],
+  "player": {
+   "t": "2:27:39",
+   "x": 1110,
+   "y": 2205,
+   "facing": "ENE (~76)",
+   "zone": "Sector 4",
+   "anchor": "at the box of the same cashout (Defend 8859); SECTOR 4 sign beside us at 2:27:54 [you: a sector sign beside you is yours]",
+   "anchor_kind": "assumed"
+  },
+  "why": "Team Started Cashout 8777 by a teammate (vault 6 opened 8751, carrier 6 $22000 78 m from us at 2:26:12, on nearly the same bearing as marker B 125 m); we were killed at ~2:26:22. Complete at 8907 = 8777 + 130 s: the same cashout we stole back at 8859, where we stood at the box (B 3 m). So the station is the 8859 one; see there. Not inherited from a linked event: zone only."
+ },
+ {
+  "t": 8859,
+  "station": "18",
+  "runner_up": "6",
+  "at": [
+   1150,
+   2215
+  ],
+  "player": {
+   "t": "2:27:39",
+   "x": 1110,
+   "y": 2205,
+   "facing": "ENE (~76)",
+   "zone": "Sector 4",
+   "anchor": "SECTOR 4 sign (purple 4) right beside us at 2:27:54; the spot on Sector 4's east side by the orange view, assumed",
+   "anchor_kind": "assumed"
+  },
+  "why": "Team Stole a Cashout 8859 (Complete 8907 = 8777 + 130). At 2:27:34-39 the yellow station 3 m ahead with STEAL, facing ~76, against a blue wall with a big iseul-t logo, broken concrete ceiling; the right-hand (S-SE) window shows an orange Holtow building close by (Sector 1 / 3 next door). Approach: down a stairwell under a FORTUNE STADIUM sign heading ~178 (B 12 m, 2:27:25), then east. 2:27:54 a SECTOR 4 sign with a big purple 4 beside us: Sector 4, its east side (orange next door). Sector 4 east icons: S18 (Sector 1 border; [mine] entry: white ISEUL-T room, broken concrete, SECTOR 4 sign a few metres off, orange-strip roof outside) and S6 (Sector 3 border, by the vault). The other cashout A 86 m at ~61 from the box fits no icon cleanly from either (S6->S14 109 m, S18->S14 97 m at 87): no tie-breaker. Picked S18 on the orange (Sector 1) view and its entry; runner-up S6. No anchor placed: at worked back near the icon. Confidence: guess."
+ }
+]

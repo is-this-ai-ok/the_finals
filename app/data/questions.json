@@ -1,0 +1,769 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "id": "7fb98586vcuv8",
+      "title": "Unranked Finals: does the round clock start at 14:00 now?",
+      "body": "conventions.md says an unranked Cashout Final starts at 20:00, but these four unranked Finals (the card says FINAL ROUND CASHOUT, no RANKED) all started at 14:00. Did that change this season? If so I'll change the rule the taggers use to find a Final's start.",
+      "timestamps": [
+        {
+          "id": "7fb98586yx1ru",
+          "vod": "2026-12-07_twitch_2952256378.mp4",
+          "t": 18827,
+          "label": "T6F Las Vegas Final: the clock at the start"
+        },
+        {
+          "id": "7fb98586g7hw8",
+          "vod": "2026-12-07_twitch_2952256378.mp4",
+          "t": 8974,
+          "label": "T2F Monaco Final: the clock at the start"
+        },
+        {
+          "id": "7fb9858675eod",
+          "vod": "2026-12-07_twitch_2952256378.mp4",
+          "t": 26724,
+          "label": "T11F Skyway Final: the clock at the start"
+        },
+        {
+          "id": "7fb98586b77yx",
+          "vod": "2026-12-07_twitch_2952256378.mp4",
+          "t": 30457,
+          "label": "T13F Seoul Final: the clock at the start"
+        }
+      ],
+      "answer": "the final round is always 14 min\nthe final round is between two teams.",
+      "status": "complete",
+      "created": "2026-12-16",
+      "answeredAt": "2026-12-16",
+      "resolution": "Changed the rule: a Final always starts at 14:00 (ranked or not) and is between two teams. Fixed in conventions.md, vod-mapper.md and events.py (the timer cap was 20:00)."
+    },
+    {
+      "id": "7fb9858673h3k",
+      "title": "Fortune: is the \"BICU 163248 41G9\" print just repeated decor?",
+      "body": "The print on blue (and orange) counters showed up next to boxes at several different stations: Sectors 2, 3, 4 and 6. S2's entry treats it as S2's tell. I think it's repeated decor and should be dropped as a tell. Agree?",
+      "timestamps": [
+        {
+          "id": "7fb98586o9q9p",
+          "vod": "2026-12-14_twitch_2958156610.mp4",
+          "t": 3964,
+          "label": "stolen C in Sector 6: counter with the print"
+        },
+        {
+          "id": "7fb985861kqag",
+          "vod": "2026-12-14_twitch_2958156610.mp4",
+          "t": 4039,
+          "label": "S4's room in Sector 4: the same print"
+        },
+        {
+          "id": "7fb985869mh3n",
+          "vod": "2026-12-14_twitch_2958156610.mp4",
+          "t": 3129,
+          "label": "beside the box at the west edge (predicted S1)"
+        }
+      ],
+      "answer": "its a repeated design not a sure tell for a staion",
+      "status": "complete",
+      "created": "2026-12-16",
+      "answeredAt": "2026-12-16",
+      "resolution": "Dropped \"BICU 163248 41G9\" as S2's tell in Fortune's map.md; general.md now says repeated prints and decor are no station's tell."
+    },
+    {
+      "id": "7fb98586u981o",
+      "title": "Fortune: is the orange basketball court under the big HOLTOW banner a Sector 1 tell?",
+      "body": "An orange outdoor court (key, white lines) beside a white louvred building with a big \"HOLTOW Official Sponsor of THE FINALS\" banner, then a stairwell with a SECTOR sign (number cut off) and the box room with an orange HOLTOW wall. Is that Sector 1, and which station is the box?",
+      "timestamps": [
+        {
+          "id": "7fb985866ceie",
+          "vod": "2026-12-14_twitch_2958156610.mp4",
+          "t": 4786,
+          "label": "the court and the HOLTOW banner"
+        },
+        {
+          "id": "7fb98586z7hhs",
+          "vod": "2026-12-14_twitch_2958156610.mp4",
+          "t": 4906,
+          "label": "the box room (orange HOLTOW wall)"
+        }
+      ],
+      "answer": "I think the basketball court is a very telling sign that its sector 1",
+      "status": "complete",
+      "created": "2026-12-16",
+      "answeredAt": "2026-12-16",
+      "resolution": "Recorded the orange basketball court (HOLTOW banner) as a Sector 1 tell. Which station that box was is still open: a follow-up question asks where the court is."
+    },
+    {
+      "id": "7fb98586kxnsx",
+      "title": "Fortune: a station with no icon in Sector 5's east block?",
+      "body": "Two Defends point at a box in Sector 5's cyan/blue east block, where there's no icon. luiboolin's box was 2 m away next to a big SECTOR 5 sign; aztracttv's B was in a blue ISEUL-T building ~140 m NE of S4. Predicted S7 for both only because \"none\" isn't allowed from an unconfirmed spot. Is there a station there? If so, where should the icon go?",
+      "timestamps": [
+        {
+          "id": "7fb985866zkst",
+          "vod": "2026-12-10_twitch_2955123035.mp4",
+          "t": 14854,
+          "label": "luiboolin: box 2 m away by the SECTOR 5 sign"
+        },
+        {
+          "id": "7fb98586jr5dg",
+          "vod": "2026-12-10_twitch_2955123035.mp4",
+          "t": 14868,
+          "label": "luiboolin: Defend start (predicted S7)"
+        },
+        {
+          "id": "7fb985860qss0",
+          "vod": "2026-12-14_twitch_2958156610.mp4",
+          "t": 4210,
+          "label": "aztracttv 1:10:10: stolen B in the blue ISEUL-T building"
+        }
+      ],
+      "answer": "I've added my review for these predictions. consider that the truth",
+      "status": "complete",
+      "created": "2026-12-16",
+      "answeredAt": "2026-12-16",
+      "resolution": "Took your links as the truth: luiboolin's box = the new S19, aztract's B = S7. Recorded S19 in map.md. The miss came from a rule that forced an icon over a right \"none\": that rule now has an exception."
+    },
+    {
+      "id": "7fb98586i6m8s",
+      "title": "Fortune: a station with no icon at Sector 2's north end?",
+      "body": "The box sat on a teal court floor against a concrete wall with white lettering, ~30 m ENE of the bridge from Sector 5, one floor above a dark teal room with a white \"7\". You mentioned a Sector 2 north-end station without an icon: is this it? Predicted S17 as a placeholder.",
+      "timestamps": [
+        {
+          "id": "7fb98586cw52q",
+          "vod": "2026-12-07_twitch_2952256378.mp4",
+          "t": 13846,
+          "label": "teammate plugs in (marker 31 m ahead)"
+        },
+        {
+          "id": "7fb9858667cfi",
+          "vod": "2026-12-07_twitch_2952256378.mp4",
+          "t": 13857,
+          "label": "the box on the teal court floor"
+        }
+      ],
+      "answer": "I've added a new station based on this prediction",
+      "status": "complete",
+      "created": "2026-12-16",
+      "answeredAt": "2026-12-16",
+      "resolution": "Recorded the new S20 (teal court floor, Sector 2 north end) in map.md, and redrew stations.jpg. My ✕ was 2 m from your icon; the same forced-icon rule picked S17 (fixed)."
+    },
+    {
+      "id": "7fb98586cmyfz",
+      "title": "Fortune: two north-facing jump pads on Sector 5's north edge?",
+      "body": "luiboolin's pad view (ELIMINATION STREAK screen, grid window) matched Appoh's S9 approach, but the distances only fit if it's a second pad ~24 m west of the one you placed (around 1507, 3769). Are there two pads there?",
+      "timestamps": [
+        {
+          "id": "7fb985865xbpz",
+          "vod": "2026-12-10_twitch_2955123035.mp4",
+          "t": 4182,
+          "label": "on the pad facing N, marker 42 m at ~340°"
+        },
+        {
+          "id": "7fb98586aqdsa",
+          "vod": "2026-12-10_twitch_2955123035.mp4",
+          "t": 4213,
+          "label": "the steal, 2 m from the box (predicted S9)"
+        }
+      ],
+      "answer": "theres one pad around x 1503, y 4397",
+      "status": "complete",
+      "created": "2026-12-16",
+      "answeredAt": "2026-12-16",
+      "resolution": "Recorded one pad at about (1503, 4397) and dropped the \"second pad\" idea. That Defend was S9, as predicted. A follow-up asks about the other pad in map.md."
+    },
+    {
+      "id": "7fb9858655xg6",
+      "title": "Bernal: the Chapel's yellow bell chamber: S4's dome or a separate tower?",
+      "body": "The box was in an octagonal yellow bell chamber with bells overhead. At 0:11:01 a red dome stood apart from the belfry, so the box may be in a tower ~20 m south of S4 (around 1822, 3655). Is the bell chamber S4?",
+      "timestamps": [
+        {
+          "id": "7fb985863w3gk",
+          "vod": "2026-12-14_twitch_2958156610.mp4",
+          "t": 661,
+          "label": "the red dome apart from the belfry"
+        },
+        {
+          "id": "7fb985860p5gg",
+          "vod": "2026-12-14_twitch_2958156610.mp4",
+          "t": 678,
+          "label": "the box in the yellow bell chamber"
+        }
+      ],
+      "answer": "I've reviewed this prediction and created a new station",
+      "status": "complete",
+      "created": "2026-12-16",
+      "answeredAt": "2026-12-16",
+      "resolution": "Recorded the bell tower as the new S22 (Chapel, the nave's SW corner), and how to tell it from S4's dome and S15's gazebo. Redrew stations.jpg. New rule: if the pick's own landmark stands apart from you, you're not at the pick."
+    },
+    {
+      "id": "7fb98586p9t5h",
+      "title": "Seoul: a second Data Center station on the high scaffold deck?",
+      "body": "We planted the box on a high scaffold deck (blue mesh panels, diamond-plate floor) above the green-turf roof with the big SEOUL billboard. In your 11:37 photo S6's box was 16 m below that roof. One station or two?",
+      "timestamps": [
+        {
+          "id": "7fb98586fow7p",
+          "vod": "2026-12-14_twitch_2958156610.mp4",
+          "t": 2385,
+          "label": "Defend start: box 10 m away, below us"
+        },
+        {
+          "id": "7fb98586xok9l",
+          "vod": "2026-12-14_twitch_2958156610.mp4",
+          "t": 2395,
+          "label": "the scaffold deck above the turf roof"
+        }
+      ],
+      "answer": "s6 could be on the roof or inside the building. due to the similar x,y coordinates I want to consider them as the same",
+      "status": "complete",
+      "created": "2026-12-16",
+      "answeredAt": "2026-12-16",
+      "resolution": "Linked that Defend to S6 for you. S6 now covers the server hall up to the scaffold deck over the roof; general.md has a new \"one icon per building\" rule."
+    },
+    {
+      "id": "7fb98586g5a0q",
+      "title": "Kyoto: a station by Guest House's west boundary wall?",
+      "body": "Re-predicted the stale 3:48:39 Defend: the readings put the box near (450, 675), right by the blue boundary wall, in a dark tatami room with grey ink tree murals. S13 is 37 m away (too far). Is S13's icon misplaced, or is this a different station?",
+      "timestamps": [
+        {
+          "id": "7fb98586due3n",
+          "vod": "2026-12-09_twitch_2953549055.mp4",
+          "t": 13699,
+          "label": "the marker reading from under the red structure"
+        },
+        {
+          "id": "7fb98586xtyys",
+          "vod": "2026-12-09_twitch_2953549055.mp4",
+          "t": 13729,
+          "label": "teammate frame: boundary wall within 5 m of the box"
+        }
+      ],
+      "answer": "I've added a new s18 ",
+      "status": "complete",
+      "created": "2026-12-16",
+      "answeredAt": "2026-12-16",
+      "resolution": "Recorded the new S18 (Guest House, by the west boundary wall) and redrew stations.jpg. My ✕ was 2 m from it; the forced-icon rule picked S13 (fixed)."
+    },
+    {
+      "id": "7fb98586mz2fa",
+      "title": "Kyoto Suspended Structures: a structure ~26 m south of S10?",
+      "body": "A teammate plugged in on a red suspended frame with the pink boundary wall close to the NW; the reading puts it ~26 m south of S10 (around 677, 960). S10 or another structure?",
+      "points": [
+        {
+          "x": 677,
+          "y": 960,
+          "label": "the box, from the marker readings"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "7fb98586txv8x",
+          "vod": "2026-12-14_twitch_2958849301.mp4",
+          "t": 3829,
+          "label": "teammate plugs in (C 65 m at ~39°)"
+        },
+        {
+          "id": "7fb98586ra417",
+          "vod": "2026-12-14_twitch_2958849301.mp4",
+          "t": 3916,
+          "label": "the box on a red suspended frame"
+        }
+      ],
+      "answer": "for stations on suspended structure, the exact location can move around. as long as its on a suspended structure and in this area, your prediction for s10 is correct",
+      "status": "complete",
+      "created": "2026-12-16",
+      "answeredAt": "2026-12-16",
+      "resolution": "Recorded: a box on a suspended structure in an icon's area is that icon wherever it sits on it (no distance allowance). In Kyoto's Suspended Structures notes and general.md."
+    },
+    {
+      "id": "7fb98586rzdzb",
+      "title": "Kyoto Moving Platforms: a platform route at Villa Compound's NE edge?",
+      "body": "The box was on a moving platform (dark deck, red rim walls) after a Gateway; landmark bearings put us at Villa Compound's NE edge, ~130 m from S15's icon. One of S15's route, or a route with no icon?",
+      "timestamps": [
+        {
+          "id": "7fb98586hdabu",
+          "vod": "2026-12-10_twitch_2955123035.mp4",
+          "t": 13428,
+          "label": "Defend start: box 2 m away on the platform"
+        },
+        {
+          "id": "7fb98586s5emo",
+          "vod": "2026-12-10_twitch_2955123035.mp4",
+          "t": 13448,
+          "label": "+20 s: the pond area view"
+        }
+      ],
+      "answer": "you are right. this moving platform is on a different path to s15. I've created a new station ",
+      "status": "complete",
+      "created": "2026-12-16",
+      "answeredAt": "2026-12-16",
+      "resolution": "Recorded S19 as Villa Compound's second platform circuit. New rule: a platform box more than ~100 m from every platform icon is another circuit. Redrew stations.jpg."
+    },
+    {
+      "id": "7fb98586oudhv",
+      "title": "Skyway: a Standard Issue station on the Open Office's blue roof?",
+      "body": "The box was outdoors, 2 m away, on the blue roof with white SKYWAY letters (AC units, yellow container, black glass-grid tower). S2 is inside the building and S8 only exists in Up Down Left Right. Is there a roof station in Standard Issue?",
+      "timestamps": [
+        {
+          "id": "7fb98586wwhio",
+          "vod": "2026-12-14_twitch_2958849301.mp4",
+          "t": 1022,
+          "label": "Defend start: box on the blue roof"
+        }
+      ],
+      "answer": "s2 can also be on the roof. so consider your prediction correct",
+      "status": "complete",
+      "created": "2026-12-16",
+      "answeredAt": "2026-12-16",
+      "resolution": "Recorded that S2's box can be on the Open Office's blue SKYWAY roof as well as inside; general.md has \"one icon per building\"."
+    },
+    {
+      "id": "7fb98586inv2h",
+      "title": "Skyway High Rise: the Open Office's INFO DESK room: S2 or another station?",
+      "body": "The box was in a reception room with an \"INFO DESK\" sign (desk, blue rug, stadium wall right outside). S2's entry doesn't mention it.",
+      "timestamps": [
+        {
+          "id": "7fb98586n3omq",
+          "vod": "2026-12-07_twitch_2952256378.mp4",
+          "t": 27048,
+          "label": "Defend start in the INFO DESK room"
+        }
+      ],
+      "answer": "there could be slight variation of the exact station location. but this is close enough to S2. your predictions are correct",
+      "status": "complete",
+      "created": "2026-12-16",
+      "answeredAt": "2026-12-16",
+      "resolution": "Recorded the INFO DESK reception room as part of S2 (in map.md and High Rise.md)."
+    },
+    {
+      "id": "7fb98586y05z5",
+      "title": "Skyway: a station in the Estate's west courtyard?",
+      "body": "The box sat outdoors on a tiled courtyard floor beside a door with a lamp (arches, the SKYWAY wall to the south). Your S9 box was indoors in a parquet room. S9, or a new station?",
+      "timestamps": [
+        {
+          "id": "7fb98586z1z2j",
+          "vod": "2026-12-07_twitch_2952256378.mp4",
+          "t": 26500,
+          "label": "the box in the courtyard (predicted S9)"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-16"
+    },
+    {
+      "id": "7fb985866p0lu",
+      "title": "Skyway Up Down Left Right: the platforms over the Estate–Market road",
+      "body": "A teammate plugged in on yellow platforms over the dark road between the Estate and the Market (~2820, 690), ~55 m from S12's icon; the box seemed to move. S12's circuit, or another station?",
+      "points": [
+        {
+          "x": 2820,
+          "y": 690,
+          "label": "teammate plugs in on the yellow platforms"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "7fb985865wi2z",
+          "vod": "2026-12-07_twitch_2952256378.mp4",
+          "t": 25384,
+          "label": "teammate plugs in on the yellow platforms"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-16"
+    },
+    {
+      "id": "7fb98586n48bl",
+      "title": "Nozomi: a second station in the Bathhouse?",
+      "body": "Three Defends had the box in Bathhouse rooms that aren't S4's pool: a tiled wash room with faucets and round mirrors (~19 m east of S4), a purple-tiled shower room by a mural bath, and tiled restrooms. One station (S4) or more?",
+      "timestamps": [
+        {
+          "id": "7fb98586pts9a",
+          "vod": "2026-12-07_twitch_2952256378.mp4",
+          "t": 21336,
+          "label": "lostboykaleido: the wash room"
+        },
+        {
+          "id": "7fb98586fade9",
+          "vod": "2026-12-10_twitch_2955123035.mp4",
+          "t": 6703,
+          "label": "luiboolin: shower room by the mural bath"
+        },
+        {
+          "id": "7fb98586aszov",
+          "vod": "2026-12-10_twitch_2955123035.mp4",
+          "t": 10879,
+          "label": "luiboolin: tiled restrooms"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-16"
+    },
+    {
+      "id": "7fb9858692iyp",
+      "title": "Monaco: a station by the Forest fountain's grotto?",
+      "body": "The box was 5–8 m away on the ground in front of the round stone grotto just south of the Forest fountain, ~20 m south of S5's icon. S5, or a separate station?",
+      "timestamps": [
+        {
+          "id": "7fb985863wdlc",
+          "vod": "2026-12-07_twitch_2952256378.mp4",
+          "t": 7915,
+          "label": "Defend start by the grotto"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-16"
+    },
+    {
+      "id": "7fb985865itca",
+      "title": "Las Vegas: stations with no icon in Zaraby?",
+      "body": "Two boxes in Zaraby didn't fit an icon: one outdoors on the strip between Zaraby's north buildings and the boundary (~9 m NE of S7), one in an east–west alley beside a blue LED-grid building front (dumpsters, a jump pad). Are these S7, or new stations?",
+      "timestamps": [
+        {
+          "id": "7fb98586nfbui",
+          "vod": "2026-12-07_twitch_2952256378.mp4",
+          "t": 1772,
+          "label": "lostboykaleido: the north-edge strip"
+        },
+        {
+          "id": "7fb98586iek67",
+          "vod": "2026-12-10_twitch_2955123035.mp4",
+          "t": 2696,
+          "label": "luiboolin: the LED-grid alley"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-16"
+    },
+    {
+      "id": "7fb9858649z68",
+      "title": "Las Vegas: a station at Argon's NE edge?",
+      "body": "We plugged in on a covered yellow roof terrace on Argon's edge by Fremont; the chained readings put it around (1880, 2180), ~45 m from S17 and far from every other icon.",
+      "points": [
+        {
+          "x": 1880,
+          "y": 2180,
+          "label": "the roof terrace, from the readings"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "7fb98586z0p2v",
+          "vod": "2026-12-14_twitch_2958849301.mp4",
+          "t": 8520,
+          "label": "Defend start on the roof terrace (predicted S17)"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-16"
+    },
+    {
+      "id": "7fb98586y4ifr",
+      "title": "Las Vegas: a vault in Argon's NW, beside a SECTOR 1 sign?",
+      "body": "The vault opened in a yellow hall beside a big \"SECTOR 1\" sign, but the app has no vault icon in Argon's NW. A missing vault icon, or a second SECTOR 1 sign elsewhere?",
+      "timestamps": [
+        {
+          "id": "7fb98586pn3ld",
+          "vod": "2026-12-14_twitch_2958849301.mp4",
+          "t": 9580,
+          "label": "vault opens by the SECTOR 1 sign"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-16"
+    },
+    {
+      "id": "7fb98586yhegg",
+      "title": "Galaxy Estates: a station at Cosmo Physique's west edge?",
+      "body": "From teal rooms 14 m above the box (seen through a hole), every reading puts it at Cosmo's west edge by the red-outlined connector to Astral Port north (~2280, 2680), ~55 m from S15.",
+      "points": [
+        {
+          "x": 2280,
+          "y": 2680,
+          "label": "the box, from the readings"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "7fb98586cy3f1",
+          "vod": "2026-12-14_twitch_2958849301.mp4",
+          "t": 10757,
+          "label": "Defend start: box below through the hole"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-16"
+    },
+    {
+      "id": "7fb98586v4gg5",
+      "title": "Seoul Moving Platforms: a second platform route near the 6자유도 tower?",
+      "body": "The teammate stole the box on a moving platform (dark deck, teal rim walls, teal THE FINALS panels) with the tall \"6…자유도 레지던스\" tower close to the NE, far from S8's Hospital route. A second route?",
+      "timestamps": [
+        {
+          "id": "7fb98586kagtk",
+          "vod": "2026-12-07_twitch_2952256378.mp4",
+          "t": 30863,
+          "label": "the steal on the platform (spectating)"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-16"
+    },
+    {
+      "id": "7fb985868c0wr",
+      "title": "Tagging: two Cashout Attacks chained to the wrong box",
+      "body": "In both, the steal at the end of an Attack took a different box than the Defend before it: notbubbaa_'s 8598 steal was another team's B, not our stolen D; luiboolin's 9346 steal was box D, not 9226's box C. Linking along those chains would put the station wrong. Can you confirm by watching the steals? I'll then fix which cashout each event belongs to.",
+      "timestamps": [
+        {
+          "id": "7fb985866n71t",
+          "vod": "2026-12-14_twitch_2958849301.mp4",
+          "t": 8543,
+          "label": "notbubbaa_: the Attack starts"
+        },
+        {
+          "id": "7fb9858624up1",
+          "vod": "2026-12-14_twitch_2958849301.mp4",
+          "t": 8598,
+          "label": "notbubbaa_: the steal (box B?)"
+        },
+        {
+          "id": "7fb98586rh3a0",
+          "vod": "2026-12-10_twitch_2955123035.mp4",
+          "t": 9242,
+          "label": "luiboolin: the Attack starts"
+        },
+        {
+          "id": "7fb98586vvzfe",
+          "vod": "2026-12-10_twitch_2955123035.mp4",
+          "t": 9346,
+          "label": "luiboolin: the steal (box D?)"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-16"
+    },
+    {
+      "id": "mxqnkw1qnnpxd",
+      "title": "Fortune: is there a second jump pad, at Sector 5's north edge?",
+      "body": "You said there's one pad, around (1503, 4397): that's in Sector 6, about 12 m from S9. map.md also has a pad at Sector 5's north edge (1906, 3632), from Perzzon 1:07:50. Is that one real too, or is it the same pad placed wrong?",
+      "points": [
+        {
+          "x": 1503,
+          "y": 4397,
+          "label": "your pad"
+        },
+        {
+          "x": 1906,
+          "y": 3632,
+          "label": "the pad in map.md (Perzzon 1:07:50)"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mxqnkw1qupoo9",
+          "vod": "2026-12-10_twitch_2955123035.mp4",
+          "t": 4182,
+          "label": "luiboolin on the pad facing N"
+        },
+        {
+          "id": "mxqnkw1qynlal",
+          "vod": "2026-11-25_twitch_2940202040.mp4",
+          "t": 4070,
+          "label": "Perzzon 1:07:50: the pad in map.md"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-16"
+    },
+    {
+      "id": "mxqnkw1q21ibk",
+      "title": "Fortune: where is the Sector 1 basketball court?",
+      "body": "You said the orange court under the big HOLTOW banner is Sector 1. Where is it on the map (x, y)? That settles which station aztract's box was: S15, S16 or a new one. I predicted S16 for both Defends.",
+      "points": [
+        {
+          "x": 1578,
+          "y": 2613,
+          "label": "S15"
+        },
+        {
+          "x": 1991,
+          "y": 2011,
+          "label": "S16 (predicted)"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mxqnkw1qzsy6r",
+          "vod": "2026-12-14_twitch_2958156610.mp4",
+          "t": 4786,
+          "label": "the court and the HOLTOW banner"
+        },
+        {
+          "id": "mxqnkw1q5huwi",
+          "vod": "2026-12-14_twitch_2958156610.mp4",
+          "t": 4906,
+          "label": "the box room (orange HOLTOW wall)"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-16"
+    },
+    {
+      "id": "mxqnkw1qgyfk9",
+      "title": "Kyoto Moving Platforms: where do S15's and S19's circuits run?",
+      "body": "Villa Compound has two platform circuits now. Where does S19's run (into Cliffside, round the S14 pond?), and where does S15's end? A platform box in the middle of Villa Compound could be either.",
+      "points": [
+        {
+          "x": 822,
+          "y": 464,
+          "label": "S15"
+        },
+        {
+          "x": 1140,
+          "y": 757,
+          "label": "S19"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mxqnkw1qztok5",
+          "vod": "2026-12-10_twitch_2955123035.mp4",
+          "t": 13428,
+          "label": "luiboolin: S19's platform"
+        },
+        {
+          "id": "mxqnkw1qmnn6q",
+          "vod": "2026-11-18_twitch_2932592999.mp4",
+          "t": 310,
+          "label": "lamp: S15's platform"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-16"
+    },
+    {
+      "id": "mxqnkw1qx447b",
+      "title": "Kyoto: is S18 used in Standard Issue too?",
+      "body": "S18's box (Guest House, by the west boundary wall) was at ground level in a house, in a Suspended Structures match. Is it a ground station, so it's also used in Standard Issue?",
+      "points": [
+        {
+          "x": 449,
+          "y": 680,
+          "label": "S18"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mxqnkw1qcw351",
+          "vod": "2026-12-09_twitch_2953549055.mp4",
+          "t": 13729,
+          "label": "digcron: the box by the boundary wall"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-16"
+    },
+    {
+      "id": "mxqnkw1qkia1p",
+      "title": "Bernal: S22 (the bell tower) in Standard Issue, and S4 inside its dome?",
+      "body": "Two things about the Chapel: 1) Is S22 (the bell tower) also used in Standard Issue, or only seen in Suspended Structures so far? 2) Can S4's box be inside the dome as well as on top of it?",
+      "points": [
+        {
+          "x": 1712,
+          "y": 3509,
+          "label": "S22, the bell tower"
+        },
+        {
+          "x": 1826,
+          "y": 3898,
+          "label": "S4, the dome"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mxqnkw1qqfly8",
+          "vod": "2026-12-14_twitch_2958156610.mp4",
+          "t": 678,
+          "label": "aztract: the box in the bell tower (S22)"
+        },
+        {
+          "id": "mxqnkw1q4nxru",
+          "vod": "2026-11-25_twitch_2940202040.mp4",
+          "t": 893,
+          "label": "Perzzon: S4"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-16"
+    },
+    {
+      "id": "mxqnkw1qitzd9",
+      "title": "Skyway Up Down Left Right: S2 or S8 on the blue roof?",
+      "body": "In Up Down Left Right, is a box on the Open Office's blue roof floor S2, with S8 only for the box hanging on cables beside it?",
+      "points": [
+        {
+          "x": 1307,
+          "y": 2090,
+          "label": "S2"
+        },
+        {
+          "x": 1385,
+          "y": 2513,
+          "label": "S8 (Up Down Left Right)"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mxqnkw1qnuo3f",
+          "vod": "2026-11-25_twitch_2940202040.mp4",
+          "t": 20788,
+          "label": "Perzzon: S8"
+        },
+        {
+          "id": "mxqnkw1qi6kyl",
+          "vod": "2026-12-14_twitch_2958849301.mp4",
+          "t": 1022,
+          "label": "notbubbaa_: S2 on the blue roof"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-16"
+    },
+    {
+      "id": "mxqnkw1q64bqs",
+      "title": "Skyway High Rise: is the block on top of a house the same station?",
+      "body": "\"One icon per building\": does it also cover a High Rise block on top of a house, like S5's yellow tower? So a box up in the block and one in the house below are both S5?",
+      "points": [
+        {
+          "x": 2364,
+          "y": 1718,
+          "label": "S5"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mxqnkw1qhdico",
+          "vod": "2026-11-22_twitch_2937768620.mp4",
+          "t": 18834,
+          "label": "Appoh: S5"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-16"
+    }
+  ]
+}

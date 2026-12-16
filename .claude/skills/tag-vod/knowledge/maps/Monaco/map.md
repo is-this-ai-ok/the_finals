@@ -194,6 +194,24 @@ HUD metres ≈ map units ÷ 10 holds on the user's positions: (3635, 1105) → S
 structure; the icon may sit off the platform's middle). [you: positions; data: distances] So
 the scale works; the mistakes came from what it was combined with (see below).
 
+## Spawns
+
+27 Spawn icons (`spawn.py evidence Monaco` lists them, with the 15 linked Spawns and the user's
+photos in `photos/spawns/`). The icon list is well used (sp5 linked 3 times): a fitted spot ~20 m
+from an icon is that icon, not a new one.
+- **sp5 (4045, 2162), Pocket Park's west edge**: a garden street of cream villas, iron railings
+  and flower beds (pink flowers), a lamp post and a yellow kerb; at a match start **VAULT 1 reads
+  ~78 m** (MatoTM 2:12:10: 79 m ahead, a yellow MONACO banner on the right; Perzzon 6:19:41: 78 m,
+  then opened at +13 s). From the landing facing ~170–190°: A (S24, suspended overhead) ~29 m
+  behind, B (S19) ~161 m. [you: Perzzon 6:19:42, clues drop + compass, clue moment -1 s (the
+  materialising view, before the first frame on the ground); photo `photos/spawns/mxpa29yosjqhq.jpg`;
+  readings mine]
+  The three distances met ~22 m S of the icon (the vault icon (4305, 1071) at 97 m from sp5, read
+  78): a 10–20 m difference is normal (`general.md` → "Spawns"), so sp5 fitted all along. [you; data]
+
+Spawn predictions here: 0 right of 1 (Perzzon R1 6:19:42: `none`, runner-up sp5 right) [data].
+
+
 ## Mistakes made here
 
 ### Mato (guess by look)

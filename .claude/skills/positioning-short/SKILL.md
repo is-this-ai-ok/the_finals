@@ -132,23 +132,25 @@ voice returns, so silences aren't dead air but the music stays under the voice l
    `app/data/photos/`. When the user names an idea, start from its description and items: they're the
    storyboard (the clips can come from several VODs). Don't ask for times again.
 
-   **Drawings (from 2026-12-10).** In the Shorts tab the user draws circles and arrows on
+   **Drawings (from 2026-12-10).** In the Shorts tab the user draws circles and arrows
+   (and, from 2026-12-16, boxes and polygon shapes, plus player view cones and routes, arrows
+   with corners, on maps) on
    a screenshot (`marks` on the shot item, in the frame's px, `size` [w, h]) or on the
    idea's map (a `{ kind: 'map', text, marks }` item, frame px). The photo is never
    changed: the Short draws the shapes in over the clean frame, **one after another in
    the `marks` order** (the user sets it). Colours are THE FINALS ones the app offers:
    yellow `#f5c518` (default), pink `#ff2d9b`, red `#ff6b81` (enemies; the map arrows'
-   default), cyan `#3cc8ff`, white. Use the user's shapes where they drew them; don't
+   default), cyan `#3cc8ff`, white, purple `#c06bff` (player views). Use the user's shapes where they drew them; don't
    invent rings or arrows of your own for those items. Convert them with
    ```bash
    node tools/shorts/idea-marks.mjs <idea id or part of its title>
    ```
-   - A screenshot's drawing becomes its still clip's `rings` / `arrows` (output px, the
-     centre 4:5 crop; `t` = `vodT` − the match's Start). `outside` counts shapes the crop
+   - A screenshot's drawing becomes its still clip's `rings` / `arrows` / `shapes` (output px, the
+     4:5 crop; when the user moved or zoomed the crop, `crop` [x, y, w, h]: copy it onto the still clip scene; `t` = `vodT` − the match's Start). `outside` counts shapes the crop
      cuts off: tell the user. Each `at` is a placeholder (0.8 s apart, in order); retime
      them to the words (step 7), keeping the order.
-   - A map drawing gives `arrows` (merge into the spec's `arrows`, keeping the names) and
-     a map `scene` entry (`arrows` with `draw` windows, `rings` with `draw`), in order;
+   - A map drawing gives `arrows` (`{ from, to }`, or `{ path }` for a route; merge into the spec's `arrows`, keeping the names) and
+     a map `scene` entry (`arrows` with `draw` windows, `rings`, `cones` and `shapes` with `draw`), in order;
      `bounds` is the box around the drawing, a start for that scene's view. Its `text`
      says what it's for (e.g. where enemies come from).
 

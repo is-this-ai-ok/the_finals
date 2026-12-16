@@ -359,9 +359,9 @@ def main():
     print(f'round: {rnd or "not read"}' + (f'  (labels: {dict(seen)})' if len(seen) > 1 else ''))
     start = None
     # A round's clock starts at about 9:30 (it runs from the deploy, then sits at 9:00 a while); a
-    # final's at 14:00 (Ranked) or 20:00. Anything higher is a misread, and so is a reading no
+    # final's at 14:00, ranked or not. Anything higher is a misread, and so is a reading no
     # neighbour agrees with ("17:16" once in a 13:xx stretch): either would put the start late.
-    timers = [(t, v) for t, v in timers if v <= (20 * 60 if rnd in ('Final', None) else 9 * 60 + 45)]
+    timers = [(t, v) for t, v in timers if v <= (14 * 60 + 45 if rnd in ('Final', None) else 9 * 60 + 45)]
     timers = [(t, v) for t, v in timers
               if any(0 < abs(t2 - t) <= 5 and (abs((t2 + v2) - (t + v)) <= 2 or v2 == v) for t2, v2 in timers)]
     if timers:

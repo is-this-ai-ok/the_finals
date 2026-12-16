@@ -30,6 +30,7 @@
         <button data-view="matches" title="Pick a creator's match to review, by map and loadout">Matches</button>
         <button data-view="stations" title="Cashout Defends at the station you click on the map">Stations</button>
         <button data-view="shorts" title="Timestamps marked interesting: candidates for a Short">Shorts</button>
+        <button data-view="questions" id="questions-nav" title="Claude's questions for you: the map, the VOD moments and the predictions they're about">Questions for you</button>
         <button data-view="vod" title="Review a VOD next to the map (R)">VOD Review</button>
         <!-- Commits the review data to GitHub (the Mac and the iPhone sync through it). -->
         <button id="sync-btn" hidden>Save</button>
@@ -336,6 +337,13 @@
         <p class="hint" id="st-hint"></p>
         <ul id="st-list" class="dist-list ts-list"></ul>
       </div>
+
+      <!-- Questions for you: Claude's questions (data/questions.json). The open one's map is on the
+           left with the spots it's about; its moments play above, its predictions open in the form. -->
+      <div id="question-col" hidden>
+        <div class="q-tabs" id="q-tabs"></div>
+        <div id="q-list"></div>
+      </div>
     </div>
   </aside>
 
@@ -346,10 +354,16 @@
       <div id="an-tools" class="an-group">
         <button data-tool="ring" title="Circle: drag corner to corner, Shift for a round one (R)">◯ Circle</button>
         <button data-tool="arrow" title="Arrow: drag from where it starts to where it points (A)">➜ Arrow</button>
+        <button data-tool="route" title="Route: an arrow with corners. Click where it starts, click each corner, then click the last point again (or double-click, or Enter) to finish; ⌫ takes back a point, Esc drops it (L)">↝ Route</button>
+        <button data-tool="box" title="Box: drag corner to corner, Shift for a square (B)">▭ Box</button>
+        <button data-tool="poly" title="Shape: click point by point; click the first point again (or Enter) to close it, ⌫ takes back a point, Esc drops it (P)">⬠ Shape</button>
+        <button data-tool="cone" title="View: drag from where the player stands to where they look; the drag's length is the cone's (V)">◤ View</button>
         <button data-tool="pan" title="Move: drag shapes, or drag the picture to pan (H; Space-drag with any tool)">✋ Move</button>
       </div>
-      <div id="an-colors" class="an-group" title="Colour (1–5)"></div>
-      <label id="an-crop-row" class="an-group" title="The part of the frame the Short shows (centre 4:5)"><input type="checkbox" id="an-crop-on" checked /> 4:5 crop</label>
+      <div id="an-colors" class="an-group" title="Colour (1–6)"></div>
+      <label id="an-crop-row" class="an-group" title="The part of the frame the Short shows (centre 4:5)"><input type="checkbox" id="an-crop-on" checked /> 4:5 crop
+        <input type="range" id="an-crop-x" min="0" step="1" title="Where the 4:5 crop sits, left to right (or drag the dimmed part, which moves it up and down too); double-click for the middle" />
+        🔍 <input type="range" id="an-crop-zoom" min="1" max="4" step="0.05" value="1" title="Zoom the 4:5 crop in; drag the dimmed part to move it. Double-click for no zoom" /></label>
       <span class="an-spacer"></span>
       <button id="an-undo" title="Undo (⌘Z)">↶ Undo</button>
       <button id="an-fit" title="See all of it (F); scroll to zoom">Fit</button>

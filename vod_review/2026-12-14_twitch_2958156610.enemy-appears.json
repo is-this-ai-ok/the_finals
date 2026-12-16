@@ -1,0 +1,365 @@
+{
+ "matches": [
+  {
+   "start": 420,
+   "finish": 976,
+   "map": "Bernal.webp",
+   "result": "5th place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "Goo Grenade",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Suspended Structures",
+    "note": "Unranked tournament. Team The Mighty... (name cut off in OCR). Knocked out in Round 1, 5th place."
+   },
+   "events": [
+    {
+     "t": 478.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 157,100,54 at 1680,799"
+    },
+    {
+     "t": 580.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 306"
+    },
+    {
+     "t": 669.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 150,61,37 at 711,718"
+    }
+   ]
+  },
+  {
+   "start": 1279,
+   "finish": 1901,
+   "map": "Las Vegas.webp",
+   "result": "5th place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "Goo Grenade",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Sandstorm",
+    "note": "Unranked tournament. Team The Tough Shells. Knocked out in Round 1, 5th place."
+   },
+   "events": [
+    {
+     "t": 1336.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 141,73,15 at 570,758"
+    },
+    {
+     "t": 1353.8,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 156,65,44 at 1106,302"
+    },
+    {
+     "t": 1435,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 279 -> 256"
+    },
+    {
+     "t": 1595.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 140,62,15 at 1728,333"
+    }
+   ]
+  },
+  {
+   "start": 2124,
+   "finish": 2744,
+   "map": "Seoul.webp",
+   "result": "5th place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "BFR Titan",
+    "gadgets": [
+     "Dome Shield",
+     "Goo Grenade",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Ranked tournament. Team The High Notes. Knocked out in Round 1, 5th place."
+   },
+   "events": [
+    {
+     "t": 2312.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 253"
+    },
+    {
+     "t": 2396.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 243,55,183 at 862,456"
+    },
+    {
+     "t": 2508.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 302"
+    }
+   ]
+  },
+  {
+   "start": 2967,
+   "finish": 3525,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Translocator",
+     "Glitch Grenade",
+     "Sonar Grenade"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "unsure": [
+     "specialization"
+    ],
+    "note": "Ranked tournament. Team The Vogues. Specialization from the HUD icon and the pre-match loadout text, never named in the HUD."
+   },
+   "events": [
+    {
+     "t": 3035.8,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 243,59,171 at 893,452"
+    },
+    {
+     "t": 3252.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 152,65,25 at 1038,373"
+    },
+    {
+     "t": 3314,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 175 -> 128"
+    },
+    {
+     "t": 3473.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 129"
+    },
+    {
+     "t": 3515.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 226,54,157 at 880,430"
+    }
+   ]
+  },
+  {
+   "start": 3639,
+   "finish": 4226,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Translocator",
+     "Glitch Grenade",
+     "Sonar Grenade"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "unsure": [
+     "specialization"
+    ],
+    "note": "Ranked tournament. Team The Vogues. Same loadout as Round 1 (HUD names); specialization never named in the HUD. Sword in the HUD text is a spectated teammate."
+   },
+   "events": [
+    {
+     "t": 3732.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 216,140,47 at 1212,426"
+    },
+    {
+     "t": 3815.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 149,59,13 at 776,458"
+    },
+    {
+     "t": 3966.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 173 -> 159"
+    },
+    {
+     "t": 4045.8,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 144,71,244 at 870,467"
+    }
+   ]
+  },
+  {
+   "start": 4321,
+   "finish": 4916,
+   "map": "Fortune Stadium.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Translocator",
+     "Glitch Grenade",
+     "Sonar Grenade"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "unsure": [
+     "specialization"
+    ],
+    "note": "Ranked tournament Final, The Vogues vs The Steamrollers; first to $50,000. We (The Vogues) won: TOURNAMENT WINNERS 4916, results card shows The Vogues 1st with $50,000. Breach Charge / Sword in the HUD text are spectated teammates."
+   },
+   "events": [
+    {
+     "t": 4361.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 129"
+    },
+    {
+     "t": 4561.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 144,70,14 at 492,498"
+    },
+    {
+     "t": 4643.5,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 147,62,10 at 702,474"
+    },
+    {
+     "t": 4820.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 129"
+    },
+    {
+     "t": 4914.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 65"
+    }
+   ]
+  },
+  {
+   "start": 5191,
+   "finish": 5819,
+   "map": "Fangwai City.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Glitch Grenade",
+     "Sonar Grenade",
+     "Translocator"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Jet Setters. Clear Night, 1:00 AM."
+   },
+   "events": [
+    {
+     "t": 5350.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 79"
+    },
+    {
+     "t": 5414.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 226,47,161 at 884,478"
+    },
+    {
+     "t": 5451.2,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 227,52,160 at 880,494"
+    },
+    {
+     "t": 5529.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 224,50,153 at 1204,484"
+    },
+    {
+     "t": 5627.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 233,59,168 at 888,482"
+    }
+   ]
+  },
+  {
+   "start": 5912,
+   "finish": 6528,
+   "map": "Fangwai City.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Glitch Grenade",
+     "Sonar Grenade",
+     "Translocator"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Jet Setters. Sunny, 2:00 PM. Same loadout as Round 1 (HUD names)."
+   },
+   "events": []
+  },
+  {
+   "start": 6619,
+   "finish": 7212,
+   "map": "Fangwai City.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "XP-54",
+    "gadgets": [
+     "Glitch Grenade",
+     "Sonar Grenade",
+     "Translocator"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Jet Setters vs The Big Splash. Sunny, 2:00 PM. Same loadout as Rounds 1-2 (HUD names). Result screen: 2ND PLACE IN THE TOURNAMENT."
+   },
+   "events": [
+    {
+     "t": 6728.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 138,71,232 at 904,444"
+    },
+    {
+     "t": 7195.2,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 151,74,232 at 822,371"
+    }
+   ]
+  }
+ ]
+}

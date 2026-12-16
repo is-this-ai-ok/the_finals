@@ -37,7 +37,9 @@ Trust only `[you: …]` and `[data]` entries. `[mine]` entries and earlier agent
    cashout ends: a letter doesn't carry a station from one cashout to the next.
    **Already at the box?** Look at the frames at the Defend's start: if the player is within
    ~5 m of the box (the marker reads ≤ 5 m, or "STEAL" / the box in hand), that's the station,
-   whatever later or far readings say. A Team Started Cashout can be a teammate plugging in at
+   whatever later or far readings say. With the box within ~10 m at the start, `at` is your
+   position in that frame, not a later or longer reading (SYS-HORIZON 2:57:23, ✕ 30 m; Bernal
+   11:12:41, 16 m). A Team Started Cashout can be a teammate plugging in at
    another station (two of our cashouts at once): it doesn't move the Defend off the box we're at.
    **A teammate plugs in:** place the station from the frames just before the start, where the
    carrier (the yellow numbered diamond with the $ amount) is closest, never from a frame after
@@ -50,7 +52,8 @@ Trust only `[you: …]` and `[data]` entries. `[mine]` entries and earlier agent
    is wrong, not the look. "Zone sure" needs a tell the user confirmed (`[you: …]`) in view.
    Before any route reasoning, list the big landmarks in the clue frames (billboards, towers,
    domes, signs) and search `map.md`'s station entries for each by its kind and place, not its
-   face: a billboard shows a different picture from each side. A station's landmark with the
+   face: a billboard shows a different picture from each side. Write each candidate's own
+   landmarks' bearing from you: one standing away from you fails that candidate. A station's landmark with the
    marker on or under it beats route reasoning. A word on a sign isn't the zone (Seoul's
    "아파트" block is in the Hospital), and a zone's name isn't its look (bamboo grows in four of
    Kyoto's zones). On a reworked map, match the image by shape and place, not colour. A zone can
@@ -65,29 +68,39 @@ Trust only `[you: …]` and `[data]` entries. `[mine]` entries and earlier agent
 4. **Place the player** at one named frame, as the user does in their notes: grid x, y and
    facing, from a landmark you're **at** (not one seen 100 m away) and the compass. A landmark
    more than ~30 m away (a pagoda, a tower) gives a bearing only, never a distance judged by its
-   size: place from two bearings, or one bearing and a marker distance. Never place the player by
+   size: place from two bearings, or one bearing and a marker distance. **Every landmark
+   distance names its source** (a marker, the user's spot, two bearings); "looks close" isn't
+   one, and things in line with a far landmark aren't at its foot (Kyoto 0:25:22: red
+   structures put at the pagoda's foot, ✕ 57 m). Keep a confirmed early spot unless a marker
+   ≤ 25 m moves it. Never place the player by
    fitting the markers alone: anchor at least one point on a confirmed landmark first. On a map
    with few or no icons, list the image's distinctive shapes per zone first (glass grids, logo
    roofs, wells, bridges, cranes, and how many of each) and anchor only on one you're at. Write down
    the **anchor** and its tag (`[you: …]`, `[data]`, or `[mine]` / assumed). Never anchor on a
-   vault named from its HUD number, the direction you came from, an earlier agent's notes, or a
+   vault icon the user hasn't placed or confirmed (Fangwai 4:55:19, ✕ 61 m), a vault named from
+   its HUD number, the direction you came from, an earlier agent's notes, or a
    station (the other cashout's, a teammate's, the previous cashout's) the user hasn't linked.
    A landmark the map has several of (jump pads, "SECTOR N" signs): write down **which copy**
    and why, after testing the readings from each.
    **Label the anchor `confirmed` (a `[you: …]` / `[data]` spot) or `assumed`**; steps 5–7
-   depend on it. A landmark's coordinate is one point: "right beside its wall" puts you at the
+   depend on it, and it goes in the output as `player.anchor_kind`. A spot described in a
+   user-given zone or station entry (Las Vegas's walkable print roof) is confirmed, not a ±40 m
+   map-image feature. A landmark's coordinate is one point: "right beside its wall" puts you at the
    face you see, not at the point; give a big block's extent (Seoul's 101 tower: 37 m off).
    **A user's spot or clue photo is an anchor only from the same side**: the same facing and two
    matching foreground features, and only after you've named the other buildings that could
    give the same view (twin blocks, the same building from another roof) and the reading that
    rules each out. Otherwise it's `assumed`, ±40 m (SYS-HORIZON's two Library corridors, 60 m
    apart, three misses; Bernal's FINALS wall seen from another roof, 24 m).
+   **On a VOD with a cut** (the round clock jumps), write the round clock of each frame used and
+   say when the position comes from before the cut (Las Vegas 1:39:04: clock 2:54 vs the pop-up
+   at 2:09).
    **Teleport scan:** before placing, look through T−40 to T for a Gateway prompt ("E USE" glass
    cube), a launch or a redeploy; more than ~6 m/s between two frames means you were moved.
    Only frames after it place you (Bernal 0:26:42: 85 m in 8 s, ✕ 103 m).
    **Field of view:** before taking a bearing from a marker's place on screen, measure this
    stream's field of view (a linked station's marker from a placed spot, or the compass strip's
-   ticks) and write it down. carnifexGG's is ~125–130°, so offsets read with 100° came out ~0.6
+   ticks) and write it down. carnifexGG's is ~125° (checked against the user's facings), lamp's ~120°, so offsets read with 100° came out ~0.6
    of the real angle (Kyoto, ✕ 30–45 m sideways). Offsets over ~25° from centre give a side only.
    A feature found on the map image (a solar-panel roof, a skylight roof, a fountain, roof
    lettering) is `[mine]` with an error of ±40 m until you've named its copy and ruled out its
@@ -112,8 +125,13 @@ Trust only `[you: …]` and `[data]` entries. `[mine]` entries and earlier agent
    (they include its height). Cross-check with a second marker or frame, **against each
    candidate icon separately**; a miss of more than ~20 % means the anchor is wrong: re-place,
    don't explain it away; so is a fit that needs a scale more than ~15 % off the map's
-   "answers" figure, and a bearing more than ~15° off (a bottom-band marker's bearing
-   is only good to ~30°). Never confirm a candidate with positions worked out backwards from it. One reading that fits an icon from
+   "answers" figure, and a bearing more than ~15° off (a low on-screen marker with its distance
+   shown is only good to ~30°). **Write the marker's screen side for every reading. A marker held
+   at the bottom band** (the teammates' name-label height, often with no distance, beside their
+   green off-screen arrows) **is behind you**: facing + 180° ± 60°, never a forward bearing (Las
+   Vegas 1:39:04: S2 at 126° while facing 303°, read as 285°, ✕ 41 m; three more in Las Vegas
+   and Bernal photos). A marker high on screen reads mostly height: its ground distance is
+   shorter (Bernal 11:01:03: 51 m read, ~36 m on the ground). Never confirm a candidate with positions worked out backwards from it. One reading that fits an icon from
    an assumed anchor isn't a confirmation. When the screen side and the distance point to
    different icons, trust the distance. Two candidates within ~15° of each other from the
    player are decided only by distance from the placed spot; otherwise name the other as the
@@ -138,20 +156,54 @@ Trust only `[you: …]` and `[data]` entries. `[mine]` entries and earlier agent
    another direction, is ruled out. **`"none"` needs a `confirmed` anchor**: from an `assumed`
    one, pick the nearest icon that fits the zone and the readings, with `"none"` as runner-up
    (Las Vegas round 2: 6 of 7 misses were `"none"` from assumed spots 21–55 m off, at icons that
-   existed). With a confirmed anchor and a clear spot away from every icon, `"none"`: lean to it
+   existed; 2026-12-15: all 6 misses again). **Exception:** checks that don't lean on the anchor
+   (two readings from different frames agree and the nearest icon fails both bearing > 30° and
+   distance > 2× the allowance; or a feature fixed on the map right by the box, such as the
+   boundary wall, a sector sign beside you, or a platform box with no platform icon within ~100 m,
+   puts it away from every icon). Then answer `"none"` and list them in
+   `player.independent_checks` (all 4 misses of 2026-12-16 were a right `"none"`, ✕ 2–9 m, forced
+   onto an icon 28–155 m off: Fortune S19, S20; Kyoto S18, S19). `station.py apply` skips a
+   `"none"` with neither `anchor_kind` `"confirmed"` nor `independent_checks`. When you still pick
+   an icon over a `"none"` you believe, say so in `why` so the main session can ask the user. Not excuses for `"none"`: "every icon fails by
+   bearing" (check the reading first, then pick by distance and entry); decor that doesn't match
+   the entry (a variant's structures change their sponsor dressing: only a *structural*
+   mismatch counts, height, open vs enclosed, indoors vs roof, hanging vs ground; Bernal 11:01:03);
+   an unanswered note or "To check" spot. **One icon per building:** a box anywhere in an icon's
+   building (any floor, its roof, a side room) is that icon, even 20–30 m off; don't spend the
+   runner-up on "a second station" in the same building, and don't drop to "zone only" for a
+   different height when the entry says it's one icon (Skyway S2: atrium, INFO DESK room, blue
+   roof; Seoul S6: up to the scaffold deck). **The pick's own landmark seen apart from you** (its
+   dome across the way while you're in a belfry) rules the pick out (Bernal S22, not S4).
+   **Before `"none"`, list every icon within the anchor's
+   error, including ones with an empty entry, each with PASS / FAIL and the reading** (Bernal
+   3:02:35: S12 32 m away, never named). **When the look or your spot matches a station's
+   user-given entry, keep that station** (pick or runner-up) even if a bearing or a long
+   projection rules it out: the reading is wrong (Fangwai 4:55:19 "under the construction
+   zone"; Las Vegas 1:39:04). With a confirmed anchor and a clear spot away from every icon, `"none"`: lean to it
    when the map's last recorded round added icons for ~30 % or more of its answers (the score log
    in `knowledge/README.md`), not when it added none. **Close-box check:** describe the scene in
    the frame nearest the start with the box ≤ 10 m (roof, canopy, floor, room) and compare it with
    each candidate's entry; a mismatch with the pick's user-linked entry means `"none"` or the
-   runner-up (Bernal S18: a concrete roof under a metal canopy, not S14's terrace). Also look at other variants' icons
-   within ~15 m (a ground station can sit under a suspended one), and on a moving-platform
-   variant take the zone's platform icon even 40–50 m off. Never break a tie between
+   runner-up (Bernal S18: a concrete roof under a metal canopy, not S14's terrace). Only a
+   user-given look counts against an icon, and only at the frame where the box is planted (≤ 5 m):
+   a box 7 m ahead from a corridor can be outdoors (Seoul 6:17:32). Also look at other variants' icons
+   within ~15 m (a ground station can sit under a suspended one). **In a variant, list that
+   variant's icons in the zone first**: a box on a structure within ~25 m of one is that icon
+   (don't reject it by a bearing from the icon's point), a fallen structure is still its station,
+   and a box anywhere on a moving platform's circuit is the circuit's icon even 50–80 m off
+   (Kyoto S15, S16), but beyond ~100 m from every platform icon it's another circuit, `"none"`
+   (Kyoto S19; one zone can hold two). The 5 m + 20 % allowance doesn't apply to a structure icon
+   in its area: a box on a suspended structure there is that icon (Kyoto S10, 26 m). Take a platform icon only when the frames show the box moving (dark glossy
+   deck, red rims; a suspended structure has a white red-striped floor and hangs still). Never break a tie between
    neighbours with a `[mine]` description: use a close-marker frame and the marker's side. A
    zone with no icon is still the answer's zone: if its look and a sign beside you say so,
    answer `"none"` there, not the nearest icon next door. A station with no icon yet is a real answer: over half
    of the misses on 2026-12-07 were at stations the user added later. Don't fall back on a
    zone's only icon, or on the one icon whose entry happens to describe the zone's look.
-7. A **runner-up**: your second choice of icon, if any. Not the pick's twin (an icon within
+7. A **runner-up**: your second choice of icon, if any, first from the icons in the zone the look
+   gave (Fangwai 4:55:19 named the Garden's S13 over Construction's S12). Never from a far view
+   in an unconfirmed entry (Kyoto S8 was the runner-up for all 6 S14s for the pond and FINALS wall
+   seen from its gallery). Not the pick's twin (an icon within
    ~12 m is the same station to the user): if the zone isn't confirmed, take it from the other
    zone that fits the look. When the pick's building has a twin (the same look elsewhere), the
    runner-up is the twin's icon, or `"none"` in it, not another icon in the pick's own building
@@ -174,11 +226,15 @@ The output file is a JSON list, one entry per Defend you were given:
 ```json
 [{"t": 5261, "station": "14", "runner_up": "9", "at": [2900, 2050],
   "player": {"t": "1:27:31", "x": 3082, "y": 3007, "facing": "W", "zone": "Sector 2",
-             "anchor": "the court on the roof [you: impieux 6:33:23]"},
+             "anchor": "the court on the roof [you: impieux 6:33:23]", "anchor_kind": "confirmed",
+             "independent_checks": []},
   "why": "frames seen (with times), the knowledge entry it matches, the runner-up, and: sure / likely / zone only / guess"}]
 ```
 
-`station` is the number on `stations.jpg` or `"none"`. Always give `at` (`apply` refuses a
+`station` is the number on `stations.jpg` or `"none"` (`"none"` only with `anchor_kind`
+`"confirmed"` or the checks in `independent_checks`, each one line naming the frames and the
+result; `apply` skips it otherwise). When `at` is just the icon's spot, add `"at_from": "icon"`.
+Always give `at` (`apply` refuses a
 `"none"` without it) and `player`: a rough
 spot beats nothing, and the app draws `at` for the user. Then write any unconfirmed observations
 (things the map's knowledge doesn't have) to the output path with `.json` replaced by

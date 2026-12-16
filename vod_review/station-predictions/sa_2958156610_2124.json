@@ -1,0 +1,40 @@
+[
+ {
+  "t": 2312,
+  "station": "4",
+  "runner_up": "none",
+  "at": [
+   985,
+   1695
+  ],
+  "player": {
+   "t": "0:37:31",
+   "x": 1130,
+   "y": 1790,
+   "facing": "SW (~225°)",
+   "zone": "Mall",
+   "anchor": "slid down the Mall's long sloped glass grid roof at 0:37:37 [you: commit 6:05:23, the roof is the Mall], then the doorway of a wood-floored bookstore under it at 0:37:31; the spot on the roof is assumed (±40 m)",
+   "anchor_kind": "assumed"
+  },
+  "why": "Steal at 0:38:32 with Complete 2 s later (round clock 6:21): the box (B) is 3 m away at the steal, so the Defend is the box we were attacking since 0:36:54. Same B through the attack: 0:37:37 (clock 7:37) on the Mall's sloped glass grid roof (the user's Mall tell) facing ~240°, B 32 m ahead centre; 0:37:31 (7:31) at the security gates of a wood-floored bookstore, facing ~225°, B 14 m ahead slightly right/below; the team wipe and fights at 0:37:34-0:37:47 inside wood-slat bookshelf rooms. After our death and redeploy (0:38:03, clock 6:43, new spot: B 92 m at ~301°, not used to place) we came back W: 0:38:22 (6:31) B 49 m at ~288° through a doorway, 0:38:32 steal in a wood-slat room ('THE FIN' wood wall). Placing: a roof spot P with B 32 m (x12 u/m) at 240° puts B at P + (-338,-195); every point of the glass roof gives B inside x 540-1430, y 1330-2080, where S4 (1014,1696) is the only icon; the 14 m at ~230° from the doorway 6 s later agrees (PASS, same direction, ~20 m slid). at worked from an assumed roof spot (1300,1900) and the doorway spot (1130,1790): (985,1695), ~30 units from S4. The wood-slat shop with shelving fits the Season 12 rework picture qxdq ([mine]: a wood-slat boutique right by S4). Both readings come from an assumed spot on the roof, so 'none' is the runner-up (a new bookstore station elsewhere under the roof). likely"
+ },
+ {
+  "t": 2385,
+  "station": "6",
+  "runner_up": "none",
+  "at": [
+   2095,
+   3195
+  ],
+  "player": {
+   "t": "0:39:44",
+   "x": 2030,
+   "y": 3150,
+   "facing": "ENE (~77°)",
+   "zone": "Data Center",
+   "anchor": "top deck of a scaffold structure (blue mesh panels, diamond-plate floor) above a green-turf roof with a giant SEOUL billboard on a steel frame, on the Data Center's tall central building; x, y assumed inside the central block (±30 m)",
+   "anchor_kind": "assumed"
+  },
+  "why": "Team Started Cashout 0:39:45 (clock ~5:08), Complete 0:41:55 (+130 s, R1: PASS). We plant C ourselves: 0:39:44 (5:09) C 10 m ahead-left and below, facing ~77°; 0:39:50 (5:03) C 9 m straight below with down chevrons. Zone by look: 0:39:40 (5:13) facing ~224° from high up, a garden with trees and brown dirt paths below and a big sloped glass grid roof beyond (the image's Data Center W garden, then the Mall's glass roof to the SSW); 0:39:44 facing ~77°, a lattice crane ahead-right (~102°) with a tower with big vertical white lettering just left of it (~97°), the same order and bearings as the user's Data Center roof photo (commit 11:37:35, facing E, crane and cyan lettered tower ahead) but from a different, higher foreground, so the spot stays assumed; 0:39:30 (5:23) a green-turf roof with a giant SEOUL billboard on a frame above, like video 0:27 [you: Data Center]; 0:39:50 facing ~15° only arena stands and fog (the map's N edge). at: box within 10 m at the start, so at = our spot + ~6 m horizontally at ~55° (the 10 m reading is mostly height): (2095,3195), ~7 m from S6 (2012,3202). S6 is the Data Center's only icon and its entry has both levels [you: roof and server hall are one icon] and 'scaffold decks, blue-tarped walls' on the roof [mine, 11:37:19-29], which fits this deck. But here the box sits on a high scaffold ABOVE the green roof (the user's 11:37:35 had S6 16 m below the roof), and the spot is assumed, so 'none' (a separate high-deck station on the tower) is the runner-up. likely (zone), S6 itself zone only"
+ }
+]

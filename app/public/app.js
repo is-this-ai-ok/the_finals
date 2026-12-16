@@ -47,6 +47,7 @@ const state = {
   remote: false,         // GitHub Pages build opened with ?edit: edits the repo's data (no server)
   page: 'maps',          // 'drills' | 'maps' | 'vod' (map + VOD review panel)
   drills: { version: 1, drills: [] }, // data/drills.json
+  questions: { version: 1, questions: [] }, // data/questions.json (local server only)
   needsFit: false,       // the map loaded while hidden: fit it once it's shown
   pendingCenter: null,   // POI to centre on once the hidden map is shown
 };
@@ -95,11 +96,32 @@ async function saveDrills() {
   }
 }
 
+let questionSaveTimer = null;
+
+// Questions are only on the local server (the hosted site has no videos to examine).
+function scheduleQuestionSave() {
+  if (hosted()) return;
+  setSaveState('Unsaved…');
+  markUnsynced();
+  clearTimeout(questionSaveTimer);
+  questionSaveTimer = setTimeout(saveQuestions, SAVE_DEBOUNCE_MS);
+}
+
+async function saveQuestions() {
+  questionSaveTimer = null;
+  try {
+    await saveDoc('questions');
+  } catch (e) {
+    setSaveState('Save failed: ' + e.message, true);
+  }
+}
+
 // Write any change still waiting for its debounce.
 async function flushSaves() {
   clearTimeout(saveTimer);
   clearTimeout(drillSaveTimer);
-  await Promise.all([saveTimer && save(), drillSaveTimer && saveDrills()]);
+  clearTimeout(questionSaveTimer);
+  await Promise.all([saveTimer && save(), drillSaveTimer && saveDrills(), questionSaveTimer && saveQuestions()]);
 }
 
 // ------- Working alongside scripts and other tabs
@@ -110,10 +132,10 @@ async function flushSaves() {
 // the files changed, gets them again and merges what changed into its own data.
 // Where both changed the same thing, this tab's edit wins (and says so).
 
-const DOC_URLS = { data: 'api/data', drills: 'api/drills' };
-const docOf = (key) => (key === 'data' ? state.data : state.drills);
+const DOC_URLS = { data: 'api/data', drills: 'api/drills', questions: 'api/questions' };
+const docOf = (key) => state[key];
 const server = {
-  base: { data: null, drills: null }, // the files as this tab last got / saved them
+  base: { data: null, drills: null, questions: null }, // the files as this tab last got / saved them
   queue: Promise.resolve(),           // one save or refresh at a time
 };
 const serverQueue = (fn) => (server.queue = server.queue.catch(() => {}).then(fn));
@@ -179,7 +201,7 @@ async function pollServer() {
 }
 
 function startServerSync() {
-  server.base = { data: Merge.clone(state.data), drills: Merge.clone(state.drills) };
+  server.base = { data: Merge.clone(state.data), drills: Merge.clone(state.drills), questions: Merge.clone(state.questions) };
   setInterval(pollServer, 2000);
   document.addEventListener('visibilitychange', pollServer);
 }
@@ -197,6 +219,7 @@ function redrawData(vodsChanged) {
   if (state.page === 'drills') renderDrills();
   if (state.page === 'matches') renderMatches();
   if (state.page === 'shorts') renderShorts();
+  if (state.page === 'questions') renderQuestions();
   if (!$('vod-panel').hidden) {
     if (vodsChanged) refreshVods();
     renderTsList();
@@ -624,6 +647,7 @@ function draw() {
   if (state.showGrid) drawGrid(g);
   drawMeasure(g);
   drawPois(g);
+  drawQuestionPoints(g);
   drawClueCones(g);
 }
 
@@ -4099,6 +4123,401 @@ function shortRow(x) {
   return row;
 }
 
+// ------- questions
+// Claude's questions for you (data/questions.json), laid out like Stations: the open question's
+// map on the left with the spots it's about, the player and the form on the right, and the
+// questions under the player. Click a moment to play it, Check a prediction it's about to review
+// it in the form, write what you know as the answer, and mark it answered. Claude reads the
+// answers back and marks each one complete once it's resolved (or opens it again with a
+// follow-up). A question: { id, title, body, map? (a map id), points?: [{ x, y, label }] (grid
+// coords on its map), timestamps: [{ id, vod, t, label }], predictions?: [{ vod, t }], answer,
+// status: 'open' | 'answered' | 'complete', resolution? }. Without `map`, it's its moments' map;
+// without `points`, the "(x, y)" coordinates in its text.
+
+const Q_TABS = { open: 'Open', answered: 'Answered', complete: 'Complete' };
+const QUESTION_COLOR = '#ff8a3d';
+const questionsUi = {
+  tab: localStorage.getItem('questionsTab') || 'open',
+  open: localStorage.getItem('openQuestion') || null, // the expanded question (one at a time: its map is on the left)
+  playing: null, // the moment last played
+  items: new Map(), // id -> { sig, el }: an unchanged question keeps its element (and the answer being typed)
+};
+const qStatus = (q) => (Q_TABS[q.status] ? q.status : 'open');
+const openQuestion = () => (state.page === 'questions' && (state.questions.questions || []).find((q) => q.id === questionsUi.open)) || null;
+
+function renderQuestions() {
+  if ($('question-col').hidden) return;
+  const all = state.questions.questions || [];
+  if (!Q_TABS[questionsUi.tab]) questionsUi.tab = 'open';
+  const tabs = $('q-tabs');
+  tabs.innerHTML = '';
+  for (const [key, label] of Object.entries(Q_TABS)) {
+    const b = document.createElement('button');
+    b.classList.toggle('active', key === questionsUi.tab);
+    b.innerHTML = '<span></span> <span class="pill"></span>';
+    b.firstChild.textContent = label;
+    b.lastChild.textContent = all.filter((q) => qStatus(q) === key).length;
+    b.onclick = () => {
+      questionsUi.tab = key;
+      localStorage.setItem('questionsTab', key);
+      renderQuestions();
+    };
+    tabs.appendChild(b);
+  }
+  const list = all.filter((q) => qStatus(q) === questionsUi.tab);
+  const rows = $('q-list');
+  const keep = new Map();
+  rows.replaceChildren(...list.map((q) => {
+    const sig = questionSig(q);
+    const had = questionsUi.items.get(q.id);
+    const el = had?.sig === sig ? had.el : questionItem(q);
+    keep.set(q.id, { sig, el });
+    return el;
+  }));
+  questionsUi.items = keep;
+  if (!list.length) {
+    const empty = document.createElement('p');
+    empty.className = 'hint';
+    empty.textContent = { open: 'No open questions.', answered: 'Nothing answered and waiting for Claude.', complete: 'None completed yet.' }[questionsUi.tab];
+    rows.appendChild(empty);
+  }
+}
+
+// What an item shows: the question, whether it's open, and (open) its moments' and predictions' state.
+function questionSig(q) {
+  const open = questionsUi.open === q.id;
+  if (!open) return JSON.stringify(q);
+  const preds = questionPredictions(q).map((x) => [x.ts.link, predictionReview(x.ts), vod.draft?.editing === x.ts]);
+  return JSON.stringify([q, preds, questionsUi.playing, state.currentId]);
+}
+
+// The match a moment is in: the VOD's last Start at or before it.
+function questionMatch(file, t) {
+  let start = null;
+  for (const x of vodEntry(file)?.timestamps || []) if (isStart(x.text) && x.t <= t && (!start || x.t > start.t)) start = x;
+  return start;
+}
+
+const questionCreator = (v) => state.creators.find((c) => c.id === v?.creator);
+
+// The question's map: its `map`, else the one most of its moments are on.
+function questionMap(q) {
+  if (state.maps.some((m) => m.id === q.map)) return q.map;
+  const n = new Map();
+  for (const m of q.timestamps || []) {
+    const id = questionMatch(m.vod, m.t)?.map;
+    if (id) n.set(id, (n.get(id) || 0) + 1);
+  }
+  return [...n].sort((a, b) => b[1] - a[1])[0]?.[0] || null;
+}
+
+// The spots it's about (grid x, y): its `points`, else the "(x, y)" / "(around x, y)" in its text.
+function questionPoints(q) {
+  if (Array.isArray(q.points)) return q.points.filter((p) => Number.isFinite(p?.x) && Number.isFinite(p?.y));
+  const out = [];
+  for (const m of (q.body || '').matchAll(/\((?:around |~)?(\d+(?:\.\d+)?), ?(\d+(?:\.\d+)?)\)/g)) {
+    out.push({ x: Number(m[1]), y: Number(m[2]), label: '' });
+  }
+  return out;
+}
+
+// The Defend / Spawn predictions it's about: its `predictions`, and those its moments fall in
+// (a Defend from a minute before it starts to its end; a Spawn within 30 s, when the question or
+// the moment is about a spawn), in time order.
+function questionPredictions(q) {
+  const out = [];
+  const add = (file, ts) => out.some((x) => x.ts === ts) || out.push({ file, ts });
+  const preds = (file) => (vodEntry(file)?.timestamps || []).filter((x) => (isDefend(x) || isSpawnTs(x)) && predictionReview(x));
+  for (const p of q.predictions || []) {
+    const ts = preds(p.vod).find((x) => Math.abs(x.t - p.t) < 1);
+    if (ts) add(p.vod, ts);
+  }
+  const spawns = /spawn/i.test(q.title + ' ' + q.body);
+  for (const m of q.timestamps || []) {
+    const start = questionMatch(m.vod, m.t);
+    let best = null, bestD = Infinity;
+    for (const x of preds(m.vod)) {
+      if (questionMatch(m.vod, x.t) !== start || (isSpawnTs(x) && !spawns && !/spawn/i.test(m.label || ''))) continue;
+      const d = isDefend(x) ? Math.max(x.t - 60 - m.t, m.t - (x.end ?? x.t + 60), 0) : Math.abs(m.t - x.t) > 30 ? Infinity : 0;
+      const tie = d === bestD && Math.abs(x.t - m.t) < Math.abs(best.t - m.t);
+      if (d < bestD || (d !== Infinity && tie)) [best, bestD] = [x, d];
+    }
+    if (best) add(m.vod, best);
+  }
+  return out.sort((a, b) => a.file.localeCompare(b.file) || a.ts.t - b.ts.t);
+}
+
+// Show the question on the map: its map, zoomed to its spots and its predictions' icons and spots.
+async function showQuestionOnMap(q) {
+  const id = questionMap(q);
+  if (!id) return;
+  if (id !== state.currentId) await selectMap(id);
+  if (state.currentId !== id || !state.img) return;
+  const spots = questionPoints(q).filter((p) => !p.map || p.map === id);
+  const icon = (map, poi) => map === id && poi && resolveLink({ map, poi })?.poi.gridPos;
+  for (const { ts } of questionPredictions(q)) {
+    const p = ts.predicted;
+    spots.push(...[icon(p?.map, p?.poi), p?.map === id && p.at, ts.link && !ts.link.child && icon(ts.link.map, ts.link.poi)].filter(Boolean));
+  }
+  zoomToGrid(spots);
+}
+
+// Zoom the map to grid spots (the whole map at most, an eighth of it or 250 units across at least), or fit it.
+function zoomToGrid(points) {
+  if (!points.length) return fitView();
+  const w = canvas.clientWidth, h = canvas.clientHeight - 30;
+  if (!w) return (state.needsFit = true);
+  const g = geometry();
+  const xs = points.map((p) => p.x), ys = points.map((p) => p.y);
+  const span = Math.max(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys), 250, Math.max(g.gridW, g.gridH) / 8);
+  const c = gridToFrame(g, (Math.max(...xs) + Math.min(...xs)) / 2, (Math.max(...ys) + Math.min(...ys)) / 2);
+  const fit = Math.min((w - 80) / g.gridW, (h - 80) / g.gridH);
+  const zoom = Math.max(fit, Math.min((Math.min(w, h) - 120) / span, 20));
+  state.view = { zoom, panX: w / 2 - c.x * zoom, panY: h / 2 - c.y * zoom };
+  updateStatus();
+  render();
+}
+
+// The open question's spots on its map: an orange target with its label and coordinates; and its
+// predictions, as the ring (and ✕) Check shows, labelled with their time.
+function drawQuestionPoints(g) {
+  const q = openQuestion();
+  if (!q || questionMap(q) !== state.currentId) return;
+  const r = settings().iconSize / 2;
+  for (const { file, ts } of questionPredictions(q)) {
+    const p = ts.predicted;
+    if (vod.draft?.editing === ts || p?.map !== state.currentId) continue; // the open one: shownPrediction
+    const color = isSpawnTs(ts) ? SPAWN_PREDICTED_COLOR : PREDICTED_COLOR;
+    const when = fmtTime(ts.t, vodEntry(file)?.duration);
+    const poi = p.poi && resolveLink({ map: p.map, poi: p.poi })?.poi;
+    if (poi && isVisible(poi)) drawPredictedRing(poiScreenPos(g, poi), r, 'predicted ' + when, 1.6, color);
+    if (p.at) drawEstimatedSpot(g, p.at, color);
+  }
+  questionPoints(q).forEach((p, i) => {
+    if (p.map && p.map !== state.currentId) return;
+    const f = gridToFrame(g, p.x, p.y);
+    const s = frameToScreen(f.x, f.y);
+    ctx.lineWidth = 2.5;
+    ctx.strokeStyle = QUESTION_COLOR;
+    ctx.fillStyle = 'rgba(255, 138, 61, .18)';
+    ctx.beginPath();
+    ctx.arc(s.x, s.y, 16, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(s.x - 24, s.y); ctx.lineTo(s.x - 8, s.y);
+    ctx.moveTo(s.x + 8, s.y); ctx.lineTo(s.x + 24, s.y);
+    ctx.moveTo(s.x, s.y - 24); ctx.lineTo(s.x, s.y - 8);
+    ctx.moveTo(s.x, s.y + 8); ctx.lineTo(s.x, s.y + 24);
+    ctx.stroke();
+    const name = p.label || `Spot ${i + 1}`;
+    drawLabel(`${name} (${Math.round(p.x)}, ${Math.round(p.y)})`, s.x, s.y - 26 - 17, QUESTION_COLOR); // above: a prediction's ✕ is labelled below
+  });
+}
+
+function toggleQuestion(q) {
+  questionsUi.open = questionsUi.open === q.id ? null : q.id;
+  localStorage.setItem('openQuestion', questionsUi.open || '');
+  renderQuestions();
+  render();
+  if (!questionsUi.open) return;
+  questionsUi.items.get(q.id)?.el.scrollIntoView({ block: 'start' });
+  showQuestionOnMap(q);
+}
+
+function questionItem(q) {
+  const status = qStatus(q);
+  const open = questionsUi.open === q.id;
+  const item = document.createElement('div');
+  item.className = `q-item status-${status}` + (open ? ' open' : '');
+
+  const head = document.createElement('div');
+  head.className = 'q-head';
+  head.title = open ? 'Collapse' : 'Expand: show it on the map';
+  head.onclick = () => toggleQuestion(q);
+  const caret = Object.assign(document.createElement('span'), { className: 'q-caret', textContent: open ? '▾' : '▸' });
+  const main = document.createElement('div');
+  main.className = 'q-main';
+  main.appendChild(Object.assign(document.createElement('div'), { className: 'q-title', textContent: q.title || 'Question' }));
+  // Where it's about: the creators and the map of its moments.
+  const moments = q.timestamps || [];
+  const sub = document.createElement('div');
+  sub.className = 'q-sub';
+  const creators = [...new Set(moments.map((m) => questionCreator(vodEntry(m.vod))).filter(Boolean))];
+  for (const c of creators) sub.appendChild(pickImg('logos/' + encodeURIComponent(c.id) + '.png', c.name, 'st-logo'));
+  const map = questionMap(q);
+  const preds = questionPredictions(q);
+  const todo = preds.filter((x) => predictionReview(x.ts) === 'todo').length;
+  sub.append([map && mapName(map), moments.length && plural(moments.length, 'moment'), todo && `${todo} to check`].filter(Boolean).join(' · '));
+  main.appendChild(sub);
+
+  const done = document.createElement('button');
+  done.className = 'q-done' + (status !== 'open' ? ' active' : '');
+  done.textContent = { open: 'Mark answered', answered: '✓ Answered', complete: '✓ Complete' }[status];
+  done.title = { open: "I've told you what I know", answered: 'Waiting for Claude: click to take it back', complete: q.resolution ? 'Claude: ' + q.resolution : 'Claude marked it complete' }[status];
+  done.disabled = status === 'complete' || state.readOnly;
+  done.onclick = (e) => {
+    e.stopPropagation();
+    if (status === 'open') {
+      q.status = 'answered';
+      q.answeredAt = new Date().toLocaleDateString('sv');
+    } else {
+      q.status = 'open';
+      delete q.answeredAt;
+    }
+    scheduleQuestionSave();
+    renderQuestions();
+  };
+  head.append(caret, main, done);
+  item.appendChild(head);
+  if (!open) return item;
+
+  const body = document.createElement('div');
+  body.className = 'q-body';
+  if (q.body) body.appendChild(Object.assign(document.createElement('p'), { className: 'q-text', textContent: q.body }));
+  if (q.resolution) body.appendChild(Object.assign(document.createElement('p'), { className: 'q-resolution', textContent: 'Claude: ' + q.resolution }));
+
+  // The spots on the map: click one to centre it.
+  const points = questionPoints(q);
+  if (points.length) {
+    body.appendChild(Object.assign(document.createElement('h3'), { textContent: 'On the map' }));
+    const ul = document.createElement('ul');
+    ul.className = 'dist-list ts-list';
+    points.forEach((p, i) => {
+      const li = document.createElement('li');
+      li.title = 'Show it on the map';
+      li.innerHTML = '<span class="q-dot"></span><span class="name"></span><span class="val mono"></span>';
+      li.querySelector('.name').textContent = p.label || `Spot ${i + 1}`;
+      li.querySelector('.val').textContent = `${Math.round(p.x)}, ${Math.round(p.y)}`;
+      li.onclick = async () => {
+        if (map && map !== state.currentId) await selectMap(map);
+        if (state.img) zoomToGrid([p]);
+        showMapTab();
+      };
+      ul.appendChild(li);
+    });
+    body.appendChild(ul);
+  }
+
+  // The moments to look at, played in the player above.
+  if (moments.length) {
+    body.appendChild(Object.assign(document.createElement('h3'), { textContent: 'Look at' }));
+    const ul = document.createElement('ul');
+    ul.className = 'dist-list ts-list';
+    for (const m of moments) ul.appendChild(questionMoment(m));
+    body.appendChild(ul);
+  }
+
+  // The predictions it's about: Check opens one in the form on the left, as in Stations.
+  if (preds.length) {
+    body.appendChild(Object.assign(document.createElement('h3'), { textContent: 'Predictions to check' }));
+    const ul = document.createElement('ul');
+    ul.className = 'dist-list ts-list';
+    for (const x of preds) ul.appendChild(questionPredRow(x));
+    body.appendChild(ul);
+  }
+
+  const field = document.createElement('label');
+  field.className = 'field q-answer';
+  field.innerHTML = '<span>Your answer</span><textarea rows="4" placeholder="Everything you know about it: what you see, where it is, what to change"></textarea>';
+  const ta = field.querySelector('textarea');
+  ta.value = q.answer || '';
+  ta.readOnly = state.readOnly;
+  ta.oninput = () => {
+    q.answer = ta.value;
+    questionsUi.items.get(q.id).sig = questionSig(q); // typing doesn't rebuild the item
+    scheduleQuestionSave();
+  };
+  body.appendChild(field);
+  item.appendChild(body);
+  return item;
+}
+
+function questionMoment(m) {
+  const v = vodEntry(m.vod);
+  const start = questionMatch(m.vod, m.t);
+  const li = document.createElement('li');
+  li.classList.toggle('current', questionsUi.playing === m.id);
+  li.title = v ? 'Play it' : 'VOD not found: ' + m.vod;
+  li.innerHTML = '<span class="ts"></span><span class="name"></span>';
+  li.querySelector('.ts').textContent = v ? fmtTime(m.t, v.duration) : '?';
+  li.querySelector('.name').textContent = m.label || '';
+  const creator = questionCreator(v);
+  if (creator) li.insertBefore(pickImg('logos/' + encodeURIComponent(creator.id) + '.png', creator.name, 'st-logo'), li.querySelector('.name'));
+  const line = document.createElement('div');
+  line.className = 'match-line';
+  line.textContent = v ? [creator?.name || v.author, start && mapName(start.map), start?.match?.variant, start?.match?.round].filter(Boolean).join(' · ') : 'VOD not found: ' + m.vod;
+  li.appendChild(line);
+  if (v) li.onclick = () => playQuestionMoment(m);
+  return li;
+}
+
+// Play a moment in the player, staying in Questions (and on the question's map).
+async function playQuestionMoment(m) {
+  if (!(await loadVodHere(m.vod))) return;
+  questionsUi.playing = m.id;
+  const map = questionMatch(m.vod, m.t)?.map;
+  if (map && map !== state.currentId && state.maps.some((x) => x.id === map)) selectMap(map); // a question about two maps
+  seekTo(m.t);
+  vod.clipEnd = null;
+  ytEmbed.holdPause = false; // play, even if the embed hadn't started
+  vodPlay();
+  renderQuestions();
+}
+
+function questionPredRow({ file, ts }) {
+  const v = vodEntry(file);
+  const spawn = isSpawnTs(ts);
+  const todo = predictionReview(ts) === 'todo';
+  const open = vod.draft?.editing === ts;
+  const li = document.createElement('li');
+  li.classList.toggle('selected', open);
+  li.classList.toggle('review-todo', todo);
+  li.classList.toggle('spawn-pred', spawn);
+  li.title = 'Play it';
+  li.onclick = async () => {
+    if (await playRange(file, ts.t, endOf(ts))) renderQuestions();
+  };
+  li.innerHTML = '<span class="ts"></span><span class="name"></span>';
+  li.querySelector('.ts').textContent = fmtTime(ts.t, v.duration) + (ts.end != null ? '–' + fmtTime(ts.end, v.duration) : '');
+  // Where Claude put it, and where you linked it.
+  const p = ts.predicted;
+  const at = (map, poi) => {
+    const r = poi && resolveLink({ map, poi });
+    return r ? poiName(r.poi, map) : null;
+  };
+  const guess = p ? at(p.map, p.poi) || (p.at ? `a new one near (${Math.round(p.at.x)}, ${Math.round(p.at.y)})` : 'none of the icons') : '?';
+  const linked = ts.link && !ts.link.child ? at(ts.link.map, ts.link.poi) : null;
+  li.querySelector('.name').textContent = `${spawn ? 'Spawn' : 'Defend'}: ${guess}` + (linked && linked !== guess ? ` → ${linked}` : '');
+  const b = document.createElement('span');
+  b.className = 'review-badge ' + (todo ? 'todo' : 'done') + (spawn ? ' spawn' : '');
+  b.textContent = todo ? 'Predicted' : 'Checked';
+  b.title = todo ? "Claude's prediction: not checked by you yet" : `You linked it to ${linked || 'an icon'}`;
+  li.insertBefore(b, li.querySelector('.name'));
+  if (!state.readOnly) {
+    const check = document.createElement('button');
+    check.className = 'st-check' + (open ? ' active' : todo ? ' todo' : '');
+    check.textContent = open ? 'Close' : 'Check';
+    check.title = open ? 'Close its form' : `Open it in the form on the left, as in Stations: check (or correct) its ${spawn ? 'spawn' : 'station'}`;
+    check.onclick = async (e) => {
+      e.stopPropagation();
+      if (open) closeStationCheck();
+      else if (await loadVodHere(file)) {
+        closeCapture();
+        editTimestamp(ts);
+      }
+      renderQuestions();
+    };
+    li.appendChild(check);
+  }
+  const start = questionMatch(file, ts.t);
+  const line = document.createElement('div');
+  line.className = 'match-line';
+  line.textContent = [questionCreator(v)?.name || v.author, start?.match?.variant, start?.match?.round].filter(Boolean).join(' · ');
+  if (line.textContent) li.appendChild(line);
+  return li;
+}
+
 // ------- stations
 // Every Cashout Defend at a station, from all the VODs: click a station on the map to see how
 // each creator defended it, and play their Defends in the VOD player. A Defend is at the station
@@ -4396,6 +4815,22 @@ function moveIdeaItem(idea, it, by) {
   const i = idea.items.indexOf(it), j = i + by;
   if (j < 0 || j >= idea.items.length) return;
   [idea.items[i], idea.items[j]] = [idea.items[j], idea.items[i]];
+  ideaItemsChanged();
+}
+
+// Drop the dragged clip just before (or after) `target`; the ones in between shift by one.
+function dropIdeaItem(idea, it, target, after) {
+  if (it === target) return;
+  const items = idea.items.filter((x) => x !== it);
+  const at = items.indexOf(target) + (after ? 1 : 0);
+  if (at < 0) return;
+  items.splice(at, 0, it);
+  if (items.every((x, k) => x === idea.items[k])) return;
+  idea.items.splice(0, items.length, ...items);
+  ideaItemsChanged();
+}
+
+function ideaItemsChanged() {
   scheduleSave();
   renderCapture();
   renderShorts();
@@ -4414,7 +4849,7 @@ const vodCredit = (file) => {
 
 // Play a clip (or show a screenshot's frame) in the player; from the Shorts tab, in VOD review.
 async function playIdeaItem(it) {
-  if (state.page !== 'vod' && state.page !== 'stations') await setView('vod');
+  if (state.page !== 'vod' && !stationsLayout()) await setView('vod');
   await playRange(it.file, it.t, it.kind === 'clip' ? it.end : null);
 }
 
@@ -4493,7 +4928,7 @@ function renderCapture() {
   const el = $('short-capture');
   $('vod-shorts').classList.toggle('active', capture.open);
   $('vod-shorts').hidden = state.readOnly;
-  el.hidden = !capture.open || state.readOnly || (state.page !== 'vod' && state.page !== 'stations');
+  el.hidden = !capture.open || state.readOnly || (state.page !== 'vod' && !stationsLayout());
   if (el.hidden) return;
   if (capture.file !== vod.file) Object.assign(capture, { file: vod.file, in: null, out: null }); // another VOD
   const sel = $('cap-short');
@@ -4711,6 +5146,10 @@ function shortIdeaRow(idea) {
         tools.appendChild(b);
       }
       r.appendChild(tools);
+      dragIdeaItem(r, idea, it);
+      // Typing in the note selects text instead of dragging the clip.
+      text.onpointerenter = () => (r.draggable = false);
+      text.onpointerleave = () => (r.draggable = true);
     }
     items.appendChild(r);
     if (editing) items.appendChild(sp.el);
@@ -4726,6 +5165,42 @@ function shortIdeaRow(idea) {
   }
   row.append(main, shortIdeaSide(idea));
   return row;
+}
+
+// Drag a clip or screenshot to its place in the Short; it lands above or below the row it's
+// dropped on, whichever half the pointer is in.
+let ideaDrag = null; // { idea, it } while dragging
+function dragIdeaItem(r, idea, it) {
+  r.draggable = true;
+  const clear = () => r.classList.remove('drop-before', 'drop-after');
+  const after = (e) => e.clientY > r.getBoundingClientRect().top + r.offsetHeight / 2;
+  r.addEventListener('dragstart', (e) => {
+    ideaDrag = { idea, it };
+    e.dataTransfer.effectAllowed = 'move';
+    e.dataTransfer.setData('text/plain', it.id);
+    r.classList.add('dragging');
+  });
+  r.addEventListener('dragend', () => {
+    ideaDrag = null;
+    for (const x of document.querySelectorAll('.si-item.dragging, .si-item.drop-before, .si-item.drop-after'))
+      x.classList.remove('dragging', 'drop-before', 'drop-after');
+  });
+  r.addEventListener('dragover', (e) => {
+    if (ideaDrag?.idea !== idea || ideaDrag.it === it) return;
+    e.preventDefault();
+    e.dataTransfer.dropEffect = 'move';
+    const a = after(e);
+    r.classList.toggle('drop-after', a);
+    r.classList.toggle('drop-before', !a);
+  });
+  r.addEventListener('dragleave', (e) => {
+    if (!r.contains(e.relatedTarget)) clear();
+  });
+  r.addEventListener('drop', (e) => {
+    e.preventDefault();
+    clear();
+    if (ideaDrag?.idea === idea) dropIdeaItem(idea, ideaDrag.it, it, after(e));
+  });
 }
 
 // A Short idea's buttons: capture into it, mark it created, delete it.
@@ -4912,6 +5387,35 @@ function spSplit() {
   renderShorts();
 }
 
+// A screenshot of the frame at the playhead (the server's ffmpeg), as an item of its own
+// after the clip (and after the clip's earlier screenshots), to draw on.
+async function spShot() {
+  const it = sp.item, idea = sp.idea;
+  if (sp.busy) return;
+  spVideo().pause();
+  const t = round1(spVideo().currentTime);
+  sp.busy = true;
+  spControls();
+  try {
+    setSaveState('Saving screenshot…');
+    const res = await fetch('api/frame', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ file: it.file, t }) });
+    const j = await res.json();
+    if (!res.ok) throw new Error(j.error || res.statusText);
+    const fromClip = (x) => x?.kind === 'shot' && x.file === it.file && x.t >= it.t && x.t <= t;
+    let at = idea.items.indexOf(it) + 1 || idea.items.length;
+    while (fromClip(idea.items[at])) at++;
+    idea.items.splice(at, 0, { id: newId(), kind: 'shot', file: it.file, t, text: '', photo: j.file });
+    scheduleSave();
+    renderCapture();
+    setSaveState(`Screenshot at ${fmtTenth(t)} saved as item ${at + 1}`);
+  } catch (e) {
+    setSaveState('Screenshot failed: ' + e.message, true);
+  } finally {
+    sp.busy = false;
+    renderShorts();
+  }
+}
+
 // Play All: the idea's clips (not its screenshots), in order, from clip `from`.
 function spPlayAll(idea) {
   if (sp.mode === 'all' && sp.idea === idea) {
@@ -5047,6 +5551,7 @@ function spControls() {
         span('si-now'), span('si-len', `${round1(it.end - it.t)} s`)),
       edge('t', 'In'), edge('end', 'Out'),
       row(btn('✂ Split here', 'Split the clip in two at the playhead (S)', spSplit),
+        btn(sp.busy ? 'Saving…' : '📷 Screenshot', 'Save the frame at the playhead as a screenshot after this clip, to draw on (C)', spShot),
         btn('Open in VOD Review', 'Go to this clip in VOD Review', () => playIdeaItem(it)), btn('Done', 'Close the player (Esc)', () => (spStop(), renderShorts()))));
   } else {
     const total = spTotal();
@@ -5067,7 +5572,7 @@ function spControls() {
   spDraw();
 }
 
-// Shorts tab, with the player open: Space, ←→ (1 s; Shift 0.1 s), I / O / S (a clip), Esc.
+// Shorts tab, with the player open: Space, ←→ (1 s; Shift 0.1 s), I / O / S / C (a clip), Esc.
 function onShortsKey(e) {
   if (state.page !== 'shorts' || !sp.mode || !$('lightbox').hidden || e.target.matches('input, select, textarea')) return;
   if (e.metaKey || e.ctrlKey || e.altKey) return;
@@ -5081,6 +5586,7 @@ function onShortsKey(e) {
   } else if (k === 'i') spSet('t', v.currentTime);
   else if (k === 'o') spSet('end', v.currentTime);
   else if (k === 's') spSplit();
+  else if (k === 'c') spShot();
   else return;
   e.preventDefault();
   e.stopPropagation();
@@ -5089,11 +5595,17 @@ function onShortsKey(e) {
 // ------- Drawings on a Short idea's screenshots and maps
 // Circles and arrows over a screenshot or the idea's map, kept as shapes (the picture
 // stays as it is) so the Short can draw them in, one after another in their order:
-// it.marks = [{ id, type: 'ring', c: [x, y], rx, ry, color } | { id, type: 'arrow', from: [x, y], to, color }].
+// it.marks = [{ id, type: 'ring', c: [x, y], rx, ry, color } | { id, type: 'arrow', from: [x, y], to, color }
+//   | { id, type: 'box', a: [x, y], b (opposite corners), color } | { id, type: 'poly', pts: [[x, y], …], color }
+//   | { id, type: 'cone', c: [x, y] (the player), to (where they look; its length the cone's), color }
+//   | { id, type: 'route', pts: [[x, y], …] (an arrow with corners, to its last point), color }]
+// (view cones and routes on maps only). A screenshot's `crop` [x, y, w] is the 4:5 part the Short shows
+// (its px, height w × 5/4; smaller than the frame's height zooms in): the centre, full
+// height, when there's none (an older `cropX` is its left edge at full height).
 // A screenshot's are in its pixels (the VOD frame, it.size = [w, h]); a map's (an item
 // { kind: 'map', text, marks }) in frame px (north-up, origin at the map's centre), like a
 // Short spec's arrows and views. tools/shorts/idea-marks.mjs turns them into spec entries.
-const MARK_COLORS = [['#f5c518', 'Yellow'], ['#ff2d9b', 'Pink'], ['#ff6b81', 'Red (enemies)'], ['#3cc8ff', 'Cyan'], ['#ffffff', 'White']];
+const MARK_COLORS = [['#f5c518', 'Yellow'], ['#ff2d9b', 'Pink'], ['#ff6b81', 'Red (enemies)'], ['#3cc8ff', 'Cyan'], ['#ffffff', 'White'], [VIEW_COLOR, 'Purple (player view)']];
 const MARK_DARK = 'rgba(17,19,23,0.9)';
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const svgEl = (tag, attrs = {}) => {
@@ -5102,15 +5614,23 @@ const svgEl = (tag, attrs = {}) => {
   return el;
 };
 const shotSize = (it) => it.size || [1920, 1080];
+const CROP_ZOOM_MAX = 4;
+// A screenshot's 4:5 crop [x, y, w, h] (its px), kept inside the frame.
+function shotCrop(it) {
+  const [W, H] = shotSize(it), full = (H * 4) / 5;
+  const [x, y, w] = it.crop || [it.cropX ?? (W - full) / 2, 0, full];
+  const cw = Math.min(Math.max(w, full / CROP_ZOOM_MAX), full), ch = (cw * 5) / 4;
+  return [Math.min(Math.max(x, 0), W - cw), Math.min(Math.max(y, 0), H - ch), cw, ch];
+}
 
 // What a drawing is drawn on: { box: [x, y, w, h] (all of it), g (the picture), crop (a
 // screenshot: the 4:5 part the Short shows), u (a screenshot: its px per Short px) }.
 function markBackdrop(idea, it) {
   if (it.kind === 'shot') {
-    const [w, h] = shotSize(it), cw = (h * 4) / 5;
+    const [w, h] = shotSize(it), crop = shotCrop(it);
     const g = svgEl('g');
     g.appendChild(svgEl('image', { href: photoUrl(it.photo), width: w, height: h }));
-    return { box: [0, 0, w, h], g, crop: [(w - cw) / 2, 0, cw, h], u: cw / 1080 };
+    return { box: [0, 0, w, h], g, crop, u: crop[2] / 1080 };
   }
   const map = state.maps.find((m) => m.id === idea.map), m = state.data.maps[idea.map];
   const { width: W, height: H } = m.imageSize, { width: gw, height: gh } = m.gridSize;
@@ -5134,26 +5654,57 @@ function markBackdrop(idea, it) {
 // On a screenshot the sizes follow make-short's rings and freeze arrows; on a map its route arrows.
 function markShape(m, u, onMap) {
   const g = svgEl('g', { 'data-id': m.id, class: 'an-mark' });
+  if (m.type === 'cone') {
+    // The player's view: a see-through wedge with an outline, a dot where they stand.
+    const { r, ends: [[x0, y0], [x1, y1]] } = coneEdges(m);
+    const d = `M${m.c[0]} ${m.c[1]}L${x0} ${y0}A${r} ${r} 0 0 1 ${x1} ${y1}Z`;
+    g.append(svgEl('path', { d, fill: m.color, 'fill-opacity': 0.32, stroke: MARK_DARK, 'stroke-width': 9 * u, 'stroke-linejoin': 'round' }),
+      svgEl('path', { d, fill: 'none', stroke: m.color, 'stroke-width': 5 * u, 'stroke-linejoin': 'round' }),
+      svgEl('circle', { cx: m.c[0], cy: m.c[1], r: 9 * u, fill: m.color, stroke: MARK_DARK, 'stroke-width': 4 * u }));
+    return g;
+  }
+  if (m.type === 'box' || m.type === 'poly') {
+    // A polygon being drawn is still open: its last point follows the pointer.
+    const at = { points: markPts(m).map((p) => p.join(',')).join(' '), fill: 'none', 'stroke-linejoin': 'round', 'stroke-linecap': 'round' };
+    const tag = m.open ? 'polyline' : 'polygon';
+    const [lw, dark] = onMap ? [5, 9] : [8, 16];
+    g.append(svgEl(tag, { ...at, stroke: MARK_DARK, 'stroke-width': dark * u }), svgEl(tag, { ...at, stroke: m.color, 'stroke-width': lw * u }));
+    return g;
+  }
   if (m.type === 'ring') {
     const at = { cx: m.c[0], cy: m.c[1], rx: Math.max(m.rx, 1), ry: Math.max(m.ry, 1), fill: 'none' };
     const [lw, dark] = onMap ? [5, 9] : [8, 16];
     g.append(svgEl('ellipse', { ...at, stroke: MARK_DARK, 'stroke-width': dark * u }), svgEl('ellipse', { ...at, stroke: m.color, 'stroke-width': lw * u }));
     return g;
   }
-  const [x0, y0] = m.from, [x1, y1] = m.to;
+  // An arrow, or a route's along its corners (repeated points dropped): the head on the last leg.
+  let pts = m.type === 'route' ? m.pts.filter((q, k) => !k || q[0] !== m.pts[k - 1][0] || q[1] !== m.pts[k - 1][1]) : [m.from, m.to];
+  if (pts.length < 2) pts = [pts[0], pts[0]];
+  const [x0, y0] = pts[pts.length - 2], [x1, y1] = pts[pts.length - 1];
   const len = Math.hypot(x1 - x0, y1 - y0) || 1, ux = (x1 - x0) / len, uy = (y1 - y0) / len;
   const [lw, dark, head] = onMap ? [9, 14, 26] : [18, 30, 54];
   const h = Math.min(head * u, len), nx = x1 - ux * h * 0.8, ny = y1 - uy * h * 0.8;
   const tip = [[x1, y1], [x1 - ux * h - uy * h * 0.6, y1 - uy * h + ux * h * 0.6], [x1 - ux * h + uy * h * 0.6, y1 - uy * h - ux * h * 0.6]].map((p) => p.join(',')).join(' ');
-  const shaft = { x1: x0, y1: y0, x2: nx, y2: ny, 'stroke-linecap': 'round' };
-  g.append(svgEl('line', { ...shaft, stroke: MARK_DARK, 'stroke-width': dark * u }),
+  const shaft = { points: [...pts.slice(0, -1), [nx, ny]].map((p) => p.join(',')).join(' '), fill: 'none', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' };
+  g.append(svgEl('polyline', { ...shaft, stroke: MARK_DARK, 'stroke-width': dark * u }),
     svgEl('polygon', { points: tip, fill: MARK_DARK, stroke: MARK_DARK, 'stroke-width': 12 * u, 'stroke-linejoin': 'round' }),
-    svgEl('line', { ...shaft, stroke: m.color, 'stroke-width': lw * u }), svgEl('polygon', { points: tip, fill: m.color }));
+    svgEl('polyline', { ...shaft, stroke: m.color, 'stroke-width': lw * u }), svgEl('polygon', { points: tip, fill: m.color }));
   return g;
 }
 
-const markBounds = (m) => (m.type === 'ring' ? [m.c[0] - m.rx, m.c[1] - m.ry, m.c[0] + m.rx, m.c[1] + m.ry]
-  : [Math.min(m.from[0], m.to[0]), Math.min(m.from[1], m.to[1]), Math.max(m.from[0], m.to[0]), Math.max(m.from[1], m.to[1])]);
+// A box's or polygon's corners, in order round it.
+const markPts = (m) => (m.type === 'box' ? [m.a, [m.b[0], m.a[1]], m.b, [m.a[0], m.b[1]]] : m.pts);
+const markBounds = (m) => {
+  if (m.type === 'ring') return [m.c[0] - m.rx, m.c[1] - m.ry, m.c[0] + m.rx, m.c[1] + m.ry];
+  const pts = m.type === 'arrow' ? [m.from, m.to] : m.type === 'cone' ? [m.c, m.to, ...coneEdges(m).ends] : markPts(m), xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
+  return [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)];
+};
+const MARK_NAMES = { ring: 'circle', arrow: 'arrow', box: 'box', poly: 'shape', cone: 'view', route: 'route' };
+// A view cone's edges: 90° wide (a 90° FOV, like the clue cones), its radius c → to.
+function coneEdges(m) {
+  const r = Math.hypot(m.to[0] - m.c[0], m.to[1] - m.c[1]), a = Math.atan2(m.to[1] - m.c[1], m.to[0] - m.c[0]);
+  return { r, ends: [-1, 1].map((k) => [m.c[0] + r * Math.cos(a + (k * Math.PI) / 4), m.c[1] + r * Math.sin(a + (k * Math.PI) / 4)]) };
+}
 
 // A list thumbnail: the screenshot (or the map around the drawing) with its shapes.
 function markThumb(idea, it) {
@@ -5172,14 +5723,19 @@ function markThumb(idea, it) {
 }
 
 // The drawing window: tools, colours, the picture to draw on, and the shapes in their order.
-const ann = { idea: null, item: null, tool: 'ring', color: MARK_COLORS[0][0], sel: null, view: null, bd: null, drag: null, undo: [], space: false, edit: false };
+// `poly`: the polygon being drawn, a click at a time, until a click back on its first point.
+const ann = { idea: null, item: null, tool: 'ring', color: MARK_COLORS[0][0], sel: null, view: null, bd: null, drag: null, poly: null, undo: [], space: false, edit: false };
 const annOpen = () => !$('annotator').hidden;
 const annMarks = () => (ann.item.marks ??= []);
+const annToolFits = (t, it) => (t !== 'cone' && t !== 'route') || it.kind === 'map';
 
 function openAnnotator(idea, it) {
   if (it.kind === 'map' && !state.data.maps[idea.map]?.imageSize) return setSaveState('Open this map once in Maps first', true);
-  Object.assign(ann, { idea, item: it, sel: null, drag: null, undo: [], edit: !state.readOnly });
+  Object.assign(ann, { idea, item: it, sel: null, drag: null, poly: null, undo: [], edit: !state.readOnly });
   $('annotator').hidden = false;
+  // View cones are for maps (where the player stood and looked).
+  for (const b of $('an-tools').querySelectorAll('[data-tool]')) b.hidden = !annToolFits(b.dataset.tool, it);
+  if (!annToolFits(ann.tool, it)) ann.tool = 'ring';
   $('an-title').textContent = `${idea.title} · ${it.kind === 'map' ? 'Map' : `Screenshot ${ideaItemTime(it)}`}`;
   $('an-crop-row').hidden = it.kind !== 'shot';
   $('an-tools').hidden = $('an-colors').hidden = $('an-undo').hidden = !ann.edit;
@@ -5188,12 +5744,7 @@ function openAnnotator(idea, it) {
   const start = (bd) => {
     ann.bd = bd;
     svg.append(bd.g, svgEl('g', { id: 'an-crop' }), svgEl('g', { id: 'an-marks' }), svgEl('g', { id: 'an-ui' }));
-    if (bd.crop) {
-      const [x, y, w, h] = bd.crop, [, , W] = bd.box;
-      const c = $('an-crop');
-      c.append(svgEl('rect', { x: 0, y, width: x, height: h, class: 'an-out' }), svgEl('rect', { x: x + w, y, width: W - x - w, height: h, class: 'an-out' }),
-        svgEl('rect', { x, y, width: w, height: h, class: 'an-cropline', 'vector-effect': 'non-scaling-stroke' }));
-    }
+    for (const id of ['an-crop-x', 'an-crop-zoom']) $(id).disabled = !ann.edit;
     annFit();
   };
   if (it.kind !== 'shot') return start(markBackdrop(idea, it));
@@ -5210,11 +5761,45 @@ function openAnnotator(idea, it) {
 
 function closeAnnotator() {
   if (!annOpen()) return;
+  annPolyEnd(true);
   $('annotator').hidden = true;
   const it = ann.item;
   if (it && !it.marks?.length) delete it.marks;
   ann.item = null;
   renderShorts();
+}
+
+// The screenshot's 4:5 crop: the rest dimmed (drag it to move the crop), a dashed frame round it.
+function annDrawCrop() {
+  const c = $('an-crop');
+  c.innerHTML = '';
+  if (!ann.bd.crop) return;
+  const [x, y, w, h] = ann.bd.crop, [, , W, H] = ann.bd.box;
+  c.append(svgEl('path', { d: `M0 0H${W}V${H}H0Z M${x} ${y}h${w}v${h}h${-w}Z`, 'fill-rule': 'evenodd', class: 'an-out' }),
+    svgEl('rect', { x, y, width: w, height: h, class: 'an-cropline', 'vector-effect': 'non-scaling-stroke' }));
+  Object.assign($('an-crop-x'), { max: Math.round(W - w), value: Math.round(x) });
+  $('an-crop-zoom').value = (H * 4) / 5 / w;
+}
+
+// Put the 4:5 crop at `x`, `y` (its top left, screenshot px), `w` wide; none kept when it's
+// back to the whole height in the middle. The shapes' line widths follow (the Short's px).
+function annSetCrop(x, y, w) {
+  const it = ann.item, [W, H] = ann.bd.box, full = (H * 4) / 5;
+  delete it.cropX;
+  it.crop = [x, y, w];
+  const c = shotCrop(it);
+  it.crop = c.slice(0, 3).map(Math.round);
+  if (c[2] > full - 1 && Math.abs(c[0] - (W - full) / 2) < 1) delete it.crop;
+  ann.bd.crop = shotCrop(it);
+  ann.bd.u = ann.bd.crop[2] / 1080;
+  scheduleSave();
+  annRender();
+}
+
+// Zoom the crop in (`z` × the whole height), keeping its middle where it is.
+function annZoomCrop(z) {
+  const [x, y, w, h] = ann.bd.crop, nw = (ann.bd.box[3] * 4) / 5 / z;
+  annSetCrop(x + (w - nw) / 2, y + (h - (nw * 5) / 4) / 2, nw);
 }
 
 function annFit() {
@@ -5241,20 +5826,33 @@ function annRender() {
   const svg = $('an-svg'), px = annScale();
   svg.setAttribute('viewBox', ann.view.join(' '));
   $('an-crop').style.display = $('an-crop-on').checked ? '' : 'none';
+  annDrawCrop();
   const marks = $('an-marks'), ui = $('an-ui');
   marks.innerHTML = ui.innerHTML = '';
   const onMap = ann.item.kind === 'map', u = ann.bd.u || px;
   annMarks().forEach((m, i) => {
     marks.appendChild(markShape(m, u, onMap));
     // Its number in the Short's order (here only), by its start.
-    const [bx, by] = m.type === 'ring' ? [m.c[0] - m.rx * 0.72, m.c[1] - m.ry * 0.72] : m.from;
+    const [bx, by] = m.type === 'ring' ? [m.c[0] - m.rx * 0.72, m.c[1] - m.ry * 0.72] : m.type === 'arrow' ? m.from : m.type === 'cone' ? m.c : markPts(m)[0];
     const badge = svgEl('g', { class: 'an-badge' + (m.id === ann.sel ? ' sel' : ''), 'data-id': m.id, transform: `translate(${bx} ${by}) scale(${px})` });
     badge.append(svgEl('circle', { r: 11 }), Object.assign(svgEl('text', { y: 4.5 }), { textContent: i + 1 }));
     ui.appendChild(badge);
   });
   const sel = annMarks().find((m) => m.id === ann.sel);
-  if (sel && ann.edit) {
-    const handles = sel.type === 'ring' ? { rx: [sel.c[0] + sel.rx, sel.c[1]], ry: [sel.c[0], sel.c[1] + sel.ry] } : { from: sel.from, to: sel.to };
+  if (ann.poly) {
+    // The point that ends it (a shape's first, a route's last), bigger when the pointer is on it,
+    // and what the next click does, by the pointer.
+    const route = ann.poly.type === 'route', fixed = annPolyFixed(), ends = annPolyEnds();
+    const [x, y] = route ? fixed[fixed.length - 1] : fixed[0], [cx, cy] = ann.poly.pts[ann.poly.pts.length - 1];
+    if (!route || fixed.length > 1) ui.appendChild(svgEl('circle', { cx: x, cy: y, r: (ends ? 11 : 7) * px, class: 'an-handle an-close', 'vector-effect': 'non-scaling-stroke' }));
+    const tip = ends ? (route ? 'Click to finish the route' : 'Click to close the shape')
+      : route ? (fixed.length > 1 ? 'Click: a corner · click the last point (or Enter) to finish' : 'Click: the next point')
+      : 'Click: a point · click the first point to close';
+    ui.appendChild(Object.assign(svgEl('text', { class: 'an-tip', transform: `translate(${cx} ${cy}) scale(${px})`, x: 16, y: -14 }), { textContent: tip }));
+  } else if (sel && ann.edit) {
+    const handles = sel.type === 'ring' ? { rx: [sel.c[0] + sel.rx, sel.c[1]], ry: [sel.c[0], sel.c[1] + sel.ry] }
+      : sel.type === 'arrow' ? { from: sel.from, to: sel.to } : sel.type === 'cone' ? { c: sel.c, to: sel.to }
+      : Object.fromEntries(markPts(sel).map((p, k) => [(sel.type === 'box' ? 'c' : 'p') + k, p]));
     const [x0, y0, x1, y1] = markBounds(sel);
     ui.prepend(svgEl('rect', { x: x0 - 6 * px, y: y0 - 6 * px, width: x1 - x0 + 12 * px, height: y1 - y0 + 12 * px, class: 'an-selbox', 'vector-effect': 'non-scaling-stroke' }));
     for (const [k, [x, y]] of Object.entries(handles)) ui.appendChild(svgEl('circle', { cx: x, cy: y, r: 7 * px, class: 'an-handle', 'data-handle': k, 'vector-effect': 'non-scaling-stroke' }));
@@ -5285,7 +5883,7 @@ function annRenderList() {
     sw.style.background = m.color;
     const name = MARK_COLORS.find(([c]) => c === m.color)?.[1].split(' ')[0] || '';
     li.append(Object.assign(document.createElement('span'), { className: 'an-n', textContent: i + 1 }), sw,
-      Object.assign(document.createElement('span'), { className: 'an-name', textContent: `${name} ${m.type === 'ring' ? 'circle' : 'arrow'}` }));
+      Object.assign(document.createElement('span'), { className: 'an-name', textContent: `${name} ${MARK_NAMES[m.type]}` }));
     li.onclick = () => annSelect(m.id);
     if (ann.edit) {
       for (const [label, title, fn] of [['↑', 'Earlier in the Short', () => annMove(m, -1)], ['↓', 'Later in the Short', () => annMove(m, 1)], ['×', 'Delete (⌫)', () => annDelete(m)]]) {
@@ -5301,7 +5899,8 @@ function annRenderList() {
     list.appendChild(li);
   });
   if (!marks.length) list.appendChild(Object.assign(document.createElement('li'), { className: 'an-empty',
-    textContent: ann.edit ? 'Nothing drawn yet: drag on the picture to draw a circle or an arrow.' : 'Nothing drawn.' }));
+    textContent: !ann.edit ? 'Nothing drawn.' : ann.item.kind === 'shot' ? 'Nothing drawn yet: drag on the picture for a circle, arrow or box, or click point by point for a shape.'
+      : 'Nothing drawn yet: drag on the map for a circle, arrow, box or view (from the player to where they look), or click point by point for a route or shape.' }));
 }
 
 // Before every change: what Undo goes back to.
@@ -5315,6 +5914,7 @@ function annChanged() {
 }
 function annUndo() {
   if (!ann.undo.length) return;
+  ann.poly = null;
   ann.item.marks = JSON.parse(ann.undo.pop());
   if (!annMarks().some((m) => m.id === ann.sel)) ann.sel = null;
   annChanged();
@@ -5349,7 +5949,44 @@ function annDelete(m) {
   annChanged();
 }
 function annSetTool(t) {
+  if (ann.item && !annToolFits(t, ann.item)) return;
+  annPolyEnd(true);
+  // A view is purple, like the clue cones; the other tools get back the colour they had.
+  if (t === 'cone' && ann.tool !== 'cone') [ann.colorBefore, ann.color] = [ann.color, VIEW_COLOR];
+  else if (t !== 'cone' && ann.tool === 'cone' && ann.color === VIEW_COLOR && ann.colorBefore) ann.color = ann.colorBefore;
   ann.tool = t;
+  annRender();
+}
+
+// The polygon shape or route being drawn: its points so far, and the one following the pointer.
+const annPolyFixed = () => ann.poly.pts.slice(0, -1);
+const annPolyMin = () => (ann.poly.type === 'route' ? 2 : 3);
+// The pointer is on the point that ends it (a shape's first, closing it; a route's last), and
+// there are enough points.
+function annPolyEnds() {
+  const pts = ann.poly.pts, fixed = annPolyFixed(), [x, y] = pts[pts.length - 1];
+  const [x0, y0] = ann.poly.type === 'route' ? fixed[fixed.length - 1] : fixed[0];
+  return fixed.length >= annPolyMin() && Math.hypot(x - x0, y - y0) < 12 * annScale();
+}
+// Finish it (`keep`: if it has enough points) or drop it.
+function annPolyEnd(keep) {
+  const m = ann.poly;
+  if (!m) return;
+  m.pts = annPolyFixed();
+  const min = annPolyMin();
+  ann.poly = null;
+  delete m.open;
+  if (keep && m.pts.length >= min) return annChanged();
+  ann.undo.pop();
+  ann.item.marks = annMarks().filter((x) => x !== m);
+  annRender();
+}
+function annPolyClick(e) {
+  const m = ann.poly;
+  if (annPolyEnds()) return annPolyEnd(true);
+  const p = roundPt(annPoint(e)), last = m.pts[m.pts.length - 2];
+  if (Math.hypot(p[0] - last[0], p[1] - last[1]) < 4 * annScale()) return; // a double click (on a route, it ends it above)
+  m.pts.splice(-1, 1, p, p);
   annRender();
 }
 
@@ -5363,6 +6000,11 @@ function annPointerDown(e) {
   const hit = e.target.closest('[data-id]')?.dataset.id;
   // Middle / right button, Space or no editing: pan. On a shape or a handle: move it.
   const pan = e.button === 1 || e.button === 2 || ann.space || !ann.edit;
+  if (ann.poly && !pan) return annPolyClick(e);
+  if (!pan && e.target.classList?.contains('an-out')) {
+    ann.drag = { kind: 'crop', p, orig: [...ann.bd.crop] };
+    return;
+  }
   if (!pan && (handle || hit)) {
     annCheckpoint();
     const m = annMarks().find((x) => x.id === (handle ? ann.sel : hit));
@@ -5377,7 +6019,15 @@ function annPointerDown(e) {
   }
   annCheckpoint();
   p = roundPt(p);
-  const m = ann.tool === 'ring' ? { id: newId(), type: 'ring', c: p, rx: 0, ry: 0, color: ann.color } : { id: newId(), type: 'arrow', from: p, to: p, color: ann.color };
+  if (ann.tool === 'poly' || ann.tool === 'route') {
+    ann.poly = { id: newId(), type: ann.tool, pts: [p, p], color: ann.color, open: true };
+    annMarks().push(ann.poly);
+    ann.sel = null;
+    return annRender();
+  }
+  const m = ann.tool === 'ring' ? { id: newId(), type: 'ring', c: p, rx: 0, ry: 0, color: ann.color }
+    : ann.tool === 'box' ? { id: newId(), type: 'box', a: p, b: p, color: ann.color }
+    : { id: newId(), type: ann.tool === 'cone' ? 'cone' : 'arrow', ...(ann.tool === 'cone' ? { c: p } : { from: p }), to: p, color: ann.color };
   annMarks().push(m);
   ann.sel = null;
   ann.drag = { kind: 'new', m, p };
@@ -5386,7 +6036,18 @@ function annPointerDown(e) {
 
 function annPointerMove(e) {
   const d = ann.drag;
+  if (ann.poly && d?.kind !== 'pan') {
+    // The next point follows the pointer, snapping to the one that ends it when it's close.
+    const pts = ann.poly.pts;
+    pts[pts.length - 1] = roundPt(annPoint(e));
+    if (annPolyEnds()) pts[pts.length - 1] = ann.poly.type === 'route' ? pts[pts.length - 2] : pts[0];
+    return annRender();
+  }
   if (!d) return;
+  if (d.kind === 'crop') {
+    const [x, y] = annPoint(e), [ox, oy, w] = d.orig;
+    return annSetCrop(ox + x - d.p[0], oy + y - d.p[1], w);
+  }
   if (d.kind === 'pan') {
     ann.view[0] = d.view[0] - (e.clientX - d.start[0]) * d.px;
     ann.view[1] = d.view[1] - (e.clientY - d.start[1]) * d.px;
@@ -5396,8 +6057,13 @@ function annPointerMove(e) {
   const dx = p[0] - d.p[0], dy = p[1] - d.p[1];
   d.moved = true;
   if (d.kind === 'new') {
-    if (m.type === 'arrow') m.to = roundPt(p);
-    else {
+    if (m.type === 'arrow' || m.type === 'cone') m.to = roundPt(p);
+    else if (m.type === 'box') {
+      // Corner to corner (Shift: a square).
+      let bx = Math.abs(dx), by = Math.abs(dy);
+      if (e.shiftKey) bx = by = Math.max(bx, by);
+      m.b = roundPt([d.p[0] + Math.sign(dx || 1) * bx, d.p[1] + Math.sign(dy || 1) * by]);
+    } else {
       // Corner to corner (Shift: a circle).
       let rx = Math.abs(dx) / 2, ry = Math.abs(dy) / 2;
       if (e.shiftKey) rx = ry = Math.max(rx, ry);
@@ -5405,10 +6071,16 @@ function annPointerMove(e) {
       Object.assign(m, { rx: Math.round(rx), ry: Math.round(ry) });
     }
   } else if (d.kind === 'move') {
-    if (m.type === 'ring') m.c = roundPt([d.orig.c[0] + dx, d.orig.c[1] + dy]);
+    const sh = ([x, y]) => roundPt([x + dx, y + dy]);
+    if (m.type === 'ring') m.c = sh(d.orig.c);
+    else if (m.type === 'cone') Object.assign(m, { c: sh(d.orig.c), to: sh(d.orig.to) });
+    else if (m.type === 'box') Object.assign(m, { a: sh(d.orig.a), b: sh(d.orig.b) });
+    else if (m.type === 'poly' || m.type === 'route') m.pts = d.orig.pts.map(sh);
     else Object.assign(m, { from: roundPt([d.orig.from[0] + dx, d.orig.from[1] + dy]), to: roundPt([d.orig.to[0] + dx, d.orig.to[1] + dy]) });
   } else if (d.handle === 'rx') m.rx = Math.round(Math.abs(p[0] - m.c[0]));
   else if (d.handle === 'ry') m.ry = Math.round(Math.abs(p[1] - m.c[1]));
+  else if (m.type === 'box') Object.assign(m, { a: markPts(d.orig)[(+d.handle.slice(1) + 2) % 4], b: roundPt(p) }); // its opposite corner stays
+  else if (m.type === 'poly' || m.type === 'route') m.pts[+d.handle.slice(1)] = roundPt(p);
   else m[d.handle] = roundPt(p);
   annRender();
 }
@@ -5417,7 +6089,7 @@ function annPointerUp() {
   const d = ann.drag;
   ann.drag = null;
   $('an-svg').classList.remove('panning');
-  if (!d || d.kind === 'pan') return;
+  if (!d || d.kind === 'pan' || d.kind === 'crop') return;
   if (d.kind === 'new') {
     // A click, not a drag: nothing drawn (clicking empty picture deselects).
     const [x0, y0, x1, y1] = markBounds(d.m), px = annScale();
@@ -5441,7 +6113,9 @@ function annWheel(e) {
 }
 
 // While the drawing window is open, its keys only (none reach the VOD or Shorts keys):
-// R / A / H tools, 1–5 colours, ⌫ delete, ⌘Z undo, F fit, Space-drag pan, Esc.
+// R / A / L / B / P / V / H tools, 1–5 colours, ⌫ delete, ⌘Z undo, F fit, Space-drag pan, Esc.
+// Drawing a polygon shape or a route: Enter (or a click on the shape's first point, the route's
+// last) finishes it, ⌫ takes back its last point, Esc drops it.
 function onAnnotatorKey(e) {
   if (!annOpen()) return;
   if (e.target.matches('input, select, textarea') && e.key !== 'Escape') return;
@@ -5450,11 +6124,20 @@ function onAnnotatorKey(e) {
   e.stopImmediatePropagation();
   if (k === ' ') ann.space = e.type === 'keydown';
   else if (e.type !== 'keydown') return;
-  else if (k === 'escape') sel ? annSelect(null) : closeAnnotator();
+  else if (ann.poly && k === 'escape') annPolyEnd(false);
+  else if (ann.poly && k === 'enter') annPolyEnd(true);
+  else if (ann.poly && (k === 'backspace' || k === 'delete')) {
+    if (ann.poly.pts.length <= 2) annPolyEnd(false);
+    else ann.poly.pts.splice(-2, 1), annRender();
+  } else if (k === 'escape') sel ? annSelect(null) : closeAnnotator();
   else if (mod && k === 'z' && ann.edit) annUndo();
   else if ((k === 'backspace' || k === 'delete') && sel && ann.edit) annDelete(sel);
   else if (!mod && k === 'r') annSetTool('ring');
   else if (!mod && k === 'a') annSetTool('arrow');
+  else if (!mod && k === 'b') annSetTool('box');
+  else if (!mod && k === 'p') annSetTool('poly');
+  else if (!mod && k === 'l') annSetTool('route');
+  else if (!mod && k === 'v') annSetTool('cone');
   else if (!mod && k === 'h') annSetTool('pan');
   else if (!mod && k === 'f') annFit();
   else if (!mod && k >= '1' && k <= String(MARK_COLORS.length)) annSetColor(MARK_COLORS[k - 1][0]);
@@ -5475,6 +6158,11 @@ function bindAnnotator() {
   $('an-fit').onclick = annFit;
   $('an-done').onclick = closeAnnotator;
   $('an-crop-on').onchange = annRender;
+  $('an-crop-x').oninput = () => annSetCrop(+$('an-crop-x').value, ann.bd.crop[1], ann.bd.crop[2]);
+  $('an-crop-x').ondblclick = () => annSetCrop((ann.bd.box[2] - ann.bd.crop[2]) / 2, ann.bd.crop[1], ann.bd.crop[2]); // back to the middle
+  $('an-crop-zoom').max = CROP_ZOOM_MAX;
+  $('an-crop-zoom').oninput = () => annZoomCrop(+$('an-crop-zoom').value);
+  $('an-crop-zoom').ondblclick = () => annZoomCrop(1);
   new ResizeObserver(() => annOpen() && ann.bd && annRender()).observe(svg);
   // Before the VOD and Shorts keys, so they don't play or move anything underneath.
   window.addEventListener('keydown', onAnnotatorKey, true);
@@ -5492,36 +6180,44 @@ function addMapDrawing(idea) {
 const vodNavButton = () => document.querySelector('#view-nav [data-view="vod"]');
 
 async function setView(view) {
-  if (!['drills', 'maps', 'matches', 'shorts', 'stations', 'vod'].includes(view)
-    || (['vod', 'stations'].includes(view) && vodNavButton().hidden)) view = 'maps';
+  if (!['drills', 'maps', 'matches', 'shorts', 'questions', 'stations', 'vod'].includes(view)
+    || (['vod', 'stations', 'questions'].includes(view) && vodNavButton().hidden) || (view === 'questions' && hosted())) view = 'maps';
   state.page = view;
   if (view !== 'shorts') spStop();
   localStorage.setItem('view', view);
   for (const b of document.querySelectorAll('#view-nav [data-view]')) b.classList.toggle('active', b.dataset.view === view);
   document.body.dataset.view = view;
-  $('stage').hidden = view === 'drills' || view === 'matches' || view === 'shorts';
+  $('stage').hidden = ['drills', 'matches', 'shorts'].includes(view);
   $('drills-view').hidden = view !== 'drills';
   $('matches-view').hidden = view !== 'matches';
   $('shorts-view').hidden = view !== 'shorts';
   if (view === 'drills') renderDrills();
   if (view === 'matches') renderMatches();
   if (view === 'shorts') renderShorts();
-  // Stations: the same player, with the selected station's Defends in place of the VOD's timestamps.
-  const stations = view === 'stations';
+  // Stations: the same player, with the selected station's Defends in place of the VOD's timestamps;
+  // Questions: with Claude's questions there, the open one's map on the left.
+  const stations = view === 'stations', questions = view === 'questions';
   $('station-col').hidden = !stations;
-  $('vod-ts-col').hidden = stations; // the form column stays: Check and Shorts open there
-  // An untouched form from VOD review (not a Defend) would sit in Stations' form column.
-  if (stations && vod.draft && !isDefend(vod.draft.editing) && !draftDirty()) discardDraft();
-  if (stations && settings().hiddenTypes.includes('cashout_station')) setTypeVisible('cashout_station', true);
+  $('question-col').hidden = !questions;
+  $('vod-ts-col').hidden = stations || questions; // the form column stays: Check and Shorts open there
+  // An untouched form from VOD review (not a prediction to check) would sit in the form column.
+  const ed = vod.draft?.editing;
+  if ((stations || questions) && vod.draft && !(isDefend(ed) || (questions && isSpawnTs(ed))) && !draftDirty()) discardDraft();
+  if (stationsLayout() && settings().hiddenTypes.includes('cashout_station')) setTypeVisible('cashout_station', true);
   renderStationClips();
-  await toggleVodPanel(view === 'vod' || stations);
+  renderQuestions();
+  await toggleVodPanel(view === 'vod' || stations || questions);
   if ($('stage').hidden === false) mapShown();
+  if (openQuestion()) showQuestionOnMap(openQuestion());
 }
+
+// Stations or Questions: the map and the player, with a list in place of the VOD's timestamps.
+const stationsLayout = () => state.page === 'stations' || state.page === 'questions';
 
 // iPhone held upright: VOD review shows the video on top and the map or the
 // timestamps (with the draft) below it, in tabs.
 const portrait = matchMedia('(orientation: portrait) and (max-width: 820px)');
-const vodTabs = () => portrait.matches && (state.page === 'vod' || state.page === 'stations');
+const vodTabs = () => portrait.matches && (state.page === 'vod' || stationsLayout());
 
 function setVodTab(tab) {
   document.body.dataset.vodTab = tab;
@@ -5615,14 +6311,14 @@ function loadVod(file) {
       state.data.vods[file] = { map: mapId, timestamps: imported };
       scheduleSave();
     }
-    if (mapId !== state.currentId && state.page !== 'stations') selectMap(mapId);
+    if (mapId !== state.currentId && !stationsLayout()) selectMap(mapId);
   }
   renderVod();
   return true;
 }
 
 function vodMapChanged(id) {
-  if (state.readOnly || state.page === 'stations') return;
+  if (state.readOnly || stationsLayout()) return;
   const entry = vod.file && vodEntry(vod.file);
   if (entry && entry.map !== id) {
     entry.map = id;
@@ -5741,7 +6437,7 @@ function onVodKey(e) {
     return;
   } else if ((e.key === 'i' || e.key === 'I') && !mod) setCaptureIn(); // a Short's clip
   else if ((e.key === 'o' || e.key === 'O') && !mod) setCaptureOut();
-  else if (state.page === 'stations') {
+  else if (stationsLayout()) {
     return;
   } else if (e.key === 'Enter' && !mod && vodPaused()) {
     ensureDraft();
@@ -5756,7 +6452,7 @@ function onVodKey(e) {
 
 function ensureDraft() {
   // Stations only opens Defends (Check), no new timestamps.
-  if (vod.draft || !vod.file || !vodPaused() || !vodLoaded() || state.page === 'stations') return renderDraft();
+  if (vod.draft || !vod.file || !vodPaused() || !vodLoaded() || stationsLayout()) return renderDraft();
   vod.draft = newDraft(vodTime());
   renderDraft();
 }
@@ -6000,6 +6696,7 @@ function renderVod() {
   $('vod-file-hint').hidden = !$('vod-file-hint').textContent;
   renderVodTime();
   renderTsList();
+  renderQuestions();
   renderDraft();
   renderCapture();
   renderStationClips();
@@ -6191,9 +6888,10 @@ function renderDraft() {
   const d = vod.draft;
   // The Shorts form takes the form's place while it's open.
   $('vod-draft').hidden = !d || $('vod-panel').hidden || capture.open;
-  $('vod-draft-empty').hidden = !!d || state.readOnly || capture.open || (!vod.file && state.page !== 'stations');
+  $('vod-draft-empty').hidden = !!d || state.readOnly || capture.open || (!vod.file && !stationsLayout());
   $('vod-draft-empty').textContent = state.page === 'stations'
     ? 'Click Check on a Defend to check its station here, or Shorts to save clips and screenshots.'
+    : state.page === 'questions' ? "Click Check on a question's prediction to check it here, or Shorts to save clips and screenshots."
     : 'Pause the video to add a timestamp, or click one to edit it.';
   render(); // an open Defend's predicted station has a ring on the map
   if (!d) return;
@@ -6547,6 +7245,8 @@ async function init() {
   state.creators = config.creators || [];
   state.data = data;
   state.drills = drills;
+  if (!hosted()) state.questions = await getJson('api/questions').catch(() => ({ version: 1, questions: [] }));
+  $('questions-nav').hidden = hosted();
   if (!hosted()) startServerSync();
   for (const t of [...state.poiTypes, ...state.secondaryTypes]) {
     const img = new Image();

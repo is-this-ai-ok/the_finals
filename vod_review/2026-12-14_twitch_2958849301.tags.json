@@ -1,0 +1,2740 @@
+{
+ "matches": [
+  {
+   "start": 34,
+   "finish": 602,
+   "map": "Skyway Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Up Down Left Right",
+    "note": "Team The Tough Shells."
+   },
+   "events": [
+    {
+     "t": 34,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 95,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 95,
+     "end": 154,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 154,
+     "end": 230,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 248,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 277,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 280,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 280,
+     "end": 410,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 410,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 445,
+     "end": 575,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 500,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 519,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 575,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 586,
+     "end": 602,
+     "type": "cashout_attack",
+     "why": "near station"
+    }
+   ]
+  },
+  {
+   "start": 742,
+   "finish": 1374,
+   "map": "Skyway Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Tough Shells."
+   },
+   "events": [
+    {
+     "t": 742,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 781,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 787,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 809,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 809,
+     "end": 850,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 850,
+     "end": 874,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 874,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 874,
+     "end": 938,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 885,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 930,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 938,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 976,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 994,
+     "end": 1022,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 1022,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 1022,
+     "end": 1090,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 1056,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 1088,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 1088,
+     "end": 1108,
+     "type": "cashout_attack",
+     "why": "near station"
+    },
+    {
+     "t": 1090,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 1108,
+     "type": "team_stole_cashout",
+     "why": "popup (CASHOUT STOLEN BONUS)"
+    },
+    {
+     "t": 1108,
+     "end": 1123,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 1123,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 1138,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 1163,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 1194,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 1232,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Kingfish)"
+    },
+    {
+     "t": 1248,
+     "end": 1372,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 1352,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 1455,
+   "finish": 1817,
+   "map": "Skyway Stadium.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "High Rise",
+    "note": "Team The Tough Shells; Final vs The Socialites. Won when our second cashout completed (TOURNAMENT WINNERS 1817)."
+   },
+   "events": [
+    {
+     "t": 1455,
+     "type": "spawn",
+     "why": "match start (timer 13:59 at 1456)"
+    },
+    {
+     "t": 1471,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 1507,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 1507,
+     "end": 1627,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 1584,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Socialites)"
+    },
+    {
+     "t": 1627,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 1646,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 1666,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 1697,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 1697,
+     "end": 1816,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 1724,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 1779,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 1816,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read; winners banner 1817)"
+    }
+   ]
+  },
+  {
+   "start": 2142,
+   "finish": 2776,
+   "map": "Kyoto.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Moving Platforms",
+    "note": "Team The Vogues."
+   },
+   "events": [
+    {
+     "t": 2142,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 2178,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 2193,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2193,
+     "end": 2239,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 2239,
+     "end": 2254,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 2247,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 2254,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2254,
+     "end": 2323,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 2323,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 2378,
+     "end": 2438,
+     "type": "cashout_attack",
+     "why": "near station"
+    },
+    {
+     "t": 2379,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 2437,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 2438,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2438,
+     "end": 2507,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 2507,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 2520,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 2539,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2539,
+     "end": 2668,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 2668,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 2693,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2693,
+     "end": 2723,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 2723,
+     "end": 2772,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 2732,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 2861,
+   "finish": 3416,
+   "map": "Kyoto.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Vogues."
+   },
+   "events": [
+    {
+     "t": 2861,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 2870,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 2911,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 2936,
+     "end": 2962,
+     "type": "cashout_attack",
+     "why": "near station"
+    },
+    {
+     "t": 2956,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 2962,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2962,
+     "end": 3092,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 3016,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3086,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3092,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 3110,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 3129,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3129,
+     "end": 3205,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 3165,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3205,
+     "end": 3253,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 3245,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3253,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3253,
+     "end": 3259,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 3259,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 3359,
+     "end": 3416,
+     "type": "cashout_attack",
+     "why": "near station"
+    },
+    {
+     "t": 3376,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3410,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 3506,
+   "finish": 3949,
+   "map": "Kyoto.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "Suspended Structures",
+    "note": "Team The Vogues. TOURNAMENT WINNERS banner 3949, then THE VOGUES shown as winners (3959)."
+   },
+   "events": [
+    {
+     "t": 3506,
+     "type": "spawn",
+     "why": "match start (timer 13:58 at 3508)"
+    },
+    {
+     "t": 3587,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3600,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3600,
+     "end": 3720,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 3720,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 3829,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3829,
+     "end": 3949,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 3912,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3949,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read; winners banner 3949)"
+    }
+   ]
+  },
+  {
+   "start": 4206.0,
+   "finish": 4764.0,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Tough Shells."
+   },
+   "events": [
+    {
+     "t": 4206.0,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 4221.0,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 4243.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 4268.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4268.0,
+     "end": 4397.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 4285.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 4374.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 4397.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 4402.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 4416.0,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 4457.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 4462.0,
+     "end": 4575.0,
+     "type": "cashout_attack",
+     "why": "near station (frames: fighting at the $24000 station; their cashout completed 4575)"
+    },
+    {
+     "t": 4575.0,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 4600.0,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 4621.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 4634.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4634.0,
+     "end": 4763.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 4686.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 4763.0,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read)"
+    }
+   ]
+  },
+  {
+   "start": 4850.0,
+   "finish": 5439.0,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Tough Shells. Round ended on the clock in overtime; we were wiped 3 s before QUALIFIED."
+   },
+   "events": [
+    {
+     "t": 4850.0,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 4860.0,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 4893.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4893.0,
+     "end": 4923.0,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 4923.0,
+     "end": 5023.0,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 4979.0,
+     "type": "team_wipe_ours",
+     "why": "kill feed, TEAM WIPED"
+    },
+    {
+     "t": 5005.0,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 5018.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Ultra-Rares)"
+    },
+    {
+     "t": 5021.0,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Live Wires)"
+    },
+    {
+     "t": 5047.0,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 5066.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5066.0,
+     "end": 5092.0,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 5092.0,
+     "end": 5125.0,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 5096.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 5125.0,
+     "type": "team_stole_cashout",
+     "why": "popup (CASHOUT STOLEN)"
+    },
+    {
+     "t": 5125.0,
+     "end": 5162.0,
+     "type": "cashout_defend",
+     "why": "stolen (scoreboard frames)"
+    },
+    {
+     "t": 5162.0,
+     "end": 5206.0,
+     "type": "cashout_attack",
+     "why": "after steal, 2+ other bars"
+    },
+    {
+     "t": 5168.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 5194.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 5234.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 5239.0,
+     "type": "team_started_cashout",
+     "why": "scoreboard; CASHOUT STARTED pop-up 5242, queued behind bonuses"
+    },
+    {
+     "t": 5239.0,
+     "end": 5369.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 5356.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 5369.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 5374.0,
+     "end": 5439.0,
+     "type": "cashout_attack",
+     "why": "near station (frames: at the $18000 station until the timer ran out)"
+    },
+    {
+     "t": 5436.0,
+     "type": "team_wipe_ours",
+     "why": "kill feed, TEAM WIPED"
+    }
+   ]
+  },
+  {
+   "start": 5532.0,
+   "finish": 5915.0,
+   "map": "Fortune Stadium.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Tough Shells, vs The Ultra-Rares. TOURNAMENT WINNERS 5915; announcer names The Tough Shells."
+   },
+   "events": [
+    {
+     "t": 5532.0,
+     "type": "spawn",
+     "why": "match start (HUD, clock 13:58 at 5533)"
+    },
+    {
+     "t": 5586.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Ultra-Rares, killer side blank) + scoreboard countdown; only 2 teams in the Final"
+    },
+    {
+     "t": 5594.0,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 5616.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5616.0,
+     "end": 5736.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 5661.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 5717.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 5736.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 5748.0,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 5768.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 5794.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5794.0,
+     "end": 5914.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 5848.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 5914.0,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read; TOURNAMENT WINNERS at 5915)"
+    }
+   ]
+  },
+  {
+   "start": 6109.0,
+   "finish": 6653.0,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Socialites."
+   },
+   "events": [
+    {
+     "t": 6109.0,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 6125.0,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 6134.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 6158.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 6158.0,
+     "end": 6193.0,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 6176.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 6193.0,
+     "end": 6230.0,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 6200.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 6230.0,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 6230.0,
+     "end": 6259.0,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 6260.0,
+     "end": 6288.0,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 6276.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 6306.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 6326.0,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 6342.0,
+     "end": 6472.0,
+     "type": "cashout_attack",
+     "why": "near station (frames: at the $24000 station; scoreboard gap 6391-6397 was the settings menu); their cashout completed 6472"
+    },
+    {
+     "t": 6455.0,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 6481.0,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 6492.0,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 6511.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 6511.0,
+     "end": 6642.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 6548.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 6642.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    }
+   ]
+  },
+  {
+   "start": 6845.0,
+   "finish": 7396.0,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Socialites."
+   },
+   "events": [
+    {
+     "t": 6845.0,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 6871.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 6894.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 6898.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 6898.0,
+     "end": 7028.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 7022.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 7028.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 7119.0,
+     "end": 7212.0,
+     "type": "cashout_attack",
+     "why": "near station (frames: at the $24000 box, STEAL prompt 7140)"
+    },
+    {
+     "t": 7124.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 7164.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 7189.0,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 7215.0,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 7225.0,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 7247.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 7247.0,
+     "end": 7377.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 7377.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 7378.0,
+     "end": 7396.0,
+     "type": "cashout_attack",
+     "why": "near station (frames: fighting ~15 m from the $18000 station until QUALIFIED)"
+    },
+    {
+     "t": 7390.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 7479.0,
+   "finish": 7837.0,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Socialites. TOURNAMENT WINNERS 7837, 'Congratulations to The Socialites'."
+   },
+   "events": [
+    {
+     "t": 7479.0,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 7542.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 7542.0,
+     "end": 7662.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 7591.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 7662.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 7674.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 7689.0,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 7716.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 7716.0,
+     "end": 7836.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 7755.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 7826.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 7836.0,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read; TOURNAMENT WINNERS at 7837)"
+    }
+   ]
+  },
+  {
+   "start": 8027.0,
+   "finish": 8650.0,
+   "map": "Las Vegas.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Mighty. Our cashout completed at 8237, the second we were wiped (scoreboard)."
+   },
+   "events": [
+    {
+     "t": 8027.0,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 8050.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 8058.0,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 8093.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 8108.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8108.0,
+     "end": 8237.0,
+     "type": "cashout_defend",
+     "why": "complete (scoreboard: total $11,500 -> $25,775)"
+    },
+    {
+     "t": 8140.0,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + our kill of FastTree"
+    },
+    {
+     "t": 8237.0,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 8237.0,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read)"
+    },
+    {
+     "t": 8263.0,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 8320.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8320.0,
+     "end": 8347.0,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 8347.0,
+     "end": 8427.0,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 8415.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 8427.0,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8427.0,
+     "end": 8450.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 8450.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 8453.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 8520.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8520.0,
+     "end": 8543.0,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 8543.0,
+     "end": 8598.0,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 8568.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 8598.0,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8598.0,
+     "end": 8610.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 8605.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 8610.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 8637.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 8740.0,
+   "finish": 9284.0,
+   "map": "Las Vegas.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Mighty. Clear Night."
+   },
+   "events": [
+    {
+     "t": 8740.0,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 8799.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8799.0,
+     "end": 8929.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 8809.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 8863.0,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + teammate stewj kill feed"
+    },
+    {
+     "t": 8918.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 8929.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 9005.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 9016.0,
+     "end": 9041.0,
+     "type": "cashout_attack",
+     "why": "near station (frames: fighting at their station)"
+    },
+    {
+     "t": 9041.0,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 9041.0,
+     "end": 9059.0,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 9059.0,
+     "end": 9101.0,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 9093.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 9101.0,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 9101.0,
+     "end": 9103.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 9103.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 9126.0,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 9172.0,
+     "end": 9282.0,
+     "type": "cashout_attack",
+     "why": "near station (frames: fighting at their station)"
+    },
+    {
+     "t": 9207.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 9261.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 9377.0,
+   "finish": 9727.0,
+   "map": "Las Vegas.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "Sandstorm",
+    "note": "Team The Mighty. TOURNAMENT WINNERS 9727; announcer: 'our winners, The Mighty'."
+   },
+   "events": [
+    {
+     "t": 9377.0,
+     "type": "spawn",
+     "why": "match start (timer 13:59)"
+    },
+    {
+     "t": 9425.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 9425.0,
+     "end": 9545.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 9442.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 9501.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 9545.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 9580.0,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 9594.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 9607.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 9607.0,
+     "end": 9727.0,
+     "type": "cashout_defend",
+     "why": "complete (scoreboard; ended the Final)"
+    },
+    {
+     "t": 9659.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 9714.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 9727.0,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read)"
+    }
+   ]
+  },
+  {
+   "start": 9861.0,
+   "finish": 10431.0,
+   "map": "Galaxy Estates.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Big Splash. Clear Night."
+   },
+   "events": [
+    {
+     "t": 9861.0,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 9887.0,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 9915.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 9915.0,
+     "end": 10045.0,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 9921.0,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + our kill"
+    },
+    {
+     "t": 9962.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 9992.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10043.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10045.0,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 10076.0,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 10113.0,
+     "end": 10138.0,
+     "type": "cashout_attack",
+     "why": "near station (frames: fighting at their station)"
+    },
+    {
+     "t": 10127.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10138.0,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 10138.0,
+     "end": 10209.0,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 10204.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10209.0,
+     "end": 10243.0,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 10249.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10280.0,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 10300.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 10300.0,
+     "end": 10430.0,
+     "type": "cashout_defend",
+     "why": "complete (scoreboard; QUALIFIED next second)"
+    },
+    {
+     "t": 10430.0,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read)"
+    }
+   ]
+  },
+  {
+   "start": 10522.0,
+   "finish": 11116.0,
+   "map": "Galaxy Estates.webp",
+   "result": "3rd place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Big Splash. Knocked out: 3RD PLACE IN THE TOURNAMENT (11116), mid team respawn (wiped 11100)."
+   },
+   "events": [
+    {
+     "t": 10522.0,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 10553.0,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 10555.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10605.0,
+     "end": 10667.0,
+     "type": "cashout_attack",
+     "why": "near station (ended in our steal)"
+    },
+    {
+     "t": 10667.0,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 10667.0,
+     "end": 10682.0,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 10669.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10682.0,
+     "end": 10694.0,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 10695.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10757.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 10757.0,
+     "end": 10827.0,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 10827.0,
+     "end": 10884.0,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 10867.0,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 10893.0,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 10929.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10983.0,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 10983.0,
+     "end": 10996.0,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 10996.0,
+     "end": 11113.0,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 11028.0,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 11054.0,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 11079.0,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 11100.0,
+     "type": "team_wipe_ours",
+     "why": "TEAM WIPED pop-up + TEAM RESPAWNING"
+    }
+   ]
+  },
+  {
+   "start": 11363,
+   "finish": 11902,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Tough Shells. T7 R1."
+   },
+   "events": [
+    {
+     "t": 11363,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 11391,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 11415,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 11415,
+     "type": "cashout_defend",
+     "end": 11546,
+     "why": "complete"
+    },
+    {
+     "t": 11475,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 11546,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 11566,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 11571,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 11602,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 11602,
+     "type": "cashout_defend",
+     "end": 11628,
+     "why": "stolen"
+    },
+    {
+     "t": 11628,
+     "type": "cashout_attack",
+     "end": 11664,
+     "why": "after steal"
+    },
+    {
+     "t": 11664,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 11664,
+     "type": "cashout_defend",
+     "end": 11732,
+     "why": "complete, no banner"
+    },
+    {
+     "t": 11732,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read)"
+    },
+    {
+     "t": 11734,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (UNI kills RAGER's last player) + scoreboard countdown"
+    },
+    {
+     "t": 11811,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 11842,
+     "type": "cashout_attack",
+     "end": 11902,
+     "why": "near station (frames: fighting at the $36000 cashout)"
+    },
+    {
+     "t": 11880,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 12038,
+   "finish": 12580,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Tough Shells. T7 R2."
+   },
+   "events": [
+    {
+     "t": 12038,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 12046,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 12070,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 12120,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 12120,
+     "type": "cashout_defend",
+     "end": 12227,
+     "why": "stolen"
+    },
+    {
+     "t": 12207,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 12220,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 12227,
+     "type": "cashout_attack",
+     "end": 12233,
+     "why": "after steal"
+    },
+    {
+     "t": 12245,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 12264,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 12293,
+     "type": "cashout_attack",
+     "end": 12400,
+     "why": "near station (frames: at the $24000 cashout)"
+    },
+    {
+     "t": 12336,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 12362,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 12378,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 12382,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 12406,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 12431,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 12450,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 12450,
+     "type": "cashout_defend",
+     "end": 12551,
+     "why": "stolen"
+    },
+    {
+     "t": 12551,
+     "type": "cashout_attack",
+     "end": 12564,
+     "why": "after steal"
+    },
+    {
+     "t": 12553,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 12564,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 12564,
+     "type": "cashout_defend",
+     "end": 12579,
+     "why": "complete"
+    },
+    {
+     "t": 12579,
+     "type": "cashout_complete",
+     "why": "popup"
+    }
+   ]
+  },
+  {
+   "start": 12666,
+   "finish": 13064,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Tough Shells. T7 Final; announcer: 'spotlight swings to our winners, The Tough Shells'."
+   },
+   "events": [
+    {
+     "t": 12666,
+     "type": "spawn",
+     "why": "match start (timer 13:59)"
+    },
+    {
+     "t": 12721,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 12744,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 12744,
+     "type": "cashout_defend",
+     "end": 12866,
+     "why": "complete"
+    },
+    {
+     "t": 12783,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 12862,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 12866,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 12885,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 12922,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 12943,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 12943,
+     "type": "cashout_defend",
+     "end": 13063,
+     "why": "complete, no banner"
+    },
+    {
+     "t": 13039,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 13063,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read); wins the Final"
+    }
+   ]
+  },
+  {
+   "start": 13270,
+   "finish": 13882,
+   "map": "Las Vegas.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Boundless. T8 R1."
+   },
+   "events": [
+    {
+     "t": 13270,
+     "type": "spawn",
+     "why": "match start (timer 9:28)"
+    },
+    {
+     "t": 13299,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 13324,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 13324,
+     "type": "cashout_defend",
+     "end": 13454,
+     "why": "complete"
+    },
+    {
+     "t": 13426,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 13454,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 13478,
+     "type": "cashout_attack",
+     "end": 13589,
+     "why": "near station (frames: 13 m from the $8000 station, then at the $12000 one until we stole it)"
+    },
+    {
+     "t": 13486,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (SolidContest kills Namari, last player) + scoreboard countdown"
+    },
+    {
+     "t": 13513,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 13589,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 13589,
+     "type": "cashout_defend",
+     "end": 13631,
+     "why": "complete"
+    },
+    {
+     "t": 13631,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 13829,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 13876,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 14003,
+   "finish": 14608,
+   "map": "Las Vegas.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Boundless. T8 R2. Creator in the settings menu 14464-14483 (the last cashout was deposited then)."
+   },
+   "events": [
+    {
+     "t": 14003,
+     "type": "spawn",
+     "why": "match start (timer 9:29)"
+    },
+    {
+     "t": 14035,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 14043,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 14065,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 14065,
+     "type": "cashout_defend",
+     "end": 14195,
+     "why": "complete"
+    },
+    {
+     "t": 14089,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 14195,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 14211,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 14239,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 14252,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 14307,
+     "type": "cashout_attack",
+     "end": 14365,
+     "why": "2+ other bars"
+    },
+    {
+     "t": 14365,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 14365,
+     "type": "cashout_defend",
+     "end": 14436,
+     "why": "complete"
+    },
+    {
+     "t": 14436,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 14443,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 14453,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 14477,
+     "type": "team_started_cashout",
+     "why": "estimated: ~130 s before the complete; creator in settings 14464-14483, our + $18,000 first seen 14486"
+    },
+    {
+     "t": 14477,
+     "type": "cashout_defend",
+     "end": 14607,
+     "why": "complete (start estimated)"
+    },
+    {
+     "t": 14578,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 14607,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read; no other row took it, QUALIFIED next second)"
+    }
+   ]
+  },
+  {
+   "start": 14737,
+   "finish": 15105,
+   "map": "Las Vegas.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "Sandstorm",
+    "note": "Team The Boundless. T8 Final; announcer: 'A win for The Boundless!'. events.py took the subtitle '...emerge as the winners' at 14742 as the finish; the banner is 15105. VOD ends 15170."
+   },
+   "events": [
+    {
+     "t": 14737,
+     "type": "spawn",
+     "why": "match start (timer 13:59)"
+    },
+    {
+     "t": 14768,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 14807,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 14807,
+     "type": "cashout_defend",
+     "end": 14927,
+     "why": "complete"
+    },
+    {
+     "t": 14842,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 14917,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 14927,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 14962,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 14985,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 14985,
+     "type": "cashout_defend",
+     "end": 15105,
+     "why": "complete, no banner"
+    },
+    {
+     "t": 15016,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 15077,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 15105,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read); wins the Final"
+    }
+   ]
+  }
+ ]
+}

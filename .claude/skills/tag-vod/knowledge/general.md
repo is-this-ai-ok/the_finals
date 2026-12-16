@@ -99,17 +99,41 @@ time (Monaco 3 of 4; Galaxy S17, S18). [you: 2026-12-07 review]
 - **On a map with fewer than ~10 Defends checked, the icon list is far from complete**: lean to
   `none` when the spot is clear. [data: Las Vegas round 1, 4 of 8 answers were new icons]
   **The lean expires**: once a round's answers add no new icons, stop leaning (Las Vegas round 2:
-  0 of 12 new, 6 of 7 misses were `none` at existing icons, ✕ 24–62 m). [data, 2026-12-09]
+  0 of 12 new, 6 of 7 misses were `none` at existing icons, ✕ 24–62 m). [data, 2026-12-09] Kyoto's
+  lean is over too: its structures and platforms now have icons (S12–S16). [data, 2026-12-15]
 - **Only answer `none` from a confirmed position**: with an assumed or map-image anchor, pick
   the nearest icon that fits the zone and the readings, with `none` as runner-up. The HUD
   readings were right (within ~10 % from the user's spots); the assumed spots were 21–55 m off.
-  [you: commit 2:36:20–2:59:31 (Las Vegas)]
+  [you: commit 2:36:20–2:59:31 (Las Vegas)] **This rule was broken in all 6 misses of
+  2026-12-15** (Fangwai S12, S14; Seoul S7; Bernal S11, S12; Las Vegas S2: all `none` at an
+  existing icon, ✕ 16–70 m). Three excuses that don't count:
+  - **"Every icon fails by bearing"**: check the reading first (see "Bad marker readings"), then
+    pick by distance and entry. [you: impieux 1:39:04 (Las Vegas S2)]
+  - **The box's decor doesn't match the icon's entry**: a variant's structures change their
+    sponsor dressing between matches. From an assumed anchor, `none` needs a *structural*
+    mismatch (height, open vs enclosed, indoors vs roof, hanging vs ground). [you: commit
+    11:01:03 (Bernal S11: blue "iseul-t" box, white in the entry)]
+  - **An unanswered note or an unconfirmed "To check" spot** never supports a pick or `none`.
+    [data: impieux 1:39:04 leaned on commit 2:35:46]
+  **Before `none`, name every icon within the anchor's error**, including ones with an empty
+  entry, and rule each out with a reading. [you: Perzzon 3:02:35 (Bernal S12, 32 m, never
+  named)]
+  **Exception: checks that don't lean on the anchor.** `none` from an assumed anchor is right
+  when two readings from different frames agree and the nearest icon fails both the bearing
+  (> 30°) and the distance (> 2× the allowance), or when a feature fixed on the map right by the
+  box (the boundary wall, a sector sign beside us, a platform box with no platform icon within
+  ~100 m) puts it away from every icon. List them in `player.independent_checks`
+  (`station.py apply` accepts the `none` then). All 4 misses of 2026-12-16 were a right `none`
+  (the runner-up, ✕ 2–9 m from the new icon) forced onto an icon 28–155 m off. [you: lostboy
+  3:50:46 (Fortune S20), luiboolin 4:07:48 (Fortune S19), digcron 3:48:39 (Kyoto S18), luiboolin
+  3:43:48 (Kyoto S19)]
 - **Work out the ✕ from the player and the marker before picking**: an `at` copied from the icon
   hides a new station. [data: Nozomi round 2, all 3 misses (new S14–S16) ✕ within 5 m of the
   wrong icon]
 - **A station the user knows of but that has no icon yet** is a "(no icon)" row in the map's
   station table: a spot landing there is `none`, not the nearest icon. [you: Bernal, the middle
-  of the Theater (2026-12-09)]
+  of the Theater (2026-12-09)] Add the row as soon as the user says it exists, not to To check,
+  or the rule can't fire. [you: Fortune's Sector 2 north end (2026-12-08) → S20]
 - **A zone with no icon is still the answer's zone**: if its look and a sign beside you say
   zone Z, answer `none` in Z rather than the nearest icon in the next zone. [you: Appoh 3:01:04,
   Perzzon 1:05:28 (Fortune Sector 1: the new S15, S16)]
@@ -138,7 +162,10 @@ S16".) [you: Monaco 8 notes; carnifex 2:10:43, 1:29:49]
   Monaco, Skyway reviews; impieux 2:26:06, 2:02:11, Perzzon 5:29:40 (Skyway)]
 - **A tall landmark seen from everywhere gives a bearing, not a distance**: never judge its
   distance from how big it looks. [you: Perzzon 7:30:23, 7:33:12, 7:35:58 (Kyoto's pagoda: 12–26 m
-  judged, 90–140 m real); carnifex 0:51:51 (50–60 judged, 89 m)]
+  judged, 90–140 m real); carnifex 0:51:51 (50–60 judged, 89 m)] **Things in line with it aren't
+  at its foot**: depth along a bearing comes only from a marker distance, your spot or two
+  bearings; "looks close" isn't a source. [you: lamp 0:25:22 (Kyoto S9, ✕ 57 m: the third
+  round running for the pagoda)]
 - **A station's tell, or a view in the user's clue photo, can repeat at another station**: a
   sign or landmark near the box gives the zone; the marker's distance and bearing from a placed
   spot give the station. Before "likely" from a matched view, name every building that could
@@ -146,21 +173,43 @@ S16".) [you: Monaco 8 notes; carnifex 2:10:43, 1:29:49]
   (Nozomi S14, S15, S16: the grey photo billboard, LABORATORY 102, the Arcade's neon on the
   Apartments roof; ✕ 38 / 38 / 56 m); commit 10:17:43, 10:24:17, 10:25:35 (SYS-HORIZON: S2's teal
   corridor repeats in the Library's west block at S9, 60 m); commit 2:50:15 (Las Vegas S9, not
-  S20's teal-roof view)]
+  S20's teal-roof view)] **The view from a station isn't its tell**: only what's within ~10 m of
+  the box tells neighbours apart. [data: Kyoto S8 (its entry lists the pond, red bridge and FINALS
+  wall seen from its gallery) was the runner-up for all 6 S14 answers]
 - **A user's spot is an anchor only from the same side**: the same big building seen from
   another roof isn't that spot; check the facing and the foreground. [you: Perzzon 0:18:01
   (Bernal S5: the FINALS wall on the right facing W, not ahead facing N; ✕ 23 m)]
 - **A landmark's coordinate is one point**: "right beside its wall" is at its visible face; for
   a big block, allow its size. [you: carnifex 2:57:11 (Seoul's 101 tower, 37 m off)]
+- **The user's notes are approximate**: their facings are rough (don't hold a bearing to them
+  within ~20°) and a ~20 m gap between a reading and their spot isn't worth chasing. For a
+  station on a suspended structure or a moving platform, the user goes by the structure's area
+  or the platform's circuit, not the exact spot: one icon per area / circuit. [you: 2026-12-15
+  answers (Kyoto S9, S14, S16, S17; Fangwai S14; Seoul S7)]
+- **One icon per building**: a station's box can be anywhere in its building, on any floor or on
+  the roof ("there could be slight variation of the exact station location"), so a box in the
+  same building as an icon is that icon, even 20–30 m from it; `none` only for a building or
+  structure with no icon. A height difference alone isn't a second station unless a variant
+  structure (a hanging box, a moving platform) is there. [you, 2026-12-16: Skyway S2 (atrium, the
+  INFO DESK room, the blue SKYWAY roof); Seoul S6 (server hall to the scaffold deck over the roof)]
 - **Calibrate the field of view per stream** before taking a bearing from a marker's place on
   screen: carnifexGG's offsets were ~0.6 of the real angle with 100° assumed (FOV ~125–130°).
-  [data: carnifex 0:45:50, 0:47:27, 1:00:47 (Kyoto)]
+  [data: carnifex 0:45:50, 0:47:27, 1:00:47 (Kyoto)] Measured: carnifexGG ~125° (checked against
+  the user's facings), lamp ~120°. [you: 2026-12-15 Kyoto answers]
 - **A teammate's plug-in is placed from the frames just before the start**, where the carrier
   (yellow numbered diamond with the $ amount) is closest. [you: carnifex 1:11:52 (Kyoto S11,
   ✕ 93 m from a +30 s frame)]
 - **The frame with the box ≤ 10 m decides between an icon and `none`**: if its surroundings
   contradict the pick's user-linked entry, answer `none`. [you: Perzzon 0:30:19 (Bernal S18, a
-  concrete roof under a metal canopy, 20 m from S14)]
+  concrete roof under a metal canopy, 20 m from S14)] Only a look the user gave (`[you]`) counts
+  against an icon, and only at the frame where the box is planted (≤ 5 m): a box 7 m ahead seen
+  from a corridor can be outdoors. [you: commit 6:17:32 (Seoul S7, ✕ ~29 m)] **When the box is
+  within 10 m at the start, take `at` from your position in that frame**, not a later or longer
+  reading. [you: digcron 2:57:23 (SYS-HORIZON S10, ✕ 30 m); commit 11:12:41 (Bernal S20, 16 m)]
+- **When the look or your spot matches a station's user-given entry, a bearing or a long
+  projection that rules it out is the wrong reading**: keep that station, at least as the
+  runner-up. [you: impieux 1:39:04 (Las Vegas S2, reached from the print roof you stood on);
+  commit 4:55:19, 5:02:34 (Fangwai S12 "under the construction zone", S14)]
 - **A station placed from another unlinked station's estimated spot carries both errors**
   (±25 m more), and one wrong reading shared by several Defends makes several misses. [data:
   Seoul 5:58:40; SYS-HORIZON 10:25:35 on 10:24:17]
@@ -185,6 +234,11 @@ S16".) [you: Monaco 8 notes; carnifex 2:10:43, 1:29:49]
   1:47:44]
   The same on Fortune (2026-12-08): a vault named from its HUD number, "we came in from the
   west", and the other cashout assumed at S4 put the player 35–63 m off in 3 of 4 placings.
+- **Repeated prints and decor are no station's tell** (Fortune's "BICU 163248 41G9" counters, at
+  four stations). [you, 2026-12-16]
+- **If the pick's own landmark (its dome, its tower) is in view standing apart from you, you're
+  not at the pick**: answer the building you're in, or `none` there. [you: aztract 0:11:05 (Bernal:
+  the bell tower, new S22, not S4's dome)]
 - **A repeated landmark: name which one before anchoring on it** (jump pads, "SECTOR N" signs,
   vaults): find every copy on the map, test the readings from each, keep the one where all
   fit. A triangle on `stations.jpg` taken for the jump pad, and the indoor "SECTOR 6" sign taken
@@ -192,7 +246,8 @@ S16".) [you: Monaco 8 notes; carnifex 2:10:43, 1:29:49]
   (Fortune S16, S2)]
 - **Never name a vault from its HUD number** or from one distance that happens to fit: vault
   numbers (like the A / B / C on stations) aren't tied to a vault, and the app's vault icons can
-  be incomplete. [you: Appoh 0:11:47 (Fortune S12); Galaxy S16, S18 (2026-12-08)]
+  be incomplete. A vault icon is an anchor only if the user placed or confirmed it [you: commit
+  4:55:19 (Fangwai S12: the vault by S31 assumed, ✕ 61 m)]. [you: Appoh 0:11:47 (Fortune S12); Galaxy S16, S18 (2026-12-08)]
 - **A previous cashout's or a teammate's station is an anchor only if the user linked it**:
   Appoh 5:13:54 started from a predicted S3 (really S19) and landed 105 m off. [you: Skyway
   2026-12-08]
@@ -249,8 +304,13 @@ S16".) [you: Monaco 8 notes; carnifex 2:10:43, 1:29:49]
   distance only from a "CASHOUT $N" marker. [data: Perzzon 3:42:54 (Fortune: 175 m off
   EvasiveWager's label matched S7 by chance); you: Perzzon 0:30:19 (Bernal S18: 48 m was
   FamousReward's label)]
-- **A re-found view on a wide court or plaza is good to ~10 m, and a bottom-band marker's
-  bearing to ~30°**: don't reject an icon for being 20–30 % off from such a spot; prefer the frame
+- **A marker held at the bottom band** (the teammates' name-label height, often with no
+  distance, next to their green off-screen arrows) **is behind you**, not ahead and below: its
+  left or right only says which side behind (facing + 180° ± 60°). Write the marker's screen
+  side for every reading. [you: impieux 1:39:04 (Las Vegas S2 at 126° facing 303°, read as 285°,
+  ✕ 41 m); commit 2:36:23, 2:59:29; 3 of 7 Bernal clue photos (2026-12-15)]
+- **A re-found view on a wide court or plaza is good to ~10 m, and a low on-screen marker with
+  its distance shown to ~30°**: don't reject an icon for being 20–30 % off from such a spot; prefer the frame
   with the box closest. [you: Perzzon 3:42:03 (Fortune S2: the box was 4 m ahead at 3:41:40,
   unused; S2 dropped as 27 % short from a court spot 12 s later)]
 - **A marker behind or beside you**: put the ✕ that far from you in its direction, not where you
@@ -292,7 +352,8 @@ S16".) [you: Monaco 8 notes; carnifex 2:10:43, 1:29:49]
 - **Two stations can share nearly the same x, y at different heights or indoors / outdoors**
   (Bernal S3 in a ground-level hut, S11 on the suspended structure, 9 m apart; Las Vegas S6 on a
   canopy ledge, S21 inside the building next to it): tell them apart by height and inside /
-  outside, not position alone. [you: 2026-12-09 answers] **One look can hold two stations 25–30 m
+  outside, not position alone. [you: 2026-12-09 answers] (Both pairs are a variant structure or
+  a separate building: see "One icon per building".) **One look can hold two stations 25–30 m
   apart** (SYS-HORIZON's gold Museum hall: S1, S4; its Library: S2, S5): "the same hall" isn't the
   same station unless the box is within ~5 m of the same placed spot. [you: Perzzon 7:17:31 (S1,
   not S4)]
@@ -329,6 +390,25 @@ Predicting which Spawn icon a `Spawn` timestamp is (`README.md` → "Spawns"). F
 - **A Spawn tagged while the team is still dead is a tagging error**: check for `TEAM
   RESPAWNING IN n` / FREE CAMERA around it (Perzzon 4:30:54, 6 s after our wipe; the real
   respawn was 4:31:12). Report it to the user; don't predict it. [mine]
+- **Look at the user's photos of the map's linked Spawns first** (`spawn.py evidence <Map>`,
+  `maps/<Map>/photos/spawns/`): the same room or street, with the same vault number at the same
+  distance at a match start, names the icon. It got Galaxy sp13 right (departure-board hall) and
+  would have got Monaco sp5 (VAULT 1 at 78–79 m in both photos), which the fit alone missed.
+  [you: carnifex 1:44:03 (Galaxy), Perzzon 6:19:41 (Monaco)]
+- **Distances aren't exact: a 10–20 m difference between a reading and the map is normal**
+  (the user, 2026-12-15). Icon and vault positions on the map, the scale, the height of a
+  suspended station and the moment of the reading all add up. So an icon whose predicted
+  distances are within 10–20 m of the readings still fits; don't rule it out, and don't take a
+  spot where the distances meet exactly over an icon 10–20 m off. Rank the icons by fit and pick
+  the nearest one that fits within that margin; answer `none` only when no icon is within ~35 m
+  of the spot and no photo matches. [you: Perzzon 6:19:42 (Monaco: `none` ✕ 22 m from sp5, the
+  runner-up; sp5 put the vault at 97 m against a 78 m reading)]
+- **The user's clue moment can be before the first frame on the ground**: the materialising
+  (wireframe) view at -1 s already shows the vault marker and its distance. [you: Perzzon 6:19:41]
+- **A marker pinned to the screen's edge with a small arrow beside it is off screen** (behind,
+  or beyond the side it's pinned to): its screen x is not a bearing, only its distance is. With
+  three distances (A, B, a vault) the spot can be trilaterated without any bearing; use the
+  on-screen one only to choose between vaults. [mine, Perzzon 6:19:43 (Monaco)]
 - **Teammates' labels (a green / blue bar and a name) carry their own distance**: at a spawn
   they're 2–30 m away and easily taken for a vault or station distance. [mine, Perzzon 0:42:21]
 
@@ -365,7 +445,20 @@ Predicting which Spawn icon a `Spawn` timestamp is (`README.md` → "Spawns"). F
   5:05:02 (Monaco)]
 - **A moving-platform station**: pick the variant's platform icon in that zone even 40–50 m from
   the spot (the platform moves); a yellow structure can be a platform, not a roof. [you: Appoh
-  2:01:58 (Skyway S12)]
+  2:01:58 (Skyway S12)] One icon per circuit, at a nominal spot: a box anywhere on the circuit is
+  that icon, even 50–80 m off (Kyoto S15 Entrance–Villa, S16 Admin–Temples), but no further: a
+  platform box more than ~100 m from every platform icon is another circuit (`none`), and one zone
+  can hold two (Kyoto Villa Compound: S15, S19). [you: luiboolin 3:43:48] A platform has a dark
+  glossy deck with red rim walls; a suspended structure has a white red-striped floor and hangs
+  still. Take the platform icon only when the frames show the box moving. [you: lamp 0:06:09,
+  0:13:58 (Kyoto); data: Seoul 6:17:32]
+- **A box on a suspended structure can be ~25 m from its icon**: list the variant's icons in the
+  zone first, and don't reject one by a bearing taken from the icon's point. [you: lamp 0:25:25
+  (Kyoto S9, box 26 m from the icon)] "The exact location can move around: as long as it's on a
+  suspended structure and in this area", it's that icon, so the 5 m + 20 % allowance doesn't apply
+  to a structure icon in its area. [you: notbubbaa_ 1:03:49 (Kyoto S10, 26 m)] **A fallen
+  suspended structure is still its station.**
+  [you: Appoh 4:24:20 (Kyoto S14)]
 - Ground stations are still used in a variant: on Monaco's Suspended Structures, 6 of 10 Defends
   were at ordinary stations in buildings or under cover. [data; you: see
   `maps/Monaco/Suspended Structures.md`]

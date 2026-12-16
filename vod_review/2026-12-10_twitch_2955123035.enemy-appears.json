@@ -1,0 +1,670 @@
+{
+ "matches": [
+  {
+   "start": 1013,
+   "finish": 1630,
+   "map": "Bernal.webp",
+   "result": "6th place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Grappling Hook",
+    "weapon": "93R",
+    "gadgets": [
+     "Nullifier",
+     "Glitch Grenade",
+     "Sonar Grenade"
+    ],
+    "round": "Round 1",
+    "variant": "Suspended Structures",
+    "note": "Team The Socialites. Start from the clock (9:18 at 1023); the streamer's OBS/Discord screen covers the game 1000-1022. A sponsor banner covers the TEAM RESPAWNING text all match: respawns from our tile's countdown. The QUALIFIED at 1649 is another team's."
+   },
+   "events": [
+    {
+     "t": 1136.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 237,59,168 at 902,492"
+    },
+    {
+     "t": 1458.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 58"
+    }
+   ]
+  },
+  {
+   "start": 1863,
+   "finish": 2424,
+   "map": "Las Vegas.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "ShAK-50",
+    "gadgets": [
+     "C4",
+     "Dome Shield",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Kingfish. Switched ShAK-50 -> KS-23 at ~2110-2124 (KS-23 for the rest of the match). A sponsor banner covers the TEAM RESPAWNING text: respawns from our tile's countdown."
+   },
+   "events": [
+    {
+     "t": 1945.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 310"
+    },
+    {
+     "t": 2106.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 221,121,26 at 792,348"
+    },
+    {
+     "t": 2300.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 317"
+    },
+    {
+     "t": 2365.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 293 -> 269"
+    }
+   ]
+  },
+  {
+   "start": 2541,
+   "finish": 3170,
+   "map": "Las Vegas.webp",
+   "result": "4th place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "C4",
+     "Dome Shield",
+     "RPG-7"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Kingfish. Card 'KNOCKOUT ROUND 2 CASHOUT' (no RANKED). A sponsor banner covers the TEAM RESPAWNING text: respawns from our tile's countdown. Wiped again at 3164, just before the knock-out (no respawn)."
+   },
+   "events": [
+    {
+     "t": 2797.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 159"
+    }
+   ]
+  },
+  {
+   "start": 3410,
+   "finish": 3997,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Ultra-Rares. A sponsor banner covers the TEAM RESPAWNING text: the respawn is from our tile's countdown."
+   },
+   "events": [
+    {
+     "t": 3509.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 293"
+    },
+    {
+     "t": 3721.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 300"
+    },
+    {
+     "t": 3785.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 261"
+    },
+    {
+     "t": 3875.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 287"
+    }
+   ]
+  },
+  {
+   "start": 4084,
+   "finish": 4715,
+   "map": "Fortune Stadium.webp",
+   "result": "4th place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "RPG-7"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Ultra-Rares. No team wipes of ours. P90 in the HUD text is a spectated teammate's (creator dead ~4410-4500). Our $18,000 was stolen at 4663 by the purple team, whose total rose by $19,000 at once (stolen and completed together); the last Attack is on the other (pink) $18,000 cashout."
+   },
+   "events": [
+    {
+     "t": 4237.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 279"
+    },
+    {
+     "t": 4284.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 195"
+    },
+    {
+     "t": 4549.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 195"
+    }
+   ]
+  },
+  {
+   "start": 4966,
+   "finish": 5528,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "ShAK-50",
+    "gadgets": [
+     "C4",
+     "Dome Shield",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Shock & Awe. A merch ad banner covers the bottom bar, so TEAM RESPAWNING is never read: team-wipe spawns are from our scoreboard tile's countdown and the HUD returning."
+   },
+   "events": [
+    {
+     "t": 5144.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 289 -> 204"
+    },
+    {
+     "t": 5444.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 229"
+    }
+   ]
+  },
+  {
+   "start": 5623,
+   "finish": 6131,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "ShAK-50",
+    "gadgets": [
+     "C4",
+     "Dome Shield",
+     "RPG-7"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Shock & Awe. Same kit as Round 1 (HUD names). An ad banner covers the bottom bar: team-wipe spawns are from our scoreboard tile's countdown and the HUD returning."
+   },
+   "events": [
+    {
+     "t": 6030.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 205"
+    }
+   ]
+  },
+  {
+   "start": 6212,
+   "finish": 6793,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "C4",
+     "Dome Shield",
+     "RPG-7"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Shock & Awe. Switched from ShAK-50 (Rounds 1-2) to Lewis Gun for the Final. TOURNAMENT WINNERS at 6793, the second our last cashout completed. An ad banner covers the bottom bar: team-wipe spawns are from our scoreboard tile's countdown."
+   },
+   "events": [
+    {
+     "t": 6280.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 313"
+    },
+    {
+     "t": 6387.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 200"
+    },
+    {
+     "t": 6744.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 193"
+    }
+   ]
+  },
+  {
+   "start": 7692,
+   "finish": 8208,
+   "map": "Monaco.webp",
+   "result": "5th place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": ".50 Akimbo",
+    "gadgets": [
+     "C4",
+     "Dome Shield",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Suspended Structures",
+    "note": "Team The Shock & Awe. An ad banner covers the bottom bar: team-wipe spawns are from our scoreboard tile's countdown and the HUD returning. Our 7902 cashout was taken by another team (their total +$13,000) in its last seconds, so it ends 'stolen', not complete."
+   },
+   "events": [
+    {
+     "t": 7721.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 202 -> 178"
+    },
+    {
+     "t": 7945.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 263"
+    },
+    {
+     "t": 8076,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 133 -> 108"
+    }
+   ]
+  },
+  {
+   "start": 8336,
+   "finish": 8909,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "SA1216",
+    "gadgets": [
+     "C4",
+     "Dome Shield",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Vogues. An ad banner covers the bottom bar: team-wipe spawns are from our scoreboard tile's countdown and the HUD returning. The 8603 cashout was stolen at 8726 by a team we wiped a second later; it completed for them at ~8733."
+   },
+   "events": [
+    {
+     "t": 8513.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 227,122,24 at 904,474"
+    },
+    {
+     "t": 8622.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 302"
+    },
+    {
+     "t": 8661.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 220,118,18 at 1664,322"
+    },
+    {
+     "t": 8885.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 321 -> 267"
+    }
+   ]
+  },
+  {
+   "start": 8996,
+   "finish": 9543,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "SA1216",
+    "gadgets": [
+     "C4",
+     "Dome Shield",
+     "RPG-7"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Vogues. Same kit as Round 1 (HUD names). An ad banner covers the bottom bar: team-wipe spawns are from our scoreboard tile's countdown and the HUD returning."
+   },
+   "events": [
+    {
+     "t": 9367.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 275"
+    },
+    {
+     "t": 9434,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 130 -> 80"
+    },
+    {
+     "t": 9541.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 310"
+    }
+   ]
+  },
+  {
+   "start": 9636,
+   "finish": 10016,
+   "map": "Fortune Stadium.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "SA1216",
+    "gadgets": [
+     "C4",
+     "Dome Shield",
+     "RPG-7"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Vogues, against The Powerhouses, who completed both cashouts (9816, 10013); we never held one. An ad banner covers the bottom bar: team-wipe spawns are from our scoreboard tile's countdown and the HUD returning."
+   },
+   "events": []
+  },
+  {
+   "start": 10487,
+   "finish": 11037,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "C4",
+     "Dome Shield",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Big Splash. A stream banner covers the bottom bar (TEAM RESPAWNING unreadable); team respawns timed from our scoreboard tile's countdown."
+   },
+   "events": [
+    {
+     "t": 10574.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 300"
+    },
+    {
+     "t": 10777.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 175"
+    },
+    {
+     "t": 10907.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 228,117,16 at 846,586"
+    }
+   ]
+  },
+  {
+   "start": 11148,
+   "finish": 11701,
+   "map": "Nozomi-Citadel.webp",
+   "result": "4th place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "C4",
+     "Dome Shield",
+     "RPG-7"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Big Splash. Same kit as T7R1. Stream banner covers the bottom bar; team respawns timed from our scoreboard tile's countdown."
+   },
+   "events": [
+    {
+     "t": 11187.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 163 -> 117"
+    },
+    {
+     "t": 11482.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 65"
+    },
+    {
+     "t": 11644.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 256"
+    }
+   ]
+  },
+  {
+   "start": 12026,
+   "finish": 12596,
+   "map": "Kyoto.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "C4",
+     "Dome Shield",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Ultra-Rares. Stream banner covers the bottom bar; team respawns timed from our scoreboard tile's countdown."
+   },
+   "events": [
+    {
+     "t": 12186.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 274"
+    },
+    {
+     "t": 12260.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 116"
+    },
+    {
+     "t": 12460.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 277"
+    },
+    {
+     "t": 12557.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 285"
+    }
+   ]
+  },
+  {
+   "start": 12723,
+   "finish": 13304,
+   "map": "Kyoto.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "C4",
+     "Dome Shield",
+     "RPG-7"
+    ],
+    "round": "Round 2",
+    "variant": "Suspended Structures",
+    "note": "Team The Ultra-Rares. Stream banner covers the bottom bar; team respawns timed from our scoreboard tile's countdown. Match ended on our cashout completing (13303)."
+   },
+   "events": [
+    {
+     "t": 13205.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 226,183,51 at 928,602"
+    }
+   ]
+  },
+  {
+   "start": 13395,
+   "finish": 13730,
+   "map": "Kyoto.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "C4",
+     "Dome Shield",
+     "RPG-7"
+    ],
+    "round": "Final",
+    "variant": "Moving Platforms",
+    "note": "Team The Ultra-Rares. Stream banner covers the bottom bar; team respawns timed from our scoreboard tile's countdown. Opponent completed both $25,000 cashouts (13547, 13730); we finished on $0."
+   },
+   "events": [
+    {
+     "t": 13432.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 302 -> 290"
+    }
+   ]
+  },
+  {
+   "start": 13971,
+   "finish": 14516,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "ShAK-50",
+    "gadgets": [
+     "C4",
+     "Dome Shield",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Vogues. Stream banner covers the bottom bar; team respawn timed from our scoreboard tile's countdown. Round ended on our cashout completing (14515)."
+   },
+   "events": [
+    {
+     "t": 14055.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 290"
+    },
+    {
+     "t": 14409.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 278"
+    }
+   ]
+  },
+  {
+   "start": 14645,
+   "finish": 15160,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "ShAK-50",
+    "gadgets": [
+     "C4",
+     "Dome Shield",
+     "RPG-7"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Vogues. Stream banner covers the bottom bar; team respawns timed from our scoreboard tile's countdown. Round ended on our cashout completing ($8,405 + $36,000 -> $44,405 at 15160)."
+   },
+   "events": [
+    {
+     "t": 15093,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 253"
+    }
+   ]
+  },
+  {
+   "start": 15250,
+   "finish": 15606,
+   "map": "Fortune Stadium.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Healing Emitter",
+     "Dome Shield",
+     "RPG-7"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "Team The Vogues. Switched ShAK-50 -> KS-23 and C4 -> Healing Emitter for the Final (slot-3 HUD icon is a circled cross; name from the pre-match loadout text). Stream banner covers the bottom bar; team respawns timed from our scoreboard tile's countdown. Opponent (The Tough Shells) completed both $25,000 cashouts (15435, 15604); last team respawn would be at 15612, after the finish."
+   },
+   "events": []
+  }
+ ]
+}

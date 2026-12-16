@@ -1,0 +1,3264 @@
+{
+ "matches": [
+  {
+   "start": 1647,
+   "finish": 2217,
+   "map": "Las Vegas.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Retros. Unranked tournament (card KNOCKOUT ROUND 1 CASHOUT)."
+   },
+   "events": [
+    {
+     "t": 1647,
+     "type": "spawn",
+     "why": "match start (HUD clock 9:28)"
+    },
+    {
+     "t": 1702,
+     "end": 1772,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 1764,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 1772,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 1772,
+     "end": 1827,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 1827,
+     "type": "cashout_complete",
+     "why": "scoreboard: our total $5,500 + $8,000 -> $13,500 and CASHOUT! banner; the creator's CASHOUT COMPLETE BONUS pop-up showed late at 1836 after a death"
+    },
+    {
+     "t": 1832,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 1907,
+     "end": 1969,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 1944,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 1969,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 1969,
+     "end": 2018,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 2018,
+     "type": "cashout_complete",
+     "why": "scoreboard: our total $18,000 + $12,000 -> $30,000 (no pop-up read)"
+    },
+    {
+     "t": 2021,
+     "type": "team_wipe_enemy",
+     "why": "kill feed: all three of The Powerhouses killed by us 2019-2021 + their tile countdown"
+    },
+    {
+     "t": 2045,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 2064,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2064,
+     "end": 2194,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 2132,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 2194,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 2215,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 2364,
+   "finish": 2921,
+   "map": "Las Vegas.webp",
+   "result": "4th place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Retros. Knocked out at 2921 after a team wipe at 2913."
+   },
+   "events": [
+    {
+     "t": 2364,
+     "type": "spawn",
+     "why": "match start (timer 9:29)"
+    },
+    {
+     "t": 2426,
+     "end": 2526,
+     "type": "cashout_attack",
+     "why": "2+ other bars (scoreboard blanked by the death replay 2509-2516)"
+    },
+    {
+     "t": 2456,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 2477,
+     "type": "spawn",
+     "why": "TEAM RESPAWNING at zero"
+    },
+    {
+     "t": 2544,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 2590,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 2590,
+     "end": 2713,
+     "type": "cashout_attack",
+     "why": "2+ other bars (scoreboard blanked by the death replay 2658-2666)"
+    },
+    {
+     "t": 2610,
+     "type": "spawn",
+     "why": "TEAM RESPAWNING at zero"
+    },
+    {
+     "t": 2652,
+     "type": "team_wipe_ours",
+     "why": "scoreboard countdown + TEAM RESPAWNING after it (not in the kill feed)"
+    },
+    {
+     "t": 2679,
+     "type": "spawn",
+     "why": "TEAM RESPAWNING at zero"
+    },
+    {
+     "t": 2788,
+     "end": 2833,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 2833,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2833,
+     "end": 2884,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 2854,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 2884,
+     "end": 2903,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 2913,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 7532,
+   "finish": 8133,
+   "map": "Monaco.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Suspended Structures",
+    "unsure": [
+     "start"
+    ],
+    "note": "Team The Retros. Unranked tournament. The stream was on a break scene ('Kaleido is on the way') showing other footage 7532-7697, so the deploy isn't visible: start worked back from the clock (6:43 at 7697 -> 9:28 at 7532), right after the Monaco intro card ends at 7531. Events before 7697 are unknown; at 7697 we already held an $8,000 cashout and were team-wiped."
+   },
+   "events": [
+    {
+     "t": 7532,
+     "type": "spawn",
+     "why": "match start (from the clock; deploy not shown)"
+    },
+    {
+     "t": 7697,
+     "end": 7719,
+     "type": "cashout_defend",
+     "why": "no banner (started while the stream showed other footage), stolen"
+    },
+    {
+     "t": 7703,
+     "type": "team_wipe_ours",
+     "why": "our tile countdown + TEAM RESPAWNING IN 26 (not in the kill feed)"
+    },
+    {
+     "t": 7719,
+     "end": 7775,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 7729,
+     "type": "spawn",
+     "why": "TEAM RESPAWNING at zero"
+    },
+    {
+     "t": 7804,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 7818,
+     "end": 7915,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 7828,
+     "type": "spawn",
+     "why": "TEAM RESPAWNING at zero"
+    },
+    {
+     "t": 7915,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 7915,
+     "end": 7948,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 7922,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 7948,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 7983,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 7983,
+     "end": 8094,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 8019,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 8094,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 8119,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 8250,
+   "finish": 8881,
+   "map": "Monaco.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Retros."
+   },
+   "events": [
+    {
+     "t": 8250,
+     "type": "spawn",
+     "why": "match start (timer 9:28)"
+    },
+    {
+     "t": 8262,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 8316,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 8336,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8336,
+     "end": 8443,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 8431,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Retros > The Tough Shells)"
+    },
+    {
+     "t": 8431,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Ultra-Rares > The Retros)"
+    },
+    {
+     "t": 8443,
+     "end": 8507,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 8456,
+     "type": "spawn",
+     "why": "TEAM RESPAWNING at zero"
+    },
+    {
+     "t": 8504,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 8507,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8507,
+     "end": 8588,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 8579,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 8588,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 8599,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 8625,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8625,
+     "end": 8754,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 8754,
+     "type": "cashout_complete",
+     "why": "scoreboard: our total $28,500 + $18,000 -> $47,000 (the creator was down; no pop-up read)"
+    },
+    {
+     "t": 8779,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 8804,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 8863,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 8974,
+   "finish": 9639,
+   "map": "Monaco.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Final",
+    "variant": "Duck and Cover",
+    "note": "Team The Retros. Card reads FINAL ROUND CASHOUT (no RANKED), though the Final clock started at 14:00. Knocked out by a team wipe at 9637."
+   },
+   "events": [
+    {
+     "t": 8974,
+     "type": "spawn",
+     "why": "match start (timer 13:59)"
+    },
+    {
+     "t": 9029,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 9115,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 9115,
+     "end": 9172,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 9172,
+     "end": 9224,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 9224,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 9224,
+     "end": 9232,
+     "type": "cashout_defend",
+     "why": "complete (no banner)"
+    },
+    {
+     "t": 9232,
+     "type": "cashout_complete",
+     "why": "scoreboard: our total $0 + $25,000 -> $25,000 (no pop-up read; the creator was down)"
+    },
+    {
+     "t": 9241,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 9260,
+     "type": "spawn",
+     "why": "TEAM RESPAWNING at zero"
+    },
+    {
+     "t": 9313,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 9344,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 9344,
+     "end": 9391,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 9391,
+     "end": 9464,
+     "type": "cashout_attack",
+     "why": "after steal (they completed it at 9464)"
+    },
+    {
+     "t": 9499,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 9519,
+     "end": 9639,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 9523,
+     "type": "spawn",
+     "why": "TEAM RESPAWNING at zero"
+    },
+    {
+     "t": 9584,
+     "type": "team_wipe_ours",
+     "why": "our tile countdown + TEAM RESPAWNING after it (not in the kill feed)"
+    },
+    {
+     "t": 9610,
+     "type": "spawn",
+     "why": "TEAM RESPAWNING at zero"
+    },
+    {
+     "t": 9637,
+     "type": "team_wipe_ours",
+     "why": "our tile countdown, then KNOCKED OUT (not in the kill feed)"
+    }
+   ]
+  },
+  {
+   "start": 10174,
+   "finish": 10725,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Shock & Awe."
+   },
+   "events": [
+    {
+     "t": 10174,
+     "type": "spawn",
+     "why": "match start (timer 9:28)"
+    },
+    {
+     "t": 10209,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10235,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 10235,
+     "end": 10366,
+     "type": "cashout_defend",
+     "why": "complete (no banner)"
+    },
+    {
+     "t": 10319,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10366,
+     "type": "cashout_complete",
+     "why": "scoreboard: our total $5,000 + $8,000 -> $13,500 (no pop-up read)"
+    },
+    {
+     "t": 10371,
+     "type": "team_wipe_enemy",
+     "why": "kill feed: CrazyRig killed Virine (KTSUU) + their tile countdown and our kill pop-up; no team-name line"
+    },
+    {
+     "t": 10372,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Live Wires > The Shock & Awe)"
+    },
+    {
+     "t": 10398,
+     "type": "spawn",
+     "why": "TEAM RESPAWNING at zero"
+    },
+    {
+     "t": 10412,
+     "end": 10487,
+     "type": "cashout_attack",
+     "why": "near station ($12000 marker 5-30 m)"
+    },
+    {
+     "t": 10485,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10487,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 10487,
+     "end": 10541,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 10537,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10541,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 10619,
+     "end": 10725,
+     "type": "cashout_attack",
+     "why": "near station ($18000/$36000 marker 2-40 m until the creator's death at 10665, then 50-80 m)"
+    },
+    {
+     "t": 10668,
+     "type": "team_wipe_enemy",
+     "why": "kill feed: teammates killed DaringGain and Virine (KTSUU) + their tile countdown; no team-name line"
+    }
+   ]
+  },
+  {
+   "start": 10858,
+   "finish": 11430,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Shock & Awe."
+   },
+   "events": [
+    {
+     "t": 10858,
+     "type": "spawn",
+     "why": "match start (timer 9:27)"
+    },
+    {
+     "t": 10888,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 10908,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 10908,
+     "end": 11038,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 10955,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 11038,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 11053,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 11079,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 11079,
+     "end": 11209,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 11144,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 11209,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 11226,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 11248,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 11248,
+     "end": 11378,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 11378,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 11386,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 11396,
+     "end": 11430,
+     "type": "cashout_attack",
+     "why": "near station ($18000 marker under ~30 m from 11396)"
+    },
+    {
+     "t": 11423,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 11515,
+   "finish": 11928,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "Team The Shock & Awe. Won the tournament with the cashout that completed at 11928 (TOURNAMENT WINNERS). Gadgets from the HUD names; the checked HUD crop was partly covered."
+   },
+   "events": [
+    {
+     "t": 11515,
+     "type": "spawn",
+     "why": "match start (timer 13:58)"
+    },
+    {
+     "t": 11567,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 11595,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 11595,
+     "end": 11715,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 11678,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 11715,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 11725,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 11753,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 11801,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 11808,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 11808,
+     "end": 11928,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 11888,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 11928,
+     "type": "cashout_complete",
+     "why": "scoreboard: our total $25,000 + $25,000 -> $50,000, then TOURNAMENT WINNERS (no pop-up read)"
+    }
+   ]
+  },
+  {
+   "start": 12174,
+   "finish": 12738,
+   "map": "Las Vegas.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Jet Setters. Variant read from the in-match HUD (pre-match screen was on the 'Gone Fishin'' break layout)."
+   },
+   "events": [
+    {
+     "t": 12174,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 12189,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 12200,
+     "type": "team_wipe_enemy",
+     "why": "kill feed: all three of The Powerhouses killed by us + their tile countdown"
+    },
+    {
+     "t": 12253,
+     "end": 12293,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 12293,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 12293,
+     "end": 12339,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 12339,
+     "end": 12366,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 12361,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 12366,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 12366,
+     "end": 12382,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 12382,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 12384,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 12423,
+     "end": 12489,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 12489,
+     "type": "team_stole_cashout",
+     "why": "scoreboard (teammate stole it while the creator was down; no popup)"
+    },
+    {
+     "t": 12489,
+     "end": 12553,
+     "type": "cashout_defend",
+     "why": "after steal, complete"
+    },
+    {
+     "t": 12492,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 12553,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 12608,
+     "end": 12738,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    }
+   ]
+  },
+  {
+   "start": 12828,
+   "finish": 13399,
+   "map": "Las Vegas.webp",
+   "result": "4th place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 2",
+    "variant": "Sandstorm",
+    "note": "Team The Jet Setters. Knocked out (4th place) while team-wiped; the respawn countdown was still running at the finish."
+   },
+   "events": [
+    {
+     "t": 12828,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 12951,
+     "end": 12968,
+     "type": "cashout_defend",
+     "why": "no banner (scoreboard), stolen"
+    },
+    {
+     "t": 12968,
+     "end": 12979,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 12986,
+     "end": 13062,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 13014,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 13040,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 13057,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 13062,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 13062,
+     "end": 13123,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 13124,
+     "end": 13156,
+     "type": "cashout_attack",
+     "why": "after steal, then 2+ other bars"
+    },
+    {
+     "t": 13134,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 13159,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 13160,
+     "end": 13277,
+     "type": "cashout_attack",
+     "why": "2+ other bars, then near station (frames: 3-6 m from the $12000 cashout)"
+    },
+    {
+     "t": 13274,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 13298,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 13300,
+     "end": 13358,
+     "type": "cashout_attack",
+     "why": "near station (single bar, $18000 B); end = creator died, scoreboard hidden after"
+    },
+    {
+     "t": 13389,
+     "type": "team_wipe_ours",
+     "why": "TEAM WIPE popup + kill feed"
+    }
+   ]
+  },
+  {
+   "start": 13594,
+   "finish": 14142,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Shock. The round ended as our second cashout completed (14142)."
+   },
+   "events": [
+    {
+     "t": 13594,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 13601,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 13656,
+     "end": 13787,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 13671,
+     "type": "team_wipe_ours",
+     "why": "TEAM WIPED popup + scoreboard countdown + TEAM RESPAWNING"
+    },
+    {
+     "t": 13698,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 13760,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 13786,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 13821,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 13846,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 13846,
+     "end": 13976,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 13976,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 13990,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 14012,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 14012,
+     "end": 14142,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 14142,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read; round ended)"
+    }
+   ]
+  },
+  {
+   "start": 14303,
+   "finish": 14914,
+   "map": "Fortune Stadium.webp",
+   "result": "3rd place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Shock."
+   },
+   "events": [
+    {
+     "t": 14303,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 14319,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 14350,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 14367,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 14367,
+     "end": 14439,
+     "type": "cashout_defend",
+     "why": "stolen (while we were wiped)"
+    },
+    {
+     "t": 14431,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 14456,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 14458,
+     "end": 14464,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 14514,
+     "end": 14581,
+     "type": "cashout_attack",
+     "why": "near station (frame: 6 m from the $12000 cashout)"
+    },
+    {
+     "t": 14589,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 14589,
+     "end": 14654,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 14612,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 14697,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 14699,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 14713,
+     "end": 14774,
+     "type": "cashout_attack",
+     "why": "near station (frame: station A at 6 m)"
+    },
+    {
+     "t": 14791,
+     "end": 14797,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 14792,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 14816,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 14832,
+     "end": 14891,
+     "type": "cashout_attack",
+     "why": "near station (heading in to the $18000 cashout, 25-35 m)"
+    }
+   ]
+  },
+  {
+   "start": 17419,
+   "finish": 18044,
+   "map": "Las Vegas.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Ultra."
+   },
+   "events": [
+    {
+     "t": 17419,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 17479,
+     "end": 17565,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 17565,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 17565,
+     "end": 17609,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 17609,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 17635,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 17681,
+     "end": 17764,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 17748,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 17764,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 17764,
+     "end": 17811,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 17811,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 17822,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 17835,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 17855,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 17855,
+     "end": 17985,
+     "type": "cashout_defend",
+     "why": "complete (our total rose $37,500 -> $56,000; creator dead, no pop-up)"
+    },
+    {
+     "t": 17862,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 17901,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 17985,
+     "type": "cashout_complete",
+     "why": "scoreboard (total +$18,000)"
+    },
+    {
+     "t": 18041,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 18042,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 18152,
+   "finish": 18726,
+   "map": "Las Vegas.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Ultra. Two of our cashouts ran at once from 18595 (the extension showed +$30,000); the round ended as the last one completed."
+   },
+   "events": [
+    {
+     "t": 18152,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 18182,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 18280,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 18280,
+     "end": 18410,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 18317,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 18397,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 18410,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 18428,
+     "end": 18583,
+     "type": "cashout_attack",
+     "why": "near station (OCR: 2-18 m from the $12000 cashout)"
+    },
+    {
+     "t": 18510,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 18535,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 18570,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 18583,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 18583,
+     "end": 18618,
+     "type": "cashout_defend",
+     "why": "complete (total $22,500 -> $35,500, extension $30,000 -> $18,000)"
+    },
+    {
+     "t": 18595,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 18595,
+     "end": 18725,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 18618,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read)"
+    },
+    {
+     "t": 18618,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 18725,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read; round ended)"
+    }
+   ]
+  },
+  {
+   "start": 18827,
+   "finish": 19399,
+   "map": "Las Vegas.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Final",
+    "variant": "Sandstorm",
+    "note": "Team The Ultra. Final clock started at 14:00 (13:59 first read) although the card says FINAL ROUND CASHOUT (unranked)."
+   },
+   "events": [
+    {
+     "t": 18827,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 18841,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 18875,
+     "end": 18918,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 18918,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 18918,
+     "end": 18995,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 18933,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 18995,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 19008,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 19036,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 19083,
+     "end": 19202,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 19209,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 19234,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 19279,
+     "end": 19394,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 19283,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 19307,
+     "type": "spawn",
+     "why": "team respawn"
+    }
+   ]
+  },
+  {
+   "start": 19781,
+   "finish": 20401,
+   "map": "Skyway Stadium.webp",
+   "result": "6th place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Spear",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Steamrollers. Switched weapon from Sledgehammer (T4-T6) to Spear for this tournament; Spear all match."
+   },
+   "events": [
+    {
+     "t": 19781,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 19852,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 19874,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 19874,
+     "end": 20004,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 19961,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 20004,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 20056,
+     "type": "team_wipe_ours",
+     "why": "scoreboard countdown + TEAM RESPAWNING (kill feed not read)"
+    },
+    {
+     "t": 20063,
+     "end": 20206,
+     "type": "cashout_attack",
+     "why": "2+ other bars most of the time; near station (frames: 15-20 m from the $12000 cashout C)"
+    },
+    {
+     "t": 20083,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 20190,
+     "type": "team_wipe_ours",
+     "why": "scoreboard countdown + TEAM RESPAWNING (kill feed not read)"
+    },
+    {
+     "t": 20216,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 20270,
+     "end": 20314,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 20310,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 20321,
+     "end": 20369,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 20334,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 20377,
+     "end": 20394,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 20391,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Ultra-Rares > The Steamrollers)"
+    }
+   ]
+  },
+  {
+   "start": 20812,
+   "finish": 21443,
+   "map": "Nozomi-Citadel.webp",
+   "result": "5th place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Spear",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Ultra Rares. Unranked tournament."
+   },
+   "events": [
+    {
+     "t": 20812,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 20866,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 20890,
+     "end": 21020,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 20891,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 20938,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 20963,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 21033,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 21056,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 21093,
+     "type": "team_wipe_enemy",
+     "why": "our kill on Digital_Impulse 21085 + that team's tile countdown from ~21093; no team line read in the kill feed"
+    },
+    {
+     "t": 21106,
+     "end": 21236,
+     "type": "cashout_attack",
+     "why": "near station (single bar, $24,000; STEAL prompt on screen 21140); merged three reads"
+    },
+    {
+     "t": 21205,
+     "type": "team_wipe_ours",
+     "why": "TEAM RESPAWNING countdown + our tile countdown (no team line read)"
+    },
+    {
+     "t": 21235,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 21254,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 21290,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 21336,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 21336,
+     "end": 21414,
+     "type": "cashout_defend",
+     "why": "stolen (overlay blanked the scoreboard 21387-21394; merged)"
+    },
+    {
+     "t": 21367,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 21414,
+     "end": 21443,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 21441,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 21654,
+   "finish": 22237,
+   "map": "Bernal.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Spear",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "Lockbolt"
+    ],
+    "round": "Round 1",
+    "variant": "Suspended Structures",
+    "note": "Team The Big Splash. Unranked tournament. Third gadget changed from RPG-7 (previous tournament) to Lockbolt."
+   },
+   "events": [
+    {
+     "t": 21654,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 21664,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 21703,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 21729,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 21741,
+     "end": 21871,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 21808,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 21834,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 21881,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 21923,
+     "end": 22040,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 21948,
+     "type": "team_wipe_ours",
+     "why": "scoreboard countdown + TEAM RESPAWNING (kill feed unreadable)"
+    },
+    {
+     "t": 21973,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 22040,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 22040,
+     "end": 22053,
+     "type": "cashout_defend",
+     "why": "complete (our total $5,500 -> $17,500 on the scoreboard)"
+    },
+    {
+     "t": 22049,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Vogues > The Big Splash)"
+    },
+    {
+     "t": 22053,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read)"
+    },
+    {
+     "t": 22075,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 22106,
+     "type": "team_started_cashout",
+     "why": "popup (CASHOUT STARTED BONUS)"
+    },
+    {
+     "t": 22106,
+     "end": 22236,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 22116,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 22236,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read)"
+    }
+   ]
+  },
+  {
+   "start": 22345,
+   "finish": 22972,
+   "map": "Bernal.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Spear",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "Lockbolt"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Big Splash. Unranked tournament. Gadgets changed at a respawn ~22577 to Smoke Grenade, Proximity Sensor, Lockbolt."
+   },
+   "events": [
+    {
+     "t": 22345,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 22352,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 22413,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 22413,
+     "end": 22543,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 22543,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 22556,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 22584,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 22605,
+     "end": 22730,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 22609,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 22631,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 22660,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 22685,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 22714,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 22740,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 22755,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 22792,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 22797,
+     "end": 22854,
+     "type": "cashout_attack",
+     "why": "near station (single bar; ended by our steal)"
+    },
+    {
+     "t": 22815,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 22849,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 22854,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 22854,
+     "end": 22925,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 22923,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 22925,
+     "type": "cashout_complete",
+     "why": "popup"
+    }
+   ]
+  },
+  {
+   "start": 23073,
+   "finish": 23717,
+   "map": "Bernal.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Spear",
+    "gadgets": [
+     "Smoke Grenade",
+     "Proximity Sensor",
+     "Lockbolt"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Big Splash. Unranked tournament; TOURNAMENT WINNERS banner 23717. The '5TH PLACE IN THE TOURNAMENT' summary at ~23845 is on the break layout after the win and isn't this Final's result. Switched to Sledgehammer with Explosive Mine and C4 at the ~23232 respawn screen."
+   },
+   "events": [
+    {
+     "t": 23073,
+     "type": "spawn",
+     "why": "match start (timer 13:59)"
+    },
+    {
+     "t": 23099,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 23165,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 23190,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 23196,
+     "end": 23316,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 23231,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 23256,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 23390,
+     "end": 23484,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 23473,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 23484,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 23484,
+     "end": 23510,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 23510,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 23554,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 23565,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 23594,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 23604,
+     "end": 23675,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 23619,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 23675,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 23675,
+     "end": 23716,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 23714,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 23716,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read); TOURNAMENT WINNERS follows"
+    }
+   ]
+  },
+  {
+   "start": 24478,
+   "finish": 25051,
+   "map": "Fortune Stadium.webp",
+   "result": "6th place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Spear",
+    "gadgets": [
+     "Smoke Grenade",
+     "Proximity Sensor",
+     "Lockbolt"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Kingfish. Unranked tournament."
+   },
+   "events": [
+    {
+     "t": 24478,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 24498,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 24511,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 24534,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 24562,
+     "end": 24691,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 24675,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 24700,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 24737,
+     "end": 24847,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 24840,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 24844,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 24864,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 24915,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 24915,
+     "end": 24988,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 24988,
+     "end": 25048,
+     "type": "cashout_attack",
+     "why": "after steal, then 2+ other bars (three reads merged)"
+    }
+   ]
+  },
+  {
+   "start": 25295,
+   "finish": 25921,
+   "map": "Skyway Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Spear",
+    "gadgets": [
+     "Smoke Grenade",
+     "Proximity Sensor",
+     "Lockbolt"
+    ],
+    "round": "Round 1",
+    "variant": "Up Down Left Right",
+    "note": "Team The Powerhouses. Unranked tournament. No team wipes of ours."
+   },
+   "events": [
+    {
+     "t": 25295,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 25359,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 25384,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 25384,
+     "end": 25514,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 25446,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 25514,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 25603,
+     "end": 25679,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 25679,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 25679,
+     "end": 25715,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 25715,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 25743,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 25774,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 25774,
+     "end": 25904,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 25904,
+     "type": "cashout_complete",
+     "why": "popup"
+    }
+   ]
+  },
+  {
+   "start": 26014,
+   "finish": 26637,
+   "map": "Skyway Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Spear",
+    "gadgets": [
+     "Smoke Grenade",
+     "Proximity Sensor",
+     "Lockbolt"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Powerhouses. Unranked tournament."
+   },
+   "events": [
+    {
+     "t": 26014,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 26082,
+     "end": 26110,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 26110,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 26110,
+     "end": 26186,
+     "type": "cashout_defend",
+     "why": "complete (our total $3,500 -> $11,500 on the scoreboard; events.py read it as stolen)"
+    },
+    {
+     "t": 26186,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read)"
+    },
+    {
+     "t": 26234,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 26279,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 26298,
+     "end": 26304,
+     "type": "cashout_attack",
+     "why": "near station (single bar $12,000, marker 13-17 m; the wiped team's cashout)"
+    },
+    {
+     "t": 26304,
+     "type": "team_started_cashout",
+     "why": "popup (CASHOUT STARTED BONUS)"
+    },
+    {
+     "t": 26304,
+     "end": 26434,
+     "type": "cashout_defend",
+     "why": "complete (our total $18,000 -> $30,500)"
+    },
+    {
+     "t": 26364,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 26434,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read)"
+    },
+    {
+     "t": 26436,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 26461,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 26480,
+     "end": 26500,
+     "type": "cashout_attack",
+     "why": "near station (single bar; ended by our steal)"
+    },
+    {
+     "t": 26500,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 26500,
+     "end": 26605,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 26528,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 26605,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 26615,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 26724,
+   "finish": 27374,
+   "map": "Skyway Stadium.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Spear",
+    "gadgets": [
+     "Smoke Grenade",
+     "Proximity Sensor",
+     "Lockbolt"
+    ],
+    "round": "Final",
+    "variant": "High Rise",
+    "note": "Team The Powerhouses. Unranked tournament; TOURNAMENT WINNERS 27374. Switched to Sledgehammer with Explosive Mine, C4, RPG-7 at the respawn after the 26924 wipe (HUD shows it from ~26926)."
+   },
+   "events": [
+    {
+     "t": 26724,
+     "type": "spawn",
+     "why": "match start (timer 13:59)"
+    },
+    {
+     "t": 26831,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 26831,
+     "end": 26908,
+     "type": "cashout_defend",
+     "why": "stolen (the other team holds the $25,000 from 26917; overlay 26910-26914)"
+    },
+    {
+     "t": 26908,
+     "end": 26950,
+     "type": "cashout_attack",
+     "why": "after steal (ends when they complete it: their total $0 -> $25,000)"
+    },
+    {
+     "t": 26924,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Big Splash > The Powerhouses)"
+    },
+    {
+     "t": 26948,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 27048,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 27048,
+     "end": 27168,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 27109,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 27168,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 27175,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 27200,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 27254,
+     "end": 27307,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 27307,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 27307,
+     "end": 27374,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 27320,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 27374,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read); TOURNAMENT WINNERS follows"
+    }
+   ]
+  },
+  {
+   "start": 28251,
+   "finish": 28807,
+   "map": "Las Vegas.webp",
+   "result": "6th place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Ultra-Rares. Unranked tournament (card: KNOCKOUT ROUND 1 CASHOUT). Knocked out; 6TH PLACE IN THE TOURNAMENT."
+   },
+   "events": [
+    {
+     "t": 28251,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 28306,
+     "type": "cashout_attack",
+     "end": 28430,
+     "why": "2+ other bars (one attack; scoreboard gaps while dead merged)"
+    },
+    {
+     "t": 28368,
+     "type": "team_wipe_ours",
+     "why": "scoreboard countdown + TEAM RESPAWNING"
+    },
+    {
+     "t": 28393,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 28466,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 28492,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 28500,
+     "type": "cashout_attack",
+     "end": 28537,
+     "why": "2+ other bars"
+    },
+    {
+     "t": 28525,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 28538,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 28538,
+     "type": "cashout_defend",
+     "end": 28630,
+     "why": "complete"
+    },
+    {
+     "t": 28593,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 28630,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 28675,
+     "type": "cashout_attack",
+     "end": 28775,
+     "why": "2+ other bars (scoreboard gap while dead merged)"
+    },
+    {
+     "t": 28711,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 28737,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 28769,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 28795,
+     "type": "spawn",
+     "why": "team respawn"
+    }
+   ]
+  },
+  {
+   "start": 29008,
+   "finish": 29639,
+   "map": "Seoul.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 1",
+    "variant": "Under Construction",
+    "note": "Team The Big Splash. Unranked tournament (card: KNOCKOUT ROUND 1 CASHOUT)."
+   },
+   "events": [
+    {
+     "t": 29008,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 29033,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 29095,
+     "type": "team_started_cashout",
+     "why": "popup (CASHOUT STARTED)"
+    },
+    {
+     "t": 29095,
+     "type": "cashout_defend",
+     "end": 29224,
+     "why": "complete"
+    },
+    {
+     "t": 29224,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 29320,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 29346,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 29349,
+     "type": "cashout_attack",
+     "end": 29387,
+     "why": "near station (STEAL prompt at the $24,000 cashout)"
+    },
+    {
+     "t": 29378,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 29405,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 29431,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 29455,
+     "type": "cashout_attack",
+     "end": 29551,
+     "why": "near station, then 2+ other bars from 29514"
+    },
+    {
+     "t": 29485,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 29510,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 29551,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 29551,
+     "type": "cashout_defend",
+     "end": 29603,
+     "why": "stolen (purple team took the $18,000; frame)"
+    },
+    {
+     "t": 29604,
+     "type": "cashout_attack",
+     "end": 29627,
+     "why": "after steal"
+    },
+    {
+     "t": 29627,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 29627,
+     "type": "cashout_defend",
+     "end": 29638,
+     "why": "complete"
+    },
+    {
+     "t": 29638,
+     "type": "cashout_complete",
+     "why": "popup"
+    }
+   ]
+  },
+  {
+   "start": 29732,
+   "finish": 30363,
+   "map": "Seoul.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Big Splash. Unranked tournament (card: KNOCKOUT ROUND 2 CASHOUT). Orbital Lasers event ~30182."
+   },
+   "events": [
+    {
+     "t": 29732,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 29776,
+     "type": "cashout_attack",
+     "end": 29794,
+     "why": "near station (frames: $8000 cashout 15-19 m)"
+    },
+    {
+     "t": 29795,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 29795,
+     "type": "cashout_defend",
+     "end": 29905,
+     "why": "stolen"
+    },
+    {
+     "t": 29906,
+     "type": "cashout_attack",
+     "end": 29986,
+     "why": "after steal (until that $8,000 left the board)"
+    },
+    {
+     "t": 29913,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Ultra-Rares)"
+    },
+    {
+     "t": 29938,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 29978,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The High Notes)"
+    },
+    {
+     "t": 29999,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 30020,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 30049,
+     "type": "team_started_cashout",
+     "why": "popup (CASHOUT STARTED)"
+    },
+    {
+     "t": 30049,
+     "type": "cashout_defend",
+     "end": 30179,
+     "why": "complete (total rose to $52,000, no pop-up read)"
+    },
+    {
+     "t": 30130,
+     "type": "team_opened_vault",
+     "why": "popup (VAULT OPENED BONUS)"
+    },
+    {
+     "t": 30176,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (wiped team name unreadable) + their tile countdown"
+    },
+    {
+     "t": 30179,
+     "type": "cashout_complete",
+     "why": "scoreboard"
+    },
+    {
+     "t": 30199,
+     "type": "team_opened_vault",
+     "why": "popup (VAULT OPENED BONUS)"
+    },
+    {
+     "t": 30286,
+     "type": "cashout_attack",
+     "end": 30363,
+     "why": "near station (frames: $18000 cashout within ~25 m)"
+    },
+    {
+     "t": 30340,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Ultra-Rares)"
+    },
+    {
+     "t": 30358,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The High Notes)"
+    }
+   ]
+  },
+  {
+   "start": 30457,
+   "finish": 31125,
+   "map": "Seoul.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "Sledgehammer",
+    "gadgets": [
+     "Explosive Mine",
+     "C4",
+     "RPG-7"
+    ],
+    "round": "Final",
+    "variant": "Moving Platforms",
+    "note": "Team The Big Splash. Card reads FINAL ROUND CASHOUT (no RANKED), though the Final clock started at 14:00 (13:59 first read). Lost the Final to The Socialites (2ND PLACE IN THE TOURNAMENT). Orbital Lasers event active."
+   },
+   "events": [
+    {
+     "t": 30457,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 30520,
+     "type": "cashout_attack",
+     "end": 30638,
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 30633,
+     "type": "team_wipe_ours",
+     "why": "scoreboard countdown + TEAM RESPAWNING"
+    },
+    {
+     "t": 30657,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 30753,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 30771,
+     "type": "cashout_attack",
+     "end": 30862,
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 30777,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 30863,
+     "type": "team_stole_cashout",
+     "why": "scoreboard: the $25,000 moved to our row; creator dead/spectating, no pop-up read"
+    },
+    {
+     "t": 30863,
+     "type": "cashout_defend",
+     "end": 30891,
+     "why": "complete"
+    },
+    {
+     "t": 30891,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 30924,
+     "type": "team_wipe_ours",
+     "why": "scoreboard countdown + TEAM RESPAWNING"
+    },
+    {
+     "t": 30950,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 31002,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 31002,
+     "type": "cashout_defend",
+     "end": 31103,
+     "why": "stolen"
+    },
+    {
+     "t": 31095,
+     "type": "team_wipe_ours",
+     "why": "kill feed (The Socialites)"
+    },
+    {
+     "t": 31104,
+     "type": "cashout_attack",
+     "end": 31121,
+     "why": "after steal (their cashout completed; match lost)"
+    },
+    {
+     "t": 31120,
+     "type": "spawn",
+     "why": "team respawn"
+    }
+   ]
+  }
+ ]
+}

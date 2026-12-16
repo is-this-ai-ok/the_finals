@@ -200,14 +200,38 @@ learns from the last (the 85-match batch of 2026-12-06 repeated the same mistake
    - make its proposed changes to the predictor's steps (`.claude/agents/station-predictor.md`):
      what the predictors could do better, from the misses and the badly placed spots;
    - redraw the map's `stations.jpg` if any station was added or moved (`general.md` → "Tools");
-   - tell the user what was learned, what changed in the predictor's steps, and what's unclear,
-     and record their answers in the map's `map.md`.
+   - tell the user what was learned and what changed in the predictor's steps; put what's
+     unclear in the app's **Questions for you** tab (below), and record their answers in the
+     map's `map.md`.
 `station.py predict <key>` (the chain link, else a guess by look; 3 right in 37) is only a hint.
 
 **Predicted spawns** (the same `predicted` fields on an unlinked `Spawn`; green in the app, and
 the Matches tab's `⤓ evaluated / made`, with its own filters): `spawn.py todo / context / frames /
 set / apply / report / evidence` (`knowledge/README.md` → "Spawns"). **One match at a time** for now
 (2026-12-15): predict it, the user reviews, record what they taught, then the next.
+
+## Questions for the user: the app's "Questions for you" tab
+
+Don't list questions for the user in chat: they can't tell which VOD or moment one is about. Add
+each to `app/data/questions.json` (one item per question), with the VOD moments to look at:
+`{ id, title, body, map?, points?, timestamps: [{ id, vod: <VOD key>, t: <seconds>, label }],
+predictions?, answer: '', status: 'open', created }` (ids unique, like the app's `newId`).
+
+The tab is laid out like Stations: expanding a question shows its map on the left, zoomed to the
+spots it's about, so give it what the map needs:
+- `points: [{ x, y, label }]`: every spot you name, in grid coords, with a short label ("the box,
+  from the marker readings"). Coordinates alone in `body` mean nothing to the user; a labelled
+  target on the map does. (Without `points` the app falls back to "(x, y)" pairs in `body`.)
+- `map`: the map id (e.g. `Kyoto.webp`), only when the moments' matches don't already say it.
+- `predictions: [{ vod, t }]`: the Defend / Spawn predictions it's about, when a moment doesn't
+  fall inside them. A moment inside a Defend (or up to a minute before it) is linked to that Defend
+  automatically; a Spawn only when the question or the moment's label mentions a spawn.
+
+The user plays each moment in the player, clicks Check on a linked prediction to review it in the
+form (as in Stations), writes an `answer` and marks it `answered`. When they say they're done, read the
+answered ones, act on them (knowledge, tags, predictions), and set `status: 'complete'` with a
+short `resolution`, or set it back to `open` with a follow-up added to `body`. The server watches
+the file, so open tabs pick up the changes.
 
 ## 6. Report
 

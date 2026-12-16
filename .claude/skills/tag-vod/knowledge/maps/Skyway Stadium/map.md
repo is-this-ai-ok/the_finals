@@ -11,6 +11,14 @@ buildings any more (S9 is a separate white house, S11 a new area east of the man
 carnifex 0:11:54] What Embark's before / after pictures show, view by view, and where the map
 image is now wrong: **Season 12 rework (what changed)**, below the Landmarks table.
 
+## Read this first: one icon per building (2026-12-16)
+
+A station's box isn't always at the same spot: it can be anywhere in its building, inside or on
+the roof. S2's box was in the Open Office's atrium, its INFO DESK reception room and out on its
+blue SKYWAY roof, all one icon. [you: 2026-12-16 answers] So a box near an icon **in the same
+building** is that icon; `none` only for a box in a building / structure with no icon (or a UDLR
+structure: those keep their own icons, S8 beside the Open Office roof). [mine, from that rule]
+
 ## Read this first: the 2026-12-08 review (10 "none" predictions)
 
 10 Defends predicted on 2026-12-06, when the app had only S1–S10 (S11–S13 for the last few);
@@ -76,7 +84,7 @@ Rough extents from `stations.jpg` [mine].
 | Zone | Where | What it looks like |
 |---|---|---|
 | **Estate** | south-west (x ~1300–2850, y ~150–1550) | The mansion among big trees: now yellow, with red-tiled roofs with chimneys around it; inside: wooden floors, plain walls. [you: Mato 0:52:11, 2:21:31; photos] White houses with green shutters and red-tile roofs (S9 west, S11 east of the mansion). [you: carnifex 0:11:54] In Up Down Left Right, yellow blocks hang on cables over it; the one by the SW stadium wall holds **S22**. [you: Appoh 2:06:11, 4:52:52, Perzzon 5:52:09; photos] |
-| **Open Office** | west (x ~1100–1900, y ~1700–2700) | Office floors: desks, chairs, monitors, teal / blue walls, big windows. [you: Mato 0:59:34, 1:08:13; photos] Its blue roof and blue offices are seen below from the Business Office's SW corner. [you: Appoh 4:54:27; photo] |
+| **Open Office** | west (x ~1100–1900, y ~1700–2700) | Office floors: desks, chairs, monitors, teal / blue walls, big windows. [you: Mato 0:59:34, 1:08:13; photos] Its blue roof and blue offices are seen below from the Business Office's SW corner. [you: Appoh 4:54:27; photo] The roof's floor is blue with big white SKYWAY letters; inside, teal walls, an atrium with a stair and planted mezzanine, a reception room with an INFO DESK sign. **Its one ground station, S2, can be anywhere in the block, inside or on the roof.** [you: 2026-12-16 answers; the look mine] |
 | **Business Office** | north (x ~2200–3700, y ~2500–3400) | White office towers with glass-grid facades, Korean signs, rooftop terraces with trees, green-turf roofs with blue THE FINALS jump pads, two air vents on a roof at (2967, 3114). [you: Appoh 4:49:09, impieux 2:28:35, carnifex 0:23:19; photos] Seen as "in front" facing north from the Residential District's north row. [you: impieux 2:29:47] **Its stations cluster in two corners**: S17 / S18 in the SW (x ~2300–2400, y ~3080–3200) and S21, S25, S23, S14 in the east by the north wall (x ~2990–3350, y ~3070–3260); facing W inside S21's office the right-hand windows show the map's edge. [you: Appoh 1:56:08, 5:06:10, impieux 2:02:18, Perzzon 5:29:54; photos] The towers are tall: from their tops Residential looks "right below" and the crane "close", but both are 80–190 m off. [data: 2026-12-08 misses] |
 | **Residential District** | centre (x ~2050–3550, y ~1100–2250) | Red-walled and cream houses with white / green shutters, red-tile roofs, palms, a pool; the dark road with THE FINALS lettering along its south side; the Construction crane on the right (east) when facing north. [you: Appoh 5:11:08, Perzzon 5:35:09, 5:38:15; photos] On its east side the crane's jib hangs over the roofs: seen "overhead" from S24's roof at (3122–3342, 1445–1585), not only at the zone's edge. [you: impieux 2:26:10; photo] |
 | **Construction** | east (x ~3800–4300, y ~1550–2600) | A crane and blue scaffold / container structures; blue-painted bare-concrete rooms with exposed beams. [you: Mato 2:23:35, 2:28:35; photos] |
@@ -96,6 +104,8 @@ Rough extents from `stations.jpg` [mine].
 | First Market building coming from Construction (S15 behind it) | 4178, 1216 | [you: carnifex 0:28:01] |
 | Jump into the Open Office (facing in) | 1751, 1815 | [you: Mato 0:59:34] |
 | Office floor in the Open Office | 1498, 2191 | [you: Mato 1:08:13] |
+| Open Office reception room with an INFO DESK sign (teal walls, desk on a blue rug): S2's box | near 1307, 2090 (the room's spot not given) | [you: LostBoy 7:30:48, linked S2; the look mine] |
+| Open Office blue roof (white SKYWAY letters on the floor, AC units, yellow THE FINALS container, black glass-grid tower): S2's box can be here | roughly 1300–1450, 2100–2400 (not given) | [you: notBubbaa 0:17:02 "s2 can also be on the roof"; extent mine] |
 | High Rise Gateway off the Open Office, facing east: S5 in the building on the right | 1914, 2075 | [you: impieux 2:22:10; photo] |
 | Jumping toward the Estate (facing south) | 1513, 1579 | [you: Mato 2:21:31] |
 | Over the Estate's hanging yellow blocks (UDLR), facing south: S11 below | 2350, 809 | [you: impieux 2:15:48; photo] |
@@ -171,15 +181,15 @@ drawn on the map image is in `maps-rework/map-checks/`. Both pictures are in the
 
 ## Cashout Stations
 
-Defends = linked in the 5 reviewed VODs (2026-12-08, with that day's 10). [data]
+Defends = linked in the reviewed VODs (counts updated for S2 and S5 on 2026-12-16; the others as of 2026-12-08). [data] VODs named here only: LostBoy = LostBoyKaleido `2026-12-07_twitch_2952256378`, notBubbaa `2026-12-14_twitch_2958849301`.
 
 | Station | x, y | Zone | Variant | Defends | What's known |
 |---|---|---|---|---|---|
 | S1 | 2586, 3297 | Business Office | | 0 | A real station: the user reviewed its clips before Defend tagging existed, so it has no Defend timestamps. Not a sign it's gone. [you, 2026-12-07] |
-| S2 | 1307, 2090 | Open Office | | 3 | Inside the Open Office: jump in from about (1751, 1815) facing in. [you: Mato 0:59:34; photo] Indoors on a floor of an atrium with mezzanines, teal carpet, an 'A06' room sign; reached from the Estate's roof through a gateway or from the blue Open Office roof. [mine, station confirmed: impieux 2:13:11, carnifex 0:08:48] Used in UDLR too; not on the hanging structure (that's S8). |
+| S2 | 1307, 2090 | Open Office | | 6 | Inside the Open Office: jump in from about (1751, 1815) facing in. [you: Mato 0:59:34; photo] Indoors on a floor of an atrium with mezzanines, teal carpet, an 'A06' room sign; reached from the Estate's roof through a gateway or from the blue Open Office roof. [mine, station confirmed: impieux 2:13:11, carnifex 0:08:48] **One station whose box moves around the building**: it can be inside (the atrium floors, or the reception room with an **INFO DESK** sign by the door, teal walls, a desk on a blue rug, the SKYWAY STADIUM wall close outside the S / W windows) or **out on the Open Office's blue roof** (blue floor with white SKYWAY letters, white louvred AC units, a glass box with fans, a yellow THE FINALS container, a tall black glass-grid tower with an LED screen). "There could be slight variation of the exact station location. but this is close enough to S2"; "s2 can also be on the roof". [you: 2026-12-16 answers (LostBoy 7:30:48 INFO DESK room, High Rise; notBubbaa 0:17:02 roof, Standard Issue); the look mine] So an Open Office box, indoors or on the roof, is S2, not a new station. Used in UDLR and High Rise too. **vs S8** (~35 m N): S8 (UDLR only) is the blue box *on cables beside* the roof; a box standing *on* the roof itself is S2. [you: 2026-12-16; mine] |
 | S3 | 3156, 401 | Market District (south-west) | | 4 | The first building west of the fruit stalls under the striped tents: from (3502, 502) facing west it's ~30 m ahead. [you: Appoh 1:49:01; photo] Inside: parquet, white moulded / wainscot walls, yellow THE FINALS doors, orange carpet, a stair and a wrought-iron balcony over the dark THE FINALS road. [mine, station confirmed: Appoh 4:59:49, Perzzon 5:41:34, 5:42:59] **vs S13**: S13 is the next building north (~275 u, ~25 m); from (3100, 489) S13 is to the north. [you: impieux 2:00:29] |
 | S4 | 2008, 815 | Estate | | 1 | On / by the Estate's roof: red tiles, a chimney; to the north a blue building (the Open Office). [you: Mato 0:52:11; photo] |
-| S5 | 2364, 1718 | Residential District (south-west) | | 3 | From the High Rise Gateway at (1914, 2075) facing east, in the building on the right. [you: impieux 2:22:10; photo] From a red-tile roof at (2461, 1592) facing NW, the Estate on the left: the station up ahead on the yellow tower. [you: Appoh 5:14:08; photo] A yellow-walled house with a wooden staircase; red-tile roof looking over the Estate's trees. [mine, station confirmed: carnifex 0:32:44] In High Rise the box stood on the yellow tower's flat roof (white balustrade, a big white arrow, a hatch down), reached by a jump pad NW from S19 (~67 m). [mine, station confirmed: Appoh 5:13:54] All 3 Defends in High Rise Finals. **vs S19**: S19 is ~67 m SE, at street level by the THE FINALS road. |
+| S5 | 2364, 1718 | Residential District (south-west) | | 4 | From the High Rise Gateway at (1914, 2075) facing east, in the building on the right. [you: impieux 2:22:10; photo] From a red-tile roof at (2461, 1592) facing NW, the Estate on the left: the station up ahead on the yellow tower. [you: Appoh 5:14:08; photo] A yellow-walled house with a wooden staircase; red-tile roof looking over the Estate's trees. [mine, station confirmed: carnifex 0:32:44] In High Rise the box stood on the yellow tower's flat roof (white balustrade, a big white arrow, a hatch down), reached by a jump pad NW from S19 (~67 m). [mine, station confirmed: Appoh 5:13:54] All 3 Defends in High Rise Finals. **vs S19**: S19 is ~67 m SE, at street level by the THE FINALS road. |
 | S6 | 4185, 1753 | Construction (south) | | 4 | Seen from about (3982, 1681) looking into Construction. [you: Mato 2:23:35; photo] Blue-painted bare-concrete rooms with exposed beams; the Market District right below to the south; reached from the Market arcades. [mine, station confirmed: Appoh 1:52:39, 5:05:33, impieux 2:05:19] |
 | S7 | 3633, 675 | Market District | | 2 | The zipline over the striped tents (3383, 479) runs into the building east of the tents. [you: Mato 0:54:57; photo] Ziplining at (3356, 463), the station is inside the building next to the tents. [you: Mato 2:24:19; photo] |
 | S8 | 1385, 2513 | Open Office (north) | suspended | 3 | Only in Up Down Left Right: on a blue suspended structure by the Open Office (see the variant file). [you: Mato 1:08:15; photo] A blue box on cables right beside the Open Office's blue rooftop (AC fans, a SKYWAY STADIUM banner). [mine, station confirmed: Appoh 2:14:55, Perzzon 5:46:28] **vs S18**: S18 is ~110 m NE, reached from the white Business Office towers. |
@@ -241,6 +251,7 @@ Defends = linked in the 5 reviewed VODs (2026-12-08, with that day's 10). [data]
     Market lands at S15 (NE Market), not S7.
 - The three same-cashout chains were all right (both Defends at one station); only the station
   itself was wrong when it was. [data]
+- Review of 2026-12-16 (LostBoy High Rise Final 7:30:48, notBubbaa R2 0:17:02): 2 of 2 right, both S2 (zone only). No miss, but both runner-ups were `none` for "a second Open Office station" because S2's entry then said only "inside": the INFO DESK room and the blue roof are S2 too. notBubbaa's ✕ (1450, 2350) was ~25 m from S2's icon (placed from an assumed spot on the roof); LostBoy's was worked back from the icon (0 m, not a placing). S8 (~14 m from that ✕) was rightly ruled out as UDLR only. [you: 2026-12-16 answers; data]
 - Review of 2026-12-08 (10 "none" predictions made 2026-12-06, 7 right): [you: each line's VOD time]
   - Perzzon 5:29:40: guessed none at ~(3525, 2800) (Business Office SE edge by Construction),
     was **S17** (SW corner; its icon was added on 12-07, after the prediction). ✕ ~120 m off.

@@ -483,6 +483,10 @@ def map_scale(data, map_id):
 
 
 CHECK_M = 15  # an estimated spot this far (HUD metres) from the picked icon is worth a second look
+# Grid units per HUD metre from `station.py scale` and the score log (knowledge/README.md), for
+# maps with no distanceRefs: the old flat 12 made a 155 m pick on Kyoto (2.9) look like 38 m.
+KNOWN_UPM = {'Kyoto.webp': 2.9, 'Fortune Stadium.webp': 16.1, 'Las Vegas.webp': 13.1, 'SYS-HORIZON.webp': 15.3,
+             'Nozomi-Citadel.webp': 14, 'Seoul.webp': 12, 'Bernal.webp': 12}
 
 
 def cmd_set(key, t, station, why, data=None, runner_up=None, at=None):
@@ -512,7 +516,7 @@ def cmd_set(key, t, station, why, data=None, runner_up=None, at=None):
         # The nearest icon to the estimated spot: a pick far from it (or "none" right by one) is suspect.
         mp = data['maps'][d['map']]
         icons = [p for p in mp.get('pois', []) if p['type'] == 'cashout_station']
-        upm = map_scale(data, d['map']) or 12
+        upm = map_scale(data, d['map']) or KNOWN_UPM.get(d['map'], 12)
         near = min(icons, key=lambda p: math.dist(grid_xy(p), xy), default=None)
         if near:
             near_m = math.dist(grid_xy(near), xy) / upm
@@ -540,6 +544,17 @@ def cmd_apply(key, files):
     n = 0
     for f in files:
         for x in json.load(open(f)):
+            # "none" from an assumed anchor: the rule broken in all 6 misses of 2026-12-15, unless
+            # checks that don't lean on the anchor rule the icons out (all 4 misses of 2026-12-16
+            # were a right "none" forced onto an icon 28-155 m off).
+            player = x.get('player') or {}
+            checks = player.get('independent_checks') or []
+            if x.get('station', 'none') == 'none' and player.get('anchor_kind') != 'confirmed':
+                if not checks:
+                    print(f'{x["t"]}: skipped ("none" needs player.anchor_kind "confirmed" or '
+                          'player.independent_checks; else pick the nearest fitting icon, "none" as runner-up)')
+                    continue
+                x = {**x, 'why': x['why'] + ' [none from an assumed anchor: ' + '; '.join(map(str, checks)) + ']'}
             try:
                 cmd_set(key, x['t'], x.get('station', 'none'), x['why'], data, x.get('runner_up'), x.get('at'))
                 n += 1
@@ -558,7 +573,10 @@ def cmd_stale(maps):
     born = lambda pid: int(pid[:8], 36)  # ids start with the time they were made (the app's newId)
     n = 0
     for key, v in data['vods'].items():
+        variant = None
         for d in sorted(v.get('timestamps', []), key=lambda x: x['t']):
+            if d.get('text') == 'Start':
+                variant = ((d.get('match') or {}).get('variant') or '').lower().replace(' ', '_')
             p = d.get('predicted') or {}
             if d.get('tag') != 'cashout_defend' or d.get('link') or p.get('by') != 'claude' or not p.get('at'):
                 continue
@@ -568,7 +586,9 @@ def cmd_stale(maps):
             upm = map_scale(data, p['map']) or 12
             xy = (p['at']['x'], p['at']['y'])
             dist = lambda q: math.dist(grid_xy(q), xy) / upm
-            newer = [q for q in mp.get('pois', []) if q['type'] == 'cashout_station' and born(q['id']) > (p.get('made') or 0)]
+            # a variant's icon (moving platform, suspended structure) only exists in that variant
+            newer = [q for q in mp.get('pois', []) if q['type'] == 'cashout_station' and born(q['id']) > (p.get('made') or 0)
+                     and q.get('variant') in (None, variant)]
             near = min(newer, key=dist, default=None)
             if not near:
                 continue

@@ -26,7 +26,7 @@ First read `.claude/skills/tag-vod/conventions.md`, especially "What gets tagged
      `frames.py` (a small crop is enough) and read it. Map names are on the intro card and in the
      scoreboard's top-right corner.
    - **Gaps:** look for matches the draft missed. Long stretches with no row, or a row much longer
-     than a round (9 min; 20 min for a final), can hide two matches or a missed one. Look at a
+     than a round (9 min; 14 min for a final), can hide two matches or a missed one. Look at a
      `sheets.py` contact sheet of that stretch (`--every 20`, small thumbnails).
    - **Tournaments:** they run Round 1, Round 2 and a Final. Number them T1, T2, … and the rounds
      R1, R2, F. Not every tournament reaches the Final.

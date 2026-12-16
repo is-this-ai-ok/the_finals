@@ -1,6 +1,6 @@
 // Zero-dependency server for the Ape Squad map marker tool.
 // Serves the UI, the map images, and persists per-map data to data/map-data.json
-// and the drill list to data/drills.json.
+// the drill list to data/drills.json, and Claude's questions to data/questions.json.
 //   node app/server.js            -> http://localhost:5174
 //   PORT=8080 node app/server.js
 
@@ -19,6 +19,11 @@ const DATA_FILE = path.join(APP_DIR, 'data', 'map-data.json');
 // Drills being practiced, in priority order: { version, drills: [{ id: '001', name,
 // description, why, tags, subconscious? }] }. Drill icons on the map point at one by `drillId`.
 const DRILLS_FILE = path.join(APP_DIR, 'data', 'drills.json');
+// Claude's questions for the user, each with the VOD moments to look at: { version, questions:
+// [{ id, title, body, map?, points?: [{ x, y, label }], timestamps: [{ id, vod, t, label }],
+// predictions?: [{ vod, t }], answer, status: 'open' | 'answered' | 'complete', resolution? }] }.
+// Claude adds them; the user answers in the Questions tab.
+const QUESTIONS_FILE = path.join(APP_DIR, 'data', 'questions.json');
 // Photos attached to POIs / secondary icons (resized in the browser before upload).
 const PHOTO_DIR = path.join(APP_DIR, 'data', 'photos');
 const PHOTO_EXT = new Set(['.jpg', '.jpeg', '.png', '.webp']);
@@ -123,6 +128,14 @@ function readDrills() {
   }
 }
 
+function readQuestions() {
+  try {
+    return JSON.parse(fs.readFileSync(QUESTIONS_FILE, 'utf8'));
+  } catch {
+    return { version: 1, questions: [] };
+  }
+}
+
 function writeJsonAtomic(file, data) {
   fs.mkdirSync(path.dirname(file), { recursive: true });
   const tmp = file + '.tmp';
@@ -175,6 +188,7 @@ function withLock(fn) {
 const DOCS = {
   '/api/data': { read: readData, write: writeData, check: (d) => typeof d.maps === 'object' },
   '/api/drills': { read: readDrills, write: (d) => (writeJsonAtomic(DRILLS_FILE, d), noticeChanges()), check: (d) => Array.isArray(d.drills) },
+  '/api/questions': { read: readQuestions, write: (d) => (writeJsonAtomic(QUESTIONS_FILE, d), noticeChanges()), check: (d) => Array.isArray(d.questions) },
 };
 function patchDoc(doc, { rev, edits }) {
   if (!Array.isArray(edits)) throw new Error('missing "edits"');
@@ -279,7 +293,7 @@ function listCreators() {
     .filter((f) => path.extname(f).toLowerCase() === '.png')
     .map((f) => path.parse(f).name)
     .sort()
-    .map((id) => ({ id, name: id.split(/[-_]/).map((w) => w[0].toUpperCase() + w.slice(1)).join(' ') }));
+    .map((id) => ({ id, name: id.split(/[-_]/).filter(Boolean).map((w) => w[0].toUpperCase() + w.slice(1)).join(' ') }));
 }
 
 function buildConfig() {
@@ -300,10 +314,10 @@ function buildConfig() {
 const REPO_DIR = path.join(APP_DIR, '..');
 const BRANCH = 'main';
 const SYNC_PATHS = ['app/data', ':(glob)vod_review/*.txt'];
-const DATA_PATHS = ['app/data/map-data.json', 'app/data/drills.json'];
+const DATA_PATHS = ['app/data/map-data.json', 'app/data/drills.json', 'app/data/questions.json'];
 const HAS_GIT = fs.existsSync(path.join(REPO_DIR, '.git'));
 
-// Bumped whenever map-data.json or drills.json changes: a save from a tab, a pull,
+// Bumped whenever map-data.json, drills.json or questions.json changes: a save from a tab, a pull,
 // or a script (vod.py adding tags to a VOD). A tab polls it (api/rev) and gets the
 // data again when it moves, merging in what changed (see sync in app.js).
 let dataRev = 0;
@@ -315,7 +329,7 @@ const fileHash = (file) => {
   }
 };
 // The files as this server last saw them; hashed again only when stat says they changed.
-const watched = [DATA_FILE, DRILLS_FILE].map((file) => ({ file, stat: null, hash: fileHash(file) }));
+const watched = [DATA_FILE, DRILLS_FILE, QUESTIONS_FILE].map((file) => ({ file, stat: null, hash: fileHash(file) }));
 function noticeChanges() {
   for (const w of watched) {
     const st = fs.statSync(w.file, { throwIfNoEntry: false });
@@ -366,7 +380,7 @@ async function pullRebase() {
     throw Object.assign(new Error("Couldn't merge with the changes on GitHub: the iPhone and this Mac changed the same thing. This Mac's changes are committed here but not pushed."), { merge: true });
   }
   if (!remoteData) return false;
-  for (const f of DATA_PATHS) JSON.parse(fs.readFileSync(path.join(REPO_DIR, f), 'utf8')); // a merge mustn't break them
+  for (const f of DATA_PATHS) if (fs.existsSync(path.join(REPO_DIR, f))) JSON.parse(fs.readFileSync(path.join(REPO_DIR, f), 'utf8')); // a merge mustn't break them
   noticeChanges();
   writeVodTxts(readData().vods || {});
   return true;
