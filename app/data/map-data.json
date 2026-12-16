@@ -1592,7 +1592,8 @@
           "gridPos": {
             "x": 2852.9,
             "y": 1625.5
-          }
+          },
+          "variant": "suspended_structures"
         }
       ],
       "imageSize": {
@@ -14148,6 +14149,32 @@
             "x": 517.1,
             "y": 3741.4
           }
+        },
+        {
+          "id": "mxp9py29mbgal",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2091.8,
+            "y": 3195.3
+          },
+          "children": [],
+          "gridPos": {
+            "x": 3195.3,
+            "y": 2091.8
+          }
+        },
+        {
+          "id": "mxp9s3w1udv5n",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 3731.6,
+            "y": 1989.5
+          },
+          "children": [],
+          "gridPos": {
+            "x": 1989.5,
+            "y": 3731.6
+          }
         }
       ],
       "imageSize": {
@@ -24894,6 +24921,20 @@
             "y": 930.6
           },
           "variant": "moving_platforms"
+        },
+        {
+          "id": "mxpabmlsr80ia",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 554.3,
+            "y": 309.7
+          },
+          "children": [],
+          "gridPos": {
+            "x": 615.3,
+            "y": 817
+          },
+          "variant": "moving_platforms"
         }
       ],
       "distanceRefs": [],
@@ -34693,7 +34734,7 @@
       "authorUrl": "https://www.youtube.com/@lycommit",
       "creator": "lycommit",
       "duration": 42899.6,
-      "map": "Seoul.webp",
+      "map": "Skyway Stadium.webp",
       "timestamps": [
         {
           "id": "mx5mex5700gbc",
@@ -38788,7 +38829,6 @@
           "t": 14128,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Skyway Stadium.webp",
           "end": 14147,
           "why": "stolen",
           "predicted": {
@@ -38801,7 +38841,25 @@
               "x": 2200,
               "y": 1790
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              14128
+            ],
+            "note": "03:55:28 player location x 1384, y 2080 facing west (278°) on the first floor of open office"
+          },
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mwb4zi1j9xkpo"
+          },
+          "photos": [
+            "mxpce6zqbyt98.jpg"
+          ]
         },
         {
           "id": "mx79brwg30710d2",
@@ -38894,7 +38952,6 @@
           "t": 14276,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Skyway Stadium.webp",
           "end": 14348,
           "why": "until finish",
           "predicted": {
@@ -38908,6 +38965,10 @@
               "x": 2330,
               "y": 1720
             }
+          },
+          "link": {
+            "map": "Skyway Stadium.webp",
+            "poi": "mwbkz8n12f381"
           }
         },
         {
@@ -42655,7 +42716,19 @@
           "t": 25945,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Bernal.webp"
+          "map": "Bernal.webp",
+          "predicted": {
+            "map": "Bernal.webp",
+            "poi": "mwv6867h3ax3b",
+            "why": "likely. No Bernal spawn photos to compare (none linked with photos). On the ground at +1 s (lycommit, Light): sandy plaza with cypresses and palms, low plaster walls, a white arched building with blue window frames, a tall blue (Hotels) wall to the right. Compass at +3.5 s (8:56) ~310° (W and N both on the tape): VAULT 2 97 m (+1 s) / 86 m (+3.5 s) just right of centre; at +5 s B 42 m ahead-right and high (~+40°, ~355°); A 112 m pinned left (distance only). B = S13: at +44 s the box is carried toward the CASHOUT B marker (46 m) across Hotels' blue roofs and the Defend at S13 starts at +51 s. S13 at 42 m, bearing ~355 puts the spot at ~(2885, 2937), 6 m from sp8 (sp8: S13 44 m @347 at 11.6 u/m, 39 m at 13); A fits S21 (113 m @184, behind-left). Unresolved: the vault (reached ~+15 s on Town Center's terracotta roofs with gas tanks, a red THE FINALS wall) should be a Town Center vault, which from sp8 is ~96–117 m but at ~250–277°, 40–65° left of where the screen puts it. Runner-up sp5 (16 m E of sp8; S13 34 m @323).",
+            "by": "claude",
+            "made": 1797376162497,
+            "runnerUp": "mwv6867hnkj9m",
+            "at": {
+              "x": 2885,
+              "y": 2937
+            }
+          }
         },
         {
           "id": "mx79brwg600e154",
@@ -47356,7 +47429,7 @@
       "author": "Perzzon",
       "authorUrl": "https://www.twitch.tv/perzzon",
       "creator": "perzzon",
-      "map": "Fortune Stadium.webp",
+      "map": "SYS-HORIZON.webp",
       "duration": 28989.8,
       "timestamps": [
         {
@@ -47540,7 +47613,19 @@
           "t": 686,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Bernal.webp"
+          "map": "Bernal.webp",
+          "predicted": {
+            "map": "Bernal.webp",
+            "poi": "mw8z9sev2hhi2",
+            "why": "likely. On the ground at 9:28 (+0.3 s) in Small Park: green-and-white buildings with big white THE FINALS lettering ahead, white flower beds. Compass ~66° (E 24° right of centre). A 20 m pinned at the top edge (overhead / behind-right) = S10, the hanging green box of Suspended Structures (first Defend, +43 s): sp1 is 13 m horizontally from it @135°, which with the box's height gives ~20 m. VAULT 1 72 m ahead-left (~54°): sp1 has vaults at 69 m @61° and 66 m @39°. sp40 (20 m from S10, @50°) would show A ahead on screen rather than pinned, and its vaults are 43 m @128° / 87 m @50°. No user photos of Bernal spawns; sp1 is linked twice before (lycommit 5:04:50 start, 5:26:50).",
+            "by": "claude",
+            "made": 1797376162703,
+            "runnerUp": "mwv6867i50w0c",
+            "at": {
+              "x": 352,
+              "y": 2853
+            }
+          }
         },
         {
           "id": "mx796bn9012d3ec",
@@ -48381,8 +48466,6 @@
           "id": "mx5ngv2c0331ac8",
           "t": 3826,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fortune Stadium.webp",
           "predicted": {
             "map": "Fortune Stadium.webp",
             "poi": "mwk6fmk33wred",
@@ -48394,7 +48477,20 @@
               "x": 700,
               "y": 2060
             }
-          }
+          },
+          "howFound": {
+            "moments": [
+              3824.6
+            ],
+            "note": "01:03:44 "
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwk6fmk33wred"
+          },
+          "photos": [
+            "mxp9ypolu0t98.jpg"
+          ]
         },
         {
           "id": "mx796bn9065a12a",
@@ -48417,8 +48513,6 @@
           "id": "mx5ngv2c0354eb0",
           "t": 3877,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fortune Stadium.webp",
           "predicted": {
             "map": "Fortune Stadium.webp",
             "poi": "mwv686rzxxhe9",
@@ -48430,7 +48524,20 @@
               "x": 3236,
               "y": 2380
             }
-          }
+          },
+          "howFound": {
+            "moments": [
+              3877.8
+            ],
+            "note": "01:04:37 "
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwv686rzxxhe9"
+          },
+          "photos": [
+            "mxp9zdo5zohj2.jpg"
+          ]
         },
         {
           "id": "mx796bn90672264",
@@ -50322,7 +50429,6 @@
           "t": 9184,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "SYS-HORIZON.webp",
           "end": 9314,
           "why": "complete",
           "predicted": {
@@ -50336,6 +50442,10 @@
               "x": 445,
               "y": 2520
             }
+          },
+          "link": {
+            "map": "SYS-HORIZON.webp",
+            "poi": "mxgdxe3vlx5ms"
           }
         },
         {
@@ -50428,7 +50538,6 @@
           "t": 9549,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "SYS-HORIZON.webp",
           "end": 9578,
           "why": "stolen",
           "predicted": {
@@ -50442,6 +50551,10 @@
               "x": 850,
               "y": 1320
             }
+          },
+          "link": {
+            "map": "SYS-HORIZON.webp",
+            "poi": "mxh8w8o4rkzg1"
           }
         },
         {
@@ -52311,8 +52424,6 @@
           "id": "mx5ngv2c1634a48",
           "t": 15862,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Nozomi-Citadel.webp",
           "predicted": {
             "map": "Nozomi-Citadel.webp",
             "poi": "mwo3lskrur9qh",
@@ -52324,7 +52435,20 @@
               "x": 540,
               "y": 3850
             }
-          }
+          },
+          "howFound": {
+            "moments": [
+              15862.2
+            ],
+            "note": "04:24:22 "
+          },
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo3lskrur9qh"
+          },
+          "photos": [
+            "mxp9zz4sq49v3.jpg"
+          ]
         },
         {
           "id": "mx796bn9310975d",
@@ -52520,8 +52644,6 @@
           "id": "mx796bn932339dc",
           "t": 16272,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Nozomi-Citadel.webp",
           "predicted": {
             "map": "Nozomi-Citadel.webp",
             "poi": "mwv686hfuytl2",
@@ -52533,7 +52655,20 @@
               "x": 2850,
               "y": 1660
             }
-          }
+          },
+          "howFound": {
+            "moments": [
+              16272.7
+            ],
+            "note": "04:31:12 "
+          },
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwv686hfuytl2"
+          },
+          "photos": [
+            "mxpa0uqp3o6uj.jpg"
+          ]
         },
         {
           "id": "mx796bn93247685",
@@ -54278,8 +54413,35 @@
           "id": "mx5ngv2c23915bd",
           "t": 22782,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Monaco.webp"
+          "predicted": {
+            "map": "Monaco.webp",
+            "poi": null,
+            "why": "likely. First frame on the ground (9:27, +0–1 s): A 29 m pinned top-left (behind), VAULT 1 76 m ahead-left with the compass at ~171°, B 161 m pinned right (behind). Fitted A = S24 (the first Defend, +44 s), B = S19 (the second Defend) and the vault at (4305, 1071) (opened at +13 s, ~6 m/s run: 72→62→40 m by +6 s): all three distances meet at ~(4070, 1900), the vault bearing ~163° matching the screen, S24 at ~27° (behind-left) and S19 at ~304° (behind-right) matching the pinned markers. Spawn 5 is ~23 m N of the spot but puts that vault at 93–112 m (read 76) at any scale 10–12, even allowing for S24/S19 being suspended; so a new spawn on the street S of Pocket Park, by a cream villa with a lamp post and a yellow kerb.",
+            "by": "claude",
+            "made": 1797373570082,
+            "runnerUp": "mwv686y6ph4n6",
+            "at": {
+              "x": 4070,
+              "y": 1900
+            }
+          },
+          "howFound": {
+            "clues": [
+              "drop",
+              "compass"
+            ],
+            "moments": [
+              22781.3
+            ],
+            "note": "06:19:41 "
+          },
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwv686y6ph4n6"
+          },
+          "photos": [
+            "mxpa29yosjqhq.jpg"
+          ]
         },
         {
           "id": "mx796bn9437e2f8",
@@ -56108,7 +56270,7 @@
           },
           "link": {
             "map": "Kyoto.webp",
-            "poi": "mxgd8t7f6q9cz"
+            "poi": "mxp89que9x7vs"
           },
           "photos": [
             "mxoyyzcv718ug.jpg"
@@ -56331,7 +56493,7 @@
       "author": "Appoh",
       "authorUrl": "https://www.twitch.tv/appoh",
       "creator": "appoh",
-      "map": "Kyoto.webp",
+      "map": "Bernal.webp",
       "duration": 25720,
       "timestamps": [
         {
@@ -60608,16 +60770,18 @@
               "landmark"
             ],
             "moments": [
+              15131.2,
               15187
             ],
-            "note": "04:13:07 player location x 535, y 879 facing south slight east (164°)"
+            "note": "04:13:07 player location x 535, y 879 facing south slight east (164°)\n04:12:11 player location x 611, y 821 facing south slight east (150°)"
           },
           "link": {
             "map": "Kyoto.webp",
-            "poi": "mxgdjpb6sx5mz"
+            "poi": "mxpabmlsr80ia"
           },
           "photos": [
-            "mxp7qp111ws51.jpg"
+            "mxp7qp111ws51.jpg",
+            "mxpac0g1sdmm0.jpg"
           ]
         },
         {
@@ -63980,7 +64144,7 @@
       "author": "impieux",
       "authorUrl": "https://www.twitch.tv/impieux",
       "creator": "impieux",
-      "map": "Las Vegas.webp",
+      "map": "SYS-HORIZON.webp",
       "duration": 26425.3,
       "timestamps": [
         {
@@ -64699,7 +64863,6 @@
           "t": 2645,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "SYS-HORIZON.webp",
           "end": 2775,
           "why": "complete",
           "predicted": {
@@ -64712,6 +64875,10 @@
               "x": 377,
               "y": 2490
             }
+          },
+          "link": {
+            "map": "SYS-HORIZON.webp",
+            "poi": "mxgdxe3vlx5ms"
           }
         },
         {
@@ -64760,7 +64927,6 @@
           "t": 2918,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "SYS-HORIZON.webp",
           "end": 2939,
           "why": "complete",
           "predicted": {
@@ -64774,7 +64940,25 @@
               "x": 448,
               "y": 4290
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              2918.9
+            ],
+            "note": "00:48:38 player location x 281, y 4618 facing south east (142°)"
+          },
+          "link": {
+            "map": "SYS-HORIZON.webp",
+            "poi": "mxp8o3h1olnwu"
+          },
+          "photos": [
+            "mxp9v79vf9dhw.jpg"
+          ]
         },
         {
           "id": "mx9pn2sp0698112",
@@ -64830,7 +65014,6 @@
           "t": 3079,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "SYS-HORIZON.webp",
           "end": 3135,
           "why": "match finish",
           "predicted": {
@@ -64844,6 +65027,10 @@
               "x": 790,
               "y": 1318
             }
+          },
+          "link": {
+            "map": "SYS-HORIZON.webp",
+            "poi": "mxh8w8o4rkzg1"
           }
         },
         {
@@ -64984,7 +65171,6 @@
           "t": 3760,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "SYS-HORIZON.webp",
           "end": 3825,
           "why": "match finish",
           "predicted": {
@@ -64997,6 +65183,10 @@
               "x": 1150,
               "y": 1420
             }
+          },
+          "link": {
+            "map": "SYS-HORIZON.webp",
+            "poi": "mxh8w8o4rkzg1"
           }
         },
         {
@@ -65156,7 +65346,6 @@
           "t": 4170,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "SYS-HORIZON.webp",
           "end": 4230,
           "why": "stolen",
           "predicted": {
@@ -65170,6 +65359,10 @@
               "x": 430,
               "y": 2540
             }
+          },
+          "link": {
+            "map": "SYS-HORIZON.webp",
+            "poi": "mxgdxe3vlx5ms"
           }
         },
         {
@@ -65194,7 +65387,6 @@
           "t": 4281,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "SYS-HORIZON.webp",
           "end": 4290,
           "why": "complete",
           "predicted": {
@@ -65208,6 +65400,10 @@
               "x": 430,
               "y": 2540
             }
+          },
+          "link": {
+            "map": "SYS-HORIZON.webp",
+            "poi": "mxgdxe3vlx5ms"
           }
         },
         {
@@ -68042,7 +68238,19 @@
           "t": 12729,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Galaxy Estates.webp"
+          "map": "Galaxy Estates.webp",
+          "predicted": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mx9uum0nfeyy4",
+            "why": "likely. 3:32:09 is the KNOCKOUT ROUND 2 scoreboard; on the ground at ~+2.5 s (9:27) in Astral Port's terminal hall: orange carpet with a curving white lane, an orange counter, an orange 'A1' painted by a doorway; the same orange-carpet terminal as the user's sp13 photos (carnifex 1:44:03, impieux 5:11:44). At 9:26 compass ~51° (NE): A 180 m, VAULT 1 93 m, B 239 m, VAULT 2 233 m, all ahead within ~+30° (opened vault 1 at +14 s). sp13 at 10.4 u/m (Galaxy reads ~15-20 % short of 8.8): S23 196 m @49°, vault (6) 104 m @57°, S13 224 m @70°, vault (5) 224 m @81°: all within 10-20 m and bearings fit; the free fit lands ~10 m E of sp13. sp8 / sp12 fit worse (vault 1 at 132 m or 78 m @73°). sp13 is already the actual spawn of three Galaxy match starts; no station linked before our wipe at +59 s, so A/B identities are guesses.",
+            "by": "claude",
+            "made": 1797376162600,
+            "runnerUp": "mx9uugyci5c7e",
+            "at": {
+              "x": 1750,
+              "y": 1500
+            }
+          }
         },
         {
           "id": "mx9pn2sp361de48",
@@ -68074,7 +68282,19 @@
           "t": 12814,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Galaxy Estates.webp"
+          "map": "Galaxy Estates.webp",
+          "predicted": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mx9uwuajikma4",
+            "why": "likely. Respawn: the materialising view at 8:04 (-0.5 s) already shows CASHOUT STATION B 83 m ahead; on the ground at 8:03 in an Orbit Homes backyard (wooden deck, white patio table, string lights, a porthole door, white fences, big orange 'FINALS' lettering on the wall to the left = the east road's lettering). Compass ~8° (N): B 80 -> 74 m ahead slightly right (~+5-10°), A ($8000 cashout) 138 -> 135 m ahead-left (~-35°). B = S1 (stolen at +73 s): sp24 puts S1 at 73 m @16° (10.4 u/m; 87 m at 8.8) and S23 at 144 m @327° for A; map.md already notes 'S1 reached heading N from sp24' from this match (impieux 3:34:47). Runner-up sp5 weak (S1 at 132 m @18°, same bearing only).",
+            "by": "claude",
+            "made": 1797376162601,
+            "runnerUp": "mwr2yyl76okq2",
+            "at": {
+              "x": 4090,
+              "y": 1490
+            }
+          }
         },
         {
           "id": "mx9pn2sp3659b71",
@@ -72543,7 +72763,7 @@
       "author": "carnifexGG",
       "authorUrl": "https://www.twitch.tv/carnifexgg",
       "creator": "carnifexgg",
-      "map": "Kyoto.webp",
+      "map": "SYS-HORIZON.webp",
       "duration": 25443.7,
       "timestamps": [
         {
@@ -74466,8 +74686,31 @@
           "id": "mx9psgge168e13f",
           "t": 6241,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Galaxy Estates.webp"
+          "predicted": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mx9uum0nfeyy4",
+            "why": "likely. On the ground at +2.5 s (13:58) inside the orange-carpet terminal hall with departure boards on the left wall and an orange counter: the same hall as the user's photo of sp13 (impieux 5:11:44, also Galaxy start). Compass E (90°): VAULT 1 165 m dead ahead, A 171 m ahead-right (~+26°, FOV ~130) = S10 (the first Defend, +70 s), a third marker 93 m pinned left. sp13 puts S10 at 197 m @118° and a vault (3447, 1592) at 200 m @86°: both bearings fit and both distances off by the same factor (~1.18, i.e. scale ~10.4 not 8.8). sp12 (35 m SE) fits worse (S10 207 m @129°, vault 186 m @98°).",
+            "by": "claude",
+            "made": 1797373570185,
+            "runnerUp": "mx9uugyci5c7e",
+            "at": {
+              "x": 1720,
+              "y": 1500
+            }
+          },
+          "howFound": {
+            "moments": [
+              6243
+            ],
+            "note": "01:44:03 "
+          },
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mx9uum0nfeyy4"
+          },
+          "photos": [
+            "mxp9xtojcp7d5.jpg"
+          ]
         },
         {
           "id": "mx9psgge1693946",
@@ -76013,7 +76256,6 @@
           "t": 11904,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "SYS-HORIZON.webp",
           "end": 12006,
           "why": "stolen",
           "predicted": {
@@ -76026,6 +76268,10 @@
               "x": 949,
               "y": 1417
             }
+          },
+          "link": {
+            "map": "SYS-HORIZON.webp",
+            "poi": "mxh8w8o4rkzg1"
           }
         },
         {
@@ -77408,7 +77654,6 @@
           "t": 16878,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "SYS-HORIZON.webp",
           "end": 17006,
           "why": "complete",
           "predicted": {
@@ -77422,6 +77667,10 @@
               "x": 425,
               "y": 2445
             }
+          },
+          "link": {
+            "map": "SYS-HORIZON.webp",
+            "poi": "mxgdxe3vlx5ms"
           }
         },
         {
@@ -77461,7 +77710,6 @@
           "t": 17022,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "SYS-HORIZON.webp",
           "end": 17152,
           "why": "complete",
           "predicted": {
@@ -77475,7 +77723,25 @@
               "x": 3055,
               "y": 2040
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              17032.7
+            ],
+            "note": "04:43:52 player location x 3218, y 2288 facing north west (314°)"
+          },
+          "link": {
+            "map": "SYS-HORIZON.webp",
+            "poi": "mxp9py29mbgal"
+          },
+          "photos": [
+            "mxp9qkyphdbsm.jpg"
+          ]
         },
         {
           "id": "mx9psgge429d9a7",
@@ -77632,7 +77898,6 @@
           "t": 17696,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "SYS-HORIZON.webp",
           "end": 17824,
           "why": "complete",
           "predicted": {
@@ -77646,7 +77911,25 @@
               "x": 1980,
               "y": 3790
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              17708.9
+            ],
+            "note": "04:55:08 player location x 2169, y 3667 facing north slight west (345°)"
+          },
+          "link": {
+            "map": "SYS-HORIZON.webp",
+            "poi": "mxp9s3w1udv5n"
+          },
+          "photos": [
+            "mxp9s8aiuek2q.jpg"
+          ]
         },
         {
           "id": "mx9psgge4462ef1",
@@ -77742,7 +78025,6 @@
           "t": 18139,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "SYS-HORIZON.webp",
           "end": 18260,
           "why": "complete",
           "predicted": {
@@ -77756,6 +78038,10 @@
               "x": 3280,
               "y": 1950
             }
+          },
+          "link": {
+            "map": "SYS-HORIZON.webp",
+            "poi": "mxp9py29mbgal"
           }
         },
         {
@@ -77803,7 +78089,6 @@
           "t": 18319,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "SYS-HORIZON.webp",
           "end": 18360,
           "why": "stolen",
           "predicted": {
@@ -77816,6 +78101,10 @@
               "x": 638,
               "y": 2529
             }
+          },
+          "link": {
+            "map": "SYS-HORIZON.webp",
+            "poi": "mxgdxe3vlx5ms"
           }
         },
         {
@@ -77848,7 +78137,6 @@
           "t": 18391,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "SYS-HORIZON.webp",
           "end": 18439,
           "why": "complete",
           "predicted": {
@@ -77861,6 +78149,10 @@
               "x": 638,
               "y": 2529
             }
+          },
+          "link": {
+            "map": "SYS-HORIZON.webp",
+            "poi": "mxgdxe3vlx5ms"
           }
         },
         {
@@ -84875,7 +85167,19 @@
           "t": 1655,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Nozomi-Citadel.webp"
+          "map": "Nozomi-Citadel.webp",
+          "predicted": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo3lskrur9qh",
+            "why": "likely. Photo match: the first frame on the ground (13:57, +0.5 s) is the same alley as the user's sp3 photo (Perzzon 4:24:22, also a match start): white awning wall on the left, a white ledge on the right, the corrugated building with yellow/orange square signs, VAULT 1 straight down the alley; then the same route (zipline down heading SE at +6 s, white VAIIYA offices with an '03' wall number, Team Opened Vault at +12 s; Perzzon's at +11 s). Markers: compass ~145 (S label 35 deg right of centre at 13:54), VAULT 1 93 m ahead, A ahead slightly left (~161 m at +8 s, so ~210 m at the spawn), B 68 m pinned left (behind-left). A = S11, B = S2 (the same letters at the 0:28:30 respawn fit them too): from sp3 S2 is 64 m @65 (off-screen left), S11 218 m @134 (ahead). sp29 (11 m W, the twin) gives S2 75 m @67, S11 225 m @132: a bit worse on B; sp3 is also the icon both linked starts here used. The vault reading (93 m) fits no vault from either within 20 m (nearest on that line (711, 3089) 52 m @173): a vault reading is a weak check.",
+            "by": "claude",
+            "made": 1797376162388,
+            "runnerUp": "mwv686hf486jz",
+            "at": {
+              "x": 616,
+              "y": 3824
+            }
+          }
         },
         {
           "id": "mxhbqtsm041f236",
@@ -84898,7 +85202,19 @@
           "t": 1710,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Nozomi-Citadel.webp"
+          "map": "Nozomi-Citadel.webp",
+          "predicted": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwv686hfk1mze",
+            "why": "likely. Team-wipe respawn (TEAM RESPAWNING IN 3 at 0:28:28, on the ground at +2.3 s, 13:01) inside a white VAIIYA lobby: 'LEVEL 01' on the wall, a stair rail on the left, glass doors ahead, an E ATTACH zipline. Compass N ~38 deg left of centre (heading ~38): the enemy's CASH BOX 101 m ahead-left, B 107 m just left of it (CASHOUT $25,000: the orange team is cashing out at B, which we steal at +54 s), A 177 m pinned right; by 12:59 out on a street with a crosswalk, B ~13 deg. With B = S2 and A = S11 (the same letters as at the match start): the spot where S2 reads 105 m at ~20 deg and S11 177 m is ~(930, 2950) (scale 13), 6 m from sp27 (Connection Center): S2 100-119 m @22, S11 162-191 m @123. sp32 (793, 3116), ~20 m SW: S2 90-106 m @30, S11 176-209 m @126, fits within the margin too, but the user's sp32 photo (MatoTM 2:38:05) is an outdoor white plaza, not an indoor lobby.",
+            "by": "claude",
+            "made": 1797376162388,
+            "runnerUp": "mxbafcn66b5qo",
+            "at": {
+              "x": 930,
+              "y": 2950
+            }
+          }
         },
         {
           "id": "mxhbqtsm044f902",
@@ -87372,7 +87688,6 @@
           "t": 11148,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "SYS-HORIZON.webp",
           "end": 11179,
           "why": "stolen",
           "predicted": {
@@ -87386,6 +87701,10 @@
               "x": 439,
               "y": 2499
             }
+          },
+          "link": {
+            "map": "SYS-HORIZON.webp",
+            "poi": "mxgdxe3vlx5ms"
           }
         },
         {
@@ -87410,7 +87729,6 @@
           "t": 11220,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "SYS-HORIZON.webp",
           "end": 11278,
           "why": "complete",
           "predicted": {
@@ -87424,6 +87742,10 @@
               "x": 439,
               "y": 2499
             }
+          },
+          "link": {
+            "map": "SYS-HORIZON.webp",
+            "poi": "mxgdxe3vlx5ms"
           }
         },
         {
@@ -87715,7 +88037,6 @@
           "t": 12180,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "SYS-HORIZON.webp",
           "end": 12223,
           "why": "stolen",
           "predicted": {
@@ -87729,7 +88050,25 @@
               "x": 2307,
               "y": 2554
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              12176.2
+            ],
+            "note": "03:22:56 player location x 706, y 3655 facing west slight north (299°)\ninside the campus building"
+          },
+          "link": {
+            "map": "SYS-HORIZON.webp",
+            "poi": "mxp8r66f1wokb"
+          },
+          "photos": [
+            "mxp9nxxwo0b0f.jpg"
+          ]
         },
         {
           "id": "mxhbqtsm3118dbd",
@@ -87776,7 +88115,6 @@
           "t": 12295,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "SYS-HORIZON.webp",
           "end": 12300,
           "why": "complete (scoreboard; ends the Final)",
           "predicted": {
@@ -87790,6 +88128,10 @@
               "x": 2307,
               "y": 2554
             }
+          },
+          "link": {
+            "map": "SYS-HORIZON.webp",
+            "poi": "mxp8r66f1wokb"
           }
         },
         {
@@ -97199,6 +97541,63 @@
         }
       ],
       "shortCreated": "2026-12-10"
+    },
+    {
+      "id": "mxpcyqmqqwqzy",
+      "title": "Defensive position at Seoul Cashout Station 2",
+      "map": "Seoul.webp",
+      "poi": "mxgcwiy25co1n",
+      "made": "2026-12-15",
+      "items": [
+        {
+          "id": "mxpd0k2d1j5x5",
+          "kind": "clip",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 10235.6,
+          "end": 10253.3,
+          "text": "outcome of blowing up the ceiling from station to roof. direct damage to enemy stealing the station even at the roof"
+        },
+        {
+          "id": "mxpd28kilevww",
+          "kind": "clip",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 10134.5,
+          "end": 10138.5,
+          "text": "defense set up 1: breaking the ceiling"
+        },
+        {
+          "id": "mxpd2w08e29ob",
+          "kind": "clip",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 10141.7,
+          "end": 10148.1,
+          "text": "defense set up 1: breaking the ceiling"
+        },
+        {
+          "id": "mxpd4gcm5qh9o",
+          "kind": "clip",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 10147.1,
+          "end": 10158.9,
+          "text": "defense set up 2: go to the roof with the hospital view"
+        },
+        {
+          "id": "mxpd4z2c60dio",
+          "kind": "clip",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 10160.5,
+          "end": 10166.1,
+          "text": "defense set up 1: breaking the ceiling"
+        },
+        {
+          "id": "mxpd600rflhtl",
+          "kind": "clip",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 10173.8,
+          "end": 10178.6,
+          "text": "outcome from 2: enemy from hospital"
+        }
+      ]
     }
   ]
 }
