@@ -44,7 +44,8 @@ already on YouTube unasked.
   `music: <track> by Embark Studios`, the track from the spec's `musicNote` (001: "The
   World's Greatest Game Show 2 (PRIME TIME Edition)", 002: "Here We Go (PRIME TIME
   Edition)");
-  last line `#THEFINALS #Shorts`.
+  last line `#THEFINALS #ReachTheFinals #Shorts` (#reachthefinals on every Short from 009,
+  the user's ask).
 - **Tags** (≤ 500 chars, counted the YouTube way: +2 for a tag with spaces, +1 per
   comma): THE FINALS, The Finals tips/positioning/guide/beginner/cashout, cashout
   defense, defend cashout, the map, the zone, a key idea or two (roof, zipline, jump
@@ -55,7 +56,7 @@ already on YouTube unasked.
   "Cashout <defense|attack> at <Zone> on <Map>:" and the lesson in a sentence, the
   question "What's your advice for low-rank players?", and `Clips: <creator>
   (<TikTok @handle>), … · Map: Ape Squad (apesquad.org/maps)`, creators in order of
-  appearance. Hashtags (five): `#thefinals #thefinalstips #thefinalsgame #<map, no spaces> #fpstips`.
+  appearance. Hashtags (six): `#thefinals #reachthefinals #thefinalstips #thefinalsgame #<map, no spaces> #fpstips`.
 
 **Handles: each platform gets the creator's handle on that platform** (the user's ask,
 006): YouTube rows link the creator's YouTube channel, TikTok captions tag their TikTok
