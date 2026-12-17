@@ -116355,12 +116355,21 @@
       "made": "2026-12-15",
       "items": [
         {
+          "id": "mxqz446wpf405",
+          "kind": "scene",
+          "text": "short begins with the Seoul map zooming into station 2.\nsimilar to how other shorts started. the length of this scene depends on the voiceover",
+          "edited": "2026-12-17T03:06:11.256Z",
+          "say": "How do top players defend this cashout in Seoul, Apartments?"
+        },
+        {
           "id": "mxqo1z9htsezx",
           "kind": "clip",
           "file": "2026-12-07_twitch_2952256378.mp4",
           "t": 30036.8,
           "end": 30039,
-          "text": "showing where the station is. player is moving to the station. \nfreeze the screen at the last frame\nnoticeable landmarks"
+          "text": "showing where the station is. player is moving to the station. ",
+          "say": "This station is across from the Hospital.",
+          "edited": "2026-12-17T05:02:22.757Z"
         },
         {
           "id": "mxqp5s2ucoa4q",
@@ -116432,12 +116441,13 @@
             639,
             0,
             864
-          ]
+          ],
+          "say": "Look for the jump pad and the big Korean sign."
         },
         {
           "id": "mxqoxm6dkqec9",
           "kind": "map",
-          "text": "",
+          "text": "needs to be zoomed out a bit. need to be able to see more of the map",
           "marks": [
             {
               "id": "mxqphujzkfsp6",
@@ -116483,19 +116493,10 @@
                 776
               ],
               "color": "#ff2d9b"
-            },
-            {
-              "id": "mxqpiihfd99k8",
-              "type": "ring",
-              "c": [
-                -134,
-                930
-              ],
-              "rx": 30,
-              "ry": 30,
-              "color": "#f5c518"
             }
-          ]
+          ],
+          "edited": "2026-12-17T03:07:46.885Z",
+          "say": "Here's that view on the map."
         },
         {
           "id": "mxqoisbldmutk",
@@ -116503,157 +116504,47 @@
           "file": "2026-12-01_yt_bZsmUqUAiNw",
           "t": 41372.5,
           "end": 41377.9,
-          "text": "show where the station is located at"
+          "text": "show where the station is located at",
+          "say": "Here is another view",
+          "skip": true,
+          "edited": "2026-12-17T03:46:07.187Z"
         },
         {
-          "id": "mxqpqo582o3jl",
-          "kind": "map",
-          "text": "",
-          "marks": [
-            {
-              "id": "mxqpqs6g0uc3x",
-              "type": "route",
-              "pts": [
-                [
-                  247,
-                  148
-                ],
-                [
-                  249,
-                  395
-                ],
-                [
-                  383,
-                  463
-                ],
-                [
-                  -37,
-                  801
-                ]
-              ],
-              "color": "#ff2d9b"
-            }
-          ]
+          "id": "mxqzcc99u1ey8",
+          "kind": "scene",
+          "text": "in the middle of the screen, show carnifexgg's logo and id + commit's logo and id.\nthe script will be something along the lines of \n\"lets see what carnifex and commit do to defend this cashout\"\n\nuse clip 5 as the background video. show the logo and name so that its clearly visible but the background video is also vaguely visible.",
+          "edited": "2026-12-17T05:05:46.294Z",
+          "say": "Now let's look at what carnifex and commit do to set up their defense."
         },
         {
           "id": "mxpd4gcm5qh9o",
           "kind": "clip",
           "file": "2026-12-04_twitch_2948777350.mp4",
           "t": 10147.1,
-          "end": 10158.9,
-          "text": "defense set up 2: go to the roof with the hospital view"
+          "end": 10157.9,
+          "text": "defense set up 2: go to the roof with the hospital view\n\nI want to highlight 2 points from this shorts.\n1. Get to the roof\n2. Open above cash\nfor each scene related to the point, I want the line of text to be highlighted while the other is dimmed down.\nclip 8 & 9 are for item 1\nclip 10 to 15 are for item 2",
+          "edited": "2026-12-17T03:47:01.105Z",
+          "say": "Point one: get to the roof. Carnifex takes the stairs next to the room and gets to the roof."
         },
         {
           "id": "mxqomg6st1ryv",
           "kind": "clip",
           "file": "2026-12-01_yt_bZsmUqUAiNw",
           "t": 41446.6,
-          "end": 41461.3,
-          "text": "another way for defense set up 2"
+          "end": 41448.1,
+          "text": "another way for defense set up 2",
+          "edited": "2026-12-17T03:49:52.164Z",
+          "say": "(silent)"
         },
         {
-          "id": "mxpd28kilevww",
-          "kind": "clip",
-          "file": "2026-12-04_twitch_2948777350.mp4",
-          "t": 10134.5,
-          "end": 10138.5,
-          "text": "defense set up 1: breaking the ceiling"
-        },
-        {
-          "id": "mxpd2w08e29ob",
-          "kind": "clip",
-          "file": "2026-12-04_twitch_2948777350.mp4",
-          "t": 10141.7,
-          "end": 10148.1,
-          "text": "defense set up 1: breaking the ceiling"
-        },
-        {
-          "id": "mxpd4z2c60dio",
-          "kind": "clip",
-          "file": "2026-12-04_twitch_2948777350.mp4",
-          "t": 10160.5,
-          "end": 10166.1,
-          "text": "defense set up 1: breaking the ceiling"
-        },
-        {
-          "id": "mxqo8na32iyaa",
-          "kind": "clip",
-          "file": "2026-12-04_twitch_2948777350.mp4",
-          "t": 9551,
-          "end": 9554,
-          "text": "defense set up 1: breaking the ceiling"
-        },
-        {
-          "id": "mxqo6fbur8fdn",
-          "kind": "clip",
-          "file": "2026-12-04_twitch_2948777350.mp4",
-          "t": 9512.1,
-          "end": 9517.1,
-          "text": "defense set up 1: breaking the ceiling"
-        },
-        {
-          "id": "mxqoe71o5qn6n",
-          "kind": "clip",
-          "file": "2026-12-04_twitch_2948777350.mp4",
-          "t": 10977.5,
-          "end": 10982.2,
-          "text": "defense set up 1: open above cash"
-        },
-        {
-          "id": "mxpd600rflhtl",
-          "kind": "clip",
-          "file": "2026-12-04_twitch_2948777350.mp4",
-          "t": 10173.8,
-          "end": 10178.6,
-          "text": "outcome from 2: enemy from hospital"
-        },
-        {
-          "id": "mxqo7zdgo3faz",
-          "kind": "clip",
-          "file": "2026-12-04_twitch_2948777350.mp4",
-          "t": 9539.3,
-          "end": 9545.5,
-          "text": "outcome from 2: enemy coming from hospital"
-        },
-        {
-          "id": "mxqobzpdbfunq",
-          "kind": "clip",
-          "file": "2026-12-04_twitch_2948777350.mp4",
-          "t": 10187.9,
-          "end": 10193.7,
-          "text": "outcome of 2: enemy coming from hospital"
-        },
-        {
-          "id": "mxpd0k2d1j5x5",
-          "kind": "clip",
-          "file": "2026-12-04_twitch_2948777350.mp4",
-          "t": 10235.6,
-          "end": 10253.3,
-          "text": "outcome of blowing up the ceiling from station to roof. direct damage to enemy stealing the station even at the roof"
-        },
-        {
-          "id": "mxqogu768rjv0",
-          "kind": "clip",
-          "file": "2026-12-04_twitch_2948777350.mp4",
-          "t": 11038.4,
-          "end": 11043.4,
-          "text": "outcome of 1"
-        },
-        {
-          "id": "mxqofuc5g9ode",
-          "kind": "clip",
-          "file": "2026-12-04_twitch_2948777350.mp4",
-          "t": 11026.5,
-          "end": 11032.6,
-          "text": "outcome of 1"
-        },
-        {
-          "id": "mxqolg4ekki50",
+          "id": "mxr0tjfoab4hm",
           "kind": "clip",
           "file": "2026-12-01_yt_bZsmUqUAiNw",
-          "t": 41425.8,
-          "end": 41444.7,
-          "text": "defense set up 2: but enemy was there already"
+          "t": 41452.9,
+          "end": 41459.3,
+          "text": "another way for defense set up 2",
+          "edited": "2026-12-17T03:50:27.092Z",
+          "say": "Commit takes the elevator behind the building to get to the roof"
         },
         {
           "id": "mxqpk9zi6tqpm",
@@ -116684,9 +116575,258 @@
               "ry": 201,
               "color": "#ff2d9b"
             }
-          ]
+          ],
+          "edited": "2026-12-17T03:24:07.914Z",
+          "say": "The main advantage of taking the roof is to spot enemies coming over from the Hospital.\nLet's see how this played out"
+        },
+        {
+          "id": "mxqo7zdgo3faz",
+          "kind": "clip",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 9539.3,
+          "end": 9545.5,
+          "text": "outcome from 2: enemy coming from hospital",
+          "edited": "2026-12-17T03:27:29.875Z",
+          "skip": true
+        },
+        {
+          "id": "mxqobzpdbfunq",
+          "kind": "clip",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 10187.9,
+          "end": 10192.7,
+          "text": "outcome of 2: enemy coming from hospital",
+          "edited": "2026-12-17T03:28:02.048Z",
+          "say": "He's already up high, so he sees them first."
+        },
+        {
+          "id": "mxpd600rflhtl",
+          "kind": "clip",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 10173.8,
+          "end": 10178.3,
+          "text": "outcome from 2: enemy from hospital\nI want the killfeed on the top right to show up in the middle and top 3rd position on the clip.\nI want to highlight that this position helped kill an enemy",
+          "edited": "2026-12-17T03:27:03.394Z",
+          "say": "One enemy is down before they reach the building"
+        },
+        {
+          "id": "mxpd28kilevww",
+          "kind": "clip",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 10134.5,
+          "end": 10138.5,
+          "text": "defense set up 1: breaking the ceiling",
+          "say": "Point two: open up above the cash."
+        },
+        {
+          "id": "mxpd2w08e29ob",
+          "kind": "clip",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 10141.7,
+          "end": 10148.1,
+          "text": "defense set up 1: breaking the ceiling",
+          "say": "Carnifex breaks the ceiling above the station."
+        },
+        {
+          "id": "mxpd4z2c60dio",
+          "kind": "clip",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 10160.5,
+          "end": 10166.1,
+          "text": "defense set up 1: breaking the ceiling",
+          "skip": true,
+          "edited": "2026-12-17T03:15:47.916Z"
+        },
+        {
+          "id": "mxqo8na32iyaa",
+          "kind": "clip",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 9551,
+          "end": 9554,
+          "text": "defense set up 1: breaking the ceiling",
+          "skip": true,
+          "edited": "2026-12-17T03:30:40.929Z"
+        },
+        {
+          "id": "mxqo6fbur8fdn",
+          "kind": "clip",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 9512.1,
+          "end": 9517.1,
+          "text": "defense set up 1: breaking the ceiling",
+          "skip": true,
+          "edited": "2026-12-17T03:30:58.178Z"
+        },
+        {
+          "id": "mxqoe71o5qn6n",
+          "kind": "clip",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 10977.5,
+          "end": 10982.2,
+          "text": "defense set up 1: open above cash",
+          "say": "(silent)"
+        },
+        {
+          "id": "mxqogu768rjv0",
+          "kind": "clip",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 11038.4,
+          "end": 11043.4,
+          "text": "outcome of 1",
+          "edited": "2026-12-17T03:31:57.602Z",
+          "skip": true
+        },
+        {
+          "id": "mxr0dqrkn9yl1",
+          "kind": "map",
+          "text": "",
+          "marks": [
+            {
+              "id": "mxr0f0l5hv6y0",
+              "type": "cone",
+              "c": [
+                -125,
+                736
+              ],
+              "to": [
+                6,
+                606
+              ],
+              "color": "#c06bff"
+            },
+            {
+              "id": "mxr125zcvu3p2",
+              "type": "arrow",
+              "from": [
+                -512,
+                642
+              ],
+              "to": [
+                -211,
+                859
+              ],
+              "color": "#f5c518"
+            },
+            {
+              "id": "mxr0em9zausbn",
+              "type": "poly",
+              "pts": [
+                [
+                  -141,
+                  846
+                ],
+                [
+                  -125,
+                  875
+                ],
+                [
+                  -88,
+                  851
+                ],
+                [
+                  -94,
+                  887
+                ],
+                [
+                  -65,
+                  898
+                ],
+                [
+                  -94,
+                  922
+                ],
+                [
+                  -77,
+                  969
+                ],
+                [
+                  -109,
+                  962
+                ],
+                [
+                  -112,
+                  990
+                ],
+                [
+                  -141,
+                  970
+                ],
+                [
+                  -170,
+                  989
+                ],
+                [
+                  -164,
+                  952
+                ],
+                [
+                  -217,
+                  941
+                ],
+                [
+                  -172,
+                  920
+                ],
+                [
+                  -200,
+                  885
+                ],
+                [
+                  -153,
+                  895
+                ]
+              ],
+              "color": "#ff2d9b"
+            },
+            {
+              "id": "mxr0fayp3kvh6",
+              "type": "arrow",
+              "from": [
+                -125,
+                756
+              ],
+              "to": [
+                -127,
+                883
+              ],
+              "color": "#f5c518"
+            }
+          ],
+          "edited": "2026-12-17T03:56:57.865Z",
+          "say": "From the roof you watch the Hospital, but enemies can come from other sides. With the ceiling open, you can shoot straight down at the station."
+        },
+        {
+          "id": "mxqofuc5g9ode",
+          "kind": "clip",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 11026.5,
+          "end": 11031.3,
+          "text": "outcome of 1\nhave the kill feed show in the middle & top 3rd ",
+          "edited": "2026-12-17T03:32:50.208Z",
+          "say": "You can snipe your enemy with a clear line of sight"
+        },
+        {
+          "id": "mxpd0k2d1j5x5",
+          "kind": "clip",
+          "file": "2026-12-04_twitch_2948777350.mp4",
+          "t": 10235.6,
+          "end": 10253.3,
+          "text": "outcome of blowing up the ceiling from station to roof. direct damage to enemy stealing the station even at the roof",
+          "say": "or just blast an RPG and cause chaos"
+        },
+        {
+          "id": "mxqolg4ekki50",
+          "kind": "clip",
+          "file": "2026-12-01_yt_bZsmUqUAiNw",
+          "t": 41425.8,
+          "end": 41444.7,
+          "text": "outro scene",
+          "edited": "2026-12-17T03:33:40.645Z",
+          "say": "Two top players, two moves: get to the roof, and open up above the cash. Next time in Seoul, try both. Tell me in the comments which map you\n    struggle to defend."
         }
-      ]
+      ],
+      "description": "the short starts with a map of seoul then zoomes into ",
+      "music": "shorts/music/002-THE FINALS.mp3"
     }
   ]
 }
