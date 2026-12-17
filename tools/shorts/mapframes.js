@@ -1,6 +1,7 @@
-// Runs inside the read-only map app (headless Chrome) after map-my-vod's setup.js.
+// Runs inside the read-only map app (app.js EMBED, ?shortframes: in the renderer's headless
+// Chrome, or a hidden frame of the Shorts tab's preview) after map-my-vod's setup.js.
 // Draws the map with the zone overlay, no grid and only CFG.types' POIs, and
-// defines window.shortFrame(view, opts) → PNG data URL of one frame:
+// defines window.shortFrame(view, opts) → PNG data URL of one frame (shortDraw: the canvas):
 //   view: {x0, x1, y0, y1} in frame px (north-up, origin at the image centre).
 //     It fills the canvas width; rows above/below it are painted CFG.bg, so a
 //     wider-than-canvas rect gets letterboxed.
@@ -326,7 +327,9 @@
     ctx.restore();
   }
 
-  window.shortFrame = (view, o = {}) => {
+  // shortDraw draws the frame on the app's canvas and returns it (the Shorts tab's preview
+  // copies it from there); shortFrame returns it as a PNG (the renderer).
+  window.shortDraw = (view, o = {}) => {
     opts = o;
     // Zone labels are stored in image px; move them in frame px.
     const mix = o.labelMix ?? 1;
@@ -347,8 +350,9 @@
       ctx.fillRect(0, 0, W, top);
       ctx.fillRect(0, H - top, W, top);
     }
-    return canvas.toDataURL('image/png');
+    return canvas;
   };
+  window.shortFrame = (view, o) => shortDraw(view, o).toDataURL('image/png');
   await new Promise((r) => setTimeout(r, 300)); // icons
   return { W, H };
 })()

@@ -7,10 +7,12 @@
 // are shown as times in the source YouTube video, the clock the creator uses.
 // Won't overwrite an existing script.md without --force (it holds the creator's lines).
 import fs from 'node:fs';
+import { createRequire } from 'node:module';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const WPS = 2.5; // relaxed narration pace, words per second
+const ST = createRequire(import.meta.url)('../../app/public/short-timeline.js');
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const [dirArg, ...flags] = process.argv.slice(2);
 if (!dirArg) {
@@ -39,7 +41,7 @@ const credit = (s) => spec.headers?.[s.header || (s.type === 'clip' ? 'clip' : '
 
 let at = 0;
 const parts = spec.scenes.map((s, i) => {
-  const dur = s.type === 'clip' ? s.pre + s.post : s.dur;
+  const dur = s.type === 'clip' ? s.pre + s.post + ST.clipExtra(s) : s.dur; // with its freezes, cuts and hold
   if (!(dur > 0)) throw new Error(`scene ${i + 1} has no draft length`);
   const from = at;
   at += dur;
@@ -51,11 +53,12 @@ const parts = spec.scenes.map((s, i) => {
       : `${vod.author || 'The creator'}'s VOD, ${vodClock(s.t - s.pre, matchStart)}–${vodClock(s.t + s.post, matchStart)}.`;
   }
   else if (s.type === 'zoom') what = `Zooms from the ${s.from} view to the ${s.to} view.`;
+  else if (s.type === 'card') what = `Card: ${(s.people || []).map((p) => p.text).join(' and ')}.`;
   else {
     const arrows = (s.arrows || []).map((a) => `${a.id}${a.hot ? ' highlighted' : a.dim ? ' dimmed' : a.draw ? ' draws in' : ''}`);
     what = `Map, ${s.view} view.${arrows.length ? ` Arrows: ${arrows.join(', ')}.` : ''}`;
   }
-  const heading = s.title || { clip: 'Clip', zoom: 'Zoom', map: 'Map' }[s.type];
+  const heading = s.title || { clip: 'Clip', zoom: 'Zoom', map: 'Map', card: 'Card' }[s.type];
   return `## ${i + 1}. ${heading} · ${clock(from)}–${clock(at)} (${+dur.toFixed(1)} s, ~${Math.round(dur * WPS)} words)\n` +
     `${what}${credit(s) ? ` Header: ${credit(s)}.` : ''}\n\n**Say:**\n`;
 });

@@ -24,6 +24,12 @@ const DRILLS_FILE = path.join(APP_DIR, 'data', 'drills.json');
 // predictions?: [{ vod, t }], answer, status: 'open' | 'answered' | 'complete', resolution? }] }.
 // Claude adds them; the user answers in the Questions tab.
 const QUESTIONS_FILE = path.join(APP_DIR, 'data', 'questions.json');
+// The user's notes on Shorts being made (the Shorts tab's player), like the Trailer Studio's:
+// { version, notes: [{ id, idea (the Short idea), no, t, t2? (s in the Short), scene (its
+// index), st (s into it), items (ids of the idea's items on screen), shapes (fractions of the
+// 1080×1920 frame), text, status: 'open' | 'addressed' | 'resolved', created, thread: [{ by:
+// 'you' | 'claude', text, at }] }] }. Claude works through the open ones (positioning-short skill).
+const SHORT_NOTES_FILE = path.join(APP_DIR, 'data', 'short-notes.json');
 // Photos attached to POIs / secondary icons (resized in the browser before upload).
 const PHOTO_DIR = path.join(APP_DIR, 'data', 'photos');
 const PHOTO_EXT = new Set(['.jpg', '.jpeg', '.png', '.webp']);
@@ -44,6 +50,16 @@ const VOD_MIME = {
   '.m4v': 'video/mp4',
   '.mov': 'video/quicktime',
   '.webm': 'video/webm',
+};
+// The Shorts (positioning-short skill): shorts/NNN_<Map>_<Zone>_<Attack|Defend>/, each with its
+// spec <same name>.json (`idea`: the Short idea it's built from), script.md, the voiceover and
+// words.json; the Shorts tab previews them. Media are streamed like the VODs.
+const SHORTS_DIR = path.join(APP_DIR, '..', 'shorts');
+const MEDIA_MIME = { ...VOD_MIME, '.wav': 'audio/wav', '.mp3': 'audio/mpeg', '.m4a': 'audio/mp4' };
+// Scripts the preview runs in its copy of the app to draw map frames, as the renderer does.
+const SHORT_TOOLS = {
+  'mapframes.js': path.join(APP_DIR, '..', 'tools', 'shorts', 'mapframes.js'),
+  'setup.js': path.join(APP_DIR, '..', '.claude', 'skills', 'map-my-vod', 'scripts', 'setup.js'),
 };
 
 // POI palette. `icon` is an image in MAP_DIR (excluded from the map list);
@@ -91,6 +107,7 @@ const MIME = {
   '.jpeg': 'image/jpeg',
   '.webp': 'image/webp',
   '.svg': 'image/svg+xml',
+  '.md': 'text/markdown; charset=utf-8',
 };
 const IMAGE_EXT = new Set(['.png', '.jpg', '.jpeg', '.webp']);
 
@@ -134,6 +151,73 @@ function readQuestions() {
   } catch {
     return { version: 1, questions: [] };
   }
+}
+
+function readShortNotes() {
+  try {
+    return JSON.parse(fs.readFileSync(SHORT_NOTES_FILE, 'utf8'));
+  } catch {
+    return { version: 1, notes: [] };
+  }
+}
+
+// Every Short folder with a spec: { folder, idea, spec, script, words, voice, mp4 } (the files'
+// mtimes, null when missing), so the Shorts tab knows which idea has one and when to reload it.
+function listShorts() {
+  if (!fs.existsSync(SHORTS_DIR)) return [];
+  const mtime = (f) => fs.statSync(f, { throwIfNoEntry: false })?.mtimeMs ?? null;
+  return fs.readdirSync(SHORTS_DIR).filter((d) => /^\d{3}_/.test(d)).sort().flatMap((folder) => {
+    const dir = path.join(SHORTS_DIR, folder), specFile = path.join(dir, folder + '.json');
+    if (!fs.existsSync(specFile)) return [];
+    let spec;
+    try {
+      spec = JSON.parse(fs.readFileSync(specFile, 'utf8'));
+    } catch {
+      return [{ folder, idea: null, spec: mtime(specFile), broken: true }];
+    }
+    const voice = spec.voiceover?.file && path.join(REPO_DIR, spec.voiceover.file);
+    return [{ folder, idea: spec.idea || null, music: spec.music || null, spec: mtime(specFile), script: mtime(path.join(dir, 'script.md')),
+      words: mtime(path.join(dir, 'words.json')), voice: voice ? mtime(voice) : null, mp4: mtime(path.join(dir, folder + '.mp4')) }];
+  });
+}
+
+// One scene's voiceover line in a Short's script.md: the "**Say:**" line of its "## N." section
+// (added at the section's end when it has none).
+function setScriptLine(folder, scene, say) {
+  if (!/^\d{3}_[\w.-]+$/.test(folder) || !Number.isInteger(scene) || scene < 1) throw new Error('needs folder and scene');
+  const file = path.join(SHORTS_DIR, folder, 'script.md');
+  const lines = fs.readFileSync(file, 'utf8').split('\n');
+  const head = lines.findIndex((l) => l.startsWith(`## ${scene}.`));
+  if (head < 0) throw new Error(`script.md has no section ${scene}`);
+  let end = lines.findIndex((l, i) => i > head && l.startsWith('## '));
+  if (end < 0) end = lines.length;
+  const line = `**Say:** ${String(say).replace(/\s+/g, ' ').trim()}`.trimEnd();
+  const at = lines.findIndex((l, i) => i > head && i < end && l.startsWith('**Say:**'));
+  if (at >= 0) lines[at] = line;
+  else {
+    let k = end;
+    while (k > head + 1 && !lines[k - 1].trim()) k--;
+    lines.splice(k, 0, '', line);
+  }
+  fs.writeFileSync(file, lines.join('\n'));
+}
+
+// The soundtrack songs for Shorts (shorts/music/NNN-<title>.mp3, git-ignored), for the Shorts tab's music pick.
+function listMusic() {
+  const dir = path.join(SHORTS_DIR, 'music');
+  if (!fs.existsSync(dir)) return [];
+  return fs.readdirSync(dir).filter((f) => MEDIA_MIME[path.extname(f).toLowerCase()]?.startsWith('audio/')).sort();
+}
+
+// The downloaded sections of YouTube VODs (map-my-vod: vod_review/youtube/source/<id>_<start>-<end>.mp4,
+// starting at a match's Start), so the preview plays a YouTube VOD's clips as the renderer does.
+function listVodSections() {
+  const dir = path.join(VOD_DIR, 'youtube', 'source');
+  if (!fs.existsSync(dir)) return [];
+  return fs.readdirSync(dir).flatMap((name) => {
+    const m = /^(.+)_(\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)\.\w+$/.exec(name);
+    return m && VOD_MIME[path.extname(name).toLowerCase()] ? [{ name, id: m[1], from: Number(m[2]), to: Number(m[3]) }] : [];
+  });
 }
 
 function writeJsonAtomic(file, data) {
@@ -189,6 +273,7 @@ const DOCS = {
   '/api/data': { read: readData, write: writeData, check: (d) => typeof d.maps === 'object' },
   '/api/drills': { read: readDrills, write: (d) => (writeJsonAtomic(DRILLS_FILE, d), noticeChanges()), check: (d) => Array.isArray(d.drills) },
   '/api/questions': { read: readQuestions, write: (d) => (writeJsonAtomic(QUESTIONS_FILE, d), noticeChanges()), check: (d) => Array.isArray(d.questions) },
+  '/api/short-notes': { read: readShortNotes, write: (d) => (writeJsonAtomic(SHORT_NOTES_FILE, d), noticeChanges()), check: (d) => Array.isArray(d.notes) },
 };
 function patchDoc(doc, { rev, edits }) {
   if (!Array.isArray(edits)) throw new Error('missing "edits"');
@@ -252,7 +337,7 @@ function listVods() {
 function streamVideo(req, res, file) {
   fs.stat(file, (err, st) => {
     if (err || !st.isFile()) return send(res, 404, '{"error":"not found"}');
-    const type = VOD_MIME[path.extname(file).toLowerCase()] || 'application/octet-stream';
+    const type = MEDIA_MIME[path.extname(file).toLowerCase()] || 'application/octet-stream';
     const m = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range || '');
     if (!m) {
       res.writeHead(200, { 'Content-Type': type, 'Content-Length': st.size, 'Accept-Ranges': 'bytes' });
@@ -314,7 +399,7 @@ function buildConfig() {
 const REPO_DIR = path.join(APP_DIR, '..');
 const BRANCH = 'main';
 const SYNC_PATHS = ['app/data', ':(glob)vod_review/*.txt'];
-const DATA_PATHS = ['app/data/map-data.json', 'app/data/drills.json', 'app/data/questions.json'];
+const DATA_PATHS = ['app/data/map-data.json', 'app/data/drills.json', 'app/data/questions.json', 'app/data/short-notes.json'];
 const HAS_GIT = fs.existsSync(path.join(REPO_DIR, '.git'));
 
 // Bumped whenever map-data.json, drills.json or questions.json changes: a save from a tab, a pull,
@@ -329,7 +414,7 @@ const fileHash = (file) => {
   }
 };
 // The files as this server last saw them; hashed again only when stat says they changed.
-const watched = [DATA_FILE, DRILLS_FILE, QUESTIONS_FILE].map((file) => ({ file, stat: null, hash: fileHash(file) }));
+const watched = [DATA_FILE, DRILLS_FILE, QUESTIONS_FILE, SHORT_NOTES_FILE].map((file) => ({ file, stat: null, hash: fileHash(file) }));
 function noticeChanges() {
   for (const w of watched) {
     const st = fs.statSync(w.file, { throwIfNoEntry: false });
@@ -609,6 +694,37 @@ const server = http.createServer((req, res) => {
     return file ? streamVideo(req, res, file) : send(res, 403, '{"error":"forbidden"}');
   }
 
+  if (pathname === '/api/shorts' && req.method === 'GET') {
+    return send(res, 200, JSON.stringify({ shorts: listShorts(), sections: listVodSections(), music: listMusic() }));
+  }
+
+  // { folder, scene (its number), say }: that scene's line in the Short's script.md.
+  if (pathname === '/api/short-script' && req.method === 'PUT') {
+    let body = '';
+    req.on('data', (c) => (body += c));
+    req.on('end', () => {
+      try {
+        const q = JSON.parse(body);
+        setScriptLine(q.folder, q.scene, q.say ?? '');
+        send(res, 200, '{"ok":true}');
+      } catch (e) {
+        send(res, 400, JSON.stringify({ error: e.message }));
+      }
+    });
+    return;
+  }
+
+  if (pathname.startsWith('/shorts/')) {
+    const file = safeJoin(SHORTS_DIR, pathname.slice('/shorts/'.length));
+    if (!file) return send(res, 403, '{"error":"forbidden"}');
+    return MEDIA_MIME[path.extname(file).toLowerCase()] ? streamVideo(req, res, file) : sendFile(res, file);
+  }
+
+  if (pathname.startsWith('/short-tools/')) {
+    const file = SHORT_TOOLS[pathname.slice('/short-tools/'.length)];
+    return file ? sendFile(res, file) : send(res, 404, '{"error":"not found"}');
+  }
+
   if (pathname.startsWith('/photos/')) {
     const file = safeJoin(PHOTO_DIR, pathname.slice('/photos/'.length));
     return file ? sendFile(res, file) : send(res, 403, '{"error":"forbidden"}');
@@ -637,4 +753,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { buildConfig, readDrills, PUBLIC_DIR, MAP_DIR, DATA_FILE, PHOTO_DIR, LOGO_DIR };
+module.exports = { server, buildConfig, readDrills, PUBLIC_DIR, MAP_DIR, DATA_FILE, PHOTO_DIR, LOGO_DIR };

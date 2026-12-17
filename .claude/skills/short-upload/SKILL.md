@@ -70,6 +70,7 @@ YouTube About links; don't guess a TikTok):
 | carnifexGG | @carnifexGG | @carnifexgg |
 | commit | @lycommit | @ly.commit |
 | impieux | @impieuxLIVE | none known (youtube.com/@impieuxLIVE) |
+| LostBoyKaleido | none known (twitch.tv/lostboykaleido) | none known (twitch.tv/lostboykaleido) |
 | MatoTM | @MatoTM | @matotm |
 | Perzzon | @Perzzon | none known (youtube.com/@Perzzon) |
 

@@ -116068,7 +116068,8 @@
           "photo": "mxhurdxzucyff.jpg"
         }
       ],
-      "shortCreated": "2026-12-10"
+      "shortCreated": "2026-12-10",
+      "music": "shorts/music/042-Introducing.mp3"
     },
     {
       "id": "mxhuv19qykb7z",
@@ -116345,7 +116346,8 @@
           ]
         }
       ],
-      "shortCreated": "2026-12-10"
+      "shortCreated": "2026-12-10",
+      "music": "shorts/music/072-Fantasy League (FINALUS).mp3"
     },
     {
       "id": "mxpcyqmqqwqzy",
@@ -116512,8 +116514,8 @@
         {
           "id": "mxqzcc99u1ey8",
           "kind": "scene",
-          "text": "in the middle of the screen, show carnifexgg's logo and id + commit's logo and id.\nthe script will be something along the lines of \n\"lets see what carnifex and commit do to defend this cashout\"\n\nuse clip 5 as the background video. show the logo and name so that its clearly visible but the background video is also vaguely visible.",
-          "edited": "2026-12-17T05:05:46.294Z",
+          "text": "in the middle of the screen, show carnifexgg's logo and id + commit's logo and id.\nthe script will be something along the lines of \n\"lets see what carnifex and commit do to defend this cashout\"",
+          "edited": "2026-12-17T05:07:12.581Z",
           "say": "Now let's look at what carnifex and commit do to set up their defense."
         },
         {
@@ -116820,13 +116822,14 @@
           "file": "2026-12-01_yt_bZsmUqUAiNw",
           "t": 41425.8,
           "end": 41444.7,
-          "text": "outro scene",
-          "edited": "2026-12-17T03:33:40.645Z",
+          "text": "outro scene\nif the voiceover is shorter than the clip for this scene, use the back portion\nI want to use the ending of this clip more than the beginning",
+          "edited": "2026-12-17T05:23:58.590Z",
           "say": "Two top players, two moves: get to the roof, and open up above the cash. Next time in Seoul, try both. Tell me in the comments which map you\n    struggle to defend."
         }
       ],
       "description": "the short starts with a map of seoul then zoomes into ",
-      "music": "shorts/music/002-THE FINALS.mp3"
+      "music": "shorts/music/002-THE FINALS.mp3",
+      "shortCreated": "2026-12-16"
     }
   ]
 }

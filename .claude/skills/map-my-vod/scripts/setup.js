@@ -1,6 +1,9 @@
-// Runs inside the read-only map app (headless Chrome), before thumbmap.js or
-// minimap.js. Opens CFG.map with all UI hidden and points the view at CFG.view.
+// Runs inside the map app in its read-only mode (?shortframes: headless Chrome, or the
+// Shorts tab's preview), before thumbmap.js, minimap.js or tools/shorts/mapframes.js.
+// Opens CFG.map with all UI hidden and points the view at CFG.view.
 window.mmvSetup = async () => {
+  // The app (?shortframes, app.js EMBED) is ready once its data has loaded.
+  for (let i = 0; i < 100 && !window.appReady; i++) await new Promise((r) => setTimeout(r, 100));
   await selectMap(CFG.map);
   for (let i = 0; i < 100 && !state.img; i++) await new Promise((r) => setTimeout(r, 100));
   if (!state.img) throw new Error('map image did not load: ' + CFG.map);

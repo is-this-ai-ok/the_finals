@@ -37,6 +37,21 @@
       </nav>
     </header>
 
+    <!-- Shorts: the lists the Shorts tab picks from (shown only there; see #shorts-view). -->
+    <div id="shorts-side" class="sv-list">
+      <div class="sv-list-head">
+        <h1 class="fx-title"><span>Shorts</span></h1>
+        <button id="si-new" class="pk-done edit-only" title="Start a new Short idea">＋ New</button>
+      </div>
+      <div class="si-tabs" id="si-tabs">
+        <button data-tab="ideas" title="Short ideas still being made"></button>
+        <button data-tab="created" title="Short ideas marked created"></button>
+        <button data-tab="interesting" title="Timestamps marked ★ interesting in VOD Review: candidates for a Short"></button>
+      </div>
+      <label class="pk-hide" id="sh-hide-row"><input type="checkbox" id="sh-hide-created" /> Hide created</label>
+      <div class="pk-list" id="si-list"></div>
+    </div>
+
     <section>
       <h2>Map</h2>
       <select id="map-select" class="wide"></select>
@@ -192,26 +207,12 @@
     </div>
   </main>
 
-  <!-- Shorts: every timestamp marked ★ interesting (a Short candidate), the latest
-       marked first; one opens in VOD Review at that time. -->
+  <!-- Shorts: pick a Short idea (or a created one, or a ★ interesting timestamp, a Short
+       candidate) in the sidebar (#shorts-side); the Short plays in the middle, drawn live from its spec, with
+       its items, its script and your notes on the right (app.js "Shorts tab"). -->
   <main id="shorts-view" hidden>
-    <div class="fx-board pk-board">
-      <h1 class="fx-title"><span>Shorts</span></h1>
-      <!-- Short ideas: the clips and screenshots a Short is built from, in its order; the ones
-           marked created are under their own tab. -->
-      <div class="pk-list-head">
-        <div class="si-tabs" id="si-tabs">
-          <button data-tab="ideas" title="Short ideas still being made"></button>
-          <button data-tab="created" title="Short ideas marked created"></button>
-        </div>
-        <button id="si-new" class="pk-done edit-only" title="Start a new Short idea">＋ New Short idea</button>
-      </div>
-      <div class="pk-list si-list" id="si-list"></div>
-      <div class="pk-list-head">
-        <h2 class="fx-sub" id="sh-count"></h2>
-        <label class="pk-hide"><input type="checkbox" id="sh-hide-created" /> Hide created</label>
-      </div>
-      <div class="pk-list" id="sh-list"></div>
+    <div class="sv">
+      <section class="sv-main" id="sv-main"></section>
     </div>
   </main>
 
@@ -379,7 +380,20 @@
     </div>
   </div>
 
+  <script>
+    // ?shortframes (the Shorts preview's map frames, app.js EMBED): this copy's settings stay in
+    // memory, so drawing a Short's map doesn't change the app's own (last map, hidden types...).
+    if (new URLSearchParams(location.search).has('shortframes')) {
+      const m = new Map(Object.entries(localStorage));
+      Object.defineProperty(window, 'localStorage', { value: {
+        getItem: (k) => (m.has(k) ? m.get(k) : null), setItem: (k, v) => void m.set(k, String(v)), removeItem: (k) => void m.delete(k),
+        clear: () => m.clear(), key: (i) => [...m.keys()][i] ?? null, get length() { return m.size; },
+      } });
+    }
+  </script>
   <script src="merge.js"></script>
+  <script src="short-timeline.js"></script>
   <script src="app.js"></script>
+  <script src="short-player.js"></script>
 </body>
 </html>

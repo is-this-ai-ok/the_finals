@@ -1,0 +1,1224 @@
+{
+  "idea": "mxpcyqmqqwqzy",
+  "vod": "2026-12-04_twitch_2948777350.mp4",
+  "match": 14,
+  "map": "Seoul.webp",
+  "types": [],
+  "volume": 0,
+  "music": "shorts/music/002-THE FINALS.mp3",
+  "musicLoop": [
+    1.2,
+    113
+  ],
+  "musicVolume": 0.16,
+  "musicNote": "THE FINALS, THE FINALS soundtrack (Embark Studios): https://youtube.com/playlist?list=PLBO2h-GzDvIay21NXskw5g6s9k7tBkhOY",
+  "captionTop": 1380,
+  "captionSize": 68,
+  "headers": {
+    "lost": {
+      "logo": "vod_review/logos/lostboykaleido.png",
+      "round": true,
+      "text": "Clips from LostBoyKaleido",
+      "sub": "twitch.tv/lostboykaleido"
+    },
+    "carnifex": {
+      "logo": "vod_review/logos/carnifexgg.png",
+      "round": true,
+      "text": "Clips from carnifexGG",
+      "sub": "twitch.tv/carnifexgg"
+    },
+    "commit": {
+      "logo": "vod_review/logos/lycommit.png",
+      "round": true,
+      "text": "Clips from commit",
+      "sub": "youtube.com/@lycommit"
+    },
+    "map": {
+      "logo": "vod_review/logos/ape-squad.png",
+      "text": "Map by Ape Squad",
+      "sub": "apesquad.org/maps"
+    },
+    "perzzon": {
+      "logo": "vod_review/logos/perzzon.png",
+      "round": true,
+      "text": "Clips from Perzzon",
+      "sub": "twitch.tv/perzzon"
+    }
+  },
+  "views": {
+    "overview": {
+      "x0": -2000,
+      "x1": 2050,
+      "y0": -1700,
+      "y1": 1700
+    },
+    "station": {
+      "x0": -633,
+      "x1": 367,
+      "y0": 368,
+      "y1": 1494
+    },
+    "landmarks": {
+      "x0": -550,
+      "x1": 750,
+      "y0": -8,
+      "y1": 1456
+    },
+    "hospital": {
+      "x0": -586,
+      "x1": 814,
+      "y0": -260,
+      "y1": 1316
+    },
+    "routes": {
+      "x0": -776,
+      "x1": 324,
+      "y0": 150,
+      "y1": 1389
+    }
+  },
+  "arrows": {
+    "21-2": {
+      "from": [
+        -512,
+        642
+      ],
+      "to": [
+        -211,
+        859
+      ]
+    },
+    "21-4": {
+      "from": [
+        -125,
+        756
+      ],
+      "to": [
+        -127,
+        883
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "type": "map",
+      "view": "overview",
+      "dur": 2,
+      "show": [
+        "mxgcwiy25co1n"
+      ],
+      "hilite": "mxgcwiy25co1n",
+      "items": [
+        "mxqz446wpf405"
+      ],
+      "note": "Hook: Seoul overview, Cashout Station 2 (Apartments)",
+      "vo": [
+        [
+          0.93,
+          3.23
+        ]
+      ],
+      "full": true
+    },
+    {
+      "type": "zoom",
+      "from": "overview",
+      "to": "station",
+      "move": 2,
+      "dur": 3,
+      "show": [
+        "mxgcwiy25co1n"
+      ],
+      "hilite": "mxgcwiy25co1n",
+      "items": [
+        "mxqz446wpf405"
+      ],
+      "note": "Zoom into Station 2",
+      "vo": [
+        [
+          3.42,
+          4.55
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.94
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-07_twitch_2952256378.mp4",
+      "match": 27,
+      "header": "lost",
+      "t": 304.8,
+      "pre": 0,
+      "post": 2.2,
+      "inset": [
+        {
+          "crop": [
+            58,
+            912,
+            400,
+            112
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1475,
+            893,
+            424,
+            119
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxqo1z9htsezx"
+      ],
+      "note": "Where the station is: LostBoyKaleido moves to it",
+      "vo": [
+        [
+          5.28,
+          7.19
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.15
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-07_twitch_2952256378.mp4",
+      "match": 27,
+      "header": "lost",
+      "t": 307,
+      "pre": 0,
+      "post": 4.5,
+      "inset": [
+        {
+          "crop": [
+            58,
+            912,
+            400,
+            112
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1475,
+            893,
+            424,
+            119
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxqp5s2ucoa4q"
+      ],
+      "note": "Landmarks: the jump pad and the big Korean sign (your drawing)",
+      "still": true,
+      "crop": [
+        639,
+        0,
+        864,
+        1080
+      ],
+      "rings": [
+        {
+          "at": 3.2,
+          "c": [
+            339,
+            934
+          ],
+          "rx": 58,
+          "ry": 59,
+          "color": "#ff2d9b"
+        }
+      ],
+      "shapes": [
+        {
+          "at": 1.57,
+          "pts": [
+            [
+              418,
+              1366
+            ],
+            [
+              583,
+              1349
+            ],
+            [
+              524,
+              1473
+            ]
+          ],
+          "color": "#ff2d9b"
+        },
+        {
+          "at": 2.41,
+          "pts": [
+            [
+              281,
+              687
+            ],
+            [
+              280,
+              826
+            ],
+            [
+              813,
+              551
+            ],
+            [
+              789,
+              399
+            ]
+          ],
+          "color": "#ff2d9b"
+        }
+      ],
+      "vo": [
+        [
+          7.83,
+          10.21
+        ]
+      ],
+      "full": true,
+      "voDelay": 1.06
+    },
+    {
+      "type": "map",
+      "view": "landmarks",
+      "dur": 4,
+      "show": [
+        "mxgcwiy25co1n"
+      ],
+      "hilite": "mxgcwiy25co1n",
+      "items": [
+        "mxqoxm6dkqec9"
+      ],
+      "cones": [
+        {
+          "c": [
+            136,
+            622
+          ],
+          "to": [
+            18,
+            719
+          ],
+          "draw": [
+            1.82,
+            2.42
+          ]
+        }
+      ],
+      "shapes": [
+        {
+          "pts": [
+            [
+              -56,
+              733
+            ],
+            [
+              -2,
+              785
+            ],
+            [
+              22,
+              705
+            ]
+          ],
+          "color": "#ff2d9b",
+          "draw": [
+            2.52,
+            3.02
+          ]
+        },
+        {
+          "pts": [
+            [
+              -55,
+              978
+            ],
+            [
+              -88,
+              978
+            ],
+            [
+              -88,
+              776
+            ],
+            [
+              -55,
+              776
+            ]
+          ],
+          "color": "#ff2d9b",
+          "draw": [
+            3.12,
+            3.62
+          ]
+        }
+      ],
+      "note": "That view on the map (zoomed out more, as you asked)",
+      "vo": [
+        [
+          10.82,
+          12.36
+        ]
+      ],
+      "full": true,
+      "voDelay": 1.23
+    },
+    {
+      "type": "card",
+      "dur": 5,
+      "header": "none",
+      "items": [
+        "mxqzcc99u1ey8",
+        "mxqoisbldmutk"
+      ],
+      "note": "Let's see what carnifex and commit do, over commit's clip of the station",
+      "people": [
+        {
+          "logo": "vod_review/logos/carnifexgg.png",
+          "round": true,
+          "text": "carnifex",
+          "sub": "twitch.tv/carnifexgg"
+        },
+        {
+          "logo": "vod_review/logos/perzzon.png",
+          "round": true,
+          "text": "Perzzon",
+          "sub": "twitch.tv/perzzon"
+        },
+        {
+          "logo": "vod_review/logos/lycommit.png",
+          "round": true,
+          "text": "commit",
+          "sub": "youtube.com/@lycommit"
+        }
+      ],
+      "vod": "2026-12-01_yt_bZsmUqUAiNw",
+      "match": 52,
+      "t": 306.5,
+      "vo": [
+        [
+          12.88,
+          17.3
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.29
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-04_twitch_2948777350.mp4",
+      "match": 14,
+      "header": "carnifex",
+      "t": 225.1,
+      "pre": 0,
+      "post": 10.8,
+      "inset": [
+        {
+          "crop": [
+            70,
+            905,
+            450,
+            126
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1440,
+            912,
+            420,
+            118
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxpd4gcm5qh9o"
+      ],
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "hot": 0,
+        "items": [
+          {
+            "at": 2.9,
+            "text": "Get to the roof"
+          }
+        ]
+      },
+      "note": "Point 1: carnifex takes the stairs to the roof",
+      "vo": [
+        [
+          17.68,
+          23.24
+        ]
+      ],
+      "full": true,
+      "voDelay": 2.62
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-01_yt_bZsmUqUAiNw",
+      "match": 52,
+      "header": "commit",
+      "t": 380.6,
+      "pre": 0,
+      "post": 1.5,
+      "inset": [
+        {
+          "crop": [
+            58,
+            910,
+            428,
+            120
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1510,
+            905,
+            350,
+            98
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxqomg6st1ryv"
+      ],
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "hot": 0,
+        "items": [
+          {
+            "at": 0,
+            "text": "Get to the roof"
+          }
+        ]
+      },
+      "note": "commit, elevator behind the building (silent)",
+      "vo": [],
+      "full": true
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-01_yt_bZsmUqUAiNw",
+      "match": 52,
+      "header": "commit",
+      "t": 386.9,
+      "pre": 0,
+      "post": 6.4,
+      "inset": [
+        {
+          "crop": [
+            58,
+            910,
+            428,
+            120
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1510,
+            905,
+            350,
+            98
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxr0tjfoab4hm"
+      ],
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "hot": 0,
+        "items": [
+          {
+            "at": 0,
+            "text": "Get to the roof"
+          }
+        ]
+      },
+      "note": "commit takes the elevator to the roof",
+      "vo": [
+        [
+          24.48,
+          27.6
+        ]
+      ],
+      "full": true,
+      "voDelay": 1.64
+    },
+    {
+      "type": "map",
+      "view": "hospital",
+      "dur": 8,
+      "show": [
+        "mxgcwiy25co1n"
+      ],
+      "hilite": "mxgcwiy25co1n",
+      "items": [
+        "mxqpk9zi6tqpm"
+      ],
+      "cones": [
+        {
+          "c": [
+            -117,
+            723
+          ],
+          "to": [
+            70,
+            550
+          ],
+          "draw": [
+            1.4,
+            2.4
+          ]
+        }
+      ],
+      "rings": [
+        {
+          "c": [
+            319,
+            279
+          ],
+          "rx": 280,
+          "ry": 201,
+          "color": "#ff2d9b",
+          "draw": [
+            4.3,
+            5.3
+          ]
+        }
+      ],
+      "note": "Why the roof: spot enemies coming from the Hospital",
+      "vo": [
+        [
+          28.83,
+          35.62
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.61
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-04_twitch_2948777350.mp4",
+      "match": 14,
+      "header": "carnifex",
+      "t": 265.9,
+      "pre": 0,
+      "post": 4.8,
+      "inset": [
+        {
+          "crop": [
+            70,
+            905,
+            450,
+            126
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1440,
+            912,
+            420,
+            118
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxqobzpdbfunq"
+      ],
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "hot": 0,
+        "items": [
+          {
+            "at": 0,
+            "text": "Get to the roof"
+          }
+        ]
+      },
+      "note": "Enemies spotted from the roof",
+      "vo": [
+        [
+          37.2,
+          39.85
+        ]
+      ],
+      "full": true,
+      "voDelay": 1.08
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-04_twitch_2948777350.mp4",
+      "match": 14,
+      "header": "carnifex",
+      "t": 251.8,
+      "pre": 0,
+      "post": 4.5,
+      "inset": [
+        {
+          "crop": [
+            70,
+            905,
+            450,
+            126
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1440,
+            912,
+            420,
+            118
+          ],
+          "slot": "right"
+        },
+        {
+          "crop": [
+            1500,
+            10,
+            380,
+            95
+          ],
+          "at": [
+            46,
+            600
+          ],
+          "scale": 2.6,
+          "show": [
+            3.3
+          ]
+        }
+      ],
+      "items": [
+        "mxpd600rflhtl"
+      ],
+      "hold": 1,
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "hot": 0,
+        "items": [
+          {
+            "at": 0,
+            "text": "Get to the roof"
+          }
+        ]
+      },
+      "note": "One enemy down before the building (kill feed grown)",
+      "vo": [
+        [
+          40.68,
+          43.1
+        ]
+      ],
+      "full": true,
+      "voDelay": 1.54
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-04_twitch_2948777350.mp4",
+      "match": 14,
+      "header": "carnifex",
+      "t": 212.5,
+      "pre": 0,
+      "post": 4,
+      "inset": [
+        {
+          "crop": [
+            70,
+            905,
+            450,
+            126
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1440,
+            912,
+            420,
+            118
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxpd28kilevww"
+      ],
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "hot": 1,
+        "items": [
+          {
+            "at": 0,
+            "text": "Get to the roof"
+          },
+          {
+            "at": 0.84,
+            "text": "Open up above the cash"
+          }
+        ]
+      },
+      "note": "Point 2: open up above the cash",
+      "vo": [
+        [
+          44.48,
+          47.36
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.56
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-04_twitch_2948777350.mp4",
+      "match": 14,
+      "header": "carnifex",
+      "t": 219.7,
+      "pre": 0,
+      "post": 6.4,
+      "inset": [
+        {
+          "crop": [
+            70,
+            905,
+            450,
+            126
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1440,
+            912,
+            420,
+            118
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxpd2w08e29ob"
+      ],
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "hot": 1,
+        "items": [
+          {
+            "at": 0,
+            "text": "Get to the roof"
+          },
+          {
+            "at": 0,
+            "text": "Open up above the cash"
+          }
+        ]
+      },
+      "note": "carnifex breaks the ceiling above the station",
+      "vo": [
+        [
+          48.17,
+          50.56
+        ]
+      ],
+      "full": true,
+      "voDelay": 2.01
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-04_twitch_2948777350.mp4",
+      "match": 15,
+      "header": "carnifex",
+      "t": 445.5,
+      "pre": 0,
+      "post": 4.7,
+      "inset": [
+        {
+          "crop": [
+            70,
+            905,
+            450,
+            126
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1440,
+            912,
+            420,
+            118
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxqoe71o5qn6n"
+      ],
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "hot": 1,
+        "items": [
+          {
+            "at": 0,
+            "text": "Get to the roof"
+          },
+          {
+            "at": 0,
+            "text": "Open up above the cash"
+          }
+        ]
+      },
+      "note": "Open above the cash (silent)",
+      "vo": [],
+      "full": true
+    },
+    {
+      "type": "map",
+      "view": "routes",
+      "dur": 10.5,
+      "show": [
+        "mxgcwiy25co1n"
+      ],
+      "hilite": "mxgcwiy25co1n",
+      "items": [
+        "mxr0dqrkn9yl1"
+      ],
+      "arrows": [
+        {
+          "id": "21-2",
+          "draw": [
+            4.48,
+            5.48
+          ],
+          "color": "#f5c518"
+        },
+        {
+          "id": "21-4",
+          "draw": [
+            7.58,
+            8.68
+          ],
+          "color": "#f5c518"
+        }
+      ],
+      "cones": [
+        {
+          "c": [
+            -125,
+            736
+          ],
+          "to": [
+            6,
+            606
+          ],
+          "draw": [
+            1.68,
+            2.68
+          ]
+        }
+      ],
+      "shapes": [
+        {
+          "pts": [
+            [
+              -141,
+              846
+            ],
+            [
+              -125,
+              875
+            ],
+            [
+              -88,
+              851
+            ],
+            [
+              -94,
+              887
+            ],
+            [
+              -65,
+              898
+            ],
+            [
+              -94,
+              922
+            ],
+            [
+              -77,
+              969
+            ],
+            [
+              -109,
+              962
+            ],
+            [
+              -112,
+              990
+            ],
+            [
+              -141,
+              970
+            ],
+            [
+              -170,
+              989
+            ],
+            [
+              -164,
+              952
+            ],
+            [
+              -217,
+              941
+            ],
+            [
+              -172,
+              920
+            ],
+            [
+              -200,
+              885
+            ],
+            [
+              -153,
+              895
+            ]
+          ],
+          "color": "#ff2d9b",
+          "draw": [
+            5.98,
+            6.68
+          ]
+        }
+      ],
+      "note": "Why open the ceiling: enemies from other sides, a straight shot down",
+      "vo": [
+        [
+          52.4,
+          61.23
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.84
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-04_twitch_2948777350.mp4",
+      "match": 15,
+      "header": "perzzon",
+      "t": 494.5,
+      "pre": 0,
+      "post": 4.8,
+      "inset": [
+        {
+          "crop": [
+            1500,
+            10,
+            380,
+            95
+          ],
+          "at": [
+            46,
+            600
+          ],
+          "scale": 2.6,
+          "show": [
+            4.3
+          ]
+        }
+      ],
+      "items": [
+        "mxqofuc5g9ode"
+      ],
+      "hold": 1.5,
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "hot": 1,
+        "items": [
+          {
+            "at": 0,
+            "text": "Get to the roof"
+          },
+          {
+            "at": 0,
+            "text": "Open up above the cash"
+          }
+        ]
+      },
+      "note": "Shooting down through the open ceiling: carnifex spectating Perzzon (kill feed grown, no HUD boxes)",
+      "vo": [
+        [
+          62.2,
+          65.08
+        ]
+      ],
+      "full": true,
+      "voDelay": 1.71
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-04_twitch_2948777350.mp4",
+      "match": 14,
+      "header": "carnifex",
+      "t": 313.6,
+      "pre": 0,
+      "post": 17.7,
+      "inset": [
+        {
+          "crop": [
+            70,
+            905,
+            450,
+            126
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1440,
+            912,
+            420,
+            118
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxpd0k2d1j5x5"
+      ],
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "hot": 1,
+        "items": [
+          {
+            "at": 0,
+            "text": "Get to the roof"
+          },
+          {
+            "at": 0,
+            "text": "Open up above the cash"
+          }
+        ]
+      },
+      "note": "Or an RPG down through the ceiling",
+      "vo": [
+        [
+          66.45,
+          69.35
+        ]
+      ],
+      "full": true,
+      "voDelay": 7.4
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-01_yt_bZsmUqUAiNw",
+      "match": 52,
+      "header": "commit",
+      "t": 359.8,
+      "pre": 0,
+      "post": 18.9,
+      "inset": [
+        {
+          "crop": [
+            58,
+            910,
+            428,
+            120
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1510,
+            905,
+            350,
+            98
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxqolg4ekki50"
+      ],
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "items": [
+          {
+            "at": 0,
+            "text": "Get to the roof"
+          },
+          {
+            "at": 0,
+            "text": "Open up above the cash"
+          }
+        ]
+      },
+      "note": "Outro: two moves, the question",
+      "vo": [
+        [
+          70.55,
+          81.5
+        ]
+      ]
+    }
+  ],
+  "voiceover": {
+    "file": "shorts/009_Seoul_Apartments_Defend/voiceover_post.wav",
+    "words": "shorts/009_Seoul_Apartments_Defend/words.json",
+    "gap": 0.15,
+    "tail": 0
+  },
+  "musicGapVolume": 0.28
+}

@@ -10,8 +10,9 @@
 // Writes to vod_review/youtube/ (or --out): <name>_thumbnail.png, <name>_map-my-vod.mp4 and
 // <name>.txt (YouTube description: title, credits, timestamps).
 // Per-map layout (official title crop, visible map area) lives in ../maps.json.
-import { execFileSync, spawn } from 'node:child_process';
+import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
+import { createRequire } from 'node:module';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -121,18 +122,19 @@ const view = layout?.view || { x0: -grid.width / 2, x1: grid.width / 2, y0: -gri
 const aspect = (view.x1 - view.x0) / (view.y1 - view.y0); // width / height of the visible map
 const script = (f) => path.join(HERE, f);
 
-// Serve a read-only build of the app, so nothing here can write to map-data.json.
-execFileSync('node', [path.join(ROOT, 'app/build-static.js'), path.join(tmp, 'site')], { stdio: 'ignore' });
-const server = spawn('python3', ['-m', 'http.server', String(SERVER_PORT)], { cwd: path.join(tmp, 'site'), stdio: 'ignore' });
-const url = `http://localhost:${SERVER_PORT}/`;
-await new Promise((r) => setTimeout(r, 800));
+// Serve the app here, opened in its read-only mode (?shortframes, app.js EMBED), so nothing
+// here can write to map-data.json.
+const { server } = createRequire(import.meta.url)(path.join(ROOT, 'app/server.js'));
+await new Promise((ok, fail) => server.once('error', fail).listen(SERVER_PORT, ok));
+const url = `http://localhost:${SERVER_PORT}/?shortframes`;
 
 try {
   if (mode === 'all' || mode === 'description') description();
   if (mode === 'all' || mode === 'thumbnail') await thumbnail();
   if (mode === 'all' || mode === 'video') await video();
 } finally {
-  server.kill();
+  server.closeAllConnections();
+  server.close();
   fs.rmSync(tmp, { recursive: true, force: true });
 }
 

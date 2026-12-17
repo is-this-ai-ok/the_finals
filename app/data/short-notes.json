@@ -1,4 +1,161 @@
 {
   "version": 1,
-  "notes": []
+  "notes": [
+    {
+      "id": "mxr3kh6s6q3y9",
+      "idea": "mxpcyqmqqwqzy",
+      "no": 1,
+      "t": 7.728,
+      "scene": 2,
+      "items": [
+        "mxqo1z9htsezx"
+      ],
+      "shapes": [],
+      "text": "the last frame of this clip does not need to freeze. move on to the next scene",
+      "status": "addressed",
+      "created": "2026-12-17T05:06:48.196Z",
+      "thread": [
+        {
+          "by": "claude",
+          "text": "Removed the 1.5 s freeze on the last frame: the clip now cuts straight to the still with the drawing.",
+          "at": "2026-12-17T05:20:45.429Z"
+        }
+      ],
+      "st": 2.728,
+      "spec": "009_Seoul_Apartments_Defend"
+    },
+    {
+      "id": "mxr3l3xlwdynf",
+      "idea": "mxpcyqmqqwqzy",
+      "no": 2,
+      "t": 17.201,
+      "scene": 5,
+      "items": [
+        "mxqzcc99u1ey8"
+      ],
+      "shapes": [],
+      "text": "use clip 5 as the background video. show the logo and name so that its clearly visible but the background video is also vaguely visible.",
+      "status": "addressed",
+      "created": "2026-12-17T05:07:17.673Z",
+      "thread": [
+        {
+          "by": "claude",
+          "text": "The card now plays clip 5 (commit walking up to the station, 11:29:32) behind the logos and names, blurred and dimmed to 30% so the names stay clear. I listed clip 5 in this scene, but it still has its skip mark, so it does not get a scene of its own.",
+          "at": "2026-12-17T05:20:45.429Z"
+        }
+      ],
+      "st": 0.001,
+      "spec": "009_Seoul_Apartments_Defend"
+    },
+    {
+      "id": "mxr3p2mni6kyl",
+      "idea": "mxpcyqmqqwqzy",
+      "no": 3,
+      "t": 0,
+      "scene": 0,
+      "items": [
+        "mxqz446wpf405"
+      ],
+      "shapes": [],
+      "text": "music doesn't start in the beginning. I want the music to immediately start when the clip starts",
+      "status": "addressed",
+      "created": "2026-12-17T05:10:22.607Z",
+      "thread": [
+        {
+          "by": "claude",
+          "text": "The song (002 THE FINALS) opens with 1.2 s of silence. The music now starts 1.2 s into the song (musicLoop 1.2–113), so it plays from the first frame.",
+          "at": "2026-12-17T05:20:45.429Z"
+        }
+      ],
+      "st": 0,
+      "spec": "009_Seoul_Apartments_Defend"
+    },
+    {
+      "id": "mxr3snm94srvz",
+      "idea": "mxpcyqmqqwqzy",
+      "no": 4,
+      "t": 12.334,
+      "scene": 3,
+      "items": [
+        "mxqp5s2ucoa4q"
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "x": 0.0078,
+          "y": 0.8002,
+          "w": 0.4663,
+          "h": 0.0752,
+          "id": "A"
+        },
+        {
+          "type": "box",
+          "x": 0.5475,
+          "y": 0.7738,
+          "w": 0.4327,
+          "h": 0.1036,
+          "id": "B"
+        }
+      ],
+      "text": "A: \nB: \nI need A & B for clips to have a standard format/size/placement.\n1. give space on the edge of the video (tiktok clips the edge)\n2. A & B are touching in the middle\n3. I want A&B to be the same width and height. we can cut off the top portion of the loadout. the icons of the loadouts are whats important",
+      "status": "addressed",
+      "created": "2026-12-17T05:13:09.777Z",
+      "thread": [
+        {
+          "by": "claude",
+          "text": "Every clip now puts the health bar and the loadout in two standard boxes, both 500×152 px. They touch at the middle and sit 40 px in from both edges (y 1540–1692). The loadout crops cut the weapon name off the top and keep the icons and their counts. Measured for LostBoyKaleido, carnifex and commit, and saved as the standard for the next Shorts.",
+          "at": "2026-12-17T05:20:45.429Z"
+        }
+      ],
+      "st": 3.634,
+      "spec": "009_Seoul_Apartments_Defend"
+    },
+    {
+      "id": "mxr4bpe5zwjek",
+      "idea": "mxpcyqmqqwqzy",
+      "no": 5,
+      "t": 86.049,
+      "scene": 16,
+      "items": [
+        "mxqofuc5g9ode"
+      ],
+      "shapes": [],
+      "text": "remove the health bar and loadout on the bottom.\nthis is in spectator view. \ninstead of clips from carnifex, lets change it to perzzon b/c he was in the same team as carnifex",
+      "status": "addressed",
+      "created": "2026-12-17T05:27:58.541Z",
+      "thread": [
+        {
+          "by": "claude",
+          "text": "Scene 17 is carnifex spectating Perzzon, so I took off the health bar and loadout boxes (they showed the spectator HUD). I kept the grown kill feed, and the credit now says \"Clips from Perzzon\" (twitch.tv/perzzon). Scene 15 is carnifex's own view, so it stays as it was.",
+          "at": "2026-12-17T05:42:22.075Z"
+        }
+      ],
+      "st": 2.749,
+      "spec": "009_Seoul_Apartments_Defend"
+    },
+    {
+      "id": "mxr4cgjnhsqwy",
+      "idea": "mxpcyqmqqwqzy",
+      "no": 6,
+      "t": 17.42,
+      "scene": 5,
+      "items": [
+        "mxqzcc99u1ey8",
+        "mxqoisbldmutk"
+      ],
+      "shapes": [],
+      "text": "there is clip where perzzon's gameplay is shown through spectator view\nlets also show perzzon's logo and name here.",
+      "status": "addressed",
+      "created": "2026-12-17T05:28:33.731Z",
+      "thread": [
+        {
+          "by": "claude",
+          "text": "The card now shows Perzzon between carnifex and commit (logo, name, twitch.tv/perzzon). Your recorded line only names carnifex and commit, so if you want Perzzon said out loud, re-record that line.",
+          "at": "2026-12-17T05:42:22.075Z"
+        }
+      ],
+      "st": 1.72,
+      "spec": "009_Seoul_Apartments_Defend"
+    }
+  ]
 }

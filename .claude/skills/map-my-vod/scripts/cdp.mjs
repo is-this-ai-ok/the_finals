@@ -1,9 +1,10 @@
 // Minimal headless-Chrome driver over the DevTools protocol (no dependencies).
-//   const value = await render({ url, w, h, dpr, scripts, cfg, screenshot })
+//   const value = await render({ url, w, h, dpr, scripts, cfg, screenshot, transparent })
 // Opens `url` at a w x h viewport, sets window.CFG = cfg, evaluates each script
 // file in order (the last one's result is returned), and optionally saves a PNG.
 // `pull(evaluate)`, if given, runs before Chrome closes, to fetch results too
-// big for one DevTools message piece by piece.
+// big for one DevTools message piece by piece. `transparent`: the screenshot keeps the page's
+// transparency (a transparent body) instead of Chrome's white.
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 import net from 'node:net';
@@ -19,7 +20,7 @@ export const freePort = () => new Promise((ok, fail) => {
   s.listen(0, '127.0.0.1', () => { const { port } = s.address(); s.close(() => ok(port)); });
 });
 
-export async function render({ url, w, h, dpr = 1, scripts = [], cfg = {}, screenshot, pull }) {
+export async function render({ url, w, h, dpr = 1, scripts = [], cfg = {}, screenshot, pull, transparent }) {
   const PORT = await freePort();
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'mmv-chrome-'));
   const chrome = spawn(CHROME, [
@@ -50,6 +51,7 @@ export async function render({ url, w, h, dpr = 1, scripts = [], cfg = {}, scree
 
     await send('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: dpr, mobile: false });
     await send('Page.enable');
+    if (transparent) await send('Emulation.setDefaultBackgroundColorOverride', { color: { r: 0, g: 0, b: 0, a: 0 } });
     await send('Page.navigate', { url });
     await sleep(2500);
 
