@@ -7,9 +7,10 @@
   2:57:11; photo `2948777350_025711`]. The station's icon is one point on the path: the box can
   be well away from it, so judge a platform station by the platform, not by the ✕-to-icon
   distance (see `general.md` → "A moving-platform station").
-- Ground stations are still used: of 4 Defends seen, one was on a platform (S8), the others at
+- Ground stations are still used: of 5 Defends seen, one was on a platform (S8), the others at
   S2's tower, S7 (the SE helipad) and S6 (the server hall) [data: carnifex 2:57:05, 3:02:51;
-  commit 6:17:32, 6:20:39]. A platform icon (S8) near the spot isn't the answer by default.
+  commit 6:17:32, 6:20:39]. Fifth: S11, the Data Center's W-edge roof (a ground icon), the
+  box ~20 m below the user's ledge [you: perzzon12 2:04:03 (S11, Final)]. A platform icon (S8) near the spot isn't the answer by default.
 
 ## Platform stations
 

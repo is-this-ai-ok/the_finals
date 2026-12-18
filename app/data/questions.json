@@ -1735,6 +1735,263 @@
       "answer": "",
       "status": "open",
       "created": "2026-12-18"
+    },
+    {
+      "title": "Fortune uni_ 3:10:27: S9, or the glass block north of the pad?",
+      "map": "Fortune Stadium.webp",
+      "body": "You linked this Defend to S9 with very low confidence. After the launch at 3:11:08 uni_ crashed through the glass block north of Sector 5's pad, with A about 17–20 m to his left through its window. The marker read 47–55 m at ~351° from the pad. Could the station be S13, S2, or a new one in that block instead of S9? If you're still unsure, say so and I'll leave it out of the knowledge.",
+      "points": [
+        {
+          "x": 1307.8,
+          "y": 4332.2,
+          "label": "S9 (your link)"
+        },
+        {
+          "x": 2071.6,
+          "y": 4464.7,
+          "label": "S13"
+        },
+        {
+          "x": 1873.2,
+          "y": 4713.9,
+          "label": "S2"
+        },
+        {
+          "x": 1786,
+          "y": 4392,
+          "label": "my ✕"
+        }
+      ],
+      "timestamps": [
+        {
+          "vod": "2026-12-12_twitch_2956764963.mp4",
+          "t": 11427,
+          "label": "uni_ 3:10:27 Defend start",
+          "id": "mxuegadbkmset"
+        },
+        {
+          "vod": "2026-12-12_twitch_2956764963.mp4",
+          "t": 11466,
+          "label": "uni_ 3:11:06 back on the pad",
+          "id": "mxu0nzcuaxp0i"
+        },
+        {
+          "vod": "2026-12-12_twitch_2956764963.mp4",
+          "t": 11471,
+          "label": "uni_ 3:11:11 through the glass",
+          "id": "mxu2wdikm1rlf"
+        }
+      ],
+      "id": "mxupq8icfba16",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-18"
+    },
+    {
+      "title": "Seoul: one GIMBAP PAL kiosk in the Mall, or two?",
+      "map": "Seoul.webp",
+      "body": "At 7:30:18 the predictor placed perzzon by a GIMBAP PAL kiosk (the one in Embark's rework picture) and called the box a new Mall station; it was S4. The kiosk near S4 shows floor \"5\", the rework view's shows \"6\". Is it one kiosk on two floors, or two kiosks?",
+      "points": [
+        {
+          "x": 1014.2,
+          "y": 1696.5,
+          "label": "S4"
+        },
+        {
+          "x": 1414,
+          "y": 1720,
+          "label": "rework-picture kiosk"
+        },
+        {
+          "x": 1490,
+          "y": 1690,
+          "label": "my ✕"
+        }
+      ],
+      "timestamps": [
+        {
+          "vod": "2026-12-14_twitch_2958437039.mp4",
+          "t": 27018,
+          "label": "perzzon 7:30:18 kiosk",
+          "id": "mxuzh2hnq234v"
+        },
+        {
+          "vod": "2026-12-14_twitch_2958437039.mp4",
+          "t": 27019,
+          "label": "perzzon 7:30:19 Defend start",
+          "id": "mxuj5t4sqd2tx"
+        }
+      ],
+      "id": "mxuabhjk6pthd",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-18"
+    },
+    {
+      "title": "Monaco Royal Plaza: where is the black-topped yellow cylinder?",
+      "map": "Monaco.webp",
+      "body": "At grad 0:24:38 the predictor assumed grad stood at the cylinder (and that S16 is beside it); really it was ~20 m ahead across the ring, and the box was S23. Can you place the cylinder on the map (answer with x, y), and say if S16's box is beside it?",
+      "points": [
+        {
+          "x": 979.5,
+          "y": 2417.7,
+          "label": "S16"
+        },
+        {
+          "x": 1362.8,
+          "y": 2895.1,
+          "label": "S23 (answer)"
+        },
+        {
+          "x": 1260,
+          "y": 2650,
+          "label": "my ✕"
+        }
+      ],
+      "timestamps": [
+        {
+          "vod": "2026-12-13_twitch_2957393786.mp4",
+          "t": 1478,
+          "label": "grad 0:24:38 Defend start",
+          "id": "mxuxyyvpan7sp"
+        },
+        {
+          "vod": "2026-12-13_twitch_2957393786.mp4",
+          "t": 1518,
+          "label": "grad 0:25:18 cylinder ahead",
+          "id": "mxuwx7nlhopmw"
+        }
+      ],
+      "id": "mxugy7otvqel5",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-18"
+    },
+    {
+      "title": "Kyoto EkaZo 1:05:38: did the team zipline from the temple hall toward Training Quarters?",
+      "map": "Kyoto.webp",
+      "body": "The predictor left the player at the temple hall (vault 2) but A went from 121 m to 33 m in 11 s, so he must have moved fast; the answer was S4. Was it a zipline from the hall? And is the red ground-level THE FINALS wall at 1:05:46 the one about 30 m east of S4, between Training Quarters and Residential?",
+      "points": [
+        {
+          "x": 877,
+          "y": 852,
+          "label": "temple hall (vault 2)"
+        },
+        {
+          "x": 638,
+          "y": 832,
+          "label": "player at 1:05:44 (worked back)"
+        },
+        {
+          "x": 542.5,
+          "y": 831.8,
+          "label": "S4 (answer)"
+        },
+        {
+          "x": 775,
+          "y": 858,
+          "label": "my ✕"
+        }
+      ],
+      "timestamps": [
+        {
+          "vod": "2026-12-17_yt_MAeoUOidm14",
+          "t": 3933,
+          "label": "EkaZo 1:05:33 in the hall, A 121 m",
+          "id": "mxu8tu3b41zcx"
+        },
+        {
+          "vod": "2026-12-17_yt_MAeoUOidm14",
+          "t": 3938,
+          "label": "EkaZo 1:05:38 zipline?",
+          "id": "mxugw8wcayand"
+        },
+        {
+          "vod": "2026-12-17_yt_MAeoUOidm14",
+          "t": 3946,
+          "label": "EkaZo 1:05:46 red FINALS wall",
+          "id": "mxunahsz8rk1r"
+        }
+      ],
+      "id": "mxutttrvi9kxf",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-18"
+    },
+    {
+      "title": "SYS-HORIZON perzzon 2:42:02: facing 325° or 345°?",
+      "map": "SYS-HORIZON.webp",
+      "body": "Your note says facing 325°, but the HUD compass in the frame reads about 345°. Which is right? It changes where C (68 m) and B (143 m) point from your spot. Was B there S10, the blue-grid cubes roof west of the chrome sphere?",
+      "points": [
+        {
+          "x": 2290,
+          "y": 3574,
+          "label": "your spot"
+        },
+        {
+          "x": 1662.7,
+          "y": 4340.7,
+          "label": "S16 (C)"
+        }
+      ],
+      "timestamps": [
+        {
+          "vod": "2026-12-14_twitch_2958437039.mp4",
+          "t": 9722,
+          "label": "perzzon 2:42:02 your clue moment",
+          "id": "mxuvc3xs25urq"
+        }
+      ],
+      "predictions": [
+        {
+          "vod": "2026-12-14_twitch_2958437039.mp4",
+          "t": 9744
+        }
+      ],
+      "id": "mxu7eaykbqtfu",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-18"
+    },
+    {
+      "title": "Las Vegas: where is the jump pad on the red street between Argon and Glamor?",
+      "map": "Las Vegas.webp",
+      "body": "At perzzon 3:22:31 the box (new S23) was 11 m from a jump pad on the red north–south street. The map image put the pad at the ✕-labelled spot, but the readings say about 1660–1720, 1950–2050. Where is it?",
+      "points": [
+        {
+          "x": 1579.1,
+          "y": 1991.8,
+          "label": "S23"
+        },
+        {
+          "x": 1690,
+          "y": 2000,
+          "label": "pad from the readings"
+        },
+        {
+          "x": 1845,
+          "y": 2136,
+          "label": "pad from the map image"
+        }
+      ],
+      "timestamps": [
+        {
+          "vod": "2026-12-14_twitch_2958437039.mp4",
+          "t": 12150,
+          "label": "perzzon 3:22:30 by the pad",
+          "id": "mxumf7lk7d6ne"
+        },
+        {
+          "vod": "2026-12-14_twitch_2958437039.mp4",
+          "t": 12151,
+          "label": "perzzon 3:22:31 Defend start",
+          "id": "mxua4sksr5m9t"
+        }
+      ],
+      "id": "mxulcfifiynie",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-18"
     }
   ]
 }

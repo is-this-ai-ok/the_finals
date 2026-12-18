@@ -41,10 +41,11 @@ Marked by the user (the station's `variant` toggle in the app): **S1** (946, 108
 | impieux 0:14–0:18 | R2 | S20 (ground, Hotels), S24 (suspended), S2 (ground, Park) |
 | impieux 4:41 | R2 | S26 (ground, Hotels) |
 | carnifex 4:24–4:30 | Final | S4, S19 (both suspended) |
+| grad 0:05 | R1 | S32 (ground, Park north) |
 
 [data]
 
-So **ground stations are used in this variant too**: 10 of 22 Defends were on the ground. Whether
+So **ground stations are used in this variant too**: 11 of 23 Defends were on the ground. Whether
 a Defend is on a structure has to be seen in the frames (open sky all around, a long drop, the
 arena far below), not assumed from the variant. [data]
 

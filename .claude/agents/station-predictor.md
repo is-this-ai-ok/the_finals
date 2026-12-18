@@ -22,7 +22,9 @@ honest about how sure you are. Work from the repo root
    dominates (2026-12-09: Seoul script 10.0, long readings 12–14; Nozomi 10.7, map.md's 14;
    Bernal 15.5, the user's long reading 12.7). With no scale at all, test 9–20 (and lower on
    a small image) and never rule out a zone by a fit at one assumed scale. Sanity-check any scale:
-   this match's station-to-station marker distances must fit inside the playable area.
+   this match's station-to-station marker distances must fit inside the playable area. Write
+   both figures (script and `map.md`) and which one you used (2026-12-18: SYS-HORIZON script
+   11.4 vs 15.3, Seoul 10 vs 14).
 
 Trust only `[you: …]` and `[data]` entries. `[mine]` entries and earlier agents' notes
 (`vod_review/station-predictions/*.notes.md`) are unconfirmed and have misled predictions before.
@@ -86,7 +88,12 @@ Trust only `[you: …]` and `[data]` entries. `[mine]` entries and earlier agent
    A landmark the map has several of (jump pads, "SECTOR N" signs): write down **which copy**
    and why, after testing the readings from each.
    **Label the anchor `confirmed` (a `[you: …]` / `[data]` spot) or `assumed`**; steps 5–7
-   depend on it, and it goes in the output as `player.anchor_kind`. A spot described in a
+   depend on it, and it goes in the output as `player.anchor_kind`. `confirmed` means you're
+   **at** it: a user spot or a user-given landmark within ~5 m in the frame. A landmark 15+ m
+   across a plaza, an icon's point, or decor from a rework picture (Seoul's GIMBAP PAL kiosk
+   repeats) is `assumed` (Monaco 0:24:38, Seoul 7:30:19). First check the frames against the
+   map's `photos/`: a re-found user photo view (same facing, same foreground) is a confirmed
+   anchor at the user's x, y (Las Vegas 2:59:15, ✕ 3.5 m). A spot described in a
    user-given zone or station entry (Las Vegas's walkable print roof) is confirmed, not a ±40 m
    map-image feature. A landmark's coordinate is one point: "right beside its wall" puts you at the
    face you see, not at the point; give a big block's extent (Seoul's 101 tower: 37 m off).
@@ -100,7 +107,13 @@ Trust only `[you: …]` and `[data]` entries. `[mine]` entries and earlier agent
    at 2:09).
    **Teleport scan:** before placing, look through T−40 to T for a Gateway prompt ("E USE" glass
    cube), a launch or a redeploy; more than ~6 m/s between two frames means you were moved.
-   Only frames after it place you (Bernal 0:26:42: 85 m in 8 s, ✕ 103 m).
+   Only frames after it place you (Bernal 0:26:42: 85 m in 8 s, ✕ 103 m). The same between the
+   anchor frame and any later reading frame: if a marker's distance changed faster than ~6 m/s
+   (a zipline, a pad, a fall), place yourself again or project from the anchor frame (Kyoto
+   1:05:48: A 121 → 33 m in 11 s, the player left at the hall, ✕ 81 m).
+   **No compass digits in a frame** (a STOLE CASHOUT banner over it, a stream without one):
+   write "no compass" and take no bearing from it; facing then comes from two placed landmarks,
+   and the confidence is at most "zone only" (Seoul 7:33:12, ✕ 74 m; Monaco 0:24:38).
    **Field of view:** before taking a bearing from a marker's place on screen, measure this
    stream's field of view (a linked station's marker from a placed spot, or the compass strip's
    ticks) and write it down. carnifexGG's is ~125° (checked against the user's facings), lamp's ~120°, so offsets read with 100° came out ~0.6
@@ -115,12 +128,17 @@ Trust only `[you: …]` and `[data]` entries. `[mine]` entries and earlier agent
    below you can still be far: check it against a marker's distance. A view re-found on a wide court
    or plaza is good to ~10 m: widen the 20 % check below by that. With only a `[mine]` or
    assumed anchor the confidence is at most "guess", unless the marker is within ~15 m in that
-   frame, or two independent markers / frames fit the same icon within 20 %: then "likely".
+   frame, or two independent markers / frames fit the same icon within 20 %, or (for `"none"`)
+   an independent chain from other frames puts the spot within ~12 m of it: then "likely"
+   (SYS-HORIZON 2:42:24, rated guess, ✕ 3 m).
 5. **Place the station** from the **same frame**: the marker's distance (HUD metres × the map's
    "answers" scale) along its bearing (compass heading, then left / right / behind by its side
    of the screen; a marker behind or beside you is that far in its direction, not where you
    stand). Take the distance only from a "CASHOUT $N" marker: a circle on a teammate's name
-   label is his distance. Prefer the frame nearest the Defend's start where the box is
+   label is his distance: quote the marker's digits ("CASHOUT $12000 54m") for every distance;
+   a marker with no digits is "no distance" (direction only), and a marker drawn over a nearby
+   object isn't on it (Bernal 4:08:51 and Monaco 0:24:38: a teammate's 23 m / 14 m label read as
+   the box, ✕ 33 / 24 m). Prefer the frame nearest the Defend's start where the box is
    ≤ 25 m away; later frames (after fights) and long back-projections are only cross-checks.
    With no anchor at the Defend, place from frames within ~30 s of it, not from the match start. This is the station's estimated spot. Skip readings that jump (71 → 14 m in 2 s),
    markers pinned at the screen edge (a side only), a big "VAULT N" headline marker with an
@@ -141,8 +159,16 @@ Trust only `[you: …]` and `[data]` entries. `[mine]` entries and earlier agent
    runner-up, with no side-of-screen tie-breaker from a frame where the player isn't placed.
    When distance can't decide, the station's own prior in `map.md` (how often it was the
    answer) breaks the tie.
+   When a candidate in the marker's direction fails **only** on distance or scale, write
+   "anchor FAIL": move the player along the line and keep the icon (pick or runner-up), never
+   `"none"` for it (Monaco S23 needed 15–19 u/m from an assumed spot).
    **Work out `at` from the placed player and the marker before looking at icons**, and write the
-   gap from `at` to the pick. Never copy `at` from the picked icon (Nozomi round 2: all three
+   gap from `at` to the pick. Scan T to T+120 s for the box within ~10 m of a spot you can place:
+   take `at` from that frame (Seoul 7:33:12: box 4 m at 7:35:11, unused). Otherwise use the
+   longest level reading (over ~25 m) from a placed spot, even after T+10 s, and say which
+   (Las Vegas 3:22:46: 34 m from the landing roof fits to ~1 m; `at` from short readings 10.5 m).
+   The same letter's readings in this match's earlier Defends are cross-checks until a cashout
+   ends on that letter (Kyoto 1:03:52: A 220 m from S5 lands 16 m from S4). Never copy `at` from the picked icon (Nozomi round 2: all three
    misses had the ✕ within 5 m of the wrong icon). With no anchor placed, say "`at` worked back
    from the icon". For each distance, say where it came from (the CASHOUT marker or a name label).
    **Write every cross-check as PASS or FAIL** with its numbers. A FAIL (more than ~10–20 % off)
@@ -163,7 +189,11 @@ Trust only `[you: …]` and `[data]` entries. `[mine]` entries and earlier agent
    (two readings from different frames agree and the nearest icon fails both bearing > 30° and
    distance > 2× the allowance; or a feature fixed on the map right by the box, such as the
    boundary wall, a sector sign beside you, or a platform box with no platform icon within ~100 m,
-   puts it away from every icon). Then answer `"none"` and list them in
+   puts it away from every icon). Each check names its frame, the compass value and the marker
+   digits read; edge-pinned, bottom-band, no-compass and name-label readings don't count, and a
+   check counts only if the icon fails from **every point within the anchor's error** (±40 m
+   for an assumed spot): a bearing from the assumed spot isn't one (Seoul 7:30:19, Bernal
+   4:08:51; the boundary wall at Seoul 2:03:35 held, ✕ 1 m). Then answer `"none"` and list them in
    `player.independent_checks` (all 4 misses of 2026-12-16 were a right `"none"`, ✕ 2–9 m, forced
    onto an icon 28–155 m off: Fortune S19, S20; Kyoto S18, S19). `station.py apply` skips a
    `"none"` with neither `anchor_kind` `"confirmed"` nor `independent_checks`. When you still pick
@@ -178,7 +208,11 @@ Trust only `[you: …]` and `[data]` entries. `[mine]` entries and earlier agent
    roof; Seoul S6: up to the scaffold deck). **The pick's own landmark seen apart from you** (its
    dome across the way while you're in a belfry) rules the pick out (Bernal S22, not S4).
    **Before `"none"`, list every icon within the anchor's
-   error, including ones with an empty entry, each with PASS / FAIL and the reading** (Bernal
+   error, including ones with an empty entry, each with PASS / FAIL and the reading**, re-tested
+   from the anchor frame's own long reading (pinned markers' distances included, from a
+   confirmed spot), not only from a spot carried forward from it, and from every user spot in
+   that icon's entry against the matching frame (Kyoto S4: 121 m pinned from the hall, 6 m off;
+   Monaco S23 vs impieux 0:09:28) (Bernal
    3:02:35: S12 32 m away, never named). **When the look or your spot matches a station's
    user-given entry, keep that station** (pick or runner-up) even if a bearing or a long
    projection rules it out: the reading is wrong (Fangwai 4:55:19 "under the construction

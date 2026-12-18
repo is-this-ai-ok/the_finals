@@ -282,3 +282,6 @@ predictions (until the new process is ready), no Enemy Appears (paused). `attack
 | `2026-12-17_twitch_2961081182.mp4` | perzzon | 10h58m | downloading |
 | `2026-12-14_twitch_2958445315.mp4` | naghostx6 (new, logo fetched) | 8h56m | downloading |
 | `2026-12-12_twitch_2956800960.mp4` | hotcrossbuntv | 13h23m | downloading (host now reachable) |
+- 2026-12-18 08:52: first download tabs vanished ~1 min in; restarted 15:05 (resumed from .part). Watchdog on logs now.
+- 15:45: perzzon + naghostx6 downloaded (start 0, lengths match). vod-mapper started for both (OUT=/tmp/tag-vod/<key>/).
+- 15:50: hotcrossbuntv downloaded (start 0, 48170 s). vod-mapper started.

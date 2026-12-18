@@ -1607,6 +1607,19 @@
             "x": 1712,
             "y": 3509
           }
+        },
+        {
+          "id": "mxtln1shxyien",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2620.6,
+            "y": 1267.5
+          },
+          "children": [],
+          "gridPos": {
+            "x": 1267.5,
+            "y": 2620.6
+          }
         }
       ],
       "imageSize": {
@@ -9821,6 +9834,32 @@
             "x": 2666.6,
             "y": 2300.3
           }
+        },
+        {
+          "id": "mxtltf6y279qa",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 1991.8,
+            "y": 1579.1
+          },
+          "children": [],
+          "gridPos": {
+            "x": 1579.1,
+            "y": 1991.8
+          }
+        },
+        {
+          "id": "mxtlve3mhylne",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 1925.8,
+            "y": 2385
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2385,
+            "y": 1925.8
+          }
         }
       ],
       "imageSize": {
@@ -14385,6 +14424,32 @@
             "x": 780.3,
             "y": 1606.3
           }
+        },
+        {
+          "id": "mxtm7sm7wb9yu",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 4340.7,
+            "y": 1662.7
+          },
+          "children": [],
+          "gridPos": {
+            "x": 1662.7,
+            "y": 4340.7
+          }
+        },
+        {
+          "id": "mxtma9fa75v35",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 2453.4,
+            "y": 1972.1
+          },
+          "children": [],
+          "gridPos": {
+            "x": 1972.1,
+            "y": 2453.4
+          }
         }
       ],
       "imageSize": {
@@ -17181,6 +17246,32 @@
           "gridPos": {
             "x": 2273.2,
             "y": 1802.2
+          }
+        },
+        {
+          "id": "mxtm1jan2ba3l",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 4308,
+            "y": 2767.2
+          },
+          "children": [],
+          "gridPos": {
+            "x": 1158,
+            "y": 2767.2
+          }
+        },
+        {
+          "id": "mxtm6katqpwg0",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 3117.6,
+            "y": 238.4
+          },
+          "children": [],
+          "gridPos": {
+            "x": 2348.4,
+            "y": 238.4
           }
         }
       ],
@@ -21979,6 +22070,19 @@
           "gridPos": {
             "x": 4223.3,
             "y": 2233.3
+          }
+        },
+        {
+          "id": "mxtlx9ohclqat",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 4020.2,
+            "y": 2100.9
+          },
+          "children": [],
+          "gridPos": {
+            "x": 4102.6,
+            "y": 1134.4
           }
         }
       ],
@@ -74246,6 +74350,18 @@
           "cut": {
             "from": 25692,
             "n": 1
+          },
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mxcz73uaafg62",
+            "why": "Same cashout as the 7:10:00 Defend you linked to S28: A $25,000 is team m's cashout from ~7:08:12 (Complete 7:10:12 = start + 120 s, Final), this attempt (7:08:21-7:09:06) and the next (7:09:24, ends in our steal at 7:10:00) both chase marker A $25,000 inside that window. Frames: drop-in 7:08:23 on a street beside the temple's outer wall, A 101 m (headline) / 92 m (pinned right); 7:08:25 A 95 m ahead past the temple wall and arched gate; 7:08:29 temple courtyard with stairs, A 66 m; 7:08:33 onto grey-tiled temple roofs, A ~42 m; 7:08:51 eliminated on the temple roofs with A 11 m below-left. Your 7:09:55 spot (3825,1851) facing SW has A ~20 m ahead: at = (3671,1697), 9 m from S28. Runner-up S26 (the other west-approach temple station, the old S26/S28 confusion). sure",
+            "by": "claude",
+            "made": 1797636189794,
+            "runnerUp": "mxbanss5y3o0w",
+            "at": {
+              "x": 3671,
+              "y": 1697
+            }
           }
         },
         {
@@ -74253,7 +74369,18 @@
           "t": 25701,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "map": "Fangwai City.webp",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mwkecya5sbwkn",
+            "why": "The Attack's spawn (the respawn, same second). The marker is A = S28 (same cashout as the 7:10:00 Defend you linked): 101 m (headline) at +0 s, 92-95 m at +2-4 s; the view is a street beside the temple's outer wall (temple on the right, a red wall on the left, the sea and palms ahead), then over the wall into a courtyard (A 66 m at +8 s). sp3 -> S28 1014 u = 93 m PASS (8 m), sp18 87 m (14 m) but on the temple's west side, which doesn't match the view, sp8 69 m FAIL, sp6 130 m FAIL. sp3 sits inside the temple's north part, while the view is the street outside the wall, so the real spot may be 20-40 m N of it. Adding the grey B 164 m as S13 (the 7:12 answer) puts it at about (3640, 2750), 35-40 m from sp3/sp8, hence runner-up none. guess",
+            "by": "claude",
+            "made": 1797636189942,
+            "at": {
+              "x": 3800,
+              "y": 2720
+            }
+          }
         },
         {
           "id": "mx9pn2sp7174e31",
@@ -74268,7 +74395,19 @@
           "t": 25764,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "map": "Fangwai City.webp",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mxbawqf4o882f",
+            "why": "The Attack's spawn (the respawn, same second). Construction look: red scaffold walls, a red alley, portacabins and cones, like your sp20 photo. A = S28 (the steal at 7:10:00 you linked): 94 m at +0 s, 88 m at +2 s, 76 m at +4 s facing E (compass 94 deg) with A a little right. sp20 -> S28 1063 u = 94 m at 11.3 u/m, bearing 87 deg PASS; sp2 137 m FAIL. Station confirmed, one marker: likely",
+            "by": "claude",
+            "made": 1797636189942,
+            "runnerUp": "mwkd447hb1de3",
+            "at": {
+              "x": 2600,
+              "y": 1560
+            }
+          }
         },
         {
           "tag": "cashout_attack",
@@ -74281,7 +74420,19 @@
             "from": 25692,
             "n": 2
           },
-          "why": "1 other bar (final); attempt 2, after our wipe"
+          "why": "1 other bar (final); attempt 2, after our wipe",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mxcz73uaafg62",
+            "why": "Ends in our Team Stole a Cashout at 7:10:00, the Defend you linked to S28 (the chain; attack.py todo still lists it as waiting because chain hasn't been rerun since the split). Its own frames agree: drop-in among Construction's red scaffold walls, A 94 m (7:09:24) / 88 m (7:09:26); 7:09:28 facing E (compass 94 deg), A 76 m a little right; 7:09:32 through the Construction site gate (sign 城市建設署), A 53 m; then over the temple roofs onto the box; 7:09:54-56 A ~17-20 m below on the roofs at your 7:09:55 spot (3825,1851) facing SW, S28 28 m from it. PASS: sp20 -> S28 is 1063 u = 94 m at 11.3 u/m, bearing 87 deg = the E heading. Box placed from your spot, so sure even though it comes from the chain. Runner-up S26. sure",
+            "by": "claude",
+            "made": 1797636189794,
+            "runnerUp": "mxbanss5y3o0w",
+            "at": {
+              "x": 3671,
+              "y": 1697
+            }
+          }
         },
         {
           "id": "mx9pn2sp71916a0",
@@ -74368,6 +74519,18 @@
           "cut": {
             "from": 25926,
             "n": 1
+          },
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8ola700cres",
+            "why": "Target: B $25,000 (team m's cashout; ours is banked $25,000). Zone Garden for sure: at the box grey-brick walls with green-glazed caps, bonsai in pots, a stone lion, a moon gate and round mosaic courtyard (free cam 7:12:08 B ~12 m; 7:12:50 B ~14 m below; 7:13:00 B ~15 m at 232 deg from a red-pillared lattice pavilion, compass 234 deg; 7:13:02 lion + bonsai). Which Garden station is a split: (1) DISTANCE from your confirmed 7:09:55 spot (3825,1851): the same letter B (then grey) read 194 m, i.e. ~2100-2250 u at 10.9-11.5 u/m. S13 is 2466 u (13-16 % long, borderline PASS), S22 2643 (25 % FAIL), S8 3111 (needs 16 u/m, FAIL), S30 2992 FAIL. (2) The grey marker C (44 m at the spawn, then 59/78/113/121 m as we went away from it; also 104-116 m at the temple in 7:16): fits S21 everywhere; C-to-B 121-128 m fits S13 (1336 u = 116-123 m), S8 (1378 u) and S22 (1409 u), not S4/S18. (3) Spawn: B 93 m + C=S21 44 m give two spots, (2962,3299) on the Transfer Station's SW edge (Transfer look: glass-railed stairs, walkway bridge, red building = what we see) or (2794,3995) by sp16 (Garden). From (2962,3299) every B screen side fits S13 (7:12:12 B right at facing ~229, 7:12:18 compass 304 deg with B ~15 deg left = 289 deg, S13 at 285 deg from there); from sp16 S8 fits the 7:12:18 bearing as well and the 7:12:16 C side fits better. (4) The approach heads SW (7:13:00 234 deg, 7:13:43 229 deg in attempt 2), which fits S13/S22 from the east, S8 only from the NE. A red-and-white painted roof and a green hillside behind the box (7:13:47, 7:14:04) point to the Garden's south edge by the Residential Area. Distance from a user-confirmed spot wins over screen sides: S13. But S13's entry ('looks Residential, FIGHT. FALL. RISE. room') doesn't match the garden courtyard, S22 (17 m away, Garden south end) fits the look too, and S8 (moon gate + bonsai courtyard, a pond) is the other story: runner-up S8. at from the 194 m circle and the C=S21 circle (lands 17 m S of S13). guess",
+            "by": "claude",
+            "made": 1797636189795,
+            "runnerUp": "mx8h8ks26czvu",
+            "at": {
+              "x": 2000,
+              "y": 3250
+            }
           }
         },
         {
@@ -74375,7 +74538,19 @@
           "t": 25930,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "map": "Fangwai City.webp",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": null,
+            "why": "The Attack's spawn (the respawn, same second). Transfer look: a plaza with glass-railed stairs, a walkway bridge, a red building. Markers at +0 s: B 93 m (headline, arrow right), the grey C 45 m (pinned top-left, behind-left) at compass 175 deg. With C = S21 (it fits S21 in every later frame) and B = S13 (my Attack pick) the fit is (2962, 3299), 73-80 m from every icon (sp16 73 m, sp9 80 m, sp18 80 m). If B is S8 instead (the Attack's runner-up), the same two markers give (2794, 3995), 9 m from sp16, hence runner-up sp16. Both markers rest on assumed stations: guess",
+            "by": "claude",
+            "made": 1797636189942,
+            "runnerUp": "mx9dm46kgf128",
+            "at": {
+              "x": 2962,
+              "y": 3299
+            }
+          }
         },
         {
           "id": "mx9pn2sp7273585",
@@ -74390,7 +74565,19 @@
           "t": 26009,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "map": "Fangwai City.webp",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": null,
+            "why": "The Attack's spawn (the respawn, same second). The same plaza as 7:12:10 (glass-railed stairs, banyan tree, bus shelter with posters), the same readings: B 94 m, C 44 m. The same fit and the same split as 7:12:10 (none at the Transfer SW edge with B = S13; sp16 with B = S8). guess",
+            "by": "claude",
+            "made": 1797636189942,
+            "runnerUp": "mx9dm46kgf128",
+            "at": {
+              "x": 2962,
+              "y": 3299
+            }
+          }
         },
         {
           "tag": "cashout_attack",
@@ -74403,7 +74590,19 @@
             "from": 25926,
             "n": 2
           },
-          "why": "1 other bar (final); attempt 2, after our wipe"
+          "why": "1 other bar (final); attempt 2, after our wipe",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8ola700cres",
+            "why": "Same cashout as 7:12:10: the same B $25,000 of team m, 79 s later, inside its 120 s window, from the same spawn (same glass-railed stairs / banyan / bus-shelter plaza, B 94 m, C 44 m). Clearest frames: 7:13:39 B 59 m ahead, C 78 m behind-left (zipline ATTACH off a red wall); 7:13:43 compass 229 deg, B 22 m at ~243 deg up stone stairs between walls; 7:13:47 B 15 m, C 113 m, garden wall with green-glazed caps, bonsai, red-and-white painted roof deck on the left; 7:13:59 fight in the garden courtyard (white balustrade, lantern, grey brick wall); 7:14:02 B 7 m in a paved garden courtyard, C 121 m. C-B nearly in line at 121-137 m. Same split as 7:12:10 (S13 from the 194 m distance at your 7:09:55 spot, S8 from the screen sides); one station for both. guess",
+            "by": "claude",
+            "made": 1797636189795,
+            "runnerUp": "mx8h8ks26czvu",
+            "at": {
+              "x": 2000,
+              "y": 3250
+            }
+          }
         },
         {
           "id": "mx9pn2sp72927cc",
@@ -74440,6 +74639,18 @@
           "cut": {
             "from": 26159,
             "n": 1
+          },
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8hkdhmtby45",
+            "why": "Target D $25,000 (team m banked B and holds D). Zone Temple for sure (red pillars, painted green eaves, white balustrades, the temple outer wall with an arched gate). Frames: drop-in at a Transfer plaza with a red-ringed FINALS jump pad under a walkway, D 85 m ahead; 7:16:07 launched over a crosswalk toward the temple, D 68 m ahead, the sea and skyline beyond; 7:16:11 on the street at the temple's outer wall, D 35 m, C 104 m; 7:16:15 in a hall facing 185 deg, D 25 m pinned left; 7:16:19 facing 105 deg on a terrace, D ~25 m ahead (~97 deg) with the street on our left (N); 7:16:33 inside a rubble-floored hall facing 355 deg, D 29 m pinned right, C 116 m; killed 7:16:45 without seeing the box. With C = S21 (as in 7:12-7:14), the 7:16:15 pair (D 25, C 106) puts us on the S21-S9 line 25 m from S9, and 7:16:33 (C 116 m N, D 29 m E) puts D ~8 m from S9; 7:16:11 (D 35, C 104) PASS for S9 (30 m). S27 FAILS 7:16:33 (63 m vs 29), S31 is across the street (Transfer), FAIL. The box never seen and the anchor assumed (C = S21): zone only. Runner-up S27 (the other north temple station).",
+            "by": "claude",
+            "made": 1797636189795,
+            "runnerUp": "mxcwzx2qlrpa7",
+            "at": {
+              "x": 3930,
+              "y": 2530
+            }
           }
         },
         {
@@ -74447,7 +74658,19 @@
           "t": 26163,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "map": "Fangwai City.webp",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": null,
+            "why": "The Attack's spawn (the respawn, same second). A Transfer plaza with a red-ringed FINALS jump pad under a curved walkway; the jump launches us over a crosswalk to the temple's north (D 68 m at +4 s, 35 m at +8 s). Markers: D 85 m at +2 s, the grey C ~106 m. With D = S9 and C = S21 the fit is (4318, 3381), on the street N of the temple by the Transfer's south-east block (S11's 'street past a FINALS jump pad'), 34-35 m from sp12 and sp19. sp12: D 74 m PASS, C 136 m FAIL (28 %); sp19: D 112 m FAIL. The other intersection, (3092, 2581) by sp18, is on the temple's west side; its route also works, but the jump-pad plaza looks like the Transfer Station. Both markers are on assumed stations: guess",
+            "by": "claude",
+            "made": 1797636189942,
+            "runnerUp": "mx8o96h8aq8zu",
+            "at": {
+              "x": 4318,
+              "y": 3381
+            }
+          }
         },
         {
           "id": "mx9pn2sp734d364",
@@ -74462,7 +74685,19 @@
           "t": 26230,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "map": "Fangwai City.webp",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": null,
+            "why": "The Attack's spawn (the respawn, same second). The same jump-pad plaza as 7:16:03, the same readings (D 84 m, C ?06 m), the same jump onto the temple's north street (7:17:18 compass ~90 deg at the arched gate, D 35 m). The same fit as 7:16:03. guess",
+            "by": "claude",
+            "made": 1797636189943,
+            "runnerUp": "mx8o96h8aq8zu",
+            "at": {
+              "x": 4318,
+              "y": 3381
+            }
+          }
         },
         {
           "tag": "cashout_attack",
@@ -74475,7 +74710,19 @@
             "from": 26159,
             "n": 2
           },
-          "why": "1 other bar (final); attempt 2, after our wipe"
+          "why": "1 other bar (final); attempt 2, after our wipe",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8hkdhmtby45",
+            "why": "Same cashout as 7:16:03: the same D $25,000 of team m, 67 s later (Final window 120 s), from the same jump-pad plaza (D 84 m, C ?06 m). Frames: 7:17:18 compass ~90 deg, through the temple's arched gate D 35 m ahead; 7:17:20 compass 116 deg, D 25 m; 7:17:26 D 15 m in a temple hall on a balustraded terrace with stairs; 7:17:30 on the hall roof, D 16 m below-left ('FabulousClash defend cashout 3'); 7:17:40-56 fight in the dark hall by the box; enemy team wiped 7:17:57. The distances fit S9 as in 7:16:03 (one station for both). The anchor is assumed (C = S21), so zone only. Runner-up S27.",
+            "by": "claude",
+            "made": 1797636189795,
+            "runnerUp": "mxcwzx2qlrpa7",
+            "at": {
+              "x": 3930,
+              "y": 2530
+            }
+          }
         },
         {
           "id": "mx9pn2sp736b957",
@@ -82225,6 +82472,18 @@
           "cut": {
             "from": 24601,
             "n": 1
+          },
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mxczif9nq4bxj",
+            "why": "Same cashout as the next Attack: the only enemy row is R's '$0 + $25,000' from 6:50:19 to the steal, and the marker is B 'CASHOUT $25000' in every frame (84 m at 6:50:21, 80 m at 6:50:23, 71 m at 6:50:25, 13 m at 6:50:43). We steal B at 6:51:33, and the user linked that Defend to S29. We respawned on a tram street west of the temple, went through a Gateway onto the temple roofs (monkey statues, gold tiles; the same exit view as 6:51:18), dropped into a red temple hall and died 13 m from B at 6:50:43-49 without seeing the box. Cross-check: at 6:50:43, C (= S12, linked) read 115 m with B 13 m away. S29 to S12 is 105 m: PASS. at = S29's linked spot, nudged to the steal hall; not placed on its own. Runner-up S28: the first temple building coming from Construction. Sure (same cashout as a user-linked steal), though we never saw the box on this attempt.",
+            "by": "claude",
+            "made": 1797636190526,
+            "runnerUp": "mxcz73uaafg62",
+            "at": {
+              "x": 3930,
+              "y": 1380
+            }
           }
         },
         {
@@ -82232,7 +82491,19 @@
           "t": 24619,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "map": "Fangwai City.webp",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": null,
+            "why": "Respawn, the same second the 6:50:19 Attack starts (its spawn). Readings on the ground: 6:50:21, B (= S29, the linked steal's cashout) 84 m behind a centre-pinned CASHOUT STATION headline with its arrow left, and C (= S12, linked; the letter it keeps until the 6:54:58 steal) 36 m low on the right, behind us. 6:50:23, facing ~162° down a tram street (temple wall and a tram stop with red ad panels on the left): B 80 m pinned at the left edge (bearing <~100°), C 41 m pinned right (behind-right). Trilateration at 10.9 u/m gives two spots, (3198, 1918) or (3008, 1388). Only the southern one fits the sides: from (3040, 1420), B is at 92° (70° left of facing) and C at 326° (behind, right). sp1 (3313, 1305) is 27 m away and fails both distances (B 56 m vs 84, C 59 m vs 36). Every other icon fails by more (sp20 B 123 m; sp18 B 119 / C 78; sp14 B 11). The user's sp1 photo also has a tram stop with red panels, so sp1 is the runner-up; the look repeats along the tram line. Likely (spot), so none: a new icon on Construction's south-east street.",
+            "by": "claude",
+            "made": 1797636190672,
+            "runnerUp": "mwkcpwsdecgm5",
+            "at": {
+              "x": 3040,
+              "y": 1420
+            }
+          }
         },
         {
           "id": "mx9psgge6472d0e",
@@ -82247,7 +82518,19 @@
           "t": 24674,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "map": "Fangwai City.webp",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": null,
+            "why": "Respawn, the same second the 6:51:14 Attack starts (its spawn). 6:51:14 (materialising): B (S29, the linked steal 19 s later) 94 m behind the centre headline with its arrow right, facing ~82°, so B is at ~90-95°. 6:51:16: we're 2 m from a Gateway and go through it. By 6:51:18 we're on the same temple roof as 6:50:25 (monkey statues, the red-and-white cube on the right), so it is the same Gateway pair we used 2 s after the 6:50:19 landing. That puts this respawn within ~10 m of the 6:50:19 one; B is 10 m farther, so about 110 units west of it. sp1 fails as above (B 56 m vs 94). Likely the same unmapped spawn as 6:50:19 (second check: the shared gateway), runner-up sp1.",
+            "by": "claude",
+            "made": 1797636190672,
+            "runnerUp": "mwkcpwsdecgm5",
+            "at": {
+              "x": 2960,
+              "y": 1430
+            }
+          }
         },
         {
           "tag": "cashout_attack",
@@ -82260,7 +82543,19 @@
             "from": 24601,
             "n": 2
           },
-          "why": "1 other bar (final); attempt 2, after our wipe"
+          "why": "1 other bar (final); attempt 2, after our wipe",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mxczif9nq4bxj",
+            "why": "Ends in our Team Stole a Cashout at 6:51:33. The user linked that Defend to S29 (the note gives 6:51:27 at (4089, 1717) facing south). The target is the same B / R +$25,000 as 6:50:19. Spawn at 6:51:14 with B 94 m; a Gateway at 6:51:16 (2 m away) put us on the same temple roof as 6:50:25 by 6:51:18. We crossed the roofs south toward the sea and made the steal in a damaged red hall with a sand floor, the box 1-2 m away (6:51:33-40). That matches S29's entry. Runner-up S26 (south end of the central axis). Sure: the box is in view at the station the user linked for this steal.",
+            "by": "claude",
+            "made": 1797636190526,
+            "runnerUp": "mxbanss5y3o0w",
+            "at": {
+              "x": 3930,
+              "y": 1380
+            }
+          }
         },
         {
           "id": "mx9psgge6493a05",
@@ -82314,14 +82609,34 @@
           "tag": "cashout_attack",
           "map": "Fangwai City.webp",
           "end": 24721,
-          "why": "after steal"
+          "why": "after steal",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": null,
+            "why": "Not an attack. Our team was wiped at 6:51:41 (6:51:44: TEAM RESPAWNING IN 23), and the whole interval 6:51:47-6:52:01 is FREE CAMERA with the respawn countdown (19 / 15 / 11 / 7 s at 6:51:48-6:52:00). Our 6:51:33 steal of B was taken back: the scoreboard turns to R '$0 + $25,000' by 6:51:48. The respawn is at 6:52:06, after the interval, so no frame shows us moving toward or fighting at a box. The tagger's 'after steal' bar is the enemy re-stealing at S29. `attack.py attempts` lists no attempt for it either.",
+            "by": "claude",
+            "made": 1797636190526,
+            "notAttack": true
+          }
         },
         {
           "id": "mx9psgge6538aa5",
           "t": 24726,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "map": "Fangwai City.webp",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": null,
+            "why": "Respawn 55 s before the 6:53:01 Attack, before C was plugged in. We went toward vault 3 / roamed first, so it isn't the Attack's spawn. 6:52:08: facing N in Construction (red scaffold wraps, rebar, a THE FINALS barrier, stairs on the left); VAULT 3 85 m ahead, D 110 m pinned left. 6:52:12: facing ~335°, C 30 m pinned left. 6:52:14: facing ~270°, C 34 m bottom-left (behind-left), D 89 m ahead. So C (S12, linked) is ~30-34 m south / south-south-west of us: the spot is ~(2930, 2070), Construction's north part just south of the octagonal tower. sp20 (2588, 1547) gives C 30 m but at 52° (it would show right, not left on both frames): FAIL. sp18 (3266, 2483) gives C 78 m: FAIL. No icon within ~45 m. Guess (one marker plus its screen sides): none, runner-up sp20.",
+            "by": "claude",
+            "made": 1797636190672,
+            "runnerUp": "mxbawqf4o882f",
+            "at": {
+              "x": 2930,
+              "y": 2070
+            }
+          }
         },
         {
           "id": "mx9psgge6548e00",
@@ -82330,7 +82645,19 @@
           "tag": "cashout_attack",
           "map": "Fangwai City.webp",
           "end": 24898,
-          "why": "1 other bar (final)"
+          "why": "1 other bar (final)",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8nooq3i9fd2",
+            "why": "Ends in our steal at 6:54:58, a Defend the user linked to S12 ('under the construction zone'). The target is C: R's row reads '$25,000 + $25,000' from 6:53:06, and C 'CASHOUT $25000' is 19 m below us inside Construction's concrete and red scaffolds at 6:53:06 (facing ~129°). At 6:54:54 the box is 5 m away in a red-lit room, with our team on it until the steal. That fits S12's [you] entry. at = the icon, worked back from it, not placed. Runner-up S14 (the roofed Construction room; S6 is S12's twin). Sure: the box is in view and the steal is the user's linked S12. The spawn (6:52:06) is 55 s before the start and before C was plugged in: at the drop-in the HUD showed VAULT 3 85 m ahead. We roofed around with C at 30-61 m, not closing until 6:52:56, so it isn't the Attack's spawn.",
+            "by": "claude",
+            "made": 1797636190526,
+            "runnerUp": "mx8p78eankz7j",
+            "at": {
+              "x": 2846,
+              "y": 1745
+            }
+          }
         },
         {
           "id": "mx9psgge655a05f",
@@ -86789,6 +87116,18 @@
           "cut": {
             "from": 10784,
             "n": 1
+          },
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8p78eankz7j",
+            "why": "Frames 3:00:03-3:00:34. On the ground at sp14 (3:00:05, temple courtyard) facing W (compass W centred): B 79 m just right of centre (~275 deg), A 178 m pinned right. 3:00:11: we cross the street with tram rails and a yellow crosswalk between the Temple and Construction (the zone-table street, [you: commit 5:02:45]), B 46 m ahead-left. 3:00:17-3:00:28: red scaffolds / red concrete of Construction's south block, B 24-36 m, team wiped in the fight before reaching it. Geometry from sp14: S14 is 278 deg / 1066 u, S12 283 deg / 1172 u, S6 284 deg / 1219 u; 79 m x 10.9 = 861 u falls ~20 % short of S14 (FAIL at 10.9, PASS at the refs' 13.8), but the same shortfall is in the user-linked S14 reading in map.md To check (commit 5:02:45: A 25 m from (3439,1445) where S14 is 44 m); sp14 -> (3439,1445) is 50 m, + 25 m = 75 m, against our 79 m: the box sits where commit's S14 box read. The 3:01:00 attempt on the same B confirms it (83 m from sp14, then the box itself at 3:01:40, see that entry). S14 vs S12 (14 m apart) is a coin flip: the 3:01:40-45 box was on a red floor with white circles next to an orange-yellow FINALS-branded panel, which fits S12's 'under the construction zone' as well as S14's room; runner-up S12. likely (Construction south block sure; S14 vs S12 a coin flip)",
+            "by": "claude",
+            "made": 1797636190087,
+            "runnerUp": "mx8nooq3i9fd2",
+            "at": {
+              "x": 2980,
+              "y": 1600
+            }
           }
         },
         {
@@ -86862,6 +87201,18 @@
           "cut": {
             "from": 10969,
             "n": 1
+          },
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mxaxanzdgr24z",
+            "why": "Spawn 3:02:12 is the Attack's: we headed straight N from sp20 toward the grey (not yet started) D marker, which went live as the Attack began. 3:02:16 (sp20, facing ~322): D 198 m at ~333, C 201 m pinned right, vault 4 127 m. From sp20: S22 (1818,3570) 339 deg / 199 m at 10.9 (PASS, 1 %), S13 (1919,3415) 340 deg / 182 m (PASS, 8 %), S30 (1768,4024) 342 deg / 239 m (FAIL, 21 %). 3:02:28: plaza under the elevated walkway, D 137 m at ~349. 3:02:52-3:03:02: Garden south edge, grey balustrade, trees, a huge red-and-white THE FINALS wall on the right, D 40 / 36 m ahead-right ($12,000): the same view as the user's S22 photo (Mato 1:18:52: trees, the red FINALS panel to the right; S22 entry 'up through the trees ... its wall on the right of the screen' [you]). 3:03:52: grey brick wall, D 24 m high above us (an upper floor). 3:04:02: inside a dark grey-brick Garden building with wooden benches, D 6 m below-right; 3:04:06 D 13 m; wiped 3:04:08. Cross-check from sp21 at the next Attack (3:04:36): D 240 m; S22 261 m (8 % short, PASS), S13 246 m (PASS): both neighbours pass every distance, so S22 over S13 (17 m apart) rests on the look: S22's [you] entry (Garden building at the south end, approach through trees, wall on the right) fits the grey-brick traditional interior; S13 looks Residential (a FIGHT. FALL. RISE. room) [mine]. likely (S13 the runner-up, close)",
+            "by": "claude",
+            "made": 1797636190087,
+            "runnerUp": "mx8ola700cres",
+            "at": {
+              "x": 1800,
+              "y": 3540
+            }
           }
         },
         {
@@ -86919,7 +87270,19 @@
           "tag": "cashout_attack",
           "map": "Fangwai City.webp",
           "end": 11188,
-          "why": "2+ other bars"
+          "why": "2+ other bars",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx9e225n1vqjd",
+            "why": "Spawn 3:05:50 (sp22, Garden) is the Attack's: we ran straight E across the Garden roofs toward B. 3:05:52 vault 6 cash box 83 m, A $18,000 174 m; 3:06:00 on a green-tiled Garden roof over the pond facing ~128: B $18,000 64 m at ~125, A 152 m at ~155. 3:06:20: inside a Transfer Station building with red-and-white walls, B 10 m ahead below; 3:06:26: Skyline Tea House sign (天際茶樓) ahead, B 8 m pinned right; 3:06:28 (the steal): on the high walkway over the tram street facing ~127, B 23-29 m in the bottom band = behind, ~307. From the user's 3:06:29 spot (3456,3543): S21 (3218,3729) is 308 deg / 28 m: PASS on bearing and distance; S31 (4074,3062) and S11 (4222,3559) are the wrong way. Cross-check: B 64 m at ~125 from 3:06:00 puts us at ~(2650,4130) if B is S21: the east Garden over the pond, as the frame shows (PASS, not independent). The 3:06:28 Defend and its 3:07:55 steal are this same cashout (complete 3:08:07 = 3:05:57 + 130), and the user's notes on both Defends are S21 approaches in map.md. likely (close to sure; the Defend itself is not linked)",
+            "by": "claude",
+            "made": 1797636190087,
+            "runnerUp": "mxdtxe3ibbzyv",
+            "at": {
+              "x": 3230,
+              "y": 3713
+            }
+          }
         },
         {
           "id": "mx9pxbha3032a34",
@@ -86981,7 +87344,19 @@
           "tag": "cashout_attack",
           "map": "Fangwai City.webp",
           "end": 11275,
-          "why": "after steal"
+          "why": "after steal",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx9e225n1vqjd",
+            "why": "After steal: at 3:07:01 we are at our B box (2 m, CASHOUT $18,000, our row 3 +$18,000) as the pink team takes it; we fight around it, die and respawn-revive, and steal it back at 3:07:55; it completes for us at 3:08:07 = 3:05:57 + 130, so it is the 3:05:57 cashout, same station. 3:07:53: on the glass-railed walkway facing ~185, B 15 m right of centre (~200 deg, red ring = enemy-held). From the user's 3:07:58 spot (3313,3952): 15 m (164 u) at ~200 -> (3257,3798), 6 m from S21 (3218,3729): PASS. No spawn in this attempt (we were on the map; teammates revived). likely (the same cashout as 3:05:57; both Defends' user notes are S21 approaches)",
+            "by": "claude",
+            "made": 1797636190088,
+            "runnerUp": "mxdtxe3ibbzyv",
+            "at": {
+              "x": 3250,
+              "y": 3790
+            }
+          }
         },
         {
           "id": "mx9pxbha30693cb",
@@ -87176,7 +87551,19 @@
             "from": 10784,
             "n": 2
           },
-          "why": "2+ other bars; attempt 2, after our wipe"
+          "why": "2+ other bars; attempt 2, after our wipe",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8p78eankz7j",
+            "why": "Same cashout as 3:00:03 (B, $8,000, both inside its window; B still active at 3:01:45). Frames 3:01:00-3:01:47. sp14 again: 3:01:02 B 83 m slightly left of centre while facing ~300 (bearing ~290), A 180 m (CASHOUT $8,000) right. 3:01:08: tram street with crosswalk and volpe billboards, B 52 m ahead-right. 3:01:30: on the street by a tram-stop sign facing ~215, B 49 m pinned right (west / north-west of us). 3:01:40-3:01:45: at the box: STEAL prompt, B 2 m, an orange-yellow panel with a pink FINALS logo and THE FINALS lettering, red floor with white circle marks; we die at 3:01:47 before stealing. From a tram-street spot ~(3420,1480), 49 m (534 u) to the W-NW lands at ~(2920,1650): S14 (2935,1616) PASS (~4 m); S12 (2846,1745) ~12 m, also inside the error; S6 (2798,1744) ~14 m. S12's [you] entry ('under the construction zone') vs S14's [you] entry (inside a concrete room with a concrete ceiling): the frames show a dim red-floored space, which could be either; I keep S14 because the sp14 readings (79 / 83 m) and commit's user-linked S14 reading put the box at the south block's east part, and S12 as the runner-up (14 m apart, a coin flip). likely",
+            "by": "claude",
+            "made": 1797636190087,
+            "runnerUp": "mx8nooq3i9fd2",
+            "at": {
+              "x": 2980,
+              "y": 1600
+            }
+          }
         },
         {
           "tag": "cashout_attack",
@@ -87189,7 +87576,15 @@
             "from": 10969,
             "n": 2
           },
-          "why": "2+ other bars; attempt 2, after our wipe"
+          "why": "2+ other bars; attempt 2, after our wipe",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": null,
+            "why": "Not an attack? The interval is the last 25 s of D's window after our respawn. 3:04:36 at sp21: C 118 m ahead (~10 deg), D 240 m far left; 3:04:40 up the temple stairs facing W, C 99 m pinned right, D 224 m; 3:04:46 C completes (CASHOUT!, orange $31,000); 3:04:46-52 on the temple roofs facing W / SW with D 201-210 m and vault 5 56 m ahead-left; 3:04:59 D completes (pink CASHOUT!) while we fight on the roofs; the team opened vault 5 at 3:05:05. We were never within ~100 m of a box and the only thing we moved to was the vault. If it is counted, the target would be D (S22, the 3:02:49 cashout); C from sp21 at 118 m ~10 deg lands by S20 (4464,3408) [mine, unchecked].",
+            "by": "claude",
+            "made": 1797636190087,
+            "notAttack": true
+          }
         }
       ]
     },
@@ -102075,7 +102470,7 @@
       "author": "notbubbaa_",
       "authorUrl": "https://www.twitch.tv/notbubbaa_",
       "creator": "notbubbaa_",
-      "map": "Skyway Stadium.webp",
+      "map": "Kyoto.webp",
       "duration": 15170,
       "timestamps": [
         {
@@ -102777,7 +103172,6 @@
           "t": 2193,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Kyoto.webp",
           "end": 2239,
           "why": "stolen",
           "predicted": {
@@ -102791,6 +103185,10 @@
               "x": 790,
               "y": 600
             }
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxp84gm853eml"
           }
         },
         {
@@ -102823,7 +103221,6 @@
           "t": 2254,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Kyoto.webp",
           "end": 2323,
           "why": "complete",
           "predicted": {
@@ -102837,6 +103234,10 @@
               "x": 640,
               "y": 515
             }
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxp84gm853eml"
           }
         },
         {
@@ -102967,7 +103368,6 @@
           "t": 2693,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Kyoto.webp",
           "end": 2723,
           "why": "stolen",
           "predicted": {
@@ -102981,6 +103381,10 @@
               "x": 690,
               "y": 610
             }
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxp84gm853eml"
           }
         },
         {
@@ -103668,6 +104072,19 @@
           "text": "Spawn",
           "pending": "spawn",
           "map": "Fortune Stadium.webp"
+        },
+        {
+          "tag": "cashout_attack",
+          "map": "Fortune Stadium.webp",
+          "text": "Cashout Attack",
+          "id": "mxs89y3s0011dba",
+          "t": 5005,
+          "end": 5021,
+          "cut": {
+            "from": 4923,
+            "n": 2
+          },
+          "why": "after steal; attempt 2, after our wipe"
         },
         {
           "id": "mxpo1c1k15101d3",
@@ -105775,6 +106192,19 @@
           "map": "Galaxy Estates.webp"
         },
         {
+          "tag": "cashout_attack",
+          "map": "Galaxy Estates.webp",
+          "text": "Cashout Attack",
+          "id": "mxs89y3s002b4f7",
+          "t": 11054,
+          "end": 11100,
+          "cut": {
+            "from": 10996,
+            "n": 2
+          },
+          "why": "after steal; attempt 2, after our wipe"
+        },
+        {
           "id": "mxpo1c1k355eded",
           "t": 11079,
           "text": "Enemy Team Wiped",
@@ -106145,6 +106575,19 @@
           "text": "Spawn",
           "pending": "spawn",
           "map": "Nozomi-Citadel.webp"
+        },
+        {
+          "tag": "cashout_attack",
+          "map": "Nozomi-Citadel.webp",
+          "text": "Cashout Attack",
+          "id": "mxs89y3s0035e5e",
+          "t": 12362,
+          "end": 12382,
+          "cut": {
+            "from": 12293,
+            "n": 2
+          },
+          "why": "near station (frames: at the $24000 cashout); attempt 2, after our wipe"
         },
         {
           "id": "mxpo1c1k392cedd",
@@ -106964,45 +107407,6 @@
           "t": 15105,
           "text": "Finish",
           "result": "Winner"
-        },
-        {
-          "tag": "cashout_attack",
-          "map": "Fortune Stadium.webp",
-          "text": "Cashout Attack",
-          "id": "mxs89y3s0011dba",
-          "t": 5005,
-          "end": 5021,
-          "cut": {
-            "from": 4923,
-            "n": 2
-          },
-          "why": "after steal; attempt 2, after our wipe"
-        },
-        {
-          "tag": "cashout_attack",
-          "map": "Galaxy Estates.webp",
-          "text": "Cashout Attack",
-          "id": "mxs89y3s002b4f7",
-          "t": 11054,
-          "end": 11100,
-          "cut": {
-            "from": 10996,
-            "n": 2
-          },
-          "why": "after steal; attempt 2, after our wipe"
-        },
-        {
-          "tag": "cashout_attack",
-          "map": "Nozomi-Citadel.webp",
-          "text": "Cashout Attack",
-          "id": "mxs89y3s0035e5e",
-          "t": 12362,
-          "end": 12382,
-          "cut": {
-            "from": 12293,
-            "n": 2
-          },
-          "why": "near station (frames: at the $24000 cashout); attempt 2, after our wipe"
         }
       ],
       "twitch": "https://www.twitch.tv/videos/2958849301"
@@ -117869,7 +118273,7 @@
       "author": "EkaZo",
       "authorUrl": "https://www.youtube.com/@EkaZo",
       "creator": "EkaZo",
-      "map": "Bernal.webp",
+      "map": "Kyoto.webp",
       "duration": 12378.6,
       "timestamps": [
         {
@@ -118129,6 +118533,19 @@
           "map": "Fangwai City.webp"
         },
         {
+          "tag": "cashout_attack",
+          "map": "Fangwai City.webp",
+          "text": "Cashout Attack",
+          "id": "mxs89y4b0014a3a",
+          "t": 2173,
+          "end": 2178,
+          "cut": {
+            "from": 2080,
+            "n": 2
+          },
+          "why": "after steal; ends at their complete (match end); attempt 2, after our wipe"
+        },
+        {
           "id": "mxrth5yn0266f53",
           "t": 2179,
           "text": "Finish",
@@ -118374,6 +118791,19 @@
           "map": "Fortune Stadium.webp"
         },
         {
+          "tag": "cashout_attack",
+          "map": "Fortune Stadium.webp",
+          "text": "Cashout Attack",
+          "id": "mxs89y4b002bcf2",
+          "t": 2762,
+          "end": 2801,
+          "cut": {
+            "from": 2734,
+            "n": 2
+          },
+          "why": "1 other bar (final); ends at their complete (match end); attempt 2, after our wipe"
+        },
+        {
           "id": "mxrth5yn049b7e9",
           "t": 2801,
           "text": "Our Team Wiped",
@@ -118387,6 +118817,19 @@
           "text": "Spawn",
           "pending": "spawn",
           "map": "Fortune Stadium.webp"
+        },
+        {
+          "tag": "cashout_attack",
+          "map": "Fortune Stadium.webp",
+          "text": "Cashout Attack",
+          "id": "mxs89y4b003e37d",
+          "t": 2825,
+          "end": 2852,
+          "cut": {
+            "from": 2734,
+            "n": 3
+          },
+          "why": "1 other bar (final); ends at their complete (match end); attempt 3, after our wipe"
         },
         {
           "id": "mxrth5yn051a935",
@@ -118697,7 +119140,6 @@
           "t": 3948,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Kyoto.webp",
           "end": 4030,
           "why": "stolen",
           "predicted": {
@@ -118711,7 +119153,25 @@
               "x": 775,
               "y": 858
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              4035.1
+            ],
+            "note": "01:07:15 player location x 556, y 801 facing north (3°)"
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxgdjpb6sx5mz"
+          },
+          "photos": [
+            "mxtlrq4ivg1nq.jpg"
+          ]
         },
         {
           "id": "mxrth5yn083cb9b",
@@ -118992,6 +119452,19 @@
           "map": "Monaco.webp"
         },
         {
+          "tag": "cashout_attack",
+          "map": "Monaco.webp",
+          "text": "Cashout Attack",
+          "id": "mxs89y4b004a3f8",
+          "t": 4807,
+          "end": 4816,
+          "cut": {
+            "from": 4761,
+            "n": 2
+          },
+          "why": "after steal; ends at their complete; attempt 2, after our wipe"
+        },
+        {
           "id": "mxrth5yn109a405",
           "t": 4896,
           "text": "Cashout Attack",
@@ -119018,6 +119491,19 @@
           "text": "Spawn",
           "pending": "spawn",
           "map": "Monaco.webp"
+        },
+        {
+          "tag": "cashout_attack",
+          "map": "Monaco.webp",
+          "text": "Cashout Attack",
+          "id": "mxs89y4b005cac0",
+          "t": 4954,
+          "end": 5010,
+          "cut": {
+            "from": 4896,
+            "n": 2
+          },
+          "why": "1 other bar (final); attempt 2, after our wipe"
         },
         {
           "id": "mxrth5yn1124596",
@@ -119213,6 +119699,19 @@
           "text": "Spawn",
           "pending": "spawn",
           "map": "Nozomi-Citadel.webp"
+        },
+        {
+          "tag": "cashout_attack",
+          "map": "Nozomi-Citadel.webp",
+          "text": "Cashout Attack",
+          "id": "mxs89y4b0065215",
+          "t": 5540,
+          "end": 5595,
+          "cut": {
+            "from": 5478,
+            "n": 2
+          },
+          "why": "1 other bar (final); attempt 2, after our wipe"
         },
         {
           "id": "mxrth5yn1312e02",
@@ -119487,6 +119986,19 @@
           "map": "Seoul.webp"
         },
         {
+          "tag": "cashout_attack",
+          "map": "Seoul.webp",
+          "text": "Cashout Attack",
+          "id": "mxs89y4b007ec75",
+          "t": 6516,
+          "end": 6536,
+          "cut": {
+            "from": 6416,
+            "n": 2
+          },
+          "why": "1 other bar (final); ends at their complete (match end); attempt 2, after our wipe"
+        },
+        {
           "id": "mxrth5yn158e6e7",
           "t": 6539,
           "text": "Finish",
@@ -119526,97 +120038,6 @@
           "id": "mxrth5yn161002a",
           "t": 6915,
           "text": "Finish"
-        },
-        {
-          "tag": "cashout_attack",
-          "map": "Fangwai City.webp",
-          "text": "Cashout Attack",
-          "id": "mxs89y4b0014a3a",
-          "t": 2173,
-          "end": 2178,
-          "cut": {
-            "from": 2080,
-            "n": 2
-          },
-          "why": "after steal; ends at their complete (match end); attempt 2, after our wipe"
-        },
-        {
-          "tag": "cashout_attack",
-          "map": "Fortune Stadium.webp",
-          "text": "Cashout Attack",
-          "id": "mxs89y4b002bcf2",
-          "t": 2762,
-          "end": 2801,
-          "cut": {
-            "from": 2734,
-            "n": 2
-          },
-          "why": "1 other bar (final); ends at their complete (match end); attempt 2, after our wipe"
-        },
-        {
-          "tag": "cashout_attack",
-          "map": "Fortune Stadium.webp",
-          "text": "Cashout Attack",
-          "id": "mxs89y4b003e37d",
-          "t": 2825,
-          "end": 2852,
-          "cut": {
-            "from": 2734,
-            "n": 3
-          },
-          "why": "1 other bar (final); ends at their complete (match end); attempt 3, after our wipe"
-        },
-        {
-          "tag": "cashout_attack",
-          "map": "Monaco.webp",
-          "text": "Cashout Attack",
-          "id": "mxs89y4b004a3f8",
-          "t": 4807,
-          "end": 4816,
-          "cut": {
-            "from": 4761,
-            "n": 2
-          },
-          "why": "after steal; ends at their complete; attempt 2, after our wipe"
-        },
-        {
-          "tag": "cashout_attack",
-          "map": "Monaco.webp",
-          "text": "Cashout Attack",
-          "id": "mxs89y4b005cac0",
-          "t": 4954,
-          "end": 5010,
-          "cut": {
-            "from": 4896,
-            "n": 2
-          },
-          "why": "1 other bar (final); attempt 2, after our wipe"
-        },
-        {
-          "tag": "cashout_attack",
-          "map": "Nozomi-Citadel.webp",
-          "text": "Cashout Attack",
-          "id": "mxs89y4b0065215",
-          "t": 5540,
-          "end": 5595,
-          "cut": {
-            "from": 5478,
-            "n": 2
-          },
-          "why": "1 other bar (final); attempt 2, after our wipe"
-        },
-        {
-          "tag": "cashout_attack",
-          "map": "Seoul.webp",
-          "text": "Cashout Attack",
-          "id": "mxs89y4b007ec75",
-          "t": 6516,
-          "end": 6536,
-          "cut": {
-            "from": 6416,
-            "n": 2
-          },
-          "why": "1 other bar (final); ends at their complete (match end); attempt 2, after our wipe"
         }
       ],
       "youtube": "https://www.youtube.com/watch?v=MAeoUOidm14",
@@ -119628,7 +120049,7 @@
       "author": "Perzzon",
       "authorUrl": "https://www.twitch.tv/perzzon",
       "creator": "perzzon",
-      "map": "Monaco.webp",
+      "map": "SYS-HORIZON.webp",
       "duration": 29843.5,
       "timestamps": [
         {
@@ -121872,7 +122293,6 @@
           "t": 7415,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Seoul.webp",
           "end": 7535,
           "why": "complete",
           "predicted": {
@@ -121886,7 +122306,25 @@
               "x": 1170,
               "y": 2760
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              7443.9
+            ],
+            "note": "02:04:03 player location x 1206, y 2635 facing north west (313°)"
+          },
+          "link": {
+            "map": "Seoul.webp",
+            "poi": "mxtm1jan2ba3l"
+          },
+          "photos": [
+            "mxtm1rilp904e.jpg"
+          ]
         },
         {
           "id": "mxruaa0a214b452",
@@ -122599,7 +123037,6 @@
           "t": 9744,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "SYS-HORIZON.webp",
           "end": 9864,
           "why": "complete",
           "predicted": {
@@ -122613,7 +123050,25 @@
               "x": 1650,
               "y": 4300
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              9722.8
+            ],
+            "note": "02:42:02 player location x 2290, y 3574 facing north west (325°)"
+          },
+          "link": {
+            "map": "SYS-HORIZON.webp",
+            "poi": "mxtm7sm7wb9yu"
+          },
+          "photos": [
+            "mxtm7x7jzzlzc.jpg"
+          ]
         },
         {
           "id": "mxruaa0a284483d",
@@ -123286,7 +123741,6 @@
           "t": 12151,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Las Vegas.webp",
           "end": 12251,
           "why": "complete",
           "predicted": {
@@ -123300,7 +123754,25 @@
               "x": 1690,
               "y": 2100
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              12166.8
+            ],
+            "note": "03:22:46 player location x 2055, y 2108 facing west (259°)"
+          },
+          "link": {
+            "map": "Las Vegas.webp",
+            "poi": "mxtltf6y279qa"
+          },
+          "photos": [
+            "mxtltiinmykw5.jpg"
+          ]
         },
         {
           "id": "mxruaa0a3499507",
@@ -124163,7 +124635,6 @@
           "t": 14931,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Bernal.webp",
           "end": 14962,
           "why": "stolen",
           "predicted": {
@@ -124177,7 +124648,25 @@
               "x": 830,
               "y": 2590
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              14990.1
+            ],
+            "note": "04:09:50 player location x 919, y 2694 facing east (101°)"
+          },
+          "link": {
+            "map": "Bernal.webp",
+            "poi": "mxtln1shxyien"
+          },
+          "photos": [
+            "mxtln5qkd21ym.jpg"
+          ]
         },
         {
           "id": "mxruaa0a431afc2",
@@ -127808,7 +128297,6 @@
           "t": 27019,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Seoul.webp",
           "end": 27149,
           "why": "complete",
           "predicted": {
@@ -127822,7 +128310,25 @@
               "x": 1490,
               "y": 1690
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              27013.4
+            ],
+            "note": "07:30:13 player location x 1191, y 2096 facing south slight west (209°)"
+          },
+          "link": {
+            "map": "Seoul.webp",
+            "poi": "mxgdlii3bu049"
+          },
+          "photos": [
+            "mxtm2jjenl8i0.jpg"
+          ]
         },
         {
           "id": "mxruaa0a7786c1d",
@@ -127869,7 +128375,6 @@
           "t": 27192,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Seoul.webp",
           "end": 27319,
           "why": "stolen",
           "predicted": {
@@ -127883,7 +128388,25 @@
               "x": 3300,
               "y": 650
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              27285
+            ],
+            "note": "07:34:45 player location x 2604, y 597 facing south west (216°)"
+          },
+          "link": {
+            "map": "Seoul.webp",
+            "poi": "mxtm6katqpwg0"
+          },
+          "photos": [
+            "mxtm6oojah00w.jpg"
+          ]
         },
         {
           "id": "mxruaa0a784e680",
@@ -128596,7 +129119,7 @@
       "author": "uni_",
       "authorUrl": "https://www.twitch.tv/uni_",
       "creator": "uni_",
-      "map": "Monaco.webp",
+      "map": "Kyoto.webp",
       "duration": 24144.7,
       "timestamps": [
         {
@@ -129747,7 +130270,6 @@
           "t": 4213,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Monaco.webp",
           "end": 4310,
           "why": "stolen",
           "predicted": {
@@ -129761,7 +130283,25 @@
               "x": 4060,
               "y": 1170
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              4211.5
+            ],
+            "note": "01:10:11 player location x 4179, y 1309 facing south slight west (193°)"
+          },
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mxtlx9ohclqat"
+          },
+          "photos": [
+            "mxtlzqplb3lfx.jpg"
+          ]
         },
         {
           "id": "mxrub5ww11177c6",
@@ -131147,7 +131687,6 @@
           "t": 9237,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Kyoto.webp",
           "end": 9293,
           "why": "stolen",
           "predicted": {
@@ -131161,6 +131700,10 @@
               "x": 820,
               "y": 596
             }
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxp84gm853eml"
           }
         },
         {
@@ -131185,7 +131728,6 @@
           "t": 9358,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Kyoto.webp",
           "end": 9366,
           "why": "complete",
           "predicted": {
@@ -131199,6 +131741,10 @@
               "x": 822,
               "y": 464
             }
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxp84gm853eml"
           }
         },
         {
@@ -131379,7 +131925,6 @@
           "t": 10006,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Kyoto.webp",
           "end": 10126,
           "why": "complete",
           "predicted": {
@@ -131392,7 +131937,25 @@
               "x": 665,
               "y": 560
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              10016.2
+            ],
+            "note": "02:46:56 player location x 569, y 651 facing north slight east (20°)"
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxpabmlsr80ia"
+          },
+          "photos": [
+            "mxtmti256i6g1.jpg"
+          ]
         },
         {
           "id": "mxrub5ww26270eb",
@@ -131916,7 +132479,6 @@
           "t": 11427,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Fortune Stadium.webp",
           "end": 11445,
           "why": "stolen",
           "predicted": {
@@ -131930,6 +132492,13 @@
               "x": 1786,
               "y": 4392
             }
+          },
+          "howFound": {
+            "note": "very low confidence in my answer. hard to tell"
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwmlk48vzwazj"
           }
         },
         {
@@ -132498,7 +133067,19 @@
           "tag": "cashout_attack",
           "map": "Fangwai City.webp",
           "end": 13463,
-          "why": "after steal"
+          "why": "after steal",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mwke0nmdiu12e",
+            "why": "Not-an-attack check: real (we jump-pad onto B's roof at 3:43:52, E STEAL prompt with the box 2 m away at 3:44:02, team steal 3:44:23). Target: B 'CASHOUT $8000' = the purple row's + $8,000. Frames 3:43:47-3:44:27. 3:43:47 bus-stop street with a THE FINALS jump pad under an elevated walkway, facing ~337, B 34 m at ~347. 3:43:52 roof right above B (11 m below), the temple cashout A 148 m at ~140-150 deg (left of centre facing 178). 3:43:57-3:44:12 down stairs into a smashed tenement floor: teal / green walls, blue checkered floor tiles, the ceiling broken through (crater) over the box; A 151 m in the bottom band (behind). 3:44:17 a roof east of B (B 15 m behind-right) facing ~132: a huge red neon tower straight ahead, Garden-type trees on the left. 3:44:23-27 street 22 m E of B, then stairs up to a covered walkway facing E with lush trees. Zone: Residential (tenement, checkered tiles, walkway) at the Garden border. S4 [mine; your link impieux 7:01:57]: 'the roof can break open and drop the box a floor (crater)', at the Garden border; the tower bearing (132 vs 133) and the walkway 34 m S both fit S4, and A's bearing ~145 from here points at the temple's west side (S28 at 139 deg from S4). Cross-check A 151 m: from S4 S28 is 188 m at 10.9 u/m (FAIL at 10.9, PASS at 13.8), S9 166 m (PASS 10 %) but at 111 deg (FAIL bearing): the temple cashout's station isn't linked, so this check is weak. Runner-up S3: its [mine] look (top-floor tenement, checkered tiles, green walls, concrete roof above) matches the room as well, but the tower would be 64 deg left of where it was and no walkway is known there; S25 third. The tower identification is mine, and the look repeats across Residential: zone only.",
+            "by": "claude",
+            "made": 1797636190234,
+            "runnerUp": "mwkdmdkn2p5tf",
+            "at": {
+              "x": 2330,
+              "y": 3140
+            }
+          }
         },
         {
           "id": "mxrub5ww3653b2c",
@@ -132572,6 +133153,18 @@
           "cut": {
             "from": 13520,
             "n": 1
+          },
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8nf5cwn70uk",
+            "why": "Not-an-attack check: real (respawn, straight at C, fight at the box, ChicJudge steals it 3:45:59). Spawn of the Attack: yes (same second). Frames 3:45:27-3:45:59 every 2 s. 3:45:27 free camera: C under a big steel-and-glass grid roof. 3:45:31 dark blue alley, facing ~122, C 72 m at ~121 (centre). 3:45:37 white interior with a red 'THE FIN...' lettering wall and glass doors, C 14 m at ~106. 3:45:39 standing on a large glass-grid roof looking down, C 23 m ahead-left below. 3:45:41-49 white office floors with wood floors, potted plants, black lounge chairs round a small round table by tall windows; C 6 m through a smashed wall at 3:45:45, 7 m at 3:45:49. Then I translocated out (street with a jump pad and crosswalk, C 30 m behind, 3:45:53; red-umbrella terrace, C 94 m, 3:45:59). The glass-grid roof with the box under it = the south-east block's roof, under which S11 is [mine; your link commit 5:07:26, 5:09:01]; the lounge chairs + round table by tall windows match S11's linked room [mine; your links] (S24's is noted as white walls / grey floor, also close to what's here). Spawn fit: from sp15 S11 is 75 m at 121 deg (reading 72 m at 121: PASS), S17 82 m at 110 (PASS 14 %, 11 deg), S24 101 m (FAIL 40 %); from sp9 S11 would be 95 m (FAIL at 10.9). The spawn is my own fit, so it doesn't vouch for the station alone; the glass-roof tell is the second check. S11 / S17 are 16 m apart (neighbours): I can't tell them apart by a placed close frame; S17 is the runner-up and close to a coin flip. zone only (block likely).",
+            "by": "claude",
+            "made": 1797636190234,
+            "runnerUp": "mx9d2hyjcbonc",
+            "at": {
+              "x": 4236,
+              "y": 3548
+            }
           }
         },
         {
@@ -132579,7 +133172,19 @@
           "t": 13529,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Fangwai City.webp"
+          "map": "Fangwai City.webp",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8pc4qvbdrdj",
+            "why": "Respawn after our 3:45:03 wipe; the 3:45:29 Attack's spawn (same second, straight at C). 3:45:29 landing (blue wireframe): a dark blue alley between tall glass buildings with white vertical LED strips, facing ~204, C as the pinned 'CASHOUT STATION' headline (distance only, unreadable), D ~1xx m at ~207. 3:45:31 facing ~122: C 72 m at ~121 (centre), the alley opening onto a plaza with trees and a 'COLLEGE' billboard ahead. Fit (C at S11, my pick, from the SE block's glass-grid roof): sp15 puts S11 at 75 m / 121 deg (PASS), sp9 at 95 m / 121 (23 m long at 10.9 u/m; fits only at 13.8), sp19 at 6 m (FAIL). With C at S17: sp15 82 m / 110 (PASS within 10-20 m). Back-projecting 72 m from C=S11 lands 4 m from sp15. The landing doesn't look like the user's sp9 photos (red FANGWAI wall, stairs, the LED-dot canopy); the sp15 photo (Appoh 0:58:32) has a blue facade with white LED strips, close but not the same side. The station is my pick too, so this is a fit on a fit: likely.",
+            "by": "claude",
+            "made": 1797636190377,
+            "runnerUp": "mx8nd5z06rzwo",
+            "at": {
+              "x": 3520,
+              "y": 3975
+            }
+          }
         },
         {
           "id": "mxrub5ww37320f5",
@@ -132625,7 +133230,19 @@
           "tag": "cashout_attack",
           "map": "Fangwai City.webp",
           "end": 13623,
-          "why": "after steal"
+          "why": "after steal",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8nf5cwn70uk",
+            "why": "Same cashout as the 3:45:29 Attack (C, $12,000, inside its 130 s window), so the same station; I used 3:45:29's frames for it. This Attack's own frames agree: 3:46:43 smashed white office floors of the same block, C 15 m just below with ChicJudge 9 m; 3:46:48-3:46:59 fights in the same white-and-red interiors and a planter terrace; 3:47:03 our steal pop-up with me in a departure-board hall facing W, C 45 m behind-right, D 157 m ahead. Runner-up S17 (16 m away, the same coin flip). zone only.",
+            "by": "claude",
+            "made": 1797636190235,
+            "runnerUp": "mx9d2hyjcbonc",
+            "at": {
+              "x": 4236,
+              "y": 3548
+            }
+          }
         },
         {
           "id": "mxrub5ww3772d83",
@@ -132716,7 +133333,19 @@
           "tag": "cashout_attack",
           "map": "Fangwai City.webp",
           "end": 13801,
-          "why": "near station"
+          "why": "near station",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mx8ola700cres",
+            "why": "Not-an-attack check: real (left our temple B with a Gateway / translocator at 3:49:12, ran ~200 m NW and stole A at 3:50:01). Target A 'CASHOUT $18000' = the purple row's + $18,000. Frames 3:49:12-3:50:01. Route: 3:49:17 on the temple's west wall walkway facing N, a street with crosswalk and a pink stair bridge on the left, A 180 m at ~330; 3:49:22 temple roof, A 166 m; 3:49:27 street under a big red 'FINALS' facade, A at ~304; 3:49:32 A 62 m at ~293; 3:49:37 roof with a red-bordered THE FINALS ledge, a big tree on the right, A 16 m at ~310; 3:49:42 pink-walled tenement with laundry racks, A 13 m above; 3:49:47-52 smashed white concrete stairwell with red stairs, A 5 m above; 3:49:59 roof edge with a red THE FINALS planter full of trees, tenements and neon shops below, A 24 m behind; 3:50:01 our steal; 3:50:04-12 down in a neon shop street, B 206 m at ~124-134. Zone: Residential look at the Garden's south edge (tenements + Garden trees). Geometry (all on an unlinked temple box): A-B 228 m at 139 deg reverse (3:50:57), 192 m from 24 m off A (3:49:59), 206 m from ~43 m off (3:50:12). S13-S28 is 229 m at 136 deg (PASS), S13-S26 241 m at 128 (PASS 6 %, 11 deg), S1-S28 222 m at 125 (distance PASS, bearing 14 deg off: borderline), S4-S28 188 m / S19-S28 194 m (FAIL vs 228). S13's [mine; your link carnifex 6:47:07]: 'on the map Garden, looks Residential'. Runner-up S1: the neon shop street below is S1's [you: carnifex 1:58:11] tell and S1 [mine; your links] has red THE FINALS prints; S22 third (246 m from S28). at = S28 + 228 m at 319 (12 m from S13), chained on an assumed temple spot (+-25 m). guess.",
+            "by": "claude",
+            "made": 1797636190235,
+            "runnerUp": "mwkcybmx28zc9",
+            "at": {
+              "x": 2017,
+              "y": 3484
+            }
+          }
         },
         {
           "id": "mxrub5ww385a9ce",
@@ -132762,7 +133391,15 @@
           "tag": "cashout_attack",
           "map": "Fangwai City.webp",
           "end": 13865,
-          "why": "after steal"
+          "why": "after steal",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": null,
+            "why": "Not an attack, I think. The interval is the after-steal of our A box (purple took it ~3:50:27-3:50:42: the scoreboard's purple row gets + $18,000 back and ours drops to + $18,000 by 3:50:42). But in every frame from 3:50:27 to 3:51:05 we head away from A to our own temple cashout B and defend it: 3:50:27 on a tall building facing ~120, B 135 m ahead at ~137, A 122 m behind; 3:50:42 temple roofs with B ~25 m below; 3:50:47-3:50:57 fights inside the temple halls with B 17 m (A 228 m off). No frame shows us moving toward or fighting at A's box. That's a Defend of B (until the Retros / pink steal at 3:50:59), not an Attack. If you count it as one, it's at A's station (my pick for the 3:49:32 Attack: S13, runner-up S1).",
+            "by": "claude",
+            "made": 1797636190235,
+            "notAttack": true
+          }
         },
         {
           "id": "mxrub5ww389f95e",
@@ -132779,7 +133416,19 @@
           "tag": "cashout_attack",
           "map": "Fangwai City.webp",
           "end": 13872,
-          "why": "after steal"
+          "why": "after steal",
+          "predicted": {
+            "map": "Fangwai City.webp",
+            "poi": "mxcz73uaafg62",
+            "why": "Not-an-attack check: real but short (13 s): we're in the hall with the stolen box 7 m below at 3:50:59 (team-wipe bonus), fighting until the round ends at 3:51:09. Target: B 'CASHOUT $18000', ours from the 3:48:54 Defend, now on the pink then the orange Retros row. Frames 3:50:39-3:51:12. 3:50:39 a temple courtyard: a grey stone wall with an arched gate, white balustraded stairs on the right, bonsai, B 30 m ahead; 3:50:44 temple roofs facing ~15; 3:50:49-3:51:06 orange-lit halls with red pillars, stone arches and lanterns, B 7 m below at 3:50:59. Geometry (unlinked): from a tall building at 3:50:27 B was 135 m at ~137 deg; from the octagonal tower (my guess for that building) S28 is 108 m at 144, S26 118 m at 125; A (Residential) was 228 m at 319 deg from 17 m off B, which puts B 12 m from S28 if A is S13 (chained, both mine). The 3:44 Attack's temple cashout A read ~145 deg from Residential, toward the temple's west side, too (S28 [you: impieux 7:03:37] is the first temple building coming east from Construction). Runner-up S26: the earlier Defend frames (3:48:51, the hall entered from the N at the foot of wide white stairs) fit S26's [you: carnifex 2:13:39] 'building at the end of the stairs'; the station predictor picked S26 for that Defend. guess.",
+            "by": "claude",
+            "made": 1797636190235,
+            "runnerUp": "mxbanss5y3o0w",
+            "at": {
+              "x": 3647,
+              "y": 1608
+            }
+          }
         },
         {
           "id": "mxrub5ww391906d",
@@ -134385,7 +135034,6 @@
           "t": 4625,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "SYS-HORIZON.webp",
           "end": 4745,
           "why": "complete (cash goal reached, match over)",
           "predicted": {
@@ -134399,7 +135047,25 @@
               "x": 2080,
               "y": 2505
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              4660.7
+            ],
+            "note": "01:17:40 player location x 1967, y 2597 facing south (177°)"
+          },
+          "link": {
+            "map": "SYS-HORIZON.webp",
+            "poi": "mxtma9fa75v35"
+          },
+          "photos": [
+            "mxtmad0ajcnby.jpg"
+          ]
         },
         {
           "id": "mxs49eju027f230",
@@ -135055,6 +135721,19 @@
           "map": "Las Vegas.webp"
         },
         {
+          "tag": "cashout_attack",
+          "map": "Las Vegas.webp",
+          "text": "Cashout Attack",
+          "id": "mxs89y4v0019b73",
+          "t": 9693,
+          "end": 9721,
+          "cut": {
+            "from": 9601,
+            "n": 2
+          },
+          "why": "1 other bar (final); ends with their complete; attempt 2, after our wipe"
+        },
+        {
           "id": "mxs49eju0892879",
           "t": 9727,
           "text": "Our Team Wiped",
@@ -135263,19 +135942,6 @@
           "t": 10602,
           "text": "Finish",
           "result": "2nd place"
-        },
-        {
-          "tag": "cashout_attack",
-          "map": "Las Vegas.webp",
-          "text": "Cashout Attack",
-          "id": "mxs89y4v0019b73",
-          "t": 9693,
-          "end": 9721,
-          "cut": {
-            "from": 9601,
-            "n": 2
-          },
-          "why": "1 other bar (final); ends with their complete; attempt 2, after our wipe"
         }
       ],
       "twitch": "https://www.twitch.tv/videos/2956818736"
@@ -135399,7 +136065,6 @@
           "t": 315,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Monaco.webp",
           "end": 442,
           "why": "complete",
           "predicted": {
@@ -135413,6 +136078,21 @@
               "x": 4000,
               "y": 1220
             }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              334.6
+            ],
+            "note": "00:05:34 player location x 3806, y 1500 facing south east (138°)"
+          },
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mxtlx9ohclqat"
           }
         },
         {
@@ -135755,7 +136435,6 @@
           "t": 1478,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Monaco.webp",
           "end": 1598,
           "why": "complete (no started pop-up read)",
           "predicted": {
@@ -135769,7 +136448,20 @@
               "x": 1260,
               "y": 2650
             }
-          }
+          },
+          "howFound": {
+            "moments": [
+              1487.9
+            ],
+            "note": "00:24:47 player location x 1867, y 2560 facing west (265°)"
+          },
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mxdral3z4bslm"
+          },
+          "photos": [
+            "mxtlygwlrlfb4.jpg"
+          ]
         },
         {
           "id": "mxs4neey0452e12",
@@ -136623,6 +137315,19 @@
           "text": "Spawn",
           "pending": "spawn",
           "map": "Kyoto.webp"
+        },
+        {
+          "tag": "cashout_attack",
+          "map": "Kyoto.webp",
+          "text": "Cashout Attack",
+          "id": "mxs89y4v001f634",
+          "t": 4844,
+          "end": 4857,
+          "cut": {
+            "from": 4783,
+            "n": 2
+          },
+          "why": "after steal; attempt 2, after our wipe"
         },
         {
           "id": "mxs4neey1297497",
@@ -138103,7 +138808,6 @@
           "t": 10755,
           "text": "Cashout Defend",
           "tag": "cashout_defend",
-          "map": "Las Vegas.webp",
           "end": 10885,
           "why": "complete",
           "predicted": {
@@ -138117,7 +138821,25 @@
               "x": 2340,
               "y": 1900
             }
-          }
+          },
+          "howFound": {
+            "clues": [
+              "compass",
+              "marker",
+              "landmark"
+            ],
+            "moments": [
+              10787
+            ],
+            "note": "02:59:47 player location x 2291, y 2029 facing south east (128°)"
+          },
+          "link": {
+            "map": "Las Vegas.webp",
+            "poi": "mxtlve3mhylne"
+          },
+          "photos": [
+            "mxtlvho9d0r74.jpg"
+          ]
         },
         {
           "id": "mxs4neey2669ac9",
@@ -138889,6 +139611,14 @@
           "why": "scoreboard countdown + our kill pop-up"
         },
         {
+          "id": "mxs4neey341c659",
+          "t": 13478,
+          "text": "Our Team Wiped",
+          "tag": "team_wipe_ours",
+          "map": "Skyway Stadium.webp",
+          "why": "scoreboard countdown + RESPAWNING IN"
+        },
+        {
           "id": "mxs4neey34040f0",
           "t": 13504,
           "text": "Cashout Attack",
@@ -138900,14 +139630,6 @@
             "from": 13474,
             "n": 1
           }
-        },
-        {
-          "id": "mxs4neey341c659",
-          "t": 13478,
-          "text": "Our Team Wiped",
-          "tag": "team_wipe_ours",
-          "map": "Skyway Stadium.webp",
-          "why": "scoreboard countdown + RESPAWNING IN"
         },
         {
           "id": "mxs4neey342d2bb",
@@ -139706,19 +140428,6 @@
           "t": 16536,
           "text": "Finish",
           "result": "Winner"
-        },
-        {
-          "tag": "cashout_attack",
-          "map": "Kyoto.webp",
-          "text": "Cashout Attack",
-          "id": "mxs89y4v001f634",
-          "t": 4844,
-          "end": 4857,
-          "cut": {
-            "from": 4783,
-            "n": 2
-          },
-          "why": "after steal; attempt 2, after our wipe"
         }
       ],
       "twitch": "https://www.twitch.tv/videos/2957393786"
@@ -141023,7 +141732,17 @@
           "skip": true
         }
       ],
-      "music": "shorts/music/066-Swimming Upstream.mp3"
+      "music": "shorts/music/066-Swimming Upstream.mp3",
+      "shortCreated": "2026-12-18"
+    },
+    {
+      "id": "mxtmucecktdjy",
+      "title": "Defensive position at Kyoto Cashout Station 15",
+      "map": "Kyoto.webp",
+      "poi": "mxp84gm853eml",
+      "made": "2026-12-18",
+      "items": [],
+      "music": "shorts/music/057-The Silver Kid.mp3"
     }
   ]
 }

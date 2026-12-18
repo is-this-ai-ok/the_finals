@@ -5,6 +5,7 @@ S16 and S17, added in round 1's review, are on it; S11 has the Suspended Structu
 Redrawn 2026-12-10 after round 2: S1–S18 (S18 new; S10 now has the Suspended Structures flag).
 Redrawn 2026-12-16: S1–S22 (S19–S21 from round 3, S22 from round 4 are on it). S4's label is
 hidden under spawn sp23's (1818, 3897), 1 m away: S4 is the dome icon there.
+Redrawn 2026-12-18: S1–S23 (S23 (1268, 2621) from round 5 is on it, labelled next to spawn sp31).
 Variants seen (tagged matches): Standard Issue (13), Suspended Structures (7), ? (1). [data]
 What only holds in Suspended Structures: `Suspended Structures.md`.
 **Lighting changes by match**: commit's R2 at ~11:00 (Suspended Structures) and digcron's R1
@@ -15,7 +16,9 @@ photos `bZsmUqUAiNw_110103`, `2953549055_015653`, `_015803` (positions); the lig
 VOD short names used here: **commit** = lycommit `2026-12-01_yt_bZsmUqUAiNw` (YouTube);
 **Perzzon** = `2026-11-25_twitch_2940202040` (HUD name perzzonTTV); **Appoh** =
 `2026-11-22_twitch_2937768620`; **digcron** = `2026-12-09_twitch_2953549055` (HUD name
-Digcron.TTV); **aztract** = AztractTV `2026-12-14_twitch_2958156610` (HUD name Az).
+Digcron.TTV); **aztract** = AztractTV `2026-12-14_twitch_2958156610` (HUD name Az);
+**perzzon12** = Perzzon's later VOD `2026-12-14_twitch_2958437039` (HUD name perzzonTTV; the
+same short name as in `maps/Seoul/map.md`).
 
 **Round 1 reviewed (2026-12-09)**: commit R1, R2, Final (8 Defends). Everything else here is
 still from the app's icons and zones or Claude's reading of frames. Follow-up answers 2026-12-09: S3 vs S11,
@@ -32,6 +35,10 @@ south, Suspended Structures). Both misses were "none" at existing icons (S11, S1
 predicted S4, was the new **S22** (1712, 3509): the church's bell tower at its SW corner, a
 separate station from S4's dome ~34 m NNE [you: app answer 2026-12-16, "I've reviewed this
 prediction and created a new station"; aztract 0:11:22 (the spot); photo `2958156610_001122`].
+**Round 5 reviewed (2026-12-18, batch 3)**: perzzon12 R1 4:08:51 (Standard Issue, a teammate's
+plug-in, stolen at 4:09:22), 1 Defend, predicted "none" (guess), right: the user created
+**S23** (1268, 2621) in the Shopping District, the zone's first icon. ✕ (830, 2590) 33 m W of
+it [you: perzzon12 4:09:50 (the spot); photo `2958437039_040950`].
 
 The map is 3504 × 5466 grid units. Grid ↔ map image: `maps/ape_squad_map/Bernal.webp` turned
 north-up (ffmpeg `transpose=2`) lines up 1:1 (grid x = px, grid y = 5466 − py) [mine; the
@@ -66,6 +73,10 @@ hanging box is high, so most of the reading is height [commit 11:01:03]; 13 m �
 (14.2, 12.3, 12.7, 10.7: the 1:58:03 prediction used 12.7 and overshot by 7 m); a box on a
 roof or a hanging structure reads long: cut the HUD figure before projecting (11:01:03: 51 m
 read, ~36 m flat at 13).
+Round 5: from the user's roof spot (919, 2694) facing E (101°), B read 35 m ahead, slightly
+left and a little above the horizon; S23 is 357 units at ~102°: **10.2** [you: perzzon12
+4:09:50 (the position); photo `2958437039_040950`; the reading mine]. Roof to roof, so it may
+read long; at ~12 the same reading lands ~5 m from S23, at 13.1 ~8 m beyond it.
 
 ## Zones and how to recognise them
 
@@ -85,7 +96,7 @@ dome, ~34 m NNE of S22)** [you: S22 added 2026-12-16; data]. |
 | **Small Park [DISSUN]** | x ~226–734, y ~2458–3256 (centre ~444, 2747) | DISSUN is its sponsor [mine, the official overview]. Red buildings with white arch patterns and red DISSUN billboards near it [mine, commit 7:27:11–21]. A DISSUN sign seen 50–70 m off was the next zone, not ours (the station was S14, Backyards) [you: commit 7:37:17 linked S14; the sign mine]. **Green and white buildings with big white "THE FINALS" lettering and arches** on its S side: from (518, 2545) facing N (359°) they're ahead-right, with S12's marker 16 m behind-left (bottom band) [you: Perzzon 3:02:54; photo `2940202040_030254`; the description mine]. Also seen there: green corrugated roofs, grey flat roofs with white parapets and green blocks, a green-walled room with a "trentila" logo and a black floor [mine, Perzzon 3:02:35–3:04:23 (Standard Issue); S12 linked]. **Not S10's green hanging box**: that one is over the same zone in Suspended Structures only; these are ground buildings. |
 | **Industrial** | x ~2262–3178, y ~2168–3198 (centre ~2846, 2796) | A striped-roof building in its middle under the Suspended Structures glass box (S11) [mine, commit 7:41; S11 linked]. Two stations 9 m apart at different heights: **S3 inside a hut-like structure** on the ground, **S11 on the suspended structure** [you: 2026-12-09 answer]. Reached from Hotels by a zipline south [mine, commit 7:41:07–13]. **A blue-ring jump pad at (2518, 3043)** on its W edge, by a cobbled path, blue walls and a red "THE FINALS" barrier: facing E from it, S11's marker 51 m high up near the top of the screen; in Suspended Structures the pad launches you up into S11's hanging box [you: commit 11:01:03 (the spot, "marker is inside suspended structure"); photo `bZsmUqUAiNw_110103`; the launch mine]. Blue walls here aren't Hotels. |
 | **Town Center** | x ~1359–2478, y ~1985–3195 (centre ~1897, 2784) | Terracotta / orange flat roofs with low parapets, white gas tanks on roofs, a red "THE FINALS" lettering wall, orange bell-tower buildings with arches [mine, commit 7:12:40–7:13:05]. |
-| **Shopping District** | x ~664–1903, y ~1315–3091 (centre ~1445, 2269) | — |
+| **Shopping District** | x ~664–1903, y ~1315–3091 (centre ~1445, 2269) | **Its NW part, E of Small Park and S of Apartments** (round 5): a white flat roof at (919, 2694) beside a **green corrugated roof** (red on the old map image), trees ahead to the E; facing E (101°), S23's B 35 m ahead [you: perzzon12 4:09:50; photo `2958437039_040950`]. Around it: white buildings with green doors and frames, **green buildings with big white "THE FINALS" lettering and white flower beds**, cobbled lanes, a sandy lane with palms and the arena's stands beyond [mine, perzzon12 4:08:51–4:09:31]. **Green "THE FINALS" buildings are here too, not only in Small Park**: the predictor took them for Small Park's (the user's (518, 2545) view), 32 m W of the user's spot (Mistakes). **One station: S23** (1268, 2621), E of the tree-lined lane [you: S23 added 2026-12-18]. |
 | **Backyards** | x ~273–1747, y ~1312–2657 (centre ~952, 1878) | Old-town lanes: plaster walls, wooden double doors, terracotta floor tiles, red corrugated roofs, cypress trees, a white building lettered **HOTEL** (not a Hotels-zone tell: it's beside S14's path) [you: commit 7:37:13 (the spot (955, 1918) is Backyards); photo `bZsmUqUAiNw_073713`; the description mine]. Its SE corner by the south edge: a street with **white curved (circular) road markings, "distinctive for this area"**; from (1623, 1481) facing E, S2 (Residential) is 38 m ahead [you: commit 7:25:01; photo `bZsmUqUAiNw_072501`]. **Four stations: S7, S14, S18, S12** (S14 and S18 20 m apart, S18 to the E, on a roof; S7 28 m N of S14) [you: Perzzon 0:30:35 (S18 added)]. **A fifth, S20 (1476, 1520), in the SE corner** by the south edge, on a big concrete roof 11 m WNW of the white-curved-markings street spot [you: S20 added 2026-12-15; commit 11:12:35, digcron 1:58:03]. **S12 (464, 2384) at the W edge, just S of Small Park's green "THE FINALS" buildings** [you: Perzzon 3:02:54]. Red / rusty corrugated roofs are everywhere here (both the S14 and S18 spots): not a station tell. A gravel lane along the blue boundary wall on the SW edge leads to S14 [mine, Perzzon 0:04:20–32; S14 linked]. On the Backyards / Residential edge, a plaza with a **bright green floor**, a round stepped well and a yellow wall with an arcade (0:30:19), then a green-floored lane with a white wall and a lamp (0:30:24, S18's marker 27 m) [mine, Perzzon; maybe the round well at (1580, 1835) on the image, unconfirmed]. |
 | **Theater** | x ~2432–3159, y ~1417–2337 (centre ~2917, 2068) | A round amphitheater with a red-banded, yellow-topped ring wall, stone seats on its E half, a stage with the vault in the middle, red-tile covered seating on the W; a cobbled walkway with low yellow walls on top of the outer ring; red-tile gazebos on sandy plazas around it [mine, commit 7:17:30–44; S1 right]. **Big "BERNAL" lettering on the walls above the stone seats**, a curved path with a blue rim around the stage, a blue block building on the W side, the arena's "THE FINALS" ring overhead: from (2701, 1787) facing E (~100°), S19's marker 13 m ahead-left on the stage [you: digcron 1:56:53; photo `2953549055_015653`; the description mine]. A round blue jump pad inside the amphitheater launches you up to the hanging structure over its south part (Suspended Structures) [mine, Appoh 2:36:12]. **Three stations**: S1 on the SE ring-top walkway, **S19 in the middle by the stage** (the station the user meant: "I think there is one in the middle of the theatre"), **S21 on the structure hanging over the south part** (Suspended Structures) [you: 2026-12-09 answer; S19, S21 added 2026-12-15]. |
 | **Residential [VAIIYA]** | x ~1696–2442, y ~1414–2170 (centre ~2097, 1864) | White interiors with **lime-green floor tape** and orange chevron ladders ("Real Fruit, Anytime"): the box was 8–10 m away in such a room at the steal, and the user linked S2 [mine, commit 7:25:17–22; S2 linked]. Arcades with string lights, a cobbled plaza with a round stepped fountain, a "BANOS" sign [mine, commit 7:26:45; where that plaza is, isn't known: see Mistakes]. **A plaza with a round stepped fountain on the Residential / Backyards edge**: from (1734, 1832) facing SW, under an arcade, the fountain on the right (W), a building lettered **HOTEL** on the right, lamp posts; S20's marker 38 m slightly left [you: digcron 1:58:03; photo `2953549055_015803`; the description mine]. The round well on the map image at (1580, 1835) is ~12 m W of that spot and fits [mine]. Its **east edge by the Theater**: from (2428, 1970) facing S, a gravel path along a blue fence on the left (E), a red-tile covered pergola beyond it (the Theater's W side), palms, a white building with green ladders and frames ahead-right; S9's marker ~35 m slightly right [you: Perzzon 0:26:35 (the spot); photo `2940202040_002635`; the description mine]. White plaster walls with green doors and shutters, white water tanks on a steel frame by S9 [mine, Perzzon 0:26:49–0:28:15; S9 linked]. Two stations 9 m apart: S2, S9. |
@@ -109,6 +120,7 @@ dome, ~34 m NNE of S22)** [you: S22 added 2026-12-16; data]. |
 | On top of the structure hanging over the Theater's south (Suspended Structures), a cracked concrete roof with cables up, facing 340°: the Theater and its ring below ahead; S21's marker 13 m in the bottom band, left (behind-left: 100 units at ~233°, below) | 2933, 1687 | [you: Appoh 2:37:28; photo `2937768620_023728`; bearings data] |
 | Chapel, the nave's S-end roof (pink / terracotta parapet with a small orange dome finial), facing 158°: Hotels' blue buildings and "iseul-t" sign on the left (E), a pink arcaded building with a clock face ahead-right; S22's D marker 9 m at the right edge (behind-right: 92 units at ~277°, the bell tower just W). S4's dome is behind you (400 units at ~3°), S15's gazebo ~26 m at ~294° | 1804, 3498 | [you: aztract 0:11:22 ("facing south slight east (158°)"); photo `2958156610_001122`; bearings data; the description mine] |
 | The church's bell tower, SW corner of the nave (S22 in it): an octagonal yellow belfry with bells and a red dome cap; S15's gazebo right below out of its W windows | 1712, 3509 | [you: S22 added 2026-12-16; the look mine, aztract 0:11:00–0:11:55] |
+| White flat roof in the Shopping District's NW part beside a green corrugated roof (red on the map image), trees ahead, facing E (101°): S23's B 35 m ahead, slightly left (357 units at ~102°) | 919, 2694 | [you: perzzon12 4:09:50; photo `2958437039_040950`; bearings data] |
 | Round red-roofed bandstand / gazebo in the palm plaza W of the church (S15 in it) | 1516, 3628 | [mine: the map image and Perzzon 0:01:33; S15 linked] |
 | The church's dome, N end of the nave (S4 on / in it) | ~1830, 3906 | [mine: the map image and Perzzon 0:15:53; S4 linked] |
 | Vault (Apartments) | 831, 3447 | [data: the app's icon] |
@@ -142,7 +154,11 @@ match): not a station or zone tell [you: commit 11:01:03 linked S11; Appoh 2:36:
 see `Suspended Structures.md`]. Round 4 adds: **red / terracotta domes in the Chapel**: the
 church's octagonal dome at the nave's N end (S4) and the bell tower's dome cap at its S end
 (S22), ~34 m apart, both with yellow / orange drums and pilasters in the same style [you: S22
-added 2026-12-16; mine: the look]. Also small orange dome finials on the parapets.
+added 2026-12-16; mine: the look]. Also small orange dome finials on the parapets. Round 5
+adds: **green buildings with "THE FINALS" lettering** a third time, in the Shopping District's
+NW part by (919, 2694), ~32 m E of Small Park's [you: perzzon12 4:09:50 (the spot); mine: the
+buildings]; and **green corrugated roofs** that are red on the old map image (colours differ:
+match by shape).
 
 ## Cashout Stations
 
@@ -172,6 +188,7 @@ added 2026-12-16; mine: the look]. Also small orange dome finials on the parapet
 | S20 | 1476, 1520 | Backyards (SE corner, by the south edge) | 2 | **Added 2026-12-15 (round 3)** [you: commit 11:12:41, digcron 1:58:03 linked]. On a big concrete roof with an orange parapet and a metal stair railing, the box against the back wall of an enclosed board-formed concrete shed with a corrugated roof; Residential's white / lime VAIIYA blocks beyond the parapet to the E [mine, commit 11:12:41; prediction right]. From the sandy lane at (1255, 1409) facing NE, the marker ~25 m up-right above a yellow two-storey arcaded building [you: commit 11:12:35; photo]. From the fountain plaza (1734, 1832) facing SW, 38 m slightly left [you: digcron 1:58:03; photo]. **11 m WNW of the white-curved-markings street spot (1623, 1481)**: facing E from there S2 is 38 m ahead, S20 behind you [you: commit 7:25:01; data]. Reached from the lane by a zipline up to the roof [mine, commit 11:12:33–41]. Standard Issue (R1 and a Final). ~33 m SE of S18, ~52 m W of S2 [data]. **S20 vs S18**: S18 is an open slanted canopy on posts over a low cinder-block wall; S20 an enclosed concrete shed on a big roof with an orange parapet. |
 | S21 | 2853, 1626 | Theater (south part; on a hanging structure) | 1 | **Added 2026-12-15 (round 3)** [you: Appoh 2:36:27 linked]. **On the structure hanging over the Theater's south part** (Suspended Structures, Appoh R2): from on top of it at (2933, 1687) facing 340°, the marker 13 m behind-left and below [you: Appoh 2:37:28; photo `2937768620_023728`]. A round blue jump pad inside the amphitheater (2:36:12) launches you into a teal "iseul-t" structure, then a white glass room, stairs up; at the start the box was ~7–10 m below the glass roof we stood on [mine, Appoh 2:36:12–27; prediction right, `at` 1 m off]. **The icon has no variant flag yet** (see To check). 11 m WSW of S1 (ground, ring wall), 17 m S of S19 [data]. See `Suspended Structures.md`. |
 | S22 | 1712, 3509 | Chapel (the church's bell tower, SW corner) | 1 | **Added 2026-12-16 (round 4)** [you: aztract 0:11:05 linked; "I've reviewed this prediction and created a new station"]. From the nave's S-end roof at (1804, 3498) facing 158°, Hotels' "iseul-t" sign on the left, the D marker 9 m at the right edge: the tower is just W (92 units at ~277°) [you: aztract 0:11:22; photo `2958156610_001122`]. **Inside the bell tower**: approach facing ~S on that roof with Hotels' sign close on the left (0:10:55), a green ladder pole up the tower ("ATTACH"), the tower's red dome cap right beside you with D 8–11 m up (0:11:00), then up into an octagonal yellow / orange bell chamber, bells in the arched openings, D 7 m above (0:11:05, the start), the box 3 m away by a wooden staircase inside, S15's red-roofed gazebo out of the W window (0:11:20); from the top, S15's gazebo right below and Apartments' yellow "THE FINALS" building beyond to the W (0:11:55) [mine, aztract 0:10:55–0:11:55]. A teammate plugged it in. Used in Suspended Structures (aztract R1) as a ground station; the icon has no variant flag [data]. ~34 m SSW of S4 (the dome), ~19 m ESE of S15, ~21 m W of the pink courtyard roof (1969, 3543) [data]. **S22 vs S4**: both a yellow drum with orange pilasters under a red dome: tell them by where you are (S end vs N end of the nave), bells (S22), and what's below (S15's gazebo right below = S22). |
+| S23 | 1268, 2621 | Shopping District (north-west, E of a tree-lined lane) | 1 | **Added 2026-12-18 (round 5)** [you: perzzon12 4:08:51 linked; Standard Issue]. From the white roof at (919, 2694) beside a green corrugated roof facing E (101°), B 35 m ahead slightly left, beyond the trees [you: perzzon12 4:09:50; photo `2958437039_040950`]. On the old map image: a grey corrugated-roof building E of a lane with trees, a pink flat-roofed block just S, the yellow-umbrella court ~25 m N [mine]. A teammate (EdgyClash) plugged it in while we fought on roofs by green "THE FINALS" buildings to its W; after the steal, a sandy lane with palms and the arena's stands beyond, B drawn over a green-framed doorway with no distance (the box isn't in that doorway: it's ~27 m E of the user's spot) [mine, perzzon12 4:08:51–4:09:31]. The zone's first icon. Nearest: the Town Center vault (1526, 3003) ~35 m NNE, the Shopping District vault (1453, 2268) ~30 m SSE; stations S7 ~48 m SSW, S5 ~54 m NNW, S12 ~64 m WSW, S10 (Suspended Structures) ~62 m W [data, at 13.1]. |
 
 ## Mistakes made here
 
@@ -253,6 +270,21 @@ Round 4 (2026-12-16):
 
 Right, but `at` far from the icon:
 
+- **Round 5: perzzon12 4:08:51 (R1, Standard Issue), "none" right (the new S23), but ✕ (830, 2590) 33 m
+  W of S23 (1268, 2621); runner-up S7 (48 m off).** The bearing was right (B ahead E at ~90–100°
+  in every frame) and the distance wrong, three ways: (1) the player was put on the user's
+  Perzzon 3:02:54 spot (518, 2545) from green "THE FINALS" buildings and a green-floored plaza,
+  a "re-found view" from another facing; the user was at (919, 2694) at +59 s, and the green
+  buildings repeat E of Small Park, so the start spot was likely ~30 m E of the assumed one;
+  (2) "B ~25 m E" was **EdgyClash's name-label distance** (23 m at 4:08:51; B showed no number);
+  (3) "B on a white building with a green door 15–25 m ahead" (4:09:06, the first digit
+  blurred) and "the box 2–3 m away in the green doorway" (4:09:31) came from where the marker
+  was drawn on screen: a marker is drawn over whatever is in front of it, and at 4:09:31 it had
+  no distance. From the user's spot the 35 m reading at ~12 u/m lands ~5 m from S23. The
+  `independent_checks` (S12 and S7 fail by bearing) leaned on the assumed anchor and the label
+  distance, so they weren't independent; they ruled out the right icons only by luck. **Tell:**
+  from (919, 2694) facing E with the green corrugated roof on the right, the box is ~27–35 m
+  ahead beyond the trees: S23. [you: perzzon12 4:09:50; photo `2958437039_040950`]
 - **commit 11:12:41 (Final), "none" right (new S20), ✕ 16 m.** The box was 4 m away at the start
   and the street was matched right (the user's white-curved-markings street; S20 is 11 m WNW of
   it), but the station was projected 25–35 m beyond it at ~255, landing on the sandy lane where
@@ -269,6 +301,11 @@ Right, but `at` far from the icon:
   in décor. [you: Appoh 2:37:28, digcron 1:56:53]
 
 ## To check [mine]
+
+- S23's box: where in its building (the user's spot puts it ~27 m E at 12–13 u/m; the 35 m
+  reading may include height). Whether the green "THE FINALS" building and green-floored plaza
+  of 4:08:51–4:09:06 are by (919, 2694) or Small Park's, i.e. where the player stood at the start.
+  [perzzon12 4:08:51–4:09:31]
 
 - S22 (the bell tower): used in Standard Issue too, or only seen in Suspended Structures so far?
   The icon has no variant flag; the tower is a ground building, so likely every variant.

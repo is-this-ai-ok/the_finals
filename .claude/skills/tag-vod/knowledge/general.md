@@ -299,11 +299,19 @@ S16".) [you: Monaco 8 notes; carnifex 2:10:43, 1:29:49]
   (SYS-HORIZON)]; a distance that jumps (71 → 14 m in 2 s) is a
   misread, keep the steady reading [Appoh 4:36:23 (Galaxy)]; from the free camera after a team
   wipe the distance includes the camera's height (26 m on the HUD, 12 m on the grid) [Perzzon
-  (Fortune)]. Our marker is the yellow one in every round. [you: 2026-12-08 reviews]
+  (Fortune)]; **no compass digits in the frame** (a STOLE CASHOUT banner over it) **means no
+  bearing**, and readings that agree only after such reads aren't a cross-check [you: perzzon12
+  7:33:12 (Seoul S12, ✕ 74 m: a guessed facing and two edge-pinned markers)]. A pinned marker's
+  distance can still test icons from a *confirmed* spot (Kyoto S4: 121 m pinned left from the
+  temple hall lands 6 m from the icon) [you: EkaZo 1:05:48]. Our marker is the yellow one in every round. [you: 2026-12-08 reviews]
 - **A circle on a teammate's name label is his distance**, not a station's. Take a station's
   distance only from a "CASHOUT $N" marker. [data: Perzzon 3:42:54 (Fortune: 175 m off
   EvasiveWager's label matched S7 by chance); you: Perzzon 0:30:19 (Bernal S18: 48 m was
-  FamousReward's label)]
+  FamousReward's label); perzzon12 4:08:51 (Bernal S23: EdgyClash's 23 m read as B, ✕ 33 m), and
+  grad 0:24:38 (Monaco S23: shteeeb's 14 m at the start, B was 54 m)] A marker with no digits
+  gives a direction only: write "no distance". **A marker drawn over a nearby object isn't on
+  it**: the HUD draws the circle over whatever is in front (a doorway, a terrace corner 10 m
+  away while the box is 54 m off). [you: perzzon12 4:09:06, 4:09:31; grad 0:25:48]
 - **A marker held at the bottom band** (the teammates' name-label height, often with no
   distance, next to their green off-screen arrows) **is behind you**, not ahead and below: its
   left or right only says which side behind (facing + 180° ± 60°). Write the marker's screen
@@ -315,6 +323,30 @@ S16".) [you: Monaco 8 notes; carnifex 2:10:43, 1:29:49]
   unused; S2 dropped as 27 % short from a court spot 12 s later)]
 - **A marker behind or beside you**: put the ✕ that far from you in its direction, not where you
   stand. [you: Galaxy S22 (✕ 30–33 m off)]
+- **Moving between the anchor frame and the reading frame**: a marker distance falling faster
+  than ~6 m/s means you moved (zipline, jump pad, fall), as after a Gateway: place yourself again
+  before projecting the later reading. [you: EkaZo 1:05:48 (Kyoto S4: A 121 → 33 m in 11 s, the
+  player left at the hall, ✕ 81 m)]
+- **`confirmed` means at it**: a user spot re-found from the same side, or a landmark with a
+  user-given coordinate within ~5 m in the frame. A landmark 15+ m across a plaza, an icon's point,
+  or a rework picture's decor (Seoul's GIMBAP PAL kiosk repeats) is assumed, ±25–40 m. Re-finding a
+  user's clue-photo view (same facing, same parapet) is confirmed. [you: grad 0:24:38 (Monaco S23,
+  ✕ 24 m); perzzon12 7:30:19 (Seoul S4, ✕ 34 m); grad 2:59:15 (Las Vegas S24, ✕ 3.5 m from the
+  impieux photo spot)]
+- **A scale misfit rules out the anchor, not the icon**: when the icon in the marker's direction
+  fits only at a scale more than ~15 % off the map's, move the player along that line and keep the
+  icon (with `none` as runner-up). [you: grad 0:24:38 (Monaco S23 needed 15–19 u/m from an assumed
+  spot; 11 holds)]
+- **A check is independent only if it holds from anywhere inside the anchor's error**: a bearing
+  or distance to an icon measured from the assumed spot, or a teammate label's distance, isn't
+  one. [you: perzzon12 7:30:19 (Seoul S4), 4:08:51 (Bernal S23); the 2:03:35 boundary-wall check
+  held (Seoul S11, ✕ 1 m)]
+- **`at` from the best placed frame**: if the box comes within ~10 m of a placed spot later in the
+  Defend (T to T+120 s), take `at` from there; otherwise from the longest level reading (over
+  ~25 m) from a spot you can place, even after T+10 s. Short readings near the box from unplaced
+  spots give its direction, not its spot. [you: perzzon12 7:33:12 (Seoul S12: box 4 m at 7:35:11,
+  unused, ✕ 74 m); perzzon12 3:22:46 (Las Vegas S23: a 34 m reading from the landing roof fits to
+  ~1 m; `at` from short readings was 10.5 m off)]
 - **A landmark in a station's clue photo isn't that station's spot**: place the station from the
   photo's marker. The court in the user's S5 photo is where S14 is. [you: Perzzon 0:46:39 vs
   impieux 6:33:23 (Fortune)]
@@ -478,6 +510,8 @@ Predicting which Spawn icon a `Spawn` timestamp is (`README.md` → "Spawns"). F
   (Nozomi); house interiors (parquet, wainscot, orange carpet, green shutters, red-tile roofs on
   Skyway); glass skylight roofs (Fangwai). They're never a station or zone clue on their own; use
   what's outside (tents, crane, towers, roads) and room-specific signs. [you: 2026-12-07 review]
+- **Live stat boards**: huge wall lettering with a player's name and a stat (ELIMINATION STREAKS)
+  changes with the lobby: never a sign or a landmark. [mine: perzzon12 2:42:02 (SYS-HORIZON)]
 - **The HUD's marker letters (A / B / C) aren't tied to a station**: "B" was a Temple station in
   one match and a Residential one in the next. [carnifex 3:32, 3:36; you: Appoh 6:01:39]
 - **Claude's own notes** (`vod_review/station-predictions/*.notes.md`) are not knowledge: two

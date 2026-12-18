@@ -36,7 +36,9 @@ spawns `sp<n>` and the zones, as in the app) and `photos/` (the user's clue-mome
     `2026-12-03_twitch_2948184012`, carnifexGG `2026-12-04_twitch_2948777350`, lamp `2026-11-18_twitch_2932592999`, commit
     (lycommit) `2026-12-01_yt_bZsmUqUAiNw`, lostboy (LostBoyKaleido) `2026-12-07_twitch_2952256378`,
     digcron `2026-12-09_twitch_2953549055`, luiboolin `2026-12-10_twitch_2955123035`, aztract
-    (aztracttv) `2026-12-14_twitch_2958156610`, notbubbaa_ `2026-12-14_twitch_2958849301`.
+    (aztracttv) `2026-12-14_twitch_2958156610`, notbubbaa_ `2026-12-14_twitch_2958849301`, uni_ `2026-12-12_twitch_2956764963`, balise
+    `2026-12-12_twitch_2956818736`, grad `2026-12-13_twitch_2957393786`, perzzon12 (Perzzon's later VOD)
+    `2026-12-14_twitch_2958437039`, EkaZo `2026-12-17_yt_MAeoUOidm14`.
   - `[data]`: counted from the linked timestamps (`station.py evidence`).
   - `[mine]`: Claude's reading of a frame or an inference: **not confirmed**; the user's
     answers confirm or correct it.
@@ -230,3 +232,10 @@ the same as Defends (the station's entry, Mistakes, the predictor's steps in
 | 2026-12-16 | · Bernal + Seoul (aztract R1 0:11:05 Suspended Structures; R1 0:39:45) | 2 | 1 | likely 1/2; zone 2/2; Bernal S4 → new S22 (the bell tower, ✕ 32 m; runner-up "none" right, 15 m): S4's own dome seen standing apart, explained away; Seoul S6 ✕ 6 m, the scaffold deck above the roof = S6 (one icon at every height) |
 | 2026-12-16 | · Skyway Stadium (LostBoyKaleido High Rise Final 7:30:48, notBubbaa R2 0:17:02) | 2 | 2 | zone only 2/2; both S2; runner-ups "none" for a second Open Office station: S2's box moves (atrium, INFO DESK room, blue SKYWAY roof), one icon per building; ✕ 25 m (roof, assumed spot) / 0 m (at = icon) |
 | 2026-12-16 | **All 4 misses: a right `none` (runner-up) forced onto an icon by the 2026-12-15 rule** → `apply` accepts `none` with `player.independent_checks`; `set` uses each map's scale | 11 | 6 | 5 of the 5 misses at new icons |
+| 2026-12-18 | · Seoul round 5 (perzzon12 Final 2:03:35, R1 7:30:19 + 7:33:12) | 3 | 2 | guess 2/3; zone 2/3; 2 "none"s right at new S11, S12 (✕ 1 / 74 m); miss S4 (runner-up, ✕ 34 m): anchored on a GIMBAP PAL kiosk that repeats, checks that leaned on the anchor; 7:33's bearings from edge-pinned markers and a hidden compass; scale 14 |
+| 2026-12-18 | · Monaco (uni_ R1 1:10:13; grad R1 0:05:15, Final 0:24:38) | 3 | 2 | likely 0/1, guess 2/2; zone 3/3; 2 "none"s right at new S32 (✕ 5 / 12 m) via independent_checks; miss S23 (runner-up; ✕ 24 m): start's 14 m was a teammate label, "confirmed" anchor at the cylinder ~20 m away, a 40–70 % scale misfit read as ruling S23 out; no compass; scale 11.0 |
+| 2026-12-18 | · Las Vegas round 4 (grad R2 2:59:15, perzzon12 Final 3:22:31) | 2 | 2 | likely 1/1, guess 1/1; zone 2/2; both "none" right at new S24, S23 (✕ 3.5 / 10.5 m at 14.7); S24 placed from the re-found impieux photo spot; S23's at from short readings, the 34 m landing-roof reading unused; scale 14.4 long |
+| 2026-12-18 | · SYS-HORIZON batch 3 (balise Final 1:17:05, perzzon12 Final 2:42:24) | 2 | 2 | likely 1/1, guess 1/1; zone 2/2; both "none" (independent checks) right at new S17 (Art Gallery's first icon), S16 (Campus courtyard N); ✕ 8 / 3 m; long readings fit 15.3 (script now 11.4) |
+| 2026-12-18 | · Bernal + Fortune Stadium (perzzon12 R1 4:08:51; uni_ R2 3:10:27) | 2 | 1 | guess 1/2; Bernal "none" right at new S23 (Shopping District's first icon), ✕ 33 m: teammate label 23 m read as B, green FINALS buildings anchored to Small Park's copy, marker drawn over a doorway read as the box; Fortune "none" vs S9 (user: very low confidence), ✕ 29 m, runner-up S13 |
+| 2026-12-18 | · Kyoto round 5 (EkaZo Final 1:05:48) | 1 | 0 | guess 0/1; zone 0/1; "none" in Residential was S4 (✕ 81 m, runner-up S2 wrong): right hall anchor carried 11 s past a zipline (A 121 → 33 m); the 121 m reading at the hall lands 6 m from S4; scale 2.8 held |
+| 2026-12-18 | **Batch 3: all 13 predicted "none"; 9 right at 8 new icons (✕ ≤ 12 m in 6), 4 misses at existing icons (2 runner-up)** → independent checks must hold across the anchor's error; teammate labels (3rd time); re-place after a fast distance drop | 13 | 9 | |

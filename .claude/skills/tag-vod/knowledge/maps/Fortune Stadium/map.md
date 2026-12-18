@@ -1,7 +1,7 @@
 # Fortune Stadium
 
 `stations.jpg`: the map north-up with stations `S1`–`S18`, spawns and zones (redrawn 2026-12-08). **S19 and S20 (added 2026-12-16) aren't on it yet**: use the table below.
-VOD short names used here (besides README's): lostboy = lostboykaleido `2026-12-07_twitch_2952256378`, luiboolin `2026-12-10_twitch_2955123035`, aztract = aztracttv `2026-12-14_twitch_2958156610`.
+VOD short names used here (besides README's): lostboy = lostboykaleido `2026-12-07_twitch_2952256378`, luiboolin `2026-12-10_twitch_2955123035`, aztract = aztracttv `2026-12-14_twitch_2958156610`, uni_ = `2026-12-12_twitch_2956764963` (as in `maps/Monaco/map.md`).
 Variants seen: Standard Issue only.
 
 The map is 3504 × 5466 grid units, split into six numbered **Sectors** (the app's zones). The
@@ -76,7 +76,7 @@ bare number can be a floor.
 | S6 | 1097, 1609 | Sector 4 (east) | 2 | ~4 m from the Sector 4 vault. [data] Seen through green / teal ISEUL-T double doors (with "iseul-t" on them) over a pink floor runner; from a ledge above it facing W, a big iseul-t wall logo and a purple U-shaped floor stripe, the marker 10 m below. Approach from the north-east: an orange-and-concrete stairwell with an EXIT sign (marker 82 m), a teal hall with a big "1", a grey "5" on a wall ~20 m before it (floor number?) [mine, Appoh 0:31:03–0:31:27; prediction right]. Again: a teal ISEUL-T hall with a pink floor runner, the box in a white room with a concrete floor; a purple "4" beside us and Sector 3's orange "3" sign through the glass to the E [mine, Perzzon 3:35:20–3:35:44; prediction right]. There the vault read 11 m with the box 3 m away, though the vault icon is 4 m from S6 [mine]. **S6 vs S18**: S18 is ~38 m north, beyond the pit's east side. |
 | S7 | 1434, 3611 | Sector 5 (west) | 3 | **A real station** [you, 2026-12-08]: its icon was placed before VOD tagging began. commit 0:58:22, 4:12:19 and aztract 1:10:10 are linked to it [data]. ISEUL-T style like S1 (the user's 2026-11-15 frames) [mine]. At aztract 1:10:10: the box in hand facing ~10 with big windows on the right, in a blue / white ISEUL-T building (white rooms, blue counters, agave planters, an EXIT sign; a purple-railed stair with a "2") [mine; prediction right, `at` (1600, 3450) 14 m off, chained from an unlinked S4]. commit 0:58:12–0:58:25: concrete beside a glass facade with iseul-t banners, then a jump pad up to a roof with Sector 1's orange buildings to the SW [mine; prediction right]. **S7 vs S19**: S19 is ~31 m east, in the east block with the big SECTOR 5 signs. Asked whether aztract 1:10:10 was a station with no icon in the east block: it was S7 [you, 2026-12-16]. |
 | S8 | 2095, 1260 | Sector 3 (row) | 3 | Between S11 and S10; ~12 m from S10. [data] Under the south end of a white roof strip with a column of vents (x ~2050–2160) that has a lower orange roof on its east side: reached along a low orange E-W corridor (facing E), and breaking up through the ceiling puts the marker 6 m straight below. From the strip's north edge, facing N, Sector 2's teal building (orange "2") is beyond a dark passage. [mine, Appoh 0:17:21–0:17:31; prediction right, `at` 2 m off] Again: a "SECTOR 3" sign beside us, the marker 9 m straight below an upper floor, later 22 m below from the white vent roof [mine, Perzzon 1:00:03–1:01:03; zone only, right: picked on this entry, no anchor]. A third time: the box deposited in a room whose window shows a tree on an orange terrace; from the vent roof facing N, Sector 1's orange "1" building just ahead and the marker 28 m behind [mine, Perzzon 3:50:44–3:51:34; zone only, right, `at` 1 m off]. |
-| S9 | 1308, 4332 | Sector 6 (west) | 4 | Appoh 0:04:54 (linked through the user's Cashout Station event), impieux 6:22:35, Appoh 0:28:40 [data]. Approach: the box carried north from the Sector 5 vaults through blue ISEUL-T rooms; at the station white rooms with a grey "iseul-t" logo and a purple floor stripe; from its windows, facing south, you look down on Sector 5's blue building [mine, Appoh 0:04:14–0:06:24, impieux 6:22:20–6:22:42; prediction right]. A jump pad with a "FORTUNE STADIUM" banner on the floor below the room leads up to it; a second "SECTOR 6" sign (purple 6), indoors under a glass ceiling beside a scrolling LED ticker, ~25 m east of the marker; the marker stays west of that sign [mine, Appoh 0:28:30–0:29:50; prediction right]. Re-finding the room of the linked 0:04:54 Defend was the anchor that worked. luiboolin 1:10:13 (steal, box 2–4 m, facing ~295): blue ISEUL-T interiors, a REVIVE STREAK LED screen to the W, a blue stairwell with purple "4" and "3"; facing S out of a window onto Sector 5's blue building [mine; prediction right, `at` 2 m off] [you: linked S9, 2026-12-16]. The pad ~12 m ENE (~1503, 4397) [you, 2026-12-16]. |
+| S9 | 1308, 4332 | Sector 6 (west) | 5 (1 uncertain) | Appoh 0:04:54 (linked through the user's Cashout Station event), impieux 6:22:35, Appoh 0:28:40 [data]. Approach: the box carried north from the Sector 5 vaults through blue ISEUL-T rooms; at the station white rooms with a grey "iseul-t" logo and a purple floor stripe; from its windows, facing south, you look down on Sector 5's blue building [mine, Appoh 0:04:14–0:06:24, impieux 6:22:20–6:22:42; prediction right]. A jump pad with a "FORTUNE STADIUM" banner on the floor below the room leads up to it; a second "SECTOR 6" sign (purple 6), indoors under a glass ceiling beside a scrolling LED ticker, ~25 m east of the marker; the marker stays west of that sign [mine, Appoh 0:28:30–0:29:50; prediction right]. Re-finding the room of the linked 0:04:54 Defend was the anchor that worked. luiboolin 1:10:13 (steal, box 2–4 m, facing ~295): blue ISEUL-T interiors, a REVIVE STREAK LED screen to the W, a blue stairwell with purple "4" and "3"; facing S out of a window onto Sector 5's blue building [mine; prediction right, `at` 2 m off] [you: linked S9, 2026-12-16]. The pad ~12 m ENE (~1503, 4397) [you, 2026-12-16]. uni_ 3:10:27 was linked here with "very low confidence in my answer. hard to tell" and no clue moment [you, 2026-12-18]: **don't use it as a description of S9** (see To check). |
 | S10 | 2235, 1393 | Sector 3 (row, east) | 1 | Inside a building, very close to its wall: from the roof edge at (2354, 1633) facing south you look down into it, marker ~16 m below [you: impieux 6:26:08; photo]. ~21 m SSW of the east Sector 3 vault (2368, 1707). Icon moved on purpose: (2226, 1308) on 2026-12-07, now (2235, 1393) [you, 2026-12-08]. |
 | S11 | 1917, 1273 | Sector 3 (row) | 1 | South of the four curved concrete planters (the ovals on the map image), under a roof; approach past a white-tiled room with a revive statue and a HOLTOW sign [mine, impieux 6:37:19–6:38:39; prediction right]. **"South of the planters" fits S3 too**: it was the tie-breaker that picked S11 for S3 (Perzzon 0:43:04). Tell them apart by the marker's side: standing at S11's spot (1868, 1258) facing NW, S3's marker is on the left, ~12 m off [you: Perzzon 0:43:23]. |
 | S12 | 1668, 783 | Sector 3 (south end) | 6 | **Added 2026-12-08.** ~14 m south of (1630, 1007): a concrete room with orange trim and orange floor lettering, big windows on the west; facing north from there Sector 4's black-walled building is on the left and the marker is behind [you: Appoh 0:11:47; photo]. Reached by breaking through a wall from a corridor [mine, Appoh 0:11:38–0:11:44]. A vault close by is unconfirmed: the user knows of none, but there could be one [you, 2026-12-08]. ~30 m south of S3, the nearest icon. Facing N from just north of it (on the roof or the ground): a courtyard tree ahead-right, a white building with orange balconies, Sector 4's dark building on the left, the marker 12–16 m behind; big HOLTOW letters and a "SECTOR 3" sign at the station [mine, Appoh 0:22:49–0:24:40; prediction right twice, `at` ~1 m off]. From (1815, 1157), just south of the row, facing S: the marker inside the building beyond a courtyard with trees, ~25 m SSW [you: Perzzon 3:42:27; photo `2940202040_034227`]. Perzzon 3:40:55, 3:42:54 and 3:42:57 are one station, S12 [you, 2026-12-08]: the box in a bare concrete room with orange walls and counters, a concrete pillar beside it; a "SECTOR 3" sign and courtyard trees by the doorway of an orange corridor leading to it [mine, Perzzon 3:40:50–3:42:54; 3:40:55 and 3:42:57 right]. From the Sector 6 court the marker read ~235 m at ~189 (S12 215 m) [mine, 3:41:52]. |
@@ -146,7 +146,8 @@ Final 3:58:38): 10 right of 12 (likely 7 of 8, zone only 1 of 1, guess 2 of 3); 
 the runner-up right (S2 again), the other was 172 m off. Round 5 (2026-12-16; lostboy, luiboolin,
 aztract, the first three checked of those VODs' Fortune Defends): 2 right of 4 (likely 1 of 1,
 guess 1 of 3); zone right in 4 of 4; both misses had `none` as runner-up and its ✕ 2 m / 7 m from
-the new icons S20 / S19; hits ✕ 2 m (S9) and 14 m (S7). [data]
+the new icons S20 / S19; hits ✕ 2 m (S9) and 14 m (S7). [data] Round 6 (2026-12-18, batch 3; uni_
+R2 3:10:27): 0 of 1, "none" against the user's S9, **an answer the user isn't sure of** (below).
 
 - **S7 for S1** (impieux 6:11:04): a big purple "5" seen on the approach was taken to mean we
   were going into Sector 5; it's Sector 5's sign seen from the north end of Sector 4. The ISEUL-T
@@ -255,6 +256,17 @@ the new icons S20 / S19; hits ✕ 2 m (S9) and 14 m (S7). [data]
   3:42:27 (1815, 1157), facing S with S12's marker ~25 m ahead, confirms the player was by S12.
   [you: Perzzon 3:42:27; photo `2940202040_034227`; you, 2026-12-08]
 
+- **"none" at (1786, 4392) (runner-up S13) for S9, the user's answer with "very low confidence"**
+  (uni_ 3:10:27, a teammate's plug-in, stolen 18 s later; ✕ 29 m E of S9). The player was placed
+  on the user's Sector 5 north pad (1906, 3632) from its ELIMINATION STREAK glass-block view
+  (`confirmed` by the predictor; a re-found view, ±10 m), and two readings agreed: 55 m at ~351
+  from ~15–20 m S of the pad, ~47 m at ~351 on it (both blurred). From that pad S9 is 56 m at
+  ~320, 31° off; the prediction's spot needs no icon. After the launch (3:11:07) A read ~2x m
+  through the glass block's window ahead. Either the answer is off (S13 / S2 / a new icon in that
+  block) or the player was on another pad: from a pad near (1500, 3650) S9 is ~43 m at ~344,
+  which fits both readings and luiboolin 1:09:42's 42 m ahead-left (To check). **Not a lesson
+  yet**: no clue moment, and the user isn't sure. [you: uni_ 3:10:27 note; the readings mine]
+
 What worked in round 5 [data]: the readings and the spots. Both misses' ✕ were within 7 m of the
 new icons (S20 2 m, S19 7 m), from assumed anchors that turned out 2 m and ~9 m from the user's
 spots; the pick was forced onto an icon 28–41 m away by the assumed-anchor rule. S9 from a
@@ -284,6 +296,14 @@ little. Both misses rested on one long projection (52 m from an assumed spawn) o
 ~14 m off, and both were between stations 15–21 m apart.
 
 ## To check [mine]
+
+- **uni_ 3:10:27 (S9, low confidence)**: from Sector 5's north pad (1906, 3632) facing N, A read
+  47–55 m at ~351 (S9 would be 56 m at ~320, S13 52 m at ~11, S2 66 m at ~358); inside the glass
+  block N of the pad at 3:11:07, A ~2x m ahead through the window. If the answer is S9, the pad
+  wasn't (1906, 3632): is there a second north-facing pad on Sector 5's north side around
+  (1450–1550, 3600–3700)? That would also explain luiboolin 1:09:42 (S9 42 m ahead-left from a
+  pad) and the user's "one pad around x 1503, y 4397" if its y was meant ~3650. Ask; until then
+  don't build on this link. [mine, uni_ 3:10:47–3:11:07]
 
 - The teammate's cashout started at Perzzon 3:42:54 (another station, per the user) may be the "A ($18000)" marker on EvasiveWager's label: 175 m from the S12 box fits S7 within 1 %. Unconfirmed: if right, that 175 m was a real station distance after all. [mine]
 

@@ -15,11 +15,12 @@ new icons S12–S16 (S12, S14 suspended, S15, S16 moving platforms: `Suspended S
 `Moving Platforms.md`; S13 a ground station in Guest House), 3 misses at S9, S2, S4. Round 4
 (2026-12-16 answers: digcron R2, luiboolin Final, notbubbaa_ Final; 3 Defends): 1 right (S10),
 2 misses whose runner-up `none` was right, at new icons S18 (Guest House, ground) and S19
-(a Villa Compound NE platform). Entries without `[you: …]` are still unconfirmed.
+(a Villa Compound NE platform). Round 5 (2026-12-18 answer: EkaZo Final, Standard Issue, snow;
+1 Defend): a miss, "none" in Residential, was the old **S4**. Entries without `[you: …]` are still unconfirmed.
 
 VOD short names used here (not yet in README's list): **lamp** = `2026-11-18_twitch_2932592999`,
 **digcron** = `2026-12-09_twitch_2953549055`, **luiboolin** = `2026-12-10_twitch_2955123035`,
-**notbubbaa_** = `2026-12-14_twitch_2958849301`.
+**notbubbaa_** = `2026-12-14_twitch_2958849301`, **EkaZo** = `2026-12-17_yt_MAeoUOidm14`.
 
 The grid is 1616.5 × 1599.7 units (map-data `gridSize`: the bounding box of the 1365 × 910
 Ape Squad image turned −43.5°; one grid unit = one image pixel). **The playable island is only
@@ -73,12 +74,18 @@ and from the predictors' marker readings between stations the user then linked: 
   (5:40:16: the pagoda 55° left of the 159° facing is at 470 px of 640 from centre, f ≈ 333 px on
   a 1280 frame; 5:37:07: A 49° right lands on S12 within 4°). lamp **~120°** (0:25:25: the pagoda
   49° right of the 339° facing at 430 px, f ≈ 375). [data] With 100° assumed both streams read
-  offsets ~0.6–0.7 of the real angle.
+  offsets ~0.6–0.7 of the real angle. EkaZo **~120°** (the predictor's pagoda check at 1:09:30). [mine]
+- **Round 5 (2026-12-18) held it again**: EkaZo 1:05:33, inside the big temple hall (~877, 852),
+  A pinned at the left edge facing N reads **121 m**; S4 is 335 units W = 2.8 u/m. In the same
+  match the predictor read A at 220 m from S5's house (1:03:52); S5 → S4 is 594 units = 2.7.
+  [data: S4 linked] **Why Kyoto's scale looks odd next to other maps (12–19 u/m)**: Kyoto's grid
+  is the Ape Squad image's own pixels (1616 units across), not the larger grid the other maps
+  use; ~2.9 is right for it, checked against the user's spots 11 times. [data]
 
 ## Zones and how to recognise them
 
-Zones are the app's (the user's) zone polygons. Answers so far by zone (38, after round 4):
-Villa Compound 13 (S14 alone 6), Training Quarters 7, Admin 5, Entrance 4, Temples 3, Pavilion 3,
+Zones are the app's (the user's) zone polygons. Answers so far by zone (39, after round 5):
+Villa Compound 13 (S14 alone 6), Training Quarters 8, Admin 5, Entrance 4, Temples 3, Pavilion 3,
 Guest House 2, Hillside 1; none yet in Bamboo Forest, Cliffside or Residential. [data]
 
 | Zone | Where (grid, from the zone polygon) | What it looks like |
@@ -89,8 +96,8 @@ Guest House 2, Hillside 1; none yet in Bamboo Forest, Cliffside or Residential. 
 | **Bamboo Forest** | x ~919–1192, y ~920–1115 (centre ~1065, 1028) | — (no answer here yet; two round-1 ✕s were put here only for the bamboo, both wrong) |
 | **Cliffside** | x ~980–1217, y ~780–948 (centre ~1110, 885) | High ground on the east side looking S down over Villa Compound's grey roofs and red maples; a raised stone terrace with a zipline anchor, rocks, bamboo, a vault, a pink-and-white striped wall close to the N. [you: Perzzon 7:35:50 photo (1139, 839); the terrace from the predictor's frames 7:35:46, mine] |
 | **Residential** | x ~624–842, y ~745–968 (centre ~737, 893) | Its west edge is a fence: going W over it = into Training Quarters. [you: Appoh 3:59:46] Red-and-white diagonal striped walls round a compound, seen E of Training Quarters' roofs. [mine: Perzzon 7:31:39; impieux 2:46:11 photo] |
-| **Training Quarters** | x ~373–640, y ~756–918 (centre ~503, 865) | The west edge: long low buildings with **thatched (straw) roofs** with bamboo-pole ridges, small thatched huts, wooden verandas over a sandy courtyard, red maples, bamboo by the roofs; to the W the **red LED screen wall / red-white boundary = the map's edge**. [you: impieux 2:39:18 photo, Perzzon 7:30:46 photo, Appoh 3:59:46 photo] Inside (S1): a red-painted hall with red/white sun banners, tatami rooms with gold mountain murals. [mine: impieux 2:38:14–2:39:06] From the roofs the pagoda is far to the E (~100–110°, ~90 m). **Thatch isn't only here**: thatched roofs sit right under S9 in Entrance's NW part (634, 520). [you: carnifex 0:57:25 photo] Thatch + the W edge wall = Training Quarters; thatch alone isn't. |
-| **Temples** | x ~676–1030, y ~584–960 (centre ~839, 796) | **The five-tier pagoda** (dark wood, grey tiered roofs, a chained spire) — the user's "temples building". [you: Perzzon 7:33:42 photo] Its look changes with the light: red-and-white walls under grey roofs in the afternoon fog, lit wooden tiers at night; from the SW, stone steps up to a gate with red banners at its foot. [mine: carnifex 0:46:00, 1:12:12] Seen from S1, S2, S3, S4, S5, S8, S9, S11: it places nothing but a bearing. A temple with a wide wooden stage and red railings, a paved stone path and a stone wall beside the pagoda. [mine: impieux 2:43:30–35] **The big temple hall** NE of the pagoda (a wide grey tiled roof, two storeys of red-railed galleries, a stone base with stairs) is where you stand to see S12: the user on its roof at (877, 852) facing NNE (23°), the red THE FINALS wall below on the left, a cluster of red suspended frames on cables ahead with A 30 m. [you: Perzzon 7:57:59 photo] From S12's deck at (1000, 883) facing WSW (237°) the hall's roof fills the view ahead with the pagoda right behind it. [you: carnifex 5:37:07 photo] One station so far: **S12** (Suspended Structures), above the hall's NE side. |
+| **Training Quarters** | x ~373–640, y ~756–918 (centre ~503, 865) | The west edge: long low buildings with **thatched (straw) roofs** with bamboo-pole ridges, small thatched huts, wooden verandas over a sandy courtyard, red maples, bamboo by the roofs; to the W the **red LED screen wall / red-white boundary = the map's edge**. [you: impieux 2:39:18 photo, Perzzon 7:30:46 photo, Appoh 3:59:46 photo] Inside (S1): a red-painted hall with red/white sun banners, tatami rooms with gold mountain murals. [mine: impieux 2:38:14–2:39:06] From the roofs the pagoda is far to the E (~100–110°, ~90 m). **Thatch isn't only here**: thatched roofs sit right under S9 in Entrance's NW part (634, 520). [you: carnifex 0:57:25 photo] Thatch + the W edge wall = Training Quarters; thatch alone isn't. **In the snow look** the thatch is a thick white-grey snowy roof (smooth, rounded, no visible straw), a tall bamboo grove just beyond it, small white-roofed buildings with red posts below: the user's free camera at (556, 801) facing N (3°), S4's A marker ahead-below (~11 m). [you: EkaZo 1:07:15 photo] From a grey tiled roof ~33 m E of S4 facing W: snowy grey roofs ahead, A over a small building, tall bamboo right and beyond, the stadium stands behind. [mine: EkaZo 1:05:43] |
+| **Temples** | x ~676–1030, y ~584–960 (centre ~839, 796) | **The five-tier pagoda** (dark wood, grey tiered roofs, a chained spire) — the user's "temples building". [you: Perzzon 7:33:42 photo] Its look changes with the light: red-and-white walls under grey roofs in the afternoon fog, lit wooden tiers at night; from the SW, stone steps up to a gate with red banners at its foot. [mine: carnifex 0:46:00, 1:12:12] Seen from S1, S2, S3, S4, S5, S8, S9, S11: it places nothing but a bearing. A temple with a wide wooden stage and red railings, a paved stone path and a stone wall beside the pagoda. [mine: impieux 2:43:30–35] **The big temple hall** NE of the pagoda (a wide grey tiled roof, two storeys of red-railed galleries, a stone base with stairs) is where you stand to see S12: the user on its roof at (877, 852) facing NNE (23°), the red THE FINALS wall below on the left, a cluster of red suspended frames on cables ahead with A 30 m. [you: Perzzon 7:57:59 photo] From S12's deck at (1000, 883) facing WSW (237°) the hall's roof fills the view ahead with the pagoda right behind it. [you: carnifex 5:37:07 photo] One station so far: **S12** (Suspended Structures), above the hall's NE side. **Vault 2 was in this hall** in EkaZo's Final (Standard Issue, snow): stone steps up to it from the SE, all-red rooms inside, a cusped round window with the pagoda close at ~215°; from inside, facing N, the S4 cashout's A pinned left at 121 m (S4 is 115 m due W). The team was at S4's ground 15 s later: a zipline line runs from the hall (1:05:33–38). [mine: EkaZo 1:05:18–1:05:38; S4 linked] |
 | **Guest House** | x ~382–709, y ~553–792 (centre ~534, 678) | First answer 2026-12-15: **S13** (557, 666). From the Training Quarters thatched roof (550, 798) facing S (159°), the pagoda far on the left (bearing ~104°), Guest House's grey roofs and red maples ahead, the carrier (yellow "2", $25,000) and B ~53 m ahead, slightly right. [you: carnifex 5:40:16 photo] Close by the box: an upstairs room in a wooden house beside thatched buildings, a red veranda over a courtyard with a well, red-and-white walls, stone steps. [mine: carnifex 5:40:29–5:40:46] So thatch borders it too. **Its west edge** (S18, 449, 680): a
 dirt path through woods with mossy boulders, big trees and autumn maples, a low stone wall, the
 arena boundary's blue grid lines on the ground; the user (spectating the carrier) at (518, 610)
@@ -131,6 +138,8 @@ S13). |
 | Entrance NW thatch: facing NNW (328°), two S15 moving platforms below with A 24 m (spectating FundedVertex) | 672, 519 | [you: lamp 0:06:09, photo] |
 | Admin, bamboo slope by the pink boundary wall: facing ENE (74°), the S16 moving platform right below, ahead-left | 915, 1008 | [you: lamp 0:13:58, photo] |
 | Guest House W: dirt path through woods (mossy boulders, a big tree on the left, a low stone wall, the boundary's blue grid lines on the right); facing NW (319°), S18 34 m ahead | 518, 610 | [you: digcron 3:48:33, photo] |
+| Training Quarters snowy thatched roof (free camera after a wipe): facing N (3°), S4's A ahead-below (~11 m), a tall bamboo grove beyond, small white-roofed buildings with red posts below | 556, 801 | [you: EkaZo 1:07:15, photo] |
+| A big red THE FINALS lettered wall at ground level beside a long low building, ~32 m from S4 (likely E of it, the A marker W at 1:05:44) | ~635, 835 | [mine: EkaZo 1:05:48; the distance from S4 data]. **Another FINALS wall**: they also stand by the big temple hall, the Villa Compound pond (S14) and S19's rim: never an anchor alone |
 | S19's platform deck (Villa Compound NE, Moving Platforms): facing W (268°), a red THE FINALS rim wall on the left, the pagoda straight ahead (bearing 262°, 119 m), a grey-roofed hall ahead-right, a grassy slope with a red-railed building up on the right; A 3 m on the deck | 1156, 781 | [you: luiboolin 3:43:48, photo] |
 
 ## Cashout Stations
@@ -142,7 +151,7 @@ S13). |
 | S1 | 436, 845 | Training Quarters | 3 | **At the west edge**, the red LED screen wall right beside it. From the Training Quarters roof (546, 797) facing W, A 45 m ahead. [you: impieux 2:39:18 photo] impieux carried the box in and plugged in himself (2:38:14–2:38:20). The building: wooden veranda over a sandy courtyard, a red-painted hall with red/white sun banners, tatami rooms with gold mountain murals. [mine: impieux 2:38:10–2:39:06] **S1 vs S4** (40 m apart, both Training Quarters): S1 is at the edge wall to the W; S4 is ~100 units E, by the Residential fence. carnifex twice (0:48:25 plug-in, 0:50:03 steal): jumping off a thatched roof facing WNW with C 32 m ahead, a thatched building with a red/white sun banner and the pink 'Kyoto' boundary wall beyond; the box in a dark tatami room with gold murals; outside it the boundary wall and a mossy stone wall [mine: carnifex frames; S1 linked, ✕ 7–9 m]. |
 | S2 | 864, 1010 | Admin | 3 | In Admin's two-storey wooden building; the user stood on its roof right above the box at (861, 1014) facing SW, the pagoda in the background. Reached along a wooden engawa corridor heading E, or from the covered platform to the NE (893, 1039). From beside it (816, 1012) facing NW, the red pavilion (S6) is in view through the window and the marker is right behind (14 m). [you: Perzzon 7:33:24, 7:33:42; impieux 2:41:32; photos] Seen from Admin, the red pavilion means Admin, not Pavilion. From the red pavilion's gallery facing ESE, A ~55 m ahead on the two-storey wooden building across the pond; then on S2's grey tiled roof with the box right below, the pagoda ahead [mine: carnifex 0:45:50–0:46:00; S2 linked, ✕ 11 m]. **Also a Moving Platforms answer**: Perzzon 7:49:42 (R2), from the covered walkway (892, 1028) facing NE, S2 11 m behind-left [you: Perzzon 7:49:50 photo]; the predictor saw the box on a red moving platform by a mossy rock face and bamboo at 7:50:08–14 [mine]. The user then moved it to the platform icon **S16** (28 m S): a box on the Admin platform is S16, not S2. [you: 2026-12-15 answer] |
 | S3 | 711, 449 | Entrance | 1 | Entrance's south end. The user stood at (708, 432) facing N, on a high roof looking N over the town to the pagoda; at (667, 515) facing N the jump pad and central building are ahead. [you: impieux 2:44:19, 2:45:06; photos] The box: in a dark house with tatami and shoji, a garden with a stone lantern and stepping stones outside. [mine: impieux 2:43:49, 2:44:10] |
-| S4 | 542, 832 | Training Quarters | 3 | Training Quarters' east part, ~15 m N of the long thatched roof (547, 798); from the fence at (630, 891) facing W it's ~35 m ahead over a small thatched hut, a bigger thatched hall behind. [you: Appoh 3:59:46, Perzzon 7:30:46, impieux 2:46:11; photos] On the veranda of a thatched building, bamboo beside the roof; under the eaves of a long low building, a big mossy stone wall and a red/white banner. [mine: Perzzon 7:30:24, 7:31:13; impieux 2:46:01] From its roof the pagoda is E, ~90 m (a bearing of ~103°). **Also a Moving Platforms answer**: Appoh 4:12:40 (R2 steal), from the thatched roof (535, 879) facing S (164°) the A marker 16 m ahead-below [you: Appoh 4:13:07 photo]; the predictor saw the box on a grey-floored platform with red rails and F-logo walls at 4:12:05–15 and the steal from an upstairs tatami room beside it [mine]. The user then moved it to a new platform icon, **S17** (615, 817). [you: 2026-12-15 answer] |
+| S4 | 542, 832 | Training Quarters | 4 | Training Quarters' east part, ~15 m N of the long thatched roof (547, 798); from the fence at (630, 891) facing W it's ~35 m ahead over a small thatched hut, a bigger thatched hall behind. [you: Appoh 3:59:46, Perzzon 7:30:46, impieux 2:46:11; photos] On the veranda of a thatched building, bamboo beside the roof; under the eaves of a long low building, a big mossy stone wall and a red/white banner. [mine: Perzzon 7:30:24, 7:31:13; impieux 2:46:01] From its roof the pagoda is E, ~90 m (a bearing of ~103°). **Also a Moving Platforms answer**: Appoh 4:12:40 (R2 steal), from the thatched roof (535, 879) facing S (164°) the A marker 16 m ahead-below [you: Appoh 4:13:07 photo]; the predictor saw the box on a grey-floored platform with red rails and F-logo walls at 4:12:05–15 and the steal from an upstairs tatami room beside it [mine]. The user then moved it to a new platform icon, **S17** (615, 817). [you: 2026-12-15 answer] **EkaZo 1:05:48 (Final, Standard Issue, snow)**: a teammate carried the box from vault 2 in the big temple hall (~115 m E) and plugged in; at 1:07:15 (free camera after our wipe) the user put the player on the snowy TQ thatched roof at (556, 801) facing N (3°), the A ahead-below (S4 ~11 m). [you: EkaZo 1:07:15 photo] On the way: A 33 m dead ahead facing W from a grey roof at 1:05:44, the red FINALS wall at 1:05:48 (A 32 m), the box in a dark crawl space under a house at 1:05:53 (A 5 m). [mine: EkaZo frames] **S4 vs S17** (25 m E, Moving Platforms only): S4 when the box is on the ground. |
 | S5 | 1116, 679 | Villa Compound | 4 | Upstairs in a Villa Compound building (shoji, lattice windows). From the Cliffside high ground (1139, 839) facing S, the marker is 63 m ahead in the villas; Perzzon got down to it in ~13 s (a zipline or a jump). [you: Perzzon 7:35:50 photo; the room from the predictor's frame 7:36:03, mine] From (1083, 694) facing NW, the pond on the left, D 12 m. [you: carnifex 1:01:50 photo] Used in all three variants (Standard Issue, Suspended Structures, Moving Platforms). [data] The house, from three linked Defends: a dark tatami hall with paper lanterns and red/gold murals of women in kimono; an upstairs tatami room with shoji and a lattice window over grey roofs and a red maple; red-carpet engawa corridors, a red-lit room with a round window, a courtyard with a balconied wing opposite, red THE FINALS banners at ground level to the S / SW; **through a W window the Temples pagoda over a sand garden (bearing ~280°, 114 m)**. Reached from the Temples side by a jump pad that launches E over the pond. [mine: carnifex 0:47:23–29, 1:01:09–45, 1:08:41–1:09:11; all three predicted S5 and right, ✕ 2–24 m] |
 | S6 | 678, 1098 | Pavilion | 1 | **In the red pavilion over the pond** (two storeys, red inside, a narrow red corridor). From (775, 1008) facing NW it's 52 m across a slope of autumn trees. [you: Appoh 4:03:15, 4:04:12 photo] The only round-1 spot placed right (1 unit off): a unique building with the marker on it. |
 | S7 | 944, 1152 | Hillside | 1 | In Hillside's bamboo by the north boundary, at a small hut (dense bamboo, little red torii, white red-circle banners, the pink boundary banner close to the N). From (974, 1087) facing SW the platform between Admin and Hillside is on the right. [you: Appoh 4:07:34 photo; the look from the predictor's frames, mine] ~100 m ENE of S6. |
@@ -312,6 +321,34 @@ assumed-anchor ban costs more than it saves; both spots were within 9 m; (2) the
 check used the wrong scale on Kyoto; (4) what worked: two independent bearings agreeing, a
 boundary wall beside the box, the pagoda bearing (exact this time, since only the bearing was used).
 
+Round 5 (2026-12-18 answer; EkaZo Final 1:05:48, Standard Issue, snow; predicted 2026-12-18):
+**0 of 1**, "guess". Measured at 2.9 u/m:
+
+- **EkaZo 1:05:48**: guessed **"none"** at (775, 858) in Residential (runner-up S2), was **S4**
+  (542, 832), ✕ **81 m** off, zone wrong. The anchor was good: vault 2 in the big temple hall
+  (877, 852) [you: Perzzon 7:57:59], with the pagoda at ~215° through its round window (209° from
+  the user's roof spot). The error: the player was put "on a roof just W of the hall" at 1:05:44
+  and A's 33 m was projected from there, but between 1:05:33 (inside the hall, **A 121 m**, pinned
+  left facing N) and 1:05:44 (**A 33 m**) the player covered ~88 m in 11 s (8 m/s: a zipline from
+  the hall), so at 1:05:44 he was ~33 m E of S4 (~638, 832), 80 m from where he was put. From the
+  hall, 121 m to the W lands 6 m from S4. S4 was then rejected as "113 m W vs 33 m" from the
+  misplaced spot: the scale and the bearing (A due W) were right, the position wasn't. Two more
+  pointers to S4 were in the predictor's own notes: A at 220 m / ~284° from S5's house at 1:03:52
+  (the previous Defend, same letter, no cashout at A in between) lands at (495, 834), 16 m from S4;
+  and the frames at 1:05:43 show TQ's look (grey snowy roofs, tall bamboo, the stadium behind = the
+  W edge). The red FINALS wall at 1:05:48 was taken for the one below the hall (repeated decor).
+  The user's spot (556, 801) at 1:07:15 is a free camera after our wipe, 11 m from S4. **What
+  tells them apart**: the A marker's distance falling fast (121 → 33 m in 11 s) means the player
+  moved; place him again from the long reading at the anchor, not from the short one after the
+  move. [you: EkaZo 1:07:15 photo]
+
+**Round 5 patterns**: (1) a placed anchor carried to a later frame after the player had moved
+fast (zipline): the marker's own distance change (> ~6 m/s) is the tell, as for Gateways; (2) the
+long reading taken at the anchor itself (121 m, pinned: side + distance) was skipped as "pinned"
+when its distance alone fixed the station; (3) the same letter read in the previous Defend's
+frames (A 220 m from S5) already pointed at S4; (4) a red FINALS wall used as a second anchor:
+there are at least four (the hall, the S14 pond, S19's rim, ~32 m from S4).
+
 ## To check [mine]
 
 - impieux's predictor thought it saw two pagodas: there are two (Temples, Cliffside) [you:
@@ -333,8 +370,12 @@ boundary wall beside the box, the pagoda bearing (exact this time, since only th
 - Vault 6 hung on a red frame over a courtyard with a thatched house below (digcron 3:48:09–19,
   Suspended Structures); the predictor put it at S9's icon (634, 520) and the readings from it
   landed 2 m from S18, so it's likely near there. [mine]
-- Kyoto has a snow look (snowy roofs and trees: luiboolin, notbubbaa_): the same buildings, so
-  the zone signatures should hold. [mine]
+- Kyoto has a snow look (snowy roofs and trees: luiboolin, notbubbaa_, EkaZo): the same buildings, so
+  the zone signatures should hold. [mine] The TQ thatch, snowed over, looks like a smooth white
+  roof with bamboo beyond [you: EkaZo 1:07:15 photo]; the other zones in snow aren't confirmed.
+- A blue grid overlay with blue "+" particles around the box in dark crawl spaces under houses,
+  next to black SUPER CASHBALL crates (EkaZo 1:03:52–57 at S5's house, 1:06:10–30 at S4), far from
+  any edge: not the arena boundary, so not an edge tell. [mine: EkaZo predictor]
 - Kyoto's compass is faint white text, unreadable against the sky, the white stadium roof or the
   crowd; readable over dark backgrounds (indoors, eaves, dark roofs). [mine: Perzzon, impieux
   predictors]

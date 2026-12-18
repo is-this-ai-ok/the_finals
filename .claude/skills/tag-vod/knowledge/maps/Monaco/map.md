@@ -1,6 +1,13 @@
 # Monaco
 
 `stations.jpg`: the map north-up with stations `S1`–`S31`, spawns and zones (redrawn 2026-12-08).
+**S32 (4103, 1134, Park north) was added 2026-12-18 and isn't on `stations.jpg` yet**: use the
+station table below until it's redrawn. [data]
+VOD short names used here (not yet in `README.md`): uni_ = `2026-12-12_twitch_2956764963`, grad =
+`2026-12-13_twitch_2957393786`, Perzzon 12-14 = `2026-12-14_twitch_2958437039`.
+**Snow**: in the December 2026 VODs (grad, Perzzon 12-14, uni_) the map can be snow-covered
+(white roofs, plaza and trees); the yellow sponsor walls, the ring and the LED wall stay as
+they are. Snow is no zone or variant clue. [mine: grad 0:24:38, 0:05:15; Perzzon 12-14 0:13:41]
 Variants seen: Standard Issue, Suspended Structures, Duck and Cover (`Suspended Structures.md`,
 `Duck and Cover.md`).
 
@@ -20,7 +27,7 @@ two more (S30, S31); all three "none" answers there were right. [data]
 | Zone | Where (rough extent [mine]) | What it looks like |
 |---|---|---|
 | **Forest** | north (y ~2700–3300) | Trees, red-brown dirt, a stone fountain at (2187, 3105). [you: Mato 1:57:45, 2:08:23; photo] Small stone houses among the trees: S21 is inside one. [you: carnifex 4:18:32; photo] Its east part (S30, S6) from above: curving paths with low white walls, red-brown dirt, red poppies, an orange-roofed gazebo among the trees: **S6's canopy, at the north-east corner** (~3449, 3117) [you: impieux 0:05:12; corrected 2026-12-08]; a small stone cottage with green shutters and a yellow-walled, wood-beamed room by S30 [mine; your link: impieux 0:05:19–0:05:20]. From high up the sea and harbour show beyond it: that's not the Park. |
-| **Royal Plaza** | west (x ~800–1400, y ~2300–3000) | A large curved yellow "MONACO" LED wall, a circular wall, old cannons. [you: Mato 1:56:56, 2:16:55; photos] A ring of curved yellow walls with a black-topped yellow cylinder in the middle (S16 is by it). [carnifex 4:15:59: S16 confirmed] **The LED wall and the ring are seen from the roofs south of the plaza too: that's S20 (Hotels), not S16** (3 misses). [you: Perzzon 6:51:06, impieux 0:14:23, carnifex 4:03:41] |
+| **Royal Plaza** | west (x ~800–1400, y ~2300–3000) | A large curved yellow "MONACO" LED wall, a circular wall, old cannons. [you: Mato 1:56:56, 2:16:55; photos] **From the roofs east of the plaza** (1687, 2599 and 1867, 2560) facing W / NW: the ring with its yellow cylinder ahead, the curved MONACO walls ahead and to the right, S23's marker to the right of the ring at 40–55 m. [you: impieux 0:09:28, grad 0:24:47; photos] A ring of curved yellow walls with a black-topped yellow cylinder in the middle (S16 is by it). [carnifex 4:15:59: S16 confirmed] **The LED wall and the ring are seen from the roofs south of the plaza too: that's S20 (Hotels), not S16** (3 misses). [you: Perzzon 6:51:06, impieux 0:14:23, carnifex 4:03:41] |
 | **Shopping District** | centre-north (x ~1600–2700, y ~1600–2600) | Mediterranean streets: benches, potted plants, ivy; balconies with white balustrades; a platform connecting two rooftops at (2532, 2368); a yellow balcony at about (2400, 2150–2190). [you: Mato 0:37:47, 2:08:23, 2:13:04, 2:14:25; photos] Its west end (S27) borders Royal Plaza: the LED wall is on the left facing north. [you: Perzzon 6:38:14] Its south part runs right up to the Cathedral's west side (S11, S29: yellow-roofed buildings). [you: Perzzon 6:46:57] |
 | **Cathedral** | centre (x ~2600–3000, y ~1100–2000) | The cathedral; S10 in it, S15 at its south end. [data] In Duck and Cover it's broken down: rubble all around. [you: carnifex 4:01:08] |
 | **Construction** | centre-east (x ~3300–3700, y ~1600–2100) | A yellow crane and scaffolding. [you: Mato 0:27:16; photo] **The crane is visible from most of the east half and the centre**: it gives a bearing, not the zone. The user uses it that way: crane on the right facing E from (3237, 2295) (S28), top right facing NW from (3635, 1105) (S22), on the right facing SW from (3619, 2495) (S24). [you: Perzzon 6:44:45, 4:55:45, impieux 0:03:17; photos] A plank on the construction site is a second marker the user reads. [you: impieux 0:24:00, 4:27:57] |
@@ -29,7 +36,7 @@ two more (S30, S31); all three "none" answers there were right. [data]
 | **Pocket Park** | east edge (x ~3900–4400, y ~1800–2700) | Trees. [you: Mato 2:03:26] S24 (Suspended Structures) hangs over it. [you: Perzzon 6:20:32, impieux 0:17:00] **S31 is on the ground right below S24's spot**: a garden plaza with trees and yellow paths, a big yellow "MONACO" banner on the cream building behind it (east, the arena's edge), seen from the roofs to its west [you: Perzzon 5:03:34, 5:05:02; photos]; a dark tiered stone fountain and flower beds in it (a second fountain: "fountain" alone isn't S5) [mine; your link: Perzzon 5:03:26, 5:05:16]. |
 | **Hotels** | south-west (x ~800–1900, y ~900–1900) | The map's south-west edge: the ocean beyond it. [you: Mato 0:31:16] S20 (red-tile roofs south of Royal Plaza) and S26 (west of the Cathedral) are Hotels stations. [you: Perzzon 6:33:52, impieux 4:41:51] Gardens with lawns, hedges and palms are here too, not only in the Park. [Perzzon 6:38:27: Claude read such a garden as the Park; it was S27's approach] |
 | **Cliffside** | south (x ~2000–2500, y ~500–900) | Along the southern cliffs, with a cave; the blue mesh wall at the map's edge. [you: Mato 0:40:11, 0:40:19; photos] |
-| **Park** | south-east (x ~3000–4500, y ~300–1100) | Trees, bushes, the raised concrete road on its north side. S2 is on its southern tip. [you: impieux 4:25:44, 0:18:03; photos] |
+| **Park** | south-east (x ~3000–4500, y ~300–1100) | Trees, bushes, the raised concrete road on its north side. S2 is on its southern tip. [you: impieux 4:25:44, 0:18:03; photos] **Its north part east of the raised road (~4000–4200, 1100–1300) holds S32**, on the ground among the trees: seen from a zipline above it facing S and from S8's roof facing SE. [you: uni_ 1:10:11, grad 0:05:34; photos] |
 
 ## Landmarks (coordinates)
 
@@ -48,6 +55,9 @@ two more (S30, S31); all three "none" answers there were right. [data]
 | Roof above the street west of Pocket Park, facing NE: S31's garden plaza right ahead (41 m), the MONACO banner building behind it | 3871, 2032 | [you: Perzzon 5:05:02; photo] |
 | Mid-jump over the Forest's east part, facing NW: S30's marker ahead-left, S6's orange-roofed canopy on the right | 3608, 2679 | [you: impieux 0:05:12; photo] |
 | S6's canopy: an orange-tiled round roof among trees, at the map's north-east corner | 3449, 3117 | [you, 2026-12-08: screenshot] |
+| Zipline above the Park's north part, facing 193°: S32's marker (D, 25 m) ahead just left of centre, below among trees, a road curving on the left | 4179, 1309 | [you: uni_ 1:10:11; photo] |
+| S8's building roof (corrugated sheet roof, 3 m from S8's icon), facing 138°: S32's marker (C) ahead just right, among snowy trees, a yellow vertical zipline pole by it | 3806, 1500 | [you: grad 0:05:34; photo] |
+| Snowy red-tile roof east of Royal Plaza, facing 265°: a yellow roof terrace with a white balustrade just ahead, the ring and its yellow cylinder beyond, MONACO walls ahead and right; S23's marker (B) on the right, 54 m | 1867, 2560 | [you: grad 0:24:47; photo] |
 | Construction crane | in the yard around S12 (3558, 1859) [mine, from stations.jpg] | seen as a bearing, see Construction |
 
 ## Cashout Stations
@@ -61,10 +71,10 @@ two more (S30, S31); all three "none" answers there were right. [data]
 | S5 | 2112, 3200 | Forest | | 4 | By the Forest fountain (2187, 3105). [you: Mato 1:57:45; photo] The marker sits just past a tall tiered stone fountain in a plaza with the arena edge behind, seen from a high terrace heading WNW [you: carnifex 4:12:52; photo]. From (2158, 2502) (the Shopping District's north) the fountain is right of the marker [you: carnifex 4:06:34; photo]. |
 | S6 | 3466, 3122 | Forest (east) | | 3 | Under a canopy-like structure [you, 2026-12-05]: an orange-tiled round roof among trees at the map's north-east corner (~3449, 3117) [you, 2026-12-08]. S30 is ~370 units (~34 m) south-west of it, in the same open part of the Forest. [data] Since Season 12 a second orange-roofed round gazebo stands in Hotels, east of S20's house: the gazebo alone isn't S6 (see Season 12 rework). [mine] |
 | S7 | 890, 1860 | Hotels (west edge) | | 0 | — |
-| S8 | 3778, 1516 | Villas | | 2 | Inside a building. [you, 2026-12-05] The first building facing south from the construction site: from (3672, 1689) facing S it's ahead, 22 m, upper floor of a cream building, yellow-kerbed street [you: impieux 4:27:57; photo]. Not the concrete room under the raised road (that's S22). |
+| S8 | 3778, 1516 | Villas | | 2 | Inside a building. [you, 2026-12-05] The first building facing south from the construction site: from (3672, 1689) facing S it's ahead, 22 m, upper floor of a cream building, yellow-kerbed street [you: impieux 4:27:57; photo]. Not the concrete room under the raised road (that's S22). **Standing on S8's roof isn't S8**: from (3806, 1500) on it, facing 138°, the box was S32, ~43 m SE in the Park's trees [you: grad 0:05:34; photo]. |
 | S9 | 3804, 2013 | Residential District | | 1 | Inside a building. [you, 2026-12-05] |
-| S10 | 2778, 1755 | Cathedral | | 3 | Inside the Cathedral's north part; in Duck and Cover the box ends up in the rubble of the collapsed Cathedral. [mine; Perzzon 5:11:25, 5:13:12: predicted right] |
-| S11 | 2428, 1560 | Shopping District (south) | | 3 | In a yellow building with a vertical zipline, west of the Cathedral; the road on its left splits narrowly around a tree. Seen from (2577, 1415) in the Duck and Cover rubble [you: carnifex 4:01:08; photo: yellow building with a vertical "THE FINALS" mural, marker A 19 m]. A yellow-lit interior; from its roof you see the Cathedral ruins and the crane beyond. [mine; Perzzon 5:14:33: predicted right] |
+| S10 | 2778, 1755 | Cathedral | | 6 | Inside the Cathedral's north part; in Duck and Cover the box ends up in the rubble of the collapsed Cathedral. [mine; Perzzon 5:11:25, 5:13:12: predicted right] Duck and Cover: the yellow box in the rubble between broken stone columns, cream balconied houses close to the north; facing E from it the crane is ahead-left with its jib to the right [mine; lostboy 2:31:55, 2:33:44: predicted right, linked]; seen from the wrecked construction yard facing W (A 42 m) and at the foot of the broken arcaded round apse (A 25 m) [mine; uni_ 1:07:20: predicted right, linked]. |
+| S11 | 2428, 1560 | Shopping District (south) | | 4 | In a yellow building with a vertical zipline, west of the Cathedral; the road on its left splits narrowly around a tree. Seen from (2577, 1415) in the Duck and Cover rubble [you: carnifex 4:01:08; photo: yellow building with a vertical "THE FINALS" mural, marker A 19 m]. A yellow-lit interior; from its roof you see the Cathedral ruins and the crane beyond. [mine; Perzzon 5:14:33: predicted right] Standard Issue: a yellow-walled room with tall windows; facing ~107° out of the window, the Cathedral's white round tower and arcades across a street with palms, close [mine; uni_ 4:11:50: predicted right, linked]. |
 | S12 | 3558, 1859 | Construction | | 1 | Inside the construction building; the yellow crane is the giveaway for the zone. [you: Mato 0:27:16; photo; 2026-12-05] |
 | S13 | 2216, 2164 | Shopping District | | 1 | Between the wall (2145, 1998) and the fountain (2274, 1881); the marker read 15 m. [you: Mato 0:37:47; photo] |
 | S14 | 2184, 603 | Cliffside | | 2 | In the cave area by the southern cliffs; the blue mesh wall (map edge) is on the left on the way. [you: Mato 0:40:11, 0:40:19; photos] [impieux 4:30:49: predicted right] |
@@ -75,8 +85,8 @@ two more (S30, S31); all three "none" answers there were right. [data]
 | S19 | 2520, 2893 | Forest (south) | Suspended Structures | 5 | On a suspended structure above the Forest; seen from about (2746, 1865) past the yellow balcony and the rooftop connector. [you: Mato 2:13:04, 2:14:25; photos] From (3347, 2389) facing W: Forest on the right, the Cathedral's roof on the left, the yellow hanging boxes ahead [you: carnifex 4:27:57; photo; the marker read 62 m, the icon is ~97 units ÷ 10 away]. |
 | S20 | 1197, 1722 | Hotels | | 4 | **New** (2026-12-06). In the red-tile-roofed building south of Royal Plaza: from it you see the LED wall / the ring to the north. From (1166, 1713) facing N, LED wall on the left [you: Perzzon 6:51:06; photo]; from (1400, 1719) facing W, Royal Plaza on the right, marker B 22 m [you: impieux 0:14:23; photo]; from (1260, 1660) facing E, the Cathedral in the background, Cliffside on the right [you: Perzzon 6:33:52; photo]; a zipline from (1278, 2386) south into the building next to the LED wall [you: carnifex 4:03:41; photo]. Inside: a sloped-ceiling attic with a broken floor, an arched loggia; yellow / white MONACO tape along the roof edge. [mine: Perzzon 6:33:42] |
 | S21 | 2777, 3122 | Forest | | 1 | **New** (2026-12-06). Inside a building in the forest (a small stone house among trees); player at (2862, 3214), marker 7 m. [you: carnifex 4:18:32; photo] Red poppies, olive trees, a bent yellow rail, a low stone wall with the city beyond (the north edge, not the west). [mine: carnifex 4:18:27–38] |
-| S22 | 3427, 1029 | Villas (south, Park edge) | | 4 | **New** (2026-12-07). **Under the raised concrete road** ("station is under road"). From (3384, 1174) facing S [you: Perzzon 4:54:39]; from (3474, 1176) facing W, "marker indicates station inside structure" [you: Perzzon 5:00:38]; from (3538, 1270) facing SW, on the raised road [you: Perzzon 5:01:40]; from (3635, 1105) facing NW, the crane top right, marker A 20 m [you: impieux 0:03:17]; photos. Inside: a bare concrete service room with a strip light, reached by a sunken lane under the road with a hedge and iron fence above; a tiled room with arched openings next to it. [mine: Perzzon 5:00:42; q53] A rose-window stone facade (Cathedral south front?) is close by. [mine: impieux 0:03:37] |
-| S23 | 1363, 2895 | Royal Plaza (north-east) | | 1 | **New** (2026-12-07). Seen from inside a building at (1687, 2599) facing NW: a hanging box and trees, benches. [you: impieux 0:09:28; photo] |
+| S22 | 3427, 1029 | Villas (south, Park edge) | | 5 | **New** (2026-12-07). **Under the raised concrete road** ("station is under road"). From (3384, 1174) facing S [you: Perzzon 4:54:39]; from (3474, 1176) facing W, "marker indicates station inside structure" [you: Perzzon 5:00:38]; from (3538, 1270) facing SW, on the raised road [you: Perzzon 5:01:40]; from (3635, 1105) facing NW, the crane top right, marker A 20 m [you: impieux 0:03:17]; photos. Inside: a bare concrete service room with a strip light, reached by a sunken lane under the road with a hedge and iron fence above; a tiled room with arched openings next to it. [mine: Perzzon 5:00:42; q53] A rose-window stone facade (Cathedral south front?) is close by. [mine: impieux 0:03:37] The box can also sit outdoors on the ground in the garden by a hedge, the overpass right behind / overhead (snow): still S22 (one icon per building / structure). [mine; Perzzon 12-14 0:13:41: predicted right, linked] |
+| S23 | 1363, 2895 | Royal Plaza (north-east) | | 2 | **New** (2026-12-07). Seen from inside a building at (1687, 2599) facing NW: a hanging box and trees, benches. [you: impieux 0:09:28; photo] From the snowy red-tile roof at (1867, 2560) facing 265°: the Royal Plaza ring and cylinder ahead, B on the right (bearing ~304°) at 54 m, beyond the right-hand curved MONACO wall among trees (grid 55 m) [you: grad 0:24:47; photo]. From inside the ring, ~20–25 m NE of the cylinder, B reads 30–40 m, behind-left or pinned at the screen edges [mine: grad 0:25:12–0:25:24]. **Both user views are from the east roofs looking W / NW, 40–55 m away**: a box 40–55 m NW of those roofs, or 30–40 m from inside the ring's north-east side, is S23, not a new station. S16 is ~56 m SW of it, S27 ~76 m SE. [data] |
 | S24 | 4220, 2180 | Pocket Park | Suspended Structures | 3 | **New** (2026-12-07). On a suspended structure over Pocket Park (east edge). From it, facing W, the Construction zone then the Cathedral on the horizon, in that order [you: Perzzon 6:20:32, impieux 0:17:00; photos]. From (3619, 2495) facing SW, the crane on the right and the structure on the left, 63 m [you: Perzzon 4:55:45; photo]. A hanging concrete structure with yellow character posters, a yellow-floored container room, an open concrete roof with a long drop; giant MONACO letters on the stands behind. [mine: Perzzon 4:55:52, 6:20:26, impieux 0:16:46] **S31 (Standard Issue, on the ground) is 53 units from it**: the suspended icon is not the one to pick when the box is on the ground in the garden below. [data] |
 | S25 | 3088, 2016 | Residential District (west) | | 1 | **New** (2026-12-07). From (3095, 2103) facing E: the crane in the construction site and the plank on the left; marker close (18 m). [you: impieux 0:24:00; photo] Top-floor room of a cream house with green shutters: yellow floor, a skylight, a white-balustrade stair. [mine: impieux 0:23:53] |
 | S26 | 1845, 1539 | Hotels (east) | | 1 | **New** (2026-12-07). From (2128, 1332) facing SE the Cathedral is on the left and the marker close by. [you: impieux 4:41:51; photo] A flat yellow roof with giant white painted letters and balustrades; yellow rooms inside with an iron-railed balcony; a yellow wall with a "DEFEND CASHOUT 3 / BESTWAGER" mural on the way up. [mine: impieux 4:41:10–4:42:20] |
@@ -85,6 +95,7 @@ two more (S30, S31); all three "none" answers there were right. [data]
 | S29 | 2142, 1636 | Shopping District (south) | | 1 | **New** (2026-12-07). From (2364, 1528) facing W: "marker indicates inside next building" (22 m, a yellow-roofed building). [you: Perzzon 6:46:57; photo] So S11 (2428, 1560) and S29 are neighbours ~290 apart: from S11's area, S29 is the next building west. |
 | S30 | 3236, 2828 | Forest (east) | | 1 | **New** (2026-12-08). Outdoors in the open east part of the Forest: from (3608, 2679) mid-jump facing NW, the marker ahead-left among the trees, curving white-walled paths and red-brown dirt below, S6's canopy on the right (the user's note said "north west corner"; corrected to the north-east, 2026-12-08) [you: impieux 0:05:12; photo]. At the box: trees, grass, red poppies, red-brown dirt, beside a small stone cottage with green shutters (a yellow-walled room with wooden beams inside) [mine; your link: impieux 0:05:19–0:05:20]. Reached over red roofs from beside the Construction crane, heading NW. [mine: impieux 0:04:30–0:05:06] Neighbours: S6 ~34 m NE (under the canopy), S21 ~50 m W (inside a stone house), S28 ~44 m SE. [data] |
 | S31 | 4223, 2233 | Pocket Park | | 2 | **New** (2026-12-08). On the ground in Pocket Park's garden, **right below S24's suspended spot** (53 units). From (3790, 2119) facing SE the marker is on the left, 41 m; from (3871, 2032) facing NE it's ahead, 41 m, in a garden plaza with a big yellow "MONACO" banner on the cream building behind [you: Perzzon 5:03:34, 5:05:02; photos]. The box on grass among flower beds and trees, a dark tiered stone fountain and a yellow path, a lamp post by the banner; reached by jumping off red roofs heading N with the crane on the left (W) [mine; your link: Perzzon 5:03:26, 5:05:16–5:05:21]. Not S17 (inside a building, ~43 m SW) or S9 (~43 m W). [data] |
+| S32 | 4103, 1134 | Park (north) | | 2 | **New** (2026-12-18). On the ground among the trees in the Park's north part, east of the raised road. From (4179, 1309) on a zipline above it facing 193°, D 25 m ahead just left of centre, below [you: uni_ 1:10:11; photo; HUD 25 m vs grid 17 m: height]; from S8's roof (3806, 1500) facing 138°, C ahead just right, ~43 m, a yellow vertical zipline pole by it [you: grad 0:05:34; photo]. At the box: a small yellow-walled hut with a grey roof among the trees (a yellow lawn, a park path), the teammate inside it [mine; your link: grad 0:05:15]; an open garden spot under the sky with a low kerb and dark planters, a street with an iron fence and a white green-shuttered villa just before it [mine; your link: uni_ 1:10:13]. On the map image a yellow grey-roofed hut stands at ~(4098, 1151), 2 m from the icon [mine]. Seen in Duck and Cover and Suspended Structures (on the ground both times). Neighbours: S8 ~46 m NW (inside a building), S22 ~62 m W (under the road), S17 ~65 m N, S2 ~75 m S; the vault icon (4305, 1071) ~19 m E [data]. |
 
 ## Season 12 rework (what changed)
 
@@ -190,7 +201,8 @@ HUD metres ≈ map units ÷ 10 holds on the user's positions: (3635, 1105) → S
 (3672, 1689) → S8 20 vs 22 m; (2577, 1415) → S11 21 vs 19 m; (1400, 1719) → S20 20 vs 22 m;
 (2364, 1528) → S29 25 vs 22 m; (3237, 2295) → S28 38 vs 32 m; (3619, 2495) → S24 68 vs 63 m;
 (3685, 1076) → S2 76 vs 62 m; (3790, 2119) → S31 45 vs 41 m; (3871, 2032) → S31 40 vs 41 m;
-(3608, 2679) → S30 40 vs ~33–38 m (blurry, mid-jump) [2026-12-08]. One outlier: (3347, 2389) → S19 97 vs 62 m (a suspended
+(3608, 2679) → S30 40 vs ~33–38 m (blurry, mid-jump) [2026-12-08]; (1867, 2560) → S23 55 vs 54 m;
+(4179, 1309) → S32 17 vs 25 m (on a zipline high above the box: height) [2026-12-18]. One outlier: (3347, 2389) → S19 97 vs 62 m (a suspended
 structure; the icon may sit off the platform's middle). [you: positions; data: distances] So
 the scale works; the mistakes came from what it was combined with (see below).
 
@@ -305,6 +317,37 @@ Neither runner-up was right (S6, S2). The stations were right; **the ✕ spots w
   assumed at a station, already a "never" in general.md. The sea and harbour seen mid-jump were
   read as the south: from high up the sea is on several sides. [you: impieux 0:05:12]
 
+### uni_ R1, grad R1 + Final (station-predictor, batch 3; reviewed 2026-12-18)
+
+3 Defends, all predicted `none`: 2 right (both the new S32), 1 wrong. likely 0 / 1, guess 2 / 2;
+zone 3 / 3; the runner-up was right in the miss. Scale 11.0 held (grad 0:24:47: 54 m read, 55 on
+the grid). [data]
+
+- **Right, `none` → new S32** (uni_ 1:10:13, ✕ 5 m; grad 0:05:15, ✕ 12 m): both from an assumed
+  anchor, accepted through `independent_checks` (a structural mismatch with S8 / S22 / S17 at the
+  planted box, plus two bottom-band readings that agreed): the 2026-12-16 exception worked 2 of 2.
+  grad's ✕ was pulled 12 m west by the assumed spot; the predictor's own map-image hut (4098, 1151)
+  was 2 m from the icon. [you: uni_ 1:10:11, grad 0:05:34]
+- **`none` → S23** (grad 0:24:38, Duck and Cover Final, snow, **no compass on this stream**; ✕
+  (1260, 2650), 24 m from S23; runner-up S23 right). What tells them apart: S23 lies 40–55 m NW
+  of the east roofs and ~56 m NE of the ring's cylinder; the box was there, not in a courtyard
+  ~35 m from the cylinder. What went wrong, in order [mine: the predictor's file and frames 0:24:38–0:25:48]:
+  1. The start frame's "14 m ahead and below" was the teammate shteeeb's name label (green bar),
+     not the box; the user's photo 9 s later has B at 54 m from the same roof. [you: grad 0:24:47]
+  2. The player was labelled `confirmed` "standing against the black-topped cylinder = S16's
+     spot" at 0:25:12, but in the 0:25:18 frame the cylinder is ~15–25 m ahead across the ring's
+     floor, and the cylinder's coordinate was never given by the user (S16's "beside the
+     cylinder" is `[mine]`). The readings (30–40 m, all pinned at the screen edge or in the bottom
+     band: a side only) then put the box ~32 m from the wrong spot.
+  3. The check that should have moved the anchor was used to drop the icon: "S23 would need
+     15–19 u/m, 40–70 % off the map's 11". A scale that far off means the anchor is wrong
+     (`general.md`), and S23 was in the right direction ("same direction, only the distance
+     fails").
+  4. At 0:25:48 the marker drawn just past the yellow terrace's corner on screen was read as
+     being at the terrace; the terrace is ~10 m from the user's roof, the box 54 m.
+  5. impieux 0:09:28's user spot (1687, 2599) facing NW at S23, the same east-roofs view, wasn't
+     tested against the 0:24:47 roof frame.
+
 ## To check [mine]
 
 - The crane's counterweight says "THE FINALS"; a yellow terrace with "THE FINALS" beside the
@@ -327,6 +370,13 @@ Neither runner-up was right (S6, S2). The stations were right; **the ✕ spots w
   - Video 1:26: is the fountain garden with the statue Pocket Park's (S31's) or the Forest's (S5's)?
   - Video 0:24: where is the narrow alley with balconies and the arched bridge, and is it before
     footage?
+- **Royal Plaza's black-topped yellow cylinder**: where exactly is it (x, y), and is S16's box
+  beside it? It's used as an anchor, but neither its coordinate nor "S16 is by it" is the user's.
+  [grad 0:25:12–0:25:18]
+- S32's box at the small yellow-walled, grey-roofed hut (grad 0:05:15) and on an open garden spot
+  by a street (uni_ 1:10:13): the same icon, so the box moves within ~20 m there? [mine]
+- grad's stream: no compass; its field of view is ~90–100° (S23's marker 39° right of 265° at
+  510 px of 640 from centre, at 0:24:47). [mine: one reading against the user's facing]
 - *Answered 2026-12-08*: the canopy in the impieux 0:05:12 photo is S6's, at the north-east corner
   (~3449, 3117); the note's "north west" was a slip. [you]
 
