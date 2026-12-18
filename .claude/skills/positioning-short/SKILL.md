@@ -88,6 +88,8 @@ their counts are what matter). The user liked this layout: use it on every new S
 | carnifex | `[70,905,450,126]` | `[1440,912,420,118]` |
 | commit | `[58,910,428,120]` | `[1510,905,350,98]` |
 | lost (LostBoyKaleido) | `[58,912,400,112]` | `[1475,893,424,119]` |
+| perzzon (11-25, 12-14 VODs) | `[62,926,390,109]` | `[1510,928,348,98]` |
+| impieux (12-03 VOD; controller HUD, a cross, so it fits small) | `[70,922,422,118]` | `[1508,818,345,238]` |
 
 The older Shorts (006–008) placed them with `at`/`scale`; those crops, for creators not
 yet measured for the boxes:
@@ -199,7 +201,8 @@ voice returns, so silences aren't dead air but the music stays under the voice l
    a screenshot (`marks` on the shot item, in the frame's px, `size` [w, h]) or on the
    idea's map (a `{ kind: 'map', text, marks }` item, frame px). The photo is never
    changed: the Short draws the shapes in over the clean frame, **one after another in
-   the `marks` order** (the user sets it). Colours are THE FINALS ones the app offers:
+   the `marks` order** (the user sets it); on maps a later mark is drawn over the earlier
+   ones (mapframes.js sorts by each mark's `draw` start). Colours are THE FINALS ones the app offers:
    yellow `#f5c518` (default), pink `#ff2d9b`, red `#ff6b81` (enemies; the map arrows'
    default), cyan `#3cc8ff`, white, purple `#c06bff` (player views). Use the user's shapes where they drew them; don't
    invent rings or arrows of your own for those items. Convert them with
@@ -365,6 +368,12 @@ voice returns, so silences aren't dead air but the music stays under the voice l
      (008: 5 → 6.5 s for two rings).
    - With a voiceover, `dur`/`post` are ignored (except on `full` clips): the voice
      sets them.
+
+   **A render asked for before there's a voiceover** (010, 2026-12-18): don't render. Check
+   whether the script is there (the idea's items' `say` lines, or a filled script.md). If so,
+   give script feedback first (step 6, a table of each line with the suggested change and
+   why), and build the spec only once the user has settled the lines; if not, say what's
+   missing. Then the user records, and the render follows step 7.
 
 8. **Final render** once the user says it's ready (a "Ready to render" note, `render: true`,
    or they ask), then hand the `.mp4` to the `short-reviewer` agent and fix what it

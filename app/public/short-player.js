@@ -509,26 +509,34 @@
       }
       const box = ST.peopleBox(this.spec);
       let y = box.top + (box.h - (people.length * rowH + (people.length - 1) * gap)) / 2;
+      // Logos above one another, left-aligned, the block centred across the frame.
+      const textW = (p) => {
+        g.font = ST.capFont(96);
+        const w = g.measureText(String(p.text || '').toUpperCase()).width;
+        g.font = ST.capFont(44);
+        return Math.max(w, p.sub ? g.measureText(p.sub).width : 0);
+      };
+      const x0 = Math.max(0, (W - (rowH + 40 + Math.max(0, ...people.map(textW)))) / 2);
       for (const p of people) {
         const logo = p.logo && image(this.env.url(p.logo));
         if (ready(logo)) {
           g.save();
           if (p.round) {
             g.beginPath();
-            g.arc(90 + rowH / 2, y + rowH / 2, rowH / 2, 0, Math.PI * 2);
+            g.arc(x0 + rowH / 2, y + rowH / 2, rowH / 2, 0, Math.PI * 2);
             g.clip();
           }
-          g.drawImage(logo, 90, y, rowH, rowH);
+          g.drawImage(logo, x0, y, rowH, rowH);
           g.restore();
         } else if (logo) logo.onload = () => (this.dirty = true);
         g.save();
         g.fillStyle = '#fff';
         g.font = ST.capFont(96);
-        g.fillText(String(p.text || '').toUpperCase(), 90 + rowH + 40, y + rowH / 2 + (p.sub ? 10 : 34));
+        g.fillText(String(p.text || '').toUpperCase(), x0 + rowH + 40, y + rowH / 2 + (p.sub ? 10 : 34));
         if (p.sub) {
           g.font = ST.capFont(44);
           g.fillStyle = '#f5c518';
-          g.fillText(p.sub, 90 + rowH + 40, y + rowH / 2 + 66);
+          g.fillText(p.sub, x0 + rowH + 40, y + rowH / 2 + 66);
         }
         g.restore();
         y += rowH + gap;

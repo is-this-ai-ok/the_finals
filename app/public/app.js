@@ -3417,6 +3417,9 @@ const isDefend = (ts) => ts?.tag === 'cashout_defend';
 // linked, or the attack-predictor), in the same fields.
 const isAttack = (ts) => ts?.tag === 'cashout_attack';
 const isStationPhase = (ts) => isDefend(ts) || isAttack(ts);
+// Your verdict on an Attack: the interval isn't a Cashout Attack at all (`verdict: 'not_attack'`,
+// the tagging was wrong), which reviews its prediction; attack.py leaves it alone.
+const notAttack = (ts) => isAttack(ts) && ts.verdict === 'not_attack';
 const phaseName = (ts) => (isSpawnTs(ts) ? 'Spawn' : isAttack(ts) ? 'Attack' : 'Defend');
 // A Spawn (match start or team-wipe respawn) can have a prediction too, in the same shape:
 // `predicted: { map, poi | null (a new spawn), runnerUp, at, why, by: 'claude', made }`, from the
@@ -3462,7 +3465,16 @@ function renderStationFields(el, ts) {
     return use;
   };
   if (!p) guess.textContent = `No prediction for this ${phaseName(ts)} yet.`;
-  else if (!pLink && p.by === 'claude') {
+  else if (p.notAttack) {
+    // attack.py: the predictor thinks the interval isn't a Cashout Attack; "✗ Not an attack" agrees.
+    guess.textContent = 'I think this isn\'t a Cashout Attack.';
+    if (notAttack(ts) || actual) {
+      const res = document.createElement('span');
+      res.className = 'station-result ' + (notAttack(ts) ? 'right' : 'wrong');
+      res.textContent = notAttack(ts) ? '✓ right' : '✗ it was an attack';
+      guess.appendChild(res);
+    }
+  } else if (!pLink && p.by === 'claude') {
     guess.textContent = `None of the icons: a new ${what}` + (p.at ? ` near (${Math.round(p.at.x)}, ${Math.round(p.at.y)}), the ✕ on the map` : '') + '?';
     if (actual) {
       const res = document.createElement('span');
@@ -3482,16 +3494,33 @@ function renderStationFields(el, ts) {
       res.className = 'station-result ' + (right ? 'right' : second ? 'second' : 'wrong');
       res.textContent = right ? '✓ right' : second ? '≈ the runner-up' : '✗ wrong';
       guess.appendChild(res);
+    } else if (notAttack(ts)) {
+      guess.insertAdjacentHTML('beforeend', '<span class="station-result wrong">✗ not a Cashout Attack</span>');
     } else if (poi && !state.readOnly) {
       guess.appendChild(useButton(pLink, 'Use prediction', `Link this ${phaseName(ts)} to the predicted ${what} (then save)`));
     }
+  }
+  // Saved at once, like an Enemy Appears' verdict.
+  if (isAttack(ts) && !actual && !state.readOnly) {
+    const no = document.createElement('button');
+    no.type = 'button';
+    no.textContent = notAttack(ts) ? 'Undo: it is an attack' : '✗ Not an attack';
+    no.title = notAttack(ts) ? 'It is a Cashout Attack after all: back to reviewing its station'
+      : "This interval isn't a Cashout Attack (the tagging was wrong)";
+    no.onclick = () => {
+      ts.verdict = notAttack(ts) ? undefined : 'not_attack';
+      renderDraft();
+      renderTsList();
+      scheduleSave();
+    };
+    guess.appendChild(no);
   }
   let runner = null;
   if (rLink && resolveLink(rLink)?.poi) {
     runner = document.createElement('div');
     runner.className = 'station-guess' + (spawn ? ' spawn' : '');
     runner.append('Runner-up ', linkChip(rLink));
-    if (!actual && !state.readOnly) runner.appendChild(useButton(rLink, "It's the runner-up", `Link this ${phaseName(ts)} to the second choice (then save)`));
+    if (!actual && !notAttack(ts) && !state.readOnly) runner.appendChild(useButton(rLink, "It's the runner-up", `Link this ${phaseName(ts)} to the second choice (then save)`));
   }
   const why = document.createElement('p');
   why.className = 'hint';
@@ -3611,7 +3640,7 @@ const enemyOffset = (t, p) => (p?.t != null && Math.abs(t - p.t) >= 0.5 ? round1
 // Appears with a verdict, or linked), or null for a timestamp with no prediction. Separate from
 // a match's `reviewed`, which marks the whole match done.
 function predictionReview(ts) {
-  if ((isStationPhase(ts) || isSpawnTs(ts)) && (ts.predicted?.poi || ts.predicted?.by === 'claude')) return ts.link ? 'done' : 'todo';
+  if ((isStationPhase(ts) || isSpawnTs(ts)) && (ts.predicted?.poi || ts.predicted?.by === 'claude')) return ts.link || notAttack(ts) ? 'done' : 'todo';
   if (isEnemyAppears(ts) && ts.predicted?.t != null) return ts.verdict || ts.link ? 'done' : 'todo';
   return null;
 }
@@ -4294,7 +4323,8 @@ function renderQuestions() {
     };
     tabs.appendChild(b);
   }
-  const list = all.filter((q) => qStatus(q) === questionsUi.tab);
+  // Newest first: questions.json is in the order they were asked.
+  const list = all.filter((q) => qStatus(q) === questionsUi.tab).reverse();
   const rows = $('q-list');
   const keep = new Map();
   rows.replaceChildren(...list.map((q) => {
@@ -4730,6 +4760,8 @@ function renderStationClips() {
     const counts = defendCounts(state.currentId);
     const stations = mapData().pois.filter((q) => q.type === 'cashout_station' && counts.has(q.id))
       .sort((a, b) => counts.get(b.id).n - counts.get(a.id).n || poiName(a).localeCompare(poiName(b)));
+    $('st-head').hidden = false;
+    $('st-hint').hidden = false;
     $('st-title').textContent = 'Stations with Cashout Defends';
     $('st-count').textContent = stations.length;
     $('st-hint').textContent = stations.length || counts.has(null) ? 'Click a station on the map (or here) to see its Defends.'
@@ -4765,10 +4797,13 @@ function renderStationClips() {
   if (p && p !== stationsUi.shown && vodTabs()) setVodTab('ts');
   stationsUi.shown = p;
   const defends = stationDefends(state.currentId, p ? p.id : null);
-  $('st-title').textContent = p ? 'Cashout Defends at ' + stationTitle(p) : 'Defends predicted at no station icon';
+  // A picked station needs no heading (it's lit on the map): the room goes to its Defends.
+  $('st-head').hidden = !!p;
+  $('st-title').textContent = 'Defends predicted at no station icon';
   $('st-count').textContent = defends.length;
   $('st-hint').textContent = defends.length ? ''
     : p ? 'No Cashout Defend is linked to (or predicted at) this station yet.' : 'None left.';
+  $('st-hint').hidden = !!defends.length;
   if (!p) {
     const back = document.createElement('li');
     back.innerHTML = '<span class="name">‹ All stations</span>';
@@ -5025,10 +5060,11 @@ function predictionRow(x) {
   const p = ts.predicted || {};
   const linked = ts.link && !ts.link.child && resolveLink(ts.link)?.poi;
   const poi = (p.poi && resolveLink({ map: p.map, poi: p.poi })?.poi) || linked;
-  let guess = poi ? poiName(poi, p.map || ts.link.map) : p.at ? `a new one near (${Math.round(p.at.x)}, ${Math.round(p.at.y)})` : 'none of the icons';
+  let guess = p.notAttack && !linked ? 'not an attack?' : poi ? poiName(poi, p.map || ts.link.map) : p.at ? `a new one near (${Math.round(p.at.x)}, ${Math.round(p.at.y)})` : 'none of the icons';
   if (type === 'attack') {
     const n = attackSpawns(x.file, ts).length;
-    if (predictionReview(ts) !== 'todo') guess = '✓ ' + guess;
+    if (notAttack(ts)) guess = '✗ not an attack';
+    else if (predictionReview(ts) !== 'todo') guess = '✓ ' + guess;
     if (n) guess += ` · from ${plural(n, 'spawn')}` + (x.spawnTodo ? ' to check' : '');
   }
   li.querySelector('.name').textContent = guess;
@@ -5126,10 +5162,15 @@ function removeIdeaItem(idea, it) {
   renderStationClips();
 }
 
-// Skip: the item stays in the idea (to use later, maybe) but is left out of the Short; again to bring it back.
+// Skip: the item stays in the idea (to use later, maybe) but is left out of the Short, moved to the
+// bottom of the list; again to bring it back, just above the skipped ones.
 function skipIdeaItem(idea, it) {
   if (it.skip) delete it.skip;
   else it.skip = true;
+  const items = idea.items.filter((x) => x !== it);
+  const at = it.skip ? items.length : items.findLastIndex((x) => !x.skip) + 1;
+  items.splice(at, 0, it);
+  idea.items.splice(0, items.length, ...items);
   touchItem(it);
   ideaItemsChanged();
 }
@@ -5280,13 +5321,14 @@ function renderCapture() {
   }
 }
 
-// Stations: the selected station's Short ideas (click one to capture into it) and a new one.
+// Stations: the selected station's Short ideas (click one to capture into it). New ones are made
+// in the Shorts tab.
 function renderStationShorts(p) {
   const el = $('st-shorts');
   el.innerHTML = '';
-  el.hidden = !p || state.readOnly;
-  if (el.hidden) return;
-  for (const s of shortIdeas().filter((s) => s.map === state.currentId && s.poi === p.id)) {
+  const ideas = p && !state.readOnly ? shortIdeas().filter((s) => s.map === state.currentId && s.poi === p.id) : [];
+  el.hidden = !ideas.length;
+  for (const s of ideas) {
     const b = document.createElement('button');
     b.className = 'st-short' + (s.id === capture.active ? ' active' : '');
     b.textContent = `${s.title} (${s.items.length})`;
@@ -5294,11 +5336,6 @@ function renderStationShorts(p) {
     b.onclick = () => setActiveIdea(s.id);
     el.appendChild(b);
   }
-  const add = document.createElement('button');
-  add.textContent = '＋ Short idea for this station';
-  add.title = 'A new Short idea about this station: the clips and screenshots you save go to it';
-  add.onclick = () => createShortIdea(p);
-  el.appendChild(add);
 }
 
 // ------- Shorts tab

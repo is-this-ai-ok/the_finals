@@ -385,6 +385,35 @@ station; the station first, then the spawn. [you: 2026-12-17]
   predicted Defend waits for that Defend's review, then `attack.py chain` picks it up.
 - **The respawn is a known point** to place an Attack from (since the split, an Attack that
   follows our wipe starts at it), even when we're wiped again before seeing the box. [mine]
+- **Not every tagged Attack is one**: 2 of 20 in the first predictor round (the creator spectating
+  with the team far off; a 3 s phase just before our Defend). Check before predicting; the user
+  marks them "✗ Not an attack". [you: 2026-12-18, Las Vegas r2]
+- **A spawn before the Attack's start isn't always its spawn**: after the drop-in we may go for a
+  vault first. [you: 2026-12-18, 2955123035 0:49:58]
+- **Looks repeat; geometry decides**: the misses of r2 were a mural hall matched to a user photo of
+  another station (it was a new icon), a tie broken by an assumed spawn (the spawn was a new
+  icon), and two stations 14 m apart. Low-confidence calls from the zone's look were 5 of 5.
+  [data: Las Vegas r2, 2026-12-18]
+- **Dead-reckon between fights**: an Attack that starts where the last fight ended lies along
+  heading × time (~5–7 m/s); test both candidates' bearings from there. [data: Las Vegas r2,
+  2954092041 0:52:19: from S4 we headed ~134° for 50 s; S22 is 131° from S4, the pick S3 94°]
+- **The route's zone tells outweigh one hall's look**: Glamor's Official Sponsor walls on the way
+  were explained away for an S3 mural match; it was S22, in Glamor. [data: same Attack]
+- **A two-marker spawn fit is only as good as both stations**: rerun it with each marker's
+  runner-up. [data: Las Vegas r2, 2955123035 0:49:58: sp16 from B = S20; sp19 with B = S9]
+- **An Attack can start at the team spawn** when we drop in and go straight for the cashout: the
+  tagger's start (the scoreboard bar) is often later. [you: 2026-12-18, 2948777350 3:13:28 "time
+  start can start from the 3:13:10 team spawn"]
+- **Missing icons**: in two rounds, 2 stations and 2 spawns were new icons the user made while
+  reviewing (Las Vegas S22, sp28; SYS-HORIZON S15, sp33); the predictor's own fit was closer than
+  the icon it picked. [data: r2, r3, 2026-12-18]
+- **The steal rule holds; a wrong Defend link doesn't**: an Attack ending in our steal was at a
+  new icon (S15) while the next Defend was linked to S9, 27 m away; the user moved the Defend to
+  S15. The chain copies a link's mistakes. [you: 2948184012 1:01:41 / 1:02:40, 2026-12-18]
+- **After steal, check which marker closes** before following the chain: 2 of the r3 "after
+  steal" Attacks went for another cashout. [you: 2948777350 3:20:06 S14 not S9; 2940202040 2:39:38]
+- **One marker can't split spawns under ~40 m apart**; the drop-in look decides. [you: 2948777350
+  3:15:30, sp8 vs sp10]
 - **The target is the row's amount:** the attacked cashout's marker reads `CASHOUT $N` with the
   `+ $N` of the row we're attacking, and keeps its letter until that cashout ends. [mine]
 
@@ -514,7 +543,7 @@ Predicting which Spawn icon a `Spawn` timestamp is (`README.md` → "Spawns"). F
   map-data.json (numbered in the pois' order, as `station.py` numbers them); put
   `localStorage.setItem("lastMap", "<Map>.webp")` (and `view` = maps, `sidebarHidden` = 1) in a
   script before app.js in the copy's index.html; set the copy's `settings` to
-  `{hiddenTypes: [], showZones: true}` (the user may hide spawns / zones in the real app); run it on `PORT=5199`; then `Google Chrome
+  `{iconSize: 32, hiddenTypes: [], showZones: true}` (without iconSize no icon shows; the user may hide spawns / zones in the real app); run it on `PORT=5199`; then `Google Chrome
   --headless=new --hide-scrollbars --window-size=2200,1800 --virtual-time-budget=15000
   --screenshot=… http://localhost:5199/` and save it as JPEG. [2026-12-08]
 

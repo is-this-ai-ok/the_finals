@@ -76,10 +76,15 @@
       const label = opts.iconLabels?.[p.id];
       if (label) iconLabel(label, s.x, s.y + size + 6, parent ? CHILD_COLOR : '#fff');
     }
-    for (const a of opts.arrows || []) arrow(a);
-    for (const r of opts.rings || []) ring(r);
-    for (const c of opts.cones || []) cone(c);
-    for (const x of opts.shapes || []) shape(x);
+    // In drawing order (`z`, when each starts to draw in): a later mark covers the earlier
+    // ones. Marks that don't draw in come first, arrows under rings, cones and shapes.
+    const marks = [
+      ...(opts.arrows || []).map((m) => [m, arrow]),
+      ...(opts.rings || []).map((m) => [m, ring]),
+      ...(opts.cones || []).map((m) => [m, cone]),
+      ...(opts.shapes || []).map((m) => [m, shape]),
+    ];
+    for (const [m, draw] of marks.sort((a, b) => (a[0].z ?? -1) - (b[0].z ?? -1))) draw(m);
   };
 
   // A closed outline with a dark edge, traced from its first point up to fraction p.

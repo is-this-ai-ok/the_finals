@@ -148,6 +148,7 @@
 1:22:03 Cashout Attack
 1:22:59 Our Team Wiped
 1:23:25 Spawn
+1:23:25 Cashout Attack
 1:23:38 Enemy Team Wiped
 1:23:41 Our Team Wiped
 1:24:07 Spawn
@@ -352,6 +353,7 @@
 3:03:16 Cashout Attack
 3:03:48 Our Team Wiped
 3:04:14 Spawn
+3:04:14 Cashout Attack
 3:04:39 Enemy Team Wiped
 3:05:00 Our Team Wiped
 3:05:16 Finish
@@ -389,6 +391,7 @@
 3:24:53 Cashout Attack
 3:25:36 Our Team Wiped
 3:26:02 Spawn
+3:26:02 Cashout Attack
 3:26:18 Enemy Team Wiped
 3:26:22 Our Team Wiped
 3:26:46 Enemy Team Wiped

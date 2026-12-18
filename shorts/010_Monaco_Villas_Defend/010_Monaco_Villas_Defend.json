@@ -1,0 +1,1102 @@
+{
+  "idea": "mxt91xm2fax1a",
+  "vod": "2026-11-25_twitch_2940202040.mp4",
+  "match": 25,
+  "map": "Monaco.webp",
+  "types": [],
+  "volume": 0,
+  "music": "shorts/music/066-Swimming Upstream.mp3",
+  "musicVolume": 0.16,
+  "musicNote": "Swimming Upstream, THE FINALS soundtrack (Embark Studios): https://youtube.com/playlist?list=PLBO2h-GzDvIay21NXskw5g6s9k7tBkhOY",
+  "captionTop": 1380,
+  "captionSize": 68,
+  "headers": {
+    "perzzon": {
+      "logo": "vod_review/logos/perzzon.png",
+      "round": true,
+      "text": "Clips from Perzzon",
+      "sub": "twitch.tv/perzzon"
+    },
+    "impieux": {
+      "logo": "vod_review/logos/impieux.png",
+      "round": true,
+      "text": "Clips from impieux",
+      "sub": "twitch.tv/impieux"
+    },
+    "map": {
+      "logo": "vod_review/logos/ape-squad.png",
+      "text": "Map by Ape Squad",
+      "sub": "apesquad.org/maps"
+    }
+  },
+  "views": {
+    "overview": {
+      "x0": -2450,
+      "x1": 2450,
+      "y0": -1750,
+      "y1": 1750
+    },
+    "station": {
+      "x0": 328,
+      "x1": 1328,
+      "y0": 213,
+      "y1": 1339
+    },
+    "route": {
+      "x0": 406,
+      "x1": 1294,
+      "y0": 60,
+      "y1": 1060
+    },
+    "roof": {
+      "x0": 67,
+      "x1": 1367,
+      "y0": -21,
+      "y1": 1443
+    },
+    "engage": {
+      "x0": 200,
+      "x1": 1100,
+      "y0": 214,
+      "y1": 1228
+    }
+  },
+  "arrows": {
+    "3-1": {
+      "path": [
+        [
+          967,
+          276
+        ],
+        [
+          990,
+          580
+        ],
+        [
+          715,
+          717
+        ],
+        [
+          767,
+          830
+        ],
+        [
+          847,
+          785
+        ]
+      ]
+    },
+    "9-4": {
+      "from": [
+        1304,
+        465
+      ],
+      "to": [
+        958,
+        699
+      ]
+    },
+    "9-5": {
+      "from": [
+        131,
+        993
+      ],
+      "to": [
+        504,
+        923
+      ]
+    },
+    "12-3": {
+      "from": [
+        630,
+        653
+      ],
+      "to": [
+        789,
+        762
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "type": "map",
+      "view": "overview",
+      "dur": 2.5,
+      "show": [
+        "mxdr711hxy9z5"
+      ],
+      "hilite": "mxdr711hxy9z5",
+      "items": [
+        "mxt9lgwmsnlot"
+      ],
+      "note": "Hook: Monaco overview, Cashout Station 22 (Villas)",
+      "full": true,
+      "vo": [
+        [
+          0.57,
+          2.65
+        ]
+      ],
+      "voDelay": 0.21
+    },
+    {
+      "type": "zoom",
+      "from": "overview",
+      "to": "station",
+      "move": 2,
+      "dur": 3,
+      "show": [
+        "mxdr711hxy9z5"
+      ],
+      "hilite": "mxdr711hxy9z5",
+      "items": [
+        "mxt9lgwmsnlot"
+      ],
+      "note": "Zoom into Station 22",
+      "full": true,
+      "vo": [
+        [
+          3.26,
+          4.17
+        ]
+      ],
+      "voDelay": 1.04
+    },
+    {
+      "type": "clip",
+      "vod": "2026-11-25_twitch_2940202040.mp4",
+      "match": 25,
+      "header": "perzzon",
+      "t": 45,
+      "pre": 0,
+      "post": 7.7,
+      "inset": [
+        {
+          "crop": [
+            62,
+            926,
+            390,
+            109
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1510,
+            928,
+            348,
+            98
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxt9bsehnyd93"
+      ],
+      "note": "Where the station is: under the bridge next to the park",
+      "full": true,
+      "vo": [
+        [
+          4.96,
+          7.82
+        ]
+      ],
+      "voDelay": 2.42
+    },
+    {
+      "type": "map",
+      "view": "route",
+      "dur": 4,
+      "show": [
+        "mxdr711hxy9z5"
+      ],
+      "hilite": "mxdr711hxy9z5",
+      "items": [
+        "mxt9u06dya4y9"
+      ],
+      "arrows": [
+        {
+          "id": "3-1",
+          "draw": [
+            0.93,
+            2.3
+          ],
+          "color": "#ff2d9b"
+        }
+      ],
+      "note": "The route Perzzon takes (your drawing)",
+      "full": true,
+      "vo": [
+        [
+          8.28,
+          10.42
+        ]
+      ],
+      "voDelay": 0.93
+    },
+    {
+      "type": "card",
+      "dur": 5.5,
+      "header": "none",
+      "items": [
+        "mxt9xkautj177",
+        "mxtacxi21lmcq"
+      ],
+      "note": "Let's learn from Perzzon and impieux, over Perzzon's clip",
+      "people": [
+        {
+          "logo": "vod_review/logos/perzzon.png",
+          "round": true,
+          "text": "Perzzon",
+          "sub": "twitch.tv/perzzon"
+        },
+        {
+          "logo": "vod_review/logos/impieux.png",
+          "round": true,
+          "text": "impieux",
+          "sub": "twitch.tv/impieux"
+        }
+      ],
+      "vod": "2026-11-25_twitch_2940202040.mp4",
+      "match": 25,
+      "t": 72.4,
+      "full": true,
+      "vo": [
+        [
+          11.38,
+          14.57
+        ]
+      ],
+      "voDelay": 1.16
+    },
+    {
+      "type": "clip",
+      "vod": "2026-11-25_twitch_2940202040.mp4",
+      "match": 25,
+      "header": "perzzon",
+      "t": 54,
+      "pre": 0,
+      "post": 9.4,
+      "inset": [
+        {
+          "crop": [
+            62,
+            926,
+            390,
+            109
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1510,
+            928,
+            348,
+            98
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxt9cl2x1play"
+      ],
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "items": [
+          {
+            "at": 1.84,
+            "text": "Get to the highest point"
+          }
+        ]
+      },
+      "note": "Point: get to the highest point. Perzzon plugs, jump pad, ledge jumps to the roof",
+      "full": true,
+      "vo": [
+        [
+          14.98,
+          22.65
+        ]
+      ],
+      "voDelay": 0.87
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-03_twitch_2948184012.mp4",
+      "match": 1,
+      "header": "impieux",
+      "t": 113.3,
+      "pre": 0,
+      "post": 7.9,
+      "inset": [
+        {
+          "crop": [
+            70,
+            922,
+            422,
+            118
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1508,
+            818,
+            345,
+            238
+          ],
+          "at": [
+            653,
+            1479
+          ],
+          "scale": 0.8
+        }
+      ],
+      "items": [
+        "mxt97ooz7qvjp"
+      ],
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "items": [
+          {
+            "at": 0,
+            "text": "Get to the highest point"
+          }
+        ]
+      },
+      "note": "impieux takes the zipline up",
+      "full": true,
+      "vo": [
+        [
+          23.41,
+          25.66
+        ]
+      ],
+      "voDelay": 2.83
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-14_twitch_2958437039.mp4",
+      "match": 2,
+      "header": "perzzon",
+      "t": 63.9,
+      "pre": 0,
+      "post": 10.1,
+      "inset": [
+        {
+          "crop": [
+            62,
+            926,
+            390,
+            109
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1510,
+            928,
+            348,
+            98
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxt94j9jz3f18"
+      ],
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "items": [
+          {
+            "at": 0,
+            "text": "Get to the highest point"
+          }
+        ]
+      },
+      "note": "The highest point, above the Cathedral",
+      "full": true,
+      "vo": [
+        [
+          26.34,
+          29.34
+        ]
+      ],
+      "voDelay": 3.55
+    },
+    {
+      "type": "map",
+      "view": "roof",
+      "dur": 10,
+      "show": [
+        "mxdr711hxy9z5"
+      ],
+      "hilite": "mxdr711hxy9z5",
+      "items": [
+        "mxta7f2qvm0t9"
+      ],
+      "shapes": [
+        {
+          "pts": [
+            [
+              362,
+              610
+            ],
+            [
+              417,
+              792
+            ],
+            [
+              629,
+              727
+            ],
+            [
+              575,
+              548
+            ]
+          ],
+          "color": "#ff2d9b",
+          "draw": [
+            2.8,
+            3.4
+          ]
+        }
+      ],
+      "cones": [
+        {
+          "c": [
+            522,
+            664
+          ],
+          "to": [
+            756,
+            653
+          ],
+          "draw": [
+            4.5,
+            5.1
+          ]
+        },
+        {
+          "c": [
+            432,
+            677
+          ],
+          "to": [
+            216,
+            755
+          ],
+          "draw": [
+            5.2,
+            5.8
+          ]
+        }
+      ],
+      "arrows": [
+        {
+          "id": "9-4",
+          "draw": [
+            6.7,
+            7.3
+          ],
+          "color": "#ff2d9b"
+        },
+        {
+          "id": "9-5",
+          "draw": [
+            7.4,
+            8
+          ],
+          "color": "#ff2d9b"
+        }
+      ],
+      "note": "Both on this roof, watching east and west (your drawing)",
+      "full": true,
+      "vo": [
+        [
+          30.33,
+          37.49
+        ]
+      ],
+      "voDelay": 1.42
+    },
+    {
+      "type": "map",
+      "view": "roof",
+      "dur": 4,
+      "show": [
+        "mxdr711hxy9z5"
+      ],
+      "hilite": "mxdr711hxy9z5",
+      "items": [
+        "mxta7f2qvm0t9"
+      ],
+      "shapes": [
+        {
+          "pts": [
+            [
+              362,
+              610
+            ],
+            [
+              417,
+              792
+            ],
+            [
+              629,
+              727
+            ],
+            [
+              575,
+              548
+            ]
+          ],
+          "color": "#ff2d9b"
+        }
+      ],
+      "cones": [
+        {
+          "c": [
+            522,
+            664
+          ],
+          "to": [
+            756,
+            653
+          ]
+        },
+        {
+          "c": [
+            432,
+            677
+          ],
+          "to": [
+            216,
+            755
+          ]
+        }
+      ],
+      "arrows": [
+        {
+          "id": "9-4",
+          "hot": true,
+          "color": "#ff2d9b"
+        },
+        {
+          "id": "9-5",
+          "dim": true,
+          "color": "#ff2d9b"
+        }
+      ],
+      "note": "Enemies from the east: the east arrow lit",
+      "full": true,
+      "vo": [
+        [
+          38.26,
+          40.72
+        ]
+      ],
+      "voDelay": 0.77
+    },
+    {
+      "type": "clip",
+      "vod": "2026-11-25_twitch_2940202040.mp4",
+      "match": 25,
+      "header": "perzzon",
+      "t": 147.5,
+      "pre": 0,
+      "post": 4.6,
+      "inset": [
+        {
+          "crop": [
+            62,
+            926,
+            390,
+            109
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1510,
+            928,
+            348,
+            98
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxt9h83m9f9nk"
+      ],
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "items": [
+          {
+            "at": 0,
+            "text": "Get to the highest point"
+          }
+        ]
+      },
+      "note": "Enemy from the east (silent)",
+      "vo": [
+        [
+          41.99,
+          44.85
+        ]
+      ],
+      "full": true,
+      "voDelay": 0.87
+    },
+    {
+      "type": "clip",
+      "vod": "2026-11-25_twitch_2940202040.mp4",
+      "match": 25,
+      "header": "perzzon",
+      "t": 67.2,
+      "pre": 0,
+      "post": 5.2,
+      "inset": [
+        {
+          "crop": [
+            62,
+            926,
+            390,
+            109
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1510,
+            928,
+            348,
+            98
+          ],
+          "slot": "right"
+        },
+        {
+          "crop": [
+            1520,
+            12,
+            390,
+            95
+          ],
+          "at": [
+            52,
+            600
+          ],
+          "scale": 2.5,
+          "show": [
+            4.5
+          ]
+        }
+      ],
+      "items": [
+        "mxt9dmwtq7uz1"
+      ],
+      "hold": 1.5,
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "items": [
+          {
+            "at": 0,
+            "text": "Get to the highest point"
+          }
+        ]
+      },
+      "note": "Enemy down (kill feed grown, silent)",
+      "vo": [],
+      "full": true
+    },
+    {
+      "type": "map",
+      "view": "engage",
+      "dur": 9,
+      "show": [
+        "mxdr711hxy9z5"
+      ],
+      "hilite": "mxdr711hxy9z5",
+      "items": [
+        "mxtawn1k2b7nt"
+      ],
+      "shapes": [
+        {
+          "pts": [
+            [
+              362,
+              614
+            ],
+            [
+              411,
+              788
+            ],
+            [
+              629,
+              728
+            ],
+            [
+              575,
+              544
+            ]
+          ],
+          "color": "#ff2d9b",
+          "draw": [
+            1.5,
+            2.1
+          ]
+        },
+        {
+          "pts": [
+            [
+              810,
+              670
+            ],
+            [
+              854,
+              724
+            ],
+            [
+              932,
+              712
+            ],
+            [
+              891,
+              758
+            ],
+            [
+              939,
+              812
+            ],
+            [
+              876,
+              814
+            ],
+            [
+              852,
+              898
+            ],
+            [
+              817,
+              832
+            ],
+            [
+              762,
+              834
+            ],
+            [
+              783,
+              794
+            ],
+            [
+              723,
+              756
+            ],
+            [
+              791,
+              739
+            ],
+            [
+              726,
+              680
+            ],
+            [
+              821,
+              720
+            ]
+          ],
+          "color": "#ff2d9b",
+          "draw": [
+            5.5,
+            6.1
+          ]
+        }
+      ],
+      "arrows": [
+        {
+          "id": "12-3",
+          "draw": [
+            6.3,
+            6.9
+          ],
+          "color": "#f5c518"
+        }
+      ],
+      "note": "From the roof you decide when to engage (your drawing, later marks on top)",
+      "full": true,
+      "vo": [
+        [
+          47.46,
+          55.98
+        ]
+      ],
+      "voDelay": 0.24
+    },
+    {
+      "type": "clip",
+      "vod": "2026-11-25_twitch_2940202040.mp4",
+      "match": 25,
+      "header": "perzzon",
+      "t": 156.8,
+      "pre": 0,
+      "post": 2.9,
+      "inset": [
+        {
+          "crop": [
+            62,
+            926,
+            390,
+            109
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1510,
+            928,
+            348,
+            98
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxtanhsm9e7gm"
+      ],
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "items": [
+          {
+            "at": 0,
+            "text": "Get to the highest point"
+          }
+        ]
+      },
+      "note": "Perzzon sees them at the station",
+      "full": true,
+      "vo": [
+        [
+          58.13,
+          59.93
+        ]
+      ],
+      "voDelay": 0.55
+    },
+    {
+      "type": "clip",
+      "vod": "2026-11-25_twitch_2940202040.mp4",
+      "match": 25,
+      "header": "perzzon",
+      "t": 165.7,
+      "pre": 0,
+      "post": 6.3,
+      "inset": [
+        {
+          "crop": [
+            62,
+            926,
+            390,
+            109
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1510,
+            928,
+            348,
+            98
+          ],
+          "slot": "right"
+        },
+        {
+          "crop": [
+            1510,
+            10,
+            400,
+            118
+          ],
+          "at": [
+            60,
+            600
+          ],
+          "scale": 2.4,
+          "show": [
+            5.5
+          ]
+        }
+      ],
+      "items": [
+        "mxtaps3qcx7cs"
+      ],
+      "hold": 1,
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "items": [
+          {
+            "at": 0,
+            "text": "Get to the highest point"
+          }
+        ]
+      },
+      "note": "He drops in: two eliminations (kill feed grown, last 0.8 s)",
+      "full": true,
+      "vo": [
+        [
+          60.34,
+          62.34
+        ]
+      ],
+      "voDelay": 2.65
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-03_twitch_2948184012.mp4",
+      "match": 1,
+      "header": "impieux",
+      "t": 139.5,
+      "pre": 0,
+      "post": 3.5,
+      "inset": [
+        {
+          "crop": [
+            70,
+            922,
+            422,
+            118
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1508,
+            818,
+            345,
+            238
+          ],
+          "at": [
+            653,
+            1479
+          ],
+          "scale": 0.8
+        }
+      ],
+      "items": [
+        "mxtaui8jdfp8c"
+      ],
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "items": [
+          {
+            "at": 0,
+            "text": "Get to the highest point"
+          }
+        ]
+      },
+      "note": "impieux goes down from the roof",
+      "full": true,
+      "vo": [
+        [
+          63.13,
+          65.53
+        ]
+      ],
+      "voDelay": 0.55
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-03_twitch_2948184012.mp4",
+      "match": 1,
+      "header": "impieux",
+      "t": 152.5,
+      "pre": 0,
+      "post": 10.9,
+      "inset": [
+        {
+          "crop": [
+            70,
+            922,
+            422,
+            118
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1508,
+            818,
+            345,
+            238
+          ],
+          "at": [
+            653,
+            1479
+          ],
+          "scale": 0.8
+        }
+      ],
+      "items": [
+        "mxt9jmq551ruq"
+      ],
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "items": [
+          {
+            "at": 0,
+            "text": "Get to the highest point"
+          }
+        ]
+      },
+      "note": "Outro: lets the enemy steal, then engages",
+      "full": true,
+      "vo": [
+        [
+          67.29,
+          78.28
+        ]
+      ],
+      "voDelay": 0
+    }
+  ],
+  "voiceover": {
+    "file": "shorts/010_Monaco_Villas_Defend/voiceover_post.wav",
+    "words": "shorts/010_Monaco_Villas_Defend/words.json",
+    "gap": 0.15,
+    "tail": 0.8
+  },
+  "musicGapVolume": 0.28,
+  "labels": {
+    "engage": {
+      "Cathedral": [
+        300,
+        300
+      ]
+    }
+  }
+}

@@ -270,3 +270,15 @@ Session resumed 2026-12-17 after the daily budget ran out (all running agents di
 - applied grad ya_16127. Running: ya_15401 (last).
 - 9 questions added to app/data/questions.json (Fortune HOLTOW court; Fortune Sector 5 pad twin; Monaco Royal Plaza NE; Monaco Park hut; Seoul ×3; Bernal ×3; Las Vegas ×2; SYS-HORIZON ×2; grad LV 2:49:44 Defend start). attack.py split: nothing to split on batch-2 VODs.
   → grad: all 22 matches applied (66 Defends). Awaiting review. Batch 2 done except hotcrossbuntv (blocked host).
+
+## Batch 3 (started 2026-12-18)
+
+User rules for this batch: **Defend station predictions only**. No Cashout Attack predictions (no
+`attack.py chain`, no attack-predictor; the user is reworking that process in another session), no Spawn
+predictions (until the new process is ready), no Enemy Appears (paused). `attack.py split` still runs after merge.
+
+| VOD (key) | Creator | Length | Status |
+|---|---|---|---|
+| `2026-12-17_twitch_2961081182.mp4` | perzzon | 10h58m | downloading |
+| `2026-12-14_twitch_2958445315.mp4` | naghostx6 (new, logo fetched) | 8h56m | downloading |
+| `2026-12-12_twitch_2956800960.mp4` | hotcrossbuntv | 13h23m | downloading (host now reachable) |

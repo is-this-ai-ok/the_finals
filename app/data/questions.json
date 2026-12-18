@@ -1520,6 +1520,221 @@
       "answer": "",
       "status": "open",
       "created": "2026-12-17"
+    },
+    {
+      "title": "Las Vegas: is S22 a separate station from S16?",
+      "map": "Las Vegas.webp",
+      "body": "You linked stewj's 0:52:19 Attack to the new S22. It's only ~13 m from S16 (and ~4.5 m from a vault icon). Are they two different stations, or is S16 the same box at another height?",
+      "points": [
+        {
+          "x": 2666.6,
+          "y": 2300.3,
+          "label": "S22 (new)"
+        },
+        {
+          "x": 2743,
+          "y": 2127,
+          "label": "S16"
+        },
+        {
+          "x": 3021,
+          "y": 2157,
+          "label": "you: player 0:52:20"
+        }
+      ],
+      "timestamps": [
+        {
+          "vod": "2026-12-09_twitch_2954092041.mp4",
+          "t": 3140,
+          "label": "stewj Las Vegas R1: Attack on S22",
+          "id": "mxtdd8mjp7vvw"
+        }
+      ],
+      "id": "mxtdd8mjwedlh",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-18"
+    },
+    {
+      "title": "Las Vegas: do SECTOR sign numbers follow the districts?",
+      "map": "Las Vegas.webp",
+      "body": "This round's frames suggest SECTOR 1 = Argon, 2 = Zaraby, 3 = Eastwood, 4 = Glamor. If that's right, a SECTOR sign beside us tells the district. Is it?",
+      "points": [
+        {
+          "x": 501,
+          "y": 2013,
+          "label": "S10 (Argon): SECTOR 1 sign"
+        },
+        {
+          "x": 2191,
+          "y": 3083,
+          "label": "S21 (Eastwood): SECTOR 3 stairwell"
+        },
+        {
+          "x": 2666.6,
+          "y": 2300.3,
+          "label": "S22 (Glamor): SECTOR 4 sign"
+        }
+      ],
+      "timestamps": [
+        {
+          "vod": "2026-12-09_twitch_2954092041.mp4",
+          "t": 2961,
+          "label": "SECTOR 1 sign near S10",
+          "id": "mxtdd8mjduru5"
+        },
+        {
+          "vod": "2026-12-09_twitch_2954092041.mp4",
+          "t": 2857,
+          "label": "SECTOR 3 stairwell on the way to S21",
+          "id": "mxtdd8mjf8nlv"
+        },
+        {
+          "vod": "2026-12-09_twitch_2954092041.mp4",
+          "t": 3140,
+          "label": "SECTOR 4 sign near S22",
+          "id": "mxtdd8mjwd2gs"
+        }
+      ],
+      "id": "mxtdd8mjpkliq",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-18"
+    },
+    {
+      "title": "Las Vegas: how do you tell S14 from S19?",
+      "map": "Las Vegas.webp",
+      "body": "S14 and S19 are ~25 m apart and both look like a red-carpet hall with marble counters. Is there anything (a sign, a floor, which way the room opens) that tells them apart?",
+      "points": [
+        {
+          "x": 3093,
+          "y": 2320,
+          "label": "S14"
+        },
+        {
+          "x": 3094,
+          "y": 1946,
+          "label": "S19"
+        }
+      ],
+      "timestamps": [
+        {
+          "vod": "2026-12-07_twitch_2952256378.mp4",
+          "t": 2788,
+          "label": "lostboy Attack you linked to S14",
+          "id": "mxtdd8mjwzh6l"
+        },
+        {
+          "vod": "2026-12-10_twitch_2955123035.mp4",
+          "t": 3141,
+          "label": "luiboolin Attack you linked to S14",
+          "id": "mxtdd8mjgezuv"
+        }
+      ],
+      "id": "mxtdd8mj421cc",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-18"
+    },
+    {
+      "title": "SYS-HORIZON 1:01:41: the Attack is at S15 but its steal's Defend is at S9",
+      "map": "SYS-HORIZON.webp",
+      "body": "You linked the 1:01:41 Attack to the new S15. It ends in our steal at 1:02:40, and the Defend that starts there (the same box, now ours) is linked to S9, ~27 m away. Which is it: should the Defend move to S15, or was the Attack's box at S9? The Defend's own frames show the same blue-lit open stairwell as S15, and its prediction said the box was 'not S9's dark teal corridor', so I lean S15.",
+      "points": [
+        {
+          "x": 780.3,
+          "y": 1606.3,
+          "label": "S15 (new): the Attack"
+        },
+        {
+          "x": 1058.4,
+          "y": 1302.7,
+          "label": "S9: the 1:02:40 Defend"
+        },
+        {
+          "x": 777,
+          "y": 1736,
+          "label": "you: player 1:01:41"
+        }
+      ],
+      "timestamps": [
+        {
+          "vod": "2026-12-03_twitch_2948184012.mp4",
+          "t": 3701,
+          "label": "impieux SYS-HORIZON R2: Attack start",
+          "id": "mxtkv33dh9su1"
+        },
+        {
+          "vod": "2026-12-03_twitch_2948184012.mp4",
+          "t": 3760,
+          "label": "our steal / the Defend's start",
+          "id": "mxtkv33d0bxyy"
+        }
+      ],
+      "id": "mxtkv33d33fxv",
+      "answer": "you are correct. the defend needs to change to s15",
+      "status": "complete",
+      "created": "2026-12-18",
+      "answeredAt": "2026-12-18",
+      "resolution": "Relinked the 1:02:40 Defend to S15 (2026-12-18). The steal rule holds: the chain had copied the Defend's wrong S9 link."
+    },
+    {
+      "title": "SYS-HORIZON 3:16:05: is this Defend at S12, not S7?",
+      "map": "SYS-HORIZON.webp",
+      "body": "carnifexGG's 3:15:50 Attack (you linked it to S12) ends in our steal at 3:16:05. The Defend that starts there is predicted S7, but it should be the same box: S12. Is it?",
+      "points": [
+        {
+          "x": 3195,
+          "y": 2092,
+          "label": "S12: the Attack"
+        },
+        {
+          "x": 3302,
+          "y": 3138,
+          "label": "S7: the Defend's prediction"
+        }
+      ],
+      "timestamps": [
+        {
+          "vod": "2026-12-04_twitch_2948777350.mp4",
+          "t": 11765,
+          "label": "carnifexGG SYS-HORIZON R1: our steal / Defend start",
+          "id": "mxtl2lb9ccx88"
+        }
+      ],
+      "id": "mxtl2lb9co1p8",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-18"
+    },
+    {
+      "title": "SYS-HORIZON S15: is the grey cloud by the box a sculpture or smoke?",
+      "map": "SYS-HORIZON.webp",
+      "body": "At impieux 1:01:41 there's a grey cloud-like mass beside S15's box. If it's a fixed sculpture, it tells S15 apart from S9 (27 m away). Is it fixed?",
+      "points": [
+        {
+          "x": 780.3,
+          "y": 1606.3,
+          "label": "S15"
+        },
+        {
+          "x": 1058.4,
+          "y": 1302.7,
+          "label": "S9"
+        }
+      ],
+      "timestamps": [
+        {
+          "vod": "2026-12-03_twitch_2948184012.mp4",
+          "t": 3701,
+          "label": "impieux 1:01:41 at S15",
+          "id": "mxtl2lb9eqkds"
+        }
+      ],
+      "id": "mxtl2lb9apz88",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-18"
     }
   ]
 }

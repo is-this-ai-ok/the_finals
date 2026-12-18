@@ -1,0 +1,89 @@
+[
+ {
+  "t": 9399,
+  "station": "3",
+  "runner_up": "14",
+  "at": [
+   2474,
+   4377
+  ],
+  "target": "D CASHOUT $12000: the orange S44KA row's +$12,000 (the team that had just wiped us); the other active one, C (pink row, +$12,000), stayed 91-115 m off",
+  "player": {
+   "t": "2:37:05",
+   "x": 2139,
+   "y": 4228,
+   "facing": "NE (~60)",
+   "zone": "Campus north roofs, by the void strip east of Campus",
+   "anchor": "re-found view of the user's S3 photo from the same side: facing NE, sea just past the roof edge on the left, white stepped blocks ahead, the marker ahead-right below [you: Perzzon 7:06:36, (2139, 4228), S3 19 m at 62 deg; photo 2940202040_070636]",
+   "anchor_kind": "confirmed",
+   "independent_checks": []
+  },
+  "attempts": [
+   {
+    "t": "2:36:39",
+    "spawn_t": null,
+    "ends": "our steal (2:37:19)",
+    "saw_box": true
+   }
+  ],
+  "why": "Frames 2:36:19-2:37:25 (plus 1 s cuts; compass enlarged). Not-an-attack check: perzzon was dead and being revived until ~2:36:31, then ran straight to D and stole it at 2:37:19 (E STEAL at 2:37:12, CASHOUT STOLEN at 2:37:20): a real attack. Target: D 'CASHOUT $12000'. Route: revived in a purple-lit stairwell (D 23-27 m), a teal-lit room at 2:36:39 (facing ~240, D 40 m behind-right), then 2:36:44 on a salmon roof facing ~345 with D 44 m ahead and below over a dark void strip with a purple grid; 2:36:55-2:37:00 over pink-beige gravel roofs (the Campus look [you: Perzzon 7:06:36]). Placed at 2:37:05, facing ~60: the sea right past the roof edge on the left, white stepped blocks rising ahead, D ~24 m (blurred '24m') ahead-right at ~66 deg (+6 deg on screen, FOV ~125), below. That's the user's S3 photo view (facing NE, sea on the left, S3 19 m at 62 deg from (2139, 4228)), from the same side. at = 24 m x 15.3 at 66 deg from there = (2474, 4377): 2 m from S3. PASS (bearing within 4 deg of the user's 62; 24 vs 19 m, we were a few metres further back). Cross-check, the box itself (2:37:06-2:37:25): it lay on black stepped cubes on a dark purple-grid void floor; facing ~80 the open void grid and clouds (the edge) on the left (N), a pale wall ahead (E); at 2:37:25, facing ~S, a long straight dark void strip runs S from the box. That is the north end of the N-S void strip east of Campus, where S3 sits ('on top of walking platform' over the strip, sea to the N [you]). Runner-up S14 (2128, 4482), 22 m W of S3 inside the Campus NE block: from the 2:37:05 spot it is at ~358 deg, ~17 m, about 68 deg left of D's bearing, and a box in the open void strip isn't inside a Campus block. FAIL. Other icons near (S8, S13) are 50+ m off. Also the 2:37:19 Defend (our steal, unlinked, predicted S3 'guess') is this station. likely (near sure: box seen, view and marker match the user's S3 photo)"
+ },
+ {
+  "t": 9578,
+  "station": "2",
+  "runner_up": "9",
+  "at": [
+   2330,
+   1300
+  ],
+  "target": "two +$18,000 cashouts: B (our 2:39:09 box, stolen at 2:39:38 by the orange S44KA team, completed 2:41:19; linked S9) and A (the purple row's +$18,000, active from ~2:40). We went for A and fought at it last, so A's station is the pick and B's (S9) the runner-up",
+  "player": {
+   "t": "2:39:18",
+   "x": 1100,
+   "y": 1300,
+   "facing": "E (~81)",
+   "zone": "Library, south corridor (edge-grid glass on the right facing E)",
+   "anchor": "spectating GrittyGame 5 m from our B box, which the user linked to S9 [you: 2:39:09 Defend linked S9]",
+   "anchor_kind": "confirmed",
+   "independent_checks": []
+  },
+  "attempts": [
+   {
+    "t": "2:39:38",
+    "spawn_t": null,
+    "ends": "attack ended (the thief's B completed 2:41:19)",
+    "saw_box": false
+   }
+  ],
+  "why": "Frames 2:39:18-2:41:19 every 3-10 s. Not-an-attack check: perzzon was revived ~2:39:47, crossed the void strip on a THE FINALS jump pad (2:40:04, facing ~170 at the Library's white columned facade: A 82 m ahead-left, B 72 m ahead-right) and fought in the Library until killed ~2:40:46: a real attack. TARGET: the tag is 'after steal' (B, our stolen box, the chain gives S9), but from 2:40:11 we moved away from B (49 -> 74 -> 87 -> 100 m) and toward A (61 -> 25 -> ~10-20 m; 2:40:21-24 facing ~95 down a teal corridor with cubby shelves, A ahead, a teammate's revive by it, B 85-100 m behind). So the station is A's; S9 (B) is the runner-up. WHERE A IS: (1) 2:39:18, GrittyGame 5 m from B (= S9, linked) facing ~81 in the teal south corridor: A (grey then) 92 m almost dead ahead (~90 deg) -> (2466, 1303) at 15.3, (2309, 1303) at 13.6. (2) 2:40:28 (B 87 m ahead W, A 25 m behind E) and 2:40:41 (A 25 m ahead E, B 85 m behind): A and B ~100-110 m apart, roughly E-W. S2 is only 60 m E of S9 (915 units): FAIL by ~50 % in all three readings, too much for height. (3) Attack 3's frames (same cashout A, same window): A at the EAST end of the east block's south corridor (edge glass on the right facing E, a pink-lit room with big grid windows and stairs), the other end from the user's S2 view (facing W, S2 9 m ahead from (2109, 1266)). So A is ~20-30 m E of S2, at the east block's east end, at = (2330, 1300), 23 m from S2 (allowance 5 m + 20 % of 92 m = 23 m: on the edge). S5 (1632, 1600) is 49 m off, out. The jump-pad frame fits S2 (82 m at 143 deg vs S2 73 m at 146 deg from the W ring at ~(1358, 2215)), but that pad is my own map-image pick, not a user anchor. PICK: S2, because a box in an icon's building is that icon even 20-30 m off ('one icon per building' [you: 2026-12-16]), and the spot is in S2's corridor. But if the pink-lit east-end room is a separate structure, it's a new station ('none' at (2330, 1300)); I believe that's about as likely, so please check. I couldn't put both S9 and 'none' as the runner-up: S9 is the runner-up because it's the tagged bar's (the thief's) station. zone only"
+ },
+ {
+  "t": 9705,
+  "station": "2",
+  "runner_up": "none",
+  "at": [
+   2330,
+   1300
+  ],
+  "target": "A CASHOUT $18000, the purple row's +$18,000: the same cashout as 2:39:38's A (same letter and amount, inside its 130 s window from ~2:40)",
+  "player": {
+   "t": "2:41:45",
+   "x": 2150,
+   "y": 1280,
+   "facing": "E (~88)",
+   "zone": "Library east block, south corridor (edge-grid glass on the right facing E)",
+   "anchor": "the south corridor by look; the block (east, not S9's west twin) only from 2:39:38's geometry from the linked S9; the spot along the corridor is assumed",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "attempts": [
+   {
+    "t": "2:41:45",
+    "spawn_t": null,
+    "ends": "the match's finish (2:42:14)",
+    "saw_box": false
+   }
+  ],
+  "why": "Frames 2:41:25-2:42:14. Not-an-attack check: 29 s, we push straight at A (2? m at 2:41:45, 6 m at 2:41:55, 16 m up the stairs at 2:42:00) with gunfights ('DETECTED', kills): a real attack, cut off by the finish. Same cashout as the 2:39:38 Attack's A, so one station for both; 2:39:38's readings place it (A 92 m E of the linked S9, A-B 100-110 m apart; S2 only 60 m from S9, FAIL). This attempt adds the scene: facing ~88 down the dark teal south corridor with the edge-grid glass on the RIGHT and long tables, A ahead at the corridor's east end in a pink-lit room with big grid windows and stairs going up (2:41:55-2:42:00). The user's S2 view is the same corridor facing W (glass on the left), S2 9 m W of (2109, 1266) [you: Perzzon 7:04:01], so A is E of S2, ~20-30 m: at = (2330, 1300), 23 m from S2. The corridor repeats in the west block (S9), but A can't be there: B (= S9) was 85-100 m behind us. Pick S2 by 'one icon per building'; runner-up 'none' at (2330, 1300), a new station in the pink-lit east-end room, if the user counts that room apart from S2's corridor. zone only"
+ }
+]

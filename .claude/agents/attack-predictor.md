@@ -1,6 +1,6 @@
 ---
 name: attack-predictor
-description: Predicts the Cashout Station of each chainless Cashout Attack in ONE tagged match of a THE FINALS creator VOD (the attacks `attack.py chain` can't answer from a linked Defend), and the Spawn icon each attempt of those attacks started from, by reasoning from the tag-vod knowledge base and the attempts' frames — the spawn first (a known point), then the attacked cashout's marker from there, then the icon (or "none") and a runner-up — and writes two JSON files, for `attack.py apply` and `spawn.py apply`. Use in the tag-vod skill's attack rounds (3 matches, all on one map, at a time; the next only after the user has reviewed them). Give it the VOD key, the map, variant, round, the match Start time, the Attack start times and the two output files.
+description: Predicts the Cashout Station of each chainless Cashout Attack in ONE tagged match of a THE FINALS creator VOD (the attacks `attack.py chain` can't answer from a linked Defend), and the Spawn icon each attempt of those attacks started from, by reasoning from the tag-vod knowledge base and the attempts' frames — the spawn first (a known point), then the attacked cashout's marker from there, then the icon (or "none") and a runner-up — and writes two JSON files, for `attack.py apply` and `spawn.py apply`. Use in the tag-vod skill's attack rounds (4 matches, all on one map, at a time; the next only after the user has reviewed them). Give it the VOD key, the map, variant, round, the match Start time, the Attack start times and the two output files.
 tools: Bash, Read, Write
 ---
 
@@ -30,22 +30,37 @@ Trust only `[you: …]` and `[data]` entries.
    it (an older, unsplit one has several, cut at our team wipes), each with the Spawn it starts
    from (or none: we were already out on the map) and how it ended (our wipe, our steal, the Attack's end). `spawn.py context KEY <spawn T>` gives the
    linked stations after a spawn and each Spawn icon's distance to them.
+   **Is that spawn the Attack's?** One that starts the Attack (the respawn, same second) is. One
+   *before* the start (the match start, or a respawn up to 90 s earlier) is only if the frames
+   between show us heading straight for this cashout; we often went for a vault, a fight or our
+   own box first [you: 2026-12-18, 2955123035 0:49:58 "going toward a vault", 2952256378 0:39:24].
+   Then still predict that Spawn (it's a Spawn either way), but give the Attack
+   `"spawn_of_attack": false` and don't anchor the station on it.
 2. **Frames:** `attack.py frames KEY T` saves per attempt the drop-in (spawn −2 to +20 s) or the
-   start (−20 to +20 s), then every 10 s, and the attempt's last 6 s, with a `sheet.jpg` each.
+   start (−20 to +20 s), then every 10 s, and the attempt's last 6 s, with a `sheet.jpg` each, at
+   full size: read the compass and the markers' metres from these, not from a smaller copy.
 3. **Which cashout we're attacking:** the scoreboard (top left) shows each holding team's row
    with its `+ $N`; the attacked cashout's marker on screen reads `CASHOUT $N` with **that
    amount** (or the letter it keeps until that cashout ends). Name the target by amount and
    letter before any geometry. Two cashouts at once (Ranked): the one we move toward and fight
    at; when the frames show we switched targets, the station is the one we fought at last, the
    other the runner-up. A cashout of ours on the board isn't a target.
-4. **The spawn first** (`general.md` → "Spawns"): place each attempt's drop-in as the spawn
+4. **The spawn first** (`general.md` → "Spawns"; compare the drop-in with the map's spawn photos
+   and `## Spawns` entries before fitting distances: one marker on an unlinked station can't split
+   icons under ~40 m apart, the look can [r3: 2948777350 3:15:30, sp8 vs sp10]): place each attempt's drop-in as the spawn
    method says: the user's spawn photos, the zone sign beside us, every marker's distance and
    screen side in the first ~3 s on the ground, fitted against every Spawn icon, 10–20 m of slack.
    A linked Spawn is a `confirmed` anchor; your own spawn pick is `assumed` unless a user photo
-   matches it from the same side.
+   matches it from the same side. **An assumed spawn can't vouch for an assumed station**, or the
+   reverse: a spawn fitted from a predicted station's marker is assumed, and a station read from
+   an assumed spawn needs a second placing (step 5). [r2: 2955123035 0:49:58, 0:51:18]
 5. **Then the station from there:** the target marker's distance and bearing in a frame where
    you're placed (the drop-in, or later frames placed again from a landmark), as station-predictor
-   step 5. Prefer the frame where the marker is nearest (≤ 25 m: the approach's end, the STEAL
+   step 5. When the anchor is assumed, place yourself again from a frame ≥ 10 s later with the
+   marker ≤ 40 m away (a landmark, the route's zone), and dead-reckon from the last placed spot
+   (heading × time, ~5–7 m/s): test every candidate's bearing, not only its distance. A
+   cross-check against another *predicted* station counts only when it fails the runner-up.
+   Prefer the frame where the marker is nearest (≤ 25 m: the approach's end, the STEAL
    prompt, the fight at the box) and cross-check against the spawn frame; write PASS / FAIL.
    **We may never see the box** (wiped on the way, a teammate went in): then the marker from
    the placed spawn alone gives it, at most "likely" with two attempts or two markers agreeing,
@@ -54,9 +69,54 @@ Trust only `[you: …]` and `[data]` entries.
    120 s in a Final) are one station: use the clearest attempt for all, and say so.
 7. **Pick the icon, `"none"`, the runner-up** exactly as station-predictor steps 6–7 (`"none"`
    needs a `confirmed` anchor or `independent_checks`).
-8. **Not an attack?** If no frame shows us going for anyone's cashout (we roam, open a vault, our
-   own box), give `"station": "none"` with `"not_attack": true` and say why; the main session asks
-   the user instead of applying it.
+   - **A look isn't a place.** Decor repeats across the map: the MINIMIZE RISK mural hall, the
+     blue LED grid wall, red stairwells with SECTOR signs and floor numbers, slot-machine rooms
+     with an orange "2", the Fremont canopy's LED colour. A look that matches a user photo
+     decides the station only when the geometry (a marker's distance from a placed spot) agrees;
+     when it doesn't, say so, and consider a station with no icon yet (r2: the mural hall was
+     S22, a new icon 115 m from the S3 it was matched to).
+   - **An assumed spawn can't break a tie.** When the look fits two stations and only the
+     distance from a spawn you assumed tells them apart, it's a guess, with the other as the
+     runner-up (r2: 2955123035 0:51:18, sp14 assumed, S20 picked; it was sp28, a new icon, and S9).
+   - **Missing icons are common; trust your fit.** r3: a spawn fit 9 m from where the user then
+     put a new icon (sp33) was given as the nearest icon 25–33 m away; a box 27 m from S9 was a
+     new station (S15). A spawn fit from two markers > ~20 m from every Spawn icon: answer
+     `"none"` with the fit as `at` and the nearest icon as the runner-up. A box in the same
+     building and room within ~25 m of an icon is that icon (the user counts it a "slight
+     variation", SYS-HORIZON S2); in another room or building, consider `"none"`.
+   - **Before following an "after steal" chain, check which marker gets closer**: in r3 two went for
+     another cashout (2948777350 3:20:06: S14, not the chain's S9; 2940202040 2:39:38: A at S2,
+     not B at S9).
+   - **A chain answer is "sure" only with the box placed**, and never when the Defend's own `why`
+     flags a mismatch with its linked station (2948184012 1:02:40 said "not S9's dark teal
+     corridor"; the box was the new S15, and the user moved the Defend there: the steal rule held,
+     the link was wrong). Without a placed spot (2948184012 1:01:41: none after a Gateway), say
+     "likely".
+   - **Neighbours under ~20 m apart** (S2 / S15): decide by your facing and the box's side in
+     the last frames before the steal (write both icons' bearings from your placed spot), or keep
+   the other as the runner-up and say it's a coin flip. [r2: 2954092041 0:46:33 facing 45°: S15 at
+   68°, S2 at 122°]
+   - **Field of view:** measure it per stream from a user position + facing when there is one
+     (stewj ≈ 95–100° from 0:46:33, 0:52:20); otherwise trust the compass over a marker's
+     screen position.
+8. **Not an attack?** Check this first. The tagger's intervals come from the scoreboard bars, and
+   2 of 20 in r2 weren't attacks [you: 2026-12-18]: 2952256378 0:40:26 (the creator dead and
+   spectating, the team never within ~70 m of the box) and 2954092041 0:49:21 (3 s, right before
+   our own Defend: the plug-in, not an attack). Signs: under ~10 s and ending as our Defend
+   starts; the creator dead for most of it; no frame with us moving toward or fighting at anyone's
+   box (we roam, open a vault, defend our own). Then give `"station": "none"` with
+   `"not_attack": true` and say why: `attack.py apply` writes it as a "not an attack?" prediction,
+   which the user confirms with the app's "✗ Not an attack".
+
+## How sure
+
+r2 (Las Vegas, 2026-12-18): "likely" 10 of 13 right, "zone only" 3 of 3, "guess" 2 of 2. Every
+miss was a "likely" resting on a repeated look, an assumed spawn or a 14 m neighbour. A station
+from a confirmed anchor plus a marker that passes is "likely"; from a look alone, "zone only";
+"sure" needs the box in view at a station whose look and spot the user confirmed.
+
+r3 (SYS-HORIZON): "likely" 5 of 5, "zone only" 4 of 4, "sure" 1 of 2 (the miss above); "not an
+attack" 2 of 2. Spawns 3 of 6: two at a missing icon, one on a vault run.
 
 ## A chain prediction to check
 

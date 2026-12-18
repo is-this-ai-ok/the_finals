@@ -148,7 +148,7 @@ function finish(joined) {
   const inputs = ['-i', joined];
   // Joining the scenes delays the video by the AAC encoder delay (~21 ms, a frame once
   // re-encoded): start both streams at 0 so the picture stays on the voice.
-  const filters = [`[0:v]setpts=PTS-STARTPTS[base]`, `[0:a]asetpts=PTS-STARTPTS[clipa]`];
+  const filters = [`[0:v]setpts=PTS-STARTPTS[base]`, `[0:a]asetpts=PTS-STARTPTS,apad=whole_dur=${dur}[clipa]`]; // padded: the mix lasts as long as its first input, and the joined clip audio can end ~0.5 s early
   const mix = ['[clipa]'];
   let video = '[base]';
 
@@ -335,9 +335,9 @@ async function cards() {
   for (const [i, s] of spec.scenes.entries()) {
     const h = spec.headers?.[s.header || (s.type === 'clip' ? 'clip' : 'map')] || {};
     const logo = h.logo && 'file://' + path.join(ROOT, h.logo);
-    const people = s.type === 'card' ? `<div class="people">${(s.people || []).map((p) => `<div class="person">
+    const people = s.type === 'card' ? `<div class="people"><div class="stack">${(s.people || []).map((p) => `<div class="person">
   ${p.logo ? `<img src="file://${path.join(ROOT, p.logo)}"${p.round ? ' class="round"' : ''}>` : ''}
-  <div><div class="text">${esc(p.text)}</div>${p.sub ? `<div class="sub">${esc(p.sub)}</div>` : ''}</div></div>`).join('')}</div>` : '';
+  <div><div class="text">${esc(p.text)}</div>${p.sub ? `<div class="sub">${esc(p.sub)}</div>` : ''}</div></div>`).join('')}</div></div>` : '';
     const html = `<!doctype html><html><head><style>
   html, body { margin: 0; width: ${W}px; height: ${H}px; overflow: hidden; background: ${BG}; }
   .top { position: absolute; left: 64px; right: 64px; top: ${compact ? HEADER_TOP : 152}px; height: ${compact ? 282 - 152 - 6 : BAND.top - 152 - 14}px;
@@ -347,8 +347,9 @@ async function cards() {
   .top img.round { border-radius: 50%; }
   .text { font-size: ${compact ? 46 : 76}px; line-height: 0.95; white-space: nowrap; }
   .sub { font-size: ${compact ? 28 : 38}px; color: #f5c518; margin-top: ${compact ? 4 : 8}px; white-space: nowrap; text-transform: none; }
-  .people { position: absolute; left: 90px; right: 90px; top: ${ST.peopleBox(spec).top}px; height: ${ST.peopleBox(spec).h}px; display: flex; flex-direction: column; justify-content: center; gap: 70px;
+  .people { position: absolute; left: 90px; right: 90px; top: ${ST.peopleBox(spec).top}px; height: ${ST.peopleBox(spec).h}px; display: flex; align-items: center; justify-content: center;
     color: #fff; font-family: 'Avenir Next Condensed'; font-weight: 800; font-style: italic; text-transform: uppercase; }
+  .stack { display: flex; flex-direction: column; gap: 70px; } /* logos above one another, left-aligned, the block centred */
   .person { display: flex; align-items: center; gap: 40px; }
   .person img { width: 220px; height: 220px; object-fit: contain; flex: none; }
   .person img.round { border-radius: 50%; }

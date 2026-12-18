@@ -123,8 +123,8 @@
 1:11:43 Team Opened Vault
 1:12:01 Team Started Cashout
 1:12:01 Cashout Defend
-1:12:19 Cashout Attack
 1:12:21 Our Team Wiped
+1:12:47 Cashout Attack
 1:12:47 Spawn
 1:14:10 Team Stole a Cashout
 1:14:10 Cashout Defend
@@ -132,7 +132,7 @@
 1:16:10 Start
 1:16:12 Spawn
 1:17:18 Our Team Wiped
-1:17:36 Cashout Attack
+1:17:44 Cashout Attack
 1:17:44 Spawn
 1:18:15 Team Stole a Cashout
 1:18:15 Cashout Defend
@@ -140,6 +140,7 @@
 1:20:25 Cashout Attack
 1:21:20 Our Team Wiped
 1:21:45 Spawn
+1:21:45 Cashout Attack
 1:23:10 Cashout Attack
 1:24:04 Team Stole a Cashout
 1:24:04 Cashout Defend
@@ -150,7 +151,7 @@
 1:30:07 Team Started Cashout
 1:30:07 Cashout Defend
 1:31:15 Our Team Wiped
-1:31:15 Cashout Attack
+1:31:40 Cashout Attack
 1:31:40 Spawn
 1:32:07 Team Stole a Cashout
 1:32:07 Cashout Defend
@@ -167,7 +168,7 @@
 1:49:16 Cashout Defend
 1:50:04 Enemy Team Wiped
 1:51:01 Our Team Wiped
-1:51:16 Cashout Attack
+1:51:27 Cashout Attack
 1:51:27 Spawn
 1:52:01 Enemy Team Wiped
 1:52:14 Team Opened Vault
@@ -184,7 +185,9 @@
 2:00:27 Cashout Attack
 2:00:36 Our Team Wiped
 2:01:01 Spawn
+2:01:01 Cashout Attack
 2:01:26 Spawn
+2:01:26 Cashout Attack
 2:01:58 Cashout Defend
 2:02:37 Cashout Complete
 2:02:53 Enemy Team Wiped
@@ -199,6 +202,7 @@
 2:12:03 Cashout Attack
 2:13:22 Our Team Wiped
 2:13:47 Spawn
+2:13:47 Cashout Attack
 2:14:55 Team Started Cashout
 2:14:55 Cashout Defend
 2:16:22 Cashout Attack
@@ -216,7 +220,7 @@
 2:25:19 Team Stole a Cashout
 2:25:19 Cashout Defend
 2:25:37 Our Team Wiped
-2:25:50 Cashout Attack
+2:26:03 Cashout Attack
 2:26:03 Spawn
 2:26:38 Our Team Wiped
 2:27:05 Spawn
@@ -292,7 +296,7 @@
 3:13:22 Team Stole a Cashout
 3:13:22 Cashout Defend
 3:13:44 Our Team Wiped
-3:13:55 Cashout Attack
+3:14:10 Cashout Attack
 3:14:10 Spawn
 3:14:59 Cashout Attack
 3:17:25 Enemy Team Wiped
@@ -321,7 +325,7 @@
 3:46:02 Team Opened Vault
 3:46:19 Cashout Defend
 3:46:41 Our Team Wiped
-3:46:50 Cashout Attack
+3:47:07 Cashout Attack
 3:47:07 Spawn
 3:48:15 Team Stole a Cashout
 3:48:15 Cashout Defend
@@ -329,11 +333,11 @@
 3:48:51 Enemy Team Wiped
 3:49:11 Team Opened Vault
 3:50:15 Our Team Wiped
-3:50:19 Cashout Attack
+3:50:40 Cashout Attack
 3:50:40 Spawn
 3:52:52 Cashout Attack
 3:54:22 Our Team Wiped
-3:54:30 Cashout Attack
+3:54:48 Cashout Attack
 3:54:48 Spawn
 3:55:15 Finish
 3:58:59 Start
@@ -357,7 +361,7 @@
 4:10:27 Start
 4:10:27 Spawn
 4:11:15 Our Team Wiped
-4:11:36 Cashout Attack
+4:11:41 Cashout Attack
 4:11:41 Spawn
 4:12:40 Team Stole a Cashout
 4:12:40 Enemy Team Wiped
@@ -380,7 +384,7 @@
 4:22:21 Team Started Cashout
 4:22:21 Cashout Defend
 4:22:39 Our Team Wiped
-4:22:48 Cashout Attack
+4:23:04 Cashout Attack
 4:23:04 Spawn
 4:24:16 Enemy Team Wiped
 4:24:20 Team Stole a Cashout
@@ -390,8 +394,10 @@
 4:25:54 Cashout Attack
 4:26:04 Our Team Wiped
 4:26:23 Spawn
+4:26:23 Cashout Attack
 4:27:16 Our Team Wiped
 4:27:40 Spawn
+4:27:40 Cashout Attack
 4:28:43 Team Opened Vault
 4:29:35 Team Started Cashout
 4:29:35 Cashout Defend
@@ -416,7 +422,7 @@
 4:47:17 Start
 4:47:17 Spawn
 4:48:33 Our Team Wiped
-4:48:47 Cashout Attack
+4:48:59 Cashout Attack
 4:48:59 Spawn
 4:50:08 Team Stole a Cashout
 4:50:08 Cashout Defend
@@ -546,6 +552,7 @@
 6:13:54 Cashout Attack
 6:14:11 Our Team Wiped
 6:14:37 Spawn
+6:14:37 Cashout Attack
 6:15:25 Our Team Wiped
 6:15:51 Spawn
 6:16:14 Team Opened Vault
@@ -562,8 +569,8 @@
 6:24:00 Enemy Team Wiped
 6:24:14 Team Started Cashout
 6:24:14 Cashout Defend
-6:25:27 Cashout Attack
 6:25:28 Our Team Wiped
+6:25:54 Cashout Attack
 6:25:54 Spawn
 6:26:36 Our Team Wiped
 6:27:01 Spawn
@@ -644,7 +651,7 @@
 7:04:28 Team Started Cashout
 7:04:28 Cashout Defend
 7:04:53 Our Team Wiped
-7:04:59 Cashout Attack
+7:05:18 Cashout Attack
 7:05:18 Spawn
 7:05:24 Enemy (Attack): Shooting from high ground in spawn location
 7:06:17 Our Team Wiped

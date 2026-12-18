@@ -219,7 +219,7 @@ set / apply / report / evidence` (`knowledge/README.md` → "Spawns"). **One mat
 `⚔ evaluated / made`): `attack.py split KEY` once after every merge or update (one Attack per
 attempt: our team wipe ends one, the respawn starts the next; the user's rule, 2026-12-17), then
 `attack.py chain` (from the Defends the user linked; rerun after
-every Defend review), then the chainless ones in rounds of 3 matches on one map with
+every Defend review), then rounds of 4 matches on one map (the user, 2026-12-18) with
 `attack-predictor` agents, which also predict each attempt's spawn (`knowledge/README.md` →
 "Attacks"). The user's priorities: the station, then the spawn.
 

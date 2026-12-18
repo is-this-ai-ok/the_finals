@@ -73,6 +73,7 @@
 0:45:12 Cashout Attack
 0:45:57 Our Team Wiped
 0:46:22 Spawn
+0:46:22 Cashout Attack
 0:46:41 Enemy Team Wiped
 0:46:42 Finish
 0:48:24 Start
@@ -127,7 +128,7 @@
 1:21:37 Spawn
 1:22:22 Team Opened Vault
 1:23:08 Our Team Wiped
-1:23:27 Cashout Attack
+1:23:32 Cashout Attack
 1:23:32 Spawn
 1:24:11 Team Stole a Cashout
 1:24:11 Cashout Defend
@@ -166,11 +167,13 @@
 1:38:23 Cashout Attack
 1:39:29 Our Team Wiped
 1:39:51 Spawn
+1:39:51 Cashout Attack
 1:42:03 Our Team Wiped
-1:42:16 Cashout Attack
+1:42:23 Cashout Attack
 1:42:23 Spawn
 1:43:43 Our Team Wiped
 1:44:08 Spawn
+1:44:08 Cashout Attack
 1:44:13 Finish
 1:49:34 Start
 1:49:34 Spawn
@@ -202,7 +205,7 @@
 2:01:35 Spawn
 2:01:48 Team Opened Vault
 2:02:37 Our Team Wiped
-2:02:57 Cashout Attack
+2:03:02 Cashout Attack
 2:03:02 Spawn
 2:04:27 Enemy Team Wiped
 2:04:32 Team Stole a Cashout
@@ -244,13 +247,13 @@
 2:36:31 Cashout Attack
 2:37:20 Enemy Team Wiped
 2:38:05 Our Team Wiped
-2:38:18 Cashout Attack
+2:38:30 Cashout Attack
 2:38:30 Spawn
 2:40:06 Cashout Attack
 2:40:24 Enemy Team Wiped
 2:40:43 Team Opened Vault
 2:41:21 Our Team Wiped
-2:41:32 Cashout Attack
+2:41:46 Cashout Attack
 2:41:46 Spawn
 2:43:42 Finish
 2:53:37 Start
@@ -301,15 +304,15 @@
 3:17:37 Team Stole a Cashout
 3:17:37 Cashout Defend
 3:18:38 Cashout Complete
-3:20:15 Cashout Attack
 3:20:17 Our Team Wiped
+3:20:42 Cashout Attack
 3:20:42 Spawn
 3:22:25 Enemy Team Wiped
 3:22:42 Team Opened Vault
 3:23:00 Team Started Cashout
 3:23:00 Cashout Defend
 3:23:36 Our Team Wiped
-3:23:43 Cashout Attack
+3:24:01 Cashout Attack
 3:24:01 Spawn
 3:24:43 Enemy Team Wiped
 3:24:55 Team Stole a Cashout
@@ -329,7 +332,7 @@
 3:34:28 Team Stole a Cashout
 3:34:33 Enemy Team Wiped
 3:34:34 Our Team Wiped
-3:34:42 Cashout Attack
+3:34:59 Cashout Attack
 3:34:59 Spawn
 3:35:46 Our Team Wiped
 3:36:12 Spawn
@@ -349,6 +352,7 @@
 3:44:42 Cashout Attack
 3:45:15 Our Team Wiped
 3:45:41 Spawn
+3:45:41 Cashout Attack
 3:48:39 Cashout Defend
 3:48:39 Team Started Cashout
 3:49:46 Enemy Team Wiped

@@ -1,0 +1,6 @@
+[
+  {"t": "1:17:44", "spawn": "22", "runner_up": "24", "at": [498, 3984],
+   "why": "Team-wipe respawn. 1:17:46 on the ground facing ~170 beside an ENGIMO wall ('MO'), palms and the LAS VEGAS STADIUM stand ahead: B 77 m at ~130 (FOV ~130), A (orange) ~145-150 m at ~140. By 1:17:49 we're on Zaraby's west teal roof (the user's 1:06:44 view, ~(420, 3760)). Fit to B's station (S20, which spawn.py context showed linked): sp22 79 m at 135 (fits), sp24 92 m at 122 (15 m long, inside the 10-20 m slack), sp20 68 m at 148, sp21 54 m at 91 (fails). Both sp22 and sp24 are ~16 m from the 1:17:49 roof spot. No Las Vegas spawn photos. Likely (sp22 by distance; sp24 close)."},
+  {"t": "1:21:45", "spawn": "26", "runner_up": "4", "at": [135, 2094],
+   "why": "Team-wipe respawn. 1:21:47 running S (~166) on a street between a tall concrete wall (left, E) and boundary hotel towers with OZE banners (right, W): Argon's west-edge street. D 81 m ahead at 1:21:45, 70 m at ~131 at 1:21:47, 52 m dead ahead at 1:21:50 (facing ~117) at a door E into Argon. D's station isn't linked (predicted S12): sp26 -> S12 83 m at 127 (fits); sp4 -> S12 103 m (27 % long) and sp4 -> S1 89 m at 143 would need a ~48 m run in 5 s to the door (too fast); sp23 would put D off the map S. Rests on an unlinked station: guess."}
+]

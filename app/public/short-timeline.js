@@ -217,10 +217,11 @@
         color: a.color,
         // `cross`: true, or [start, end] s to pop the X in.
         crossK: Array.isArray(a.cross) ? ease((t - a.cross[0]) / (a.cross[1] - a.cross[0])) : a.cross ? 1 : 0,
+        z: a.draw?.[0], // drawing order: a later mark covers the earlier ones
       })),
-      rings: (s.rings || []).map((r) => ({ ...r, p: r.draw ? ease((t - r.draw[0]) / (r.draw[1] - r.draw[0])) : 1 })),
-      cones: (s.cones || []).map((c) => ({ ...c, p: c.draw ? ease((t - c.draw[0]) / (c.draw[1] - c.draw[0])) : 1 })),
-      shapes: (s.shapes || []).map((x) => ({ ...x, p: x.draw ? ease((t - x.draw[0]) / (x.draw[1] - x.draw[0])) : 1 })),
+      rings: (s.rings || []).map((r) => ({ ...r, p: r.draw ? ease((t - r.draw[0]) / (r.draw[1] - r.draw[0])) : 1, z: r.draw?.[0] })),
+      cones: (s.cones || []).map((c) => ({ ...c, p: c.draw ? ease((t - c.draw[0]) / (c.draw[1] - c.draw[0])) : 1, z: c.draw?.[0] })),
+      shapes: (s.shapes || []).map((x) => ({ ...x, p: x.draw ? ease((t - x.draw[0]) / (x.draw[1] - x.draw[0])) : 1, z: x.draw?.[0] })),
     };
   }
 

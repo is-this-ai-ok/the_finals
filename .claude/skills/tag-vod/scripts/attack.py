@@ -41,7 +41,8 @@ frames: per attempt, the drop-in (spawn -2 to +20 s every 2 s) or the Attack's s
   sheet per attempt, in DIR (default /tmp/tag-vod/attack-frames/<vod>/<HHMMSS>/).
 set / apply: Claude's prediction on the Attack at T, as station.py's (STATION "14" or "none",
   --runner-up, --at the station's estimated grid x,y; apply takes [{"t", "station", "runner_up",
-  "at", "player", "why"}, ...] files). A chain prediction is replaced; a linked Attack is refused.
+  "at", "player", "why", "not_attack"}, ...] files; not_attack: predicted { notAttack: true }, for
+  the app's "✗ Not an attack"). A chain prediction is replaced; a linked Attack is refused.
 """
 import argparse, collections, json, math, os, subprocess, sys, time
 
@@ -57,6 +58,11 @@ MIN_PART = 5  # s: `split` drops shorter attempts
 
 def is_spawn(x):
     return (x.get('text') or '').strip().lower() == 'spawn' and not x.get('tag')
+
+
+def not_attack(x):
+    """The user's verdict in VOD Review: this interval isn't a Cashout Attack (the tagging was wrong)."""
+    return x.get('verdict') == 'not_attack'
 
 
 def station_link(x, stations):
@@ -173,7 +179,7 @@ def cmd_chain(keys, dry):
     for key in keys_of(data, keys):
         ts = sorted(data['vods'][key].get('timestamps', []), key=lambda x: x['t'])
         for a in ts:
-            if a.get('tag') != 'cashout_attack' or a.get('link'):
+            if a.get('tag') != 'cashout_attack' or a.get('link') or not_attack(a):
                 continue
             old = a.get('predicted') or {}
             if old and not old.get('chain'):
@@ -224,7 +230,7 @@ def cmd_todo(key, only_map):
     for a in ts:
         if a.get('text') == 'Start':
             start = a
-        if a.get('tag') != 'cashout_attack' or a.get('link'):
+        if a.get('tag') != 'cashout_attack' or a.get('link') or not_attack(a):
             continue
         check = needs_check(a)
         if (a.get('predicted') or {}).get('by') == 'claude' and not check:
@@ -337,21 +343,24 @@ def cmd_frames(key, t, out):
         d = os.path.join(out, f'attempt{i}')
         os.makedirs(d, exist_ok=True)
         for j, x in enumerate(times):
-            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{x:.2f}', '-i', video, '-frames:v', '1', '-vf', 'scale=960:-2',
-                            '-q:v', '4', os.path.join(d, f'{j:02d}_{hms(x).replace(":", "")}.jpg')], check=False)
+            # Full size: at 960 px the compass and the markers' metres misread (r2, 2026-12-18: 77 m read as 27).
+            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{x:.2f}', '-i', video, '-frames:v', '1',
+                            '-q:v', '3', os.path.join(d, f'{j:02d}_{hms(x).replace(":", "")}.jpg')], check=False)
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-pattern_type', 'glob', '-i', os.path.join(d, '[0-9][0-9]_*.jpg'),
                         '-vf', 'scale=400:-2,tile=6x4', '-frames:v', '1', os.path.join(d, 'sheet.jpg')], check=False)
         print(f'{d}: attempt {i} {hms(t0)}–{hms(t1)} from {spawn_name(data, s)}, ends: {how}')
         print('  frames: ' + ' '.join(hms(x) for x in times))
 
 
-def cmd_set(key, t, station, why, data=None, runner_up=None, at=None):
+def cmd_set(key, t, station, why, data=None, runner_up=None, at=None, is_not_attack=False):
     write = data is None
     data = data or vodlib.load_data()
     v = data['vods'][key]
     a = attack_at(v, secs(t))
     if a.get('link'):
         sys.exit('that Attack is linked already')
+    if not_attack(a):
+        sys.exit('the user marked it as not a Cashout Attack')
     start = None
     for x in sorted(v['timestamps'], key=lambda x: x['t']):
         if x['t'] > a['t']:
@@ -359,6 +368,14 @@ def cmd_set(key, t, station, why, data=None, runner_up=None, at=None):
         if x.get('text') == 'Start':
             start = x
     m_id = map_of(a, start)
+    if is_not_attack:
+        # The predictor thinks it isn't an attack: shown in the app for the user's "✗ Not an attack".
+        a['predicted'] = {'map': m_id, 'poi': None, 'why': why, 'by': 'claude', 'made': int(time.time() * 1000),
+                          'notAttack': True}
+        print(f'{hms(a["t"])} {map_label(m_id)} -> not an attack?')
+        if write:
+            vodlib.write_data(data)
+        return
     stations = station_index(data)
     on_map = {n.split()[-1]: pid for pid, (m, n) in stations.items() if m == m_id}
 
@@ -399,11 +416,9 @@ def cmd_apply(key, files, dry=False):
     n = 0
     for f in files:
         for x in json.load(open(f)):
-            if x.get('not_attack'):
-                print(f'{x["t"]}: skipped (the predictor says it isn\'t an attack: ask the user) {x.get("why", "")}')
-                continue
             try:
-                cmd_set(key, x['t'], x.get('station', 'none'), x['why'], data, x.get('runner_up'), x.get('at'))
+                cmd_set(key, x['t'], x.get('station', 'none'), x['why'], data, x.get('runner_up'), x.get('at'),
+                        bool(x.get('not_attack')))
                 n += 1
             except SystemExit as e:
                 print(f'{x["t"]}: skipped ({e})')
