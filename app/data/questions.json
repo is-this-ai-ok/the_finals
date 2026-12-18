@@ -764,6 +764,762 @@
       "answer": "",
       "status": "open",
       "created": "2026-12-16"
+    },
+    {
+      "title": "Galaxy: a new station on Cosmo Physique's wooden mezzanine?",
+      "body": "EkaZo's second Defend in FR4 (private Final Round lobby). The box was on an indoor wooden mezzanine with a curved teal rail, about 15–20 m WNW of the main lobby (the one with \"PHYSIQUE\" over the round desk). From the dome's north steps the marker read 43 m. The nearest icon is S15, about 21 m away, and the predictor thinks it's really a station with no icon yet. Is it S15, or a new station?",
+      "map": "Galaxy Estates.webp",
+      "points": [
+        {
+          "x": 2900,
+          "y": 2730,
+          "label": "the box, from the marker readings"
+        }
+      ],
+      "timestamps": [
+        {
+          "vod": "2026-12-17_yt_MAeoUOidm14",
+          "t": 3333,
+          "label": "EkaZo FR4: Defend starts",
+          "id": "mxrujmirq9sew"
+        }
+      ],
+      "predictions": [
+        {
+          "vod": "2026-12-17_yt_MAeoUOidm14",
+          "t": 3333
+        }
+      ],
+      "id": "mxrujmirpzw5a",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-17"
+    },
+    {
+      "title": "Kyoto: a station by the big red THE FINALS wall in Residential?",
+      "body": "EkaZo FR5's second Defend. After vault 2 in the big temple hall they jumped onto a roof facing W, with the marker 33 m ahead, and planted the box by a big red THE FINALS wall at ground level. No Standard Issue icon is near it: S2 is about 52 m north. Is this a station with no icon yet, and where exactly is it? Your Perzzon 7:57:59 photo may show the same wall.",
+      "map": "Kyoto.webp",
+      "points": [
+        {
+          "x": 775,
+          "y": 858,
+          "label": "the box, from the marker readings"
+        },
+        {
+          "x": 877,
+          "y": 852,
+          "label": "your temple hall-roof spot"
+        }
+      ],
+      "timestamps": [
+        {
+          "vod": "2026-12-17_yt_MAeoUOidm14",
+          "t": 3948,
+          "label": "EkaZo FR5: Defend starts",
+          "id": "mxrujmirpy4xg"
+        }
+      ],
+      "predictions": [
+        {
+          "vod": "2026-12-17_yt_MAeoUOidm14",
+          "t": 3948
+        }
+      ],
+      "id": "mxrujmircon6o",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-17"
+    },
+    {
+      "title": "Bernal: S2 or S9 for the VAIIYA roof box?",
+      "body": "EkaZo FR1's only Defend. A teammate planted it, and EkaZo followed the marker through the VAIIYA building (white walls, green beams, \"Real Fruit\" prints) to its flat wet roof with two tripod lights and a green THE FINALS container; the box was 2 m away at 0:26:42. S2 and S9 are only 9 m apart, and the predictor picked S9 only because its entry mentions a roof. Which one is it?",
+      "map": "Bernal.webp",
+      "points": [
+        {
+          "x": 2215,
+          "y": 1563,
+          "label": "the box (worked back from S2/S9)"
+        }
+      ],
+      "timestamps": [
+        {
+          "vod": "2026-12-17_yt_MAeoUOidm14",
+          "t": 1602,
+          "label": "EkaZo FR1: the box on the VAIIYA roof",
+          "id": "mxrujmirtxvcr"
+        }
+      ],
+      "predictions": [
+        {
+          "vod": "2026-12-17_yt_MAeoUOidm14",
+          "t": 1590
+        }
+      ],
+      "id": "mxrujmir6ekd8",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-17"
+    },
+    {
+      "title": "Fortune: which way does the jump pad at (1503, 4397) face?",
+      "body": "EkaZo FR3's first two Defends (one cashout) come down to S2 vs S13, and that depends on which jump pad EkaZo used at 0:40:47. Is the pad you placed at (1503, 4397) on an upper-floor balcony facing south? If so it's S2; if the pad was one on Sector 6's south edge, it's S13. Also: is the line on the map from Sector 4's NE corner to Sector 5 a jump-pad launch?",
+      "map": "Fortune Stadium.webp",
+      "points": [
+        {
+          "x": 1503,
+          "y": 4397,
+          "label": "your jump pad"
+        },
+        {
+          "x": 1840,
+          "y": 4734,
+          "label": "predicted box (S2)"
+        },
+        {
+          "x": 1507,
+          "y": 4082,
+          "label": "pad-like mark, Sector 6 S edge"
+        },
+        {
+          "x": 814,
+          "y": 2545,
+          "label": "launch line start (Sector 4)"
+        },
+        {
+          "x": 1376,
+          "y": 3296,
+          "label": "launch line end (Sector 5)"
+        }
+      ],
+      "timestamps": [
+        {
+          "vod": "2026-12-17_yt_MAeoUOidm14",
+          "t": 2447,
+          "label": "EkaZo FR3: on the jump pad",
+          "id": "mxrujmirzhvpd"
+        },
+        {
+          "vod": "2026-12-17_yt_MAeoUOidm14",
+          "t": 2331,
+          "label": "EkaZo FR3: Defend 1 starts",
+          "id": "mxrujmirmirjl"
+        }
+      ],
+      "predictions": [
+        {
+          "vod": "2026-12-17_yt_MAeoUOidm14",
+          "t": 2331
+        },
+        {
+          "vod": "2026-12-17_yt_MAeoUOidm14",
+          "t": 2429
+        }
+      ],
+      "id": "mxrujmir2ppkl",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-17"
+    },
+    {
+      "id": "mxrvao2yk022s",
+      "title": "LostBoy Fortune R2 4:00:58: is this a Cashout Attack?",
+      "body": "The tagger made 4:00:58–4:01:04 a Cashout Attack (2+ other bars). Claude's frames: we respawn on Sector 6's court with A (purple, 127 m) and B (the box we lost, 197 m) both behind us, and run WSW to a vault; purple's A completes. Claude thinks it isn't an attack (so there's no station to predict). If it is one, which station? Claude's runner-up is S7 (the 4:01:54 attack on C). Delete the Attack if it isn't one, or link it.",
+      "map": "Fortune Stadium.webp",
+      "timestamps": [
+        {
+          "id": "mxrvao2y9ki7l",
+          "vod": "2026-12-07_twitch_2952256378.mp4",
+          "t": 14456,
+          "label": "the respawn on Sector 6"
+        },
+        {
+          "id": "mxrvao2yn0otf",
+          "vod": "2026-12-07_twitch_2952256378.mp4",
+          "t": 14472,
+          "label": "running to the vault, C ahead"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": 1797530579818
+    },
+    {
+      "title": "Monaco (Duck and Cover): a Park station with no icon?",
+      "body": "uni_ T3R1, second Defend. UNI plugged the box in himself, outdoors among trees beside a road. Two later frames agree marker D was about 51 m behind him, SE of the construction yard's SE edge, which puts the box in the Park's north part, near the Park vault. S8 would be only ~10 m away (less than the marker read), S22 (under the raised road) is 50° off, S17 is indoors and S2 ~120 m away. Is this a station with no icon yet?",
+      "map": "Monaco.webp",
+      "points": [
+        {
+          "x": 4060,
+          "y": 1170,
+          "label": "the box, from the marker readings"
+        }
+      ],
+      "timestamps": [
+        {
+          "vod": "2026-12-12_twitch_2956764963.mp4",
+          "t": 4213,
+          "label": "uni_ T3R1: UNI plugs in",
+          "id": "mxrz3yspj3s3i"
+        },
+        {
+          "vod": "2026-12-12_twitch_2956764963.mp4",
+          "t": 4220,
+          "label": "marker D behind, ~51 m",
+          "id": "mxrz3ysp8rogo"
+        },
+        {
+          "vod": "2026-12-12_twitch_2956764963.mp4",
+          "t": 4240,
+          "label": "second reading",
+          "id": "mxrz3ysphf15j"
+        }
+      ],
+      "predictions": [
+        {
+          "vod": "2026-12-12_twitch_2956764963.mp4",
+          "t": 4213
+        }
+      ],
+      "id": "mxrz3yspzsezj",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-17"
+    },
+    {
+      "title": "Fortune: a station in the glass block north of the Sector 5 jump pad?",
+      "body": "uni_ T6R2, last Defend. From your Sector 5 north jump pad (1906, 3632) the marker read about 47–55 m at ~351°, inside an upper-floor window of the glass block north of the pad. After the jump UNI crashed through the glass into a white ISEUL-T hall with the box 17 m to his left. S13 is 18 m from that spot and 20° off, S2 is 66 m from the pad (reading 47 m), S9 is 31° off. Is this a station with no icon yet on Sector 6's south side?",
+      "map": "Fortune Stadium.webp",
+      "points": [
+        {
+          "x": 1786,
+          "y": 4392,
+          "label": "the box, from the marker readings"
+        },
+        {
+          "x": 1906,
+          "y": 3632,
+          "label": "your Sector 5 north jump pad"
+        }
+      ],
+      "timestamps": [
+        {
+          "vod": "2026-12-12_twitch_2956764963.mp4",
+          "t": 11464,
+          "label": "uni_ T6R2: on the jump pad, marker ~47–55 m",
+          "id": "mxrz3yspntf70"
+        },
+        {
+          "vod": "2026-12-12_twitch_2956764963.mp4",
+          "t": 11473,
+          "label": "through the glass, box 17 m left",
+          "id": "mxrz3yspsx670"
+        }
+      ],
+      "predictions": [
+        {
+          "vod": "2026-12-12_twitch_2956764963.mp4",
+          "t": 11427
+        }
+      ],
+      "id": "mxrz3yspy6fou",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-17"
+    },
+    {
+      "title": "Kyoto: a ground station inside the big temple hall?",
+      "body": "uni_ T5R1, third Defend (Suspended Structures). A teammate plugged in while UNI was dead; the box was stolen at 2:26:22. The A marker, the pagoda's direction and B put the box inside the big temple hall NE of the pagoda, at floor level (21 m below the gallery at 2:28:00, 12 m at eye height at 2:28:09). The predictor picked S12 (the hanging frames above the hall, ~27 m away and ~69° off) only because the rules required an icon. Is there a ground station in the hall, or did S12's frames fall into it? (EkaZo's Kyoto question about the red THE FINALS wall is nearby.)",
+      "map": "Kyoto.webp",
+      "points": [
+        {
+          "x": 895,
+          "y": 840,
+          "label": "the box, from the markers"
+        }
+      ],
+      "timestamps": [
+        {
+          "vod": "2026-12-12_twitch_2956764963.mp4",
+          "t": 8766,
+          "label": "uni_ T5R1: Defend starts",
+          "id": "mxrz3ysp254m1"
+        },
+        {
+          "vod": "2026-12-12_twitch_2956764963.mp4",
+          "t": 8880,
+          "label": "from the gallery, box 21 m below",
+          "id": "mxrz3yspbhiu3"
+        },
+        {
+          "vod": "2026-12-12_twitch_2956764963.mp4",
+          "t": 8889,
+          "label": "box 12 m at eye height",
+          "id": "mxrz3ysprs1xt"
+        }
+      ],
+      "predictions": [
+        {
+          "vod": "2026-12-12_twitch_2956764963.mp4",
+          "t": 8765
+        }
+      ],
+      "id": "mxrz3ysp450mu",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-17"
+    },
+    {
+      "id": "mxs7vkxu1u35o",
+      "title": "Fortune: Attack at S19, but the steal right after it at S7?",
+      "body": "aztracttv's Attack 1:09:31–1:10:10 ends with our Team Stole a Cashout at 1:10:10, and you linked the Defend that starts there to S7 (1434, 3611), but the Attack to S19 (1894, 3398), about 35 m away, with us at (2010, 3313) facing NW. There was no team wipe of ours in between, so I'd expect the station we stole to be the one we attacked. Is one of the two links wrong, or did we attack S19's cashout and then steal S7's?",
+      "map": "Fortune Stadium.webp",
+      "points": [
+        {
+          "x": 1434,
+          "y": 3611,
+          "label": "S7 (the steal Defend you linked)"
+        },
+        {
+          "x": 1894,
+          "y": 3398,
+          "label": "S19 (the Attack you linked)"
+        },
+        {
+          "x": 2010,
+          "y": 3313,
+          "label": "you: player at 1:09:31, facing NW"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mxs7vkxupz99q",
+          "vod": "2026-12-14_twitch_2958156610.mp4",
+          "t": 4171,
+          "label": "Attack start: player at (2010, 3313)"
+        },
+        {
+          "id": "mxs7vkxuj9cfv",
+          "vod": "2026-12-14_twitch_2958156610.mp4",
+          "t": 4210,
+          "label": "Team Stole a Cashout (the Defend linked to S7)"
+        }
+      ],
+      "predictions": [
+        {
+          "vod": "2026-12-14_twitch_2958156610.mp4",
+          "t": 4171
+        }
+      ],
+      "answer": "you are right. the defend review was wrong. I corrected it to be S19",
+      "status": "complete",
+      "created": "2026-12-17",
+      "answeredAt": "2026-12-17",
+      "resolution": "You corrected the Defend at 1:10:10 to S19; the chain now agrees with the Attack."
+    },
+    {
+      "id": "mxs7vkxu3ryb4",
+      "title": "An Attack with a team wipe in it: link the first attempt's station?",
+      "body": "In three of the Attacks you reviewed, we attacked one station, got team-wiped, respawned, and then stole at another one. You linked the Attack to the first station each time (the place in your note), so I now treat an Attack's station as its first attempt's station. Is that the rule you want? Or should an Attack like this be split at the wipe, one Attack per station, so each attempt, with its spawn, counts for the station it went for (useful for the Attack Shorts)?",
+      "timestamps": [
+        {
+          "id": "mxs7vkxu7o0it",
+          "vod": "2026-12-03_twitch_2948315636.mp4",
+          "t": 6907,
+          "label": "MatoTM Monaco: Attack start, you: S28"
+        },
+        {
+          "id": "mxs7vkxuyfxeb",
+          "vod": "2026-12-03_twitch_2948315636.mp4",
+          "t": 7016,
+          "label": "MatoTM Monaco: our steal at S16 after the wipe (1:55:49)"
+        },
+        {
+          "id": "mxs7vkxu1rdww",
+          "vod": "2026-12-03_twitch_2948315636.mp4",
+          "t": 9189,
+          "label": "MatoTM Nozomi: Attack start, you: S7"
+        },
+        {
+          "id": "mxs7vkxumha28",
+          "vod": "2026-12-03_twitch_2948315636.mp4",
+          "t": 9288,
+          "label": "MatoTM Nozomi: our steal at S1 after the wipe (2:33:47)"
+        },
+        {
+          "id": "mxs7vkxuxgjx5",
+          "vod": "2026-12-03_twitch_2948184012.mp4",
+          "t": 7156,
+          "label": "impieux Skyway: Attack start, you: S10"
+        },
+        {
+          "id": "mxs7vkxud141i",
+          "vod": "2026-12-03_twitch_2948184012.mp4",
+          "t": 7276,
+          "label": "impieux Skyway: our steal at S13 after the wipes"
+        }
+      ],
+      "predictions": [
+        {
+          "vod": "2026-12-03_twitch_2948315636.mp4",
+          "t": 6907
+        },
+        {
+          "vod": "2026-12-03_twitch_2948315636.mp4",
+          "t": 9189
+        },
+        {
+          "vod": "2026-12-03_twitch_2948184012.mp4",
+          "t": 7156
+        }
+      ],
+      "answer": "lets treat team wipe -> team spawn event (moment of spawn) as a new starting point for \"cashout attack\"\nthis will separate each attempt more cleanly",
+      "status": "complete",
+      "created": "2026-12-17",
+      "answeredAt": "2026-12-17",
+      "resolution": "Done: `attack.py split` makes one Attack per attempt. Our team wipe ends an Attack and the respawn starts a new one (pieces under 5 s dropped). 107 Attacks were split and 171 trimmed to their one attempt; each linked Attack's first attempt kept your link and notes. Ends-in-steal is now 33 of 33. Runs after every merge or update (SKILL.md, conventions.md)."
+    },
+    {
+      "title": "Fortune: where is Sector 1's HOLTOW court?",
+      "map": "Fortune Stadium.webp",
+      "body": "Four Defends start from the orange HOLTOW court next to the white louvred HOLTOW building in Sector 1. Your Perzzon 1:05:28 spot puts that court about 30 m east of the only court on the map image. Which is right decides all four: from your spot balise's box lands by S16; from the map-image court it lands at no icon (a new station). Where is the court, and which station are these?",
+      "points": [
+        {
+          "x": 2198,
+          "y": 2115,
+          "label": "the court, from your Perzzon 1:05:28 spot"
+        },
+        {
+          "x": 1450,
+          "y": 2065,
+          "label": "balise 2:04:02 box, if the court is the map-image one"
+        },
+        {
+          "x": 1869,
+          "y": 2043,
+          "label": "balise 2:04:02 box, from your spot (by S16)"
+        },
+        {
+          "x": 1560,
+          "y": 2620,
+          "label": "grad 1:53:44 box estimate (S15?)"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mxsaq2hiy89lv",
+          "vod": "2026-12-12_twitch_2956818736.mp4",
+          "t": 7442,
+          "label": "balise Fortune G1: Defend 2:04:02 (predicted S16)"
+        },
+        {
+          "id": "mxsaq2hilva3l",
+          "vod": "2026-12-13_twitch_2957393786.mp4",
+          "t": 6824,
+          "label": "grad Fortune R1: Defend 1:53:44 (predicted S15)"
+        },
+        {
+          "id": "mxsaq2hiahldi",
+          "vod": "2026-12-14_twitch_2958156610.mp4",
+          "t": 4796,
+          "label": "aztracttv Fortune: Defend 1:19:56"
+        },
+        {
+          "id": "mxsaq2hikbkwc",
+          "vod": "2026-12-14_twitch_2958156610.mp4",
+          "t": 4898,
+          "label": "aztracttv Fortune: Defend 1:21:38"
+        }
+      ],
+      "id": "mxsaq2hik55cs",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-17"
+    },
+    {
+      "title": "Fortune: is there a second jump pad ~20 m west of Sector 5's north pad?",
+      "map": "Fortune Stadium.webp",
+      "body": "From your pad spot (1906, 3632), the 42–46 m marker readings to S9 don't fit (S9 is 57 m away there). In balise's, grad's and luiboolin's views on the way to S9 the LED screen is ~40° right of centre, while in your Perzzon 1:07:50 photo (on the way to S2) it's straight ahead. Is there a twin pad about 20 m west?",
+      "points": [
+        {
+          "x": 1906,
+          "y": 3632,
+          "label": "the north pad you placed"
+        },
+        {
+          "x": 1530,
+          "y": 3735,
+          "label": "a possible second pad (notch on stations.jpg)"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mxsaq2hiui276",
+          "vod": "2026-12-12_twitch_2956818736.mp4",
+          "t": 8180,
+          "label": "balise Fortune G2: Defend 2:16:20, pad view at 2:16:02"
+        },
+        {
+          "id": "mxsaq2hi0lso3",
+          "vod": "2026-12-13_twitch_2957393786.mp4",
+          "t": 7906,
+          "label": "grad Fortune Final: Defend 2:11:46, pad launch before it"
+        }
+      ],
+      "id": "mxsaq2hi1038m",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-17"
+    },
+    {
+      "title": "Monaco: a station with no icon in Royal Plaza's north-east?",
+      "map": "Monaco.webp",
+      "body": "Two of grad's Monaco Defends (a snow-dressed Monaco) place the box 30–40 m north-east of S16, in a sunken courtyard with stairs just north-west of the yellow F-logo terrace. No icon fits: S23 is 24–56 m off, S3 is 11 m from S16. The first was applied as S23, the second as \"none\". Is there a station there?",
+      "points": [
+        {
+          "x": 1240,
+          "y": 2700,
+          "label": "grad 0:13:35 box estimate"
+        },
+        {
+          "x": 1260,
+          "y": 2650,
+          "label": "grad 0:24:38 box estimate (sunken courtyard)"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mxsaq2hidfz7g",
+          "vod": "2026-12-13_twitch_2957393786.mp4",
+          "t": 815,
+          "label": "grad Monaco R2: Defend 0:13:35 (predicted S23)"
+        },
+        {
+          "id": "mxsaq2hizos30",
+          "vod": "2026-12-13_twitch_2957393786.mp4",
+          "t": 1478,
+          "label": "grad Monaco Final: Defend 0:24:38 (predicted none)"
+        }
+      ],
+      "id": "mxsaq2hi7n7cp",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-17"
+    },
+    {
+      "title": "Monaco: a station at the yellow hut in the Park's north?",
+      "map": "Monaco.webp",
+      "body": "A teammate plugged in about 15 m from grad, at a small yellow hut with a grey roof among the Park's trees, just south of the raised road. The nearest icon, S8, is ~44 m away and inside a building. Applied as \"none\" (a guess: the crane bearing that places it is an estimate).",
+      "points": [
+        {
+          "x": 4000,
+          "y": 1220,
+          "label": "the hut, estimated"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mxsaq2higtvhj",
+          "vod": "2026-12-13_twitch_2957393786.mp4",
+          "t": 315,
+          "label": "grad Monaco R1: Defend 0:05:15"
+        }
+      ],
+      "id": "mxsaq2hiyptie",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-17"
+    },
+    {
+      "title": "Seoul: three possible new stations in perzzon's VOD",
+      "map": "Seoul.webp",
+      "body": "None of these rest on a spot you confirmed, so check them closely (the same pattern missed six times on 2026-12-15). (1) 4:40:22: our steal on the roof of a building lettered \"VEIN 정원\" under a blue solar canopy, ~136 m north of S2 in the Data Center's south-east; applied as S6 because a \"none\" needs a confirmed spot. (2) 7:30:19: the box behind the GIMBAP PAL kiosk in the Mall, 35–48 m east of S4; is the whole Mall one station (S4)? (3) 7:33:12: 67–75 m east-southeast of S2's tower, in a grey room with a 추락주의 sign under light-blue roofs and a pool, where the map image shows no buildings (Season 12 addition?).",
+      "points": [
+        {
+          "x": 2420,
+          "y": 2650,
+          "label": "4:40:22 \"VEIN 정원\" roof (applied S6)"
+        },
+        {
+          "x": 1490,
+          "y": 1690,
+          "label": "7:30:19 GIMBAP PAL kiosk box"
+        },
+        {
+          "x": 3300,
+          "y": 650,
+          "label": "7:33:12 box, ESE of S2's tower"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mxsaq2hi6kop0",
+          "vod": "2026-12-14_twitch_2958437039.mp4",
+          "t": 16822,
+          "label": "perzzon Seoul R1: Defend 4:40:22"
+        },
+        {
+          "id": "mxsaq2hins6eb",
+          "vod": "2026-12-14_twitch_2958437039.mp4",
+          "t": 27019,
+          "label": "perzzon Seoul R1 (2nd): Defend 7:30:19"
+        },
+        {
+          "id": "mxsaq2hi4vf8k",
+          "vod": "2026-12-14_twitch_2958437039.mp4",
+          "t": 27192,
+          "label": "perzzon Seoul R1 (2nd): Defend 7:33:12"
+        }
+      ],
+      "id": "mxsaq2hipb8gx",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-17"
+    },
+    {
+      "title": "Bernal: three spots perzzon's predictors couldn't settle",
+      "map": "Bernal.webp",
+      "body": "(1) 4:24:27 (Suspended Structures): the Theater stage's jump pad launched us into a hanging glass structure; the readings put the box ~27 m north-east of S21's icon, over the Theater's east side. One structure spanning south and east, or a second one? (2) 4:08:51: the box on a white building with a green door off a sandy lane, east of Small Park, ~34 m from S12 and 45 m from S7; applied as \"none\". (3) 4:16:18: Residential, glass-and-steel roof frame, \"Real Fruit, Anytime\" sign; S2 or S9 (9 m apart)? Applied as S9.",
+      "points": [
+        {
+          "x": 3055,
+          "y": 1885,
+          "label": "4:24:27 box estimate (S21?)"
+        },
+        {
+          "x": 830,
+          "y": 2590,
+          "label": "4:08:51 box estimate (none)"
+        },
+        {
+          "x": 2200,
+          "y": 1575,
+          "label": "4:16:18 box estimate (S9 or S2)"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mxsaq2hiw2yzl",
+          "vod": "2026-12-14_twitch_2958437039.mp4",
+          "t": 15867,
+          "label": "perzzon Bernal Final: Defend 4:24:27"
+        },
+        {
+          "id": "mxsaq2hif9it8",
+          "vod": "2026-12-14_twitch_2958437039.mp4",
+          "t": 14931,
+          "label": "perzzon Bernal R1: Defend 4:08:51"
+        },
+        {
+          "id": "mxsaq2hi0awqr",
+          "vod": "2026-12-14_twitch_2958437039.mp4",
+          "t": 15378,
+          "label": "perzzon Bernal R2: Defend 4:16:18"
+        }
+      ],
+      "id": "mxsaq2hikp5ax",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-17"
+    },
+    {
+      "title": "Las Vegas: two possible new stations",
+      "map": "Las Vegas.webp",
+      "body": "(1) grad 2:59:15: from your confirmed print roof in Glamor (impieux 1:39:04), facing the same way, the box reads 31 → 19 m north-west: about (2340, 1900), on a red track floor beside a red MINIMIZE RISK wall, 13 m from the vault icon. S16 is 56–64° off. Applied as \"none\". (2) perzzon 3:22:31: our steal on the east edge of Argon's yellow roof above the red street with a jump pad; S17 is 37 m west and fails every distance. Applied as \"none\".",
+      "points": [
+        {
+          "x": 2340,
+          "y": 1900,
+          "label": "grad 2:59:15 box (from your print-roof spot)"
+        },
+        {
+          "x": 1690,
+          "y": 2100,
+          "label": "perzzon 3:22:31 box (Argon roof east edge)"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mxsaq2hi2q3gd",
+          "vod": "2026-12-13_twitch_2957393786.mp4",
+          "t": 10755,
+          "label": "grad Las Vegas R2: Defend 2:59:15"
+        },
+        {
+          "id": "mxsaq2hi4ldks",
+          "vod": "2026-12-14_twitch_2958437039.mp4",
+          "t": 12151,
+          "label": "perzzon Las Vegas Final: Defend 3:22:31"
+        }
+      ],
+      "id": "mxsaq2hi0pxtr",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-17"
+    },
+    {
+      "title": "SYS-HORIZON: Campus courtyard and Art Gallery stations",
+      "map": "SYS-HORIZON.webp",
+      "body": "(1) perzzon 2:42:24: we plugged in ~11 m north of a courtyard with a jump pad between two trees inside glass walls (the Campus courtyard by the map image). S8 is 33 m west, S13 43 m south-east; applied as \"none\". (2) balise 1:17:05: a jump pad from the gap between the Art Gallery and Work Space flew us into the Art Gallery, up a wide red staircase with huge THE FINALS lettering; the box at the top. map.md already says the Art Gallery has a station with no icon; applied as \"none\". Where are these?",
+      "points": [
+        {
+          "x": 1650,
+          "y": 4300,
+          "label": "perzzon 2:42:24 box estimate"
+        },
+        {
+          "x": 2080,
+          "y": 2505,
+          "label": "balise 1:17:05 box estimate (Art Gallery)"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mxsaq2hicl37z",
+          "vod": "2026-12-14_twitch_2958437039.mp4",
+          "t": 9744,
+          "label": "perzzon SYS-HORIZON Final: Defend 2:42:24"
+        },
+        {
+          "id": "mxsaq2hixn3ed",
+          "vod": "2026-12-12_twitch_2956818736.mp4",
+          "t": 4625,
+          "label": "balise SYS-HORIZON G2: Defend 1:17:05"
+        }
+      ],
+      "id": "mxsaq2hi5zmhy",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-17"
+    },
+    {
+      "title": "grad Las Vegas 2:49:44: the Defend mixes two cashouts",
+      "map": "Las Vegas.webp",
+      "body": "The 2:49:44 Defend starts at OhBloom plugging in at D, ~160 m from grad, but its Complete (2:52:07) belongs to our C, which went in ~14 s later (start + 130 s fits C). The prediction (S2) is for C. Should the Defend start at C's plug-in (~2:49:58), and D get its own Defend?",
+      "points": [
+        {
+          "x": 2855,
+          "y": 1340,
+          "label": "C, predicted S2"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mxsaq2hio6jnt",
+          "vod": "2026-12-13_twitch_2957393786.mp4",
+          "t": 10184,
+          "label": "grad Las Vegas R1: Defend start (D plug-in)"
+        },
+        {
+          "id": "mxsaq2hi92tx0",
+          "vod": "2026-12-13_twitch_2957393786.mp4",
+          "t": 10198,
+          "label": "our C plug-in, ~14 s later"
+        }
+      ],
+      "id": "mxsaq2hiu2wjr",
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-17"
     }
   ]
 }

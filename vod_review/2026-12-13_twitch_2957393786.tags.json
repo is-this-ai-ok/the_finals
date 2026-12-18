@@ -1,0 +1,2454 @@
+{
+ "matches": [
+  {
+   "start": 54,
+   "finish": 613,
+   "map": "Monaco.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Suspended Structures",
+    "note": "Team The Jet Setters. Twitch chat covers the kill feed; controller overlay covers the bottom bar."
+   },
+   "events": [
+    {
+     "t": 54,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 69,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 127,
+     "end": 168,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 168,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 168,
+     "end": 257,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 255,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + our assist pop-up (kill feed under chat)"
+    },
+    {
+     "t": 257,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 288,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 315,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 315,
+     "end": 442,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 440,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + kill feed (Jet Setters >)"
+    },
+    {
+     "t": 442,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 455,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 463,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE BONUS popup + kill feed (> The Socialites)"
+    },
+    {
+     "t": 477,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 483,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 483,
+     "end": 519,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 519,
+     "end": 607,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 588,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE BONUS popup + scoreboard countdown"
+    },
+    {
+     "t": 607,
+     "type": "team_stole_cashout",
+     "why": "popup 608, scoreboard 607"
+    },
+    {
+     "t": 607,
+     "end": 612,
+     "type": "cashout_defend",
+     "why": "complete (round end)"
+    },
+    {
+     "t": 612,
+     "type": "cashout_complete",
+     "why": "scoreboard (total +$36,000 at the finish)"
+    }
+   ]
+  },
+  {
+   "start": 776,
+   "finish": 1332,
+   "map": "Monaco.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Jet Setters. Twitch chat covers the kill feed; controller overlay covers the bottom bar."
+   },
+   "events": [
+    {
+     "t": 776,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 786,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 815,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 815,
+     "end": 945,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 816,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE BONUS popup + scoreboard countdown"
+    },
+    {
+     "t": 945,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 1020,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 1020,
+     "end": 1150,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 1109,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + kill feed (> The Socialites)"
+    },
+    {
+     "t": 1148,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 1150,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 1178,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 1178,
+     "end": 1309,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 1309,
+     "type": "cashout_complete",
+     "why": "popup"
+    }
+   ]
+  },
+  {
+   "start": 1420,
+   "finish": 1781,
+   "map": "Monaco.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "BFR Titan",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "Duck and Cover",
+    "note": "Team The Jet Setters vs The Socialites. Switched KS-23 to BFR Titan for the Final. Twitch chat covers the kill feed; controller overlay covers the bottom bar."
+   },
+   "events": [
+    {
+     "t": 1420,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 1464,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown (Final: only other team)"
+    },
+    {
+     "t": 1478,
+     "end": 1598,
+     "type": "cashout_defend",
+     "why": "complete (no started pop-up read)"
+    },
+    {
+     "t": 1523,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown (Final: only other team)"
+    },
+    {
+     "t": 1598,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 1599,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + kill feed (> The Socialites)"
+    },
+    {
+     "t": 1627,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 1661,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 1661,
+     "end": 1780,
+     "type": "cashout_defend",
+     "why": "complete (round end)"
+    },
+    {
+     "t": 1713,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown (Final: only other team)"
+    },
+    {
+     "t": 1780,
+     "type": "cashout_complete",
+     "why": "scoreboard (total $25,000 -> $50,000 at the finish)"
+    }
+   ]
+  },
+  {
+   "start": 2131,
+   "finish": 2745,
+   "map": "Skyway Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "BFR Titan",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Up Down Left Right",
+    "note": "Team The Boundless. Twitch chat covers the kill feed; controller overlay covers the bottom bar."
+   },
+   "events": [
+    {
+     "t": 2131,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 2169,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE BONUS popup 2171 + scoreboard countdown"
+    },
+    {
+     "t": 2185,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2185,
+     "end": 2315,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 2296,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + our kill pop-up"
+    },
+    {
+     "t": 2315,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 2334,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 2375,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE BONUS popup 2377 + scoreboard countdown"
+    },
+    {
+     "t": 2393,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2393,
+     "end": 2507,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 2458,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE BONUS popup 2461 + scoreboard countdown"
+    },
+    {
+     "t": 2507,
+     "end": 2521,
+     "type": "cashout_attack",
+     "why": "after steal (thief completed at 2521)"
+    },
+    {
+     "t": 2516,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + our kill pop-up"
+    },
+    {
+     "t": 2545,
+     "type": "team_wipe_enemy",
+     "why": "kill feed + TEAM WIPE BONUS popup 2548"
+    },
+    {
+     "t": 2554,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 2579,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2579,
+     "end": 2709,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 2709,
+     "type": "cashout_complete",
+     "why": "popup"
+    }
+   ]
+  },
+  {
+   "start": 2834,
+   "finish": 3392,
+   "map": "Skyway Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "BFR Titan",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "High Rise",
+    "note": "Team The Boundless. Twitch chat covers the kill feed; controller overlay covers the bottom bar. Other teams' cashouts during the match were 120 m+ away or held while we held ours: no Attacks."
+   },
+   "events": [
+    {
+     "t": 2834,
+     "type": "spawn",
+     "why": "match start (clock 9:28)"
+    },
+    {
+     "t": 2891,
+     "type": "team_wipe_enemy",
+     "why": "our elimination + TEAM WIPE BONUS popup 2893 + scoreboard countdown"
+    },
+    {
+     "t": 2908,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2908,
+     "end": 3038,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 2937,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown (team 4) + our assist pop-up 2939"
+    },
+    {
+     "t": 2993,
+     "type": "team_wipe_enemy",
+     "why": "our elimination + TEAM WIPE BONUS popup 2995 + scoreboard countdown"
+    },
+    {
+     "t": 3038,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 3110,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3110,
+     "end": 3238,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 3238,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 3241,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + our assist pop-up"
+    },
+    {
+     "t": 3334,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + TEAM WIPE BONUS popup 3339"
+    }
+   ]
+  },
+  {
+   "start": 3473,
+   "finish": 3935,
+   "map": "Skyway Stadium.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "BFR Titan",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Boundless. Twitch chat covers the kill feed; controller overlay covers the bottom bar. Both completes read from the scoreboard (total $25,000 -> $50,000 at the finish)."
+   },
+   "events": [
+    {
+     "t": 3473,
+     "type": "spawn",
+     "why": "match start (clock 13:59 at 3474)"
+    },
+    {
+     "t": 3540,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown (Final: only other team)"
+    },
+    {
+     "t": 3551,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 3582,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3582,
+     "end": 3702,
+     "type": "cashout_defend",
+     "why": "complete, no banner"
+    },
+    {
+     "t": 3618,
+     "type": "team_wipe_enemy",
+     "why": "kill feed + TEAM WIPE BONUS popup 3620 + scoreboard countdown"
+    },
+    {
+     "t": 3702,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read; our total rose to $25,000)"
+    },
+    {
+     "t": 3710,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown (Final: only other team)"
+    },
+    {
+     "t": 3739,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 3815,
+     "end": 3914,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 3906,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + TEAM WIPE BONUS popup 3910"
+    },
+    {
+     "t": 3914,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3914,
+     "end": 3934,
+     "type": "cashout_defend",
+     "why": "complete, no banner"
+    },
+    {
+     "t": 3934,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read; total $50,000 at 3936)"
+    }
+   ]
+  },
+  {
+   "start": 4265,
+   "finish": 4857,
+   "map": "Kyoto.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Suspended Structures",
+    "note": "Team The Shock. Back on the KS-23 for this tournament. Twitch chat covers the kill feed; controller overlay covers the bottom bar. 4317: we and the pink team wiped each other at the same moment."
+   },
+   "events": [
+    {
+     "t": 4265,
+     "type": "spawn",
+     "why": "match start (clock 9:28)"
+    },
+    {
+     "t": 4283,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 4317,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + our kill pop-up (mutual wipe)"
+    },
+    {
+     "t": 4317,
+     "type": "team_wipe_ours",
+     "why": "scoreboard countdown (26 at 4318) + kill feed"
+    },
+    {
+     "t": 4344,
+     "type": "spawn",
+     "why": "our tile countdown at zero"
+    },
+    {
+     "t": 4350,
+     "end": 4403,
+     "type": "cashout_attack",
+     "why": "near station (CASHOUT $8000 at 23 m, frame-checked)"
+    },
+    {
+     "t": 4400,
+     "type": "team_wipe_enemy",
+     "why": "our kill + TEAM WIPE BONUS popup 4402 + scoreboard countdown"
+    },
+    {
+     "t": 4404,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4404,
+     "end": 4471,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 4471,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 4478,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + our kill pop-up"
+    },
+    {
+     "t": 4492,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 4513,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4513,
+     "end": 4643,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 4590,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + our kill pop-up"
+    },
+    {
+     "t": 4643,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 4652,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE BONUS popup + scoreboard countdown"
+    },
+    {
+     "t": 4658,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 4674,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4674,
+     "end": 4783,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 4694,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 4783,
+     "end": 4857,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 4818,
+     "type": "team_wipe_ours",
+     "why": "scoreboard countdown (26 at 4819) + RESPAWNING IN"
+    },
+    {
+     "t": 4844,
+     "type": "spawn",
+     "why": "TEAM RESPAWNING IN 1 at 4843"
+    }
+   ]
+  },
+  {
+   "start": 4945,
+   "finish": 5545,
+   "map": "Kyoto.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "BFR Titan",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "unsure": [
+     "start of the 5414 Defend (no pop-up read)"
+    ],
+    "note": "Team The Shock. Switched KS-23 to BFR Titan for this round. Creator dead and spectating teammates (SR-84) for most of 5440-5545. Twitch chat covers the kill feed; controller overlay covers the bottom bar."
+   },
+   "events": [
+    {
+     "t": 4945,
+     "type": "spawn",
+     "why": "match start (clock 9:29)"
+    },
+    {
+     "t": 4963,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 5034,
+     "type": "team_started_cashout",
+     "why": "popup (CASHOUT STARTED BONUS)"
+    },
+    {
+     "t": 5034,
+     "end": 5091,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 5091,
+     "end": 5124,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 5124,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5124,
+     "end": 5164,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 5130,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + our kill pop-up"
+    },
+    {
+     "t": 5164,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 5237,
+     "type": "team_started_cashout",
+     "why": "popup (garbled OCR) + scoreboard"
+    },
+    {
+     "t": 5237,
+     "end": 5366,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 5366,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 5381,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 5414,
+     "type": "team_started_cashout",
+     "why": "scoreboard (our + $18,000 appears, no pop-up read)"
+    },
+    {
+     "t": 5414,
+     "end": 5440,
+     "type": "cashout_defend",
+     "why": "no banner, stolen"
+    },
+    {
+     "t": 5440,
+     "end": 5535,
+     "type": "cashout_attack",
+     "why": "after steal (scoreboard screen 5490-5492 merged)"
+    }
+   ]
+  },
+  {
+   "start": 5638,
+   "finish": 6037,
+   "map": "Kyoto.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "Moving Platforms",
+    "note": "Team The Shock vs the purple team. Back on the KS-23 for the Final. Second cashout completed at the finish (total $25,000 -> $50,000), read from the scoreboard. Twitch chat covers the kill feed; controller overlay covers the bottom bar."
+   },
+   "events": [
+    {
+     "t": 5638,
+     "type": "spawn",
+     "why": "match start (clock 13:59 at 5639)"
+    },
+    {
+     "t": 5690,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + our kill pop-up (Final: only other team)"
+    },
+    {
+     "t": 5713,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5713,
+     "end": 5832,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 5747,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + TEAM WIPE BONUS popup 5752"
+    },
+    {
+     "t": 5832,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 5837,
+     "type": "team_wipe_enemy",
+     "why": "kill feed + TEAM WIPE BONUS popup 5838 + scoreboard countdown"
+    },
+    {
+     "t": 5869,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 5909,
+     "type": "team_wipe_ours",
+     "why": "kill feed + scoreboard countdown (25 at 5910)"
+    },
+    {
+     "t": 5917,
+     "end": 5998,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 5935,
+     "type": "spawn",
+     "why": "our tile countdown at zero (1 at 5934)"
+    },
+    {
+     "t": 5998,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5998,
+     "end": 6037,
+     "type": "cashout_defend",
+     "why": "complete, no banner"
+    },
+    {
+     "t": 6009,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + our kill pop-up"
+    },
+    {
+     "t": 6037,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read; total $50,000 at 6039)"
+    }
+   ]
+  },
+  {
+   "start": 6405,
+   "finish": 6975,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "T4R1. Team The Big Splash. Kill feed under Twitch chat: enemy wipes from TEAM WIPE BONUS pop-ups or a scoreboard countdown right after our kill/assist."
+   },
+   "events": [
+    {
+     "t": 6405,
+     "type": "spawn",
+     "why": "match start (timer 9:28)"
+    },
+    {
+     "t": 6431,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown after our kill"
+    },
+    {
+     "t": 6434,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 6463,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 6463,
+     "end": 6593,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 6551,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown after our assist"
+    },
+    {
+     "t": 6593,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 6647,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 6647,
+     "end": 6678,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 6678,
+     "end": 6716,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 6710,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE BONUS popup"
+    },
+    {
+     "t": 6716,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 6716,
+     "end": 6777,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 6777,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 6797,
+     "end": 6860,
+     "type": "cashout_attack",
+     "why": "near station ($12000 marker 26 m -> 3 m, STEAL prompt at 6812)"
+    },
+    {
+     "t": 6802,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 6824,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 6824,
+     "end": 6941,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 6840,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE BONUS popup"
+    },
+    {
+     "t": 6941,
+     "end": 6952,
+     "type": "cashout_attack",
+     "why": "after steal"
+    }
+   ]
+  },
+  {
+   "start": 7064,
+   "finish": 7610,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "T4R2. Team The Big Splash. Time ran out (0:05 at 7603) 3 s after our steal at 7606, so the last Defend ends at the finish with no complete. Respawn at 7478 from our scoreboard tile's countdown (the controller overlay hides the bottom bar)."
+   },
+   "events": [
+    {
+     "t": 7064,
+     "type": "spawn",
+     "why": "match start (timer 9:28)"
+    },
+    {
+     "t": 7101,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE BONUS popup"
+    },
+    {
+     "t": 7120,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 7120,
+     "end": 7250,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 7158,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE BONUS popup"
+    },
+    {
+     "t": 7250,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 7260,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE BONUS popup"
+    },
+    {
+     "t": 7266,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 7285,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 7285,
+     "end": 7415,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 7415,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 7444,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 7444,
+     "end": 7464,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 7453,
+     "type": "team_wipe_ours",
+     "why": "kill feed + our tile countdown 26 at 7452"
+    },
+    {
+     "t": 7464,
+     "end": 7574,
+     "type": "cashout_attack",
+     "why": "after steal (pink team completed it at 7574)"
+    },
+    {
+     "t": 7478,
+     "type": "spawn",
+     "why": "our tile countdown reaches zero"
+    },
+    {
+     "t": 7575,
+     "end": 7606,
+     "type": "cashout_attack",
+     "why": "single bar (orange's $18,000); fighting its holders 7590-7604, teammates stole it"
+    },
+    {
+     "t": 7606,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 7606,
+     "end": 7609,
+     "type": "cashout_defend",
+     "why": "until finish (time ran out)"
+    }
+   ]
+  },
+  {
+   "start": 7701,
+   "finish": 8150,
+   "map": "Fortune Stadium.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "T4F. Team The Big Splash vs the pink team. Our $25,000 cashout completing at 8150 (clock 6:33) ended the Final: TOURNAMENT WINNERS banner. AKM/93R names in the HUD 7740-7780 and ~8130 are teammates' HUD while spectating."
+   },
+   "events": [
+    {
+     "t": 7701,
+     "type": "spawn",
+     "why": "match start (clock 13:58 at 7703)"
+    },
+    {
+     "t": 7719,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 7812,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown after our assist"
+    },
+    {
+     "t": 7832,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 7832,
+     "end": 7888,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 7888,
+     "end": 7906,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 7906,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 7906,
+     "end": 7953,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 7953,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 7972,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + TEAM WIPE BONUS popup 7974"
+    },
+    {
+     "t": 7983,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 8030,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8030,
+     "end": 8063,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 8063,
+     "end": 8080,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 8080,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8080,
+     "end": 8150,
+     "type": "cashout_defend",
+     "why": "complete (no banner; ended the Final)"
+    },
+    {
+     "t": 8150,
+     "type": "cashout_complete",
+     "why": "scoreboard + TOURNAMENT WINNERS"
+    }
+   ]
+  },
+  {
+   "start": 9149,
+   "finish": 9781,
+   "map": "Bernal.webp",
+   "result": "5th place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "T5R1. Team The Mighty (name cut off in the HUD). Knocked out: the orange team's $18,000 cashout in the last minute tied/overtook our $36,000. Kill feed under Twitch chat."
+   },
+   "events": [
+    {
+     "t": 9149,
+     "type": "spawn",
+     "why": "match start (timer 9:29 at 9149)"
+    },
+    {
+     "t": 9261,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 9261,
+     "end": 9390,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 9357,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown (pink) right after our assist"
+    },
+    {
+     "t": 9390,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read)"
+    },
+    {
+     "t": 9493,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 9493,
+     "end": 9624,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 9624,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 9630,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE BONUS popup"
+    },
+    {
+     "t": 9727,
+     "end": 9781,
+     "type": "cashout_attack",
+     "why": "near station ($18000 marker, orange)"
+    },
+    {
+     "t": 9773,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 9969,
+   "finish": 10493,
+   "map": "Las Vegas.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Sandstorm",
+    "note": "T6R1. Team The Retros. Time ran out at 10492 as our $18,000 completed ($47,000 -> $65,000). Kill feed under Twitch chat: wipes from TEAM WIPE BONUS pop-ups / scoreboard countdowns right after our kill."
+   },
+   "events": [
+    {
+     "t": 9969,
+     "type": "spawn",
+     "why": "match start (timer 9:28)"
+    },
+    {
+     "t": 10023,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 10023,
+     "end": 10155,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 10087,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown (orange) right after our kill"
+    },
+    {
+     "t": 10144,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown (orange) + TEAM WIPE BONUS popup 10149"
+    },
+    {
+     "t": 10155,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 10164,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 10184,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 10184,
+     "end": 10327,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 10218,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE BONUS popup + purple countdown"
+    },
+    {
+     "t": 10276,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE BONUS popup + scoreboard countdown"
+    },
+    {
+     "t": 10327,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 10343,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 10352,
+     "type": "team_wipe_enemy",
+     "why": "kill feed + TEAM WIPE BONUS popup 10354"
+    },
+    {
+     "t": 10362,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 10362,
+     "end": 10492,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 10483,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown (orange) right after our kill"
+    },
+    {
+     "t": 10489,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE BONUS popup + pink countdown"
+    },
+    {
+     "t": 10492,
+     "type": "cashout_complete",
+     "why": "scoreboard (total rose $47,000 -> $65,000, time ran out)"
+    }
+   ]
+  },
+  {
+   "start": 10683,
+   "finish": 11314,
+   "map": "Las Vegas.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "T6R2. Team The Retros. Respawns from our scoreboard tile's countdown (the controller overlay hides the bottom bar). Our last $18,000 was stolen by pink (11224), stolen back (11245), then stolen by purple (11271), who completed it at 11274. Match ended when orange's $18,000 completed (11313)."
+   },
+   "events": [
+    {
+     "t": 10683,
+     "type": "spawn",
+     "why": "match start (timer 9:28)"
+    },
+    {
+     "t": 10740,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE BONUS popup"
+    },
+    {
+     "t": 10755,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 10755,
+     "end": 10885,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 10885,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 10926,
+     "type": "team_wipe_ours",
+     "why": "our tile countdown 24 at 10927 + kill feed 10930"
+    },
+    {
+     "t": 10951,
+     "type": "spawn",
+     "why": "our tile countdown reached zero"
+    },
+    {
+     "t": 10974,
+     "end": 11008,
+     "type": "cashout_attack",
+     "why": "2+ other bars"
+    },
+    {
+     "t": 10979,
+     "type": "team_wipe_enemy",
+     "why": "kill feed + purple countdown"
+    },
+    {
+     "t": 11008,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 11008,
+     "end": 11089,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 11089,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 11114,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 11144,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 11144,
+     "end": 11224,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 11149,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE BONUS popup"
+    },
+    {
+     "t": 11224,
+     "end": 11245,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 11245,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 11245,
+     "end": 11271,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 11271,
+     "end": 11274,
+     "type": "cashout_attack",
+     "why": "after steal (purple completed it at 11274)"
+    },
+    {
+     "t": 11276,
+     "type": "team_wipe_ours",
+     "why": "kill feed + our tile countdown 26 at 11277"
+    },
+    {
+     "t": 11303,
+     "type": "spawn",
+     "why": "our tile countdown reached zero"
+    }
+   ]
+  },
+  {
+   "start": 11407,
+   "finish": 11772,
+   "map": "Las Vegas.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "T6F. Team The Retros vs the orange team. Our second $25,000 completing at 11772 ($25,000 -> $50,000) ended the Final: TOURNAMENT WINNERS banner. The orange team never held a cashout. Cloaking Device / 93R / ARN-220 names in the HUD are teammates' while spectating."
+   },
+   "events": [
+    {
+     "t": 11407,
+     "type": "spawn",
+     "why": "match start (clock 13:59 at 11408)"
+    },
+    {
+     "t": 11420,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 11435,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + TEAM WIPE BONUS popup 11437"
+    },
+    {
+     "t": 11454,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 11454,
+     "end": 11574,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 11498,
+     "type": "team_wipe_enemy",
+     "why": "orange countdown 25 at 11498; kill feed read at 11512"
+    },
+    {
+     "t": 11564,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE BONUS popup 11565 + orange countdown 24 at 11566"
+    },
+    {
+     "t": 11574,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 11600,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 11652,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 11652,
+     "end": 11772,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 11770,
+     "type": "team_wipe_enemy",
+     "why": "orange countdown 25 at 11771 right after our kill"
+    },
+    {
+     "t": 11772,
+     "type": "cashout_complete",
+     "why": "scoreboard (total $25,000 -> $50,000, ended the Final)"
+    }
+   ]
+  },
+  {
+   "start": 12413,
+   "finish": 12973,
+   "map": "Skyway Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "SR-84",
+    "gadgets": [
+     "Glitch Grenade",
+     "Translocator",
+     "Gateway"
+    ],
+    "round": "Round 1",
+    "variant": "Up Down Left Right",
+    "note": "Team The Jet Setters. Controller-input overlay hides TEAM RESPAWNING; Twitch chat covers the kill feed, so wipes come from the TEAM WIPE pop-up and scoreboard countdowns."
+   },
+   "events": [
+    {
+     "t": 12413,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 12439,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE pop-up + scoreboard countdown"
+    },
+    {
+     "t": 12445,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Socialites)"
+    },
+    {
+     "t": 12446,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 12477,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 12477,
+     "type": "cashout_defend",
+     "end": 12607,
+     "why": "complete"
+    },
+    {
+     "t": 12519,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + our kill pop-up"
+    },
+    {
+     "t": 12607,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 12626,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 12655,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 12655,
+     "type": "cashout_defend",
+     "end": 12692,
+     "why": "stolen"
+    },
+    {
+     "t": 12692,
+     "type": "cashout_attack",
+     "end": 12751,
+     "why": "after steal"
+    },
+    {
+     "t": 12751,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 12751,
+     "type": "cashout_defend",
+     "end": 12804,
+     "why": "complete"
+    },
+    {
+     "t": 12781,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + our kill pop-up"
+    },
+    {
+     "t": 12804,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 12820,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 12843,
+     "type": "cashout_defend",
+     "end": 12908,
+     "why": "stolen"
+    },
+    {
+     "t": 12848,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 12893,
+     "type": "team_wipe_ours",
+     "why": "scoreboard countdown + RESPAWNING IN"
+    },
+    {
+     "t": 12908,
+     "type": "cashout_attack",
+     "end": 12973,
+     "why": "after steal"
+    },
+    {
+     "t": 12920,
+     "type": "spawn",
+     "why": "our tile countdown at zero"
+    },
+    {
+     "t": 12966,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + our kill pop-up (kill feed: The Mighty...)"
+    }
+   ]
+  },
+  {
+   "start": 13084,
+   "finish": 13714,
+   "map": "Skyway Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "SR-84",
+    "gadgets": [
+     "Glitch Grenade",
+     "Translocator",
+     "Gateway"
+    ],
+    "round": "Round 2",
+    "variant": "High Rise",
+    "note": "Team The Jet Setters. Controller-input overlay hides TEAM RESPAWNING; Twitch chat covers the kill feed, so wipes come from the TEAM WIPE pop-up and scoreboard countdowns."
+   },
+   "events": [
+    {
+     "t": 13084,
+     "type": "spawn",
+     "why": "match start (timer)"
+    },
+    {
+     "t": 13134,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE pop-up + scoreboard countdown"
+    },
+    {
+     "t": 13155,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 13155,
+     "type": "cashout_defend",
+     "end": 13267,
+     "why": "stolen"
+    },
+    {
+     "t": 13209,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + our kill pop-up"
+    },
+    {
+     "t": 13215,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE pop-up + scoreboard countdown"
+    },
+    {
+     "t": 13267,
+     "type": "cashout_attack",
+     "end": 13284,
+     "why": "after steal"
+    },
+    {
+     "t": 13329,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + our kill pop-up"
+    },
+    {
+     "t": 13361,
+     "type": "team_wipe_enemy",
+     "why": "kill feed + scoreboard countdown"
+    },
+    {
+     "t": 13397,
+     "type": "cashout_defend",
+     "end": 13474,
+     "why": "stolen"
+    },
+    {
+     "t": 13399,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE pop-up + scoreboard countdown"
+    },
+    {
+     "t": 13405,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 13413,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE pop-up + scoreboard countdown"
+    },
+    {
+     "t": 13446,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + our kill pop-up"
+    },
+    {
+     "t": 13474,
+     "type": "cashout_attack",
+     "end": 13526,
+     "why": "after steal"
+    },
+    {
+     "t": 13478,
+     "type": "team_wipe_ours",
+     "why": "scoreboard countdown + RESPAWNING IN"
+    },
+    {
+     "t": 13504,
+     "type": "spawn",
+     "why": "our tile countdown at zero"
+    },
+    {
+     "t": 13542,
+     "type": "team_wipe_ours",
+     "why": "scoreboard countdown + RESPAWNING IN"
+    },
+    {
+     "t": 13567,
+     "type": "spawn",
+     "why": "our tile countdown at zero"
+    },
+    {
+     "t": 13590,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 13590,
+     "type": "cashout_defend",
+     "end": 13708,
+     "why": "complete"
+    },
+    {
+     "t": 13698,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + our kill pop-up"
+    },
+    {
+     "t": 13708,
+     "type": "cashout_complete",
+     "why": "popup"
+    }
+   ]
+  },
+  {
+   "start": 13796,
+   "finish": 14287,
+   "map": "Skyway Stadium.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "SR-84",
+    "gadgets": [
+     "Glitch Grenade",
+     "Translocator",
+     "Gateway"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Jet Setters. Controller-input overlay hides TEAM RESPAWNING; Twitch chat covers the kill feed, so wipes come from the TEAM WIPE pop-up and scoreboard countdowns. We never deposited a cashout in the Final."
+   },
+   "events": [
+    {
+     "t": 13796,
+     "type": "spawn",
+     "why": "match start (clock 13:57 at 13799)"
+    },
+    {
+     "t": 13841,
+     "type": "team_wipe_ours",
+     "why": "scoreboard countdown (25 at 13842)"
+    },
+    {
+     "t": 13867,
+     "type": "spawn",
+     "why": "our tile countdown at zero"
+    },
+    {
+     "t": 13872,
+     "type": "cashout_attack",
+     "end": 13990,
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 13983,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown (Final: only two teams)"
+    },
+    {
+     "t": 14025,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 14169,
+     "type": "cashout_attack",
+     "end": 14287,
+     "why": "1 other bar (final)"
+    }
+   ]
+  },
+  {
+   "start": 14678,
+   "finish": 15309,
+   "map": "Kyoto.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "SR-84",
+    "gadgets": [
+     "Glitch Grenade",
+     "Translocator",
+     "Gateway"
+    ],
+    "round": "Round 1",
+    "variant": "Suspended Structures",
+    "note": "Team The Socialites. Controller-input overlay hides TEAM RESPAWNING; Twitch chat covers most of the kill feed, so wipes come from the TEAM WIPE pop-up, readable kill-feed fragments and scoreboard countdowns. At 15124 we stole The Shock & Awe's $12,000 while our own $18,000 was still running, so two Defends overlap until 15134."
+   },
+   "events": [
+    {
+     "t": 14678,
+     "type": "spawn",
+     "why": "match start (timer 9:28)"
+    },
+    {
+     "t": 14720,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 14720,
+     "end": 14850,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 14850,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 14886,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE pop-up + scoreboard countdown"
+    },
+    {
+     "t": 14905,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 14905,
+     "end": 15036,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 15036,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 15052,
+     "type": "team_wipe_enemy",
+     "why": "scoreboard countdown + our kill pop-up"
+    },
+    {
+     "t": 15066,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 15084,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 15084,
+     "end": 15171,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 15107,
+     "end": 15124,
+     "type": "cashout_attack",
+     "why": "near station ($12000 marker ~30 m)"
+    },
+    {
+     "t": 15114,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Shock & Awe) + TEAM WIPE pop-up 15118"
+    },
+    {
+     "t": 15118,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Boundless) + TEAM WIPE pop-up 15124"
+    },
+    {
+     "t": 15124,
+     "end": 15134,
+     "type": "cashout_defend",
+     "why": "complete (stolen $12,000)"
+    },
+    {
+     "t": 15128,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 15134,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 15171,
+     "end": 15212,
+     "type": "cashout_attack",
+     "why": "after steal"
+    }
+   ]
+  },
+  {
+   "start": 15401,
+   "finish": 16032,
+   "map": "Kyoto.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "SR-84",
+    "gadgets": [
+     "Glitch Grenade",
+     "Translocator",
+     "Gateway"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Socialites. Controller-input overlay hides TEAM RESPAWNING; Twitch chat covers most of the kill feed, so wipes come from the TEAM WIPE pop-up, readable kill-feed fragments and scoreboard countdowns."
+   },
+   "events": [
+    {
+     "t": 15401,
+     "type": "spawn",
+     "why": "match start (timer 9:28)"
+    },
+    {
+     "t": 15416,
+     "type": "team_opened_vault",
+     "why": "popup (VAULT OPENED BONUS $1,000)"
+    },
+    {
+     "t": 15456,
+     "type": "team_started_cashout",
+     "why": "popup (garbled \"BONUS $2,000\") + scoreboard"
+    },
+    {
+     "t": 15456,
+     "end": 15540,
+     "type": "cashout_defend",
+     "why": "stolen (The Live Wires)"
+    },
+    {
+     "t": 15484,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE pop-up + scoreboard countdown"
+    },
+    {
+     "t": 15540,
+     "end": 15567,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 15553,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (The Socialites -> The Live Wires) + scoreboard countdown"
+    },
+    {
+     "t": 15567,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 15567,
+     "end": 15586,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 15586,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 15640,
+     "type": "team_started_cashout",
+     "why": "popup (CASHOUT STARTED BONUS)"
+    },
+    {
+     "t": 15640,
+     "end": 15758,
+     "type": "cashout_defend",
+     "why": "stolen (The Live Wires)"
+    },
+    {
+     "t": 15689,
+     "type": "team_wipe_enemy",
+     "why": "kill feed (victim The Live Wires; killer side under chat) + our kill pop-up 15683 + scoreboard countdown"
+    },
+    {
+     "t": 15754,
+     "type": "team_wipe_ours",
+     "why": "scoreboard countdown + kill feed (The Socialites) 15757"
+    },
+    {
+     "t": 15758,
+     "end": 15770,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 15779,
+     "type": "spawn",
+     "why": "our tile countdown at zero"
+    },
+    {
+     "t": 15813,
+     "type": "team_started_cashout",
+     "why": "popup (CASHOUT STARTED BONUS)"
+    },
+    {
+     "t": 15813,
+     "end": 15943,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 15916,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE pop-up 15920 + scoreboard countdown"
+    },
+    {
+     "t": 15943,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 15970,
+     "end": 16030,
+     "type": "cashout_attack",
+     "why": "near station ($18000 marker 30 m)"
+    }
+   ]
+  },
+  {
+   "start": 16127,
+   "finish": 16536,
+   "map": "Kyoto.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "SR-84",
+    "gadgets": [
+     "Glitch Grenade",
+     "Translocator",
+     "Gateway"
+    ],
+    "round": "Final",
+    "variant": "Moving Platforms",
+    "note": "Team The Socialites. Won the tournament (TOURNAMENT WINNERS 16536, second $25,000 cashout completed with ~7:10 left). Controller-input overlay hides TEAM RESPAWNING; Twitch chat covers most of the kill feed, so wipes come from the TEAM WIPE pop-up, readable kill-feed fragments and scoreboard countdowns."
+   },
+   "events": [
+    {
+     "t": 16127,
+     "type": "spawn",
+     "why": "match start (clock 13:58 at 16129)"
+    },
+    {
+     "t": 16144,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 16190,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 16190,
+     "end": 16242,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 16242,
+     "end": 16270,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 16264,
+     "type": "team_wipe_enemy",
+     "why": "TEAM WIPE pop-up + scoreboard countdown (Final: only two teams)"
+    },
+    {
+     "t": 16270,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 16270,
+     "end": 16308,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 16308,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 16359,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 16417,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 16417,
+     "end": 16536,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 16536,
+     "type": "cashout_complete",
+     "why": "scoreboard ($25,000 -> $50,000) + TOURNAMENT WINNERS"
+    }
+   ]
+  }
+ ]
+}

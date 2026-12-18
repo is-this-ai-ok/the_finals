@@ -212,3 +212,61 @@ lostboykaleido (session 3): part1 tagger (T1R1–T3F, scratch tagger1/) restarte
   → notbubbaa_: all 23 matches applied.
 - fa_2955123035_8336 (luiboolin Fortune R1, 3rd): 2:21:45 S1 (guess), 2:22:25 S8 (zone), 2:23:23 S2, 2:26:17 + 2:27:39 S18 (ru S6, same cashout). Note: a station can fall through a broken floor (2:21:35) and still be stolen where it lands.
   → luiboolin: all 20 matches applied. Batch complete.
+
+## Batch 2 (started 2026-12-16)
+
+Three more links added to the CSV, same pipeline:
+
+| VOD (key) | Creator | Length | Status |
+|---|---|---|---|
+| `2026-12-17_yt_MAeoUOidm14` (file `vod_review/youtube/source/MAeoUOidm14.mp4`) | EkaZo | 3h26m | **awaiting review**: 9 private Final Round lobbies (tagged as Cashout, user's request), 178 timestamps incl. 17 Enemy Appears; all 18 Defends predicted (`ek_MAeoUOidm14_<start>.json`); 4 questions in the app's Questions tab |
+| `2026-12-12_twitch_2956764963.mp4` | uni_ | 6h42m | predicting: merged, 25 Ranked matches, 105 Enemy Appears; 78 Defends in `vod_review/station-predictions/queue-2026-12-17-uni.json` (an entry whose `out` exists is done; wave 1 = 0–5) |
+| `2026-12-14_twitch_2958437039.mp4` | perzzon | 8h17m | predicting: merged, 41 Ranked matches, 851 timestamps + 171 Enemy Appears; 128 Defends in `vod_review/station-predictions/queue-2026-12-17-perzzon.json` (an entry whose `out` exists is done) |
+
+Work folders: `/tmp/tag-vod/<key>/` (copy to `vod_review/tag-vod-work/<key>/` before stopping).
+EkaZo's first download 403'd (YouTube n-challenge failure); restarted on the HLS format (see
+`VOD_TAGGING.md` → "Rules that still apply").
+
+Three more links were added on 2026-12-17: balise (`2026-12-12_twitch_2956818736.mp4`, 4h01m) and grad
+(`2026-12-13_twitch_2957393786.mp4`, 4h36m) are downloading; hotcrossbuntv (`2026-12-12_twitch_2956800960.mp4`,
+13h23m) needs `d3stzm2eumvgb4.cloudfront.net` allowed first. `scoreboard.py` got a fix on 2026-12-17 (a row's
+money x taken from the team logo put our tile on another row).
+
+Session resumed 2026-12-17 after the daily budget ran out (all running agents died with 429s):
+- perzzon: queue entries 0–10 done; their 35 Defends re-applied (only 24 had been written). Entries 11–16
+  (SYS-HORIZON ×3, Las Vegas ×3) restarted; 17–40 still to start.
+- grad: part1 = T1R1–T2R1, part2 = T4R1–T4F, part3 = T7R1–T7F were saved before the agents died.
+  Restarted: part4 (tagger4/: T2R2–T3F), part5 (tagger5/: T5R1–T6F), part6 (tagger6/: T8R1–T8F).
+- balise: part1 = 5 games (SYS-HORIZON ×2, Fortune ×3). Restarted: part2 (tagger2/: T1R3G1–G2, Las Vegas).
+- balise: part2 done (T1R3G1–G2); combined 7 games, no errors, merged (109 timestamps), variants set. 14 Defends in vod_review/station-predictions/queue-2026-12-17-balise.json.
+- grad: part4 done (T2R2–T3F, 5 matches). Balise Fortune ×3 predictions started (fa_2956818736_*).
+- perzzon ha_9444 applied; ga_12504 started. grad: part6 done (T8R1–T8F); only part5 (T5R1–T6F) left. Balise SYS-HORIZON ×2 started (ha_2956818736_*); balise Las Vegas ×2 still to start.
+- grad: part5 done; combined 22 matches, no errors (1 warning: two enemy wipes 4 s apart at 15114/15118, different teams, kept), merged (417 timestamps), variants set. 66 Defends in vod_review/station-predictions/queue-2026-12-17-grad.json (entry 18, Skyway Final, has no Defends). perzzon va_11034 + va_11713 applied; ga_13182, ga_13903 started.
+- perzzon va_10351 + ha_8127 applied (17 of 41 matches done). grad ma_54, ma_776 started. station-predictor.md: own frames folder per output (two agents clashed in /tmp/hz).
+- applied: perzzon ga_13903, ga_12504; balise fa_8616, fa_8111. Started perzzon ba_14534, ba_15149, ba_15776; grad ma_1420. Question to add later: Fortune Sector 5 north jump pad may be ~20 m west of (1906, 3632) (fa_2956818736_8111.notes.md).
+- applied: balise ha_4360, ha_3809, va_9546, fa_7363 (va_10068 running). Started perzzon sa_16501, sa_17224. Question to add: Fortune Sector 1 HOLTOW court ~30 m east of the map image's court? (fa_2956818736_7363.notes.md; decides 7442 + aztract 1:19:56/1:21:38).
+  → balise: all 7 games applied (14 Defends). Awaiting review.
+- applied perzzon ga_13182, ba_15776; balise done. Started ka_18006, ka_18726, ka_19440. Question to add: Bernal Suspended Structures, a second hanging structure over the Theater's east side? (ba_2958437039_15776.notes.md, 4:24:27).
+- applied perzzon ha_8849 (all SYS-HORIZON/LV/Galaxy/Bernal R1–F done), grad ma_54. Started perzzon ba_20110, grad ka_2131, ka_2834. Knowledge gap (3 predictors): SYS-HORIZON map.md station table has no S12 (Work Space south) / S13 (Campus) rows though stations.jpg has them.
+- applied grad ma_1420, perzzon sa_16501 (4:40:22 S6 forced; agent thinks none at (2420, 2650), 'VEIN 정원' roof — question). Started perzzon ba_20828.
+- applied grad ma_776. Two grad Monaco Defends (0:13:35 → (1240, 2700), 0:24:38 → (1260, 2650)) both point to a possible iconless station in Royal Plaza's NE / sunken courtyard: one question.
+- applied grad ma_776, perzzon ka_18006, ba_15149, ba_14534. Questions to add: Bernal 4:16:18 S2 vs S9; Bernal 4:08:51 station east of Small Park ~(830, 2590)?
+- applied perzzon ka_19440, ka_18726; grad ka_2834. Started grad ya_4265, ya_4945; perzzon fa_23095, fa_23795 (fa_22409 running).
+- applied perzzon sa_17224, ba_20110; grad ka_2131, ka_3473 (all grad Monaco + Skyway T2 done). Running: perzzon fa_22409, fa_23095, fa_23795, sa_26972, wa_24777; grad ya_4265, ya_4945, ya_5638, fa_6405. ACC proxy timed out once with ~10 agents; keep ≤9.
+- applied perzzon ba_21463, fa_23795; grad ya_5638. Proxy timeouts again at 10–11 agents: let it drain to ~6 before starting more.
+- applied perzzon fa_22409, fa_23095 (Fortune T-a round done). Started perzzon wa_25448.
+- applied grad ya_4265, perzzon ba_20828. Started grad fa_7701.
+- applied grad ya_4945, fa_6405 (Fortune HOLTOW court question now has a 3rd case: grad 1:53:44). Started grad ba_9149, perzzon wa_26090.
+- applied perzzon sa_26972 (2 'none' from assumed spots: Mall GIMBAP PAL kiosk; ESE of S2 tower), grad fa_7064. Started perzzon fa_27810, fa_28529.
+- applied grad fa_7064, ba_9149; perzzon wa_24777. Started perzzon fa_29174 (last perzzon), grad va_9969.
+- applied perzzon wa_25448, grad fa_7701 (Fortune Sector 5 north pad twin ~20 m W: 2nd case, same question as fa_2956818736_8111). Started grad va_10683, va_11407.
+- applied perzzon fa_27810, wa_26090, fa_28529 (40/41; fa_29174 running). Started grad ka_12413, ka_13084.
+- applied grad va_11407, va_10683. Started grad ya_14678, ya_15401, ya_16127 (last grad). Question: LV Glamor west ~(2340, 1900) station? (grad 2:59:15, from user's print-roof spot).
+  → perzzon: all 41 matches applied (128 Defends). Awaiting review. grad: 16/22 applied; running va_9969, ka_12413, ka_13084, ya_14678, ya_15401, ya_16127.
+- applied grad va_9969. Tag issue: grad 2:49:44 Defend (10184) is a teammate's D start (160 m away) but its Complete is our C's (box at ~10198); check in review.
+- applied grad ka_13084.
+- applied grad ka_12413. Running: ya_14678, ya_15401, ya_16127.
+- applied grad ya_14678. Running: ya_15401, ya_16127.
+- applied grad ya_16127. Running: ya_15401 (last).
+- 9 questions added to app/data/questions.json (Fortune HOLTOW court; Fortune Sector 5 pad twin; Monaco Royal Plaza NE; Monaco Park hut; Seoul ×3; Bernal ×3; Las Vegas ×2; SYS-HORIZON ×2; grad LV 2:49:44 Defend start). attack.py split: nothing to split on batch-2 VODs.
+  → grad: all 22 matches applied (66 Defends). Awaiting review. Batch 2 done except hotcrossbuntv (blocked host).

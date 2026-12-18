@@ -116,6 +116,10 @@ proxy.
 - **Downloads:** run them in a Supacode tab, one command per tab (never built by zsh word
   splitting). Wait until yt-dlp's `.temp.mp4` remux is gone before closing the tab. `ps` is
   blocked, so check the file and the log instead.
+- **YouTube 403 a few MB in** (2026-12-16, EkaZo): yt-dlp's deno solver failed on YouTube's
+  player script ("n challenge solving failed"), and the DASH formats (299+140) 403'd. Upgrading
+  yt-dlp didn't help, and the android_vr / ios clients need a PO token. A live archive's HLS formats
+  (312 video 1080p60 + 234 audio) don't need the challenge, so `vod.py` now tries them first.
 - **Agents:**
   - Use fresh agents with a short brief, 6–12 matches each. One agent per long VOD (or a fork of
     the main session) runs out of context.
@@ -191,6 +195,13 @@ proxy.
     one a green ✓. A match's Start shows "N to review" or "✓ predictions".
   - The Matches tab has a filter (All / Predictions to review / Predictions reviewed) and the same
     chip on each match. This is separate from "Mark reviewed", which marks a whole match as done.
+  - The **Predictions** tab (built 2026-12-17) lists every prediction still to review (Defend
+    station, Spawn, Attack station), filtered by map and type, laid out like Stations. Clicking
+    one opens its form, its map zoomed to the predicted icon; an Attack also shows the spawns
+    its attempts started from (attack.py's `attempts` rule), each reviewed in the Attack's form
+    ("Spawn it started from": ✓ Right / runner-up / Use selected, saved on the Spawn with the
+    Attack), and stays listed until its station and spawns are all reviewed. Reviewed ones leave the list: a
+    review that looks wrong comes back as a question in "Questions for you".
   - On 2026-12-06: carnifexGG had 44 to review, and MatoTM 2 (12 of its matches were done).
 
 ## Station of a Cashout Defend

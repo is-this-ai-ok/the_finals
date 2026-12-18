@@ -1,0 +1,45 @@
+[
+ {
+  "t": 11788,
+  "station": "18",
+  "runner_up": "1",
+  "at": [
+   571,
+   1543
+  ],
+  "player": {
+   "t": "3:16:04",
+   "x": 1390,
+   "y": 2280,
+   "facing": "SW (223)",
+   "zone": "Argon District",
+   "anchor": "the yellow roof with the 'PRESENTED BY' + OSP UZE floor print and grey AC units; matched to the map image's NE Argon print (1310-1470, 2156-2396), which is the 'OZE PRESENTED BY' print the user saw ahead-right from the canopy at (764, 2334) facing E [you: commit 2:36:23 photo], but seen here from another side and OSP UZE prints repeat in Argon (5 copies on the image, one more on a wall at 3:16:30)",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Zone first: yellow roofs with curved black lanes = Argon, south part [you: zone table] (3:16:23, 3:16:42). Team Started Cashout at 3:16:28 is ZanyGrenade (yellow 1 diamond, $25000) plugging in: at 3:16:27 he is 20 m ahead-right, A 16 m at ~228 while facing S (178). Readings (CASHOUT marker; FOV assumed ~120, not measured on this stream): 3:15:58 A 94 m at ~233; 3:16:04 A 75 m at ~228 (centre-right, from the print roof); 3:16:23 A 21 m at ~244 (centre, facing 241, the box at the roof's far edge with palms and white hotels right beyond); 3:16:28 A clamped to the bottom-right band (below / behind-right: the box is below the roof); 3:16:37 A 18 m at ~268 (facing W, centre-left), big white hotel close on the left, the far ENGIMO tower behind the box: the same layout as the user's S18 photo from Appoh 1:12:37 (facing W, A in front of the ENGIMO tower). Cross-checks from the 3:16:04 spot: S18 84 m at 14.7 (94 at 13.1) at 235 vs 75 m at 228: PASS at map.md's long-reading scale (-11 %, 7 deg); S1 67-75 m at 212: distance PASS, bearing 16 deg off: FAIL; S12 bearing ~180: FAIL; S10 46 m: FAIL. Also against S1: S1's white ENGIMO pillar with the red banner [you: commit 2:47:40, 2:59:29 photos] would stand ~13 m ahead between us and the box at 3:16:23 if the box were S1; not in view. At 3:17:40 a yellow outdoor staircase beside the roof, the box 18 m ahead below (fits S18's entry, but that part is mine). at = 75 m x 14.7 along 228 from the assumed print spot, 13 m from S18. Runner-up S1 (the other Argon-south icon). guess (leaning likely: assumed anchor, one long projection plus the user's S18 view)."
+ },
+ {
+  "t": 12151,
+  "station": "none",
+  "runner_up": "17",
+  "at": [
+   1690,
+   2100
+  ],
+  "player": {
+   "t": "3:22:25",
+   "x": 1850,
+   "y": 2100,
+   "facing": "W (270)",
+   "zone": "Argon District / the Argon-Glamor street",
+   "anchor": "high above the N-S street between Argon and Glamor looking W down on Argon's east-edge yellow roof: the east-edge OSP UZE logo (1565, 1886) at ~35 deg left and the NE 'PRESENTED BY' print (1390, 2280) at ~16-21 deg right; both from the map image [mine]",
+   "anchor_kind": "assumed",
+   "independent_checks": [
+    "3:22:30 (12150) and 3:22:31 (12151): the box's yellow roof edge drops straight onto the red-floored N-S street between Argon and Glamor with a jump pad (map image ~(1845, 2136)); C 8 m S of us on that roof at 3:22:28 and 11 m (pinned right) from beside the jump pad at 3:22:31: the box is at Argon's east edge (x ~1680 +- 15 m). The street runs across the screen while facing W (3:22:25-26 compass W), so it's the N-S street, not Fremont. Nearest icon S17 (1247, 2315) is ~33 m W of that edge, 37 m from the spot: FAIL (> 2x the ~7 m allowance of an 8-11 m reading)",
+    "3:22:16 (12136) from Glamor's grey AC-fan roof across the street facing W (compass W), C 22 m ahead centre-left; 3:22:28 C 8 m: S17 would read ~58 m and ~46 m from those spots: FAIL both by distance (> 2x); no other icon within 60 m (S6 68 m, S16 ~80 m)"
+   ]
+  },
+  "why": "Defend starts with our Team Stole a Cashout at 3:22:31 after the 3:22:11 Attack (Final: we stole the other team's C, $25000; the Complete at 3:24:11 is 120 s after 3:22:11, so their cashout started about when our Attack row starts). Not linked, no same-cashout link. Zone: Glamor red roofs on the approach (3:21:56-3:22:06), the box on Argon's yellow roof with curved black lanes and an OSP UZE print (3:22:25), the red street with a jump pad, palms and white-red Glamor fronts (POKER / SALOON / STAGE signs) below its east edge (3:22:30-31). Readings (CASHOUT marker): 3:22:11 C ~21 m W inside a dome, 3:22:16 C 22 m W (centre-left) from a grey roof across the street; 3:22:25 C 18 m due W, below, at the near (east) edge of the yellow roof; 3:22:28 facing 163 C 8 m at ~185, below through a hole; 3:22:31 C 11 m pinned right (side only). All put the box at Argon's east edge by the street, y ~2100 (+- 40 m: the y comes from map-image prints). Icons: S17 (1247, 2315) 37 m W, empty entry, FAIL by distance from every frame; S6 68 m on the Fremont canopy, FAIL; S16 / vault in Glamor across the street, FAIL (the box is on the yellow roof, west side). So none at Argon's east edge; if the user's rule forces an icon, S17 (runner-up). guess."
+ }
+]

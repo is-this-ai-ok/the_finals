@@ -155,6 +155,10 @@ python3 .claude/skills/tag-vod/scripts/vod.py combine OUT/tags.json OUT/part*.js
 
 ## 5b. Second pass: Enemy Appears (after the VOD is merged)
 
+**Paused (the user, 2026-12-17): don't run this pass.** Focus is on Cashout Attack and Spawn
+predictions; the unreviewed Enemy Appears were removed from `map-data.json` (their
+`vod_review/<key>.enemy-appears.json` copies are kept). Ask the user before resuming it.
+
 Needs the combined `OUT/tags.json` and the taggers' OCR TSVs (`OUT/tagger*/*.tsv`). Run it in a
 Supacode tab (about 3 min per match):
 ```sh
@@ -192,7 +196,8 @@ learns from the last (the 85-match batch of 2026-12-06 repeated the same mistake
 4. **Review:** before the user reviews predictions made a while ago, run `station.py stale`: a
    "none" (or a pick) that an icon added since may answer is re-predicted first. Then the user
    links the actual station in VOD Review (or "It's the runner-up", or a new
-   icon at the ✕) and fills in "How I found it" (`howFound`). The Matches tab shows
+   icon at the ✕) and fills in "How I found it" (`howFound`), usually from the app's
+   Predictions tab (what's left to review, by map and type). The Matches tab shows
    `◎ evaluated / made` per map.
 5. **Record:** `station.py evidence <Map> --photos`, then a `station-recorder` agent for the map,
    then, in the main session:
@@ -209,6 +214,14 @@ learns from the last (the 85-match batch of 2026-12-06 repeated the same mistake
 the Matches tab's `⤓ evaluated / made`, with its own filters): `spawn.py todo / context / frames /
 set / apply / report / evidence` (`knowledge/README.md` → "Spawns"). **One match at a time** for now
 (2026-12-15): predict it, the user reviews, record what they taught, then the next.
+
+**Predicted Attacks** (the same `predicted` fields on an unlinked Cashout Attack; the Matches tab's
+`⚔ evaluated / made`): `attack.py split KEY` once after every merge or update (one Attack per
+attempt: our team wipe ends one, the respawn starts the next; the user's rule, 2026-12-17), then
+`attack.py chain` (from the Defends the user linked; rerun after
+every Defend review), then the chainless ones in rounds of 3 matches on one map with
+`attack-predictor` agents, which also predict each attempt's spawn (`knowledge/README.md` →
+"Attacks"). The user's priorities: the station, then the spawn.
 
 ## Questions for the user: the app's "Questions for you" tab
 

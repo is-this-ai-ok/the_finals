@@ -29,6 +29,7 @@
         <button data-view="maps" title="Map markers">Maps</button>
         <button data-view="matches" title="Pick a creator's match to review, by map and loadout">Matches</button>
         <button data-view="stations" title="Cashout Defends at the station you click on the map">Stations</button>
+        <button data-view="predictions" id="predictions-nav" title="Claude's predictions still to review (Defend stations, Spawns, Attacks), by map and type">Predictions</button>
         <button data-view="shorts" title="Timestamps marked interesting: candidates for a Short">Shorts</button>
         <button data-view="questions" id="questions-nav" title="Claude's questions for you: the map, the VOD moments and the predictions they're about">Questions for you</button>
         <button data-view="vod" title="Review a VOD next to the map (R)">VOD Review</button>
@@ -337,6 +338,16 @@
         <div class="row" id="st-shorts"></div>
         <p class="hint" id="st-hint"></p>
         <ul id="st-list" class="dist-list ts-list"></ul>
+      </div>
+
+      <!-- Predictions: every prediction still to review, by map and type. Click one: its map and
+           icon on the left, its moment in the player, its form open. -->
+      <div id="pred-col" hidden>
+        <div class="row pred-filters">
+          <select id="pred-map" title="Only this map's predictions"></select>
+        </div>
+        <div class="q-tabs" id="pred-types"></div>
+        <ul id="pred-list" class="dist-list ts-list"></ul>
       </div>
 
       <!-- Questions for you: Claude's questions (data/questions.json). The open one's map is on the

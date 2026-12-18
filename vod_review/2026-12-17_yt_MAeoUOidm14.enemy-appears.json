@@ -1,0 +1,288 @@
+{
+ "matches": [
+  {
+   "start": 1238,
+   "finish": 1710,
+   "map": "Bernal.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "KS-23",
+    "gadgets": [
+     "C4",
+     "Barricade",
+     "Smoke Grenade"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "private Final Round lobby (custom match, 2 teams of 3, Cashout rules). Team THE BOUNDLESS vs THE LIVE WIRES. Lost: THE LIVE WIRES stole our cashout and reached the goal; DEFEATED / ELIMINATED banner at 1710."
+   },
+   "events": [
+    {
+     "t": 1662.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 223,66,168 at 926,294"
+    }
+   ]
+  },
+  {
+   "start": 1832,
+   "finish": 2179,
+   "map": "Fangwai City.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "KS-23",
+    "gadgets": [
+     "C4",
+     "Barricade",
+     "Smoke Grenade"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "private Final Round lobby (custom match, 2 teams of 3, Cashout rules). Team THE BOUNDLESS vs THE LIVE WIRES. Not abandoned: THE LIVE WIRES completed their second cashout ($25,000 -> $50,000) at 2178 with 8:16 on the clock, ELIMINATED banner at 2179 and a DEFEATED FINAL ROUND / FANGWAI CITY card at 2199, so the result is 2nd place. Start taken from the timer (13:58 at 1834)."
+   },
+   "events": [
+    {
+     "t": 2059.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 305"
+    }
+   ]
+  },
+  {
+   "start": 2273,
+   "finish": 2854,
+   "map": "Fortune Stadium.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "KS-23",
+    "gadgets": [
+     "C4",
+     "Barricade",
+     "Smoke Grenade"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "private Final Round lobby (custom match, 2 teams of 3, Cashout rules). Team THE BOUNDLESS vs THE LIVE WIRES. THE LIVE WIRES' second cashout completed at 2853 (match end); ELIMINATED banner 2854, DEFEATED FINAL ROUND / FORTUNE STADIUM card 2874."
+   },
+   "events": [
+    {
+     "t": 2332.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 305"
+    },
+    {
+     "t": 2429.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 260 -> 120"
+    },
+    {
+     "t": 2569.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 285 -> 265"
+    }
+   ]
+  },
+  {
+   "start": 2961,
+   "finish": 3369,
+   "map": "Galaxy Estates.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "KS-23",
+    "gadgets": [
+     "C4",
+     "Barricade",
+     "Smoke Grenade"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "private Final Round lobby (custom match, 2 teams of 3, Cashout rules). Team THE BOUNDLESS vs THE LIVE WIRES. Won: our second cashout (stolen at 3333) completed at 3369 with the WINNERS banner."
+   },
+   "events": [
+    {
+     "t": 3106.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 154,77,32 at 238,728"
+    },
+    {
+     "t": 3334.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 154,77,24 at 383,373"
+    }
+   ]
+  },
+  {
+   "start": 3689,
+   "finish": 4288,
+   "map": "Kyoto.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "M60",
+    "gadgets": [
+     "C4",
+     "Barricade",
+     "Smoke Grenade"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "private Final Round lobby (custom match, 2 teams of 3, Cashout rules). Team THE BOUNDLESS vs THE LIVE WIRES. Switched from KS-23 (FR1-FR4) to M60 for this match. Won: re-stolen cashout completed at 4285 ($50,000), WINNERS banner 4288."
+   },
+   "events": [
+    {
+     "t": 3841.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 165"
+    },
+    {
+     "t": 3888.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 285"
+    },
+    {
+     "t": 3952.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 176"
+    },
+    {
+     "t": 4165.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 172,41,28 at 812,613"
+    },
+    {
+     "t": 4266.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 206 -> 158"
+    }
+   ]
+  },
+  {
+   "start": 4405,
+   "finish": 5016,
+   "map": "Monaco.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "KS-23",
+    "gadgets": [
+     "C4",
+     "Barricade",
+     "Smoke Grenade"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "private Final Round lobby (custom match, 2 teams of 3, Cashout rules). Team THE BOUNDLESS vs THE LIVE WIRES. Back on KS-23. Won: cashout stolen at 5010 completed at 5016 with the WINNERS banner."
+   },
+   "events": [
+    {
+     "t": 4520,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 289"
+    },
+    {
+     "t": 4730.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 187"
+    }
+   ]
+  },
+  {
+   "start": 5138,
+   "finish": 5842,
+   "map": "Nozomi-Citadel.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "KS-23",
+    "gadgets": [
+     "C4",
+     "Barricade",
+     "Smoke Grenade"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "private Final Round lobby (custom match, 2 teams of 3, Cashout rules). Team THE BOUNDLESS vs THE LIVE WIRES. Lost: THE LIVE WIRES stole our cashout at 5834 and it completed at 5842 ($50,000); ELIMINATED banner 5842. The 5595 steal completed 3 s later (5598)."
+   },
+   "events": [
+    {
+     "t": 5299.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 213,47,136 at 636,166"
+    },
+    {
+     "t": 5751.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 320 -> 156"
+    }
+   ]
+  },
+  {
+   "start": 5959,
+   "finish": 6539,
+   "map": "Seoul.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "KS-23",
+    "gadgets": [
+     "C4",
+     "Barricade",
+     "Smoke Grenade"
+    ],
+    "round": "Final",
+    "variant": "Under Construction",
+    "note": "private Final Round lobby (custom match, 2 teams of 3, Cashout rules). Team THE BOUNDLESS vs THE LIVE WIRES. Fog. Lost: THE LIVE WIRES' second cashout completed at 6536 ($50,000); ELIMINATED banner 6539. Our cashout at 6334 completed with no pop-up read (scoreboard $0 -> $25,000)."
+   },
+   "events": [
+    {
+     "t": 6331.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 285"
+    }
+   ]
+  },
+  {
+   "start": 6692,
+   "finish": 6915,
+   "map": "Seoul.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Medium",
+    "specialization": "Healing Beam",
+    "weapon": "R .357",
+    "gadgets": [
+     "Frag Grenade",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "round": "Final",
+    "variant": "Under Construction",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "private Final Round lobby (custom match, 2 teams of 3, Cashout rules). Team THE BOUNDLESS vs THE LIVE WIRES. Seoul rematch, fog. Unfinished: EkaZo leaves the game (ABANDONING MATCH, YES LEAVE GAME) at 6916 with 10:19 on the clock and $0 each, so Finish is the last gameplay second and there is no result. Switched to Medium for this match. Third gadget (slot 3 grenade) read as Goo Grenade from the HUD name only a few times."
+   },
+   "events": []
+  }
+ ]
+}

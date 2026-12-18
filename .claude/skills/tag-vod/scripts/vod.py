@@ -90,7 +90,10 @@ def canonical(source, vid):
     return f'https://www.twitch.tv/videos/{vid}' if source == 'twitch' else f'https://www.youtube.com/watch?v={vid}'
 
 
-FORMAT = {'twitch': '1080p60/1080p/best', 'youtube': '299+140/bv*[height<=1080][vcodec^=avc1]+ba[ext=m4a]/b'}
+# YouTube: a live archive's HLS 1080p60 (312+234) first. Its DASH formats (299+140) need yt-dlp to
+# solve the "n challenge", and when that fails (2026-12-16) they 403 a few MB in.
+FORMAT = {'twitch': '1080p60/1080p/best',
+          'youtube': '312+234/299+140/bv*[height<=1080][vcodec^=avc1]+ba[ext=m4a]/b'}
 
 
 def info(url):

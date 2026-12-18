@@ -147,6 +147,38 @@ in `map.md`, `general.md` → "Spawns", and a line in the spawn score log below.
 | 2026-12-15 | Perzzon Monaco R1 6:19:42 + carnifex Galaxy Final 1:44:01 (random) | 2 (likely 2) | 1 | Galaxy sp13 right (✕ 3 m), matched to the user's sp13 photo (departure-board hall); Monaco "none" wrong: sp5, the runner-up (✕ 22 m), whose photo shows the same VAULT 1 at 78–79 m; trilateration alone, the photos not checked |
 | 2026-12-15 | 4 random: digcron Nozomi Final 0:27:35, lycommit Bernal R1 7:12:23, impieux Galaxy R2 3:32:09, Perzzon Bernal R2 0:11:24 | 6 (likely 6) | ? | first round with the photo-first and 10–20 m rules; Nozomi sp3 + Galaxy sp13 by photo, the rest by readings (Bernal has no spawn photos) |
 
+## Attacks: predicting an Attack's station and its spawns
+
+Started 2026-12-17. The station first, then the spawn each attempt started from (`general.md` →
+"Attacks"); the same `predicted` fields as a Defend, plus `chain` (the Defend's id) on the ones
+the chain gave. The app reviews them as Defends (the Matches tab's `⚔ evaluated / made`).
+
+Recall, per VOD or for every VOD:
+0. **`attack.py split KEY`** after a merge or update: one Attack per attempt (cut at our team
+   wipes, the next starting at the respawn; under 5 s dropped). The first attempt keeps the
+   Attack's id, link and notes; each keeps `cut: { from: <original start>, n }`. Running it again
+   changes nothing.
+1. **`attack.py chain`** (no frames): every unlinked Attack whose station follows from a Defend
+   the user linked. Rerun it after each Defend review: it refreshes its own predictions and drops
+   them when their Defend is unlinked.
+2. **`attack.py todo KEY [MAP]`**: what's left, each with its attempts and spawns; "waits for the
+   … Defend" ones come from the chain once that Defend is reviewed, so predict only "no chain".
+3. **Rounds of 3 matches on one map**, as for Defends: one `attack-predictor` agent per match
+   (`vod_review/attack-predictions/r<round>_<vod id>_<start>.json` and `…_spawns.json`), then
+   `attack.py apply KEY FILE` and `spawn.py apply KEY FILE_spawns`.
+
+Record, after the user's review: `attack.py backtest` for the chain; for the predictor's answers
+the same as Defends (the station's entry, Mistakes, the predictor's steps in
+`.claude/agents/attack-predictor.md`), and a line in the attack score log below.
+
+### Attack score log
+
+| Date | VOD | Attacks checked | Right | Note |
+|---|---|---|---|---|
+| 2026-12-17 | all 24 VODs | 25 linked (backtest) | 20 of 20 with a chain | 227 chain predictions written; 5 linked Attacks had no chain |
+| 2026-12-17 | 9 VODs | 48 chain predictions reviewed | 40 | 8 misses: 6 had our team wipe in/just before the Attack (the first attempt went elsewhere); chain now "Likely; check the first attempt" when wiped (backtest: Sure 41/43, Likely 19/25) |
+| 2026-12-17 | all VODs | after `attack.py split` (one Attack per attempt) | ends in our steal 33/33, after steal 27/35 | Sure 42/44, Likely 9/14; 18 chain predictions on the new attempts |
+
 ## Score log
 
 | Date | VOD | Defends checked | Right | Note |

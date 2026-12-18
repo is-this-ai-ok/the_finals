@@ -1,0 +1,84 @@
+[
+ {
+  "t": 6097,
+  "station": "2",
+  "runner_up": "none",
+  "at": [
+   2530,
+   450
+  ],
+  "player": {
+   "t": "1:41:33",
+   "x": 2530,
+   "y": 450,
+   "facing": "SE (141°)",
+   "zone": "Apartments",
+   "anchor": "Embark's S12 rework view 0g40 (camera 1833, 1347 facing SE: the blue block with the white diagonal stripe, AC units at its foot, the SEOUL banner on the right) re-found through a window at 1:41:11.5, B ~85 m at ~143°; then B 52 m at ~160° (1:41:19), 35 m (1:41:22), 26 m (1:41:24), box in hand at 1:41:33 [you: S12 rework image 0g40xhanxvsh1; the match mine]",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Stole B (STEAL prompt, box 1 m) at 1:41:33 = 6093; the Defend starts 6097, Complete 6165 (another team's 6035 start + 130). Teleport scan: none (respawn at 6058, then a run of ~4.5-5.5 m/s, B 134 → 92 → 52 → 35 → 1 m). Zone by look: Apartments (1:41:11 the 0g40 block, 1:41:19 an apartment stairwell with blue walls, 1:41:22-24 a garden with trees and planters, 1:41:29-33 an open concrete loggia with a railing and the city beyond, facing SE, high up). FOV not calibrated (assumed ~115°; offsets used were <20°). Scale 13 (map.md long readings 12-14; script 10). From the 0g40 spot the 85 m at ~143° puts the box at ~(2470-2550, 400-530): the south block's E side, by the tree courtyard (garden at -9 s with B 26 m fits); 1:41:19 B 52 m at 160° puts us inside the logo-roof block (indoors, fits). Cross-checks against S2 (2600, 821): from 0g40 S2 is 129°, 1001 u = 77 m at 13 vs 85 m at 143° -> bearing 14° off, distance 10 % short: borderline FAIL; and S2 would put the 1:41:19 stairwell in the open street N of the logo block: FAIL. S5 (2110, 809): 605 u = 47 m vs 85 m: FAIL. Other-cashout check: A 161 m at the box fits S7 or S1 from either spot (no help). The loggia doesn't match S2's [mine] room (teal floor, white walls); only [you] looks count, and S2's [you] entry (behind a window in the grey residence tower, seen from (2795, 888)) doesn't rule it out. I believe this is a new station in the Apartments' south block, E side (~30 m S of S2, a different block on the image), but the anchor is an Embark view re-found through a window (assumed), so by the rule the pick is the nearest fitting icon, S2, with none as runner-up: please check. guess"
+ },
+ {
+  "t": 6233,
+  "station": "1",
+  "runner_up": "none",
+  "at": [
+   3420,
+   1800
+  ],
+  "player": {
+   "t": "1:43:58",
+   "x": 3420,
+   "y": 1800,
+   "facing": "SE (140°)",
+   "zone": "Hospital",
+   "anchor": "chained: from the Defend-1 area (1:43:13, D 103 m at ~37°, grey inactive marker) and from a roof/atrium ~64 m E of D (1:43:51, D 64 m at ~260°); both put D near (3400-3500, 1650-1990) [mine]",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Teleport: a Gateway at 1:43:51-55 (D 64 m W at 1:43:51, the glass-cube whirl at 1:43:55, D on the box 'E USE' at 1:43:58): only frames after it place the box, and they show the box ~2 m away in a dark hospital ward (beds, venetian-blind window, a yellow cabinet) [mine]. TEAM STARTED CASHOUT at 1:43:55 (teammate HeroicWeb 3 m). Zone by look: Hospital (ward with beds; lobby with waiting chairs, a folding screen and a blue wall with a white A at 1:43:23, D 35 m; D 13 m above at 1:43:28; green-turf roofs with louvred AC at 1:43:40-49). Placement is chained: the 1:43:13 reading (103 m at ~37° from near the Defend-1 box, itself unlinked, +25 m) and the 1:43:51 reading (64 m at ~260° from a spot I put in the east block by look only) agree on D ~ (3420, 1800) ± 50 m, by the user's terrace spot (3419, 1824) near the 101 tower, in the west block / middle. Icons: S8 (3744, 1672) is 25 m but Moving Platforms only and the box was on a still pedestal in a ward (no platform): out. S1 (4158, 2051) 55 m: FAIL by distance from the chained spot. S3 (4196, 2237) 63 m, S7 (4474, 1488) 80 m: FAIL. I believe this is a new Hospital station (none) around (3420, 1800), but the anchor is chained / assumed, so the rule gives the nearest Hospital icon, S1, with none as runner-up: please check. guess"
+ },
+ {
+  "t": 6397,
+  "station": "1",
+  "runner_up": "none",
+  "at": [
+   4158,
+   2051
+  ],
+  "at_from": "icon",
+  "player": {
+   "t": "1:46:40 (round clock 2:07)",
+   "x": 3420,
+   "y": 1800,
+   "facing": "unknown",
+   "zone": "Hospital",
+   "anchor": "none: the VOD cuts between 1:46:37 (clock 2:45) and 1:46:40 (clock 2:07); after the cut we're on a green-turf roof with court lines under the stands, A 33 m behind; no landmark I can place (x, y is only a rough guess: the Defend-2 building, if the lobby is the same)",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Same cashout as the 6460 Defend (start 6397 + 130 = Complete 6527), so both are one station; neither is linked. Cut: clock 2:45 at 1:46:37 (carrying a vault box in a beige office with big windows, A 7 m, just after a Gateway at 1:46:34) and 2:07 at 1:46:40 with the TEAM STARTED CASHOUT pop-up; the box spot comes only from after the cut. Zone by look: Hospital (at 1:47:00 a reception hall with 접수·수납 queue displays, waiting chairs, a folding screen and palms, A 23 m; at 1:47:38 the box 2 m away in a medical room with blue cabinets and shelves, windows on the left). The reception hall looks like the Defend-2 lobby (folding screen, chairs, hanging displays): maybe the same building as the 6233 box (~3420, 1800), not confirmed [mine]. No position placed, so `at` is worked back from the icon: S1, the nearest Hospital ground icon to the Defend-2 estimate; runner-up none (a new Hospital station shared with 6233). guess"
+ },
+ {
+  "t": 6460,
+  "station": "1",
+  "runner_up": "none",
+  "at": [
+   4158,
+   2051
+  ],
+  "at_from": "icon",
+  "player": {
+   "t": "1:47:40",
+   "x": 3420,
+   "y": 1800,
+   "facing": "SSW (~200°)",
+   "zone": "Hospital",
+   "anchor": "none placed: at the box (A 2 m, after the steal) in a hospital medical room, window on the left; no confirmed landmark (x, y is only a rough guess: the Defend-2 building, if the lobby is the same)",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "The steal back (Team Stole a Cashout 6460, Complete 6527 = 6397 + 130), so the same cashout and station as the 6397 Defend; A 2 m at 1:47:40 in a hospital medical room (blue cabinets, shelves, a destroyed ceiling, window on the left looking at a blue-white facade), a THE FINALS box beside us at 1:47:38. Zone Hospital by look (the reception hall with queue displays at 1:47:00). No placement: `at` from the icon. Same pick as 6397: S1, runner-up none (maybe the same new station as 6233). guess"
+ }
+]

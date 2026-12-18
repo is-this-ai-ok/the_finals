@@ -1,0 +1,86 @@
+[
+ {
+  "key": "2026-12-12_twitch_2956818736.mp4",
+  "map": "SYS-HORIZON",
+  "variant": "Standard Issue",
+  "round": "Final",
+  "start": 3809,
+  "defends": [
+   3929,
+   4118
+  ],
+  "out": "vod_review/station-predictions/ha_2956818736_3809.json"
+ },
+ {
+  "key": "2026-12-12_twitch_2956818736.mp4",
+  "map": "SYS-HORIZON",
+  "variant": "Standard Issue",
+  "round": "Final",
+  "start": 4360,
+  "defends": [
+   4424,
+   4625
+  ],
+  "out": "vod_review/station-predictions/ha_2956818736_4360.json"
+ },
+ {
+  "key": "2026-12-12_twitch_2956818736.mp4",
+  "map": "Fortune Stadium",
+  "variant": "Standard Issue",
+  "round": "Final",
+  "start": 7363,
+  "defends": [
+   7442,
+   7616,
+   7803
+  ],
+  "out": "vod_review/station-predictions/fa_2956818736_7363.json"
+ },
+ {
+  "key": "2026-12-12_twitch_2956818736.mp4",
+  "map": "Fortune Stadium",
+  "variant": "Standard Issue",
+  "round": "Final",
+  "start": 8111,
+  "defends": [
+   8180,
+   8355
+  ],
+  "out": "vod_review/station-predictions/fa_2956818736_8111.json"
+ },
+ {
+  "key": "2026-12-12_twitch_2956818736.mp4",
+  "map": "Fortune Stadium",
+  "variant": "Standard Issue",
+  "round": "Final",
+  "start": 8616,
+  "defends": [
+   8656,
+   8858,
+   9024
+  ],
+  "out": "vod_review/station-predictions/fa_2956818736_8616.json"
+ },
+ {
+  "key": "2026-12-12_twitch_2956818736.mp4",
+  "map": "Las Vegas",
+  "variant": "Standard Issue",
+  "round": "Final",
+  "start": 9546,
+  "defends": [
+   9896
+  ],
+  "out": "vod_review/station-predictions/va_2956818736_9546.json"
+ },
+ {
+  "key": "2026-12-12_twitch_2956818736.mp4",
+  "map": "Las Vegas",
+  "variant": "Sandstorm",
+  "round": "Final",
+  "start": 10068,
+  "defends": [
+   10483
+  ],
+  "out": "vod_review/station-predictions/va_2956818736_10068.json"
+ }
+]

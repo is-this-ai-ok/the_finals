@@ -1,0 +1,961 @@
+{
+ "matches": [
+  {
+   "start": 1238,
+   "finish": 1710,
+   "map": "Bernal.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "KS-23",
+    "gadgets": [
+     "C4",
+     "Barricade",
+     "Smoke Grenade"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "private Final Round lobby (custom match, 2 teams of 3, Cashout rules). Team THE BOUNDLESS vs THE LIVE WIRES. Lost: THE LIVE WIRES stole our cashout and reached the goal; DEFEATED / ELIMINATED banner at 1710."
+   },
+   "events": [
+    {
+     "t": 1238,
+     "type": "spawn",
+     "why": "match start (timer 13:59 at 1239)"
+    },
+    {
+     "t": 1261,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 1295,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 1309,
+     "end": 1429,
+     "type": "cashout_attack",
+     "why": "1 other bar (final); ends at their complete"
+    },
+    {
+     "t": 1319,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 1429,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 1454,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 1495,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 1520,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 1590,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 1590,
+     "end": 1695,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 1695,
+     "end": 1710,
+     "type": "cashout_attack",
+     "why": "after steal"
+    }
+   ]
+  },
+  {
+   "start": 1832,
+   "finish": 2179,
+   "map": "Fangwai City.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "KS-23",
+    "gadgets": [
+     "C4",
+     "Barricade",
+     "Smoke Grenade"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "private Final Round lobby (custom match, 2 teams of 3, Cashout rules). Team THE BOUNDLESS vs THE LIVE WIRES. Not abandoned: THE LIVE WIRES completed their second cashout ($25,000 -> $50,000) at 2178 with 8:16 on the clock, ELIMINATED banner at 2179 and a DEFEATED FINAL ROUND / FANGWAI CITY card at 2199, so the result is 2nd place. Start taken from the timer (13:58 at 1834)."
+   },
+   "events": [
+    {
+     "t": 1832,
+     "type": "spawn",
+     "why": "match start (timer 13:58 at 1834)"
+    },
+    {
+     "t": 1885,
+     "end": 2004,
+     "type": "cashout_attack",
+     "why": "1 other bar (final); ends at their complete"
+    },
+    {
+     "t": 1981,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 2006,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 2027,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 2058,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2058,
+     "end": 2080,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 2080,
+     "end": 2178,
+     "type": "cashout_attack",
+     "why": "after steal; ends at their complete (match end)"
+    },
+    {
+     "t": 2148,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 2173,
+     "type": "spawn",
+     "why": "team respawn"
+    }
+   ]
+  },
+  {
+   "start": 2273,
+   "finish": 2854,
+   "map": "Fortune Stadium.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "KS-23",
+    "gadgets": [
+     "C4",
+     "Barricade",
+     "Smoke Grenade"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "private Final Round lobby (custom match, 2 teams of 3, Cashout rules). Team THE BOUNDLESS vs THE LIVE WIRES. THE LIVE WIRES' second cashout completed at 2853 (match end); ELIMINATED banner 2854, DEFEATED FINAL ROUND / FORTUNE STADIUM card 2874."
+   },
+   "events": [
+    {
+     "t": 2273,
+     "type": "spawn",
+     "why": "match start (timer 13:58 at 2275)"
+    },
+    {
+     "t": 2302,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 2331,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2331,
+     "end": 2388,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 2388,
+     "end": 2429,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 2429,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2429,
+     "end": 2451,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 2432,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 2451,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 2468,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 2508,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 2521,
+     "end": 2569,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 2533,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 2569,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 2569,
+     "end": 2617,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 2617,
+     "end": 2640,
+     "type": "cashout_attack",
+     "why": "after steal; ends at their complete"
+    },
+    {
+     "t": 2618,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 2643,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 2734,
+     "end": 2853,
+     "type": "cashout_attack",
+     "why": "1 other bar (final); ends at their complete (match end)"
+    },
+    {
+     "t": 2739,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 2762,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 2801,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 2825,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 2852,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 2961,
+   "finish": 3369,
+   "map": "Galaxy Estates.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "KS-23",
+    "gadgets": [
+     "C4",
+     "Barricade",
+     "Smoke Grenade"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "private Final Round lobby (custom match, 2 teams of 3, Cashout rules). Team THE BOUNDLESS vs THE LIVE WIRES. Won: our second cashout (stolen at 3333) completed at 3369 with the WINNERS banner."
+   },
+   "events": [
+    {
+     "t": 2961,
+     "type": "spawn",
+     "why": "match start (timer 13:58 at 2963)"
+    },
+    {
+     "t": 3026,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 3046,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 3046,
+     "end": 3104,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 3092,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3104,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3104,
+     "end": 3166,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 3166,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 3190,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 3219,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 3244,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 3249,
+     "end": 3333,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 3318,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3333,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3333,
+     "end": 3369,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 3369,
+     "type": "cashout_complete",
+     "why": "scoreboard + WINNERS banner (no pop-up read)"
+    }
+   ]
+  },
+  {
+   "start": 3689,
+   "finish": 4288,
+   "map": "Kyoto.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "M60",
+    "gadgets": [
+     "C4",
+     "Barricade",
+     "Smoke Grenade"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "private Final Round lobby (custom match, 2 teams of 3, Cashout rules). Team THE BOUNDLESS vs THE LIVE WIRES. Switched from KS-23 (FR1-FR4) to M60 for this match. Won: re-stolen cashout completed at 4285 ($50,000), WINNERS banner 4288."
+   },
+   "events": [
+    {
+     "t": 3689,
+     "type": "spawn",
+     "why": "match start (timer 13:58 at 3691)"
+    },
+    {
+     "t": 3732,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 3757,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 3770,
+     "end": 3837,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 3837,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3837,
+     "end": 3890,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 3852,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3890,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 3922,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 3948,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3948,
+     "end": 4030,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 4023,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 4030,
+     "end": 4067,
+     "type": "cashout_attack",
+     "why": "after steal; ends at their complete"
+    },
+    {
+     "t": 4048,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 4133,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 4165,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4165,
+     "end": 4207,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 4207,
+     "end": 4262,
+     "type": "cashout_attack",
+     "why": "after steal"
+    },
+    {
+     "t": 4262,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4262,
+     "end": 4285,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 4285,
+     "type": "cashout_complete",
+     "why": "scoreboard ($25,000 -> $50,000, no pop-up read)"
+    }
+   ]
+  },
+  {
+   "start": 4405,
+   "finish": 5016,
+   "map": "Monaco.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "KS-23",
+    "gadgets": [
+     "C4",
+     "Barricade",
+     "Smoke Grenade"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "private Final Round lobby (custom match, 2 teams of 3, Cashout rules). Team THE BOUNDLESS vs THE LIVE WIRES. Back on KS-23. Won: cashout stolen at 5010 completed at 5016 with the WINNERS banner."
+   },
+   "events": [
+    {
+     "t": 4405,
+     "type": "spawn",
+     "why": "match start (timer 13:57 at 4408)"
+    },
+    {
+     "t": 4475,
+     "end": 4520,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 4520,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4520,
+     "end": 4598,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 4555,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 4598,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 4617,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 4644,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 4697,
+     "end": 4730,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 4730,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4730,
+     "end": 4761,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 4761,
+     "end": 4816,
+     "type": "cashout_attack",
+     "why": "after steal; ends at their complete"
+    },
+    {
+     "t": 4784,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 4807,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 4896,
+     "end": 5010,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 4934,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 4954,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 5007,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 5010,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5010,
+     "end": 5016,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 5016,
+     "type": "cashout_complete",
+     "why": "scoreboard + WINNERS banner (no pop-up read)"
+    }
+   ]
+  },
+  {
+   "start": 5138,
+   "finish": 5842,
+   "map": "Nozomi-Citadel.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "KS-23",
+    "gadgets": [
+     "C4",
+     "Barricade",
+     "Smoke Grenade"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "private Final Round lobby (custom match, 2 teams of 3, Cashout rules). Team THE BOUNDLESS vs THE LIVE WIRES. Lost: THE LIVE WIRES stole our cashout at 5834 and it completed at 5842 ($50,000); ELIMINATED banner 5842. The 5595 steal completed 3 s later (5598)."
+   },
+   "events": [
+    {
+     "t": 5138,
+     "type": "spawn",
+     "why": "match start (timer 13:59 at 5139)"
+    },
+    {
+     "t": 5159,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 5190,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 5210,
+     "end": 5299,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 5215,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 5299,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5299,
+     "end": 5320,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 5312,
+     "type": "team_wipe_ours",
+     "why": "kill feed + TEAM RESPAWNING"
+    },
+    {
+     "t": 5320,
+     "end": 5330,
+     "type": "cashout_attack",
+     "why": "after steal; ends at their complete"
+    },
+    {
+     "t": 5342,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 5478,
+     "end": 5595,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 5515,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 5540,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 5595,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5595,
+     "end": 5598,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 5598,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 5682,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 5722,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 5722,
+     "end": 5834,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 5834,
+     "end": 5842,
+     "type": "cashout_attack",
+     "why": "after steal; ends at their complete (match end)"
+    },
+    {
+     "t": 5836,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 5959,
+   "finish": 6539,
+   "map": "Seoul.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "KS-23",
+    "gadgets": [
+     "C4",
+     "Barricade",
+     "Smoke Grenade"
+    ],
+    "round": "Final",
+    "variant": "Under Construction",
+    "note": "private Final Round lobby (custom match, 2 teams of 3, Cashout rules). Team THE BOUNDLESS vs THE LIVE WIRES. Fog. Lost: THE LIVE WIRES' second cashout completed at 6536 ($50,000); ELIMINATED banner 6539. Our cashout at 6334 completed with no pop-up read (scoreboard $0 -> $25,000)."
+   },
+   "events": [
+    {
+     "t": 5959,
+     "type": "spawn",
+     "why": "match start (timer 13:59 at 5960)"
+    },
+    {
+     "t": 5995,
+     "type": "team_wipe_ours",
+     "why": "TEAM RESPAWNING from 5996; kill feed unreadable"
+    },
+    {
+     "t": 6021,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 6032,
+     "end": 6152,
+     "type": "cashout_attack",
+     "why": "1 other bar (final); ends at their complete"
+    },
+    {
+     "t": 6160,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 6185,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 6213,
+     "end": 6291,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 6283,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 6291,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 6291,
+     "end": 6334,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 6334,
+     "type": "cashout_complete",
+     "why": "scoreboard ($0 -> $25,000, no pop-up read)"
+    },
+    {
+     "t": 6368,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 6406,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 6416,
+     "end": 6536,
+     "type": "cashout_attack",
+     "why": "1 other bar (final); ends at their complete (match end)"
+    },
+    {
+     "t": 6431,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 6492,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 6516,
+     "type": "spawn",
+     "why": "team respawn"
+    }
+   ]
+  },
+  {
+   "start": 6692,
+   "finish": 6915,
+   "map": "Seoul.webp",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Medium",
+    "specialization": "Healing Beam",
+    "weapon": "R .357",
+    "gadgets": [
+     "Frag Grenade",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "round": "Final",
+    "variant": "Under Construction",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "private Final Round lobby (custom match, 2 teams of 3, Cashout rules). Team THE BOUNDLESS vs THE LIVE WIRES. Seoul rematch, fog. Unfinished: EkaZo leaves the game (ABANDONING MATCH, YES LEAVE GAME) at 6916 with 10:19 on the clock and $0 each, so Finish is the last gameplay second and there is no result. Switched to Medium for this match. Third gadget (slot 3 grenade) read as Goo Grenade from the HUD name only a few times."
+   },
+   "events": [
+    {
+     "t": 6692,
+     "type": "spawn",
+     "why": "match start (timer 13:59 at 6694)"
+    }
+   ]
+  }
+ ]
+}

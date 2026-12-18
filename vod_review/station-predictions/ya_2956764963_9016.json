@@ -1,0 +1,104 @@
+[
+ {
+  "t": 9063,
+  "station": "17",
+  "runner_up": "4",
+  "at": [
+   475,
+   882
+  ],
+  "player": {
+   "t": "2:30:38",
+   "x": 665,
+   "y": 1085,
+   "facing": "W (265)",
+   "zone": "Pavilion",
+   "anchor": "the red pavilion's south gallery over the frozen pond (red lacquered gallery, pond and arched bridge on the left) [you: Appoh 4:04:12, the pavilion look; S6 spot]",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "A teammate (SpeedyReward, carrier '1') plugged in at 2:31:03 while UNI was ~74 m off (2:30:55: A 74 m, carrier 85 m, both pinned at the right edge). At 2:30:38 UNI was on the red pavilion's gallery facing 265 (compass read by hand), and the grey, not yet active A showed '?6 m' (96 or 56, smeared) about 42 deg left = bearing ~223. At 96 m x 2.9 that puts it at (475, 882) in Training Quarters (at 56 m it would be (554, 966)). The box is on a moving platform: 2:31:38 (scope view: a dark deck with red THE FINALS rim walls under a dome shield) and 2:32:03 (A CASHOUT $8000 on a red rim wall, ~10-16 m WSW of UNI under a red canopy with a red-sun banner). In 2:32:23-2:32:46 the pagoda is ahead from a roof and the box 22 m behind, and facing 338 at 2:32:46 the pagoda isn't in view, which fits being west of it. A platform in Training Quarters = S17's circuit; at is 145 u (~50 m) from S17, inside the 50-80 m circuit allowance. Runner-up S4 (the ground station beside it) in case the deck I saw isn't the box's. The compass is mostly unreadable on this stream (bitrate), FOV assumed 120 deg. guess"
+ },
+ {
+  "t": 9138,
+  "station": "17",
+  "runner_up": "4",
+  "at": [
+   475,
+   882
+  ],
+  "at_from": "the same cashout's 2:30:38 reading (not linked)",
+  "player": {
+   "t": "2:32:33",
+   "x": 700,
+   "y": 860,
+   "facing": "toward the pagoda (heading unreadable)",
+   "zone": "Training Quarters / Residential (from the look)",
+   "anchor": "none placed: on a high snowy roof with the pagoda ahead, A 22 m behind-left (bottom band) (x, y a rough guess from the look: W of the pagoda)",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Team Stole a Cashout at 2:32:18 is the 2:31:03 cashout taken back: 2:31:03 + 130 s = 2:33:13, and the Complete came at 2:33:12. Neither event is linked, so it isn't sure. The frames agree on their own: at 2:32:00-2:32:03 the A box is on a red-rimmed moving platform 10-19 m W / WSW of UNI (2:32:00.5 heading 255, A 19 m slightly right and above, inside a dark wooden hall). After the steal, A is 22 m behind-left while UNI faces the pagoda from a roof (2:32:33). Same platform as 9063, so S17 (the Training Quarters platform), runner-up S4. guess"
+ },
+ {
+  "t": 9237,
+  "station": "15",
+  "runner_up": "19",
+  "at": [
+   820,
+   596
+  ],
+  "player": {
+   "t": "2:33:52",
+   "x": 806,
+   "y": 728,
+   "facing": "SE (134)",
+   "zone": "Temples",
+   "anchor": "on the five-tier pagoda itself: its gallery at 2:33:52, its upper tiers and spire right above at 2:33:54 [you: the pagoda (813, 735), 2026-12-09]",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "A teammate plugged in at C at 2:33:57: C turns yellow then, pinned at the right edge. At 2:33:52.5 UNI is on the pagoda's gallery facing 134 (E and S labels on the compass agree). The grey C reads 46 m about 40 deg right (bearing ~174, FOV assumed 120): 133 u gives (820, 596), on the Temples / Entrance / Villa Compound edge. No ground icon is near: S11 123 u, S8 120 u, S14 is Suspended Structures only. The box is on a moving platform when we take it back (2:35:56: CASHOUT $12000 11 m ahead on a dark deck with red rim walls; 2:35:58: the box 3 m away on the deck, pagoda ahead). At 2:36:02 the platform is just below the pagoda's tiers. A platform south and east of the pagoda = S15's 'Entrance and Villa Compound' circuit; at is 132 u (~45 m) from S15's nominal spot. Runner-up S19 (the other Villa Compound circuit), in case this path is S19's or a new one. The spot on the pagoda is assumed: I'm on it, but it's a ~15 m building and I can't tell which side. guess"
+ },
+ {
+  "t": 9358,
+  "station": "15",
+  "runner_up": "19",
+  "at": [
+   822,
+   464
+  ],
+  "at_from": "icon",
+  "player": {
+   "t": "2:35:56",
+   "x": 950,
+   "y": 705,
+   "facing": "W (281)",
+   "zone": "Temples / Villa Compound edge (on the platform)",
+   "anchor": "on the moving platform's deck (red rim walls), C 11 m ahead-left; the pagoda ahead at 2:35:58 at an unknown distance (x, y a rough guess: E of the pagoda, distance not measured)",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Team Stole a Cashout at 2:35:58 is the 2:33:57 cashout taken back: 2:33:57 + 130 = 2:36:07, Complete at 2:36:06. Nothing is linked. UNI is on the platform with the box: 2:35:56 heading 281, C CASHOUT $12000 11 m; 2:35:58 C 3 m. Dark glossy deck, red THE FINALS rim walls, the pagoda ahead to the W, so the platform is E of the pagoda; at 2:36:02 the platform is just below the pagoda's tiers. I can't place the player along the pagoda bearing (no distance), so at is the icon. The box is on a platform near the pagoda's S / E sides, so S15's circuit; runner-up S19. guess"
+ },
+ {
+  "t": 9499,
+  "station": "5",
+  "runner_up": "19",
+  "at": [
+   1130,
+   600
+  ],
+  "player": {
+   "t": "2:38:20.5",
+   "x": 900,
+   "y": 790,
+   "facing": "SE (145)",
+   "zone": "Temples (assumed, NE of the pagoda)",
+   "anchor": "on a high tiered roof; at 2:38:23 the Temples pagoda ahead at bearing ~238 (heading 232 from the W label, pagoda 6 deg right), so I'm on the line NE of the pagoda; distance along it assumed",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "notBubbaa stole it (2:38:19, 'NOTBUBBAA STOLE CASHOUT' at 2:38:22); UNI wasn't at the box. At 2:38:20.5 (heading 145: the E and S labels agree) notBubbaa's label, with the B CASHOUT marker under it, reads 101 m about 12 deg left = bearing ~133. The 101 m is the label's distance, not the CASHOUT marker's (unreadable), but he's at the box. At 2:38:23 B is behind-left (fits ~133) and the pagoda is ahead at ~238, so UNI is on the line NE of the pagoda. Along that line (t = 60-200 u from the pagoda) B lands at (1080-1200, 570-645), Villa Compound's east part, at (1130, 600) for the middle of that range. S5 (1116, 679) is 80 u (27 m) from it. S19 (1140, 757, a platform) is 157 u. At 2:38:02 B was seen below over red walls; I can't tell if that was a platform deck. S5 is the nearest icon that fits; runner-up S19 if the box was on a platform. If UNI was on the Cliffside pagoda instead (its interior shaft at 2:38:07-13 looks like a pagoda), the B reading would land off the map, so I didn't use that. guess"
+ }
+]

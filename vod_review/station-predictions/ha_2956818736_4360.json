@@ -1,0 +1,40 @@
+[
+  {
+    "t": 4424,
+    "station": "12",
+    "runner_up": "7",
+    "at": [3316, 2042],
+    "player": {
+      "t": "1:13:40",
+      "x": 2420,
+      "y": 2215,
+      "facing": "E (91°)",
+      "zone": "void strip S end, between the Art Gallery and Work Space",
+      "anchor": "the jump pad at the S end of the Art Gallery / Work Space void strip (map image ~2420, 2215), spectating drak; copy chosen because the pink bridge between Art Gallery and Work Space is ~20 m N of it (drak under it facing E at 1:13:36, at the pad 4 s later) and the 1:16:20 frame from the other pad (pad1 ~2437, 3102, bridge to its S) points the same way [mine]",
+      "anchor_kind": "assumed",
+      "independent_checks": []
+    },
+    "why": "Teammate plug-in while we were dead (start = Complete 4544 - 120; +$25,000 on the HUD by 1:13:49). Look: once balise reached the box, orange / red-lit offices with conference chairs and a blue-grid glass roof (1:14:30-1:14:52) = Work Space [you: Perzzon 7:25:17, the orange wood building with the blue-grid skylight]. Placing: 1:13:40 (4420, spectating drak, round clock 12:59) at the jump pad on the void floor, facing 91°, CASHOUT B 63 m just right of centre (~94°), the carrier 45 m; 1:14:26 (4466, balise, 12:13) the same pad scene facing ~124°, B 63 m left of centre (~109°). From the pad at 15.3 u/m: 4420 gives (3382, 2148), 4466 (3251, 1936); at = their middle, 8 m from S12, inside / at the E side of Work Space's south block (S12's building). Cross-checks: S12 from the pad 99°, 51 m: bearing PASS (5° / 10°), distance 63 vs 51 = 24 % long (FAIL on the distance alone, but `at` lands 8-13 m from S12, inside 5 m + 20 % = 18 m: PASS). S7 from the pad 87°, 56 m: bearing PASS, distance PASS from 4420; but 1:15:00 (4500, 11:39) balise on the other pad (pad1, the strip's N part: Work Space left, Art Gallery right, the bridge ahead S) facing 167° sees B ~150° (left of centre): S12 from pad1 143° PASS, S7 87° FAIL (63° off). Route: at 1:14:48 (11:51) balise is 46 m N of B still inside red rooms (marker behind, bottom band) and 61 m at 1:14:52: from S12 that's Work Space's north block, from S7 it would be outside the zone (S7 is at the N block's N edge): fits S12. S12's entry is empty (no user look to compare). Runner-up S7, the zone's other icon. Likely (anchor is a map-image pad, the zone is a user tell)."
+  },
+  {
+    "t": 4625,
+    "station": "none",
+    "runner_up": "12",
+    "at": [2080, 2505],
+    "player": {
+      "t": "1:17:04",
+      "x": 2290,
+      "y": 2480,
+      "facing": "W (280°)",
+      "zone": "Art Gallery (SE block, indoors)",
+      "anchor": "launched from the same S-end jump pad (~2420, 2215) at 1:17:00 (facing 25°: the bridge ahead NNE, '..._SPACE' lettering on the building to the E), flew NW (1:17:01, 319°) through the glass E face of the building W of the strip (x <= ~2310) [mine]",
+      "anchor_kind": "assumed",
+      "independent_checks": [
+        "1:17:01-1:17:05 (4621, 4622, 4624, 4625): CASHOUT C read ~40 m at ~295°, 33 m at ~292°, 15 m at ~280° (dead ahead, up the stairs), 11 m ahead up the stairs: all W-NW, inside the building on the W side of the void strip, entered 2-4 s after standing on the jump pad whose E neighbour carries the '..._SPACE' lettering (1:17:00)",
+        "Every icon fails both bearing and distance from the 1:17:04 spot: S12 ~79 m ESE (bearing ~160° off, across the strip in Work Space), S5 ~64 m S in the Library (~60° off, 4x the 15 m reading), S13 ~81 m N in Campus (~55° off); S6 ~89 m NW lies near the bearing but at 6-8x the 11-15 m readings",
+        "map.md: the Art Gallery has a station with no icon yet; a spot that lands there is none [you: 2026-12-09 answer]"
+      ]
+    },
+    "why": "Our Team Started Cashout pop-up (1:17:08) with the box carried by us / drak: at 1:17:04 (4624, round clock 9:35) the box (diamond 2, $25,000) 3 m ahead with 'F PICK UP', the grey C 15 m dead ahead at the top of a long wide red staircase, a glass railing on the right and huge 'THE FINALS' lettering on the right wall; 1:17:05 (4625) C 11 m ahead up the stairs, facing 286°. Approach: 1:16:59-1:17:00 at the jump pad at the S end of the void strip between the Art Gallery and Work Space (Work Space's '..._SPACE' lettering and orange floors on the right, the pink bridge ahead NNE), C 48 m pinned left; launched NW (1:17:01 facing 319°, C ~40 m at ~295°), on the wall at 1:17:02 (facing 309°, C 33 m at ~292°), through the glass at 1:17:03. at = 12 m (15 m HUD minus stairs height) W of the building's E face from the 1:17:04 spot; the 33 m reading from 1:17:02 puts it ~15 m further W, so ±15 m. No icon within 60 m; the Art Gallery has a known station without an icon [you]. The red hall isn't S11's stepped white auditorium (Campus, 90 m N). Runner-up S12 only in case the building were Work Space's (it isn't by the lettering side). Likely (none in the Art Gallery, SE block)."
+  }
+]

@@ -358,6 +358,36 @@ S16".) [you: Monaco 8 notes; carnifex 2:10:43, 1:29:49]
   same station unless the box is within ~5 m of the same placed spot. [you: Perzzon 7:17:31 (S1,
   not S4)]
 
+## Attacks
+
+Predicting which station a Cashout Attack was on and which spawn each attempt started from
+(`README.md` → "Attacks"). What the user wants from them: how top players go and attack a
+station; the station first, then the spawn. [you: 2026-12-17]
+- **The chain answers most of them** (`attack.py chain`): an "after steal" Attack is at our
+  stolen Defend's station; an Attack that ends in our Team Stole a Cashout is at the station of
+  the Defend that starts there. Both together were 20 of 20 on the user's linked Attacks; the
+  steal rule alone 11 of 11. [data: `attack.py backtest`, 2026-12-17] After the user's review of
+  48 chain predictions: 60 of 68 (after steal 27/35, ends in our steal 42/46). [data: 2026-12-17]
+- **Our team wipe breaks the chain**: wiped during the Attack (ends-in-steal rule) or as our box
+  was stolen (after-steal rule), and after the respawn we often went for a different cashout,
+  150–280 m away. Chain predictions with such a wipe: 19 of 25 right ("Likely"); without: 41 of 43
+  ("Sure"). [data: `attack.py backtest`, 2026-12-17]
+- **One Attack per attempt**: our team wipe ends an Attack, and the respawn (the Spawn timestamp)
+  starts a new one, so each attempt has its own station and spawn (`attack.py split`). Before
+  the split, the user linked a whole Attack from its first attempt (MatoTM 1:55:07 Monaco: S28,
+  then our steal at S16 after the wipe). After it, ends-in-steal is 33 of 33. [you: 2026-12-17]
+- **After our box is stolen we don't always chase the thief**: Appoh 1:51:16 Skyway (S3 stolen, went
+  to S1), CarnifexGG 3:20:06 SYS$HORIZON (S9 → S14), 4:16:41 Monaco (S16 → S9), MatoTM 2:24:57
+  Skyway (S7 → S21). [you: 2026-12-17]
+- **When they disagree, the steal wins**: our box was stolen at one station and we then stole
+  another team's at another. [you: Appoh 6:41:54 (Fortune: Defend at S10, the Attack linked to S2)]
+- **Only from a Defend the user linked**, as for stations ("Same cashout"). An Attack behind a
+  predicted Defend waits for that Defend's review, then `attack.py chain` picks it up.
+- **The respawn is a known point** to place an Attack from (since the split, an Attack that
+  follows our wipe starts at it), even when we're wiped again before seeing the box. [mine]
+- **The target is the row's amount:** the attacked cashout's marker reads `CASHOUT $N` with the
+  `+ $N` of the row we're attacking, and keeps its letter until that cashout ends. [mine]
+
 ## Spawns
 
 Predicting which Spawn icon a `Spawn` timestamp is (`README.md` → "Spawns"). First review

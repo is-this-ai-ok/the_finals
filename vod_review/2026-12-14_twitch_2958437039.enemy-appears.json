@@ -1,0 +1,1761 @@
+{
+ "matches": [
+  {
+   "start": 48,
+   "finish": 677,
+   "map": "Monaco.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Suspended Structures",
+    "note": "Team The High Notes."
+   },
+   "events": [
+    {
+     "t": 124.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 294"
+    },
+    {
+     "t": 169.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 211,201,51 at 288,447"
+    },
+    {
+     "t": 350.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 229,175,45 at 1720,994"
+    }
+   ]
+  },
+  {
+   "start": 763,
+   "finish": 1333,
+   "map": "Monaco.webp",
+   "result": "3rd place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The High Notes. Knocked out in 3rd. A sponsor overlay covers the centre ~1140-1150, so the 1153 cashout start has no pop-up."
+   },
+   "events": [
+    {
+     "t": 839.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 174,53,71 at 730,788"
+    },
+    {
+     "t": 1000.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 292"
+    },
+    {
+     "t": 1085.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 169,56,106 at 1214,734"
+    },
+    {
+     "t": 1160.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 242,134,32 at 852,392"
+    }
+   ]
+  },
+  {
+   "start": 1740,
+   "finish": 2327,
+   "map": "Galaxy Estates.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Mighty. An FPS/CPU performance overlay sits over the kill feed in this match."
+   },
+   "events": [
+    {
+     "t": 1915.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 126,54,201 at 1868,535"
+    },
+    {
+     "t": 1948.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 90 -> 73"
+    },
+    {
+     "t": 2055.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 234,52,166 at 896,468"
+    },
+    {
+     "t": 2228.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 53"
+    }
+   ]
+  },
+  {
+   "start": 2416,
+   "finish": 2947,
+   "map": "Galaxy Estates.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Mighty."
+   },
+   "events": [
+    {
+     "t": 2525.8,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 140,54,196 at 1870,534"
+    },
+    {
+     "t": 2649.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 151"
+    },
+    {
+     "t": 2727.0,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 142 -> 122"
+    },
+    {
+     "t": 2836.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 131"
+    },
+    {
+     "t": 2856.2,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 144,58,205 at 1870,534"
+    },
+    {
+     "t": 2905.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 221"
+    },
+    {
+     "t": 2928.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 131 -> 63"
+    }
+   ]
+  },
+  {
+   "start": 3028,
+   "finish": 3378,
+   "map": "Galaxy Estates.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Mighty, vs The Tough Shells. The Final ended early at 3378 (TOURNAMENT WINNERS banner, then the summary with The Mighty in position 1, $50,000 vs $0); it isn't a stream cut."
+   },
+   "events": [
+    {
+     "t": 3089.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 279"
+    },
+    {
+     "t": 3125.0,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 302"
+    },
+    {
+     "t": 3144.2,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 179,118,20 at 1620,648"
+    },
+    {
+     "t": 3186.5,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 177,112,35 at 592,498"
+    },
+    {
+     "t": 3264.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 198,154,50 at 1278,380"
+    },
+    {
+     "t": 3317.5,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 169,104,51 at 700,397"
+    }
+   ]
+  },
+  {
+   "start": 3780,
+   "finish": 4379,
+   "map": "Fangwai City.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Winch Claw",
+    "weapon": "SA1216",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Frag Grenade"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Overdogs. The 4175 wipe events.py suggested was The Ultra-Rares wiping The Tough Shells, so it's left out."
+   },
+   "events": [
+    {
+     "t": 3884.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 229"
+    },
+    {
+     "t": 3906.5,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 223,112,5 at 865,392"
+    },
+    {
+     "t": 4048.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 251"
+    },
+    {
+     "t": 4254.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 285 -> 250"
+    }
+   ]
+  },
+  {
+   "start": 4472,
+   "finish": 5074,
+   "map": "Fangwai City.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Winch Claw",
+    "weapon": "SA1216",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Frag Grenade"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Overdogs."
+   },
+   "events": [
+    {
+     "t": 4587.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 175"
+    },
+    {
+     "t": 4674.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 271"
+    },
+    {
+     "t": 4730.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 305"
+    },
+    {
+     "t": 4795.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 247 -> 169"
+    },
+    {
+     "t": 5008.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 269"
+    }
+   ]
+  },
+  {
+   "start": 5156,
+   "finish": 5575,
+   "map": "Fangwai City.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Winch Claw",
+    "weapon": "SA1216",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Frag Grenade"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Overdogs. Result screen: SUMMARY THE OVERDOGS / TOURNAMENT WINNERS, then WINNERS RANKED CASHOUT / FANGWAI CITY."
+   },
+   "events": [
+    {
+     "t": 5255.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 236"
+    },
+    {
+     "t": 5300.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 295"
+    },
+    {
+     "t": 5472.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 173"
+    }
+   ]
+  },
+  {
+   "start": 5992,
+   "finish": 6528,
+   "map": "Seoul.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Winch Claw",
+    "weapon": "SA1216",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Frag Grenade"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The High Notes. Two wipes events.py suggested (6231, 6468) were single kills with no team line and no tile countdown; left out."
+   },
+   "events": [
+    {
+     "t": 6115.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 256"
+    },
+    {
+     "t": 6238.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 192"
+    },
+    {
+     "t": 6340.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 200"
+    },
+    {
+     "t": 6430.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 255"
+    },
+    {
+     "t": 6464.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 5"
+    }
+   ]
+  },
+  {
+   "start": 6698,
+   "finish": 7262,
+   "map": "Seoul.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Winch Claw",
+    "weapon": "BFR Titan",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Frag Grenade"
+    ],
+    "round": "Round 2",
+    "variant": "Under Construction",
+    "note": "Team The High Notes. Weapon changed from SA1216 (Round 1) to BFR Titan for this round."
+   },
+   "events": [
+    {
+     "t": 6839.2,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 144,78,240 at 886,476"
+    },
+    {
+     "t": 6960.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 249"
+    },
+    {
+     "t": 7046.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 242"
+    },
+    {
+     "t": 7195.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 300"
+    }
+   ]
+  },
+  {
+   "start": 7353,
+   "finish": 7742,
+   "map": "Seoul.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Winch Claw",
+    "weapon": "BFR Titan",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Frag Grenade"
+    ],
+    "round": "Final",
+    "variant": "Moving Platforms",
+    "note": "Team The High Notes, vs The Jet Setters. Result screen: TOURNAMENT WINNERS, The High Notes (1) in position 1; the KNOCKED OUT text is the other half of that screen."
+   },
+   "events": [
+    {
+     "t": 7415.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 290 -> 180"
+    },
+    {
+     "t": 7642.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 219,55,157 at 886,522"
+    }
+   ]
+  },
+  {
+   "start": 8127,
+   "finish": 8759,
+   "map": "SYS-HORIZON.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Medium",
+    "specialization": "Shockwave",
+    "weapon": "R .357",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Ultra. Twitch chat over the game mid-right."
+   },
+   "events": [
+    {
+     "t": 8217.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 250 -> 60"
+    },
+    {
+     "t": 8268.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 172,66,23 at 1114,446"
+    },
+    {
+     "t": 8357.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 182,67,34 at 992,327"
+    },
+    {
+     "t": 8405.8,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 142,52,5 at 78,452"
+    },
+    {
+     "t": 8486.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 147,58,24 at 690,434"
+    },
+    {
+     "t": 8610.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 250 -> 232"
+    }
+   ]
+  },
+  {
+   "start": 8849,
+   "finish": 9365,
+   "map": "SYS-HORIZON.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Medium",
+    "specialization": "Shockwave",
+    "weapon": "R .357",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Ultra."
+   },
+   "events": [
+    {
+     "t": 8937.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 250 -> 232"
+    },
+    {
+     "t": 9137.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 250 -> 202"
+    },
+    {
+     "t": 9247.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 250 -> 204"
+    }
+   ]
+  },
+  {
+   "start": 9444,
+   "finish": 9864,
+   "map": "SYS-HORIZON.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Medium",
+    "specialization": "Shockwave",
+    "weapon": "R .357",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Ultra. Won on the final cashout completing at 9864 (WINNERS RANKED CASHOUT banner)."
+   },
+   "events": [
+    {
+     "t": 9542.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 250 -> 74"
+    },
+    {
+     "t": 9614.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 250 -> 187"
+    },
+    {
+     "t": 9752.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 250 -> 187"
+    },
+    {
+     "t": 9813.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 250 -> 221"
+    }
+   ]
+  },
+  {
+   "start": 10351,
+   "finish": 10944,
+   "map": "Las Vegas.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Sandstorm",
+    "note": "Team The Retros. Last Defend stolen at 10927 by the team that completed it 2 s later."
+   },
+   "events": [
+    {
+     "t": 10382.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 177 -> 35"
+    },
+    {
+     "t": 10389.2,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 195,103,8 at 1010,503"
+    },
+    {
+     "t": 10598.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 141,10,7 at 192,507"
+    },
+    {
+     "t": 10704.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 191,120,70 at 786,356"
+    },
+    {
+     "t": 10814.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 155,113,66 at 1516,883"
+    },
+    {
+     "t": 10878,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 221"
+    }
+   ]
+  },
+  {
+   "start": 11034,
+   "finish": 11622,
+   "map": "Las Vegas.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Retros. Switched from the Lewis Gun (Round 1) to the KS-23."
+   },
+   "events": [
+    {
+     "t": 11084.8,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 177,109,10 at 1399,288"
+    },
+    {
+     "t": 11337.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 145,55,198 at 1870,534"
+    },
+    {
+     "t": 11441.8,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 182,133,21 at 604,458"
+    },
+    {
+     "t": 11507.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 137,55,193 at 1868,534"
+    },
+    {
+     "t": 11579.8,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 232,127,27 at 884,410"
+    }
+   ]
+  },
+  {
+   "start": 11713,
+   "finish": 12251,
+   "map": "Las Vegas.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Retros. Won on the final cashout completing at 12251 (WINNERS banner)."
+   },
+   "events": [
+    {
+     "t": 11810.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 129,70,217 at 856,458"
+    },
+    {
+     "t": 11868.2,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 130,55,189 at 1868,535"
+    },
+    {
+     "t": 12169.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 142,56,198 at 1868,535"
+    },
+    {
+     "t": 12228.2,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 138,58,194 at 1870,535"
+    }
+   ]
+  },
+  {
+   "start": 12504,
+   "finish": 13081,
+   "map": "Galaxy Estates.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "SA1216",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The High Notes."
+   },
+   "events": [
+    {
+     "t": 12597.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 295"
+    },
+    {
+     "t": 12794.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 256"
+    },
+    {
+     "t": 12836.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 295"
+    },
+    {
+     "t": 12978.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 214,54,146 at 898,442"
+    },
+    {
+     "t": 13032.8,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 205,151,41 at 118,462"
+    }
+   ]
+  },
+  {
+   "start": 13182,
+   "finish": 13813,
+   "map": "Galaxy Estates.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "SA1216",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The High Notes."
+   },
+   "events": [
+    {
+     "t": 13261.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 283"
+    },
+    {
+     "t": 13368,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 271"
+    },
+    {
+     "t": 13466.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 205"
+    },
+    {
+     "t": 13614.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 178"
+    }
+   ]
+  },
+  {
+   "start": 13903,
+   "finish": 14301,
+   "map": "Galaxy Estates.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "SA1216",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The High Notes. Won by stealing the last cashout (CASHOUT STOLEN BONUS) at 14296, completed 14301; summary header TOURNAMENT WINNERS, $50,000 to $0."
+   },
+   "events": [
+    {
+     "t": 13969.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 310 -> 280"
+    },
+    {
+     "t": 14036.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 248"
+    }
+   ]
+  },
+  {
+   "start": 14534,
+   "finish": 15062,
+   "map": "Bernal.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "SA1216",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Socialites."
+   },
+   "events": [
+    {
+     "t": 14691.8,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 146,55,204 at 1870,534"
+    },
+    {
+     "t": 14797.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 225"
+    },
+    {
+     "t": 14931,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 44 -> 34"
+    }
+   ]
+  },
+  {
+   "start": 15149,
+   "finish": 15690,
+   "map": "Bernal.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "SA1216",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Socialites."
+   },
+   "events": [
+    {
+     "t": 15204.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 205"
+    },
+    {
+     "t": 15251.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 205"
+    },
+    {
+     "t": 15287.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 259"
+    },
+    {
+     "t": 15417.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 283"
+    },
+    {
+     "t": 15558.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 312"
+    },
+    {
+     "t": 15632.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 229,52,159 at 942,400"
+    }
+   ]
+  },
+  {
+   "start": 15776,
+   "finish": 16292,
+   "map": "Bernal.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "KS-23",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "Suspended Structures",
+    "note": "Team The Socialites. Switched from the SA1216 (Rounds 1-2) to the KS-23. Won on the final cashout completing at 16289 (WINNERS RANKED CASHOUT banner 16292)."
+   },
+   "events": [
+    {
+     "t": 15893.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 142,54,202 at 1871,534"
+    },
+    {
+     "t": 15965.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 288"
+    },
+    {
+     "t": 16287.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 230"
+    }
+   ]
+  },
+  {
+   "start": 16501,
+   "finish": 17087,
+   "map": "Seoul.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "SA1216",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Mighty. T9R1."
+   },
+   "events": [
+    {
+     "t": 16611.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 245"
+    },
+    {
+     "t": 16654.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 240,61,171 at 879,348"
+    },
+    {
+     "t": 16840.8,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 146,86,241 at 958,349"
+    },
+    {
+     "t": 16855.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 127,49,191 at 1871,535"
+    }
+   ]
+  },
+  {
+   "start": 17224,
+   "finish": 17784,
+   "map": "Seoul.webp",
+   "result": "4th place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "SA1216",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Under Construction",
+    "note": "Team The Mighty. T9R2. Knocked out (4th place) by the team wipe at 17777; the respawn at 17801 is after the finish and isn't tagged."
+   },
+   "events": [
+    {
+     "t": 17292.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 213"
+    },
+    {
+     "t": 17356.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 273"
+    },
+    {
+     "t": 17693.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 148,74,241 at 892,548"
+    }
+   ]
+  },
+  {
+   "start": 18006,
+   "finish": 18638,
+   "map": "Skyway Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "BFR Titan",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Ultra. T10R1."
+   },
+   "events": [
+    {
+     "t": 18081.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 131,70,220 at 864,486"
+    },
+    {
+     "t": 18227.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 195"
+    },
+    {
+     "t": 18335.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 300"
+    },
+    {
+     "t": 18355.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 237,183,46 at 1722,994"
+    }
+   ]
+  },
+  {
+   "start": 18726,
+   "finish": 19358,
+   "map": "Skyway Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "BFR Titan",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Round 2",
+    "variant": "Up Down Left Right",
+    "note": "Team The Ultra. T10R2. Our $18,000 at 19245 shows on the scoreboard with no pop-up read."
+   },
+   "events": [
+    {
+     "t": 18812.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 309"
+    },
+    {
+     "t": 18889.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 325 -> 279"
+    },
+    {
+     "t": 18985.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 237,119,6 at 948,284"
+    }
+   ]
+  },
+  {
+   "start": 19440,
+   "finish": 19822,
+   "map": "Skyway Stadium.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "BFR Titan",
+    "gadgets": [
+     "Dome Shield",
+     "RPG-7",
+     "Healing Emitter"
+    ],
+    "round": "Final",
+    "variant": "High Rise",
+    "note": "Team The Ultra. T10F. The second cashout completing ($25,000 -> $50,000) ends the Final with the WINNERS banner at 19822."
+   },
+   "events": [
+    {
+     "t": 19532.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 142,106,5 at 1566,920"
+    },
+    {
+     "t": 19576.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 148,109,5 at 1457,626"
+    },
+    {
+     "t": 19706.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 325 -> 231"
+    },
+    {
+     "t": 19766.8,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 144,77,49 at 1290,330"
+    }
+   ]
+  },
+  {
+   "start": 20110,
+   "finish": 20741,
+   "map": "Bernal.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "SR-84",
+    "gadgets": [
+     "Sonar Grenade",
+     "Gateway",
+     "Translocator"
+    ],
+    "round": "Round 1",
+    "variant": "Suspended Structures",
+    "note": "Team The Mighty. T11R1. Twitch chat/merch banner cover the kill feed area at times."
+   },
+   "events": [
+    {
+     "t": 20265.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 160"
+    },
+    {
+     "t": 20399.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 112"
+    },
+    {
+     "t": 20484.5,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 152,68,224 at 888,404"
+    },
+    {
+     "t": 20539.8,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 230,53,158 at 892,494"
+    }
+   ]
+  },
+  {
+   "start": 20828,
+   "finish": 21375,
+   "map": "Bernal.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "93R",
+    "gadgets": [
+     "Sonar Grenade",
+     "Gateway",
+     "Translocator"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Mighty. T11R2. Weapon 93R this round (SR-84 in Round 1)."
+   },
+   "events": [
+    {
+     "t": 20879.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 61"
+    },
+    {
+     "t": 20962.5,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 233,55,163 at 752,432"
+    },
+    {
+     "t": 21139.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 175 -> 103"
+    },
+    {
+     "t": 21241.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 143"
+    }
+   ]
+  },
+  {
+   "start": 21463,
+   "finish": 22107,
+   "map": "Bernal.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Cloaking Device",
+    "weapon": "93R",
+    "gadgets": [
+     "Sonar Grenade",
+     "Gateway",
+     "Translocator"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Mighty. T11F. The last cashout completing ends the Final (WINNERS banner 22107)."
+   },
+   "events": [
+    {
+     "t": 21553.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 216,116,24 at 1000,462"
+    },
+    {
+     "t": 21650.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 225,116,14 at 917,442"
+    },
+    {
+     "t": 21857.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 73"
+    },
+    {
+     "t": 22000.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 234,121,19 at 867,468"
+    }
+   ]
+  },
+  {
+   "start": 22409,
+   "finish": 23015,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Medium",
+    "specialization": "Shockwave",
+    "weapon": "AKM",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Socialites. T12R1. The team wipe at 23005 respawns at 23032, after the QUALIFIED banner (not tagged)."
+   },
+   "events": [
+    {
+     "t": 22519.8,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 240,129,27 at 862,468"
+    },
+    {
+     "t": 22651.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 229,118,13 at 848,468"
+    },
+    {
+     "t": 22721.8,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 233,178,34 at 1652,994"
+    },
+    {
+     "t": 22936.8,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 199,146,34 at 1502,995"
+    },
+    {
+     "t": 22954.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 244,172,48 at 1652,994"
+    }
+   ]
+  },
+  {
+   "start": 23095,
+   "finish": 23666,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Medium",
+    "specialization": "Shockwave",
+    "weapon": "AKM",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Socialites. T12R2."
+   },
+   "events": [
+    {
+     "t": 23158.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 226,59,169 at 886,478"
+    },
+    {
+     "t": 23257.2,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 225,56,163 at 910,350"
+    },
+    {
+     "t": 23321.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 250 -> 181"
+    },
+    {
+     "t": 23417.5,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 195,122,31 at 874,116"
+    },
+    {
+     "t": 23490.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 235,132,30 at 910,468"
+    }
+   ]
+  },
+  {
+   "start": 23795,
+   "finish": 24285,
+   "map": "Fortune Stadium.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Medium",
+    "specialization": "Shockwave",
+    "weapon": "AKM",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Socialites. T12F. Won: our last $25,000 cashout completes at the finish ($25,000 -> $50,000 vs $25,000), then TOURNAMENT WINNERS and the summary's TOURNAMENT WINNERS header."
+   },
+   "events": [
+    {
+     "t": 23829.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 250 -> 181"
+    },
+    {
+     "t": 23871.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 250 -> 181"
+    },
+    {
+     "t": 24004.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 250 -> 140"
+    },
+    {
+     "t": 24038.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 250 -> 204"
+    },
+    {
+     "t": 24172.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 250 -> 169"
+    }
+   ]
+  },
+  {
+   "start": 24777,
+   "finish": 25353,
+   "map": "Fangwai City.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Medium",
+    "specialization": "Shockwave",
+    "weapon": "AKM",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Big Splash. Ranked runs two cashouts: we held both 24862-24914 (16000) and again 24941-24963."
+   },
+   "events": [
+    {
+     "t": 24833,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 138 -> 2"
+    },
+    {
+     "t": 24883.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 250 -> 120"
+    },
+    {
+     "t": 24956.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 250 -> 225"
+    },
+    {
+     "t": 25226.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 250 -> 199"
+    }
+   ]
+  },
+  {
+   "start": 25448,
+   "finish": 26005,
+   "map": "Fangwai City.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Medium",
+    "specialization": "Shockwave",
+    "weapon": "AKM",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Big Splash."
+   },
+   "events": [
+    {
+     "t": 25539.8,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 222,115,21 at 934,424"
+    },
+    {
+     "t": 25614.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 250 -> 233"
+    },
+    {
+     "t": 25699,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 229 -> 133"
+    },
+    {
+     "t": 25799.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 222,119,25 at 885,465"
+    },
+    {
+     "t": 25876.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 143,57,201 at 1868,534"
+    }
+   ]
+  },
+  {
+   "start": 26090,
+   "finish": 26736,
+   "map": "Fangwai City.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Medium",
+    "specialization": "Shockwave",
+    "weapon": "AKM",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Big Splash vs The Vogues. Final ended early (3:18 on the clock) when our second $25,000 cashout completed; TOURNAMENT WINNERS banner."
+   },
+   "events": [
+    {
+     "t": 26189.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 227,124,24 at 864,476"
+    },
+    {
+     "t": 26253.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 250 -> 158"
+    },
+    {
+     "t": 26412.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 250 -> 175"
+    },
+    {
+     "t": 26657.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 234,126,32 at 882,494"
+    }
+   ]
+  },
+  {
+   "start": 26972,
+   "finish": 27606,
+   "map": "Seoul.webp",
+   "result": "5th place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Medium",
+    "specialization": "Shockwave",
+    "weapon": "AKM",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Overdogs. Knocked out in Round 1 (5th place) while wiped and attacking the last cashout."
+   },
+   "events": [
+    {
+     "t": 27039.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 250 -> 230"
+    },
+    {
+     "t": 27098.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 140,54,199 at 1866,534"
+    },
+    {
+     "t": 27228.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 223,126,35 at 886,492"
+    },
+    {
+     "t": 27289.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 211,51,145 at 880,476"
+    },
+    {
+     "t": 27509.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 250 -> 221"
+    }
+   ]
+  },
+  {
+   "start": 27810,
+   "finish": 28441,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Medium",
+    "specialization": "Shockwave",
+    "weapon": "AKM",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Socialites."
+   },
+   "events": [
+    {
+     "t": 28007,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 235 -> 175"
+    },
+    {
+     "t": 28290.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 225,54,162 at 890,474"
+    },
+    {
+     "t": 28343.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 250 -> 220"
+    }
+   ]
+  },
+  {
+   "start": 28529,
+   "finish": 29084,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Medium",
+    "specialization": "Shockwave",
+    "weapon": "AKM",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Socialites."
+   },
+   "events": [
+    {
+     "t": 28594.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 132 -> 59"
+    },
+    {
+     "t": 28653.2,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 155,77,244 at 888,496"
+    },
+    {
+     "t": 28690.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 152 -> 75"
+    },
+    {
+     "t": 28828.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 250 -> 238"
+    },
+    {
+     "t": 28942.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 134,73,225 at 866,454"
+    }
+   ]
+  },
+  {
+   "start": 29174,
+   "finish": 29678,
+   "map": "Fortune Stadium.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Medium",
+    "specialization": "Shockwave",
+    "weapon": "Cerberus 12GA",
+    "gadgets": [
+     "Jump Pad",
+     "Goo Grenade",
+     "Defibrillator"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Socialites. Switched from AKM (Rounds 1-2) to Cerberus 12GA for the Final. Final ended early when our second $25,000 cashout completed ($25,000 + $25,000 vs $0); TOURNAMENT WINNERS banner."
+   },
+   "events": [
+    {
+     "t": 29269.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 250 -> 229"
+    },
+    {
+     "t": 29614.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 250 -> 172"
+    }
+   ]
+  }
+ ]
+}

@@ -87,6 +87,11 @@ def main():
     video, tsv, a, b, out = sys.argv[1], sys.argv[2], float(sys.argv[3]), float(sys.argv[4]), sys.argv[5]
     rows = ocr_rows(tsv, a, b)
     cal = calibrate(rows)
+    if cal:
+        # The money column is the same for every row, but a row's OCR box can start at its team logo
+        # (uni_'s T5, 2026-12-17), which put that row's tile on another row's: use the rightmost.
+        mx = max(x for _, x in cal)
+        cal = [(y, mx) for y, _ in cal]
     if not cal:
         sys.exit('no scoreboard rows found in the text: is OCR.tsv for this range, and is the scoreboard visible?')
     print('rows (y, money x): ' + ', '.join(f'{y},{x}' for y, x in cal), file=sys.stderr)

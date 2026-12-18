@@ -124,8 +124,11 @@ reviewing. Vault and cashout station sightings aren't tagged any more (the user 
       we may be attacking the other one, or moving on: this rule separates the two.
   - **Ends** at the earliest of: `team_stole_cashout` (a Defend starts there); that cashout's
     `+ $N` disappearing (completed, or taken by a third team); the match finish.
+  - **Our team wipe ends it**, and the respawn starts a new Attack (one per attempt; the user,
+    2026-12-17). Taggers may still give one Attack across wipes: `attack.py split` cuts it after
+    the merge.
   - **Not** start or end signals: `STEAL` / `HOLD TO STEAL` / `BEING STOLEN` prompts; leaving
-    the station, opening a vault, depositing our own box, or a team wipe of ours. Leaving looks
+    the station, opening a vault, depositing our own box. Leaving looks
     the same as moving on after our cashout is done.
   - An Attack and a Defend can overlap (we deposit our own box while still attacking).
 - **`why`** on a phase says which rule gave it (`complete`, `stolen`, `after steal`,

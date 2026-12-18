@@ -1,0 +1,8 @@
+[
+ {"t": "2:36:04", "spawn": "1", "runner_up": "13", "at": [2031, 680],
+  "why": "First frames on the ground (2:36:05-2:36:08): a courtyard with a tree in a round white planter, HOLTOW lettering on a white wall, orange garage doors and an orange perforated wall, a THE FINALS jump pad ahead, facing N (~5): map.md's sp1 entry (facing N from sp1 a doorway opens onto a courtyard of trees in round white planters, HOLTOW lettering) [you: Perzzon 0:42:14 spot]. Trees = Sector 3's south side [you]. B (target) 144 / 129 m at ~25 deg fits S17 from sp1 (137 m at 22). A grey (inactive) A marker a short way N fits the row (S8 / S11, ~36 m) from sp1; from sp13 the nearest icon (S10) is 8 m WNW, not N. likely"},
+ {"t": "2:38:30", "spawn": "26", "runner_up": "21", "at": [800, 3510],
+  "why": "Blue ISEUL-T area under the stadium glass: an ELIMINATION STREAKS billboard, a big iseul-t wall logo, white louvred cabinets, a vertical zipline (2:38:32-2:38:40). Two-marker fit 8 s in (A 95 m at ~41, C 144 m at ~194) puts us at ~(949, 3680) if A = S2 and C = S4 (14.6 u/m); walking back ~15 m (A 110 -> 95 m) gives ~(800, 3510), 6 m from sp26. Rests on two unlinked stations and a scale 11 % under map.md's: guess"},
+ {"t": "2:41:46", "spawn": "26", "runner_up": "27", "at": [700, 3040],
+  "why": "Blue ISEUL-T hall (2:41:48), headline B 141 m, D 152 m; 2:41:50 heading 53, B 134 m at ~29, D 140 m at ~80; then a launch brings us 6 s later to the same billboard / cabinets spot as 2:38:32. With B = S2 and D = S17 (14.6 u/m) the drop-in fits ~(680-855, 3040): sp26 ~27 m away, sp20 35+ m. If B is S9 (the runner-up) with D = S14 at 16.4, the drop-in fits ~(260-450, 2270-2310), 10-15 m from sp27 / sp4: hence sp27 as the runner-up. guess"}
+]

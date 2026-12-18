@@ -1,0 +1,1102 @@
+{
+ "matches": [
+  {
+   "start": 22,
+   "finish": 613,
+   "map": "Galaxy Estates.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "SR-84",
+    "gadgets": [
+     "Translocator",
+     "Sonar Grenade",
+     "Gateway"
+    ],
+    "round": "Round 1",
+    "unsure": [
+     "specialization",
+     "gadgets"
+    ],
+    "note": "Team The Ultra-Rares. VOD starts in the deploy (no lineup card or variant screen); start from the HUD clock 9:28 at 22. Specialization from the HUD icon (never named); gadget slots matched from HUD icons + the HUD names Sonar Grenade / Gateway / Translocator."
+   },
+   "events": [
+    {
+     "t": 100.8,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 146,81,15 at 906,496"
+    },
+    {
+     "t": 280.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 186,139,67 at 136,396"
+    },
+    {
+     "t": 535.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 155,92,60 at 731,692"
+    }
+   ]
+  },
+  {
+   "start": 741,
+   "finish": 1357,
+   "map": "Galaxy Estates.webp",
+   "result": "4th place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "SR-84",
+    "gadgets": [
+     "Translocator",
+     "Sonar Grenade",
+     "Gateway"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "Team The Ultra-Rares. Knocked out: 4TH PLACE IN THE TOURNAMENT. Our last cashout was stolen at 1350 while we were wiped (1347)."
+   },
+   "events": [
+    {
+     "t": 885.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 80"
+    },
+    {
+     "t": 1248.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 182,28,118 at 896,526"
+    },
+    {
+     "t": 1314.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 175 -> 49"
+    }
+   ]
+  },
+  {
+   "start": 1801,
+   "finish": 2371,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "SR-84",
+    "gadgets": [
+     "Translocator",
+     "Sonar Grenade",
+     "Gateway"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "Team The Steamrollers."
+   },
+   "events": [
+    {
+     "t": 1903.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 175 -> 154"
+    },
+    {
+     "t": 1961.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 175 -> 135"
+    },
+    {
+     "t": 2220,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 154"
+    }
+   ]
+  },
+  {
+   "start": 2489,
+   "finish": 3118,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "SR-84",
+    "gadgets": [
+     "Translocator",
+     "Sonar Grenade",
+     "Gateway"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "Team The Steamrollers. The 2866 complete's pop-up only shows at 2872 (queued behind TEAM WIPE); scoreboard $21,275 + $12,000 -> $33,775 at 2866."
+   },
+   "events": [
+    {
+     "t": 2662.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 152,61,239 at 864,504"
+    },
+    {
+     "t": 2701.2,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 208,123,49 at 900,532"
+    },
+    {
+     "t": 2775.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 216,126,39 at 914,496"
+    }
+   ]
+  },
+  {
+   "start": 3203,
+   "finish": 3598,
+   "map": "Nozomi-Citadel.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "SR-84",
+    "gadgets": [
+     "Translocator",
+     "Sonar Grenade",
+     "Gateway"
+    ],
+    "round": "Final",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "Team The Steamrollers. Won the Final when our second cashout completed (WINNERS banner 3598). Start from the clock (13:58 at 3205)."
+   },
+   "events": [
+    {
+     "t": 3292.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 114"
+    },
+    {
+     "t": 3333.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 175 -> 166"
+    },
+    {
+     "t": 3344.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 199,89,71 at 898,730"
+    },
+    {
+     "t": 3530.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 175 -> 163"
+    },
+    {
+     "t": 3563.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 225,123,24 at 964,457"
+    }
+   ]
+  },
+  {
+   "start": 3957,
+   "finish": 4556,
+   "map": "Monaco.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "LH1",
+    "gadgets": [
+     "Translocator",
+     "Sonar Grenade",
+     "Gateway"
+    ],
+    "round": "Round 1",
+    "variant": "Duck and Cover",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "Team The Steamrollers. Weapon now LH1 (SR-84 in the earlier tournaments)."
+   },
+   "events": [
+    {
+     "t": 4057.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 133,64,216 at 944,508"
+    },
+    {
+     "t": 4078.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 161,113,53 at 1052,452"
+    },
+    {
+     "t": 4217.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 160,146,41 at 1029,209"
+    },
+    {
+     "t": 4432.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 209,39,147 at 904,358"
+    },
+    {
+     "t": 4462.8,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 159,113,21 at 1550,240"
+    }
+   ]
+  },
+  {
+   "start": 4683,
+   "finish": 5315,
+   "map": "Monaco.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "LH1",
+    "gadgets": [
+     "Translocator",
+     "Sonar Grenade",
+     "Gateway"
+    ],
+    "round": "Round 2",
+    "variant": "Suspended Structures",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "Team The Steamrollers. The 5008 steal looks like a teammate's (UNI was ~200 m away), so no Attack before it. The 5241 cashout was the creator's own (CASHOUT STARTED BONUS $4,000, read garbled)."
+   },
+   "events": [
+    {
+     "t": 4759.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 219,46,159 at 902,520"
+    },
+    {
+     "t": 5014.8,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 174,55,115 at 936,870"
+    },
+    {
+     "t": 5245.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 215,49,156 at 932,507"
+    }
+   ]
+  },
+  {
+   "start": 5406,
+   "finish": 5766,
+   "map": "Monaco.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "LH1",
+    "gadgets": [
+     "Translocator",
+     "Sonar Grenade",
+     "Gateway"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "Team The Steamrollers. Stream black / menu ~5629-5691 (nothing readable); our second cashout ($25,000) was already running when gameplay came back at 5692, so its Defend starts at 5692 and its deposit isn't seen. Won when it completed (WINNERS banner 5766)."
+   },
+   "events": [
+    {
+     "t": 5494.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 127,55,207 at 952,442"
+    },
+    {
+     "t": 5553.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 175 -> 99"
+    }
+   ]
+  },
+  {
+   "start": 6143,
+   "finish": 6746,
+   "map": "Skyway Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "LH1",
+    "gadgets": [
+     "Translocator",
+     "Sonar Grenade",
+     "Gateway"
+    ],
+    "round": "Round 1",
+    "variant": "Up Down Left Right",
+    "note": "Team The Tough Shells. Kill feed partly hidden by an FPS overlay and sun glare."
+   },
+   "events": [
+    {
+     "t": 6232.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 218,37,165 at 948,562"
+    },
+    {
+     "t": 6571.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 191,71,123 at 942,824"
+    }
+   ]
+  },
+  {
+   "start": 6838,
+   "finish": 7448,
+   "map": "Skyway Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "LH1",
+    "gadgets": [
+     "Translocator",
+     "Sonar Grenade",
+     "Gateway"
+    ],
+    "round": "Round 2",
+    "variant": "High Rise",
+    "note": "Team The Tough Shells."
+   },
+   "events": [
+    {
+     "t": 6919.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 145,82,51 at 0,571"
+    },
+    {
+     "t": 6969.2,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 197,132,81 at 132,701"
+    },
+    {
+     "t": 7030.8,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 147,126,55 at 912,578"
+    },
+    {
+     "t": 7088.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 45"
+    },
+    {
+     "t": 7166.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 234,187,53 at 1639,985"
+    },
+    {
+     "t": 7255.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 153,92,54 at 82,645"
+    }
+   ]
+  },
+  {
+   "start": 7528,
+   "finish": 8115,
+   "map": "Skyway Stadium.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "LH1",
+    "gadgets": [
+     "Translocator",
+     "Sonar Grenade",
+     "Gateway"
+    ],
+    "round": "Final",
+    "variant": "High Rise",
+    "note": "Team The Tough Shells. TOURNAMENT WINNERS at 8115."
+   },
+   "events": [
+    {
+     "t": 7798.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 147"
+    },
+    {
+     "t": 7893.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 175 -> 155"
+    },
+    {
+     "t": 8022.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 115"
+    }
+   ]
+  },
+  {
+   "start": 8362,
+   "finish": 8896,
+   "map": "Kyoto.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "LH1",
+    "gadgets": [
+     "Translocator",
+     "Sonar Grenade",
+     "Gateway"
+    ],
+    "round": "Round 1",
+    "variant": "Suspended Structures",
+    "note": "Team The Live Wires."
+   },
+   "events": [
+    {
+     "t": 8434.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 157,55,122 at 616,367"
+    },
+    {
+     "t": 8514.8,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 211,106,42 at 942,495"
+    },
+    {
+     "t": 8588.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 182,71,111 at 576,858"
+    },
+    {
+     "t": 8679.2,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 173,58,125 at 1314,492"
+    }
+   ]
+  },
+  {
+   "start": 9016,
+   "finish": 9612,
+   "map": "Kyoto.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "SR-84",
+    "gadgets": [
+     "Translocator",
+     "Sonar Grenade",
+     "Gateway"
+    ],
+    "round": "Round 2",
+    "variant": "Moving Platforms",
+    "note": "Team The Live Wires. Switched from LH1 (Round 1) to SR-84 for this round."
+   },
+   "events": [
+    {
+     "t": 9066.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 141"
+    },
+    {
+     "t": 9171.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 167,69,109 at 882,656"
+    },
+    {
+     "t": 9276.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 80"
+    },
+    {
+     "t": 9512.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 219,119,36 at 934,630"
+    }
+   ]
+  },
+  {
+   "start": 9704,
+   "finish": 10141,
+   "map": "Kyoto.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "93R",
+    "gadgets": [
+     "Translocator",
+     "Sonar Grenade",
+     "Gateway"
+    ],
+    "round": "Final",
+    "variant": "Moving Platforms",
+    "note": "Team The Live Wires. Switched to the 93R for the Final (SR-84 in Round 2). The other team never held a cashout: no Attack. TOURNAMENT WINNERS banner 10141; our second cashout completed 10126 while the creator was on the death screen."
+   },
+   "events": [
+    {
+     "t": 9797.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 151"
+    },
+    {
+     "t": 10018.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 172,40,89 at 942,824"
+    }
+   ]
+  },
+  {
+   "start": 10315,
+   "finish": 10914,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "M26 Matter",
+    "gadgets": [
+     "Translocator",
+     "Sonar Grenade",
+     "Gateway"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Overdogs. Switched to the M26 Matter for this tournament."
+   },
+   "events": [
+    {
+     "t": 10372.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 103"
+    },
+    {
+     "t": 10476.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 178,59,126 at 936,870"
+    },
+    {
+     "t": 10496.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 194,100,23 at 892,558"
+    },
+    {
+     "t": 10619.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 165,54,147 at 776,346"
+    },
+    {
+     "t": 10739.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 112"
+    },
+    {
+     "t": 10782.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 95"
+    }
+   ]
+  },
+  {
+   "start": 11001,
+   "finish": 11623,
+   "map": "Fortune Stadium.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "M26 Matter",
+    "gadgets": [
+     "Translocator",
+     "Sonar Grenade",
+     "Gateway"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Overdogs. At 11287 we stole the other $12,000 cashout while still holding ours (our row then read + $24,000); both completed together at 11370. Team wipe 11620 just before the finish (no respawn in the match)."
+   },
+   "events": [
+    {
+     "t": 11056.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 170,56,100 at 894,870"
+    },
+    {
+     "t": 11158.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 175 -> 35"
+    },
+    {
+     "t": 11241.8,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 193,152,77 at 1034,34"
+    },
+    {
+     "t": 11298.5,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 207,114,20 at 862,352"
+    },
+    {
+     "t": 11354.5,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 155,95,49 at 735,326"
+    },
+    {
+     "t": 11427,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 164 -> 96"
+    }
+   ]
+  },
+  {
+   "start": 11715,
+   "finish": 12295,
+   "map": "Fortune Stadium.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "M26 Matter",
+    "gadgets": [
+     "Translocator",
+     "Sonar Grenade",
+     "Gateway"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Overdogs. Summary header reads THE OVERDOGS / TOURNAMENT WINNERS (12310); the KNOCKED OUT text after it is the rank-update screen."
+   },
+   "events": [
+    {
+     "t": 11827.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 143"
+    },
+    {
+     "t": 11983.8,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 193,33,141 at 888,486"
+    },
+    {
+     "t": 12210.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 127"
+    },
+    {
+     "t": 12263.8,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 207,34,154 at 875,407"
+    }
+   ]
+  },
+  {
+   "start": 12570,
+   "finish": 13111,
+   "map": "Fangwai City.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "M26 Matter",
+    "gadgets": [
+     "Translocator",
+     "Sonar Grenade",
+     "Gateway"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Jet Setters. The Retros stole our 2nd cashout at 12918 (we were wiped) and completed it within ~3 s, so no Attack."
+   },
+   "events": [
+    {
+     "t": 12690.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 133"
+    },
+    {
+     "t": 12728.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 175 -> 158"
+    },
+    {
+     "t": 12815.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 133"
+    },
+    {
+     "t": 12834.5,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 224,190,73 at 1712,990"
+    },
+    {
+     "t": 12908.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 175 -> 85"
+    },
+    {
+     "t": 13000.8,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 194,68,115 at 942,824"
+    }
+   ]
+  },
+  {
+   "start": 13266,
+   "finish": 13872,
+   "map": "Fangwai City.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "M26 Matter",
+    "gadgets": [
+     "Translocator",
+     "Sonar Grenade",
+     "Gateway"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Jet Setters. 13734 deposit (no pop-up read) and 13801 steal: we held both cashouts; one was stolen by the purple team at ~13827 (completed ~13865) and the other by The Retros at 13859. Which Defend lost which station is a guess."
+   },
+   "events": [
+    {
+     "t": 13326.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 173,41,95 at 936,824"
+    },
+    {
+     "t": 13424.8,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 214,177,71 at 1782,990"
+    },
+    {
+     "t": 13577.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 127"
+    },
+    {
+     "t": 13641.8,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 215,184,70 at 1640,990"
+    },
+    {
+     "t": 13761.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 162,50,96 at 938,870"
+    },
+    {
+     "t": 13841.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 194,167,31 at 936,871"
+    },
+    {
+     "t": 13804.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 189,99,50 at 946,260"
+    }
+   ]
+  },
+  {
+   "start": 13956,
+   "finish": 14441,
+   "map": "Fangwai City.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "M26 Matter",
+    "gadgets": [
+     "Translocator",
+     "Sonar Grenade",
+     "Gateway"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Jet Setters. Won the Final when the second cashout completed (14441)."
+   },
+   "events": [
+    {
+     "t": 14133.8,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 185,81,58 at 62,500"
+    },
+    {
+     "t": 14209.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 175 -> 69"
+    },
+    {
+     "t": 14326.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 108,50,189 at 988,438"
+    },
+    {
+     "t": 14362.2,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 146,86,57 at 715,856"
+    },
+    {
+     "t": 14416.5,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 143,92,38 at 822,511"
+    }
+   ]
+  },
+  {
+   "start": 14683,
+   "finish": 15316,
+   "map": "Monaco.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "M26 Matter",
+    "gadgets": [
+     "Translocator",
+     "Gravity Vortex",
+     "Gateway"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Boundless. Gadgets changed from the Fangwai tournament (Sonar Grenade swapped for Gravity Vortex). The pre-match screen still showed M11 / Pyro / Goo / Frag (not ours)."
+   },
+   "events": [
+    {
+     "t": 14803.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 198,172,69 at 1640,990"
+    },
+    {
+     "t": 15041.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 181,54,129 at 936,871"
+    },
+    {
+     "t": 15146.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 215,55,176 at 716,310"
+    },
+    {
+     "t": 15232.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 170 -> 90"
+    }
+   ]
+  },
+  {
+   "start": 15400,
+   "finish": 15932,
+   "map": "Monaco.webp",
+   "result": "4th place",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "M26 Matter",
+    "gadgets": [
+     "Translocator",
+     "Gravity Vortex",
+     "Gateway"
+    ],
+    "round": "Round 2",
+    "variant": "Suspended Structures",
+    "note": "Team The Boundless. Knocked out in Round 2 (4TH PLACE IN THE TOURNAMENT); our last team wipe at 15924, just before the KNOCKED OUT banner."
+   },
+   "events": [
+    {
+     "t": 15708.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 80"
+    }
+   ]
+  },
+  {
+   "start": 16192,
+   "finish": 16786,
+   "map": "Galaxy Estates.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "M26 Matter",
+    "gadgets": [
+     "Translocator",
+     "Gravity Vortex",
+     "Gateway"
+    ],
+    "round": "Round 1",
+    "variant": "Standard Issue",
+    "note": "Team The Vogues. The settings menu covers the screen ~16538-16543 (one Defend, merged). The orange team stole our first cashout at 16392 and completed it within ~3 s (no Attack)."
+   },
+   "events": [
+    {
+     "t": 16308.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 159"
+    },
+    {
+     "t": 16493.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 198,29,139 at 864,364"
+    },
+    {
+     "t": 16522.8,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 215,121,33 at 938,445"
+    },
+    {
+     "t": 16555.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 175 -> 45"
+    },
+    {
+     "t": 16656,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 175 -> 87"
+    },
+    {
+     "t": 16667.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (after enemy wipe): health 175 -> 163"
+    },
+    {
+     "t": 16777.5,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 199,34,180 at 868,428"
+    }
+   ]
+  },
+  {
+   "start": 16876,
+   "finish": 17414,
+   "map": "Galaxy Estates.webp",
+   "result": "Qualified",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "M26 Matter",
+    "gadgets": [
+     "Translocator",
+     "Gravity Vortex",
+     "Gateway"
+    ],
+    "round": "Round 2",
+    "variant": "Standard Issue",
+    "note": "Team The Vogues."
+   },
+   "events": [
+    {
+     "t": 16996.5,
+     "type": "enemy_appears",
+     "why": "we took a hit (defend start): health 61 -> 18"
+    },
+    {
+     "t": 17023.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 157,102,30 at 222,594"
+    },
+    {
+     "t": 17129.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 222,132,50 at 856,458"
+    },
+    {
+     "t": 17173.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 166,52,91 at 936,871"
+    },
+    {
+     "t": 17205.8,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 193,157,58 at 720,496"
+    },
+    {
+     "t": 17243.5,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 162,98,35 at 908,244"
+    },
+    {
+     "t": 17355.0,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 165,105,25 at 1308,482"
+    }
+   ]
+  },
+  {
+   "start": 17498,
+   "finish": 17920,
+   "map": "Galaxy Estates.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Ranked Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "M26 Matter",
+    "gadgets": [
+     "Translocator",
+     "Pyro Grenade",
+     "Gateway"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "Team The Vogues. Gravity Vortex swapped for Pyro Grenade for the Final. We held both cashouts with no steal; the second completed at the TOURNAMENT WINNERS banner. events.py took the announcer's 'winners' line at 17502 as the finish."
+   },
+   "events": [
+    {
+     "t": 17563.8,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 199,145,75 at 1134,426"
+    },
+    {
+     "t": 17618.0,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 216,127,79 at 1248,366"
+    },
+    {
+     "t": 17799.2,
+     "type": "enemy_appears",
+     "why": "health bar (defend start): 155,90,40 at 72,770"
+    },
+    {
+     "t": 17866.5,
+     "type": "enemy_appears",
+     "why": "health bar (after enemy wipe): 153,96,22 at 6,579"
+    }
+   ]
+  }
+ ]
+}

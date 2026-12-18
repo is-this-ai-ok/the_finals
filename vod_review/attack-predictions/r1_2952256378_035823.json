@@ -1,0 +1,173 @@
+[
+ {
+  "t": 14458,
+  "station": "none",
+  "not_attack": true,
+  "runner_up": "7",
+  "target": "none: only A (purple's +$8,000, completed ~4:01:05) and B (our stolen $8,000 box, 197 m) on the HUD",
+  "player": {
+   "t": "4:01:00",
+   "x": 2060,
+   "y": 4270,
+   "facing": "WSW (~242)",
+   "zone": "Sector 6",
+   "anchor": "Sector 6 blue court with the big purple SECTOR 6 sign beside us (impieux 6:30:07 court view, from another side)",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "attempts": [
+   {
+    "t": "4:00:58",
+    "spawn_t": "4:00:56",
+    "ends": "attack ended",
+    "saw_box": false
+   }
+  ],
+  "why": "Frames 4:00:54-4:01:16. 4:00:58-4:01:04 is the 2 s after the respawn: we land on Sector 6's blue court (SECTOR 6 sign beside us, compass ~242) with A (purple, 127 m headline) and B (our stolen box, 197 m) both pinned at the left edge, i.e. behind us, and run WSW away from both toward a vault (VAULT headline 4:01:14-16). Purple's A completes (purple $5,000 + $8,000 -> $13,000 by 4:01:12). No frame shows us going for anyone's cashout: not an attack. If the user counts it as the start of the next attack on C (marker C appears ~4:01:12 ahead at ~320), that's the 4:01:54 attack's station (S7, runner-up). Not an attack: likely."
+ },
+ {
+  "t": 14514,
+  "station": "7",
+  "runner_up": "19",
+  "at": [
+   1516,
+   3588
+  ],
+  "target": "the +$12,000 row (purple), marker C (CASHOUT $12000)",
+  "player": {
+   "t": "4:03:36",
+   "x": 2031,
+   "y": 690,
+   "facing": "N (~349)",
+   "zone": "Sector 3 (south courtyard)",
+   "anchor": "respawn at sp1 (Sector 3's south courtyard: tree, white building with orange balconies, orange court lines), assumed",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "attempts": [
+   {
+    "t": "4:01:54",
+    "spawn_t": null,
+    "ends": "attack ended (we were wiped 4:03:09)",
+    "saw_box": true
+   }
+  ],
+  "why": "Target: purple's +$12,000 row; marker C reads CASHOUT $12000 (4:01:54, 4:02:54). Frames 4:01:34-4:03:01: we're revived ~4:01:49 in Sector 5/6's blue ISEUL-T halls; 4:01:54 a hall with an ELIMINATION STREAK banner, a THE FINALS block and a pink floor runner, C 28 m ahead (~300, facing ~295); 4:01:59 a white room with blue agave planters, a pink floor stripe, a big purple '2' on the wall, C 12 m pinned right; 4:02:04 a purple stairwell with an EXIT sign (C 14 m); 4:02:54 at the box, C 2 m with STEAL, facing ~308, big posters on the walls and big windows on the right; we die 4:02:57. The agave planters + EXIT + purple stair with a '2' match S7's entry (aztract 1:10:10) [mine, prediction right]. Placement: the next attempt's drop-in, Sector 3's south courtyard (sp1, assumed), C 181 m at ~350 (4:03:36): S7 183 m at 348 from sp1 (1 %, PASS), S19 167 m at 357 (8 %). 4:03:42 from the SECTOR 3 sign room ~25 m on, C 158 m at ~358: S7 159 m at 347 (1 %, distance PASS, bearing 11 deg off), S19 142 m at 357 (10 %, PASS). S7 and S19 lie within ~10 deg of each other from Sector 3, so only distance separates them: S7 fits both within 1 %, S19 is 8-10 % short each time. `at` from sp1 + 181 m x 16.4 at 350, 5 m from S7. Same building as the 4:07:12 Attack's B (same ELIMINATION hall / agave room approach). Runner-up S19 (Sector 5 east block). Two readings agree on S7 from an assumed anchor: likely (low)."
+ },
+ {
+  "t": 14589,
+  "station": "6",
+  "runner_up": "4",
+  "at": [
+   1012,
+   1449
+  ],
+  "target": "the +$12,000 row (orange), marker D (CASHOUT $12000); purple's C completed at ~4:03:55 while we were on the way",
+  "player": {
+   "t": "4:03:45",
+   "x": 2000,
+   "y": 1050,
+   "facing": "WNW (~300)",
+   "zone": "Sector 3 (north of the south courtyard)",
+   "anchor": "sp1 drop-in (assumed) + ~25 m north past an orange SECTOR 3 sign",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "attempts": [
+   {
+    "t": "4:03:09",
+    "spawn_t": "4:03:32",
+    "ends": "attack ended (we died ~4:04:08, not a wipe)",
+    "saw_box": false
+   }
+  ],
+  "why": "Target: orange's +$12,000; marker D reads CASHOUT $12000 (4:03:36, 4:03:45, 4:03:52). Purple's C (S7) was 158-181 m north and completed ~4:03:55 (purple $20,500 + 12,000 -> $33,500), so we went for D. Frames 4:03:30-4:04:14: 4:03:36 Sector 3 south courtyard, D 101 m ahead-left (~315, heading ~349); 4:03:42 orange room with a big SECTOR 3 sign, D pinned left; 4:03:45 concrete room facing ~300, D ~60-80 m (blurred) at ~292; 4:03:48 through broken glass into a white hall with blue railings, D ahead at ~282; 4:03:52 D 20 m on the left (~258), holding a canister; 4:03:54-56 we turn back E past a purple SECTOR 4 sign, D 32-42 m behind (bottom band); die ~4:04:08 in a white hall with a purple floor runner; we never reached the box. Checks from the 4:03:45 spot (assumed): S6 65 m at 302 (PASS with a 60 m read), S4 102 m at 291 (PASS only with 80 m). From sp1: S6 81 m at 315 vs 101 (25 % short at 16.4, 10 % at 14.6: FAIL / PASS), S4 114 m at 301 (13 % long, PASS; 14 deg off). Travel: D at 20 m 10 s after the SECTOR 3 sign room is ~45 m for S6, ~80 m for S4 (would need a launch pad; S4's entry has one through a glass STADIUM wall, and we did break through glass at 4:03:48). The SECTOR 4 sign beside us right after, on the Sector 3 border, fits S6 (purple 4 beside, Sector 3's orange 3 to the E in S6's entry). `at` from the 4:03:45 spot + 65 m x 16.4 at 292, 11 m from S6. S18 fails by bearing (~50 deg). Readings split between S6 and S4 from assumed spots: guess."
+ },
+ {
+  "t": 14713,
+  "station": "20",
+  "runner_up": "17",
+  "at": [
+   2800,
+   3395
+  ],
+  "target": "the +$18,000 row (purple), marker A (CASHOUT $18000); orange stole it ~4:05:50 and completed it in overtime",
+  "player": {
+   "t": "4:05:45",
+   "x": 2328,
+   "y": 3293,
+   "facing": "E (~90-115)",
+   "zone": "Sector 5 east block, at its east edge",
+   "anchor": "the user's S20 view from the same side: facing E across the gap at the grey concrete building with the big orange vertical SECTOR 2 sign, marker on it [you: lostboy 3:50:46; photo 2952256378_035046]",
+   "anchor_kind": "confirmed",
+   "independent_checks": []
+  },
+  "attempts": [
+   {
+    "t": "4:05:13",
+    "spawn_t": null,
+    "ends": "attack ended (we died ~4:06:12)",
+    "saw_box": false
+   }
+  ],
+  "why": "Target: purple's +$18,000 (A, CASHOUT $18000 at 4:05:13, 4:05:45, 4:05:49). Frames 4:04:53-4:06:14: we open vault 6 ($22,000) at 4:04:57 in a cyan ISEUL-T hall (A ~100 m behind-left), 4:05:13 a blue room with a big white iseul-t logo, A ahead-right; 4:05:45 the exact view of the user's S20 photo (lostboy R1 3:50:46): from Sector 5's east block across the gap, the grey concrete building with the big orange vertical SECTOR 2 sign, A's purple marker on it slightly left of centre (distance hidden under the vault-box marker); 4:05:49 a dark teal Sector 2 room, A 17 m ahead (E); 4:05:53-57 teal corridors, orange has stolen it (+$18,000 on orange's row); 4:06:01 A 8 m below; 4:06:09 A 18 m right; killed by CannyTrooper (orange) ~4:06:12. S20's entry: in that SECTOR 2 building, one floor above a dark teal room [you: lostboy 3:50:46]. `at` from the user's spot and their 31 m at 78 for this same view (our reading is hidden), so it sits on S20; the 17 m E reading from the dark teal room fits it. Runner-up S17 (~40 m S, the other indoor teal station). Same view as a user photo with the marker on the same building: likely."
+ },
+ {
+  "t": 14791,
+  "station": "20",
+  "runner_up": "17",
+  "at": [
+   2800,
+   3395
+  ],
+  "target": "the same $18,000 cashout (A, now orange's after the steal, in overtime)",
+  "player": {
+   "t": "4:06:29",
+   "x": 2700,
+   "y": 3300,
+   "facing": "?",
+   "zone": "Sector 2 (spectating a teammate)",
+   "anchor": "none: we're dead and spectating CrazyRig; x/y is only a rough Sector 2 spot near A",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "attempts": [
+   {
+    "t": "4:06:31",
+    "spawn_t": null,
+    "ends": "our wipe (4:06:32)",
+    "saw_box": false
+   }
+  ],
+  "why": "Frames 4:06:11-4:06:51: we're dead (respawn timer), spectating the teammate's last seconds; round clock in overtime (+0:32), A still on orange's +$18,000 row, A marker 1xx m on screen while spectating; team wiped 4:06:32 by CannyTrooper. Same cashout as the 4:05:13 Attack (A, the same $18,000, inside its window and overtime; orange completes it at ~4:06:55: orange $19,223 -> $39,723), so the same station, S20. Inherits my own unlinked pick at 4:05:13, so no surer than that: likely."
+ },
+ {
+  "t": 14832,
+  "station": "7",
+  "runner_up": "19",
+  "at": [
+   1365,
+   3488
+  ],
+  "target": "the +$18,000 row (purple), marker B (CASHOUT $18000), a new cashout after orange's A completed",
+  "player": {
+   "t": "4:07:01",
+   "x": 2864,
+   "y": 2399,
+   "facing": "W (~270)",
+   "zone": "Sector 2",
+   "anchor": "respawn at sp10 (assumed)",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "attempts": [
+   {
+    "t": "4:07:12",
+    "spawn_t": "4:06:56",
+    "ends": "attack ended (we died ~4:08:05)",
+    "saw_box": false
+   }
+  ],
+  "why": "Target: purple's +$18,000 row, marker B CASHOUT $18000 (orange completed A by 4:06:58: $39,723). Frames 4:06:54-4:08:11: drop-in on Sector 2's teal floor (zipline square, louvred window), B 119 m headline (4:06:58), 113 m at ~306 facing ~270 (4:07:01, ENGIMO lettering on the glass to the S); west across into Sector 5's blue ISEUL-T buildings: 4:07:30 B 20 m ahead past a THE FINALS block; 4:07:36 the blue stair under an ELIMINATION STREAK banner, B 28 m left; 4:07:42 white room with agave planters and ISEUL-T diamond logos, B 20 m right; 4:07:48-56 a wrecked room with a big iseul-t wall logo, B overhead; killed by CannyTrooper ~4:08:05. The approach repeats the 4:01:54 attack on C (THE FINALS block / ELIMINATION hall / agave room, marker 12-28 m): the same building, S7 there. From sp10 (assumed): S7 114 m at 310 (PASS 1 %), S19 85 m at 316 (25 % short, FAIL); from sp8 S19 101 m (11 %), S7 131 m (16 %). `at` from sp10 + 113 m x 16.4 at 306, 9 m from S7. Runner-up S19. Rests on an assumed spawn and on the C attack's unlinked S7: guess."
+ }
+]

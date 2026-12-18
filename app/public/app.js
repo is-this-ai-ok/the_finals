@@ -242,6 +242,7 @@ function redrawData(vodsChanged) {
   if (state.page === 'matches') renderMatches();
   if (state.page === 'shorts') renderShorts();
   if (state.page === 'questions') renderQuestions();
+  if (state.page === 'predictions') renderPredictions();
   if (!$('vod-panel').hidden) {
     if (vodsChanged) refreshVods();
     renderTsList();
@@ -670,6 +671,7 @@ function draw() {
   drawMeasure(g);
   drawPois(g);
   drawQuestionPoints(g);
+  drawAttackSpawns(g);
   drawClueCones(g);
 }
 
@@ -3411,6 +3413,11 @@ const CLUES = {
   zone: 'Zone', route: 'Route from spawn', memory: 'From memory', other_event: 'Earlier / later event',
 };
 const isDefend = (ts) => ts?.tag === 'cashout_defend';
+// A Cashout Attack's station is predicted the same way (attack.py: from the chain of a Defend you
+// linked, or the attack-predictor), in the same fields.
+const isAttack = (ts) => ts?.tag === 'cashout_attack';
+const isStationPhase = (ts) => isDefend(ts) || isAttack(ts);
+const phaseName = (ts) => (isSpawnTs(ts) ? 'Spawn' : isAttack(ts) ? 'Attack' : 'Defend');
 // A Spawn (match start or team-wipe respawn) can have a prediction too, in the same shape:
 // `predicted: { map, poi | null (a new spawn), runnerUp, at, why, by: 'claude', made }`, from the
 // tag-vod skill's spawn.py.
@@ -3423,7 +3430,7 @@ const isSpawnTs = (ts) => !!ts && !ts.tag && /^spawn$/i.test((ts.text || '').tri
 const shownPrediction = () => {
   const d = vod.draft;
   const ts = d?.editing;
-  const p = (isDefend(ts) || isSpawnTs(ts)) && ts.predicted;
+  const p = (isStationPhase(ts) || isSpawnTs(ts)) && ts.predicted;
   if (!(p?.poi || p?.at || p?.runnerUp) || (d.link?.map === p.map && d.link?.poi === p.poi)) return null;
   return { ...p, color: isSpawnTs(ts) ? SPAWN_PREDICTED_COLOR : PREDICTED_COLOR };
 };
@@ -3454,7 +3461,7 @@ function renderStationFields(el, ts) {
     };
     return use;
   };
-  if (!p) guess.textContent = `No prediction for this ${spawn ? 'Spawn' : 'Defend'} yet.`;
+  if (!p) guess.textContent = `No prediction for this ${phaseName(ts)} yet.`;
   else if (!pLink && p.by === 'claude') {
     guess.textContent = `None of the icons: a new ${what}` + (p.at ? ` near (${Math.round(p.at.x)}, ${Math.round(p.at.y)}), the ✕ on the map` : '') + '?';
     if (actual) {
@@ -3476,7 +3483,7 @@ function renderStationFields(el, ts) {
       res.textContent = right ? '✓ right' : second ? '≈ the runner-up' : '✗ wrong';
       guess.appendChild(res);
     } else if (poi && !state.readOnly) {
-      guess.appendChild(useButton(pLink, 'Use prediction', `Link this ${spawn ? 'Spawn' : 'Defend'} to the predicted ${what} (then save)`));
+      guess.appendChild(useButton(pLink, 'Use prediction', `Link this ${phaseName(ts)} to the predicted ${what} (then save)`));
     }
   }
   let runner = null;
@@ -3484,15 +3491,108 @@ function renderStationFields(el, ts) {
     runner = document.createElement('div');
     runner.className = 'station-guess' + (spawn ? ' spawn' : '');
     runner.append('Runner-up ', linkChip(rLink));
-    if (!actual && !state.readOnly) runner.appendChild(useButton(rLink, "It's the runner-up", 'Link this Defend to the second choice (then save)'));
+    if (!actual && !state.readOnly) runner.appendChild(useButton(rLink, "It's the runner-up", `Link this ${phaseName(ts)} to the second choice (then save)`));
   }
   const why = document.createElement('p');
   why.className = 'hint';
   why.textContent = p?.why || '';
   el.append(fieldBlock(`Predicted ${what}`, ...[guess, runner, why].filter(Boolean)));
+  if (isAttack(ts)) for (const s of attackSpawns(vod.file, ts)) el.append(attackSpawnBlock(s));
 
   el.append(howFoundBlock(ts, spawn ? SPAWN_CLUES : CLUES, 'How I found it', 'What gave it away?',
     `Add the current video time: a moment that shows where the ${what} is`));
+}
+
+// An Attack's form: the Spawn one of its attempts started from (attackSpawns), its prediction and the
+// spawn you pick for it (`d.spawnLinks`: Spawn timestamp -> link), saved on the Spawn with the Attack.
+function attackSpawnBlock(s) {
+  const d = vod.draft;
+  const p = s.predicted;
+  const pLink = p?.poi && { map: p.map, poi: p.poi };
+  const rLink = p?.runnerUp && { map: p.map, poi: p.runnerUp };
+  const picked = d.spawnLinks?.get(s);
+  const actual = picked || (s.link && !s.link.child && resolveLink(s.link) ? s.link : null);
+  const same = (a, b) => a && b && a.map === b.map && a.poi === b.poi;
+  const pick = (link) => {
+    (d.spawnLinks ??= new Map()).set(s, link);
+    goToLink(link);
+    renderDraft();
+  };
+  const button = (text, title, onClick) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = text;
+    b.title = title;
+    b.onclick = onClick;
+    return b;
+  };
+  const guess = document.createElement('div');
+  guess.className = 'station-guess spawn';
+  if (pLink && resolveLink(pLink)) guess.appendChild(linkChip(pLink));
+  else guess.append(p?.by === 'claude' ? 'None of the icons: a new spawn' + (p.at ? ' (the green ✕)' : '') + '?' : 'No spawn prediction.');
+  if (actual) {
+    const res = document.createElement('span');
+    const right = same(actual, pLink), second = same(actual, rLink);
+    const isNew = !pLink && p?.made && parseInt(actual.poi.slice(0, 8), 36) > p.made;
+    res.className = 'station-result ' + (right || isNew ? 'right' : second ? 'second' : p ? 'wrong' : '');
+    res.textContent = right ? '✓ right' : isNew ? '✓ a new spawn' : second ? '≈ the runner-up' : p ? '✗ wrong' : 'linked';
+    guess.appendChild(res);
+  }
+  const rows = [guess];
+  if (rLink && resolveLink(rLink)) {
+    const runner = document.createElement('div');
+    runner.className = 'station-guess spawn';
+    runner.append('Runner-up ', linkChip(rLink));
+    rows.push(runner);
+  }
+  if (!state.readOnly) {
+    const acts = document.createElement('div');
+    acts.className = 'row';
+    if (pLink && resolveLink(pLink)) acts.appendChild(button('✓ Right', 'It started from the predicted spawn (then save)', () => pick(pLink)));
+    if (rLink && resolveLink(rLink)) acts.appendChild(button("It's the runner-up", 'It started from the second choice (then save)', () => pick(rLink)));
+    acts.appendChild(button('Use selected', 'It started from the spawn selected on the map (then save)', () => {
+      const q = state.selectedPoi;
+      if (q?.type !== 'spawn') return toast('Click the actual spawn on the map first', true);
+      pick(linkOf(q));
+    }));
+    if (picked) acts.appendChild(button('×', 'Undo this pick', () => {
+      d.spawnLinks.delete(s);
+      renderDraft();
+    }));
+    // The current frame, on the spawn icon it started from (its photos, as uploaded under the map).
+    const icon = actual && resolveLink(actual)?.poi;
+    const shot = button('📷 Screenshot to spawn' + (icon?.photos?.length ? ` (${icon.photos.length})` : ''),
+      icon ? `Save the current frame as a photo of ${poiName(icon, actual.map)} (saved right away)` : 'Pick the spawn first (✓ Right, runner-up or Use selected)',
+      () => spawnScreenshot(icon, shot));
+    shot.disabled = !icon || ytMode() || !video.videoWidth;
+    acts.appendChild(shot);
+    acts.appendChild(button('Open its form', 'Review this Spawn in the form instead (a new spawn icon, "How I found it")', () => {
+      editTimestamp(s);
+      renderPredictions();
+    }));
+    rows.push(acts);
+  }
+  if (p?.why) rows.push(Object.assign(document.createElement('p'), { className: 'hint', textContent: p.why }));
+  return fieldBlock(`Spawn it started from (${fmtTime(s.t)})`, ...rows);
+}
+
+// Save the video's current frame as a photo of a spawn icon (from an Attack's form).
+async function spawnScreenshot(poi, btn) {
+  if (!poi || ytMode() || !video.videoWidth) return; // a YouTube embed can't be captured
+  vodPause();
+  btn.disabled = true;
+  try {
+    setSaveState('Saving screenshot…');
+    (poi.photos ??= []).push(await uploadPhoto(await resizePhoto(video)));
+    scheduleSave();
+    setSaveState('Screenshot added to ' + poiName(poi));
+    if (state.selectedPoi !== poi) selectPoi(poi);
+    renderPhotos();
+  } catch (e) {
+    setSaveState('Screenshot failed: ' + e.message, true);
+  } finally {
+    renderDraft();
+  }
 }
 
 // An Enemy Appears from the tag-vod skill's enemy-appears.py: when it was detected (`predicted:
@@ -3511,7 +3611,7 @@ const enemyOffset = (t, p) => (p?.t != null && Math.abs(t - p.t) >= 0.5 ? round1
 // Appears with a verdict, or linked), or null for a timestamp with no prediction. Separate from
 // a match's `reviewed`, which marks the whole match done.
 function predictionReview(ts) {
-  if ((isDefend(ts) || isSpawnTs(ts)) && (ts.predicted?.poi || ts.predicted?.by === 'claude')) return ts.link ? 'done' : 'todo';
+  if ((isStationPhase(ts) || isSpawnTs(ts)) && (ts.predicted?.poi || ts.predicted?.by === 'claude')) return ts.link ? 'done' : 'todo';
   if (isEnemyAppears(ts) && ts.predicted?.t != null) return ts.verdict || ts.link ? 'done' : 'todo';
   return null;
 }
@@ -3744,7 +3844,7 @@ const loadoutIcon = (cat, name) => `picker/${cat}/${encodeURIComponent(name)}.pn
 const picker = { pick: {}, step: 'map', hideReviewed: false, pred: 'all', ...JSON.parse(localStorage.getItem('picker') || '{}') };
 const savePicker = () => localStorage.setItem('picker', JSON.stringify(picker));
 // The predictions filter (predictionReview): matches with some still to review, or with all reviewed;
-// any prediction, or only the Defends' stations (x.st) or the Spawns' (x.sp).
+// any prediction, or only the Defends' stations (x.st), the Spawns' (x.sp) or the Attacks' (x.at).
 const PRED_FILTERS = {
   all: { label: 'All matches', ok: () => true },
   todo: { label: 'Predictions to review', ok: (x) => x.pred.todo > 0 },
@@ -3753,9 +3853,11 @@ const PRED_FILTERS = {
   st_done: { label: 'Station predictions reviewed', ok: (x) => x.st.total > 0 && x.st.done === x.st.total },
   sp_todo: { label: 'Spawn predictions to review', ok: (x) => x.sp.done < x.sp.total },
   sp_done: { label: 'Spawn predictions reviewed', ok: (x) => x.sp.total > 0 && x.sp.done === x.sp.total },
+  at_todo: { label: 'Attack predictions to review', ok: (x) => x.at.done < x.at.total },
+  at_done: { label: 'Attack predictions reviewed', ok: (x) => x.at.total > 0 && x.at.done === x.at.total },
 };
 
-// [{ file, vod, start, finish, map, m, result, n: { tag: count }, pred: { todo, total }, st / sp: { done, total } }],
+// [{ file, vod, start, finish, map, m, result, n: { tag: count }, pred: { todo, total }, st / sp / at: { done, total } }],
 // newest VOD first.
 function taggedMatches() {
   const out = [];
@@ -3770,6 +3872,7 @@ function taggedMatches() {
       const pred = { todo: 0, total: 0 };
       const st = { done: 0, total: 0 }; // the Defends' station predictions
       const sp = { done: 0, total: 0 }; // the Spawns' spawn predictions
+      const at = { done: 0, total: 0 }; // the Attacks' station predictions
       for (const x of ts) {
         if ((!x.tag && !isSpawnTs(x)) || x.t < start.t || x.t > (finish?.t ?? Infinity)) continue;
         if (x.tag) n[x.tag] = (n[x.tag] || 0) + 1;
@@ -3778,8 +3881,9 @@ function taggedMatches() {
         if (r === 'todo') pred.todo++;
         if (r && isDefend(x)) st.total++, (st.done += r === 'done');
         if (r && isSpawnTs(x)) sp.total++, (sp.done += r === 'done');
+        if (r && isAttack(x)) at.total++, (at.done += r === 'done');
       }
-      out.push({ file, vod: v, start, finish, map: start.map, m: start.match, result: finish?.result, n, pred, st, sp });
+      out.push({ file, vod: v, start, finish, map: start.map, m: start.match, result: finish?.result, n, pred, st, sp, at });
     });
   }
   return out.sort((a, b) => b.file.localeCompare(a.file) || a.start.t - b.start.t);
@@ -3861,15 +3965,15 @@ function renderMatches() {
   const left = step.multi ? before.filter((x) => fitsPick(step, x, chosen)) : before;
   const sum = (list, k) => list.reduce((a, x) => ({ done: a.done + x[k].done, total: a.total + x[k].total }), { done: 0, total: 0 });
   const tally = (list) => ({ total: list.length, todo: list.filter((x) => !x.start.reviewed).length,
-    st: sum(list, 'st'), sp: sum(list, 'sp') });
+    st: sum(list, 'st'), sp: sum(list, 'sp'), at: sum(list, 'at') });
   const counts = new Map();
   for (const x of left) {
     for (const v of step.multi ? step.of(x).filter((g) => !chosen.includes(g)) : [step.of(x)]) {
       if (!v) continue;
-      const c = counts.get(v) || { total: 0, todo: 0, st: { done: 0, total: 0 }, sp: { done: 0, total: 0 } };
+      const c = counts.get(v) || { total: 0, todo: 0, st: { done: 0, total: 0 }, sp: { done: 0, total: 0 }, at: { done: 0, total: 0 } };
       c.total++;
       if (!x.start.reviewed) c.todo++;
-      for (const k of ['st', 'sp']) (c[k].done += x[k].done), (c[k].total += x[k].total);
+      for (const k of ['st', 'sp', 'at']) (c[k].done += x[k].done), (c[k].total += x[k].total);
       counts.set(v, c);
     }
   }
@@ -3891,9 +3995,9 @@ function renderMatches() {
     num.textContent = c.todo === c.total ? c.total : `${c.todo} / ${c.total}`;
     num.title = c.todo === c.total ? `${c.total} matches` : `${c.todo} not reviewed of ${c.total}`;
     b.append(label, num);
-    // Under the match count: the station predictions (blue), then the spawn ones (green).
+    // Under the match count: the station predictions (blue), the spawn ones (green), the Attacks' (orange).
     let top = 34;
-    for (const [k, cls, what] of [['st', '', 'Cashout Station'], ['sp', ' spawn', 'Spawn']]) {
+    for (const [k, cls, what] of [['st', '', 'Cashout Station'], ['sp', ' spawn', 'Spawn'], ['at', ' attack', 'Attack station']]) {
       if (!c[k]?.total || state.readOnly) continue;
       const sn = document.createElement('span');
       sn.className = 'pk-card-num pk-card-pred' + cls;
@@ -4253,7 +4357,7 @@ function questionPoints(q) {
 function questionPredictions(q) {
   const out = [];
   const add = (file, ts) => out.some((x) => x.ts === ts) || out.push({ file, ts });
-  const preds = (file) => (vodEntry(file)?.timestamps || []).filter((x) => (isDefend(x) || isSpawnTs(x)) && predictionReview(x));
+  const preds = (file) => (vodEntry(file)?.timestamps || []).filter((x) => (isStationPhase(x) || isSpawnTs(x)) && predictionReview(x));
   for (const p of q.predictions || []) {
     const ts = preds(p.vod).find((x) => Math.abs(x.t - p.t) < 1);
     if (ts) add(p.vod, ts);
@@ -4264,7 +4368,9 @@ function questionPredictions(q) {
     let best = null, bestD = Infinity;
     for (const x of preds(m.vod)) {
       if (questionMatch(m.vod, x.t) !== start || (isSpawnTs(x) && !spawns && !/spawn/i.test(m.label || ''))) continue;
-      const d = isDefend(x) ? Math.max(x.t - 60 - m.t, m.t - (x.end ?? x.t + 60), 0) : Math.abs(m.t - x.t) > 30 ? Infinity : 0;
+      // An Attack as a Defend, but a Defend around the same moment wins (they can overlap).
+      const d = isStationPhase(x) ? Math.max(x.t - 60 - m.t, m.t - (x.end ?? x.t + 60), 0) + (isAttack(x) ? 0.5 : 0)
+        : Math.abs(m.t - x.t) > 30 ? Infinity : 0;
       const tie = d === bestD && Math.abs(x.t - m.t) < Math.abs(best.t - m.t);
       if (d < bestD || (d !== Infinity && tie)) [best, bestD] = [x, d];
     }
@@ -4514,7 +4620,7 @@ function questionPredRow({ file, ts }) {
   };
   const guess = p ? at(p.map, p.poi) || (p.at ? `a new one near (${Math.round(p.at.x)}, ${Math.round(p.at.y)})` : 'none of the icons') : '?';
   const linked = ts.link && !ts.link.child ? at(ts.link.map, ts.link.poi) : null;
-  li.querySelector('.name').textContent = `${spawn ? 'Spawn' : 'Defend'}: ${guess}` + (linked && linked !== guess ? ` → ${linked}` : '');
+  li.querySelector('.name').textContent = `${phaseName(ts)}: ${guess}` + (linked && linked !== guess ? ` → ${linked}` : '');
   const b = document.createElement('span');
   b.className = 'review-badge ' + (todo ? 'todo' : 'done') + (spawn ? ' spawn' : '');
   b.textContent = todo ? 'Predicted' : 'Checked';
@@ -4771,6 +4877,193 @@ async function playRange(file, t, end) {
   vod.clipEnd = end;
   vodPlay();
   return true;
+}
+
+// ------- predictions
+// Every prediction still to review (predictionReview 'todo'), from all the VODs, filtered by map and
+// type: to review one kind on one map in a row. Clicking one opens it in VOD review's form on the left
+// (the same check as Stations' and Questions'), its map zoomed to its predicted icon; an Attack also
+// shows the spawns its attempts started from (attackSpawns). A reviewed one leaves the list; a wrong
+// review comes back as a question (Questions for you).
+
+const PRED_TYPES = {
+  defend: { label: 'Defend', of: isDefend, color: PREDICTED_COLOR },
+  spawn: { label: 'Spawn', of: isSpawnTs, color: SPAWN_PREDICTED_COLOR },
+  attack: { label: 'Attack', of: isAttack, color: '#ffab40' },
+};
+const predUi = { map: 'all', type: 'all', ...JSON.parse(localStorage.getItem('predictions') || '{}') };
+const savePredUi = () => localStorage.setItem('predictions', JSON.stringify({ map: predUi.map, type: predUi.type }));
+const predType = (ts) => Object.keys(PRED_TYPES).find((k) => PRED_TYPES[k].of(ts)) || null;
+
+// [{ file, vod, ts, type, map, start }] still to review, newest VOD first, in time order.
+function pendingPredictions() {
+  const out = [];
+  for (const [file, v] of Object.entries(state.data.vods || {})) {
+    for (const ts of v.timestamps || []) {
+      const type = predType(ts);
+      const spawnTodo = type === 'attack' && attackSpawns(file, ts).some((s) => predictionReview(s) === 'todo');
+      if (!type || (predictionReview(ts) !== 'todo' && !spawnTodo)) continue;
+      const start = questionMatch(file, ts.t);
+      const map = ts.predicted?.map || ts.link?.map || ts.map || start?.map;
+      if (map) out.push({ file, vod: v, ts, type, map, start, spawnTodo });
+    }
+  }
+  return out.sort((a, b) => b.file.localeCompare(a.file) || a.ts.t - b.ts.t);
+}
+
+// The Spawns an Attack's attempts started from, as attack.py's `attempts`: the last Spawn up to 90 s
+// before it with no wipe of ours (and no other phase ending) in between, unless we were dead when it
+// started, then each Spawn during it. Often none: we were already out on the map.
+function attackSpawns(file, a) {
+  const ts = vodEntry(file)?.timestamps || [];
+  const start = questionMatch(file, a.t);
+  const end = a.end ?? a.t;
+  const near = (x) => a.t - 90 <= x.t && x.t < end && questionMatch(file, x.t) === start;
+  const wipes = ts.filter((x) => x.tag === 'team_wipe_ours' && near(x)).map((x) => x.t);
+  const spawns = ts.filter((x) => isSpawnTs(x) && near(x)).sort((x, y) => x.t - y.t);
+  const phaseEnds = ts.filter((x) => x !== a && INTERVAL_TAGS.includes(x.tag) && x.end != null).map((x) => x.end);
+  let first = null;
+  for (const s of spawns) {
+    if (s.t <= a.t && !wipes.some((w) => s.t < w && w <= a.t) && !phaseEnds.some((e) => s.t < e && e < a.t - 3)) first = s;
+  }
+  const lastWipe = Math.max(...wipes.filter((w) => w <= a.t), -Infinity);
+  const dead = lastWipe > -Infinity && !spawns.some((s) => lastWipe < s.t && s.t <= a.t);
+  return [...(dead || !first ? [] : [first]), ...spawns.filter((s) => s.t > a.t)];
+}
+
+// Where a Spawn is on the map: its linked icon (`linked`), else its predicted icon and spot.
+function spawnSpot(s, link = s.link) {
+  const l = link && !link.child && resolveLink(link);
+  if (l) return { map: link.map, poi: l.poi, linked: true };
+  const p = s.predicted;
+  const poi = p?.poi && resolveLink({ map: p.map, poi: p.poi })?.poi;
+  return poi || p?.at ? { map: p.map, poi: poi || null, at: p.at || null, linked: false } : null;
+}
+
+// The open prediction (in the form), when it's an Attack in this tab: its spawns' spots.
+function openAttackSpawns() {
+  const ts = vod.draft?.editing;
+  if (state.page !== 'predictions' || !isAttack(ts)) return [];
+  return attackSpawns(vod.file, ts).map((s) => ({ ts: s, spot: spawnSpot(s, vod.draft.spawnLinks?.get(s) || s.link) })).filter((x) => x.spot);
+}
+
+// The open Attack's spawns on the map, in green: a ring on the icon (and the ✕ of a predicted new one).
+function drawAttackSpawns(g) {
+  const r = settings().iconSize / 2;
+  for (const { ts, spot } of openAttackSpawns()) {
+    if (spot.map !== state.currentId) continue;
+    const when = fmtTime(ts.t);
+    if (spot.poi && isVisible(spot.poi)) {
+      drawPredictedRing(poiScreenPos(g, spot.poi), r, (spot.linked ? 'spawn ' : 'predicted spawn ') + when, 1.6, SPAWN_PREDICTED_COLOR);
+    }
+    if (spot.at) drawEstimatedSpot(g, spot.at, SPAWN_PREDICTED_COLOR);
+  }
+}
+
+function renderPredictions() {
+  if ($('pred-col').hidden) return;
+  const all = pendingPredictions();
+  const byMap = new Map();
+  for (const x of all) byMap.set(x.map, (byMap.get(x.map) || 0) + 1);
+  if (predUi.map !== 'all' && !byMap.has(predUi.map) && !state.maps.some((m) => m.id === predUi.map)) predUi.map = 'all';
+
+  const sel = $('pred-map');
+  sel.innerHTML = '';
+  sel.add(new Option(`All maps (${all.length})`, 'all'));
+  for (const m of state.maps) if (byMap.has(m.id) || m.id === predUi.map) sel.add(new Option(`${m.name} (${byMap.get(m.id) || 0})`, m.id));
+  sel.value = predUi.map;
+
+  const onMap = all.filter((x) => predUi.map === 'all' || x.map === predUi.map);
+  const tabs = $('pred-types');
+  tabs.innerHTML = '';
+  for (const [key, t] of [['all', { label: 'All' }], ...Object.entries(PRED_TYPES)]) {
+    const b = document.createElement('button');
+    b.classList.toggle('active', key === predUi.type);
+    b.innerHTML = '<span></span> <span class="pill"></span>';
+    b.firstChild.textContent = t.label;
+    b.lastChild.textContent = onMap.filter((x) => key === 'all' || x.type === key).length;
+    if (t.color) b.style.setProperty('--pred-color', t.color);
+    b.onclick = () => {
+      predUi.type = key;
+      savePredUi();
+      renderPredictions();
+    };
+    tabs.appendChild(b);
+  }
+
+  const list = onMap.filter((x) => predUi.type === 'all' || x.type === predUi.type);
+  const ul = $('pred-list');
+  ul.innerHTML = '';
+  for (const x of list) ul.appendChild(predictionRow(x));
+  if (!list.length) {
+    const li = document.createElement('li');
+    li.className = 'hint';
+    li.textContent = all.length ? 'Nothing left to review here.' : 'No predictions to review.';
+    ul.appendChild(li);
+  }
+  ul.querySelector('li.selected')?.scrollIntoView({ block: 'nearest' });
+}
+
+function predictionRow(x) {
+  const { ts, vod: v, type, start } = x;
+  const t = PRED_TYPES[type];
+  const li = document.createElement('li');
+  li.className = 'review-todo pred-' + type;
+  li.classList.toggle('selected', vod.draft?.editing === ts);
+  li.title = 'Check it: its map and icon on the left, its form open';
+  li.onclick = () => openPrediction(x);
+  li.innerHTML = '<span class="ts"></span><span class="name"></span>';
+  li.querySelector('.ts').textContent = fmtTime(ts.t, v.duration) + (ts.end != null ? '–' + fmtTime(ts.end, v.duration) : '');
+  const b = document.createElement('span');
+  b.className = 'review-badge todo pred-badge';
+  b.style.background = t.color;
+  b.textContent = t.label;
+  li.insertBefore(b, li.querySelector('.name'));
+  const creator = questionCreator(v);
+  if (creator) li.insertBefore(pickImg('logos/' + encodeURIComponent(creator.id) + '.png', creator.name, 'st-logo'), li.querySelector('.name'));
+  // Where Claude put it.
+  const p = ts.predicted || {};
+  const linked = ts.link && !ts.link.child && resolveLink(ts.link)?.poi;
+  const poi = (p.poi && resolveLink({ map: p.map, poi: p.poi })?.poi) || linked;
+  let guess = poi ? poiName(poi, p.map || ts.link.map) : p.at ? `a new one near (${Math.round(p.at.x)}, ${Math.round(p.at.y)})` : 'none of the icons';
+  if (type === 'attack') {
+    const n = attackSpawns(x.file, ts).length;
+    if (predictionReview(ts) !== 'todo') guess = '✓ ' + guess;
+    if (n) guess += ` · from ${plural(n, 'spawn')}` + (x.spawnTodo ? ' to check' : '');
+  }
+  li.querySelector('.name').textContent = guess;
+  const line = document.createElement('div');
+  line.className = 'match-line';
+  const date = /^\d{4}-\d{2}-\d{2}/.exec(x.file)?.[0];
+  line.textContent = [creator?.name || v.author, date, mapName(x.map), start?.match?.variant, start?.match?.round].filter(Boolean).join(' · ');
+  li.appendChild(line);
+  return li;
+}
+
+// Open a prediction: its VOD paused at its start, its form on the left, its map zoomed to the
+// predicted icon (and spot), and for an Attack, its spawns too.
+async function openPrediction(x) {
+  const { file, ts } = x;
+  if (vod.draft?.editing !== ts && !okToDiscard()) return;
+  if (!(await loadVodHere(file))) return;
+  if (state.maps.some((m) => m.id === x.map) && x.map !== state.currentId) await selectMap(x.map);
+  closeCapture();
+  editTimestamp(ts);
+  const p = ts.predicted || {};
+  const spots = [];
+  const poi = p.poi && p.map === state.currentId && resolveLink({ map: p.map, poi: p.poi })?.poi;
+  if (poi) spots.push(poi.gridPos);
+  if (p.at && p.map === state.currentId) spots.push(p.at);
+  const linked = ts.link && !ts.link.child && ts.link.map === state.currentId && resolveLink(ts.link)?.poi;
+  if (linked) spots.push(linked.gridPos);
+  for (const { spot } of openAttackSpawns()) {
+    if (spot.map !== state.currentId) continue;
+    if (spot.poi) spots.push(spot.poi.gridPos);
+    if (spot.at) spots.push(spot.at);
+  }
+  if (openAttackSpawns().length && settings().hiddenTypes.includes('spawn')) setTypeVisible('spawn', true);
+  if (state.img) zoomToGrid(spots);
+  renderPredictions();
 }
 
 // ------- Short ideas
@@ -7014,8 +7307,9 @@ function addMapDrawing(idea, at = idea.items.length) {
 const vodNavButton = () => document.querySelector('#view-nav [data-view="vod"]');
 
 async function setView(view) {
-  if (!['drills', 'maps', 'matches', 'shorts', 'questions', 'stations', 'vod'].includes(view)
-    || (['vod', 'stations', 'questions'].includes(view) && vodNavButton().hidden) || (view === 'questions' && hosted())) view = 'maps';
+  if (!['drills', 'maps', 'matches', 'shorts', 'questions', 'predictions', 'stations', 'vod'].includes(view)
+    || (['vod', 'stations', 'questions', 'predictions'].includes(view) && vodNavButton().hidden)
+    || (['questions', 'predictions'].includes(view) && hosted())) view = 'maps';
   state.page = view;
   if (view !== 'shorts') {
     spStop();
@@ -7032,24 +7326,27 @@ async function setView(view) {
   if (view === 'matches') renderMatches();
   if (view === 'shorts') renderShorts();
   // Stations: the same player, with the selected station's Defends in place of the VOD's timestamps;
-  // Questions: with Claude's questions there, the open one's map on the left.
-  const stations = view === 'stations', questions = view === 'questions';
+  // Questions: with Claude's questions there, the open one's map on the left; Predictions: the ones to review.
+  const stations = view === 'stations', questions = view === 'questions', predictions = view === 'predictions';
   $('station-col').hidden = !stations;
   $('question-col').hidden = !questions;
-  $('vod-ts-col').hidden = stations || questions; // the form column stays: Check and Shorts open there
+  $('pred-col').hidden = !predictions;
+  $('vod-ts-col').hidden = stations || questions || predictions; // the form column stays: Check and Shorts open there
   // An untouched form from VOD review (not a prediction to check) would sit in the form column.
   const ed = vod.draft?.editing;
-  if ((stations || questions) && vod.draft && !(isDefend(ed) || (questions && isSpawnTs(ed))) && !draftDirty()) discardDraft();
+  if ((stations || questions || predictions) && vod.draft && !(isStationPhase(ed) || ((questions || predictions) && isSpawnTs(ed))) && !draftDirty()) discardDraft();
   if (stationsLayout() && settings().hiddenTypes.includes('cashout_station')) setTypeVisible('cashout_station', true);
   renderStationClips();
   renderQuestions();
-  await toggleVodPanel(view === 'vod' || stations || questions);
+  renderPredictions();
+  await toggleVodPanel(view === 'vod' || stations || questions || predictions);
   if ($('stage').hidden === false) mapShown();
   if (openQuestion()) showQuestionOnMap(openQuestion());
+  if (predictions && predUi.map !== 'all' && predUi.map !== state.currentId && state.maps.some((m) => m.id === predUi.map)) selectMap(predUi.map);
 }
 
-// Stations or Questions: the map and the player, with a list in place of the VOD's timestamps.
-const stationsLayout = () => state.page === 'stations' || state.page === 'questions';
+// Stations, Questions or Predictions: the map and the player, with a list in place of the VOD's timestamps.
+const stationsLayout = () => ['stations', 'questions', 'predictions'].includes(state.page);
 
 // iPhone held upright: VOD review shows the video on top and the map or the
 // timestamps (with the draft) below it, in tabs.
@@ -7110,7 +7407,7 @@ function draftDirty(d = vod.draft) {
   const e = d.editing;
   return d.text !== e.text || d.t !== e.t || (d.end ?? null) !== endOf(e)
     || JSON.stringify(d.link) !== JSON.stringify(e.link ?? null)
-    || d.photos.join() !== (e.photos || []).join();
+    || d.photos.join() !== (e.photos || []).join() || !!d.spawnLinks?.size;
 }
 const okToDiscard = () => !draftDirty() || confirm('Discard the unsaved timestamp?');
 
@@ -7431,6 +7728,11 @@ async function saveDraft() {
   const r = d.link && resolveLink(d.link);
   if (r?.child?.type === 'new_drill' && !r.child.text) r.child.text = text;
   if (!d.editing) entry.timestamps.push(ts);
+  // An Attack's spawns picked in its form (attackSpawnBlock).
+  for (const [s, link] of d.spawnLinks || []) {
+    s.link = link;
+    s.pending = s.map = undefined;
+  }
   entry.timestamps.sort((a, b) => a.t - b.t);
   openMatchOf(ts); // keep a new timestamp in sight
   vod.draft = null;
@@ -7534,6 +7836,7 @@ function renderVod() {
   renderVodTime();
   renderTsList();
   renderQuestions();
+  renderPredictions();
   renderDraft();
   renderCapture();
   renderStationClips();
@@ -7587,6 +7890,7 @@ function renderTsList() {
     let text, title, cls;
     if (r === 'todo') {
       [text, title, cls] = ['Review', isDefend(ts) ? 'Station predicted: link the actual station'
+        : isAttack(ts) ? 'Attacked station predicted: link the actual station'
         : isSpawnTs(ts) ? 'Spawn predicted: link the actual spawn' : 'Detected: give it a verdict', 'todo'];
     } else if (r === 'done') {
       [text, title, cls] = ['✓', 'Prediction reviewed', 'done'];
@@ -7729,6 +8033,7 @@ function renderDraft() {
   $('vod-draft-empty').textContent = state.page === 'stations'
     ? 'Click Check on a Defend to check its station here, or Shorts to save clips and screenshots.'
     : state.page === 'questions' ? "Click Check on a question's prediction to check it here, or Shorts to save clips and screenshots."
+    : state.page === 'predictions' ? 'Click a prediction to check it here, or Shorts to save clips and screenshots.'
     : 'Pause the video to add a timestamp, or click one to edit it.';
   render(); // an open Defend's predicted station has a ring on the map
   if (!d) return;
@@ -7785,13 +8090,16 @@ function renderDraft() {
   const start = d.editing && hasMatches(vod.file) && isStart(d.editing.text) ? d.editing : null;
   const finish = d.editing && hasMatches(vod.file) && isFinish(d.editing.text) ? d.editing : null;
   const defend = d.editing && hasMatches(vod.file) && isDefend(d.editing) ? d.editing : null;
+  // An Attack has the station fields once it has a prediction (or "How I found it", or spawns to review), as a Spawn.
+  const attack = d.editing && hasMatches(vod.file) && isAttack(d.editing)
+    && (d.editing.predicted || d.editing.howFound || attackSpawns(vod.file, d.editing).length) ? d.editing : null;
   const enemy = d.editing && hasMatches(vod.file) && isEnemyAppears(d.editing) ? d.editing : null;
   // A Spawn has the fields once it has a prediction (or the user's "How I found it").
   const spawn = d.editing && hasMatches(vod.file) && isSpawnTs(d.editing) && (d.editing.predicted || d.editing.howFound) ? d.editing : null;
-  fields.hidden = !start && !finish && !defend && !enemy && !spawn && (!linked || !hasIconFields(linked));
+  fields.hidden = !start && !finish && !defend && !attack && !enemy && !spawn && (!linked || !hasIconFields(linked));
   if (start) renderMatchFields(fields, start);
   else if (finish) renderResultField(fields, finish);
-  else if (defend || spawn) renderStationFields(fields, defend || spawn);
+  else if (defend || attack || spawn) renderStationFields(fields, defend || attack || spawn);
   else if (enemy) renderEnemyFields(fields, enemy);
   else if (!fields.hidden) renderIconFields(fields, linked);
 
@@ -7857,6 +8165,12 @@ function initVod() {
     else renderStationClips();
   };
   $('cap-close').onclick = closeCapture;
+  $('pred-map').onchange = (e) => {
+    predUi.map = e.target.value;
+    savePredUi();
+    renderPredictions();
+    if (predUi.map !== 'all' && predUi.map !== state.currentId) selectMap(predUi.map);
+  };
   $('cap-short').onchange = (e) => setActiveIdea(e.target.value);
   $('cap-new').onclick = () => createShortIdea(state.page === 'stations' && state.selectedPoi?.type === 'cashout_station' ? state.selectedPoi : null);
   $('cap-in').onclick = setCaptureIn;
@@ -8087,6 +8401,7 @@ async function init() {
   if (!hosted()) state.questions = await getJson('api/questions').catch(() => ({ version: 1, questions: [] }));
   if (!hosted()) state.shortNotes = await getJson('api/short-notes').catch(() => ({ version: 1, notes: [] }));
   $('questions-nav').hidden = hosted();
+  $('predictions-nav').hidden = hosted();
   if (!hosted()) startServerSync();
   for (const t of [...state.poiTypes, ...state.secondaryTypes]) {
     const img = new Image();

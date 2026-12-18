@@ -1,0 +1,24 @@
+[
+ {"t": 3837, "station": "5", "runner_up": "8", "at": [1116, 679], "at_from": "icon",
+  "player": {"t": "1:03:52", "x": 1116, "y": 679, "facing": "WSW (242)", "zone": "Villa Compound",
+             "anchor": "S5's house by its look (red kimono-women murals with a paper-lantern stand at 1:03:22, tatami rooms) [mine: S5 entry from 3 linked S5 Defends]", "anchor_kind": "assumed",
+             "independent_checks": []},
+  "why": "Steal of the enemy's cashout (Attack 3770, steal 3837, Complete 3890 = 3770+120). The box (B) is 2 m away at 1:02:55 in a tatami room, 4-5 m through 1:03:57 (dropped into a dark crawl space under the house with a stone wall, a SUPER CASHBALL crate). At 1:03:22 a room with red murals of women in kimono and a paper lantern stand: the look in S5's entry ([mine], from three linked S5 Defends). Check: A reads 220-222 m at ~284 deg (1:03:52 facing 242, A 523 px right, FOV ~120; 1:03:56 the same; 1:03:32 A pinned left facing 78): from S5 that lands at ~(495, 834), Training Quarters, a real station area; from any west-side station it would be off the island, so the box is on the east side. PASS for S5, S8 weaker (A would land ~30 m off the W edge). The blue grid overlay around the box also shows at 1:06:10 far from any edge: not the boundary. Runner-up S8 (the other Villa Compound ground station). likely (box <= 5 m, look from a [mine] entry)."},
+ {"t": 3948, "station": "none", "runner_up": "2", "at": [775, 858],
+  "player": {"t": "1:05:44", "x": 870, "y": 860, "facing": "W (270)", "zone": "Temples / Residential edge",
+             "anchor": "the big temple hall NE of the pagoda [you: Perzzon 7:57:59 roof (877, 852)]: vault 2 was in its red galleries; from a round window at 1:05:30 facing 195 the pagoda at ~215 deg (209 from the user's roof spot). Player on a roof just W of it at 1:05:44", "anchor_kind": "assumed",
+             "independent_checks": [
+               "1:05:18 (SE of the hall, facing 309): A at ~289 deg; 1:05:44 (roof W of the hall, facing 270): A 33 m dead ahead. Both put the box ~95 units W of the hall, in Residential (~775, 858).",
+               "S2 (864, 1010), nearest Standard Issue icon: ~2 deg and ~52 m from the 1:05:44 spot vs A at 270 deg 33 m: FAIL bearing (>60 deg) and distance (>2x the ~12 m allowance). S4 (542, 832): ~113 m W vs 33 m: FAIL. S16 (869, 931, 41 m) and S12 are Moving Platforms / Suspended Structures only."]},
+  "why": "Team Started Cashout 3948 (stolen 4030, enemy Complete 4067 ~ 3948+120). The team opened vault 2 in the big red-galleried temple hall (1:05:18 seen facing 309 at the top of stone steps; inside 1:05:26-1:05:38; through a round window at 1:05:30 the pagoda at ~215 deg, close), jumped onto snowy roofs (1:05:41, pagoda ahead-right) and at 1:05:44 faced W with A 33 m ahead, planted by a big red THE FINALS lettered wall at ground level beside a long low building (1:05:46-1:05:50); then the box went into a dark crawl space under that house (1:05:53 A 5 m). Lands in Residential, a zone with no icon yet. Note the user's hall-roof photo also has a red THE FINALS wall below-left of the hall, so the wall may sit at the hall's W foot: the spot is good to ~25 m. Runner-up S2 (Admin, N of it). guess."},
+ {"t": 4165, "station": "6", "runner_up": "10", "at": [678, 1098], "at_from": "icon",
+  "player": {"t": "1:09:30", "x": 678, "y": 1098, "facing": "SSW (203)", "zone": "Pavilion",
+             "anchor": "the red pavilion, red inside everywhere [you: Appoh 4:04:12, S6]", "anchor_kind": "confirmed",
+             "independent_checks": []},
+  "why": "Team Started Cashout 4165 (stolen 4207, re-stolen 4262, Complete 4285 = 4165+120). Approach up snowy stone steps through bamboo (1:08:45-1:09:10), then all-red interiors with shoji and red railings: D 6 m at the start (1:09:25), the box 3 m away on the red upper gallery at 1:09:30, the five-tier pagoda out over the railing at ~163 deg (facing 203, 235 px left at FOV ~120), which is exactly its bearing from S6 (160). S6's entry: in the red pavilion, everything red inside [you]. Runner-up S10 (Suspended Structures only, 24 m S; not this variant). likely."},
+ {"t": 4262, "station": "6", "runner_up": "10", "at": [678, 1098], "at_from": "icon",
+  "player": {"t": "1:11:02", "x": 678, "y": 1098, "facing": "W", "zone": "Pavilion",
+             "anchor": "the red pavilion [you: Appoh 4:04:12, S6]", "anchor_kind": "confirmed",
+             "independent_checks": []},
+  "why": "Steal back of the 4165 cashout: Complete 4285 = 4165+120, so the same cashout and the same box (D, 3 m at 1:11:02). Frames 1:10:22-1:10:57 are the red pavilion's red corridors and galleries over the snow, as at 4165. Same station as the 4165 Defend (which is itself only predicted, not linked: if 4165 is corrected, correct this one too). likely."}
+]

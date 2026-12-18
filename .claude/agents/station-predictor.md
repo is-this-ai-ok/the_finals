@@ -45,7 +45,10 @@ Trust only `[you: …]` and `[data]` entries. `[mine]` entries and earlier agent
    carrier (the yellow numbered diamond with the $ amount) is closest, never from a frame after
    the start once we've run off (Kyoto S11: a +30 s frame, ✕ 93 m).
 2. **Frames:** `station.py frames <key> <T>` saves T-40 to T+30 s every 5 s and T+40 to T+90 s
-   every 10 s, plus `sheet.jpg`. Open single frames when the sheet is too small.
+   every 10 s, plus `sheet.jpg`. Open single frames when the sheet is too small. Other
+   predictors run at the same time, so save every frame you cut yourself under
+   `/tmp/tag-vod/station-frames/<output file's name without .json>/`, never a shared folder
+   like `/tmp/hz` (two agents overwrote each other's frames there on 2026-12-17).
 3. **The zone by its look, first:** match what's on screen (colours, building style, a sector
    sign *beside* you) to the map's zone table and write it down before any geometry, with the
    frame you saw it in. If the geometry later lands in a zone that looks different, the geometry

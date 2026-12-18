@@ -1,0 +1,663 @@
+{
+ "matches": [
+  {
+   "start": 3809,
+   "finish": 4238,
+   "map": "SYS-HORIZON.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "ShAK-50",
+    "gadgets": [
+     "RPG-7",
+     "Goo Grenade",
+     "C4"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "private Final Round lobby (Women of THE FINALS Tournament 02, series 1 game 1). 2 teams, first to reach the cash goal wins. Team The Live Wires; won with the second cashout complete at 4238."
+   },
+   "events": [
+    {
+     "t": 3809,
+     "type": "spawn",
+     "why": "match start (timer 13:58 at 3811)"
+    },
+    {
+     "t": 3836,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3840,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 3916,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 3929,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 3929,
+     "end": 4051,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 3972,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 4051,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 4067,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 4109,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 4118,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4118,
+     "end": 4238,
+     "type": "cashout_defend",
+     "why": "complete (cash goal reached, match over)"
+    },
+    {
+     "t": 4170,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 4238,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read; WINNERS banner)"
+    }
+   ]
+  },
+  {
+   "start": 4360,
+   "finish": 4745,
+   "map": "SYS-HORIZON.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Light",
+    "specialization": "Evasive Dash",
+    "weapon": "M11",
+    "gadgets": [
+     "Sonar Grenade",
+     "Mimic Device",
+     "Gateway"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "unsure": [
+     "variant"
+    ],
+    "note": "private Final Round lobby (Women of THE FINALS Tournament 02, series 1 game 2). 2 teams, first to reach the cash goal wins. Team The Live Wires; won the series 2-0. Variant read only as a garbled '...ISSUE' (sunset 6:00 PM). First cashout started by a teammate while we were dead (no pop-up; scoreboard)."
+   },
+   "events": [
+    {
+     "t": 4360,
+     "type": "spawn",
+     "why": "match start (timer 13:56 at 4362)"
+    },
+    {
+     "t": 4424,
+     "end": 4544,
+     "type": "cashout_defend",
+     "why": "complete (start from scoreboard, no banner)"
+    },
+    {
+     "t": 4471,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 4516,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 4544,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 4585,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 4598,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 4625,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 4625,
+     "end": 4745,
+     "type": "cashout_defend",
+     "why": "complete (cash goal reached, match over)"
+    },
+    {
+     "t": 4651,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 4715,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 4745,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read; WINNERS banner)"
+    }
+   ]
+  },
+  {
+   "start": 7363,
+   "finish": 7926,
+   "map": "Fortune Stadium.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "ShAK-50",
+    "gadgets": [
+     "RPG-7",
+     "Dome Shield",
+     "Lockbolt"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "private Final Round lobby (Women of THE FINALS Tournament 02, series 2 game 1). 2 teams, first to reach the cash goal wins. In this series our (blue) team shows in game as The Boundless, the opponent as The Live Wires (kill feed and squad panel). A first start at ~7030-7110 was cancelled back to the lobby. Clear night 1:00 AM. After the steal at 7664 the opponents completed that cashout at 7736."
+   },
+   "events": [
+    {
+     "t": 7363,
+     "type": "spawn",
+     "why": "match start (timer 13:58 at 7365)"
+    },
+    {
+     "t": 7442,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 7442,
+     "end": 7562,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 7479,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 7562,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read)"
+    },
+    {
+     "t": 7594,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 7616,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 7616,
+     "end": 7664,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 7664,
+     "end": 7736,
+     "type": "cashout_attack",
+     "why": "after steal (ends with their complete)"
+    },
+    {
+     "t": 7734,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 7758,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 7803,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 7803,
+     "end": 7923,
+     "type": "cashout_defend",
+     "why": "complete (cash goal reached)"
+    },
+    {
+     "t": 7901,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 7923,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read; WINNERS banner 7926)"
+    }
+   ]
+  },
+  {
+   "start": 8111,
+   "finish": 8473,
+   "map": "Fortune Stadium.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Goo Gun",
+    "weapon": "ShAK-50",
+    "gadgets": [
+     "RPG-7",
+     "Dome Shield",
+     "Lockbolt"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "private Final Round lobby (Women of THE FINALS Tournament 02, series 2 game 2). 2 teams, first to reach the cash goal wins. Our (blue) team shows in game as The Boundless; lost this game: The Live Wires reached $50,000 at 8472 with the cashout they stole at 8431 (final scoreboard 'ELIMINATED' 8473). The opponents completed the cashout they stole at 8271 at 8298."
+   },
+   "events": [
+    {
+     "t": 8111,
+     "type": "spawn",
+     "why": "match start (timer 13:59 at 8112)"
+    },
+    {
+     "t": 8180,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8180,
+     "end": 8271,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 8250,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 8271,
+     "end": 8298,
+     "type": "cashout_attack",
+     "why": "after steal (ends with their complete)"
+    },
+    {
+     "t": 8272,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 8314,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 8322,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 8355,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8355,
+     "end": 8431,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 8431,
+     "end": 8472,
+     "type": "cashout_attack",
+     "why": "after steal (ends at the match end)"
+    },
+    {
+     "t": 8468,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    }
+   ]
+  },
+  {
+   "start": 8616,
+   "finish": 9144,
+   "map": "Fortune Stadium.webp",
+   "result": "Winner",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Winch Claw",
+    "weapon": "ShAK-50",
+    "gadgets": [
+     "RPG-7",
+     "Dome Shield",
+     "Flashbang"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "note": "private Final Round lobby (Women of THE FINALS Tournament 02, series 2 game 3). 2 teams, first to reach the cash goal wins. Our (blue) team shows in game as The Boundless; won the series 2-1. Clear night 1:00 AM. The Live Wires completed the cashout they stole at 8677 at 8776. Our wipe at 8779 is from the bottom-bar TEAM RESPAWNING countdown (kill feed unreadable)."
+   },
+   "events": [
+    {
+     "t": 8616,
+     "type": "spawn",
+     "why": "match start (timer 13:58 at 8618)"
+    },
+    {
+     "t": 8635,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 8656,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8656,
+     "end": 8677,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 8677,
+     "end": 8776,
+     "type": "cashout_attack",
+     "why": "after steal (ends with their complete)"
+    },
+    {
+     "t": 8779,
+     "type": "team_wipe_ours",
+     "why": "TEAM RESPAWNING countdown"
+    },
+    {
+     "t": 8804,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 8820,
+     "end": 8858,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 8858,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 8858,
+     "end": 8940,
+     "type": "cashout_defend",
+     "why": "complete"
+    },
+    {
+     "t": 8918,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 8940,
+     "type": "cashout_complete",
+     "why": "popup"
+    },
+    {
+     "t": 8994,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 9007,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 9024,
+     "end": 9144,
+     "type": "cashout_defend",
+     "why": "complete (start from scoreboard, no banner; cash goal reached)"
+    },
+    {
+     "t": 9085,
+     "type": "team_wipe_enemy",
+     "why": "kill feed"
+    },
+    {
+     "t": 9144,
+     "type": "cashout_complete",
+     "why": "scoreboard (no pop-up read; WINNERS banner)"
+    }
+   ]
+  },
+  {
+   "start": 9546,
+   "finish": 9973,
+   "map": "Las Vegas.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Heavy",
+    "specialization": "Mesh Shield",
+    "weapon": "Lewis Gun",
+    "gadgets": [
+     "RPG-7",
+     "Dome Shield",
+     "Lockbolt"
+    ],
+    "round": "Final",
+    "variant": "Standard Issue",
+    "unsure": [
+     "gadgets"
+    ],
+    "note": "private Final Round lobby (Women of THE FINALS Tournament 02, series 3 game 1). 2 teams, first to reach the cash goal wins. Team The Live Wires vs The Boundless (NORMALIZE's team). Stormy day 1:30 AM. We never completed a cashout ($0); The Boundless completed one at 9721, then stole back the one we stole and reached $50,000 at 9973 (ELIMINATED). Teammate Sparrow2445 disconnected at 9962. Third gadget (X slot) read from the HUD icon only, never by name."
+   },
+   "events": [
+    {
+     "t": 9546,
+     "type": "spawn",
+     "why": "match start (timer 13:58 at 9548)"
+    },
+    {
+     "t": 9558,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 9584,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 9601,
+     "end": 9721,
+     "type": "cashout_attack",
+     "why": "1 other bar (final); ends with their complete"
+    },
+    {
+     "t": 9609,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 9670,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 9693,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 9727,
+     "type": "team_wipe_ours",
+     "why": "TEAM RESPAWNING countdown (kill feed team names unreadable)"
+    },
+    {
+     "t": 9753,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 9853,
+     "end": 9896,
+     "type": "cashout_attack",
+     "why": "1 other bar (final)"
+    },
+    {
+     "t": 9896,
+     "type": "team_stole_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 9896,
+     "end": 9965,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 9954,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 9965,
+     "end": 9973,
+     "type": "cashout_attack",
+     "why": "after steal (ends at the match end)"
+    }
+   ]
+  },
+  {
+   "start": 10068,
+   "finish": 10602,
+   "map": "Las Vegas.webp",
+   "result": "2nd place",
+   "match": {
+    "gameMode": "Cashout",
+    "class": "Medium",
+    "specialization": "Shockwave",
+    "weapon": "Cerberus 12GA",
+    "gadgets": [
+     "Goo Grenade",
+     "Jump Pad",
+     "Sonar Grenade"
+    ],
+    "round": "Final",
+    "variant": "Sandstorm",
+    "note": "private Final Round lobby (Women of THE FINALS Tournament 02, series 3 game 2). 2 teams, first to reach the cash goal wins. Team The Live Wires vs The Boundless (NORMALIZE's team); lost this game and the series 0-2 (3rd place in the tournament per later screens). Foggy day 11:30 AM. The Boundless completed their first cashout at 10297, stole ours at 10533 and reached $50,000 with it at 10602 (ELIMINATED 10603)."
+   },
+   "events": [
+    {
+     "t": 10068,
+     "type": "spawn",
+     "why": "match start (timer 13:58 at 10070)"
+    },
+    {
+     "t": 10099,
+     "type": "team_opened_vault",
+     "why": "popup"
+    },
+    {
+     "t": 10161,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 10177,
+     "end": 10297,
+     "type": "cashout_attack",
+     "why": "1 other bar (final); ends with their complete"
+    },
+    {
+     "t": 10183,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 10280,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    },
+    {
+     "t": 10305,
+     "type": "spawn",
+     "why": "team respawn"
+    },
+    {
+     "t": 10483,
+     "type": "team_started_cashout",
+     "why": "popup"
+    },
+    {
+     "t": 10483,
+     "end": 10533,
+     "type": "cashout_defend",
+     "why": "stolen"
+    },
+    {
+     "t": 10533,
+     "end": 10602,
+     "type": "cashout_attack",
+     "why": "after steal (ends with their complete, match end)"
+    },
+    {
+     "t": 10588,
+     "type": "team_wipe_ours",
+     "why": "kill feed"
+    }
+   ]
+  }
+ ]
+}
