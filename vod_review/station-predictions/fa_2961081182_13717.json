@@ -1,0 +1,37 @@
+[
+  {
+    "t": 13769,
+    "station": "2",
+    "runner_up": "9",
+    "at": [1873, 4714],
+    "at_from": "icon",
+    "player": {
+      "t": "3:50:19",
+      "x": 2025,
+      "y": 4770,
+      "facing": "W (268)",
+      "zone": "Sector 6",
+      "anchor": "Sector 6's north glass wall (map edge, FORTUNE STADIUM lettering on the glass, stands beyond), assumed; x unknown, worked back from S2",
+      "anchor_kind": "assumed",
+      "independent_checks": []
+    },
+    "why": "Scale: script 16.4, map.md 16.4 (level readings 16-19); used 16.4. Final, Team Started Cashout 3:49:29 -> Complete 3:51:26 (117 s, one cashout, nothing linked). The pop-up was teammate FundedHint (carrier, vault diamond 1) plugging in at B while perzzon fought on a turbine-vent roof at 28 HP (3:49:29, B bottom band = behind); his frames after the start don't place the box (rule: carrier). Perzzon reached the box at +35 s: 3:50:04 facing ~24, 'CASHOUT $25000' B 10m ahead-right (~50); 3:50:08 facing ~91 along a corridor whose LEFT (north) wall is glass with FORTUNE lettering and stadium stands right behind it, B 11m ahead (~104) by a blue THE FINALS crate; 3:50:10 B 4m (pinned left) in a white/blue ISEUL-T room (BICU print = repeated, purple '4' through a doorway = floor number); 3:50:13 a big 'SECTOR 6' sign (purple 6) on the wall right beside us, B 10m (zone: Sector 6, a sector sign beside you); 3:50:19 facing ~268 with the north glass/stands on the right, B 10m ahead-left (~249). So the box sits in an E-W corridor/room against Sector 6's north glass wall = the map's edge. That matches S2's user-given entry (at the map's north edge; the N window shows the edge; a glass wall with big white lettering; Perzzon 3:41:37 photo seen from the other facing). S13 and S9 are 20 / 28 m south of that edge. Runner-up S9: at 3:50:25 (facing ~216) B read 10m at ~188 from just above a jump pad; if that pad is the user's (1503, 4397), the box lands ~12 m from S9 (S2 would be 30 m NE), but Sector 6 has at least two pads (the court's and that one), so it's an unnamed copy and only a runner-up hint; S13 the third choice. No anchor I'm at, so `at` = S2's icon. Likely."
+  },
+  {
+    "t": 13948,
+    "station": "3",
+    "runner_up": "11",
+    "at": [1660, 1260],
+    "player": {
+      "t": "3:52:50",
+      "x": 1450,
+      "y": 1470,
+      "facing": "SE (~130)",
+      "zone": "Sector 3 (north-west, by Sector 4's black-walled block) or Sector 1",
+      "anchor": "the tall black-walled building NW of Sector 3's row (Sector 4's black wall seen from Sector 3 [you: Appoh 0:11:47]; the dark block NW of S11 in the user's S3 photo [you: Perzzon 0:43:23]); its corner from the map image, assumed +-40 m",
+      "anchor_kind": "assumed",
+      "independent_checks": []
+    },
+    "why": "Scale 16.4 (script and map.md). Final, second cashout: Team Started Cashout 3:52:28 -> Complete 3:54:28 (120 s). Perzzon had been killed (~3:51:55) and revived at 3:52:06; the start pop-up was ElectricRival (vault diamond 2) plugging in at A ~13 m from us (3:52:28: A 13m top-right next to his diamond). Route: 3:52:08-10 perzzon by a pink 'SECTOR 5' sign on a blue building with Sector 1's orange roofs just ahead (Sector 5's south side), A 97m (3:52:08, left edge) and ~170 at 3:52:09 (facing ~145, A right of centre); then S through white HOLTOW halls with orange stairs, A 52 -> 51 -> 47 m (3:52:17-21); 3:52:28-30 by a white building with orange-framed windows and a big orange '1' (Sector 1's sign or a floor number), A 7m above-right at ~150 from a bare concrete room with orange counters; 3:52:42-44 facing ~131-138 from a window ledge, A 17 / 14m at ~130, a court floor with curved white lines below; 3:52:50-3:53:03 inside / on the edge of a tall black-walled ISEUL-T block (purple '4's, iseul-t logo), A 27m at ~141, the box marker in the white orange-windowed building across the gap; 3:53:06-10 the box on the station 9m at ~117 / ~125 in a bare concrete Holtow room. 97 m at ~170 from Sector 5's south edge lands in Sector 3's row (S3 104 m at 174, S11 107 m at 166); S16 would be 64-70 m and S15 under 50 m from there (both too short unless perzzon was at Sector 5's north side), and the black ISEUL-T block next door fits the row's NW side (the user's S3 photo has it NW of S11), not Sector 1's corners. S3 vs S11 (15 m apart, same row) can't be split from an assumed spot: 27 m at ~141 from the block's assumed SE corner fits S3 by bearing and S11 by distance; S3 picked, S11 runner-up. S16 (Sector 1, the SECTOR 1 building with orange-framed windows in the user's Appoh 3:01:04 photo, and S16's bare-concrete orange-counter room [mine]) is the other zone's candidate if the orange '1' is Sector 1's sign. Guess."
+  }
+]

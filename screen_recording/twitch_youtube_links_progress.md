@@ -285,3 +285,163 @@ predictions (until the new process is ready), no Enemy Appears (paused). `attack
 - 2026-12-18 08:52: first download tabs vanished ~1 min in; restarted 15:05 (resumed from .part). Watchdog on logs now.
 - 15:45: perzzon + naghostx6 downloaded (start 0, lengths match). vod-mapper started for both (OUT=/tmp/tag-vod/<key>/).
 - 15:50: hotcrossbuntv downloaded (start 0, 48170 s). vod-mapper started.
+- naghostx6 mapped: 37 matches (T1–T3 Cashout, T4–T15 Ranked), all tag:true. Taggers part1 (T1–T3), part2 (T4–T6), part3 (T7–T8), part4 (T9–T10), part5 (T11–T13) started; part6 (T14R1–T15F) still to start (agent limit).
+- naghostx6 part3 done (T7–T8, 6 matches). part6 (T14–T15) started.
+- naghostx6 part4 done (T9–T10, 6 matches).
+- naghostx6 part1 done (T1–T3, 7 matches).
+- hotcrossbuntv mapped: 57 matches, 54 tag:true (26 Ranked, 28 Cashout), 3 skipped (TDM, 2× Point Break). Stream widget top-left covers round label/scoreboard all VOD and shows previous map. Batches in /tmp/tag-vod/2026-12-12_twitch_2956800960/batches.json: part1 A (T1–T5), part2 B (T6–T10), part3 C (T11–T14) started; D (T15–T17), E (T18–T21), F (T22–T24), G (T25–T28), H (T29–T33) to start.
+- naghostx6 part6 done (T14–T15). hotcrossbuntv part4 D (T15–T17) started.
+- perzzon mapped: 50 matches, 45 Ranked tag:true (T1–T16), 5 skipped. Batches: part1 T1–T3 (started), part2 T4–T6, part3 T7–T9, part4 T10–T12, part5 T13–T16 to start.
+- hotcrossbuntv part1 A done (7). part5 E (T18–T21) started.
+- hotcrossbuntv part3 C done (7). part6 F (T22–T24) started.
+- hotcrossbuntv part5 E done (7; T19R1 confirmed unranked Cashout). part7 G (T25–T28) started.
+- hotcrossbuntv part7 G done (6). part8 H (T29–T33) started — all hotcrossbuntv batches launched.
+- 17:20: 6 taggers (naghostx6 part2/part5, hotcrossbuntv part2/part4/part6, perzzon part1) were hung 40–80 min on one Bash call each, after a zsh word-splitting slip in their OCR loops. Stopped and restarted with explicit-args/bash note. perzzon part2–5 still to start. hotcrossbuntv part8 H done (9).
+- hotcrossbuntv part2 B done (6). perzzon part2 (T4–T6) started.
+- perzzon part1 done (T1–T3, 9). part3 (T7–T9) started.
+- naghostx6 part2 done (T4–T6). Only part5 left for naghostx6. perzzon part4 (T10–T12) started.
+- 17:45: naghostx6 part5 + hotcrossbuntv part4 retaggers hung on 'rm -f glob' (likely permission prompt in background agent); restarted in tagger5b/ and tagger4b/ with a no-rm rule (also added to vod-tagger.md). perzzon part5 (T13–T16) started — all batches launched.
+- hotcrossbuntv part6 F done (6). Only part4 left for hotcrossbuntv.
+- perzzon part2 done (T4–T6, 9). perzzon: part1+2 done; 3,4,5 running.
+- perzzon part3 done (T7–T9, 7).
+- naghostx6 part5 done → combined 37 matches (no errors/warnings), merged (769 timestamps), variants (1 set), attack.py split (1 split, 1 trimmed). Queue vod_review/station-predictions/queue-2026-12-18-naghostx6.json: 36 matches / 99 Defends (an entry whose `out` exists is done). Predictors started: entries 0–3.
+- hotcrossbuntv part4 done → combined 54 (no errors), merged (1155 timestamps), variants (2 unread: Kyoto 7:33:26, Monaco 7:49:06), attack.py split (9 split, 6 trimmed). Queue queue-2026-12-18-hotcrossbuntv.json: 53 matches / 124 Defends.
+- perzzon part4 done (T10–T12, 9). Only part5 left.
+- naghostx6 predictors started: entries 0–5.
+- perzzon part5 done → combined 45 (no errors), merged (853 timestamps), variants (0 new), attack.py split (2 split, 1 trimmed). Queue queue-2026-12-18-perzzon.json: 44 matches / 131 Defends.
+- ALL 3 VODs tagged + merged. Predictions: naghostx6 (36/99) → hotcrossbuntv (53/124) → perzzon (44/131); ≤7 agents.
+- applied naghostx6 va_5168 (S13, ru S9; question: S13 vs S9). Started sa_9726.
+- applied naghostx6 ba_2834. Started sa_10416.
+- applied naghostx6 ga_6393. Started ga_11122.
+- applied naghostx6 ga_7081. Started ha_12032.
+- applied naghostx6 ga_5683. Started ha_12753.
+- applied naghostx6 sa_10416. Started ha_13373.
+- applied naghostx6 va_3833. Started va_14115.
+- applied naghostx6 va_4506. Started va_14843.
+- applied naghostx6 ga_11122. Started ga_16091.
+- applied naghostx6 sa_9726 (2 'none' at (3620,1200) hospital corridor). Started ga_16816.
+- applied naghostx6 ha_13373. Started ga_17519.
+- applied naghostx6 ha_12753. Started ba_18534.
+- applied naghostx6 ha_12032. Started ba_19251.
+- applied naghostx6 va_14115. Started ba_19931.
+- applied naghostx6 va_14843. Started ga_21548.
+- applied naghostx6 ga_17519. Started ga_22270.
+- applied naghostx6 ga_16091. Started ga_22866.
+- applied naghostx6 ba_18534. Started wa_23381.
+- applied naghostx6 ga_16816. Started ya_24381.
+- applied naghostx6 ba_19931. Started ya_25080.
+- applied naghostx6 ga_22866. Started sa_26007.
+- applied naghostx6 ba_19251. Started sa_26725.
+- applied naghostx6 ga_21548. Started sa_27411.
+- applied naghostx6 ga_22270. Started na_28209.
+- applied naghostx6 ya_24381. Started na_28869.
+- applied naghostx6 wa_23381. Started na_29580.
+- applied naghostx6 sa_26007. Started va_30234.
+- applied naghostx6 ya_25080 (all moving platforms). Started va_30951.
+- applied naghostx6 na_29580. Started va_31658 (last naghostx6).
+- applied naghostx6 sa_26725. All 36 naghostx6 predictors launched. Starting hotcrossbuntv queue.
+- applied naghostx6 sa_27411. Started hot q1 fa_2488.
+- applied naghostx6 na_28209. Started hot q2 ka_3252.
+- applied naghostx6 na_28869. Started hot q3 ka_3947.
+- applied hot ka_3947. Started hot q4 ka_4636.
+- 21:56 (new session): applied hot ma_1682 (q0, was unapplied). Resuming: naghostx6 q33–35, hot q1,2,4,5 started.
+- applied hot ya_5710.
+- applied hot ka_3252.
+- applied hot fa_2488.
+- applied naghostx6 va_30234.
+- applied naghostx6 va_31658.
+- applied hot ka_4636.
+- applied hot ga_8304.
+- applied naghostx6 va_30951 → naghostx6: all 36 matches applied (99 Defends). Awaiting review.
+- applied hot va_11642.
+- applied hot ba_10760.
+- applied hot va_6453.
+- applied hot ha_9878.
+- applied hot sa_12477.
+- applied hot ha_9181 (question: new station W of Campus courtyard ~(1360,4140) vs S8, 2:36:56/2:38:38).
+- applied hot fa_14672.
+- applied hot wa_15624.
+- applied hot fa_13242.
+- applied hot fa_13966.
+- applied hot ya_16415 (question: Kyoto 4:40:09 new ground station near S9 thatch (625,535) vs S11).
+- applied hot ma_17968.
+- applied hot ga_18857.
+- applied hot ha_19629.
+- applied hot ma_17245.
+- applied hot ha_20344.
+- applied hot ba_21801.
+- applied hot ba_22483.
+- applied hot ba_21106.
+- applied hot fa_24926.
+- applied hot fa_24205.
+- applied hot fa_23517.
+- applied hot ma_28146 (variant from frames: Suspended Structures; Start 7:49:06 variant still unset).
+- applied hot fa_29770.
+- applied hot fa_29043.
+- applied hot ba_32412.
+- applied hot ba_33099.
+- applied hot ba_31693.
+- applied hot ya_27206 (variant from frames: probably Standard Issue; question: 7:35:11 S2 vs none in Temples hall (885,850)).
+- applied hot ha_35684.
+- applied hot na_30676.
+- applied hot sa_33875.
+- applied hot ma_39275.
+- applied hot wa_36606.
+- applied hot ma_38561.
+- applied hot ya_37519.
+- applied hot ma_43612.
+- applied hot ha_40958.
+- applied hot ma_39963.
+- applied hot wa_41714.
+- applied hot ya_42744 (question: 11:57:36 S2 vs none in Bamboo Forest (1070,950); also 7:35:11 same gold-crane mural).
+- applied hot ma_44287 (question: 12:22:07/12:23:25 S4 vs new suspended icon over Cathedral south plaza ~(2790,900)).
+- applied hot ka_46362 (question: Skyway Estate arcade wing — S9 vs new station; also 1:01:23 and 1:18:29 same arcade).
+- applied hot ka_47013.
+- applied hot ka_45645. Only hot ma_44976 (Monaco Final) still running.
+- applied hot ma_44976 → hotcrossbuntv: all 53 matches applied (124 Defends). Set variants from predictor frames: Kyoto 7:33:26 Standard Issue, Monaco 7:49:06 Suspended Structures (both unsure). Awaiting review.
+- applied perzzon wa_9044.
+- applied perzzon va_6000.
+- applied perzzon wa_7688 (question: 2:15:26 cream-walled Gateway room, S21 vs none).
+- applied perzzon wa_8375.
+- applied perzzon va_6679.
+- applied perzzon va_5374.
+- applied perzzon sa_10200.
+- applied perzzon sa_10874.
+- applied perzzon sa_11566 (question: 3:13:39 platform pen by Data Center SE (2720,2500): S8 circuit or new icon?).
+- applied perzzon fa_12360.
+- applied perzzon fa_13053.
+- applied perzzon fa_13717.
+- applied perzzon ya_15212.
+- applied perzzon ya_15906.
+- applied perzzon ya_14476 (question: 4:02:08 none in Cliffside by small red two-tier tower (1145,855)).
+- 2026-12-19 (new session): perzzon 15/44 applied; predictors for entries 15–21 had died with the old session — restarted (fa_16676, fa_17349, fa_17979, na_18637, na_19318, ma_21323, fa_22233).
+- applied perzzon na_19318 (questions: 5:24:26 pink 回路の迷路 wall S8 vs S7; 5:26:18 LABORATORY 102 S2 vs S15; 5:29:42 Bathhouse S4 vs new). Started fa_22916.
+- applied perzzon fa_16676 (questions: 4:38:43 Sector 1 orange court location → 4:38:47 S2 vs S13; 4:43:06 Sector 3 box S8 vs S11). Started fa_23602.
+- applied perzzon fa_22233 (question: 6:20:03 dark half-destroyed EXIT-sign room by Sector 2 teal court ~(2950,2550): S17/S5/new). Started ha_24284.
+- applied perzzon fa_17979 (questions: 5:01:03 Sector 4 S18 vs pit north rim; 5:04:42 Sector 6 S2 vs S13). Started ha_24938.
+- applied perzzon ma_21323 (questions: 5:56:26 which street → S27 vs new V-roof row station; 6:01:28 S20 vs S7). Started ha_25560.
+- applied perzzon na_18637 (questions: 5:18:08 white hall S12 vs S1; 5:11:33 rooftop S8 vs S7; 5:14:34 location of 意識の接続に失敗 sign building ~(2480,1470)). Started ya_26157.
+- applied perzzon fa_17349 (questions: 4:53:05 S16 vs S10; 4:51:03 pit spot; TAG ERROR 4:54:07 — second Team Started Cashout is a separate station D (box 4, $15k) with no Defend tagged, near S9 or S7).
+  Started ya_26866.
+- applied perzzon ha_24284 (question: 6:49:18 orange palm room S7 vs new Work Space station). Started ya_27548.
+- applied perzzon ya_26866 (question: 7:30:53 which pagoda from grey roof ~(950,560) — Cliffside → S14, Temples → S9 area). Started ma_28742.
+- applied perzzon fa_23602 (questions: 6:34:13 S2 vs S13 / merge?; 6:37:39 S15 vs new Sector 1 station + where is the orange Sector 1 court). Started ma_29401.
+- applied perzzon ha_24938 (question: 7:01:58 Library teal room S9 vs S2). Started ma_29991.
+- applied perzzon fa_22916 (TAG ERROR: 6:22:33 Defend tagged stolen but completed for us at 6:24:45; questions: 6:21:59 spawn hall Sector 4 N → S1; 6:28:48 S2 vs S19; 6:23:28 S3 vs S12). Started wa_30744.
+- applied perzzon ha_25560 (questions: 7:07:26 S16 vs S13; 7:09:47 S9 vs S2; 7:10:26 respawn sp9 vs sp11). Started wa_31384.
+- applied perzzon ya_27548 (question: 7:46:17 steal S18 vs S1; grey ink tree murals 7:46:40). Started wa_32021.
+- applied perzzon ya_26157 (question: 7:17:12 S11 vs new ground station by Entrance NW thatch (650,545) — same as hot 4:40:09 question). Started ma_32963.
+- applied perzzon ma_29991 (questions: 8:22:55 white gallery with busts location; 8:22:26 roof S20 view? S20 vs garden E of S20). Started ma_33716.
+- applied perzzon ma_29401 (question: 8:14:00 Christmas tree + cannons box S16 vs new Royal Plaza station). Started ma_34416.
+- applied perzzon wa_31384 (questions: 8:46:38 S19 vs S1; 8:49:33 S26 vs S28; 8:43:47 S12 vs S14). Started ha_35552.
+- applied perzzon ma_28742 (question: 8:05:22 S20 vs S26, house ~(1450,2500)). Started ha_36230.
+- applied perzzon wa_32021 (questions: 8:55:54 red THE FINALS building S16 vs S18; 9:00:07 green-carpet hall S26 vs S9; 8:55:39 Residential alley respawn location). Started ba_37351.
+- applied perzzon ma_34416 (filled null player x/y with predictor's intended (1100,1250); question: 9:35:20 hanging yellow container S1 vs new suspended structure over Hotels ~(1150,1165)).
+- applied perzzon ma_32963 (questions: can S24 return 40 s after use — 9:15:16 and 9:18:04 both S24; crane mast location ~(3480,2150) for 9:10:26 S28).
+- applied perzzon wa_30744 (questions: 8:38:34 S16 vs S18; 8:33:01 pond corridor S16 vs rockery pavilion near S5). Started ba_38048, ba_38738 (last two).
+- applied perzzon ba_37351 (question: 10:30:12 dark-blue Hotels room S17 vs S13).
+- applied perzzon ma_33716 (questions: 9:25:26 hanging structure with no icon ~(3850,1150) vs S24; 9:28:37 bastion-stairs terminal S23 vs new Royal Plaza station).
+- applied perzzon ba_38738 (questions: 10:48:07 S8 vs S5 (~SA green building, sp40?); 10:49:50 star-tiled roof = pink courtyard spot?).
+- applied perzzon ha_36230 (question: 10:09:15 white/light-blue glass-grid halls S6 vs S11 vs Art Gallery no-icon; markers say S6, look says S11).
+- applied perzzon ha_35552 (questions: 9:55:16 S2 vs S9 (settles long-run scale 15.3 vs 11.4); 9:56:18 Work Space east edge new icon vs S12; 9:57:02 Campus roof S14 vs S16 (satellite dishes); 9:59:49 S12 vs S7). Only ba_38048 left.
+- applied perzzon ba_38048 (questions: 10:35:05 green THE FINALS buildings S12/S23/new; 10:42:26 Apartments pink roof S5/S8/new) → perzzon: all 44 matches applied (131 Defends). Batch 3 complete: all 3 VODs predicted, awaiting review. Attack/Spawn skipped per batch rule.

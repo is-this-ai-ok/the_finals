@@ -1,0 +1,82 @@
+[
+ {
+  "t": 9331,
+  "station": "7",
+  "runner_up": "none",
+  "at": [
+   3100,
+   3110
+  ],
+  "player": {
+   "t": "2:35:31",
+   "x": 3190,
+   "y": 3110,
+   "facing": "W (~270)",
+   "zone": "Work Space (N block)",
+   "anchor": "respawn at sp31/sp30 (Campus SE, white/light-blue hall) [assumed] + the void-floor jump pad N of the AG-WS strip (~2437, 3110, map image) [mine]",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Scale: script 11.4, map.md 15.3 (long readings); used 15.3. Steal at 2:35:31 with A $8000 6 m ahead-below facing W (compass 270), so at = 6 m W of the player. Zone by look: orange wood offices with vertical wooden slat walls (2:34:42-44) = Work Space's user-given tell; at +10 s a red-orange room with a palm planter and glass double doors with EXIT (commit's S7 look, mine). Route: respawn 2:34:16 in a white/light-blue hall (Campus look [you]), A 91 m at ~130 deg, B 139 m; S on a tree street with ART GALLERY lettering on the right (2:34:30), the void-floor jump pad facing W (2:34:36, A 38 m bottom band), launched E into Work Space's W face (2:34:39, A 41 m ahead), inside the orange hall A 22 m ahead E (2:34:42), 26 m (2:34:50), 8 m (2:35:00). Checks: sp31 -> S7 98 m at 127 vs read 91 m at ~130: PASS (7 %); sp31 -> S12 146 m: FAIL (60 %). From the landing at WS's W face (x ~2704, y ~3100), 22 m E puts the box ~(3040-3180, 3100): S7 8-17 m E of it, S12 ~65 m S: FAIL. The 38 m bottom-band reading at the pad isn't used (pinned). Box 15 m W of S7 in the same N block (one icon per building). Runner-up none at (3100, 3110) if the N block holds a second station. Confidence: guess (anchors assumed; zone fairly sure)."
+ },
+ {
+  "t": 9416,
+  "station": "8",
+  "runner_up": "none",
+  "at": [
+   1360,
+   4140
+  ],
+  "player": {
+   "t": "2:37:00",
+   "x": 1665,
+   "y": 4050,
+   "facing": "WNW (~298)",
+   "zone": "Campus (sunken courtyard)",
+   "anchor": "standing at the Campus sunken-courtyard jump pad (~1665, 4050, landmarks table) [mine; its placing landed 3 m from the user's S16 once]",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Scale 15.3 (map.md; script 11.4). Teammate BabyDogge plugged in a vault-3 box; Team Started Cashout 2:36:56. Zone by look: a blue-lit glass-walled sunken courtyard with a jump pad on a raised block between trees and the arena's light ring overhead (2:36:59-2:37:00) = map.md's Campus courtyard (mine, linked S16 once). Readings: 2:36:54 CASHOUT C 36 m at ~281; 2:36:59 'CASHOUT $12000 31m' at ~283 from the courtyard's E rim, the pad ~10 m ahead-below; 2:37:00 at the pad's edge facing 298, 'CASHOUT $12000 23m' ahead-left at ~287, high beyond the courtyard's W glass wall. Both put the box ~21 m (ground) W of the pad: (1360, 4140). Later 2:37:06-11 from roofs NW of it, C 24 m at ~158, 21 m at ~140: we stood ~4 m from S8's icon with the box 21 m SE. Icons: S8 (1145, 4332) 19 m from at; from the pad S8 is 39 m at 298 vs read 23 m at 287: bearing PASS, distance FAIL (41 %); from the E rim 49 m vs 31 m: FAIL (37 %). S16 (1663, 4341) 19 m due N of the pad vs read at 287: bearing FAIL (73 deg). S10, S11, S13, S14 far off. I believe this is a new station (none at ~(1360, 4140), in the block W of the courtyard, ~11 m E of sp20) but the anchor is a map-image pad, so the rule gives the nearest icon in the marker's direction (S8, anchor FAIL on distance) with none as runner-up. Main session: worth asking the user. Confidence: guess."
+ },
+ {
+  "t": 9518,
+  "station": "8",
+  "runner_up": "none",
+  "at": [
+   1316,
+   4283
+  ],
+  "player": {
+   "t": "2:38:37",
+   "x": 1290,
+   "y": 4340,
+   "facing": "SSE (~156)",
+   "zone": "Campus (W of the courtyard)",
+   "anchor": "respawn at 2:38:10 assumed at sp24 (641, 4642) (Campus NW) [assumed]",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Scale 15.3. Same cashout as the 2:36:56 Defend (unlinked): we stole back 'CASHOUT $12000' C inside its window (2:36:56 + 130 s = 2:39:06; stolen again 2:38:56), so the same station by timing, but not sure since 2:36:56 isn't linked. Own frames: individual respawn 2:38:10 on a gravel roof, C 50 m at ~118; 2:38:20 C 18 m at ~126 looking down into a glass-walled courtyard; 2:38:37 C 8 m at ~154 in a light-blue/white hall (Campus look [you]) behind a glass door; steal at 2:38:38 facing ~255. From sp24 (assumed) 50 m at 118 lands at (1316, 4283), 12 m from S8 and 15 m from the 2:36:56 estimate (1360, 4140). sp24 -> S8 39 m at 122 vs 50 m: 28 % long; -> S16 70 m at 106: FAIL. Runner-up none (a new station W of the courtyard), as for 2:36:56. Confidence: guess."
+ },
+ {
+  "t": 9661,
+  "station": "12",
+  "runner_up": "7",
+  "at": [
+   3190,
+   2200
+  ],
+  "player": {
+   "t": "2:41:01",
+   "x": 3190,
+   "y": 2246,
+   "facing": "S (~187)",
+   "zone": "Work Space (S block)",
+   "anchor": "the jump pad in the E-W void strip S of the Museum / Art Gallery (~1350, 2213, map image) [mine], launched E with the Library's teal block on the right",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Scale 15.3. We carried a vault-6 box and plugged in: A 3 m dead ahead at its terminal at 2:41:01 facing S. Zone by look: orange wood Work Space rooms, white ceiling panels, a palm planter (2:40:56), a conference room with a long table and orange chairs (2:40:59) = S12 entry's look (mine); entered from WS's W face into an orange atrium with a tree (2:40:50, A 32 m ahead E). Route: 2:40:40 on an E-W void-floor corridor facing ~108 toward a pad (A ~110-130 m ahead), launched E (2:40:43, A 91 m at ~106, green-lit Library glass on the right), 2:40:46 facing the WS facade (A 66 m at ~100), 2:40:48 A ~40 m at an opening, 2:40:50 A 32 m inside. Checks from the launch spot (~1700, 2250): S12 98 m at 96 vs read 91 m at ~106: PASS (7 %, 10 deg); S7 120 m at 61: FAIL (32 %, 45 deg). 32 m E of the W face at y ~2250 gives (3190, 2200), 7 m from S12. Runner-up S7 (the zone's other icon). Confidence: guess (anchor assumed; zone sure-ish)."
+ }
+]

@@ -27,6 +27,17 @@ grid units per HUD metre** (carnifex 2:20:59: 144 u / 14 m; 6:27:06: 169 u / 15 
 The HUD distance includes height: right above a station it reads ~10 m at ~70 units (impieux
 5:42:05). Distance from a spawn that isn't linked is a guess on a guess (see Mistakes).
 
+**Long readings (≥ ~80 m) need ~13–15 u/m, not 10.9** [data: r4 Attack review, 2026-12-19]. The
+10–13 above come from short readings at the user's spots, where a 50-unit position error swings
+the ratio a lot. Every long reading between two points the user confirmed in r4 gives more:
+sp6 → S28 A 101 m = 14.1; sp14 → S12 B 79 m = 14.8; sp20 → S8 D 198 m = 14.5; (3825, 1851) →
+S16 B 194 m = 13.0; sp25 → S16 B 93 m = 13.9, → S21 C 45 m = 14.8; sp26 → S9 D 85 m = 14.7;
+sp24 → S2 B 84 m = 13.5 (one outlier: sp20 → S28 94 m = 11.3). The refs' 13.8 (`station.py
+scale`) fits them. At 10.9 the predictors rejected the right answer in 3 station misses (10969:
+S8 "263 m FAIL", it was S8; 25930: the spawn fit off the map's real spawn, so S13 not S16) and
+most spawn misses (sp6 "130 m FAIL" for A 101 m; sp25 / sp26 / sp24 never tested). **Use 13.8
+for anything over ~80 m on Fangwai, and allow 12–15.**
+
 ## Landmarks (coordinates)
 
 | Landmark | x, y | Source |
@@ -84,7 +95,33 @@ easy to confuse: they're grouped.
 | S30 | 1768, 4024 | Garden (west) | 2 | From (1757, 4137) facing north-east, "the building in front is distinctive in the Garden zone"; the marker is to the right [you: impieux 5:47:05; photo]: a white courtyard with planters in front of grey tile-roofed houses. The approach in that match came up banyan-root stone stairs with a white railing; a bonsai courtyard and a moon gate nearby [mine; your link: impieux 5:47:02]. |
 | S31 | 4074, 3062 | Transfer Station (south edge, facing the temple) | 2 | On a glass skylight roof looking across the street straight at the temple's north wall and main hall: at (4094, 2960) facing south-west, the marker is behind you and close [you: impieux 5:49:49; photo]. Reached along elevated walkways with glass railings and red walls, past a red-and-white painted roof [mine; your link: impieux 5:49:47]. **From the temple** (impieux 6:46:21, vault opened in the temple): north across the street past a glass building with red walls, over the round paved plaza with the "城市轉乘站 City Transfer Station" sign (marker 43 m, up), up white stairs with glass / steel railings, to the box on an open white-walled rooftop next to a red roof with a giant red-and-white FINALS logo floor print; facing S from it you look down over a glass canopy at the temple, a huge THE FINALS facade and a "方外 FANGWAI" sign on the right [mine; your link: impieux 6:46:21]. Claude's spot for it, ~32 m WNW: "location estimate was very good" [you: impieux 6:46:21]. Two Defends in two impieux matches (Final, R1). [data] |
 
+## Spawns added in review (2026-12-19, r4 Attacks)
+
+| Spawn | Grid x, y | What the drop-in shows |
+|---|---|---|
+| sp24 | 3221, 1872 | Construction's south-east street by the tram line: a tram stop with red ad panels, the temple wall to the east, a Gateway ~2 m away that drops you on the temple roofs (monkey statues). [mine; your links: carnifex 6:50:19, 6:51:14, 6:52:06 → sp24] Not sp1 (27 m+ away, the same tram-stop look). |
+| sp25 | 3859, 3917 | Transfer Station: a plaza with glass-railed stairs, a walkway bridge, a red building, a banyan tree and a bus shelter with posters. [mine; your links: impieux 7:12:10, 7:13:29 → sp25] |
+| sp26 | 2953, 3185 | A plaza with a red-ringed FINALS jump pad under a curved walkway; the jump takes you over a crosswalk. [mine; your links: impieux 7:16:03, 7:17:10 → sp26] |
+| sp6 | 4447, 2788 | A street beside the temple's outer wall (temple on the right, a red wall on the left, the sea and palms ahead), then over the wall into a courtyard. [mine; your link: impieux 7:08:21 → sp6, not sp3] |
+
 ## Mistakes made here
+
+### r4 Attacks (Claude's reasoning 2026-12-18; reviewed 2026-12-19)
+
+Stations 12 of 19 real Attacks (13 with the runner-up), spawns 1 of 10 (2 with the runner-up).
+- **The scale** (above): 10.9 u/m turned three right answers into FAILs.
+- **impieux 7:12:10 / 7:13:29 (S16, picked S13 guess)**: Garden courtyard look was right; the
+  station rested on a spawn fitted from an assumed C = S21 at the wrong scale. The user: 7:12:46 at
+  (2180, 4456) facing 139°, 7:13:47 at (2745, 4053) facing 241°. [you]
+- **commit 3:02:12 (S8, picked S22 likely)**: "S22's look" (trees, red FINALS wall on the right)
+  won over a distance that, at 13.8, only S8 passes. The user: 3:02:59 at (2116, 3884) facing 309°.
+  [you]
+- **carnifex 3:50:27 (S26, flagged "not an attack")**: our own B was being stolen and we went back
+  to the temple for it; the user counts that as an Attack, at S26 (3:50:34 at (4226, 2387) facing
+  207°). The next 13 s interval (3:50:59) wasn't one. [you]
+- **carnifex 6:50:19 / 6:51:14 (S2, picked S29 "sure")**: the predictor followed the steal
+  Defend's link (S29); the user linked both Attacks to S2 (6:50:35 at (4084, 1800) facing 108°).
+  See To check.
 
 ### Mato (guess by look)
 
@@ -189,6 +226,10 @@ wrong spot shared by both. [data]
   user-linked S11 frame and the jump-pad reading fit within 7 %. [data]
 
 ## To check
+
+- carnifex 6:50:19 / 6:51:14: both Attacks linked to S2, but the 6:51:33 Defend that starts at
+  our steal (the Attack's end) is linked to S29 (6:51:27 at (4089, 1717) facing south). The steal
+  rule says they're the same box: which is it? Asked in the Questions tab. [mine]
 
 - *Partly answered 2026-12-15*: the south-east block's big glass-grid roof has **S11** under it
   (B 12 m straight below through the glass, commit 5:07:22–25, linked S11); impieux 5:39:00 (S24)

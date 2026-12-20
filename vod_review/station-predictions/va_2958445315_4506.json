@@ -1,0 +1,84 @@
+[
+ {
+  "t": 4546,
+  "station": "1",
+  "runner_up": "12",
+  "at": [
+   1000,
+   1437
+  ],
+  "player": {
+   "t": "1:16:09",
+   "x": 1000,
+   "y": 2260,
+   "facing": "151 (SSE)",
+   "zone": "Argon District (NW, by the OZE PRESENTED BY floor print)",
+   "anchor": "standing on the OZE PRESENTED BY floor print beside a POP POUR PERFORM print, the print seen from below the user's canopy spot (764, 2334) in commit 2:36:23's photo; its own x, y estimated from that photo's view (~15 m E of the user's spot) [you: photo; the print's position mine]",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Teammate N1-Balancing-Dpt carried the vault box and plugged in at 4546; we never reached the box before the start. Scale: script 13.1, map.md 14.7 for long level readings (used 14.7). Zone by look: yellow roofs with black lanes and POP POUR prints (1:15:36, 1:15:38) = Argon. A readings (FOV ~120 assumed): 1:15:08 116 m at ~171 (facing 181), 1:15:12 84 m at ~170, 1:15:41 'CASHOUT 50m' at ~179 (facing 231, left), 1:16:09 'A 56m' at ~179 (facing 151, right of centre) from the OZE print. From the print spot A lands at (1000, 1437): S1 9 m (57 m at 189, 2% off) and S12 9 m (61 m at 172, 9% off): a tie, S1 a bit better on distance (the reading includes height). S10 and S18 FAIL: from 1:15:14 (78 m at 146) and 1:15:28 (71 m at 150) they put the player outside the map's west edge. Later frames: from 1:16:14 airborne facing S, A 53 m SSW with a SOFIA PETRONELLE poster tower beyond; 1:16:27 A 31 m W from a dark hall with a SECTOR 1 sign; 1:16:42 A 19 m below at ~279 from a white room with a POP POUR PERFORM floor print and an OZE sign. The box (1:17:16, 2 m): a sand-filled room under a broken concrete ceiling, bright windows, white THE FINALS arena boxes. No ENGIMO pillar or EXIT corridor seen, so neither entry's look is confirmed. Runner-up S12 (17 m from S1). Zone only."
+ },
+ {
+  "t": 4643,
+  "station": "1",
+  "runner_up": "12",
+  "at": [
+   1000,
+   1437
+  ],
+  "player": {
+   "t": "1:17:16",
+   "x": 1000,
+   "y": 1437,
+   "facing": "~330",
+   "zone": "Argon District (south)",
+   "anchor": "the box 2 m ahead (BEING STOLEN) in the same sand-filled room as the 4546 Defend's box; the spot itself comes from the 4546 projection [mine]",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Same cashout as the 4546 Defend (start 4546, the pink team completed it at 4677 = 4546 + 131 s). We stole it back at 4643 (scoreboard) at the same box: at 1:17:16 and 1:17:20 the A $8000 box is 2-3 m away under the broken ceiling, beside white THE FINALS arena boxes, with the same white POP POUR PERFORM floor-print room above (1:17:10). Nothing in this cashout is linked yet, so the station is the 4546 prediction (S1 vs S12, a tie), not a sure one. If the user links 4546, this Defend is the same station. Zone only."
+ },
+ {
+  "t": 4843,
+  "station": "2",
+  "runner_up": "15",
+  "at": [
+   2945,
+   1364
+  ],
+  "at_from": "icon",
+  "player": {
+   "t": "1:20:14",
+   "x": 1330,
+   "y": 1343,
+   "facing": "91 (E)",
+   "zone": "Argon District (south), respawn",
+   "anchor": "respawn at 4809 in a teal-lit hall with a PRESENTED BY OZE sign, then a yellow corridor with a green EXIT sign heading E: matches sp19 (1294, 1343) [spawn: you, lostboy 0:43:30 / luiboolin 0:49:58; its look mine]",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "We stole C at 4843 (CASHOUT STOLEN pop-up), Complete at 4860. From the sp19-like corridor at 1:20:14, facing 91: C about 118 m ahead (+9 deg, ~100). S2 from sp19 is 110 m at 89 (7% off, 11 deg; the user's lostboy reading from sp19 was 108 m at ~89). S15 is 111 m at 82. Both fit the distance, the bearing leans S2. Approach (1:20:20-1:20:34): a jump-pad launch, red Glamor walls with Alla acia lettering, a tall glass hotel tower beside us (the south-edge tower in S2's entry). At 1:20:34 facing ~105, C is 13 m ahead and above, up red outdoor stairs. Box at 2 m (1:20:38-1:20:41, facing ~335): on a red catwalk with red bar railings under a dark truss roof, which fits S2's entry ('red catwalk with red net railings in a red / black corridor'). It doesn't fit S15's stage-lit show room (spotlights, black curved bar: stewj photo). Runner-up S15 (14.5 m N of S2). The projection lands south of the map edge, so at = icon. Zone only."
+ },
+ {
+  "t": 4968,
+  "station": "10",
+  "runner_up": "17",
+  "at": [
+   501,
+   2013
+  ],
+  "at_from": "icon",
+  "player": {
+   "t": "1:22:02",
+   "x": 598,
+   "y": 3126,
+   "facing": "148 (SSE)",
+   "zone": "Argon District (NW)",
+   "anchor": "none placed: the respawn at 4919 isn't matched to a spawn icon. x, y worked back from S10 using the 1:22:02 reading (76 m at ~185), so it's a rough spot only",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "We stole A ($18,000) at 4968, Complete at 5030 (started ~4900). A readings: 1:22:00 87 m (pinned headline, distance only); 1:22:02 A 76 m at ~185 (facing 148); 1:22:06 48 m at ~208 (on a jump pad, OZE PRO JUICE sign); 1:22:14 an OZE bar with bottles, A NE; 1:22:18 A 21 m at ~16. Box at 3 m (1:22:44, facing 217): a sand-filled yellow room with 'breathe' lettering and an OZE logo on the wall, a SECTOR sign 13 m away (1:22:38). Just after (1:22:55-1:23:18) we're on a yellow roof with a huge POP POUR PERFORM roof print, A 6-14 m away. 'breathe', OZE PRESENTED BY and POP POUR PERFORM all show in the user's S10 photo (commit 2:36:23), and S10's entry has POP POUR PERFORM lettering beside the box and a SECTOR 1 sign ~15 m off. But map.md flags POP POUR PERFORM and SECTOR signs as repeating, so this is a guess on look alone, with no placed position. A rough chain from the arched facade seen at the match start puts the box farther WSW (toward S18), which isn't checked. Runner-up S17 (the other Argon-north icon). Guess."
+ }
+]

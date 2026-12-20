@@ -1,0 +1,83 @@
+[
+ {
+  "t": 23563,
+  "station": "1",
+  "runner_up": "4",
+  "at": [
+   445,
+   2360
+  ],
+  "player": {
+   "t": "6:32:43",
+   "x": 1100,
+   "y": 2150,
+   "facing": "W (285)",
+   "zone": "Sector 4",
+   "anchor": "east side of Sector 4's central pit (concentric curved blue railings, a 'SECTOR 4' sign with a purple 4 right beside us at 6:32:45 facing N); pit position [mine] from the map image, the user's pit spot (849, 2072) [you: Perzzon 4:03:52] is on the other side",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Scale 16.4 u/m (script answers 16.4, map.md 16.4; used 16.4). Teammate BabyDogge plugs in (TEAM STARTED CASHOUT at 6:32:43): zone by look = Sector 4 (ISEUL-T white rooms with purple floor stripes, big 'SECTOR 4' signs beside us at 6:32:45, 6:32:53, 6:33:04). At 6:32:43 (clock 8:42) facing ~285 across the pit's curved blue tiers, the CASHOUT $8000 marker B sits ahead ~3 deg right (~288), on BabyDogge's label (43 m); at 6:32:45 facing 345 'B CASHOUT $8000 41m' pinned left (side only). 41 m x 16.4 = 672 u at ~288 from the pit's east side lands at (445, 2360), ~2 m from S1 (with the anchor's ±40 m). The same view as S1's entry (from the pit's east rim facing N with a SECTOR 4 sign ahead, marker 46-49 m NW [mine, Perzzon 3:53:25, S1 right]). Cross-checks: 6:32:48 'B CASHOUT $8000 30m' at ~273, 6:32:50 23 m at ~261 while we run W (FOV assumed ~120 deg, not calibrated: PASS on side only); 6:32:33-37 B 65-67 m bottom band behind-right while facing ~150-170 from a high blue building looking SE at Sector 3's 'SECTOR 3' building (S1 ~293 from there: PASS on side). S4 (436, 1641) from the pit's east side is ~230-240 deg, 45-50 deg off the 6:32:43 bearing: FAIL; S18 (1158, 2225) is beside the start spot, not 41 m away: ruled out; S6 SE: FAIL. Then the box: B 10 m above at 6:33:14, 2 m above at 6:33:25 in an ISEUL-T room (big iseul-t logo, blue THE FINALS counters). Runner-up S4 (Sector 4's other west station). Likely (assumed anchor, but the near-centre bearing and the distance both fit S1 and fail the others)."
+ },
+ {
+  "t": 23678,
+  "station": "1",
+  "runner_up": "4",
+  "at": [
+   411,
+   2380
+  ],
+  "at_from": "icon",
+  "player": {
+   "t": "6:34:38",
+   "x": 411,
+   "y": 2380,
+   "facing": "unknown (dead, spectating)",
+   "zone": "Sector 4",
+   "anchor": "none: we were eliminated and spectating at the steal; same cashout as 23563",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Same cashout as the 23563 Defend by the timer: Team Started Cashout 6:32:43 (23563) + 129 s = Cashout Complete 6:34:52 (23692); our team's steal-back at 6:34:38 (we were dead, ELIMINATED BY / respawn countdown in the frames, spectating teammates in blue ISEUL-T rooms; CASHOUT! banner at 6:34:53). So it's whatever station 23563 is; 23563 is not linked by the user, so this rests on that prediction (S1, from the pit reading). at = S1's icon (same box, no own reading). Runner-up S4. Likely only as far as 23563 is."
+ },
+ {
+  "t": 23784,
+  "station": "18",
+  "runner_up": "none",
+  "at": [
+   1220,
+   2300
+  ],
+  "player": {
+   "t": "6:35:50",
+   "x": 800,
+   "y": 2080,
+   "facing": "NE (30-41)",
+   "zone": "Sector 4",
+   "anchor": "floor of Sector 4's central pit (concentric curved blue tiers above, circular floor line) after a Jump Pad at ~6:35:44; pit centre ~(770, 2060) [mine, map image], the user's pit spot (849, 2072) [you: Perzzon 4:03:52] nearby",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Teammate BabyDogge plugs in at 6:36:24 (5:02) with the box 'D CASHOUT $12000 7m' ahead-right (~65) while facing ~45; at 6:36:22 D 5 m (bottom band). Zone by look = Sector 4: 'SECTOR 4' sign beside us at 6:36:06, purple 4 through the glass next to the box at 6:36:22. Box room: broken concrete walls, blue THE FINALS lockers, purple floor stripe, the box 'STARTED BABYDOGGE' (6:36:24-6:36:30): matches S18's entry (white ISEUL-T room with broken concrete walls, purple stripe, SECTOR 4 sign a few metres east, blue lockers [mine, Perzzon 4:02-4:04, S18 right]). Placing: Jump Pad used ~6:35:44 (teleport scan: D went from 49 m S at 6:35:36 to 34-38 m NE at 6:35:50: moved, re-placed after landing). At 6:35:50 / 6:35:54 on the pit floor, D 34 m at ~68 and 38 m at ~55, high on screen (height in it; ground ~30 m = ~500 u): lands ~(1220, 2300), ~6 m from S18 (1158, 2225), anchor ±40 m. Then D straight above (37 m top-pinned at 6:36:00, 24 / 18 m at 6:36:04-10) and we climb a blue stairwell (floor '1', '2', '3' numbers) to it: S18 is up on the pit's east tiers, as in the user's S18 photo (marker on an upper tier 18 m ENE of the pit). S1 (NW) and S6 (SE) fail the bearing by >90 deg; S15 (1578, 2613) ~58 m at 55 from the pit fails the distance (~35 m read) and the Sector 4 signs. Runner-up 'none' (another Sector 4 east station). Likely (assumed anchor, but the look matches S18's entry and the bearing/distance fit)."
+ },
+ {
+  "t": 23943,
+  "station": "9",
+  "runner_up": "2",
+  "at": [
+   1290,
+   4380
+  ],
+  "player": {
+   "t": "6:38:53",
+   "x": 1906,
+   "y": 3580,
+   "facing": "N (351)",
+   "zone": "Sector 5 (north edge)",
+   "anchor": "just south of Sector 5's north jump pad (THE FINALS pad with chevrons ahead), the blue glass block with the window grid and the framed LED screen ahead: the user's view from (1906, 3632) facing N [you: Perzzon 1:07:50; photo 2940202040_010750], same facing and foreground",
+   "anchor_kind": "confirmed",
+   "independent_checks": []
+  },
+  "why": "Scale 16.4. Our own plug-in at 6:39:03 (2:22): 'B CASHOUT $18000 6m' ahead in a dark ISEUL-T room with a big iseul-t wall logo, cracked concrete; zone by look Sector 6 (ELIMINATION STREAK LED screens, a blue stairwell with a '2', FORTUNE glass) after the Sector 5 north pad. Placed at 6:38:53 (2:33) on the pad's south side, re-found the user's pad view (glass block with the window grid on the left, the screen in a frame on the right, the chevron pad ahead): B on the window grid, ~29 deg left of a 351 heading = ~322, distance '6xm' (first digit 6, second hidden), 67 m at 6:38:49-51 (bottom band, behind while facing S). From (1906, 3580): S9 is 59 m at 321.5 (PASS: bearing 0.5 deg, distance within ~5-12 %); S2 69 m at 358 (FAIL: 36 deg off); S13 54 m at 11 (FAIL: 49 deg off). 6:39:01 'B 17m' ahead-right facing ~225, then 6 m at ~255: we came in from the pad and turned W into S9's room. Matches S9's entry (box carried N from Sector 5, the pad below the room, a STREAK LED screen to the W). at from 62 m at 322 from the pad spot (~2-3 m from S9; ±10 m for the re-found view, ±5 m for the hidden digit). Note: uni_ 3:10:27 (S9, user unsure) read ~351 from this pad; here the reading is 322, which fits S9. Runner-up S2 (Sector 6's usual station). Likely."
+ }
+]

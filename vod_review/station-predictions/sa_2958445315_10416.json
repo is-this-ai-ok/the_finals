@@ -1,0 +1,63 @@
+[
+ {
+  "t": 10465,
+  "station": "7",
+  "runner_up": "none",
+  "at": [
+   4400,
+   1540
+  ],
+  "player": {
+   "t": "2:54:25",
+   "x": 3950,
+   "y": 2120,
+   "facing": "E (~88 deg)",
+   "zone": "Hospital",
+   "anchor": "glass-walled blue skyway corridor with hospital trolleys / folding screen, read as the bridge between the Hospital blocks near its E end (4045, 2154) [you: commit 6:13:09 spot; the match mine]",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Scale: script 10.0, map.md long-reading 12-14; used 14. Teammate JKdup carried vault 1 and plugged in; we stayed back. 2:54:20 (T-5): blue skyway with diagonal braces, facing ~114, CASHOUT A 55 m ahead-right high (~137 deg). 2:54:25 (T): facing ~88, A 55/53 m right (~140 deg), high on screen. From the bridge's E end, 55 m x 14 at ~140 lands ~(4400, 1540), ~7 m from S7 (allowing height ~16 m). S1/S3 are 10-15 m E of the bridge end and fail 55 m. 2:55:15 (+50 s): waiting room with blue chairs and a palm, A 14 m ahead-right high. 2:55:10 (+45 s) facing ~123: A 37 m ahead-right with a red-white windsock on a pole beside it; 2:55:40 (+75 s) facing ~147: A 24 m ahead on a terrace of a white block topped by a red-white windsock, outer city lights beyond (map's SE edge). Windsock on a pole = S7's helipad entry (look [mine], S7 linked [you: carnifex 2:46:16]). 2:55:43: A 10 m above us, being stolen (stolen 2:55:45). The box sat on a lower terrace of the helipad block, not obviously on the pad: one icon per building -> S7; runner-up none (a separate terrace station). Anchor assumed (the bridge is a corridor match, not a re-found user view). guess (leaning likely)."
+ },
+ {
+  "t": 10649,
+  "station": "2",
+  "runner_up": "12",
+  "at": [
+   2605,
+   830
+  ],
+  "player": {
+   "t": "2:57:15",
+   "x": 2610,
+   "y": 840,
+   "facing": "W (~266 deg)",
+   "zone": "Apartments",
+   "anchor": "inside S2's grey residence tower, under the yellow 6자유도 레지던스 sign [you: S2 entry, carnifex 2:48:55 / 3:02:51]",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Scale used 14 (script 10.0, map.md 12-14). Our box is D. 2:56:49 (T-40, after opening a vault on a green walkway with a glass cafe, blue tables): facing ~265, D 67 m ahead ON the tower under the 6자유도 레지던스 sign (the user-given S2 tower; the same view as the S2 entry's 'D on that tower's window 55 m ahead'). 2:57:05 (T-25): facing ~223, D 31 m ahead high up the tower, jump pad used to climb. 2:57:10 (T-20): a teal-floored room with white stripes, barred window, blue door, D 12 m left. 2:57:15 (T-15): broken floor, D 11 m below-right through the hole (S2 entry: 'D 8 m straight below through a hole in the floor'). 2:57:29 (T) +7 s on: facing ~50 from high up, the 새빛 아파트 lettering on a tower NE-ish below (2:57:39), consistent with S2's tower. Box within ~11 m of a spot inside S2's tower = S2. Runner-up S12 (Apartments' S edge, 45 m S) only as the other station near this tower. likely."
+ },
+ {
+  "t": 10886,
+  "station": "4",
+  "runner_up": "none",
+  "at": [
+   1030,
+   1680
+  ],
+  "at_from": "icon",
+  "player": {
+   "t": "3:01:20",
+   "x": 1050,
+   "y": 1700,
+   "facing": "W (~263 deg)",
+   "zone": "Mall",
+   "anchor": "Mall atrium under the sloped white-truss glass roof with a blue escalator and round planters with trees [you: video 0:20 = Mall]; wood-slat boutique rooms (rework view qxdq at (1000, 1611), 6 m S of S4 [you: camera spot])",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Scale used 14. Our steal of 4R's A (+$18,000) after the 3:00:48 respawn. 3:00:58 (T-28): facing ~261, A 50 m ahead-right. 3:01:03 (T-23): marble-floored atrium gallery with curved balconies, A 26 m ahead (~293). 3:01:08 (T-18): room with white counters and a wood-slat wall, A 18 m ahead (~223). 3:01:13 (T-13): same wood-slat room, A 15 m ahead (~185). 3:01:17 (T-9): blue escalator and atrium through a glass door. 3:01:23 (T-3): under the sloped glass-truss roof, round white planters with trees, a SEOUL banner. 3:01:26 (T): TEAM STOLE A CASHOUT, JKdup at A 23 m behind-left (bottom band). Escalators + sloped glass roof = the Mall's atrium (user: video 0:20 is the Mall); wood-slat boutique = rework view qxdq, 6 m from S4. S4 is the Mall's only icon (one icon per building). Player not placed on a confirmed spot, so at = icon. 3:02:24 (+38 s): facing N, a big SEOUL arena banner through a W window with the outer city below; A 18 m ahead on a marble floor (fits the Mall at the map's W edge). The Hospital also has a glass-roofed atrium (S7 area), so the zone rests on the escalators and wood-slat rooms. guess (leaning likely)."
+ }
+]

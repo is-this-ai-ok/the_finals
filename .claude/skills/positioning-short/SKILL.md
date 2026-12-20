@@ -90,6 +90,9 @@ their counts are what matter). The user liked this layout: use it on every new S
 | lost (LostBoyKaleido) | `[58,912,400,112]` | `[1475,893,424,119]` |
 | perzzon (11-25, 12-14 VODs) | `[62,926,390,109]` | `[1510,928,348,98]` |
 | impieux (12-03 VOD; controller HUD, a cross, so it fits small) | `[70,922,422,118]` | `[1508,818,345,238]` |
+| uni (uni_, 12-12 VOD) | `[62,922,372,104]` | `[1490,910,393,110]` |
+| NotBubba (notbubbaa_, 12-14 2958849301 VOD) | `[62,927,390,109]` | `[1495,927,378,106]` |
+| Lamp (lamp, 11-18 VOD) | `[62,935,390,109]` | `[1510,915,345,97]` |
 
 The older Shorts (006–008) placed them with `at`/`scale`; those crops, for creators not
 yet measured for the boxes:
@@ -254,7 +257,8 @@ voice returns, so silences aren't dead air but the music stays under the voice l
    letterboxed. `labels.<view>` moves names of zones only partly in view; arrows are
    named once in `arrows` and listed per scene (`draw: [start, end]` s, `hot`, `dim`).
    Icons outside `types` go in a scene's `show` (ids); a name under one comes only
-   from `iconLabels`. Spawn points get no label (the user removed "Spawn 5"/"Spawn 19"
+   from `iconLabels`. A map scene's `iconsOnTop: true` draws the icons over its arrows and
+   drawings (011: the user wanted the station above the platform's route). Spawn points get no label (the user removed "Spawn 5"/"Spawn 19"
    from 002): only label an icon whose meaning isn't obvious, e.g. a drill ("Take high
    ground").
    If the user sends a screenshot of the framing they want, match its zone outlines
@@ -371,9 +375,12 @@ voice returns, so silences aren't dead air but the music stays under the voice l
 
    **A render asked for before there's a voiceover** (010, 2026-12-18): don't render. Check
    whether the script is there (the idea's items' `say` lines, or a filled script.md). If so,
-   give script feedback first (step 6, a table of each line with the suggested change and
-   why), and build the spec only once the user has settled the lines; if not, say what's
-   missing. Then the user records, and the render follows step 7.
+   give script feedback (step 6) **in the app** (011, the user's ask): build the spec and
+   script.md, put the user's own lines in each `**Say:**` (grammar fixes only), and each
+   suggested change with its reason as a `_Suggestion: …_` line above it (the Script panel
+   shows `_…_` lines as notes; `*…*` lines don't show). A short summary in chat is fine, but
+   not a chat-only table. The user settles the lines in the Shorts tab; if there's no script,
+   say what's missing. Then the user records, and the render follows step 7.
 
 8. **Final render** once the user says it's ready (a "Ready to render" note, `render: true`,
    or they ask), then hand the `.mp4` to the `short-reviewer` agent and fix what it

@@ -1,0 +1,36 @@
+[
+  {
+    "t": 17497,
+    "station": "5",
+    "runner_up": "none",
+    "at": [2111, 3184],
+    "player": {
+      "t": "4:52:25",
+      "x": 2187,
+      "y": 3118,
+      "facing": "S (177)",
+      "zone": "Forest",
+      "anchor": "standing at the rim of the Forest's tall tiered stone fountain (2187, 3105) [you: Mato 1:57:45, carnifex 4:06:34]",
+      "anchor_kind": "confirmed",
+      "independent_checks": []
+    },
+    "why": "Same cashout: none linked. Our own plug-in (team_started_cashout at 4:51:37): D marker 5 m at the start frame, the vault box carried by BabyDogge 6 m away, so we're at D. Scale: script 11.0, map.md 11.0 (grad 54 m = 55 grid); used 11.0. Route: spawn 4:50:43 with D already showing 19 m pinned left (4:50:50, heading 176); south through cream streets, west to vault 4 (47 m at ~256, 4:51:00); vault room 4:51:20 (heading 356) D 73 m at ~17-25 deg; plaza with a yellow THE FINALS block 4:51:27 (D 49 m, ~25 deg), terrace 4:51:30 (D 40 m), snowy dirt slope with trees and stone stairs, D 5 m at 4:51:37 (no compass in the start frames: viewer-attack overlay). Zone by look: trees, dirt slope, stone retaining walls and stairs, arena glass boundary right beside the path at 4:51:52 = Forest near the north edge. Placed: 4:52:25 (clock 4:29, compass 177): we're on the user's Forest fountain (tall tiered stone fountain with a statue column, round basin) [you: Mato 1:57:45], D 9 m pinned bottom-right (behind-right: side only, bearing ~270-355). From the fountain, D 9 m (~99 u) at ~310 -> (2111, 3184); S5 (2112, 3200) is 1.6 m from it; 4:52:13 (clock 4:37, heading 252) D 8-9 m ahead up the stairs: PASS (box W/NW of the fountain terrace). S5's entry: 'marker sits just past a tall tiered stone fountain in a plaza with the arena edge behind' matches (boundary wall at 4:51:52). Cross-checks: chain from the vault (assumed vault (1927, 2152), 73 m at 22) gives (2227, 2897), ~30 m S of S5: FAIL on distance but from an assumed vault icon, so it doesn't move the confirmed fountain spot; A 120 m at ~103 from the spawn lands ~10 m from S28 if we spawned in the W Forest, while the alternative NE-Forest reading (Residential vault) put A off the map: rules out the NE Forest (S30/S6). Repeated tell: Pocket Park also has a dark tiered fountain (S31), ruled out by the route (west/north Forest, arena wall) and the A reading. Runner-up none (a terrace box near the fountain without an icon); S19 is Suspended Structures only. Likely."
+  },
+  {
+    "t": 17733,
+    "station": "20",
+    "runner_up": "7",
+    "at": [1180, 1722],
+    "player": {
+      "t": "4:55:38",
+      "x": 1130,
+      "y": 1780,
+      "facing": "S (166)",
+      "zone": "Hotels",
+      "anchor": "promenade just west of the box's building, big curved yellow MONACO wall on the right, like carnifex 4:03:41's view of S20's street [you: carnifex 4:03:41, photo] but not the same spot/facing",
+      "anchor_kind": "assumed",
+      "independent_checks": []
+    },
+    "why": "Same cashout: none linked. Our own plug-in: carrying the box (gold cube) toward B at 4:55:16-4:55:31 (clock 1:39-1:24), 'CASHOUT STARTED BONUS $4,000' at 4:55:33 in an upper room (yellow walls, parquet, arched window); heading ~52, through the window on the left (N/NNE) the curved yellow ring/walls of Royal Plaza seen from above. Approach 4:55:26 (clock 1:29, heading ~213): B ahead slightly left in an upper floor of a cream building with arched windows and an iron balcony (4:55:29), the big curved yellow MONACO wall on the right, lamp posts: the same street look as the user's S20 photo (carnifex 4:03:41, zipline south into the building next to the LED wall). 4:55:38 (clock 1:17, heading 166): jumped down to the promenade, B 7 m up-left (~139, upper floor of the building beside us), MONACO wall on the right; 4:55:42 on a snowy red-tile roof with B just below. Zone by look: Hotels north edge, the Royal Plaza ring/LED wall to the N = S20's tell ('from it you see the LED wall / the ring to the north') [you: Perzzon 6:51:06, impieux 0:14:23]; warning in map.md: the ring seen from the south roofs is S20, not S16. Ring bearing from S20 ~343 / 63 m, from S7 ~9 / 51 m: both fit the window view, so S7 (890, 1860, west edge, empty entry) is the runner-up; S20 preferred for the red-tile roof (S20 = 'red-tile-roofed building') and the carnifex view. Anchor assumed (no user spot re-found), so no none. Scale 11.0 (script and map.md). at from the assumed promenade spot + B 7 m at ~139 (close to the icon). Likely."
+  }
+]

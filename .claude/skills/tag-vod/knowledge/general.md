@@ -446,6 +446,16 @@ station; the station first, then the spawn. [you: 2026-12-17]
   steal" Attacks went for another cashout. [you: 2948777350 3:20:06 S14 not S9; 2940202040 2:39:38]
 - **One marker can't split spawns under ~40 m apart**; the drop-in look decides. [you: 2948777350
   3:15:30, sp8 vs sp10]
+- **Check the map's scale on long readings before using it**: on Fangwai the "answers" scale
+  (10.9 u/m, from short readings at the user's spots) was ~25 % low for readings over ~80 m (13–15
+  from every confirmed pair); it made the right station or spawn FAIL in 3 station and ~7 spawn
+  misses. When `station.py scale` gives refs and answers that disagree, calibrate on the match's
+  own confirmed pair (a linked Spawn and a linked station of the same cashout, the first reading
+  on the ground) and say which scale you used. [data: Fangwai r4, 2026-12-19]
+- **Going back for our own box that an enemy is stealing is an Attack** (on our own station), not
+  a Defend and not "not an attack". [you: carnifex 3:50:27 Fangwai, 2026-12-19]
+- **A Defend's link can disagree with the Attack that ends in its steal**: carnifex 6:51:14
+  Fangwai, Attack linked S2, the steal's Defend S29. Ask instead of copying either. [you, 2026-12-19]
 - **The target is the row's amount:** the attacked cashout's marker reads `CASHOUT $N` with the
   `+ $N` of the row we're attacking, and keeps its letter until that cashout ends. [mine]
 

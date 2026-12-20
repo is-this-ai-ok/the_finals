@@ -1,0 +1,86 @@
+[
+ {
+  "t": 26224,
+  "station": "11",
+  "runner_up": "none",
+  "at": [
+   697,
+   600
+  ],
+  "at_from": "icon",
+  "player": {
+   "t": "7:17:18 (26238)",
+   "x": 697,
+   "y": 635,
+   "facing": "N (compass ~0, then ~27 at 26240)",
+   "zone": "Entrance",
+   "anchor": "Temples pagoda (813, 735) seen at bearing ~43-49 deg from a snowy thatched roof with A 12 m behind (bottom band) [you: pagoda spot]; bearing only, no distance; the x,y is worked back along that bearing toward S11",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Scale: script 2.9, map.md 2.9; used 2.9. FOV not measured for this stream (assumed ~120). Snow look. No user link in this match. Teleport scan: none in T-40..T. Approach: 7:16:32-7:16:40 (26192-26200) A 69-73 m at ~190-196 deg (compass 241 / 239 / 144 deg, marker left / left / right of centre); 7:16:58 (26218) a snowy street lined with red posts, a wooden cart, A 24 m ahead-right; 7:17:02 (26222) facing W (~275), A dead ahead ~10 m; 7:17:08 (26228) A 2 m below-right in a snowy courtyard by a bamboo X-fence; 7:17:12 (26232) A ~8 m ahead under a red-pillared roofed gate beside the cart street. 7:17:18 (26238) on a snowy THATCHED roof, A 12 m behind (bottom band), compass ~0, pagoda on the right at ~+43 deg; 7:17:20 (26240) compass ~27, pagoda at ~+22 deg (the two agree: pagoda bearing 43-49 deg from ~12 m N of the box), A 21 m behind, another team's B $8000 ahead NNE. Checks: pagoda bearing from 12 m N of S11 = 49 deg PASS; from S3 22 deg FAIL (21-27 deg off); from S13 ~85 deg FAIL; S9 is Suspended Structures only. A 70 m at ~190 deg back-projects from S11 to ~(732, 800), the Residential/TQ edge, where 7:16:42 (26202) shows a snowy thatched roof: consistent but not anchored. The pond with a red arched bridge at 7:19:05 (26345) is NOT the box: A was pinned left at 53-85 m at 26341-26343 (the player was ~50 m away, Villa Compound W). Runner-up none: a ground station by Entrance's NW thatch (~650, 545), ~26 m SW of S11, fits the same pagoda bearing; only distance from a placed spot could split them. Guess (compass digits faint on this stream; the pagoda gives a bearing only)."
+ },
+ {
+  "t": 26318,
+  "station": "11",
+  "runner_up": "none",
+  "at": [
+   697,
+   600
+  ],
+  "at_from": "icon",
+  "player": {
+   "t": "7:19:01 (26341)",
+   "x": 850,
+   "y": 560,
+   "facing": "no compass",
+   "zone": "Villa Compound W (rough)",
+   "anchor": "rough: by a frozen pond with a red arched bridge after the revive, A pinned left 53-85 m; not placed on a landmark",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Same cashout as the 26224 Defend: Team Started Cashout 26224 + 130 s = Cashout Complete 26354 (popup), and this Defend starts at our steal-back 26318 inside that window, so it is the 26224 cashout's station. That Defend isn't linked by the user, so this rests on my S11 guess for 26224 (if that one is wrong, this one is too). The frames here (spectating teammates, then the revive near the Villa Compound W pond, A 53-85 m pinned left at 26341-26343) don't place the box. Guess (chained to 26224)."
+ },
+ {
+  "t": 26387,
+  "station": "5",
+  "runner_up": "8",
+  "at": [
+   1116,
+   679
+  ],
+  "at_from": "icon",
+  "player": {
+   "t": "7:20:20 (26420)",
+   "x": 1112,
+   "y": 674,
+   "facing": "NW (~297)",
+   "zone": "Villa Compound",
+   "anchor": "the S5 house interior: dark tatami hall, paper lanterns, red and gold murals, C CASHOUT $12000 7 m up ahead (upstairs) [mine: S5 entry, 3 linked Defends matched it]",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "A teammate plug-in: TEAM STARTED CASHOUT at 7:19:49 (26389) while the player was in the vault-3 building ~91-94 m from the teammates (their name labels; the CASHOUT $12000 marker sat under NiftyDevice's label with no digits of its own). Before that, 7:19:37 (26377) compass ~64, C ~93 m ahead (CASHOUT marker, centre). Teleport: a Gateway (glass cube in hand) at 7:19:48 (26388); by 26390 the player is 20 m from NiftyDevice and C reads 20 m behind (bottom band), so earlier spots don't carry over. Died 26401, spectated, back at 7:20:20 (26420): inside a tatami hall with paper lanterns and red/gold murals, compass ~297, C CASHOUT $12000 7 m ahead-up (upstairs). This matches S5's house (upstairs in a Villa Compound building, tatami hall with paper lanterns and red/gold murals [mine, matched in 3 linked Defends]). 7:20:56 (26456): on a slope above a frozen garden pond, the big red THE FINALS lettering field beyond it with a long galleried building above, C 21 m behind (bottom band, no compass): the pond W of S5 [you: carnifex 1:01:50, pond on the left facing NW from (1083, 694)]. Cross-check: C 93 m at ~63 deg from the vault-3 building puts that building ~(875, 556), Villa Compound W by the pond bridge, where 7:19:21 (26361) looked down on a courtyard with a red arched bridge and the vault: consistent, not anchored. Runner-up S8 (Villa Compound SW, ~99 m from S5): the other ground icon in this zone. Likely (room look + pond view; no compass at the pond frame)."
+ },
+ {
+  "t": 26646,
+  "station": "2",
+  "runner_up": "7",
+  "at": [
+   864,
+   1010
+  ],
+  "at_from": "icon",
+  "player": {
+   "t": "7:23:54 (26634)",
+   "x": 864,
+   "y": 1010,
+   "facing": "~W/S (compass fluctuating 180-270 inside)",
+   "zone": "Admin",
+   "anchor": "gold wall with black crane / bird painting beside the player, same mural as the user's S2 photo [you: Perzzon 7:33:24 photo, Admin's gold crane painting]; A CASHOUT $18000 3 m",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Our steal (TEAM STOLE A CASHOUT) at 7:24:06 (26646) after the 26612 Attack. Approach 7:23:46-50 (26626-26630): a snowy rocky path with mossy boulders, little red torii and stone steps (Hillside's look [you: Appoh 4:07:34]); a Gateway at ~26632 (grid flash), so the player is placed again after it. 7:23:54 (26634): A CASHOUT $18000 3 m (top right), inside a tatami building, the gold wall with black crane / bird painting on the left: the same mural as the user's S2 photo (Perzzon 7:33:24); 7:23:58 (26638) red railings outside the shoji; 7:24:04 (26644) a coffered ceiling with painted flower panels; 7:24:08 (26648) the steal, A 3 m. Box within 3-5 m at the start, so it is this building's station: S2 (Admin's two-storey wooden building, one icon per building). Caveat: murals can repeat, and no compass-fixed landmark outside was seen. Runner-up S7 (Hillside, the zone of the approach before the Gateway). Likely."
+ }
+]

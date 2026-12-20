@@ -9,11 +9,12 @@
 </head>
 <body>
   <header class="top">
+    <!-- The prototype ribbon: in the header's corner, so it never covers the map; clicks go through it. -->
+    <div class="ribbon" title="This site is a prototype and still being built: things will change, and some links may break"><b>Prototype</b>In progress</div>
     <a class="brand" href="#/" title="Home">
       <span class="brand-mark">▲</span>
       <span class="brand-text"><b>THE FINALS</b> Positioning Maps</span>
     </a>
-    <span class="proto" title="This site is a prototype: things will change, and some links may break">Prototype</span>
     <nav class="tabs">
       <a href="#/" data-tab="maps">Maps</a>
       <a href="#/shorts" data-tab="shorts">Shorts</a>
@@ -58,7 +59,6 @@
             <button data-focus="cashout_station" title="Bring the cashout stations forward"><img src="icons/cashout_station.png" alt="" />Station</button>
             <button data-focus="short" title="Bring the stations with a Short forward"><i class="legend-short">▶</i>Short</button>
             <button data-focus="shots" title="Bring the icons with screenshots forward"><i class="legend-cam"></i>Screenshots</button>
-            <button data-focus="views" title="Bring the station views forward"><i class="view-chip"></i>Station views</button>
           </div>
           <div class="zoom">
             <button id="zoom-in" title="Zoom in">+</button>
@@ -146,7 +146,7 @@
         </li>
         <li><b>Tap an icon</b> to see what it is, screenshots, and how top players play it.</li>
         <li><b>Stations with <span class="has-short-chip">▶</span></b> have a short video guide. Tap it to watch.</li>
-        <li><b><span class="view-chip"></span> Purple dots</b> are station views: screenshots from creators' VODs that show where a station is. The dot is where the creator was, the cone the way they were looking. Hover to see the screenshot, click or tap to enlarge it.</li>
+        <li><b>Tap a station</b> to see its spot views: <span class="view-chip"></span> purple dots with screenshots from creators' VODs, defending or attacking it. The dot is where the creator was, the cone the way they were looking. Hover to see the screenshot, click or tap to enlarge it.</li>
       </ol>
       <p class="help-foot">Drag to move the map, scroll or pinch to zoom.</p>
       <button class="btn primary" data-close>Got it</button>

@@ -238,13 +238,15 @@ def cmd_todo(key, only_map):
         if only_map and map_label(map_of(a, start)) != only_map:
             continue
         prev, nxt = chain_defends(ts, a)
-        waits = [f'{hms(d["t"])} Defend' for d in (prev, nxt) if d]
+        waits = [f'{hms(d["t"])} Defend' for d in (prev, nxt) if d and not d.get('link')]
+        linked = [f'{hms(d["t"])} Defend' for d in (prev, nxt) if d and d.get('link')]
         m = (start or {}).get('match') or {}
         n += 1
         if check:
             status = f'  chain says {stations[a["predicted"]["poi"]][1]} (Likely): check the first attempt'
         else:
-            status = f'  waits for the {" / ".join(waits)} to be linked' if waits else '  no chain'
+            status = (f'  the {" / ".join(linked)} is linked: `attack.py chain` answers it' if linked
+                      else f'  waits for the {" / ".join(waits)} to be linked' if waits else '  no chain')
         print(f'{hms(a["t"])}–{hms(a.get("end") or a["t"])} {map_label(map_of(a, start)):<16} {m.get("variant", "?"):<20} '
               f'{m.get("round", "?"):<8} [{a.get("why", "")}]' + status)
         for i, (t0, t1, s, how) in enumerate(attempts(ts, a), 1):

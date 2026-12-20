@@ -205,6 +205,7 @@
     return {
       hilite: s.hilite,
       show: s.show,
+      iconsOnTop: !!s.iconsOnTop,
       iconLabels: spec.iconLabels,
       labels: spec.labels?.[view],
       labelsFrom: s.type === 'zoom' ? spec.labels?.[s.from] : undefined,

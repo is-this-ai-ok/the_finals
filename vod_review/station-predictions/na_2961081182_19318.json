@@ -1,0 +1,64 @@
+[
+ {
+  "t": 19391,
+  "station": "8",
+  "runner_up": "7",
+  "at": [
+   900,
+   1580
+  ],
+  "player": {
+   "t": "5:24:26 (19466, round clock 7:01)",
+   "x": 870,
+   "y": 1400,
+   "facing": "S (~190, compass letter S just left of centre)",
+   "zone": "Arcade (neon rooftops, blue grid-lit alley walls)",
+   "anchor": "right beside the big pink '回路の迷路' wall lettering, on the east side of an east-facing wall; the sign put at ~(780-850, 1330-1400) from the user's two S7 views (lycommit 9:33:33 at (887,1210) facing NW, Perzzon 4:24:54 at (964,1494) facing S) [mine: sign position inferred]",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Teammate DirectFeat (vault-2 carrier) plugged in B ($8000) at 19391 while perzzon was ~75 m away on neon rooftops (19396: B 'CASHOUT $8000' 75 m toward the 遊戯場 / ゲームセンター / 回路の迷路 / 意識の接続に sign cluster; compass unreadable). He then ran off north to the orange team's A (Operations Center: broken blue-white voxel blocks, black THE FINALS banner, 19421) and died (19441). After respawn he came back: 19459 (7:08) ground alley with blue grid-lit walls (Arcade look [you: Perzzon 4:13:53]), B 16 m up-right; 19466 (7:01) on a roof right beside the pink '回路の' wall lettering, facing ~S, B 13 m in the bottom band = behind (N); 19476 (6:51) facing ~18, B 'CASHOUT $8000' 12 m ahead-low, inside a hole in a lavender roof; 19479 (6:48) facing ~N, B 8 m below in the hole. Box is a few m NNE of the sign's north end and below roof level. Projected 12-13 m (~170 u at 14 u/m, script 10.7, map.md 14 used) N from the assumed spot: at (900,1580), 6.5 m from S8 (932,1665), 26 m from S7 (703,1271) which would be ahead-right (SW) in the 19466 frame, not behind. Cross-check: A (other team) 214 m at ~54 from 19476 fits S12/S1 from either S7 or S8 (no help). The 回路の迷路 signs repeat over the neon south (map.md Mistakes) and the sign position is my inference, so S7 (the Arcade's usual answer, 4 Defends) stays the runner-up; S8 has 0 Defends. Guess."
+ },
+ {
+  "t": 19541,
+  "station": "2",
+  "runner_up": "15",
+  "at": [
+   1438,
+   4215
+  ],
+  "at_from": "icon",
+  "player": {
+   "t": "5:26:20 (19580, round clock 5:07)",
+   "x": 1440,
+   "y": 4180,
+   "facing": "~N (N just right of centre)",
+   "zone": "Research Facility (white VAIIYA offices)",
+   "anchor": "none placed: inside a white office floor with a smashed ceiling, box 5 m up-right; the 'LABORATORY 102' door sign 2 s earlier (x, y worked back from the icon, rough)",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Teammate DirectFeat plugged in C (+$12,000) at 19541 while perzzon was ~95 m away in the white north (19544: C pinned left ~95 m). He reached it at 19578 (5:09): a white corridor with a black door under a 'LABORATORY 102' sign, the C 'CASHOUT $12000' marker right by the door; 19580 (5:07) C '5m' up-right in a white office floor (desk, monitor, bar stool) with a smashed ceiling, facing ~N; 19584 C at the bottom band within a few m, its ring ~1/3 filled cyan (our colour, ~43 s into 130 s). D (the pink team's $12000) 150-163 m to the SSE (19580 bottom band behind, 19592 ahead at ~148 facing SSE). LABORATORY 102 is S2's tell [data: Appoh 3:44:08, Perzzon 4:35:08] and S2's entry has the 'smashed white upper floor' [you: lycommit 9:46:02]; but map.md flags the sign as maybe also by S15 (read 6 m from S15's box at lycommit 2:12:12 [mine]), so it can't make 'likely'. S15's user look is a container-like structure on a blue-lit roof (outdoors), the box here was indoors on an office floor (or just above its smashed ceiling). D's 150 m at ~148 fits S2->S12 (142 m, 132) or S15->S11 (167 m, 155): no help. Zone only (leaning S2)."
+ },
+ {
+  "t": 19712,
+  "station": "4",
+  "runner_up": "none",
+  "at": [
+   634,
+   2143
+  ],
+  "at_from": "icon",
+  "player": {
+   "t": "5:28:32 (19712, round clock 2:55)",
+   "x": 650,
+   "y": 2200,
+   "facing": "~173 (S just right of centre)",
+   "zone": "Bathhouse (blue / purple-lit tiled rooms, trees, wireframe cubes, a pool room, a locker room with round portholes)",
+   "anchor": "none placed: the zone's look only [you: Mato 2:41:17 Bathhouse] (x, y worked back from the icon, rough)",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "After the respawn and the vault, teammate SwiftContest (vault-5 carrier, 12-13 m) plugged in A ($18000) at 19714 right above perzzon: at 19712 the A marker was pinned at the top centre reading ~5-9 m, facing ~173, in a purple-lit tiled courtyard. The whole Defend stays in the Bathhouse look: 19698 blue tiled room with trees and a lit doorway (the same view as the user's S4 photo, Mato 2:41:17), 19762 (2:05) a blue pool room, 19782 (1:45) a purple locker room with round portholes, facing W, A 'CASHOUT $18000' 12 m ahead; 19792 (1:36) a white VAIIYA corridor (Connection Center, north of the Bathhouse) facing N with A 32 m in the bottom band = behind (S). So the box is in the Bathhouse, south of the Connection Center: S4 is the Bathhouse's only icon. Not placed inside the 56 m-wide Bathhouse, so it could be a second Bathhouse station (runner-up none); S9 (Connection Center) fails: A was behind/south from its white halls. Zone only."
+ }
+]

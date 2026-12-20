@@ -1,0 +1,51 @@
+[
+  {
+    "t": 25062,
+    "station": "7",
+    "runner_up": "12",
+    "at": [3210, 3050],
+    "player": {
+      "t": "6:57:20 (round clock 7:48)",
+      "x": 2760, "y": 3060,
+      "facing": "ESE (107°)",
+      "zone": "Work Space (north end)",
+      "anchor": "Work Space's west facade with its '..K SPACE' lettering, across the void channel with a jump pad, seen at 6:57:16 (25036) [mine; Work Space's look is [you: Perzzon 7:25:17]]; position along the facade from the north-facing window at 6:57:23-27",
+      "anchor_kind": "assumed",
+      "independent_checks": []
+    },
+    "why": "Our steal (Team Stole a Cashout 25062) of team 1's B $16000; nothing in this match is linked. Scale: script 11.4, map.md 15.3 from long readings: used 15.3. FOV not calibrated on this stream (~110° assumed); bearings only from offsets under ~25°. Look first: 6:57:16 (25036) we stand on a walkway by a void channel with a jump pad, facing a multi-storey lilac facade with '..K SPACE' lettering (Work Space) and orange-lit floors; the pad launched us (B 53 -> 31 m in 3 s, ~7 m/s, a pad, so I place only from after it) into an orange-lit room with white ceiling panels and a palm plant in a planter at 6:57:20 (25040, compass 107°, B 31 m ~12° left = ~95°). Orange rooms with a palm plant = Work Space ([you] zone look; the palm plant is in the linked S7 frames' description). North vs south end: at 6:57:23-24 (25043-44, compass ~24° then ~358°) we stand at a big window facing N with open void and grid floor far below, B 16 m in the bottom band on the right (behind, SE); 6:57:27 (25047) out on the north ledge facing ~121° with the void on the left (N), B 16 m ahead-right in the building. A box just S of the building's north face = the NE end, S7, not S12 (68 m S, where the building continues north of you). Route cross-check: 6:57:10 (25030, compass 127°) on an outdoor street, B 95 m at ~112°: from S7 that puts us at ~(1900, 3645), the strip S of Campus (outdoors: PASS); from S12 it would be inside the Art Gallery (indoors: FAIL). Respawn cross-check 6:58:16 (25096): red-lit hall facing ~98°, B 78 m at ~95°; if that is sp13 (unlinked), S7 is 70 m at 83° (PASS, 11 % long, 12° off) and S12 86 m at 134° (FAIL, 39° off). 'at' from B 31 m at ~95° from just inside the W facade (x ~2750) and B 16 m SSE of the north window: ~(3210, 3050), 10 m from S7. Box was knocked around by destruction 6:57:32-40 (2-6 m, STEAL prompt). Runner-up S12 (the same building's south end). Confidence: likely (zone from a [you] look; north end from the window geometry, no user spot in view)."
+  },
+  {
+    "t": 25144,
+    "station": "1",
+    "runner_up": "4",
+    "at": [440, 2530],
+    "at_from": "icon",
+    "player": {
+      "t": "7:00:00 (round clock 5:28)",
+      "x": 450, "y": 2545,
+      "facing": "E (~103°)",
+      "zone": "Museum (SW corner)",
+      "anchor": "the whale skeleton beside the box, bones in view at 7:00:00 (25180) [you: Perzzon 7:17:29, 'distinct indicator of museum south west corner'; 2026-12-09 'the only skeleton on the map']",
+      "anchor_kind": "confirmed",
+      "independent_checks": []
+    },
+    "why": "Team Started Cashout 25144: a teammate plugged in while we were in a teal Library room (6:59:01, 25141, compass 343°, the yellow CASHOUT marker 78 m ~5° left, ~338°); a Gateway (glass-cube particles) took us there between 25143 and 25145 (78 -> 9 m in 2 s), so I place only from after it. After the Gateway: gold / mustard rooms (Museum's look [you]), at 6:59:10 (25150, compass ~185°) a window facing S onto a street with trees and a white building (the Museum's south side, as in the user's 7:01:10 photo view S to the Library); A (our box) 9-10 m to the right; 6:59:19 (25159) A 3 m ahead-left by THE FINALS crates; 7:00:00 (25180) A 3 m ahead-left with the whale skeleton's ribs at the bottom right. The whale skeleton is S1's user-given tell and the only skeleton on the map: S1. Cross-check: from S1, the 78 m reading at ~338° puts the teal room at ~(877, 1426), the Library west block (teal, pigeonhole shelves: PASS, Library look [you]). Runner-up S4 (the Museum's other gold station, 35 m N), not a real contender. 'at' = S1's spot (the box 3 m from us beside the skeleton). Confidence: sure (station-specific user tell within ~5 m of the box)."
+  },
+  {
+    "t": 25318,
+    "station": "9",
+    "runner_up": "2",
+    "at": [1010, 1340],
+    "player": {
+      "t": "7:01:24 (round clock 3:44)",
+      "x": 1967, "y": 2560,
+      "facing": "S (184°)",
+      "zone": "Art Gallery (red hall) before the Defend; Library at the box",
+      "anchor": "red-lit hall with white light strips and a glass railing (Art Gallery look, like S17's photo [you: balise 1:17:40]) at 7:01:18-24, window S onto lilac columned buildings at 7:01:28; spot along the hall assumed",
+      "anchor_kind": "assumed",
+      "independent_checks": []
+    },
+    "why": "Team Started Cashout 25318: SonarReward plugged in D ($18000, yellow) while we were being revived (downed 7:01:46-56, revived on a teal stairwell 7:01:56, not moved). Scale 15.3 (script 11.4). The box: 7:03:00-7:03:28 (25380-25408) a teal Library room with pigeonhole shelves, desks with monitors and black chairs, windows on the N side and a bright window at the W end; D 3-7 m ([you] Library look: teal rooms, black-railing stairs; pigeonholes are in the user-linked S9 photo bZsmUqUAiNw_102441 but also in the east block, so not a block tell). Which block (the twin-corridor problem): (1) 7:01:24 (25284) in a red-lit hall facing 184°, D 113 m ~25° right (~209°); 7:01:33 (25293) D 87 m at ~226°: from the Art Gallery's south part (~1967, 2560) S9 is 103 m at 215° (PASS, 10 % long, 6° off), S15 101 m at 230° (21° off), S2 86 m at 180° (FAIL, 29° off, 31 % short), S5 69 m at 199° (FAIL, 64 % long). The red room is Art Gallery by look; for S2 to fit, the room would be in Work Space (orange wood): look mismatch. (2) 7:02:28 (25348, compass ~16°) at a north window over a void floor with a jump pad, D 40 m in the bottom band (behind, S): a box ~40 m S of a Library block's north face, fits S9 (west block) and S2 (east block) alike. (3) The other teal pigeonhole room (Defend 2, 25141) placed from the confirmed S1 lands 14 m from S9 (same block, not necessarily the same room). (4) B (another team's, 177 m at ~351° at 25348) fits S10 from the west block (174 m at 342°) and S14 / S16 / S8 from the east block: no help. 'at' from the S1-chain room and the 40 m reading S of the west block's north face: ~(1010, 1340), 5 m from S9. No frame shows the edge-grid glass on the left facing W at the box (7:03:28 facing ~262°, a plain teal left wall): not a user-given mismatch, but it may be a room beside S9's corridor. Runner-up S2 (the twin corridor in the east block). Confidence: guess (anchor assumed; only one bearing chain separates the blocks)."
+  }
+]

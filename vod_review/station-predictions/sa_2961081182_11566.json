@@ -1,0 +1,46 @@
+[
+ {
+  "t": 11619,
+  "station": "none",
+  "runner_up": "8",
+  "at": [
+   2720,
+   2500
+  ],
+  "player": {
+   "t": "3:13:39",
+   "x": 2720,
+   "y": 2500,
+   "facing": "~235 (compass at 3:13:39, read through a bright sky; 3:13:35 ~352)",
+   "zone": "gap between the Data Center's SE corner and the Hospital's west block (outside both polygons, at the Data Center's edge)",
+   "anchor": "the Data Center's tall THE FINALS tower roof (the curved white parapet with lettering, the big THE FINALS + A wall, the billboard frame above, now a blue SEOUL cube) 10-20 m behind the box at 3:13:38-3:13:40; matched to video 0:27 [you: 0:27 is the Data Center] and to the image's rounded SE corner + solar canopy (~2619, 2585) [mine]",
+   "anchor_kind": "assumed",
+   "independent_checks": [
+    "3:13:40.5 (no compass) and 3:13:38 (zipline): the Data Center tower's curved parapet and THE FINALS wall stand right behind the box (10-20 m), a fixed map feature; from anywhere within ~25 m of that corner S9 (51 m), S6 (58 m), S11, S10 are all over 2x the 8 m allowance for the 2-13 m readings at the plant",
+    "3:13:03 (11583): beside the 아파트 101 lettering (the Hospital's 101 tower, where S8's platform runs) A read 129 m (pinned left: distance only); 3:13:14 A 101 m; 3:13:32-3:13:35 A 61 m at ~324 then ~40 m at ~316 from the Hospital west block's N door: the box was 100+ m from the 101 tower, so not at S8's spot unless S8's circuit runs ~100 m to the Data Center (unknown)",
+    "box on a dark deck with teal 'THE FINALS A' rim walls (platform look, like S8's) with no platform icon within ~100 m of the Data Center corner (S8 is ~104 m)"
+   ]
+  },
+  "why": "Same cashout? no linked event (Team Started Cashout 3:13:39, Complete 3:15:40 = +121 s, Final: fits). We planted it ourselves: A 2 m with the box in hand at 3:13:39 (CASHOUT STARTED BONUS at 3:13:41). Route: vault 1 in a hospital-like building next to the 101 tower ('아파트 101' lettering close at 3:13:03-05, A 129 m then), wards / atrium / stairwell inside (3:13:14-3:13:32, A 101 -> 61 m), out a door facing N (~352) at 3:13:35 onto a green-turf roof with trees, A ~40 m at ~316, then a zipline (E ATTACH 3:13:38) NW across a gap to a teal-walled pen in front of a huge blue 'THE FINALS' + A wall with a SEOUL billboard cube on a frame above and a curved white parapet with lettering: the Data Center tower roof of video 0:27 (the user's Data Center), recoloured blue. The pen (dark deck, teal 'THE FINALS A' rim panels) looks like a moving platform (S8's look), but I didn't see it move. No icon near: S9 51 m, S6 58 m, S8 ~104 m. Answered none at the pen by the Data Center's SE corner; runner-up S8 in case S8's platform circuit reaches the Data Center (ask the user: is this the same platform circuit as S8, or a second one?). Scale: script 10.0, map.md long-reading 12-14; used 14. Compass mostly unreadable (bright sky); no FOV calibration possible. Confidence: guess (zone only for 'Data Center SE corner platform')."
+ },
+ {
+  "t": 11801,
+  "station": "8",
+  "runner_up": "none",
+  "at": [
+   3450,
+   1595
+  ],
+  "player": {
+   "t": "3:16:44",
+   "x": 3700,
+   "y": 1600,
+   "facing": "268 (W, compass read at 3:16:40-3:16:44)",
+   "zone": "Hospital, the high roof on the N side of the 새빛 아파트 101 tower",
+   "anchor": "the 새빛 아파트 101 lettering on the wall right beside us on the left (~5 m) facing W, i.e. on the tower's N face (the tower [you: 3708, 1053]; its lettered N face ~y 1600 [mine, map.md]); cross-check: S2's yellow 레지던스 sign at ~237 (S2 at 235 from this spot): PASS",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Same cashout? no linked event (Team Started Cashout 3:16:41 = a teammate plugging in, Complete 3:18:39 = +118 s, Final: fits). Approach: carrying a vault canister through a hospital corridor and green-turf roofs (3:16:12-3:16:31), to the white roof beside the 새빛 아파트 101 tower (lettering ahead-right facing ~190 at 3:16:35, S2's 레지던스 sign far right; right beside us on the left facing W at 3:16:40-44). At 3:16:44 C 22 m ahead (268), below us, on a dark-deck pen with teal 'THE FINALS' rim panels and blue railings: a moving-platform pen, as in S8's user entry ('A 12 m ahead on a teal THE FINALS panelled structure, the 101 tower lettering to the right', from (3645, 1667) facing E: we were on the same N side, facing W). 22 m (some of it height) ~ 18 m on the ground x 14 u/m = ~250 units W -> at (3450, 1595), ~300 units (21 m) from the S8 icon: inside a platform circuit's 50-80 m. Later C 9 m (3:16:51 from inside a ward room, ~233), 32 m / 30 m (3:17:05-16, inside), 27 m below (3:17:30): we moved around the building; I did not see the box move. Scale: script 10.0, map.md 12-14; used 14. Runner-up none (a second platform circuit W of the 101 tower). Confidence: likely."
+ }
+]

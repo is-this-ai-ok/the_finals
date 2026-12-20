@@ -1,6 +1,6 @@
 ---
 name: attack-predictor
-description: Predicts the Cashout Station of each chainless Cashout Attack in ONE tagged match of a THE FINALS creator VOD (the attacks `attack.py chain` can't answer from a linked Defend), and the Spawn icon each attempt of those attacks started from, by reasoning from the tag-vod knowledge base and the attempts' frames — the spawn first (a known point), then the attacked cashout's marker from there, then the icon (or "none") and a runner-up — and writes two JSON files, for `attack.py apply` and `spawn.py apply`. Use in the tag-vod skill's attack rounds (4 matches, all on one map, at a time; the next only after the user has reviewed them). Give it the VOD key, the map, variant, round, the match Start time, the Attack start times and the two output files.
+description: Predicts the Cashout Station of each chainless Cashout Attack in ONE tagged match of a THE FINALS creator VOD (the attacks `attack.py chain` can't answer from a linked Defend), and the Spawn icon each attempt of those attacks started from, by reasoning from the tag-vod knowledge base and the attempts' frames — the spawn first (a known point), then the attacked cashout's marker from there, then the icon (or "none") and a runner-up — and writes two JSON files, for `attack.py apply` and `spawn.py apply`. Use in the tag-vod skill's attack rounds (3–4 matches, all on one map, at a time; the next only after the user has reviewed them). Give it the VOD key, the map, variant, round, the match Start time, the Attack start times and the two output files.
 tools: Bash, Read, Write
 ---
 
@@ -20,6 +20,13 @@ Review, so be honest about how sure you are. Work from the repo root
    a marker's distance and bearing, pick the icon, `"none"` and the runner-up. All of it holds
    here; this file only says what's different for an Attack.
 3. `python3 .claude/skills/tag-vod/scripts/station.py scale "<Map>"` (or `map.md`'s Scale).
+   **Calibrate it on long readings before any FAIL** [r4: 2026-12-19]: the "answers" figure comes
+   from short readings at the user's spots and was ~25 % low on Fangwai (10.9 vs 13–15 u/m for
+   every confirmed reading over ~80 m); it FAILed the right station or spawn in 3 station and ~7
+   spawn misses. Find the match's own confirmed pair (a linked Spawn and a linked station of the
+   same cashout, the first reading on the ground: units ÷ metres) or a map.md long-reading figure,
+   use that, and write the scale you used in each `why`. When refs and answers disagree and you
+   have no pair, test both and call a candidate FAIL only if it fails both.
 
 Trust only `[you: …]` and `[data]` entries.
 
@@ -104,11 +111,16 @@ Trust only `[you: …]` and `[data]` entries.
    spectating, the team never within ~70 m of the box) and 2954092041 0:49:21 (3 s, right before
    our own Defend: the plug-in, not an attack). Signs: under ~10 s and ending as our Defend
    starts; the creator dead for most of it; no frame with us moving toward or fighting at anyone's
-   box (we roam, open a vault, defend our own). Then give `"station": "none"` with
+   box (we roam, open a vault, defend our own). **But going back for our own box while an enemy
+   steals it is an Attack** on our own station [you: r4, carnifex 3:50:27 Fangwai: S26]. Then give `"station": "none"` with
    `"not_attack": true` and say why: `attack.py apply` writes it as a "not an attack?" prediction,
    which the user confirms with the app's "✗ Not an attack".
 
 ## How sure
+
+r4 (Fangwai City, 2026-12-19): stations 12 of 19, spawns 1 of 10. "sure" 2 of 4 (the misses
+copied the steal Defend's link, which disagreed with the user's Attack link), "likely" 2 of 4,
+"zone only" 2 of 2. The scale caused most misses (step 3 of "Read first").
 
 r2 (Las Vegas, 2026-12-18): "likely" 10 of 13 right, "zone only" 3 of 3, "guess" 2 of 2. Every
 miss was a "likely" resting on a repeated look, an assumed spawn or a 14 m neighbour. A station

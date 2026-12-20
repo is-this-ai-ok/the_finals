@@ -1,0 +1,53 @@
+[
+  {
+    "t": 10923,
+    "station": "3",
+    "runner_up": "1",
+    "at": [4196, 2237],
+    "at_from": "icon",
+    "player": {
+      "t": "3:02:42",
+      "x": 3720, "y": 1680,
+      "facing": "W (265)",
+      "zone": "Hospital",
+      "anchor": "green walkway N of the 101 tower, the 새빛 아파트 101 lettering close on the left facing W (the user's walkway, seen from the other side) [you: carnifex 2:57:11] - x along the walkway assumed",
+      "anchor_kind": "assumed",
+      "independent_checks": []
+    },
+    "why": "Scale: script 10.0, map.md 14 (long readings); used 14. No linked event in this cashout (start 10923, Complete 11052 = +129 s). 10920.5-10922: Trendy (carrier diamond 1, $10000) and we come out of our Gateway (wireframe, the other end 69 m away by the swap marker); at 10922.1-10922.3 the yellow station box is in view against the left wall of a WHITE HOSPITAL CORRIDOR (blue wall rails, blue bins), 'A CASHOUT 7m', Trendy plugs in, pop-up at 10923; compass ~100. So the box is indoors, <=7 m from us at the start. Around it (10924-10947): a balcony over a glass-roofed atrium, a blue lobby with the white petal logo and big 'seoul' lettering, lift doors and a gurney (10947, A 9 m above, facing ~85), broken concrete slabs with a blue petal-logo wall (10935-10941, like the user's broken-bridge photo at S3, commit 6:13:09); A stays 9-13 m all along. Zone: Hospital [hospital decor + the 101 tower walkway reached by Gateway at 10957; the 6자유도 레지던스 sign W]. From the walkway (assumed spot above) at 10962 A 38 m pinned at the right edge (side only): S1 41 m, S3 52 m from that spot - weak, pinned and assumed. B 166-168 m at ~240 from the box area (another cashout, fits S5). S3 picked because the box is indoors in the east block next to the blue lobby with lifts (S3 'inside elevator' [you: commit 6:13:06]); S1 (13 m away, a terrace in its [mine] entry) runner-up, and the distance leaned to S1. Could also be a new indoor station elsewhere in the Hospital: not ruled out. zone only."
+  },
+  {
+    "t": 11117,
+    "station": "4",
+    "runner_up": "none",
+    "at": [1014, 1696],
+    "at_from": "icon",
+    "player": {
+      "t": "3:05:10",
+      "x": 1000, "y": 1610,
+      "facing": "N (~15)",
+      "zone": "Mall",
+      "anchor": "beige room facing N with C 6 m ahead and windows (map edge) on the W side; matches the rework view qxdq camera (1000, 1611) facing N with S4 6 m ahead [you: S12 rework image qxdq9hanxvsh1 (camera spot)]; decor from a rework picture, so assumed",
+      "anchor_kind": "assumed",
+      "independent_checks": []
+    },
+    "why": "Scale 14 (map.md; script 10.0). Cashout 11117 -> Complete 11247 (+130 s), nothing linked. 3:05:10 (11110, T-7): the yellow station box C stands 6 m ahead in a beige room with cove-lit ceiling, a large purple abstract painting and floor-to-ceiling windows on the left; compass ~15 (N), so the windows face W = the Mall's W boundary. 11112-11115: we run E/N into the Mall's atrium under the sloped white-truss glass roof (trees in planters, curved balconies, TRISTAN lettering through the glass) [you: video 0:20 = Mall atrium; commit 6:05:23 TRISTAN view]; at 11115 C is 37 m behind (bottom band, next to SleekGamer's 37 m label: the teammates plugged in; pop-up 11117). That room on the Mall's W edge, a box 6 m N of a spot like qxdq's camera = S4 (the Mall's only icon, one icon per building [you: 2026-12-18]). Compass hidden 11115-11140, so no bearing from those frames. Runner-up none (a second Mall station). likely."
+  },
+  {
+    "t": 11289,
+    "station": "7",
+    "runner_up": "1",
+    "at": [4474, 1488],
+    "at_from": "icon",
+    "player": {
+      "t": "3:08:09",
+      "x": 2400, "y": 600,
+      "facing": "ENE (~65)",
+      "zone": "Apartments (assumed)",
+      "anchor": "assumed: roof garden with trees and a blue pool seen at 11283-11285 taken for the Apartments' S edge (S12 area) [mine]; a Gateway glitch at 11286 means only frames after it place us",
+      "anchor_kind": "assumed",
+      "independent_checks": []
+    },
+    "why": "Scale 14 (map.md). Teammate SleekGamer planted it ~151 m away: at 3:08:09.5 (11289.5) our yellow CASHOUT $18000 circle sits on his 151 m name label (no own digits: his distance, not the marker's), compass ~65, the circle ~8 deg right of centre: bearing ~73. From the assumed spot (2400, 600) 151 m x 14 = 2114 units at ~73 lands at ~(4420, 1220); S7 (SE helipad) is 164 m at 64 from there, the nearest icon to that line. We then fought our way there: 11331-11333 facing ~50-60 the arena stands and a SLEEKGAMER stat board close beyond white roofs; 11341 a corridor-like room facing S with long windows on the E side (S7 is reached through a corridor with long E windows, facing S [mine; S7 you: commit 6:17:32]); DEFENSE BONUS at 11344-11346 by a concrete door, then purple stole it (11345). Anchor is a guess, the distance is a teammate label, so this rests on one bearing: guess. Runner-up S1 (Hospital east block); none (another Hospital station) not ruled out."
+  }
+]

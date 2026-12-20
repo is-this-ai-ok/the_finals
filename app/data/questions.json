@@ -1992,6 +1992,71 @@
       "answer": "",
       "status": "open",
       "created": "2026-12-18"
+    },
+    {
+      "id": "mxv3adsw8w3oq",
+      "title": "Fangwai: carnifex 6:50–6:51, was the stolen box at S2 or S29?",
+      "map": "Fangwai City.webp",
+      "body": "You linked both Attacks (6:50:19 and 6:51:14) to S2. The second one ends in our Team Stole a Cashout at 6:51:33, and the Cashout Defend that starts at that steal is linked to S29. Normally the box we steal is the one we were attacking, so these should be the same station. Your 6:50:35 spot faces 108° toward S2; your 6:51:27 spot faces south, toward S29. Which station is right for each one? Or did we go for a different box on the second attempt?",
+      "points": [
+        {
+          "x": 4345,
+          "y": 1631,
+          "label": "S2 (your Attack links)"
+        },
+        {
+          "x": 3924,
+          "y": 1359,
+          "label": "S29 (your Defend link)"
+        },
+        {
+          "x": 4084,
+          "y": 1800,
+          "label": "you at 6:50:35, facing 108°"
+        },
+        {
+          "x": 4089,
+          "y": 1717,
+          "label": "you at 6:51:27, facing S"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mxv3adsw3rs9y",
+          "vod": "2026-12-04_twitch_2948777350.mp4",
+          "t": 24635,
+          "label": "carnifex 6:50:35, 1st Attack"
+        },
+        {
+          "id": "mxv3adswh6q1n",
+          "vod": "2026-12-04_twitch_2948777350.mp4",
+          "t": 24687,
+          "label": "carnifex 6:51:27, 2nd Attack"
+        },
+        {
+          "id": "mxv3adsw3p3cu",
+          "vod": "2026-12-04_twitch_2948777350.mp4",
+          "t": 24693,
+          "label": "carnifex 6:51:33, our steal / Defend start"
+        }
+      ],
+      "predictions": [
+        {
+          "vod": "2026-12-04_twitch_2948777350.mp4",
+          "t": 24619
+        },
+        {
+          "vod": "2026-12-04_twitch_2948777350.mp4",
+          "t": 24674
+        },
+        {
+          "vod": "2026-12-04_twitch_2948777350.mp4",
+          "t": 24693
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": "2026-12-19"
     }
   ]
 }

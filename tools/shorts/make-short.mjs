@@ -16,6 +16,7 @@
 //       cones are 90° purple (or `color`) player views, growing out from c over `draw`;
 //     shapes?: [{ pts: [[x, y], …] (frame px), color?, draw? }] closed yellow (or `color`)
 //       outlines (boxes, polygons), traced round over `draw`
+//       iconsOnTop: true draws the icons over those drawings (default under them)
 //       show lists POI or secondary-icon ids drawn whatever spec.types says (map
 //       and zoom scenes); spec.iconLabels ({ id: text }) names them
 //       arrows are named in spec.arrows ({ id: { from, to } or { path: [[x, y], …] },

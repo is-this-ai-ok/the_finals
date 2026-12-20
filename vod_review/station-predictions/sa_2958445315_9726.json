@@ -1,0 +1,61 @@
+[
+  {
+    "t": 9779,
+    "station": "12",
+    "runner_up": "none",
+    "at": [2630, 520],
+    "player": {
+      "t": "2:42:43",
+      "x": 2880,
+      "y": 1000,
+      "facing": "245 (WSW)",
+      "zone": "Apartments (E edge, NE of S2's residence tower)",
+      "anchor": "the yellow 6자유도 레지던스 sign on S2's tower roof [you: carnifex 2:48:55, 3:02:51 S2], read ahead-right at ~236-240 deg from the green-turf vault terrace / jump pad (2:42:32 TEAM OPENED VAULT, facing 232; 2:42:43 on the pad, facing 245); distance to the sign judged ~20-30 m (not measured)",
+      "anchor_kind": "assumed",
+      "independent_checks": []
+    },
+    "why": "Scale: script 10.0, map.md 14 (long readings); used 14. FOV assumed ~120 deg (not measured on this stream). Teammate Tremorsense carried the box ($10000 diamond) and plugged in at A at the start (A 51 m bottom band at 2:42:58, same spot as the carrier). Readings for A: 2:42:43 (9763) on the jump pad by S2's tower, facing 245, A ~40 m ahead-left (~205 deg, grey marker, digits faint); after the pad flight (~37 m W) in a blue stairwell (big '9') and onto a blue pool roof: 2:42:48 facing 179, A 48 m at ~141; 2:42:51 facing 93, A 50 m at ~133; 2:42:54 facing 152, A 53 m centred (~150); 2:43:02 on the pool roof facing 103 the back of the 6자 sign ahead (S2's tower E of us). The two readings (pad and stairwell) agree on A ~(2630, 520), just S of the user's S12 photo spot (2604, 597). Late in the Defend (2:44:26-2:44:42) the light-blue pool roofs, a roof garden of trees and a SEOUL banner, as in S12's entry; A 27 m (2:44:26, facing 338), 16 m, 10 m (2:44:42, bottom band). S12 (2348, 238) is ~28 m from the spot (outside the 13 m allowance), S2 (2600, 821) ~21 m N but the pad reading puts A 40 m at 205 deg where S2 is ~15-20 m at ~250: S2 fails both. Anchor is assumed (sign bearing only), so the nearest icon in the zone that fits (S12) is the pick and 'none' (a second station around (2630, 520), the light-blue pool block) the runner-up; S2 third. Late readings (A 27 m NNW at 2:44:26) put the box NW of a spot near the arena's S/E edge, which fits neither well. Guess."
+  },
+  {
+    "t": 10033,
+    "station": "none",
+    "runner_up": "8",
+    "at": [3620, 1200],
+    "player": {
+      "t": "2:48:12",
+      "x": 2880,
+      "y": 1010,
+      "facing": "246 (WSW)",
+      "zone": "Hospital, the Season 12 block S of the west block (garden with trees, glass building with a 구내식당 cafeteria sign)",
+      "anchor": "the yellow 6자유도 레지던스 sign on S2's tower [you: S2] ahead-left at ~236 deg, compass read (3:24 on the clock); distance not measured",
+      "anchor_kind": "assumed",
+      "independent_checks": [
+        "2:47:42-2:47:45 (10062-10065): the C box ('CASHOUT $12000', 2 m, E STEAL) is planted on the floor of an indoor 4th-floor hospital corridor (room signs 436 / 438, blue waiting chairs, a stairwell beside it); 2:47:37 facing 171, C 7 m at ~164 deg. S8 is a moving platform [you: carnifex 2:57:11]: indoors vs platform deck, a structural mismatch at the planted frame, independent of the anchor",
+        "2:48:12 (10092), compass 246: C 57 m (CASHOUT marker digits on the C circle) in the bottom band (behind, ENE +-60). From any point within 40 m of S2's sign (2600, 821), S1 (4158, 2051), S3 (4196, 2237) and S7 (4474, 1488) are >= 100 m away on the ground; a 57 m HUD reading (height only adds) misses them by > 40 m, over 2x the 16 m allowance",
+        "2:48:00 (10080) C 15 m inside the hospital, 12 s later (2:48:12) at the garden by S2's sign: the box is within ~95 m of the sign's side, S1 / S3 / S7 are 142-152 m from the sign itself"
+      ]
+    },
+    "why": "Same cashout as 10067: we (Tremorsense) stole C at 10033 (TEAM STOLE A CASHOUT, 2:47:16), it was stolen back (10054), we stole it again at 10067 and it completed at 10099 = 9969 + 130 (another team's plug-in at 9969, not tagged). Look: a hospital (wards with bed headwall panels and gas outlets 2:46:40-2:46:56, a blue lobby with the petal logo 2:47:06, an atrium with balconies 2:47:30, the box in a corridor with room numbers 436/438 and waiting chairs 2:47:37-45). Scale 14 (map.md; script 10.0). Spot: 2:48:06 (10086) C 22 m behind-left facing 275 on a roof ~35 m E of the garden; 2:48:12 C 57 m behind from the garden NE of S2's tower; both put C ~(3550-3650, 900-1400): the Season 12 block S of the Hospital's west block, i.e. the 새빛 아파트 101 tower area [you: (3708, 1053)] where the map has no icon. 8 s after the Complete we were on S2's tower (2:48:27), so C is near the S edge of the Hospital, not the east block. Caution: Seoul's hospital-style decor also appears in S12's Apartments building [mine]; here the C marker is behind us to the ENE of S2's tower, not S. Runner-up S8 (Moving Platforms icon ~40 m N of the spot; only if the 'platform' can carry an indoor floor). Zone only."
+  },
+  {
+    "t": 10067,
+    "station": "none",
+    "runner_up": "8",
+    "at": [3620, 1200],
+    "player": {
+      "t": "2:47:37",
+      "x": 3610,
+      "y": 1220,
+      "facing": "171 (S)",
+      "zone": "Hospital, Season 12 block S of the west block (indoor corridor, floor 4)",
+      "anchor": "the C box 7 m ahead at 2:47:37 and 2 m at 2:47:42-45 (the planted box); the spot itself carried from the 2:48:06 / 2:48:12 readings off S2's sign [you: S2] (assumed)",
+      "anchor_kind": "assumed",
+      "independent_checks": [
+        "2:47:42-2:47:45 (10062-10065): C box planted 2 m away indoors (4th-floor corridor, room signs 436/438, waiting chairs, stairwell): S8 is a moving platform [you: carnifex 2:57:11], structural mismatch",
+        "2:48:12 (10092), compass 246: C 57 m behind from the garden next to S2's sign; S1 / S3 / S7 are >= 100 m from any point within 40 m of the sign: > 2x the allowance",
+        "Same cashout as 10033 (steal 10033, stolen 10054, stolen back 10067, Complete 10099 = 9969 + 130)"
+      ]
+    },
+    "why": "Same cashout as the 10033 Defend (chain: steal 2:47:13, stolen 2:47:34, our steal back 2:47:47, CASHOUT COMPLETE 2:48:19 = 9969 + 130 s). At 2:47:42-45 we stand over the planted C box (2 m, E STEAL) in a hospital corridor with room signs 436/438, blue waiting chairs and a stairwell; 2:47:57 wards with a gurney. `at` is the same estimate as 10033 (not copied from an icon): the Season 12 block at the Hospital's S edge (101 tower area), no icon there. Runner-up S8. Zone only (the spot is ±40 m: placed from S2's sign bearing and two marker readings, not from a landmark I stood at)."
+  }
+]

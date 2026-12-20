@@ -52,27 +52,29 @@ const mapBySlug = (s) => S.data.maps.find((m) => slug(m.name) === s);
 const poiOf = (map, id) => map?.pois.find((p) => p.id === id) || null;
 const viewOf = (map, id) => S.data.views.find((v) => v.id === id && v.map === map?.id) || null;
 const viewsOn = (map) => S.data.views.filter((v) => v.map === map.id);
+// A station's views, Defends first. They're only drawn on the map while it's selected.
+const viewsAt = (map, p) => (p?.type === 'cashout_station' ? viewsOn(map).filter((v) => v.station === p.id) : [])
+  .sort((a, b) => (a.side === 'attack') - (b.side === 'attack'));
+const shown = () => viewsAt(S.map, S.selected);
 const shortsOnMap = (map) => S.data.shorts.filter((s) => s.map === map.id);
 const shortsAt = (map, p) => shortsOnMap(map).filter((s) => s.station === p.id || s.spawns.includes(p.id));
 const stationShorts = (map, p) => shortsOnMap(map).filter((s) => s.station === p.id);
 const mapUrl = (map, item) => `#/map/${slug(map.name)}${item ? '/' + item.id : ''}`;
 const isView = (x) => !!x && 'photo' in x && !('type' in x);
-// How much an icon has to show: 3 a station with a Short, 2 screenshots, 1 nothing yet.
-const tier = (p) => (p.type === 'cashout_station' && stationShorts(S.map, p).length ? 3 : p.photos?.length ? 2 : 1);
+const hasShots = (p) => !!p.photos?.length || viewsAt(S.map, p).length > 0;
+// How much an icon has to show: 3 a station with a Short, 2 screenshots or views, 1 nothing yet.
+const tier = (p) => (p.type === 'cashout_station' && stationShorts(S.map, p).length ? 3 : hasShots(p) ? 2 : 1);
 // The legend's items, and the icons each one picks out.
 const FOCUS = {
   spawn: (p) => p.type === 'spawn',
   vault: (p) => p.type === 'vault',
   cashout_station: (p) => p.type === 'cashout_station',
   short: (p) => tier(p) === 3,
-  shots: (p) => !!p.photos?.length,
-  views: () => false, // the station views (not icons): every icon goes a level down
+  shots: hasShots,
 };
 // How bright an icon is drawn (3 biggest, 1 faded): its tier, or with a legend item picked,
 // a level up for the icons it picks out and a level down for the rest.
 const level = (p) => (!S.focus ? tier(p) : FOCUS[S.focus](p) ? Math.min(3, tier(p) + 1) : Math.max(1, tier(p) - 1));
-// The station views are drawn at level 2, like an icon with screenshots, and move with the legend too.
-const viewLevel = () => (!S.focus ? 2 : S.focus === 'views' ? 3 : 1);
 // The ring pulse is only for a station with a Short, while it's drawn at the top level.
 const pulses = (p) => tier(p) === 3 && level(p) === 3;
 
@@ -176,7 +178,7 @@ function iconSize(p) {
   const base = mobile() ? Math.max(15, Math.min(34, 17 * zoomK())) : Math.max(20, Math.min(40, 24 * zoomK()));
   return base * [0, 0.7, 1, 1.75][level(p)];
 }
-const viewRadius = () => Math.max(7, Math.min(12, 8 * zoomK())) * [0, 0.75, 1, 1.35][viewLevel()];
+const viewRadius = () => Math.max(7, Math.min(12, 8 * zoomK()));
 
 function draw() {
   resizeCanvas();
@@ -241,30 +243,37 @@ function draw() {
     ctx.setLineDash([]);
   }
 
-  // Station views under the icons, or over them while they're the legend item picked.
-  const views = () => viewsOn(S.map).forEach((v) => drawView(g, v, v === S.hover));
-  if (S.focus !== 'views') views();
+  // The selected station's views: a faint line from the station to each.
+  const views = shown();
+  if (views.length) {
+    const a = imageToScreen(g, station.x, station.y);
+    ctx.lineWidth = 1.5;
+    ctx.strokeStyle = `rgba(${VIEW_RGB},0.55)`;
+    for (const v of views) {
+      const b = imageToScreen(g, v.x, v.y);
+      ctx.beginPath();
+      ctx.moveTo(a.x, a.y);
+      ctx.lineTo(b.x, b.y);
+      ctx.stroke();
+    }
+  }
   // Least to most interesting, so the best ones are on top; the selected one above all.
   const pois = [...S.map.pois].sort((a, b) => level(a) - level(b) || (a === sel) - (b === sel));
   for (const p of pois) drawPoi(g, p, p === sel, linked.has(p.id), p === S.hover);
-  if (S.focus === 'views') views();
+  // Then the views over the icons, the hovered one last.
+  for (const v of views) if (v !== S.hover) drawView(g, v, false);
+  if (views.includes(S.hover)) drawView(g, S.hover, true);
   placeBeacons(g);
 }
 
 function drawView(g, v, active) {
   const s = imageToScreen(g, v.x, v.y);
-  const lv = viewLevel();
   const r = viewRadius() * (active ? 1.3 : 1);
   ctx.save();
-  if (lv === 1 && !active) ctx.globalAlpha = 0.5;
-  if (lv === 3) {
-    ctx.shadowColor = VIEW_COLOR;
-    ctx.shadowBlur = 16;
-  }
   if (v.deg != null) {
     // The facing cone: 60° wide, north up, with a bold outline.
     const a = ((v.deg - 90) * Math.PI) / 180;
-    const len = (active ? 1.6 : 1) * [0, 0.75, 1, 1.3][lv] * Math.max(40, Math.min(90, 50 * zoomK()));
+    const len = (active ? 1.6 : 1) * Math.max(40, Math.min(90, 50 * zoomK()));
     ctx.beginPath();
     ctx.moveTo(s.x, s.y);
     ctx.arc(s.x, s.y, len, a - Math.PI / 6, a + Math.PI / 6);
@@ -328,7 +337,7 @@ function drawPoi(g, p, selected, linked, hovered) {
     ctx.closePath();
     ctx.fillStyle = '#111';
     ctx.fill();
-  } else if (p.photos?.length) {
+  } else if (hasShots(p)) {
     // A camera badge: there are screenshots.
     const bx = s.x + r * 0.78, by = s.y + r * 0.78, br = Math.max(6, r * 0.36);
     ctx.beginPath();
@@ -403,8 +412,8 @@ function centerOn(p) {
   render();
 }
 
-// The icon or station view under a point: icons first (the most interesting on top), or the
-// views first while they're the legend item picked.
+// The icon or station view under a point: the selected station's views first (they're drawn on
+// top), then the icons (the most interesting on top).
 function hitTest(sx, sy) {
   if (!S.map || !S.img) return null;
   const g = geometry();
@@ -419,8 +428,7 @@ function hitTest(sx, sy) {
     return best?.p || null;
   };
   const icon = () => nearest(S.map.pois, (p) => iconSize(p) / 2, (p, q) => level(p) > level(q));
-  const view = () => nearest(viewsOn(S.map), () => viewRadius() + 2);
-  return S.focus === 'views' ? view() || icon() : icon() || view();
+  return nearest(shown(), () => viewRadius() + 2) || icon();
 }
 
 // Hovering a station view (or an icon with screenshots) pops its screenshot up.
@@ -431,7 +439,7 @@ function showPeek(item, sx, sy) {
   const v = isView(item) && S.data.vods[item.vod];
   peek.querySelector('img').src = 'photos/' + encodeURIComponent(photo);
   peek.querySelector('.peek-text').innerHTML = isView(item)
-    ? `<b>${esc(v?.author || 'Creator')}</b> · ${esc(item.kit.join(' · '))}${item.facing ? ` · looking ${esc(item.facing)}` : ''}`
+    ? `<b>${esc(v?.author || 'Creator')}</b> · ${item.side === 'attack' ? 'attacking' : 'defending'} · ${esc(item.kit.join(' · '))}${item.facing ? ` · looking ${esc(item.facing)}` : ''}`
     : `<b>${esc(item.name)}</b>${item.photos.length > 1 ? ` · ${plural(item.photos.length, 'screenshot')}` : ''}`;
   const wrap = canvas.getBoundingClientRect();
   const w = 320, h = 210;
@@ -621,14 +629,14 @@ function renderMapPanel() {
   const map = S.map;
   const list = shortsOnMap(map);
   const views = viewsOn(map).length;
-  const shots = map.pois.filter((p) => p.photos?.length).length;
+  const shots = map.pois.filter(hasShots).length;
   panel.innerHTML = `
     <div class="panel-head">
       <img class="panel-art" src="${esc(map.art)}" alt="" />
       <div><h2>${esc(map.name)}</h2>
-      <span class="muted">${plural(list.length, 'Short')} · ${plural(views, 'station view')} · ${plural(shots, 'icon')} with screenshots</span></div>
+      <span class="muted">${plural(list.length, 'Short')} · ${plural(views, 'spot view')} · ${plural(shots, 'icon')} with screenshots</span></div>
     </div>
-    <p class="tip">Tap an icon to learn more. The brighter the icon, the more it has to show.</p>
+    <p class="tip">Tap an icon to learn more. The brighter the icon, the more it has to show. Tap a station to see where top players stood to defend or attack it.</p>
     <div id="panel-shorts"></div>
     ${list.length ? '' : `<p class="muted">No Short on ${esc(map.name)} yet.</p>`}`;
   if (list.length) {
@@ -662,7 +670,13 @@ function renderPoiPanel(p) {
   const map = S.map;
   const type = TYPES[p.type];
   const shorts = shortsAt(map, p);
-  const views = p.type === 'cashout_station' ? viewsOn(map).filter((v) => v.station === p.id) : [];
+  const views = viewsAt(map, p);
+  const viewGrid = (side, title) => {
+    const list = views.filter((v) => v.side === side);
+    return list.length ? `<h3>${title} <span class="count">${list.length}</span></h3>
+      <div class="view-grid">${list.map((v) => `<button class="view-thumb" data-view="${esc(v.id)}">
+        <img src="photos/${encodeURIComponent(v.photo)}" alt="" loading="lazy" /><span>${esc(S.data.vods[v.vod]?.author || '')}</span></button>`).join('')}</div>` : '';
+  };
   panel.innerHTML = `
     <a class="back-link" href="${mapUrl(map)}">‹ ${esc(map.name)}</a>
     <div class="poi-head">
@@ -673,9 +687,9 @@ function renderPoiPanel(p) {
       </div>
     </div>
     <div id="poi-shorts"></div>
-    ${views.length ? `<h3>Station views <span class="count">${views.length}</span></h3>
-      <div class="view-grid">${views.map((v) => `<button class="view-thumb" data-view="${esc(v.id)}">
-        <img src="photos/${encodeURIComponent(v.photo)}" alt="" loading="lazy" /><span>${esc(S.data.vods[v.vod]?.author || '')}</span></button>`).join('')}</div>` : ''}
+    ${views.length ? '<p class="tip">The purple dots on the map are where each creator stood, the cone the way they were looking.</p>' : ''}
+    ${viewGrid('defend', 'Defending it')}
+    ${viewGrid('attack', 'Attacking it')}
     ${p.photos?.length ? `<h3>Screenshots <span class="count">${p.photos.length}</span></h3>${photoStrip(p.photos)}` : ''}
     ${!shorts.length && !views.length && !p.photos?.length ? '<div class="card soon">Nothing here yet. Bright icons on the map have screenshots or a Short.</div>' : ''}`;
 
@@ -737,6 +751,7 @@ function viewCaption(v) {
   const station = poiOf(S.map, v.station);
   return `<div class="view-facts">
       ${creatorTag(v.vod)}
+      <span>${v.side === 'attack' ? 'Attacking' : 'Defending'}</span>
       ${v.kit.length ? `<span>${esc(v.kit.join(' · '))}</span>` : ''}
       ${v.facing ? `<span>Looking <b>${esc(v.facing)}</b></span>` : ''}
       ${station ? `<span>Station: <b>${esc(station.name)}</b></span>` : ''}
@@ -744,7 +759,7 @@ function viewCaption(v) {
 }
 // A station view enlarged, with its station's other views a swipe away.
 function openViewShot(v) {
-  const set = v.station ? viewsOn(S.map).filter((x) => x.station === v.station) : [v];
+  const set = v.station ? viewsAt(S.map, poiOf(S.map, v.station)) : [v];
   openGallery(set.map((x) => ({ photo: x.photo, caption: viewCaption(x) })), set.indexOf(v));
 }
 // An icon's screenshots enlarged.
@@ -752,7 +767,7 @@ function openPoiShots(p, at = 0) {
   openGallery(p.photos.map((photo) => ({ photo, caption: `<b>${esc(p.name)}</b>` })), at);
 }
 // An icon with nothing but screenshots opens them; one with a Short or station views opens its panel.
-const onlyShots = (p) => p.photos?.length && !shortsAt(S.map, p).length && !viewsOn(S.map).some((v) => v.station === p.id);
+const onlyShots = (p) => p.photos?.length && !shortsAt(S.map, p).length && !viewsAt(S.map, p).length;
 
 // ------------------------------ player ------------------------------------
 

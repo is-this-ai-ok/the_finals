@@ -8,7 +8,7 @@
 // shorts/tiktok_uploads.csv and each Short's spec), but only publishes what a
 // visitor needs: spawns, vaults and Cashout Stations with their screenshots, the Shorts,
 // the creators' tagged matches, and the station views (screenshots from a creator's Cashout
-// Defend that show where the station is, placed where the creator was, from the user's review
+// Defend or Attack that show where the station is, placed where the creator was, from the user's review
 // notes: "player location x 997, y 3631 facing south"). Drills, notes, enemy icons and Claude's station
 // predictions stay in the tool.
 // Channel links and the promo slot are set in site/site.json.
@@ -78,12 +78,55 @@ function publishTime(date, time) {
   return new Date(Date.UTC(+date.slice(0, 4), month - 1, +date.slice(8, 10), h + offset, Number(m[2])));
 }
 
+// The app's grid coordinates (the cursor readout: (0,0) south-west, y up, after the
+// north rotation) -> image px, as gridToImage in app/public/app.js.
+function gridToImage(m, gx, gy) {
+  const rad = (m.rotation * Math.PI) / 180, cos = Math.cos(rad), sin = Math.sin(rad);
+  const ac = Math.abs(cos) < 1e-9 ? 0 : Math.abs(cos), as = Math.abs(sin) < 1e-9 ? 0 : Math.abs(sin);
+  const W = m.width, H = m.height, gridW = W * ac + H * as, gridH = W * as + H * ac;
+  const x = gx - gridW / 2, y = gridH / 2 - gy;
+  return { x: x * cos + y * sin + W / 2, y: -x * sin + y * cos + H / 2 };
+}
+// "facing north east" / "looking south" / "facing north slight west" -> a bearing (0 = north), or null.
+// A cone aimed in the app adds the exact bearing: "facing south slight east (165°)".
+const BEARING = { north: [0, 1], south: [0, -1], east: [1, 0], west: [-1, 0], souh: [0, -1] };
+function facingOf(text) {
+  const m = /(?:facing|looking)\s+((?:(?:north|south|souh|east|west|slight(?:ly)?|-)\s*)+)(?:\(\s*(\d+)\s*°\s*\))?/i.exec(text || '');
+  if (!m) return null;
+  if (m[2] != null) return { deg: +m[2] % 360, text: m[1].trim() };
+  let dx = 0, dy = 0, k = 1;
+  for (const w of m[1].toLowerCase().split(/[\s-]+/).filter(Boolean)) {
+    if (w.startsWith('slight')) k = 0.4;
+    else if (BEARING[w]) dx += BEARING[w][0] * k, dy += BEARING[w][1] * k, k = 1;
+  }
+  if (!dx && !dy) return null;
+  return { deg: Math.round(((Math.atan2(dx, dy) * 180) / Math.PI + 360) % 360), text: m[1].trim().replace(/souh/i, 'south') };
+}
+// The player's positions in a review note, each with the facing near it. A note also gives
+// landmarks' positions ("the urn … is x 3998, y 2238"): only a position in a sentence about the
+// player (or "possible location") counts. The facing is the first one after the position, up to
+// the next position, else the last one before it in the same stretch.
+function playerPositions(note) {
+  const all = [...note.matchAll(/\bx\s*(-?\d+(?:\.\d+)?)\s*,?\s*y\s*(-?\d+(?:\.\d+)?)/gi)];
+  return all.flatMap((f, i) => {
+    const sentence = note.slice(0, f.index).split(/\.\s|\n/).pop();
+    if (!/player|position|possible location/i.test(sentence)) return [];
+    const after = note.slice(f.index + f[0].length, all[i + 1]?.index);
+    const before = note.slice(all[i - 1] ? all[i - 1].index + all[i - 1][0].length : 0, f.index);
+    const lastBefore = [...before.matchAll(/(?:facing|looking)\s+\w+(?:\s+(?:north|south|east|west|slight(?:ly)?))*/gi)].pop()?.[0];
+    return [{ gx: +f[1], gy: +f[2], facing: facingOf(after) || facingOf(lastBefore) }];
+  });
+}
+
 // Screenshots on VOD timestamps linked to a spawn, vault or station ("Round 1 Spawn").
-// A Cashout Defend's are left out: they're the station views' (below).
+// A reviewed Cashout Defend's or Attack's are left out when its note gives the player's
+// position: they're the station views' (below).
+const VIEW_TAGS = { cashout_defend: 'defend', cashout_attack: 'attack' };
 const linkedShots = new Map();
 for (const v of Object.values(data.vods || {})) {
   for (const x of v.timestamps || []) {
-    if (!x.photos?.length || !x.link || x.link.child || x.tag === 'cashout_defend') continue;
+    if (!x.photos?.length || !x.link || x.link.child) continue;
+    if (VIEW_TAGS[x.tag] && x.howFound?.note && playerPositions(x.howFound.note).length) continue;
     if (!linkedShots.has(x.link.poi)) linkedShots.set(x.link.poi, []);
     linkedShots.get(x.link.poi).push(...x.photos);
   }
@@ -147,46 +190,6 @@ const maps = Object.entries(data.maps)
   .sort((a, b) => a.name.localeCompare(b.name));
 const poiIndex = new Map(maps.flatMap((m) => m.pois.map((p) => [p.id, { map: m, poi: p }])));
 
-// The app's grid coordinates (the cursor readout: (0,0) south-west, y up, after the
-// north rotation) -> image px, as gridToImage in app/public/app.js.
-function gridToImage(m, gx, gy) {
-  const rad = (m.rotation * Math.PI) / 180, cos = Math.cos(rad), sin = Math.sin(rad);
-  const ac = Math.abs(cos) < 1e-9 ? 0 : Math.abs(cos), as = Math.abs(sin) < 1e-9 ? 0 : Math.abs(sin);
-  const W = m.width, H = m.height, gridW = W * ac + H * as, gridH = W * as + H * ac;
-  const x = gx - gridW / 2, y = gridH / 2 - gy;
-  return { x: x * cos + y * sin + W / 2, y: -x * sin + y * cos + H / 2 };
-}
-// "facing north east" / "looking south" / "facing north slight west" -> a bearing (0 = north), or null.
-// A cone aimed in the app adds the exact bearing: "facing south slight east (165°)".
-const BEARING = { north: [0, 1], south: [0, -1], east: [1, 0], west: [-1, 0], souh: [0, -1] };
-function facingOf(text) {
-  const m = /(?:facing|looking)\s+((?:(?:north|south|souh|east|west|slight(?:ly)?|-)\s*)+)(?:\(\s*(\d+)\s*°\s*\))?/i.exec(text || '');
-  if (!m) return null;
-  if (m[2] != null) return { deg: +m[2] % 360, text: m[1].trim() };
-  let dx = 0, dy = 0, k = 1;
-  for (const w of m[1].toLowerCase().split(/[\s-]+/).filter(Boolean)) {
-    if (w.startsWith('slight')) k = 0.4;
-    else if (BEARING[w]) dx += BEARING[w][0] * k, dy += BEARING[w][1] * k, k = 1;
-  }
-  if (!dx && !dy) return null;
-  return { deg: Math.round(((Math.atan2(dx, dy) * 180) / Math.PI + 360) % 360), text: m[1].trim().replace(/souh/i, 'south') };
-}
-// The player's positions in a review note, each with the facing near it. A note also gives
-// landmarks' positions ("the urn … is x 3998, y 2238"): only a position in a sentence about the
-// player (or "possible location") counts. The facing is the first one after the position, up to
-// the next position, else the last one before it in the same stretch.
-function playerPositions(note) {
-  const all = [...note.matchAll(/\bx\s*(-?\d+(?:\.\d+)?)\s*,?\s*y\s*(-?\d+(?:\.\d+)?)/gi)];
-  return all.flatMap((f, i) => {
-    const sentence = note.slice(0, f.index).split(/\.\s|\n/).pop();
-    if (!/player|position|possible location/i.test(sentence)) return [];
-    const after = note.slice(f.index + f[0].length, all[i + 1]?.index);
-    const before = note.slice(all[i - 1] ? all[i - 1].index + all[i - 1][0].length : 0, f.index);
-    const lastBefore = [...before.matchAll(/(?:facing|looking)\s+\w+(?:\s+(?:north|south|east|west|slight(?:ly)?))*/gi)].pop()?.[0];
-    return [{ gx: +f[1], gy: +f[2], facing: facingOf(after) || facingOf(lastBefore) }];
-  });
-}
-
 // ------- Shorts: a row in youtube_uploads.csv whose publish time has passed. Its spec's
 // highlighted station (`hilite`) puts it on the map; the spawns it shows are linked too.
 const now = new Date();
@@ -241,10 +244,10 @@ for (const [key, v] of Object.entries(data.vods || {})) {
     used = true;
   });
   for (const x of ts) {
-    // A Cashout Defend the user reviewed: each "x …, y …" in the note is where the creator
-    // was, with the facing after it; the screenshots go to the positions in order.
+    // A Cashout Defend or Attack the user reviewed: each "x …, y …" in the note is where the
+    // creator was, with the facing after it; the screenshots go to the positions in order.
     const note = x.howFound?.note;
-    if (x.tag !== 'cashout_defend' || !note || !x.photos?.length) continue;
+    if (!VIEW_TAGS[x.tag] || !note || !x.photos?.length) continue;
     const start = ts.filter((y) => isStart(y) && y.t <= x.t).pop();
     const mapId = (x.link && !x.link.child && x.link.map) || x.map || start?.map;
     const map = maps.find((m) => m.id === mapId);
@@ -257,7 +260,7 @@ for (const [key, v] of Object.entries(data.vods || {})) {
       const photo = x.photos[Math.min(i, x.photos.length - 1)];
       photos.add(photo);
       views.push({
-        id: `v${x.id}${found.length > 1 ? '-' + i : ''}`, map: map.id, x: Math.round(at.x), y: Math.round(at.y),
+        id: `v${x.id}${found.length > 1 ? '-' + i : ''}`, side: VIEW_TAGS[x.tag], map: map.id, x: Math.round(at.x), y: Math.round(at.y),
         deg: facing?.deg ?? null, facing: facing?.text || null, photo, vod: key,
         t: Math.floor(x.howFound.moments?.[i] ?? x.howFound.moments?.[0] ?? x.t), station,
         kit: start?.match ? [start.match.class, start.match.specialization, start.match.weapon].filter(Boolean) : [],

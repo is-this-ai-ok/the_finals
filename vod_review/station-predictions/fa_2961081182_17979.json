@@ -1,0 +1,36 @@
+[
+  {
+    "t": 18051,
+    "station": "18",
+    "runner_up": "none",
+    "at": [1100, 2235],
+    "player": {
+      "t": "5:01:03",
+      "x": 950,
+      "y": 2130,
+      "facing": "E (88)",
+      "zone": "Sector 4 (east, north rim of the central pit)",
+      "anchor": "Sector 4's central pit jump pad (user: pit with concentric blue curved railings and a pad at its bottom [you: Perzzon 4:03:52]; pad spot ~(757, 2074) from the map image [mine]); stood beside it at 5:00:58, then launched onto the pit's upper north walkway: spot after the launch assumed, +-30 m",
+      "anchor_kind": "assumed",
+      "independent_checks": []
+    },
+    "why": "Scale: script 16.4, map.md 16.4; used 16.4. Final, Team Started Cashout 5:00:51 -> Complete 5:02:51 (120 s), nothing linked. The pop-up is teammate CleverClash (carrier, vault diamond 1, $25000) plugging in at A: 5:00:51 'CASHOUT $25000' A 34m right on his 34m label (heading ~218, A ~+17 deg = ~236). Zone by look: Sector 4. 5:00:54 a big 'SECTOR 4' sign (purple 4) on the wall beside us in a white/blue ISEUL-T room (heading ~229, A 22m pinned top = distance only); 5:00:58 on the floor beside a THE FINALS jump pad under concentric blue curved tiers = Sector 4's central pit [you: Perzzon 4:03:52 photo], A 22m pinned top; 5:01:03 after the pad launch, on an upper walkway with the pit's blue railings on the right, facing 88: 'CASHOUT $25000' A 14m on screen ahead-left and below (~54); 5:01:05 facing ~90 with another 'SECTOR 4' sign on the wall ahead-left, A 14m bottom band left (behind-left). Before that (5:00:46-48) we came down between an orange HOLTOW building and a teal/blue one (Sector 1 / Sector 4 border). Teleport scan: perzzon was revived ~5:00:15; no Gateway; the pad launch at ~5:00:59-01:02 re-placed (5:01:03 used, mid-launch 5:01:02 skipped). Checks: from the pad, S18 is 26 m at 69 vs 22m read (PASS, pinned, distance only); S1 28 m (PASS distance, but from the north walkway S1 is W-NW, the 14m reading is NE: FAIL bearing), S4 33 m / S6 35 m vs 22m (FAIL, the HUD reads long not short). From the north-rim spot the 14m at ~54 (ground ~11 m, it's below) lands at (1100, 2235), ~4 m from S18 (1158, 2225); user's S18 view is the same geometry (from (849, 2072) facing E, S18 marker on the left, 18 m). S18's [mine] entry also has 'reached by the pit's jump pad, then east' and a SECTOR 4 sign a few metres east. Perzzon never came within 10 m of the box (12-45 m all Defend, mostly Sector 4 rooms; 5:01:12 an orange '3' seen through a window). Runner-up 'none' on the pit's north rim (the spot rests on an assumed post-launch position). Guess."
+  },
+  {
+    "t": 18260,
+    "station": "2",
+    "runner_up": "13",
+    "at": [2001, 4697],
+    "player": {
+      "t": "5:04:34",
+      "x": 1900,
+      "y": 3540,
+      "facing": "N (~327-347)",
+      "zone": "Sector 5 (north side, behind the north jump pad)",
+      "anchor": "re-found user photo view: Sector 5's north jump pad (1906, 3632), facing N at the blue glass block with the ELIMINATION STREAK screen and a window grid [you: Perzzon 1:07:50; photo 2940202040_010750]; same facing, the pad's chevrons and the glass block in the foreground; perzzon ~6 m behind / above the pad",
+      "anchor_kind": "confirmed",
+      "independent_checks": []
+    },
+    "why": "Scale: script 16.4, map.md 16.4; used 16.4. Final, second cashout: Team Started Cashout 5:04:20 -> Complete 5:06:20 (120 s, scoreboard), nothing linked. Teammate TrendyToken (carrier, vault diamond 2, $25000) plugged in at B: 5:04:14 'CASHOUT' B 100m ahead (~352) with Trendy 24 m ahead; 5:04:17 B ahead-right (~13) with Trendy's label 66m on it. Route: from Sector 2's ENGIMO halls (5:03:56-04:02), a chevron pad by an ELIMINATION STREAK board (5:04:06), a 'SECTOR 5' sign right beside us (5:04:08), blue ISEUL-T rooms. Placing frame: 5:04:33-34 (round clock 9:05-9:04), the user's pad view re-found (ELIMINATION STREAK 6 screen, window grid, pad chevrons below); compass at 5:04:33 ~327 (5:04:34 has no compass digits), B 'CASHOUT' 71m right of centre (+47 deg / +28 deg in the two frames: over 25 deg from centre, side only; FOV not measured). Distance decides (S2 and S13 are 11 deg apart from here): S2 71.6 m from the spot (PASS, 1 %), S13 57 m (FAIL, the reading 24 % long), S9 60 m at 323 (FAIL, wrong side). Same as the user's 69 m from the pad = S2 (5 % long; S13 33 %). Later perzzon took the pad into Sector 6 (indoor 'SECTOR 6' sign under the glass ceiling by an ELIMINATION STREAK LED, 5:04:39-41) and stayed 9-15 m from B (5:04:42 B 12m ahead-left on a blue floor with white circle lines, heading ~92; 5:04:44 B 14m up a blue stairwell), never <= 5 m, so those can't split S2 / S13 (S13's [mine] entry has a blue stairwell). Prior S2 3 of 4 at the pair. `at` on the 71 m arc at ~5 (bearing side only). Runner-up S13. Likely."
+  }
+]

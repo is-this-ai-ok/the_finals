@@ -165,7 +165,7 @@ Recall, per VOD or for every VOD:
    them when their Defend is unlinked.
 2. **`attack.py todo KEY [MAP]`**: what's left, each with its attempts and spawns; "waits for the
    … Defend" ones come from the chain once that Defend is reviewed, so predict only "no chain".
-3. **Rounds of 4 matches on one map** (the user, 2026-12-18; Defends: 3): one `attack-predictor` agent per match
+3. **Rounds of 3–4 matches on one map** (the user: 4 on 2026-12-18, 3 on 2026-12-19; Defends: 3): one `attack-predictor` agent per match
    (`vod_review/attack-predictions/r<round>_<vod id>_<start>.json` and `…_spawns.json`), then
    `attack.py apply KEY FILE` and `spawn.py apply KEY FILE_spawns`.
 
@@ -187,6 +187,7 @@ the same as Defends (the station's entry, Mistakes, the predictor's steps in
 
 | 2026-12-18 | 4 VODs, Las Vegas (r2: attack-predictor, 4 matches) | 20 Attacks (18 real), 10 spawns | stations 15 of 18, spawns 8 of 10 | 2 misses had the right runner-up, 1 at a new icon (S22); 2 not attacks; both spawn misses: sp28 new icon, a spawn not the Attack's (vault first). likely 10/13, zone only 3/3, guess 2/2 |
 | 2026-12-18 | 4 VODs, SYS-HORIZON (r3) | 13 Attacks (11 real), 6 spawns | stations 10 of 11, not-attack flags 2 of 2, spawns 3 of 6 | miss: "sure" from the steal chain, a new icon S15 27 m from the Defend's S9 (that link was wrong: moved to S15); spawn misses: new sp33 (fit 9 m off) ×2, sp8→sp10 on a vault run. likely 5/5, zone only 4/4, sure 1/2 |
+| 2026-12-19 | 4 VODs, Fangwai City (r4) | 22 Attacks (19 real), 10 spawns | stations 12 of 19 (13 with the runner-up), not-attack flags 2 of 3 (1 missed), spawns 1 of 10 (2 with the runner-up) | the scale: 10.9 u/m vs 13–15 on long readings FAILed the right answer in S8 (commit 3:02:12) and the S16 spawn fit, and in ~7 spawns (new sp24/25/26, sp6); 2 "sure" on S29 from the steal's Defend, linked S2 (asked); our box being stolen + going back = an Attack. sure 2/4, likely 2/4, zone only 2/2 |
 
 ## Score log
 

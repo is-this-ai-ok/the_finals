@@ -21,7 +21,11 @@ Per match, in this order:
 1. **Read the match as text:**
    `python3 .claude/skills/tag-vod/scripts/ocr-scan.py VIDEO FROM TO SCRATCH/<id>.tsv`, with
    FROM/TO from structure.json. A 12-minute range takes about 90 s; split anything over about
-   20 min into two calls.
+   20 min into two calls. Write FROM and TO out as separate arguments: the shell is zsh, which
+   doesn't word-split `$var`, so a loop over "T6F 13250 13775" passes one argument and every scan
+   fails (2026-12-18: six taggers then hung for an hour retrying). Use `bash script.sh` for loops.
+   Never run `rm` (it waits on a permission prompt a background agent can't answer, and the
+   agent hangs); write to new file names instead.
 2. **Read the scoreboard:**
    `python3 .claude/skills/tag-vod/scripts/scoreboard.py VIDEO SCRATCH/<id>.tsv FROM TO SCRATCH/<id>.sb`
    (about 10 s per 10 min). Don't pipe its output through `head`: that stops it.

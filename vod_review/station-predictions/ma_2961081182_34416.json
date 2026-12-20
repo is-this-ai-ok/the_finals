@@ -1,0 +1,64 @@
+[
+ {
+  "t": 34503,
+  "station": "1",
+  "runner_up": "3",
+  "at": [
+   1150,
+   1165
+  ],
+  "player": {
+   "t": "9:35:20",
+   "x": 1166,
+   "y": 1713,
+   "facing": "S (~177)",
+   "zone": "Hotels (north, south of Royal Plaza)",
+   "anchor": "balcony of a yellow building south of the Royal Plaza ring: at 9:35:15 facing ~9 deg the ring and the curved MONACO walls are below ahead-left, the user's S20 view (1166, 1713 facing N, LED wall left) [you: Perzzon 6:51:06]; same side and facing, but no two matching foreground features checked",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Already at the box: 9:35:03 CASHOUT STARTED with A 5 m, on the concrete floor of a yellow-walled container high up (yellow parapet, arena stands beyond, facing ~20); at 9:34:58 the yellow container hangs on cables ahead, A 23 m: a suspended structure. Zone: 9:34:53 a balcony over a garden with a round gazebo + Christmas tree (Hotels has the Season 12 gazebo east of S20 [mine]); 9:35:05-06 dropped off it to the ground facing ~345 with a long yellow MONACO wall on the left and a green-doored cream house ahead (the same drop view as Perzzon 4:50:12 at S1, linked); 9:35:15 facing ~9 deg the Royal Plaza ring is below ahead-left, and 9:35:20-28 facing ~177-180 the A container (CASHOUT $25000) hangs ahead, ~46-59 m (digits partly behind a teammate label), city lights / the bay far below beyond it (S1's 'facing south, the ocean' [you: Mato 0:31:16]). So the box hangs SOUTH of a building that overlooks the ring from the south: Hotels, not Royal Plaza. S1 (946, 1084) is the only suspended icon there: from the assumed balcony (1166, 1713) it is 62 m at 201 deg vs the reading ~50-59 m at ~180 (PASS on distance, bearing ~20 deg off: marginal). S3 (1003, 2532) lies north of the ring, i.e. behind the player at 9:35:20: FAIL by direction (and the ring was ahead when facing N). at = 50 m x 11 u/m along 182 from the assumed balcony, 21 m from S1. Scale: script 11.0, map.md ~10 (short refs); used 11. Runner-up S3 (Royal Plaza suspended; its user photo also shows a hanging container over a curved MONACO wall). likely"
+ },
+ {
+  "t": 34741,
+  "station": "1",
+  "runner_up": "3",
+  "at": [
+   1100,
+   1150
+  ],
+  "at_from": "worked back from the shared ground view",
+  "player": {
+   "t": "9:38:51",
+   "x": 1100,
+   "y": 1250,
+   "facing": "NW (~325)",
+   "zone": "Hotels (under the suspended container)",
+   "anchor": "ground under the hanging container: stone retaining wall, yellow MONACO wall beyond, a yellow lamp pole, snow path; the same view as 9:35:55 during Defend 1 (facing ~307) [mine]",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "New cashout (marker C; start 34741, stolen 34763, Complete 34861 = +120 s Final). Route: 9:38:31-36 inside the Cathedral (Gateway at a stained-glass window), 9:38:41-46 on roofs facing ~312 with a hanging yellow container ahead (CASHOUT marker), 9:38:51 on the ground facing ~325: stone retaining wall, the yellow MONACO wall beyond, yellow lamp pole, C 12 m overhead in a hanging container; 9:38:54 C 18 m, climbing the yellow rigging; 9:39:01 CASHOUT STARTED, C 2 m inside a container room (FINALS logo crate, window), facing ~100; 9:39:16 facing ~188 on the concrete deck, C 6 m, other hanging containers and the giant MONACO letters ahead. The ground view at 9:38:51 matches Defend 1's 9:35:55 view (same stone wall, MONACO wall and lamp pole, facing ~307 vs ~325), and the Gateway trip from the Cathedral fits a gateway left there in Defend 1, so it's the same container as Defend 1 from these frames, not copied from that prediction; but that one isn't linked either: this rests on the same S1 reading (chained). No independent placed frame. Runner-up S3 (Mato's S3 photo: a container over a curved MONACO wall + lamp post looks alike). guess"
+ },
+ {
+  "t": 34789,
+  "station": "1",
+  "runner_up": "3",
+  "at": [
+   1100,
+   1150
+  ],
+  "at_from": "worked back from the shared ground view",
+  "player": {
+   "t": "9:39:49",
+   "x": 1100,
+   "y": 1250,
+   "facing": "?",
+   "zone": "Hotels (under the suspended container)",
+   "anchor": "same cashout as the 34741 Defend (stolen 34763, stole back 34789, Complete 34861 = 34741 + 120); ground by the MONACO wall below the container [mine]",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Same cashout as the 9:39:01 Defend (Team Started 34741, our steal back 34789, Complete 34861 = 34741 + 120 s, Final), so the same station, whatever it is; that Defend isn't linked, so this one is only as good as its S1 guess. 9:39:49 TEAM STOLE A CASHOUT on the ground with the MONACO wall ahead-right and C 10 m; 9:39:52 inside a container room, C 2 m. Runner-up S3. guess (sure that it's the same station as 9:39:01)"
+ }
+]

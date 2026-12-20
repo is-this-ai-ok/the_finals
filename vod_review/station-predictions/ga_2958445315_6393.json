@@ -1,0 +1,43 @@
+[
+ {
+  "t": 6749,
+  "station": "10",
+  "runner_up": "11",
+  "at": [
+   3210,
+   730
+  ],
+  "player": {
+   "t": "1:51:49 (6709, clock 4:12)",
+   "x": 3420,
+   "y": 690,
+   "facing": "W (270)",
+   "zone": "Nova Villas (east building)",
+   "anchor": "outside wooden deck of a wood-slat/stone villa, the box 24 m dead ahead W; spot assumed (no user spot re-found); the east building chosen because C at 177-190 m W only lands on the map (Astral Port south) from it",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "No event of this cashout is linked (steal at 6749 after our Attack 6640; Complete 6816 = start 6686 + 130). Zone by look: wood-and-stone modern villa, wood decks, vertical wood slats, stone wall, an orange 'THE FINALS' wall (6719), a striped umbrella below the roof deck (6750): Nova Villas [you: zone table]. Readings, our marker B 'CASHOUT $12000' (scoreboard: us +$12,000): 6709 B 24 m ahead, facing 270, on the deck outside; 6724 the box visible ~8 m in a room with orange carpet, a black wall with yellow spiral rings and a stone pillar; 6739 B 8 m ahead-right, facing N, in the same villa; 6752 B 16 m at ~258 (facing ~265, upstairs). The other cashout C 'CASHOUT $12000' 190 m at ~287 (6709), 180 m right (6719), 177 m at ~275-283 (6752). Which building: from S10 (3232,666) C lands at ~(1840,1170), about 12 m from S16 and close to S8 / S19 (PASS for a station in Astral Port's south); from the west building (S3 / S11) or S5 the same reading lands at x ~800-1250, on the lawn west of Astral Port where nothing is (FAIL). The room fits S10's entry (orange carpet, stone wall, circle wall art) [mine]; S11's room is similar (map.md says the spiral picture fits both), so S11 is the runner-up. at is the B reading from 6709 with C taken at S16 (a chained estimate, about +/-25 m), about 12 m from S10. Likely."
+ },
+ {
+  "t": 6872,
+  "station": "7",
+  "runner_up": "14",
+  "at": [
+   2883,
+   3104
+  ],
+  "at_from": "icon",
+  "player": {
+   "t": "1:54:17 (6857, clock 1:45)",
+   "x": 2780,
+   "y": 3110,
+   "facing": "E (96)",
+   "zone": "Cosmo Physique (north part, by the tennis courts)",
+   "anchor": "none placed: no user spot or confirmed landmark in view; the tennis-court walkway at 6893 (court fence on the left, facing ~80) puts the room within ~15-25 m of Cosmo Physique's north edge; x, y is a rough spot 12 m W of the picked icon (the box 12 m ahead E at 6857), worked back from the icon",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "No event of this cashout is linked (steal at 6872 ending our Attack 6830 on the $18,000 box; Complete at round end 6955). Zone by look: teal pillars and walls, wood floor, dark wood-slat ceiling with oval light panels, orange glass doors, an orange-floored curved room with oval openings on the way in (6832), and at 6893 (21 s after the start) a walkway along a tennis court (fence on the left, facing ~80) with a teal mural wall on the right: tennis courts right to the N = Cosmo Physique [you: zone table]. Our marker D 'CASHOUT $18000' (scoreboard: us +$18,000): 6837 19 m at ~82 (facing 49); 6842 30 m at ~116 (facing 125); 6857 12 m at ~80, the box seen ahead (facing 96); 6866-6873 9-10 m at the bottom band (behind or below); 6888 8 m ahead below through the broken floor (we were upstairs). Vault 6 17-19 m from the room and from the court walkway, so the box is within ~25 m of the courts: S7 (2883,3104) or S14 (3400,3219); S23 / S15 are farther south. The room matches the S7 room from Appoh 4:36:23 / carnifex 6:16:17 (wood-slat ceiling, oval light panels, teal walls, wooden pillars) [mine, but both Defends were S7]. A side check: the grey A marker read 157-172 m at ~116-126 all through; from S7 that reaches north Orbit Homes (S13 / S17 / S1, 145-171 m at 116-122), from S14 it points off past the east houses (S1 145 m at 137, 15 deg off). A isn't linked, so it only leans to S7. No player spot placed, so at is the icon. Zone only."
+ }
+]

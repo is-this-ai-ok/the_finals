@@ -1,0 +1,85 @@
+[
+ {
+  "t": 14896,
+  "station": "10",
+  "runner_up": "18",
+  "at": [
+   501,
+   2013
+  ],
+  "at_from": "icon",
+  "player": {
+   "t": "4:08:03",
+   "x": 542,
+   "y": 1751,
+   "facing": "NNE (30°)",
+   "zone": "Argon District",
+   "anchor": "yellow block with POP POUR PERFORM lettering beside the box (assumed: the print repeats all over Argon); x, y worked back from S10",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Our steal (BoldGunner) of another team's cashout; started 14876 by them, Complete 15006 = +130 s. Approach: a dark OZE hall (4:07:51), a launch 14880-14883 (A 65 m -> 18 m in 3 s, so only later frames used). 4:08:03 (clock 8:49), facing ~30°: 'CASHOUT $8000 A 18m' on screen ~39° left (bearing ~351°), the blue steal dome beside a yellow block lettered POP POUR PERFORM, black louvred fence. Through the Defend (to 4:09:46) A stays 16-25 m away while we hold yellow roofs with black lanes (Argon, user zone tell): a 'PRESENTED BY OZE' wall sign to the E with Glamor's MINIMIZE RISK / Alla acia tower beyond, a huge black OZE roof print with a jump pad on its O (4:09:26, facing ~347°; the map image's OZE print is at x 440-764, y 1900-2104, right by S10), palms and a white boundary hotel to the WSW (4:09:16). Matches S10's user photo area (commit 2:36:23: POP POUR PERFORM yellow blocks next to the OZE PRESENTED BY print, Argon NW). Cross-checks: most later A readings are edge-pinned or bottom-band (behind), only a side; at 4:09:26 A 18 m pinned left fits S10 from ~(760, 1950) (S10 18 m at 284°) but that spot puts the print underfoot, not ahead: FAIL-ish, so the box may sit SW of the print (runner-up S18, Argon SW, black louvred container block in its entry). No user-confirmed tell in view, POP POUR and OZE both repeat: guess."
+ },
+ {
+  "t": 15043,
+  "station": "21",
+  "runner_up": "6",
+  "at": [
+   2150,
+   3060
+  ],
+  "player": {
+   "t": "4:10:42",
+   "x": 1980,
+   "y": 2990,
+   "facing": "ENE (52°)",
+   "zone": "Fremont Street (canopy) by Eastwood's SW corner",
+   "anchor": "on the Fremont canopy mesh looking down at the white 3-storey building with red window ledges and its red-roof courtyard (S21's building, user photo Appoh 1:23:41, seen here from higher up)",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Vault opened in Argon (4:10:20), Gateway glass cubes 15026-15028, then 'CASHOUT!' on the Fremont canopy (4:10:30). 4:10:40 (clock 6:12) facing ~60°: marker 'C CASHOUT' 17 m ~8° right on the white red-ledged building; 4:10:42 facing ~52°: C 10 m ~25° right at a window a teammate climbs into; BoldGunner carries the vault box (yellow 3). TEAM STARTED CASHOUT ~4:10:45; 4:10:44 we enter a dark room through a doorway with the box 11 m. S21's user entry: inside the white-wall red-roof building, entered through a window from the canopy truss over the red-roof courtyard: matches. Runner-up S6 (canopy ledge 19 m SW) only as the neighbour; the box went inside, so S6 fits worse. Caveat: an unconfirmed note says the S21 look may repeat ~80 m E along Fremont's north side (not checked by any user answer). likely."
+ },
+ {
+  "t": 15239,
+  "station": "9",
+  "runner_up": "13",
+  "at": [
+   479,
+   3518
+  ],
+  "at_from": "icon",
+  "player": {
+   "t": "4:15:07",
+   "x": 325,
+   "y": 3136,
+   "facing": "N (~9°)",
+   "zone": "Zaraby District (west)",
+   "anchor": "grey striped roof with a skylight hole above the box; teal glowing fountain-wave wall with palms on the W side (the S9 user photo's look, commit 2:50:09, but not re-found from the same side); x, y worked back from S9 along the 4:15:07 reading (A 28 m at ~22°)",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Respawn 15189 in an Argon hall (SECTOR 1 sign, OZE / POP POUR, yellow lanes), jump pad 4:13:23, then teal ENGIMO courts and teal roofs (Zaraby, user tell) carrying a vault box. 4:13:59 (clock 2:54, CASHOUT STARTED +1000 = we plugged in), facing ~163°: box A right below us through a broken wall into a teal hall with white court lines and slot machines. 4:14:01 facing ~60°: A 5 m right, on a grey roof with dark stripes and a skylight hole, teal glass panels with silhouettes ahead. 4:15:07 (after our respawn), facing ~9°: 'CASHOUT $18000 A 28m' ~13° right (bearing ~22°), the teal glowing wave wall with palms on the left (W): the 'teal fountain wall with palms' of S9's user photo (grey roof, Zaraby W). S9's entries: below a grey solar-panel roof, box 4-5 m below through a hole in a teal roof. S13 is 11 m SE (indoors, carpet in its user entry, teal floors seen too): runner-up, can't be split by any placed reading. Player not placed on the grid (no confirmed anchor); at = icon. zone only."
+ },
+ {
+  "t": 15361,
+  "station": "9",
+  "runner_up": "13",
+  "at": [
+   479,
+   3518
+  ],
+  "at_from": "icon",
+  "player": {
+   "t": "4:16:01",
+   "x": 470,
+   "y": 3500,
+   "facing": "spectating Alib",
+   "zone": "Zaraby District (west)",
+   "anchor": "none: dead, spectating Alib at the box; x, y = near the S9 icon (rough)",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Same cashout as 15239 by timing: started 15239, stolen 15321, stolen back 15361, our wipe 15368 before 15239+130 = 15369 (scoreboard +$18,000 held). Not linked, so this is my own reading: 4:15:56-4:16:06 spectating Alib in the same teal ENGIMO slot hall / corridor with the box, ENGIMO lettering with Japanese-style characters on the walls. Same pick and runner-up as 15239; if 15239 is corrected, this one follows it. zone only."
+ }
+]

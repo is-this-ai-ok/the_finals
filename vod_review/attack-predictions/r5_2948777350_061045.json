@@ -1,0 +1,23 @@
+[
+ {"t": 22369, "station": "21", "runner_up": "22", "at": [3201, 1457], "at_from": "icon",
+  "target": "our own +$25,000 cashout (A), stolen by the pink team at 22369; the pink row reads $0 + $25,000 and A reads CASHOUT $25000",
+  "player": {"t": "6:13:33", "x": 3190, "y": 1480, "facing": "E", "zone": "Eden Dome (S rim, orange ring corridor)",
+             "anchor": "A $25000 9 m in the dome's orange corridor with the red maze floor, ~1 s before our Team Stole a Cashout (22415) whose Defend the user linked to S21 [you: carnifex 6:12:06 / 6:13:35]", "anchor_kind": "confirmed",
+             "independent_checks": []},
+  "attempts": [{"t": "6:12:49", "spawn_t": null, "ends": "our steal", "saw_box": true}],
+  "why": "Both chain rules from user-linked Defends: the Attack starts as our S21 Defend (22326, linked S21) is stolen, and ends in our Team Stole a Cashout at 22415 whose Defend is linked S21 too (Complete 22447 = 22326 + 121 s, the same cashout). Frames: 6:12:49 the creator dead, spectating SnappyRiddle on the dome's white/orange roof edge, A CASHOUT $25000 40 m below-right; individual respawn ~6:13:10 in the dome's palm rotunda (green walkway); 6:13:19 facing S in the orange ring corridor, A 13 m (the box under a teammate's dome shield); 6:13:33 A 19 m on screen-left then 6:13:35 A CASHOUT $25000 9 m, the red maze floor, palms and curved white walls: the S21 entry's corridor. Box in view at ~9 m right at the steal. Scale: answers 8.8 u/m (no refs); not calibrated here (the only placed reading is 9 m, too short), and no candidate rests on a long reading. Runner-up S22 (SE rim, 37 m). Sure."},
+ {"t": 22642, "station": "7", "runner_up": "23", "at": [2883, 3104], "at_from": "icon",
+  "target": "our own cashout B ($25,000), stolen at 22642: the pink row reads $0 + $25,000 (ours banked $25,000), B reads CASHOUT $25000; the only active cashout",
+  "player": {"t": "6:17:27", "x": 2830, "y": 2750, "facing": "N (352)", "zone": "Cosmo Physique (teal / wood-slat rooms)",
+             "anchor": "worked back from S7 (the Defend's link) along B's reading: B 41 m at ~9 deg; not placed from a landmark", "anchor_kind": "assumed",
+             "independent_checks": []},
+  "attempts": [{"t": "6:17:22", "spawn_t": null, "ends": "the Attack's end (our team wipe at 22670)", "saw_box": false}],
+  "why": "After steal: the Defend 22577 (marker B, 9 m at its start in a dark wood-slat room) is linked by the user to S7, and B keeps its letter and amount ($25000) through the steal, so the thief's box is still at S7. Frames: 6:17:07-6:17:17 the creator downed in a teal room with a wood-slat ceiling and oval light, B 33 m (our row still + $25,000); 6:17:22 revived; 6:17:27 facing ~352, B CASHOUT $25000 41 m ahead slightly right (~9 deg) past a teammate's dome shield; 6:17:32 facing ~62, B 36 m upper-left (~39 deg); 6:17:37 the creator down again, 6:17:44 spectating perzzonTTV in a white room with an orange floor and slatted wall, B 36 m behind-left; team wipe 6:17:50. We never got closer than ~33 m, so the box is not placed: the station rests on the user's Defend link alone. Our spot ~40 m SSW of S7 at 8.8 u/m (~(2830, 2750)), in the same teal / wood-slat room style the map flags as repeating (S7, S18, S23), so the room doesn't place us. Scale: answers 8.8 u/m; not calibrated (no confirmed spot with a long reading in this match); no candidate FAILed on scale. Runner-up S23 (~50 m ESE of S7, same room style) in case the Defend's S7 link is a neighbour. Likely."},
+ {"t": 22877, "station": "none", "not_attack": true, "runner_up": "11", "at": [2416, 575], "at_from": "icon",
+  "target": "our S11 cashout (+$25,000), stolen by the pink team at 22877",
+  "player": {"t": "6:21:17", "x": 2420, "y": 620, "facing": "-", "zone": "Nova Villas (free camera)",
+             "anchor": "free camera after our team wipe at 22864", "anchor_kind": "assumed",
+             "independent_checks": []},
+  "attempts": [{"t": "6:21:17", "spawn_t": null, "ends": "the Attack's end (8 s)", "saw_box": false}],
+  "why": "Not an attack: our team wiped at 22864 (6:21:04); 22866-22885 is all FREE CAMERA with TEAM RESPAWNING IN 22 ... 0 over the Nova Villas west building; the pink team stole our S11 box at 22877 (the scoreboard flips to pink 1st with $25,000 + $25,000). The tagged interval (8 s) is the scoreboard bar during our respawn countdown; the respawn is at 22888 and the match finishes at 22896 (we never reach the box: 6:21:31 we're on the ground with D 45 m off). If the user counts it, it's S11 (the stolen box; the 22776 Defend is linked S11). Scale not used."}
+]

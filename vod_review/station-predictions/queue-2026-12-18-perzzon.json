@@ -1,0 +1,573 @@
+[
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Las Vegas",
+"variant": "Sandstorm",
+"round": "Round 1",
+"start": 5374,
+"defends": [
+5426,
+5620,
+5784
+],
+"out": "vod_review/station-predictions/va_2961081182_5374.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Las Vegas",
+"variant": "Standard Issue",
+"round": "Round 2",
+"start": 6000,
+"defends": [
+6037,
+6199,
+6380
+],
+"out": "vod_review/station-predictions/va_2961081182_6000.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Las Vegas",
+"variant": "Standard Issue",
+"round": "Final",
+"start": 6679,
+"defends": [
+6750,
+6944
+],
+"out": "vod_review/station-predictions/va_2961081182_6679.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Fangwai City",
+"variant": "Standard Issue",
+"round": "Round 1",
+"start": 7688,
+"defends": [
+7761,
+7966,
+8126
+],
+"out": "vod_review/station-predictions/wa_2961081182_7688.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Fangwai City",
+"variant": "Standard Issue",
+"round": "Round 2",
+"start": 8375,
+"defends": [
+8427,
+8538,
+8654,
+8834
+],
+"out": "vod_review/station-predictions/wa_2961081182_8375.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Fangwai City",
+"variant": "Standard Issue",
+"round": "Final",
+"start": 9044,
+"defends": [
+9105,
+9414
+],
+"out": "vod_review/station-predictions/wa_2961081182_9044.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Seoul",
+"variant": "Under Construction",
+"round": "Round 1",
+"start": 10200,
+"defends": [
+10237,
+10420,
+10487,
+10771
+],
+"out": "vod_review/station-predictions/sa_2961081182_10200.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Seoul",
+"variant": "Standard Issue",
+"round": "Round 2",
+"start": 10874,
+"defends": [
+10923,
+11117,
+11289
+],
+"out": "vod_review/station-predictions/sa_2961081182_10874.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Seoul",
+"variant": "Moving Platforms",
+"round": "Final",
+"start": 11566,
+"defends": [
+11619,
+11801
+],
+"out": "vod_review/station-predictions/sa_2961081182_11566.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Fortune Stadium",
+"variant": "Standard Issue",
+"round": "Round 1",
+"start": 12360,
+"defends": [
+12411,
+12646,
+12758
+],
+"out": "vod_review/station-predictions/fa_2961081182_12360.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Fortune Stadium",
+"variant": "Standard Issue",
+"round": "Round 2",
+"start": 13053,
+"defends": [
+13098,
+13257,
+13418
+],
+"out": "vod_review/station-predictions/fa_2961081182_13053.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Fortune Stadium",
+"variant": "Standard Issue",
+"round": "Final",
+"start": 13717,
+"defends": [
+13769,
+13948
+],
+"out": "vod_review/station-predictions/fa_2961081182_13717.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Kyoto",
+"variant": "Standard Issue",
+"round": "Round 1",
+"start": 14476,
+"defends": [
+14528,
+14709,
+14837,
+14884
+],
+"out": "vod_review/station-predictions/ya_2961081182_14476.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Kyoto",
+"variant": "Suspended Structures",
+"round": "Round 2",
+"start": 15212,
+"defends": [
+15273,
+15558,
+15635,
+15736
+],
+"out": "vod_review/station-predictions/ya_2961081182_15212.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Kyoto",
+"variant": "Moving Platforms",
+"round": "Final",
+"start": 15906,
+"defends": [
+15965,
+16222
+],
+"out": "vod_review/station-predictions/ya_2961081182_15906.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Fortune Stadium",
+"variant": "Standard Issue",
+"round": "Round 1",
+"start": 16676,
+"defends": [
+16727,
+16986,
+17103
+],
+"out": "vod_review/station-predictions/fa_2961081182_16676.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Fortune Stadium",
+"variant": "Standard Issue",
+"round": "Round 2",
+"start": 17349,
+"defends": [
+17408,
+17587,
+17757
+],
+"out": "vod_review/station-predictions/fa_2961081182_17349.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Fortune Stadium",
+"variant": "Standard Issue",
+"round": "Final",
+"start": 17979,
+"defends": [
+18051,
+18260
+],
+"out": "vod_review/station-predictions/fa_2961081182_17979.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Nozomi-Citadel",
+"variant": "Standard Issue",
+"round": "Round 1",
+"start": 18637,
+"defends": [
+18693,
+18889,
+19090,
+19149,
+19187
+],
+"out": "vod_review/station-predictions/na_2961081182_18637.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Nozomi-Citadel",
+"variant": "Standard Issue",
+"round": "Round 2",
+"start": 19318,
+"defends": [
+19391,
+19541,
+19712
+],
+"out": "vod_review/station-predictions/na_2961081182_19318.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Monaco",
+"variant": "Suspended Structures",
+"round": "Round 1",
+"start": 21323,
+"defends": [
+21394,
+21575
+],
+"out": "vod_review/station-predictions/ma_2961081182_21323.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Fortune Stadium",
+"variant": "Standard Issue",
+"round": "Round 1",
+"start": 22233,
+"defends": [
+22276,
+22437,
+22601,
+22692,
+22808
+],
+"out": "vod_review/station-predictions/fa_2961081182_22233.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Fortune Stadium",
+"variant": "Standard Issue",
+"round": "Round 2",
+"start": 22916,
+"defends": [
+22953,
+23123,
+23181,
+23329
+],
+"out": "vod_review/station-predictions/fa_2961081182_22916.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Fortune Stadium",
+"variant": "Standard Issue",
+"round": "Final",
+"start": 23602,
+"defends": [
+23659,
+23862
+],
+"out": "vod_review/station-predictions/fa_2961081182_23602.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "SYS-HORIZON",
+"variant": "Standard Issue",
+"round": "Round 1",
+"start": 24284,
+"defends": [
+24331,
+24551
+],
+"out": "vod_review/station-predictions/ha_2961081182_24284.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "SYS-HORIZON",
+"variant": "Standard Issue",
+"round": "Round 2",
+"start": 24938,
+"defends": [
+25062,
+25144,
+25318
+],
+"out": "vod_review/station-predictions/ha_2961081182_24938.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "SYS-HORIZON",
+"variant": "Standard Issue",
+"round": "Final",
+"start": 25560,
+"defends": [
+25612,
+25787,
+25890
+],
+"out": "vod_review/station-predictions/ha_2961081182_25560.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Kyoto",
+"variant": "Standard Issue",
+"round": "Round 1",
+"start": 26157,
+"defends": [
+26224,
+26318,
+26387,
+26646
+],
+"out": "vod_review/station-predictions/ya_2961081182_26157.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Kyoto",
+"variant": "Suspended Structures",
+"round": "Round 2",
+"start": 26866,
+"defends": [
+27063,
+27243
+],
+"out": "vod_review/station-predictions/ya_2961081182_26866.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Kyoto",
+"variant": "Suspended Structures",
+"round": "Final",
+"start": 27548,
+"defends": [
+27635,
+27983
+],
+"out": "vod_review/station-predictions/ya_2961081182_27548.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Monaco",
+"variant": "Standard Issue",
+"round": "Round 1",
+"start": 28742,
+"defends": [
+28769,
+29042,
+29122
+],
+"out": "vod_review/station-predictions/ma_2961081182_28742.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Monaco",
+"variant": "Standard Issue",
+"round": "Round 2",
+"start": 29401,
+"defends": [
+29478,
+29641
+],
+"out": "vod_review/station-predictions/ma_2961081182_29401.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Monaco",
+"variant": "Standard Issue",
+"round": "Final",
+"start": 29991,
+"defends": [
+30132
+],
+"out": "vod_review/station-predictions/ma_2961081182_29991.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Fangwai City",
+"variant": "Standard Issue",
+"round": "Round 1",
+"start": 30744,
+"defends": [
+30781,
+30952,
+31114
+],
+"out": "vod_review/station-predictions/wa_2961081182_30744.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Fangwai City",
+"variant": "Standard Issue",
+"round": "Round 2",
+"start": 31384,
+"defends": [
+31427,
+31598,
+31630,
+31773,
+31876
+],
+"out": "vod_review/station-predictions/wa_2961081182_31384.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Fangwai City",
+"variant": "Standard Issue",
+"round": "Final",
+"start": 32021,
+"defends": [
+32195,
+32412
+],
+"out": "vod_review/station-predictions/wa_2961081182_32021.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Monaco",
+"variant": "Suspended Structures",
+"round": "Round 1",
+"start": 32963,
+"defends": [
+33026,
+33316,
+33484
+],
+"out": "vod_review/station-predictions/ma_2961081182_32963.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Monaco",
+"variant": "Suspended Structures",
+"round": "Round 2",
+"start": 33716,
+"defends": [
+33760,
+33926,
+34117
+],
+"out": "vod_review/station-predictions/ma_2961081182_33716.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Monaco",
+"variant": "Suspended Structures",
+"round": "Final",
+"start": 34416,
+"defends": [
+34503,
+34741,
+34789
+],
+"out": "vod_review/station-predictions/ma_2961081182_34416.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "SYS-HORIZON",
+"variant": "Standard Issue",
+"round": "Round 1",
+"start": 35552,
+"defends": [
+35599,
+35716,
+35778,
+35822,
+35989
+],
+"out": "vod_review/station-predictions/ha_2961081182_35552.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "SYS-HORIZON",
+"variant": "Standard Issue",
+"round": "Round 2",
+"start": 36230,
+"defends": [
+36303,
+36567,
+36715
+],
+"out": "vod_review/station-predictions/ha_2961081182_36230.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Bernal",
+"variant": "Suspended Structures",
+"round": "Round 1",
+"start": 37351,
+"defends": [
+37420,
+37651,
+37827
+],
+"out": "vod_review/station-predictions/ba_2961081182_37351.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Bernal",
+"variant": "Standard Issue",
+"round": "Round 2",
+"start": 38048,
+"defends": [
+38105,
+38306,
+38409,
+38546
+],
+"out": "vod_review/station-predictions/ba_2961081182_38048.json"
+},
+{
+"key": "2026-12-17_twitch_2961081182.mp4",
+"map": "Bernal",
+"variant": "Standard Issue",
+"round": "Final",
+"start": 38738,
+"defends": [
+38890,
+38993
+],
+"out": "vod_review/station-predictions/ba_2961081182_38738.json"
+}
+]

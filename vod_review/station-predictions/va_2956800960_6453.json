@@ -1,0 +1,64 @@
+[
+ {
+  "t": 6531,
+  "station": "10",
+  "runner_up": "12",
+  "at": [
+   520,
+   2000
+  ],
+  "at_from": "icon",
+  "player": {
+   "t": "1:48:51",
+   "x": 560,
+   "y": 2080,
+   "facing": "SSE (150)",
+   "zone": "Argon District",
+   "anchor": "bottom of the stairs under the big OSP/OZE roof print by S10 (the map image's largest OZE print; 'PRESENTED BY OZE' wall + yellow billboard tower seen at 1:48:46, same view as 1:54:34) [mine]",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Scale: script 13.1, map.md 14.7 (long level readings); used 14.7. No linked event in this cashout (start 6531, stolen 6647). Zone by look: Argon (yellow roofs with black lanes, OZE / POP POUR PERFORM prints). Route: 1:48:21 (clock 8:41) under an OZE section with the PRO JUICE can (Fremont's west half per map.md routes), facing 203, A 76 m ahead; 1:48:26 (8:36) facing 248, A 67 m ahead-left (~200); 1:48:40 (8:22) facing 190 on yellow roofs; 1:48:44-46 (8:18-8:16) 'PRESENTED BY OZE' wall + billboard tower, A 33 m; down a stair, 1:48:49 (8:13) facing 232 A 14 m pinned left; start 1:48:51(6531) facing 150, A 10 m ahead a little left, in a yellow hall with big black POUR PERFORM lettering and an EXIT door (S10's entry: yellow hall, huge POP POUR PERFORM lettering beside the box). The same roof / billboard / stairs come back at the third Defend (6879) whose approach comes down Argon's west palm street. From the Fremont west OZE section (~950, 2900) S10 is 68 m at 207 vs A 67 m at ~200 (PASS, but from an assumed spot). Runner-up S12 (the small OZE print by S12 and its yellow EXIT corridor; the route fits it too if the 1:48:21 hall was Argon's NE). Box 10 m at the start, anchor assumed: likely (leaning on the shared roof with 6879)."
+ },
+ {
+  "t": 6693,
+  "station": "6",
+  "runner_up": "none",
+  "at": [
+   2016,
+   2793
+  ],
+  "player": {
+   "t": "1:51:29",
+   "x": 2170,
+   "y": 3060,
+   "facing": "WSW (240)",
+   "zone": "Eastwood District (roof) / Fremont canopy",
+   "anchor": "red roof of S21's white-wall red-roof building at Eastwood's SW corner, the Fremont canopy on the left, teal Stage/Zaraby below right (route S21 roof -> canopy platform, map.md S6) [mine]",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "No linked event (start 6693, stolen 6725 by CraftySniper). 1:51:29 (clock 5:33) on a red roof facing ~240: C 'CASHOUT' 21 m ahead-left (~210) drawn on a red-walled platform out on the Fremont canopy's mesh, canopy on the left, teal roofs below right; 1:51:27 facing ~173 C 30 m ahead-right (~193); then the player drops onto the canopy mesh: start 1:51:33 facing ~169 (Glamor's Alfa Acta A walls ahead), C 15 m bottom-right (behind-right, NW); 1:51:35 facing ~352, C 19 m ahead a little left. All say the box is on the canopy just SW of S21's building = S6's entry [you: 2026-12-09 'ledge in the middle of the canopy'; luiboolin 0:47:35 'box on a platform up on the Fremont canopy']. at from the 21 m reading at 14.7 from the assumed roof spot: 12 m from S6 (inside 5 m + 20 %). S21 ruled out (we stood on its roof, the box 21 m off on the canopy). Likely."
+ },
+ {
+  "t": 6879,
+  "station": "10",
+  "runner_up": "17",
+  "at": [
+   520,
+   2010
+  ],
+  "at_from": "icon",
+  "player": {
+   "t": "1:54:39",
+   "x": 570,
+   "y": 2060,
+   "facing": "ESE (109)",
+   "zone": "Argon District",
+   "anchor": "on the big OSP/OZE roof print (the map image's largest, by S10) with the 'PRESENTED BY OZE' parapet, the stairs down beside it [mine]",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "No linked event (start 6879, stolen 6932). Route: 1:54:17 (clock 2:46) under the Fremont canopy by Zaraby (orange 2, green ENGIMO court); 1:54:24 facing ~148 on a street with an arched white facade with yellow domes and OZE banners on the left, palms on the right, B CASHOUT ahead (~173), a far reading 85 m beside it; jump pad, 1:54:29-31 facing 155-170 on yellow lane roofs with the palm street below on the RIGHT (= Argon's west edge) and Glamor's red A / MINIMIZE RISK towers far left; 1:54:35 on a roof with a huge OSP OZE print and a 'PRESENTED BY OZE' parapet, B ahead-right down a yellow stair; start 1:54:39 B 8 m below (down arrow). The huge print and the palm street to the W fit the OZE print beside S10 (500-600, 1900-2100 on the map image); 1:54:41 shows the POP POUR PERFORM roof print next to it (S10's user photo: OZE PRESENTED BY + POP POUR PERFORM prints by the box). Other OZE prints: by S17 (1340, 2200), S23 (1545, 1880), S12 (1185, 1370), all smaller and with no palm street to the W. B distances on the approach were hidden under teammate labels. Runner-up S17 (the OZE print nearest Fremont if the crossing was further E). Box 8 m, anchor assumed: likely."
+ }
+]

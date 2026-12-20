@@ -64,21 +64,30 @@ button { font: inherit; color: inherit; }
 .ch { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; transition: background 0.12s, transform 0.12s; }
 .ch:hover { background: var(--bg3); transform: scale(1.08); }
 .ch .logo { width: 24px; height: 24px; }
-.top > .proto { margin-left: -10px; }
+/* The prototype ribbon across the header's top-left corner (the header clips it). */
+.top { position: relative; overflow: hidden; padding-left: 66px; }
+.ribbon {
+  position: absolute;
+  left: -32px;
+  top: 18px;
+  width: 120px;
+  transform: rotate(-45deg);
+  pointer-events: none;
+  background: #ff9f43;
+  color: #111;
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 6.5px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  line-height: 1.1;
+  padding: 1px 0;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+}
+.ribbon b { display: block; font-size: 9px; letter-spacing: 0.08em; }
 .help-btn { width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--line); background: var(--bg2); font-weight: 700; cursor: pointer; }
 .help-btn:hover { border-color: var(--accent); color: var(--accent); }
 
-.proto {
-  font-size: 10px;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: #111;
-  background: #ff9f43;
-  border-radius: 4px;
-  padding: 1px 5px;
-  line-height: 1.5;
-}
 .has-short-chip {
   display: inline-grid;
   place-items: center;
@@ -406,7 +415,9 @@ a.creator:hover { text-decoration: underline; }
   .tabs { gap: 2px; min-width: 0; overflow-x: auto; }
   .tabs a { padding: 6px 8px; font-size: 14px; gap: 4px; }
   .brand { display: none; }
-  .top > .proto { margin: 0; font-size: 8px; padding: 0 4px; }
+  .top { padding-left: 54px; }
+  .ribbon { top: 14px; left: -35px; }
+  .ribbon b { font-size: 7.5px; }
   .tabs a { padding: 6px 7px; }
   .short-grid .short-links .btn.plat { padding: 6px; }
   .short-grid .short-links .btn.plat span { display: none; }
