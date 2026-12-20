@@ -282,7 +282,7 @@ for (const m of maps) for (const p of m.pois) if (p.photos) p.photos = p.photos.
 // ------- write _site/
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
-for (const f of ['index.html', 'site.js', 'style.css']) fs.copyFileSync(path.join(SRC, f), path.join(OUT, f));
+for (const f of ['index.html', 'site.js', 'style.css', 'the-finals-logo.png']) fs.copyFileSync(path.join(SRC, f), path.join(OUT, f));
 if (fs.existsSync(path.join(SRC, 'promo'))) fs.cpSync(path.join(SRC, 'promo'), path.join(OUT, 'promo'), { recursive: true });
 
 const copyInto = (dir, files, from) => {

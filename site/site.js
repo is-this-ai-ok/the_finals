@@ -210,7 +210,7 @@ function draw() {
   // Zone names, upright.
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
-  ctx.font = `600 ${Math.max(11, Math.min(15, 12 * zoomK()))}px system-ui, sans-serif`;
+  ctx.font = `700 condensed ${Math.max(12, Math.min(16, 13 * zoomK()))}px Saira, system-ui, sans-serif`;
   for (const z of S.map.zones) {
     const s = imageToScreen(g, z.label.x, z.label.y);
     ctx.lineWidth = 3;
@@ -1114,6 +1114,7 @@ function renderPromo() {
 
 async function start() {
   S.data = await (await fetch('site-data.json')).json();
+  document.fonts.ready.then(() => render()); // the zone names are drawn in Saira once it's loaded
   const { youtube, tiktok } = S.data.channels || {};
   if (youtube) Object.assign($('ch-youtube'), { href: youtube, hidden: false, innerHTML: LOGO.youtube });
   if (tiktok) Object.assign($('ch-tiktok'), { href: tiktok, hidden: false, innerHTML: LOGO.tiktok });
