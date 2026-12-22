@@ -21,7 +21,7 @@
 //       and zoom scenes); spec.iconLabels ({ id: text }) names them
 //       arrows are named in spec.arrows ({ id: { from, to } or { path: [[x, y], …] },
 //       plus cross?: [x, y], marks?: [{ at: [x, y], icon: 'up' }] }); `draw` animates one
-//       in, `hot` pulses it with a glow, `dim` fades it behind the hot one, `color`
+//       in, `hot` pulses it with a glow, `dim` fades it behind the hot one (true, or a time in s from which on), `color`
 //       draws it in another colour than the enemy red, `cross` (true or [start, end])
 //       puts an X at its cross point and fades the rest to a dashed line, `pause` (s)
 //       stops a drawing arrow that long at its first mark, highlighting it
@@ -43,6 +43,7 @@
 //       numbers the items in a list (top left at `at`, output px), each fading in `at` s
 //       into the clip (shown from the start, no fade, when `at` ≤ 0); `hot` (an item's index)
 //       dims the others, for a list that runs over several scenes with the current point lit;
+//       an item's `lit` (s into the clip) shows it dimmed until then, lit from then on;
 //       inset (one or a list) = { crop: [x, y, w, h] VOD px, at: [x, y] output px, scale, show? }
 //       (or slot: "left" | "right" for at/scale: the two standard boxes along the band's bottom, ST.insetBox)
 //       puts a piece the 4:5 crop drops (e.g. the health bar) back over the clip, or (with
@@ -95,6 +96,9 @@ const ST = require(TIMELINE);
 const { FPS, W, H, BAND, MAP, BG, MUSIC_XFADE, ARROW_DRAW, clipExtra, ease } = ST;
 let captionCues = null;
 const SERVER_PORT = Number(process.env.SHORT_PORT) || await freePort(); // a free port unless SHORT_PORT is set, so Shorts can render at once
+// A spec crop [x, y, w, h] as ffmpeg's crop=w:h:x:y.
+const ffCrop = ([x, y, w, h]) => `${w}:${h}:${x}:${y}`;
+
 const specFile = process.argv[2];
 if (!specFile) {
   console.error('usage: make-short.mjs <spec.json>');
@@ -336,6 +340,7 @@ async function cards() {
   for (const [i, s] of spec.scenes.entries()) {
     const h = spec.headers?.[s.header || (s.type === 'clip' ? 'clip' : 'map')] || {};
     const logo = h.logo && 'file://' + path.join(ROOT, h.logo);
+    const k = ST.peopleScale(spec, s.people?.length || 1); // a long list shrinks to fit
     const people = s.type === 'card' ? `<div class="people"><div class="stack">${(s.people || []).map((p) => `<div class="person">
   ${p.logo ? `<img src="file://${path.join(ROOT, p.logo)}"${p.round ? ' class="round"' : ''}>` : ''}
   <div><div class="text">${esc(p.text)}</div>${p.sub ? `<div class="sub">${esc(p.sub)}</div>` : ''}</div></div>`).join('')}</div></div>` : '';
@@ -350,12 +355,12 @@ async function cards() {
   .sub { font-size: ${compact ? 28 : 38}px; color: #f5c518; margin-top: ${compact ? 4 : 8}px; white-space: nowrap; text-transform: none; }
   .people { position: absolute; left: 90px; right: 90px; top: ${ST.peopleBox(spec).top}px; height: ${ST.peopleBox(spec).h}px; display: flex; align-items: center; justify-content: center;
     color: #fff; font-family: 'Avenir Next Condensed'; font-weight: 800; font-style: italic; text-transform: uppercase; }
-  .stack { display: flex; flex-direction: column; gap: 70px; } /* logos above one another, left-aligned, the block centred */
-  .person { display: flex; align-items: center; gap: 40px; }
-  .person img { width: 220px; height: 220px; object-fit: contain; flex: none; }
+  .stack { display: flex; flex-direction: column; gap: ${70 * k}px; } /* logos above one another, left-aligned, the block centred */
+  .person { display: flex; align-items: center; gap: ${40 * k}px; }
+  .person img { width: ${220 * k}px; height: ${220 * k}px; object-fit: contain; flex: none; }
   .person img.round { border-radius: 50%; }
-  .person .text { font-size: 96px; }
-  .person .sub { font-size: 44px; margin-top: 10px; }
+  .person .text { font-size: ${96 * k}px; }
+  .person .sub { font-size: ${44 * k}px; margin-top: ${10 * k}px; }
 </style></head><body>${h.text || logo ? `<div class="top">
   ${logo ? `<img src="${logo}"${h.round ? ' class="round"' : ''}>` : ''}
   <div><div class="text">${esc(h.text)}</div><div class="sub">${esc(h.sub)}</div></div>
@@ -477,7 +482,7 @@ function segment(s, i) {
     // A `still` shows the frame at t for the whole scene, without the clip's sound.
     inputs = [...card, '-ss', String(offset + s.t - (s.still ? 0 : s.pre)), '-t', String(s.still ? 1 : dur), '-i', src];
     // The 4:5 crop of the 16:9 VOD (the centre, or `crop`), filling the band's width.
-    content = `[1:v]${s.still ? `trim=end_frame=1,setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=${dur},` : ''}fps=${FPS},crop=${s.crop ? s.crop.join(':') : 'ih*4/5:ih'},scale=${W}:${W * 5 / 4}:flags=lanczos,setsar=1[c]`;
+    content = `[1:v]${s.still ? `trim=end_frame=1,setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=${dur},` : ''}fps=${FPS},crop=${s.crop ? ffCrop(s.crop) : 'ih*4/5:ih'},scale=${W}:${W * 5 / 4}:flags=lanczos,setsar=1[c]`;
     audio = s.still
       ? `aevalsrc=0:c=stereo:s=48000:d=${dur}[a]`
       : `[1:a]aresample=48000,volume=${spec.volume ?? 1},afade=t=in:d=0.12,afade=t=out:st=${dur - 0.2}:d=0.2[a]`;
@@ -523,21 +528,25 @@ function segment(s, i) {
       const played = pieces.map((q, j) => (q.still == null ? `[ca${j}]` : '')).join('');
       audio = `[1:a]asplit=${pieces.filter((q) => q.still == null).length}${played};${a.join(';')};${labels('q')}concat=n=${pieces.length}:v=0:a=1,volume=${spec.volume ?? 1},afade=t=in:d=0.12,afade=t=out:st=${dur - 0.2}:d=0.2[a]`;
     }
+    // A drawn still's frames replace the clip (before the bullets, which go over them).
+    const frames = path.join(tmp, `still${i}`);
+    if (s.still && fs.existsSync(frames)) {
+      inputs = [...card, '-framerate', String(FPS), '-i', path.join(frames, '%04d.png')];
+      content = `[1:v]setsar=1[c]`;
+    }
     if (s.bullets) {
       // Each item over the clip from its `at`, fading in (the ones not `hot` dimmed).
       const y0 = BAND.top + (BAND.h - W * 5 / 4) / 2, gap = s.bullets.gap ?? 112;
       content = content.replace(/\[c\]$/, '[b0]') + s.bullets.items.map((b, k) => {
         const n = inputs.filter((x) => x === '-i').length;
         inputs.push('-loop', '1', '-framerate', String(FPS), '-t', String(dur), '-i', path.join(tmp, `bullet${i}_${k}.png`));
-        const dim = s.bullets.hot != null && k !== s.bullets.hot ? ',colorchannelmixer=aa=0.35' : '';
+        const dim = (s.bullets.hot != null && k !== s.bullets.hot) || b.lit != null ? ',colorchannelmixer=aa=0.35' : '';
         const fade = b.at > 0 ? `,fade=t=in:st=${b.at}:d=0.25:alpha=1` : '';
-        return `;[${n}:v]format=rgba${dim}${fade}[bi${k}];[b${k}][bi${k}]overlay=x=${s.bullets.at[0]}:y=${s.bullets.at[1] - y0 + k * gap}:eof_action=pass[${k === s.bullets.items.length - 1 ? 'c' : `b${k + 1}`}]`;
+        const xy = `x=${s.bullets.at[0]}:y=${s.bullets.at[1] - y0 + k * gap}:eof_action=pass`, out = k === s.bullets.items.length - 1 ? 'c' : `b${k + 1}`;
+        // `lit`: dimmed until then, then the full item fades in over the dimmed one.
+        if (b.lit != null) return `;[${n}:v]format=rgba,split[bd${k}][bl${k}];[bd${k}]${dim.slice(1)}${fade}[bi${k}];[bl${k}]fade=t=in:st=${b.lit}:d=0.25:alpha=1[bf${k}];[b${k}][bi${k}]overlay=${xy}[bm${k}];[bm${k}][bf${k}]overlay=${xy}[${out}]`;
+        return `;[${n}:v]format=rgba${dim}${fade}[bi${k}];[b${k}][bi${k}]overlay=${xy}[${out}]`;
       }).join('');
-    }
-    const frames = path.join(tmp, `still${i}`);
-    if (s.still && fs.existsSync(frames)) {
-      inputs = [...card, '-framerate', String(FPS), '-i', path.join(frames, '%04d.png')];
-      content = `[1:v]setsar=1[c]`;
     }
     if (s.hold) {
       content = content.replace(/\[c\]$/, `[held];[held]tpad=stop_mode=clone:stop_duration=${s.hold}[c]`);
@@ -550,7 +559,7 @@ function segment(s, i) {
     const { file: src, offset } = clipSource(s);
     inputs = [...card, '-ss', String(offset + s.t), '-t', String(dur), '-i', src,
       '-loop', '1', '-framerate', String(FPS), '-i', path.join(tmp, `people${i}.png`)];
-    content = `[1:v]fps=${FPS},crop=${s.crop ? s.crop.join(':') : 'ih*4/5:ih'},scale=${W}:${ST.CH}:flags=lanczos,setsar=1,` +
+    content = `[1:v]fps=${FPS},crop=${s.crop ? ffCrop(s.crop) : 'ih*4/5:ih'},scale=${W}:${ST.CH}:flags=lanczos,setsar=1,` +
       `gblur=sigma=${ST.CARD_BLUR},drawbox=x=0:y=0:w=iw:h=ih:color=${BG.replace('#', '0x')}@${s.dim ?? ST.CARD_DIM}:t=fill[bgc];` +
       `[2:v]format=rgba,crop=${W}:${ST.CH}:0:${ST.CLIP_TOP}[ppl];[bgc][ppl]overlay=0:0:shortest=1[c]`;
     audio = `aevalsrc=0:c=stereo:s=48000:d=${dur}[a]`;

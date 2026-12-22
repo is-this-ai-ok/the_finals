@@ -415,6 +415,28 @@ station; the station first, then the spawn. [you: 2026-12-17]
   another team's at another. [you: Appoh 6:41:54 (Fortune: Defend at S10, the Attack linked to S2)]
 - **Only from a Defend the user linked**, as for stations ("Same cashout"). An Attack behind a
   predicted Defend waits for that Defend's review, then `attack.py chain` picks it up.
+- **A coin-in starts an attempt too**: the creator dies with a teammate alive, `RESPAWN AVAILABLE
+  IN n` runs to 0, the "PRESS START / CREDITS" screen (a coin and "Space Respawn" on the bottom
+  bar), and they spawn alone at a Spawn icon. Like a team respawn it ends the attempt before (at
+  the death) and starts a new one from that Spawn (`spawn.py coins`, then `attack.py split`). A
+  countdown cut short is a teammate's revive: no spawn, the attempt goes on. So is **GETTING
+  REVIVED** under the credits prompt (the creator waited and was picked up: Kyoto carnifex 0:19:18,
+  0:45:46; the wireframe rebuild looks like a spawn-in, but it's at the statue). [you: Appoh 6:18:22
+  Galaxy, "this coin in spawn at spawn 18 should be linked with this cashout attack"; the user
+  chose a new attempt, 2026-12-21]
+- **A spawn while our own Defend is still running is that Defend's, not the next Attack's**: we
+  came back to defend a box we still held (carnifex 6:16:49 Galaxy, 33 s before the steal). Only a
+  spawn within ~5 s of the steal counts for the Attack (Appoh 6:18:22, 1 s before). `attack.py
+  attempts` and the app follow this. [you: 2026-12-21]
+- **The scoreboard (Tab) can hide the death screen for 2–3 s**: it read as "back in the world"
+  twice (carnifex 2:43:17 Seoul, 6:06:09 Galaxy: still dead, PRESS START / CREDITS under it), so
+  `spawn.py coins` needs 3 clear seconds and counts the spectator bar (PREV / NEXT) as dead.
+  [mine: an agent's check, 2026-12-21]
+- **A stream overlay can hide the countdown's digits** (aztract's controller overlay: OCR reads
+  only "…IN AVAILABLE IN"): `spawn.py coins` then counts it a coin-in when the "Respawn" button /
+  PRESS START follows it. [mine: an agent's catch at aztract 0:38:10 Seoul, 2026-12-21]
+- **The coin-in's countdown can go unread** under other text (lamp 0:18:15 Kyoto read only to 6):
+  the PRESS START / CREDITS prompt after it is what says the creator coined in. [you: lamp 0:18:17]
 - **The respawn is a known point** to place an Attack from (since the split, an Attack that
   follows our wipe starts at it), even when we're wiped again before seeing the box. [mine]
 - **Not every tagged Attack is one**: 2 of 20 in the first predictor round (the creator spectating
@@ -456,6 +478,9 @@ station; the station first, then the spawn. [you: 2026-12-17]
   a Defend and not "not an attack". [you: carnifex 3:50:27 Fangwai, 2026-12-19]
 - **A Defend's link can disagree with the Attack that ends in its steal**: carnifex 6:51:14
   Fangwai, Attack linked S2, the steal's Defend S29. Ask instead of copying either. [you, 2026-12-19]
+- **A confirmed spawn and the station it ran to calibrate the scale**: Galaxy r5's three pairs
+  (sp24→S1 78 m, sp27→S6 76 m, sp18→S18 70 m) gave 9.0–10.7 u/m, against the "answers" 8.8 from
+  short readings; all 9 stations right, spawns 3 of 3. [data: Galaxy r5, 2026-12-21]
 - **The target is the row's amount:** the attacked cashout's marker reads `CASHOUT $N` with the
   `+ $N` of the row we're attacking, and keeps its letter until that cashout ends. [mine]
 
@@ -470,6 +495,11 @@ Predicting which Spawn icon a `Spawn` timestamp is (`README.md` → "Spawns"). F
   already on the ground (the deploy cinematic ends just before). A team-wipe respawn's Spawn is
   when `TEAM RESPAWNING IN n` hits zero: +0 s is a white flash, by +2.5 s we're on the ground
   with the team. [mine, Perzzon 0:42:14, 0:43:41 (Fortune)]
+- **A coin-in's Spawn** (`why: coin-in`) is the first second back in the world after the
+  credits screen (~1–2 s after `RESPAWN AVAILABLE IN 1`); the creator lands alone, with blue
+  spawn-in shards and full health. Fit it like a respawn: the markers in the first frames on the
+  ground. It's a Spawn icon like the others (Galaxy sp18 at Appoh 6:18:22, D 70 m to S18).
+  [you: Appoh 6:18:22; mine]
 - **A zone sign or painted number on the wall right beside us at +0–3 s gives the zone** (the
   same rule as for stations): an orange "3" (Fortune Sector 3), "SECTOR 5" (Sector 5). [mine]
 - **The markers on the ground give the spawn** (worked 2 of 2; [you: Perzzon 0:42:14, 0:43:41]): at the spawn the HUD shows the active cashouts

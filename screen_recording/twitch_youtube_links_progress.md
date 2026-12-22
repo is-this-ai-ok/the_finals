@@ -445,3 +445,12 @@ predictions (until the new process is ready), no Enemy Appears (paused). `attack
 - applied perzzon ha_36230 (question: 10:09:15 white/light-blue glass-grid halls S6 vs S11 vs Art Gallery no-icon; markers say S6, look says S11).
 - applied perzzon ha_35552 (questions: 9:55:16 S2 vs S9 (settles long-run scale 15.3 vs 11.4); 9:56:18 Work Space east edge new icon vs S12; 9:57:02 Campus roof S14 vs S16 (satellite dishes); 9:59:49 S12 vs S7). Only ba_38048 left.
 - applied perzzon ba_38048 (questions: 10:35:05 green THE FINALS buildings S12/S23/new; 10:42:26 Apartments pink roof S5/S8/new) → perzzon: all 44 matches applied (131 Defends). Batch 3 complete: all 3 VODs predicted, awaiting review. Attack/Spawn skipped per batch rule.
+
+## Batch 4 (started 2026-12-21)
+
+splashhh006 2963423345 (24 matches), mrllamacr 2963350704 (22), aztracttv 2959963210 (37): all tagged + merged 2026-12-21
+(combine clean; T1R1 splashhh006 result "Abandoned"). User asked: Defend station predictions for all 3 VODs.
+Queues: `vod_review/station-predictions/queue-2026-12-21-{aztracttv,splashhh006,mrllamacr}.json` (82 matches / 220 Defends;
+an entry whose `out` exists is applied). Order: aztracttv (SYS-HORIZON + Skyway first, the user's question) → splashhh006 → mrllamacr; ≤7 agents.
+- 2026-12-21 20:46: aztracttv all 37 matches / 97 Defends applied (1 'none': Kyoto Cliffside 5:55:32). splashhh006 started (next.py in /tmp/tag-vod tracks launched outs); running at 6 agents (proxy timeouts at 7).
+- 2026-12-21 21:06: session ended. All predictors stopped. splashhh006 7/23 matches applied, mrllamacr 0/22. Handoff in NEXT_SESSION.md (repo root, uncommitted).

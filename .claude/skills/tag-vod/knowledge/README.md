@@ -160,6 +160,9 @@ Recall, per VOD or for every VOD:
    wipes, the next starting at the respawn; under 5 s dropped). The first attempt keeps the
    Attack's id, link and notes; each keeps `cut: { from: <original start>, n }`. Running it again
    changes nothing.
+0b. **`spawn.py coins KEY START ...`** for the round's matches (OCR, ~2 min a match): adds the
+   creator's coin-ins that start an Attack's attempt, then `attack.py split KEY` again: a coin-in
+   ends the attempt before it (at the death) and starts a new one (the user, 2026-12-21).
 1. **`attack.py chain`** (no frames): every unlinked Attack whose station follows from a Defend
    the user linked. Rerun it after each Defend review: it refreshes its own predictions and drops
    them when their Defend is unlinked.
@@ -187,6 +190,8 @@ the same as Defends (the station's entry, Mistakes, the predictor's steps in
 
 | 2026-12-18 | 4 VODs, Las Vegas (r2: attack-predictor, 4 matches) | 20 Attacks (18 real), 10 spawns | stations 15 of 18, spawns 8 of 10 | 2 misses had the right runner-up, 1 at a new icon (S22); 2 not attacks; both spawn misses: sp28 new icon, a spawn not the Attack's (vault first). likely 10/13, zone only 3/3, guess 2/2 |
 | 2026-12-18 | 4 VODs, SYS-HORIZON (r3) | 13 Attacks (11 real), 6 spawns | stations 10 of 11, not-attack flags 2 of 2, spawns 3 of 6 | miss: "sure" from the steal chain, a new icon S15 27 m from the Defend's S9 (that link was wrong: moved to S15); spawn misses: new sp33 (fit 9 m off) ×2, sp8→sp10 on a vault run. likely 5/5, zone only 4/4, sure 1/2 |
+| 2026-12-21 | 3 VODs, Kyoto (r6) + 2 Galaxy coin-ins (r5b) | 10 Attacks, 3 + 2 spawns | stations 10 of 10, spawns 3 of 3 (Kyoto) + 1 of 2 (Galaxy) | 9 from the chain (all Defends linked), 2 checked on frames (S5 sure, S5 likely); Kyoto's first spawn icons sp1–sp4 (3 "none" right, ✕ 0.5 / 15 / 6 m); Galaxy sp16 → sp17 (runner-up, 26 m apart, A behind at the drop-in); the user: a coin-in during our own Defend isn't the Attack's; the detector missed lamp 0:18:17 (fixed) |
+| 2026-12-21 | 3 VODs, Galaxy Estates (r5) | 10 Attacks (9 real), 3 spawns | stations 9 of 9, not-attack flag 1 of 1, spawns 3 of 3 | 6 from the chain, 3 from frames (S6 ×2 on an assumed anchor, S1); both "none" spawns = new sp27 (✕ ~7 m); long readings fit ~9.8 u/m (answers 8.8); the user asked for coin-in spawns: `spawn.py coins` added 3 (1 linked sp18 from the user's note) |
 | 2026-12-19 | 4 VODs, Fangwai City (r4) | 22 Attacks (19 real), 10 spawns | stations 12 of 19 (13 with the runner-up), not-attack flags 2 of 3 (1 missed), spawns 1 of 10 (2 with the runner-up) | the scale: 10.9 u/m vs 13–15 on long readings FAILed the right answer in S8 (commit 3:02:12) and the S16 spawn fit, and in ~7 spawns (new sp24/25/26, sp6); 2 "sure" on S29 from the steal's Defend, linked S2 (asked); our box being stolen + going back = an Attack. sure 2/4, likely 2/4, zone only 2/2 |
 
 ## Score log

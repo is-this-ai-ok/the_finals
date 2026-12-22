@@ -32,6 +32,8 @@ Break, Quick Cash, Bank It, Power Shift, Terminal Attack, Head2Head, limited-tim
 - **result** (on the match, shown on its `Finish`): `"Qualified"`, `"Winner"` (won the Final), or
   the placement the game shows after a knock-out, e.g. `"3rd place"`, `"5th place"`, `"2nd place"`
   (lost the Final). Copy the placement from the screen; don't work it out from the round.
+  A creator who leaves mid-match ("ABANDONING MATCH", no placement) gets `"Abandoned"` with the
+  Finish at the moment they leave (splashhh006 2963423345, 2026-12-21; `combine` warns, that's fine).
   `events.py` prints a guess (`result:`); confirm a placement with one frame if it says
   "not read".
 - **map:** an app map id: `Bernal.webp`, `Fangwai City.webp`, `Fortune Stadium.webp`,
@@ -68,7 +70,11 @@ reviewing. Vault and cashout station sightings aren't tagged any more (the user 
 
 - **`spawn`:** the match start, plus every **team-wipe respawn**. The team-wipe respawn's time is
   the second the bottom bar's `TEAM RESPAWNING IN n` countdown reaches zero, not when the team
-  lands. `RESPAWN AVAILABLE IN n` is a single player's death: don't tag it.
+  lands. `RESPAWN AVAILABLE IN n` is a single player's death: the tagger doesn't tag it, but a
+  **coin-in** (the creator's own countdown runs to 0, then the "PRESS START / CREDITS" screen and
+  they spawn alone) that starts an Attack's attempt is a Spawn too: `spawn.py coins` adds it in
+  the attack rounds, at the first second back in the world, with `why: coin-in` and
+  `coin: { died }` (the user, 2026-12-21).
   - **A stream banner over the bottom bar** (luiboolin's merch ad, the whole VOD) hides
     `TEAM RESPAWNING` and `events.py` then drops every real wipe of ours: take the respawn from
     the second our scoreboard tile's countdown reaches zero (±1 s; it matches the HUD coming

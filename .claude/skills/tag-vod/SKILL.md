@@ -218,6 +218,8 @@ set / apply / report / evidence` (`knowledge/README.md` → "Spawns"). **One mat
 **Predicted Attacks** (the same `predicted` fields on an unlinked Cashout Attack; the Matches tab's
 `⚔ evaluated / made`): `attack.py split KEY` once after every merge or update (one Attack per
 attempt: our team wipe ends one, the respawn starts the next; the user's rule, 2026-12-17), then
+`spawn.py coins KEY START ...` for the round's matches and `split` again (the creator's coin-ins
+start an attempt too; 2026-12-21), then
 `attack.py chain` (from the Defends the user linked; rerun after
 every Defend review), then rounds of 3–4 matches on one map (the user: 4 on 2026-12-18, 3 on 2026-12-19) with
 `attack-predictor` agents, which also predict each attempt's spawn (`knowledge/README.md` →

@@ -912,7 +912,8 @@
 9:20:52 Team Started Cashout
 9:20:52 Cashout Defend
 9:21:22 Team Started Cashout
-9:22:35 Cashout Attack
+9:22:37 Cashout Attack
+9:22:37 Spawn
 9:22:59 Enemy Team Wiped
 9:23:01 Team Stole a Cashout
 9:23:01 Cashout Defend

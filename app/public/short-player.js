@@ -436,7 +436,8 @@
         const gap = s.bullets.gap ?? 112;
         s.bullets.items.forEach((b, k) => {
           if (u < b.at) return;
-          g.globalAlpha = (b.at > 0 ? Math.min(1, (u - b.at) / 0.25) : 1) * (s.bullets.hot != null && k !== s.bullets.hot ? 0.35 : 1);
+          const lit = b.lit != null ? 0.35 + 0.65 * Math.min(1, Math.max(0, (u - b.lit) / 0.25)) : s.bullets.hot != null && k !== s.bullets.hot ? 0.35 : 1;
+          g.globalAlpha = (b.at > 0 ? Math.min(1, (u - b.at) / 0.25) : 1) * lit;
           g.drawImage(this.bullet(i, k, b.text), s.bullets.at[0], s.bullets.at[1] - CLIP_TOP + k * gap);
           g.globalAlpha = 1;
         });
@@ -491,7 +492,7 @@
     // A card scene: the people (logos and names) in the middle of the band, as make-short draws it
     // (over its clip, blurred and dimmed, when it has one).
     peopleCard(i, s) {
-      const g = this.g, people = s.people || [], rowH = 220, gap = 70;
+      const g = this.g, people = s.people || [], k = ST.peopleScale(this.spec, people.length), rowH = 220 * k, gap = 70 * k;
       const v = s._src && !s._broken && this.video(i);
       if (ready(v)) {
         const [iw, ih] = ST.sizeOf(v), [sx, sy, sw, sh] = s.crop || [(iw - (ih * 4) / 5) / 2, 0, (ih * 4) / 5, ih];
@@ -511,12 +512,12 @@
       let y = box.top + (box.h - (people.length * rowH + (people.length - 1) * gap)) / 2;
       // Logos above one another, left-aligned, the block centred across the frame.
       const textW = (p) => {
-        g.font = ST.capFont(96);
+        g.font = ST.capFont(96 * k);
         const w = g.measureText(String(p.text || '').toUpperCase()).width;
-        g.font = ST.capFont(44);
+        g.font = ST.capFont(44 * k);
         return Math.max(w, p.sub ? g.measureText(p.sub).width : 0);
       };
-      const x0 = Math.max(0, (W - (rowH + 40 + Math.max(0, ...people.map(textW)))) / 2);
+      const x0 = Math.max(0, (W - (rowH + 40 * k + Math.max(0, ...people.map(textW)))) / 2);
       for (const p of people) {
         const logo = p.logo && image(this.env.url(p.logo));
         if (ready(logo)) {
@@ -531,12 +532,12 @@
         } else if (logo) logo.onload = () => (this.dirty = true);
         g.save();
         g.fillStyle = '#fff';
-        g.font = ST.capFont(96);
-        g.fillText(String(p.text || '').toUpperCase(), x0 + rowH + 40, y + rowH / 2 + (p.sub ? 10 : 34));
+        g.font = ST.capFont(96 * k);
+        g.fillText(String(p.text || '').toUpperCase(), x0 + rowH + 40 * k, y + rowH / 2 + (p.sub ? 10 : 34) * k);
         if (p.sub) {
-          g.font = ST.capFont(44);
+          g.font = ST.capFont(44 * k);
           g.fillStyle = '#f5c518';
-          g.fillText(p.sub, x0 + rowH + 40, y + rowH / 2 + 66);
+          g.fillText(p.sub, x0 + rowH + 40 * k, y + rowH / 2 + 66 * k);
         }
         g.restore();
         y += rowH + gap;

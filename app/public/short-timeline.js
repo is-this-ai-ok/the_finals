@@ -199,6 +199,8 @@
     return { x0: cx - w / 2, x1: cx + w / 2, y0: cy - h / 2, y1: cy + h / 2 };
   }
 
+  const from = (x, t) => (typeof x === 'number' ? t >= x : !!x);
+
   // What mapframes.js's shortFrame draws over the map at t s into a map or zoom scene.
   function mapOpts(spec, s, t) {
     const view = s.type === 'zoom' ? s.to : s.view;
@@ -213,8 +215,9 @@
       arrows: (s.arrows || []).map((a) => ({
         ...spec.arrows[a.id],
         ...drawn(spec.arrows[a.id], a, t),
-        glow: a.hot ? 0.5 - 0.5 * Math.cos((t * Math.PI * 2) / 1.2) : 0, // one pulse per 1.2 s
-        dim: !!a.dim,
+        // `hot` / `dim`: true for the whole scene, or a time (s) to start from.
+        glow: from(a.hot, t) ? 0.5 - 0.5 * Math.cos((t * Math.PI * 2) / 1.2) : 0, // one pulse per 1.2 s
+        dim: from(a.dim, t),
         color: a.color,
         // `cross`: true, or [start, end] s to pop the X in.
         crossK: Array.isArray(a.cross) ? ease((t - a.cross[0]) / (a.cross[1] - a.cross[0])) : a.cross ? 1 : 0,
@@ -333,6 +336,11 @@
   function peopleBox(spec) {
     const cap = layout(spec).caption, bottom = BAND.top + BAND.h;
     return cap.top > BAND.top && cap.top < bottom ? { top: BAND.top, h: cap.top - BAND.top } : { top: BAND.top, h: BAND.h };
+  }
+
+  // How much a card's people stack (220 px logos, 70 px apart) shrinks to fit peopleBox, 20 px clear each end.
+  function peopleScale(spec, n) {
+    return Math.min(1, (peopleBox(spec).h - 40) / (n * 220 + (n - 1) * 70));
   }
 
   function drawInsets(g, img, inset, t = 0) {
@@ -530,6 +538,6 @@
     FPS, W, H, BAND, CH, CLIP_TOP, MAP, MAP_TOP, BG, MUSIC_GAP, MUSIC_RAMP, MUSIC_XFADE, ARROW_DRAW, STEP, CARD_DIM, CARD_BLUR,
     ease, lerp, layout, clipExtra, voiceTimeline, sceneTimes, captionCues, voiceSpans, musicVolumeAt,
     mapView, mapOpts, mapMoving, drawn, clipPieces, clipFrameAt,
-    sizeOf, drawArrow, insetBox, peopleBox, drawInsets, drawStill, drawCaption, drawBullet, capFont, shotMarks, mapMarks,
+    sizeOf, drawArrow, insetBox, peopleBox, peopleScale, drawInsets, drawStill, drawCaption, drawBullet, capFont, shotMarks, mapMarks,
   });
 })(typeof module === 'object' && module.exports ? module.exports : (window.ShortTimeline = {}));

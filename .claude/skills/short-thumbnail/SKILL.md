@@ -35,11 +35,21 @@ middle: Shorts shelves crop the top and sides.
    Copy the latest `thumbnail.json` (008's) and change the map art, name and label.
    Lines take `{ "text", "size" }`: 250 px for a short word ("Galaxy"), 215 for
    7-letter words ("Fangwai", "Fortune", "Stadium") to stay off the edges, 150 for the
-   phrase. Compare the render side by side with the previous Short's thumbnail:
+   phrase; a map name with a separator splits on it ("SYS-HORIZON" → `*SYS` 250 / `*Horizon` 215,
+   012). The label is the zone as the Short names it; for a station between zones or with a
+   variant, the variant and the zones (011: "Moving Platform / Entrance & Villa Compound", the
+   user corrected "Villa Compound"). Compare the render side by side with the previous Short's thumbnail:
    ```json
    "lines": [{ "text": "*Galaxy", "size": 250 }, { "text": "*Estates", "size": 250 },
              { "text": "Positioning", "size": 150 }, { "text": "Guide", "size": 150 }], "label": "Nova Villas"
    ```
+
+   **Station variant badge** (011, the user's ask): a station on a moving platform gets the
+   app's purple variant badge on the station's top-right corner, about as big as two letters
+   of the map name: `"badge": { "image": "shorts/image/Moving_Platform_Badge.svg", "size": 250 }`.
+   The label can then be two lines, the variant and the zones:
+   `"label": ["Moving Platform", "Entrance & Villa Compound"], "labelSize": 58` (72 px runs
+   to the edges).
 
 2. **From the footage** (001, 002; when there's no image of the object). Find a frame
    where it's big and unblocked, e.g. one frame a second:

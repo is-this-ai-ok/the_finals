@@ -10,6 +10,10 @@ which makes every distance over 50 m come out 10–20 % too long. The user's pos
 approximate, and readings under ~20 m (marker right behind or below) give anything from 5 to
 18 units/m, so don't use them for scale. [data; mine, from Appoh 6:05:46, 6:28:04, impieux
 3:38:20, carnifex 1:29:49, 6:04:00 (Gateway 160 m)]
+**Long readings fit ~9.8 u/m** (2026-12-21, r5's confirmed spawn → station pairs, first frames
+on the ground): sp24 → S1 761 u / 78 m = 9.8 (impieux 3:33:36), sp27 → S6 811 u / 76 m = 10.7
+(Appoh 6:13:32), sp18 → S18 631 u / 70 m = 9.0 (Appoh 6:18:22 coin-in). Use ~9.8 for readings
+over ~50 m, 8.8 for short ones. [data; you: the links]
 
 ## Zones and how to recognise them
 
@@ -90,7 +94,29 @@ approximate, and readings under ~20 m (marker right behind or below) give anythi
   (Final start, clue moment +2 s); impieux 5:01:05, 5:11:44; photos `mxp9xtojcp7d5.jpg`,
   `mx9vxzw99oe5o.jpg`; readings mine; predicted right, ✕ 3 m off]
 
-Spawn predictions here: 1 right of 1 (carnifex Final 1:44:01, likely, by the photo) [data].
+- **sp24 (4050, 1548), north Orbit Homes**: backyards with white picket fences, siding houses, a
+  brick wall with an orange COMETA logo, a striped umbrella; facing ~10°: S1 78 m ahead-right
+  (~17°). [you: impieux 3:33:34, photo `mxxkdd182k79m.jpg`; readings mine; predicted right, ✕ 1 m]
+- **sp27 (1878, 1065), south strip of Astral Port** (new icon, 2026-12-21): outside a two-storey
+  glass building under a curved white overhang (a room with round lamps and orange stripes), a
+  PRONTOLOCK board, trees and a lit road on the right; facing NE: S6 (the gravity beam) 76 m at
+  ~352°. Not sp13 (the indoor terminal hall ~45 m N). [you: Appoh 6:13:30, 6:14:37, photo
+  `mxxkh7520ff97.jpg`; predicted "none" right twice, ✕ ~7 m]
+- **sp18 (3085, 2915), Cosmo Physique west**: a coin-in spawn: a teal hall with a wood floor, a
+  slatted wood ceiling, a glass tank on the left and stairs ahead; D (S18) 70 m. [you: Appoh
+  6:18:22, photo `mxxkknp97xngw.jpg`]
+
+- **sp17 (2847, 2238), Eden Dome south-west**: a coin-in: a white hall with orange trim, a red line
+  on the floor, a grey server cabinet in the middle, a COMETA sign; facing ~N at the drop-in with
+  A (S21) 70 m pinned at the bottom (behind). [you: carnifex 6:13:06, photo `mxxtu2eafxb5x.jpg`]
+  Predicted sp16 (2941, 1999), ~26 m away (runner-up sp17 right): one marker can't split them;
+  the 67 m at ~148° came 2 s later, after a turn; from sp17 S21's icon is 87 m at 9.8 u/m.
+- **sp7 (2181, 2986)**: outdoors beside a green-walled court, a white two-storey building with
+  orange trim to the E; B (S7) 69 m at ~81°. [you: carnifex 6:16:49 coin-in, photo
+  `mxxtvbs9b2qr7.jpg`; predicted right] Not the 6:17:22 Attack's spawn: "player's team still has
+  control of the cashout and the player is coming back" [you].
+
+Spawn predictions here: 5 right of 6 (r5b: sp7 right, sp17 runner-up) (carnifex Final 1:44:01; r5 sp27 ×2 "none", sp24) [data].
 
 
 ## Mistakes made here (Claude's predictions, reviewed 2026-12-07)
@@ -188,6 +214,18 @@ times]
   11 m readings, plus the +90 s 18 m one) put the box in one place, and every icon was 50 m+
   off, far outside the ~11 m allowance. Several independent frames agreeing made up for the
   map-image anchor. [you: commit 1:39:29; data]
+
+## Review 2026-12-21: Attack round r5 (Appoh R2 6:12:16, carnifex 6:10:45, impieux 3:32:09)
+
+- **Stations 9 of 9, the not-attack flag 1 of 1, spawns 3 of 3.** 6 of 9 came from the chain
+  (steal / after steal from linked Defends); the other 3 from frames: Appoh's two gravity-beam
+  attempts (S6, "zone only" / "likely" on an assumed anchor, S6 vs S2 a coin flip, the user
+  linked S6) and impieux's S1. [you; data]
+- **The two "none" spawns were a new icon, sp27**, ✕ ~7 m from the fit. The predictor rejected
+  sp13 because its photos (indoor terminal hall) didn't match the outdoor drop-in: right. [you]
+- **Coin-ins**: Appoh 6:18:22 (sp18, before the S18 Attack), carnifex 6:13:05 (the S21 Attack;
+  the creator was spectating from 6:12:34, so the Attack now starts at the coin-in) and 6:16:48
+  (during the S7 Defend, the S7 Attack's spawn). [you: Appoh 6:18:22; data: `spawn.py coins`]
 
 ## To check [mine]
 

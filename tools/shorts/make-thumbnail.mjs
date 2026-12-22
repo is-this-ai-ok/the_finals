@@ -16,7 +16,11 @@
 //               (default centred); blur = gaussian sigma (default 30)
 //   lines:      ["Where to", "*Position", ...]   one line each; a leading * makes it yellow;
 //               a line can be { text, size } to set its own px (e.g. a huge map name)
-//   label?:     "Nozomi Citadel"
+//   label?:     "Nozomi Citadel", or ["Moving Platform", "Entrance & Villa Compound"] for lines
+//   labelSize?: label px (default 72; smaller for a long two-line label)
+//   badge?:     { image, size?, x?, y? }  a round badge (e.g. shorts/image/Moving_Platform_Badge.svg)
+//               centred on the object's top-right corner, size px wide (default 230);
+//               x / y nudge it (px, + = right / down)
 //   size?:      text px (default 178)
 // `at` is a time in the source YouTube video ("24:29.5", the creator's clock) or
 // seconds from the match's Start (a number, like the spec's clip `t`).
@@ -99,7 +103,18 @@ try {
   });
   // Text centred a little above the middle: Shorts shelves crop the top and sides.
   const textH = items.reduce((n, l) => n + (l.size || size) * 0.98, 0);
-  const top = Math.round(H / 2 - (textH + (cfg.label ? 140 : 0)) / 2 - 70);
+  const labelLines = cfg.label ? [cfg.label].flat() : [];
+  const top = Math.round(H / 2 - (textH + (labelLines.length ? 68 + (cfg.labelSize || 72) * labelLines.length : 0)) / 2 - 70);
+  // The badge sits on the object's top-right corner (the object is centred by its shift).
+  let badge = '';
+  if (cfg.badge) {
+    const [ow, oh] = execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', path.join(out, 'obj.png')], { encoding: 'utf8' }).trim().split(',').map(Number);
+    const bw = cfg.badge.size || 230;
+    const objW = ow * height / oh, objLeft = W / 2 + objW * (cfg.subject.shift ?? -46) / 100;
+    const bx = objLeft + objW - bw / 2 + (cfg.badge.x || 0), by = Math.round((H - height) / 2) + 40 - bw / 2 + (cfg.badge.y || 0);
+    fs.copyFileSync(path.resolve(ROOT, cfg.badge.image), path.join(out, 'badge' + path.extname(cfg.badge.image)));
+    badge = `<img class="badge" src="badge${path.extname(cfg.badge.image)}" style="left: ${Math.round(bx)}px; top: ${Math.round(by)}px; width: ${bw}px">`;
+  }
   fs.writeFileSync(path.join(out, 'thumb.html'), `<!doctype html><html><head><style>
   html, body { margin: 0; width: ${W}px; height: ${H}px; overflow: hidden; background: #111317; }
   .bg { position: absolute; inset: 0; width: ${W}px; height: ${H}px; }
@@ -112,13 +127,15 @@ try {
     -webkit-text-stroke: 16px #000; paint-order: stroke fill;
     text-shadow: 0 10px 0 #000, 0 0 40px rgba(0,0,0,0.7); }
   .y { color: #ffef3a; }
+  .badge { position: absolute; filter: drop-shadow(0 8px 18px rgba(0,0,0,0.6)); }
   .label { display: inline-block; margin-top: 34px; padding: 10px 34px 12px; background: rgba(17,19,23,0.88);
     border: 4px solid #fff; border-radius: 14px; font-size: 72px; line-height: 1; letter-spacing: 2px;
     -webkit-text-stroke: 0; text-shadow: none; color: #fff; }
 </style></head><body>
   <img class="bg" src="bg.png">
   <img class="obj" src="obj.png">
-  <div class="text">${lines.join('')}${cfg.label ? `<div class="label">${esc(cfg.label)}</div>` : ''}</div>
+  ${badge}
+  <div class="text">${lines.join('')}${labelLines.length ? `<div class="label"${cfg.labelSize ? ` style="font-size: ${cfg.labelSize}px"` : ''}>${labelLines.map(esc).join('<br>')}</div>` : ''}</div>
 </body></html>
 `);
   const png = path.join(dir, 'thumbnail.png');

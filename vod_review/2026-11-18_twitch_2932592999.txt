@@ -27,11 +27,13 @@
 17:26 Cashout Attack
 17:47 Team Stole a Cashout
 17:47 Cashout Defend
-18:09 Cashout Attack
+18:17 Cashout Attack
+18:17 Spawn
 20:12 Enemy Team Wiped
 20:33 Team Started Cashout
 20:33 Cashout Defend
-21:43 Cashout Attack
+21:54 Cashout Attack
+21:54 Spawn
 22:17 Our Team Wiped
 22:38 Spawn
 23:24 Our Team Wiped

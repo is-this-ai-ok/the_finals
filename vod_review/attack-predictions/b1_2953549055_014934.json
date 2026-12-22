@@ -1,0 +1,61 @@
+[
+ {
+  "t": 6624,
+  "station": "2",
+  "runner_up": "9",
+  "at": [
+   2157,
+   1599
+  ],
+  "target": "the orange (turtle) team's +$8,000 row, marker B 'CASHOUT $8000'",
+  "player": {
+   "t": "1:50:24",
+   "x": 2300,
+   "y": 1575,
+   "facing": "W (~270)",
+   "zone": "Residential [VAIIYA]",
+   "anchor": "drop-in fitted to sp5 (assumed, no Bernal spawn photos); B 12 m ahead-below on a white roof with two white tanks",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "attempts": [
+   {
+    "t": "1:50:24",
+    "spawn_t": "1:49:34",
+    "ends": "our steal (1:50:49)",
+    "saw_box": true
+   }
+  ],
+  "spawn_of_attack": true,
+  "why": "Target: at 1:50:24 the orange row reads $2,000 + $8,000 and B is 'CASHOUT $8000'; B closes steadily from the drop-in (142 m 1:49:36, 133, 123, 48 m 1:50:04, 33 m 1:50:14, 20 m 1:50:17, 12 m 1:50:24, 6 m 1:50:34 with the box in view, 2 m 1:50:43 'THANKS', the steal at 1:50:49 with the box 12 m below through a goo-covered hole), so the drop-in is the Attack's start. Zone by look: 1:50:17 a white room with a black wall lettered 'Real Fruit But Better', a 'trentila' sign, green-framed door and a green floor runner; 1:50:24 a white roof with two white water tanks ahead (Residential's white / lime VAIIYA look; the S2 room and S9 tanks entries are [mine]). Geometry (FOV measured on this stream ~130 deg, f ~436 px, from B's bearing in two frames 2 s apart facing W and S): 1:52:13, standing ~25 m N of our B box facing N (compass N centred), A 162 m ahead at ~348; A = S4 (dome) fits from S2 (352 deg, 2352 u, 12.6 u/m) and from S9 (349 deg, 12.7 u/m): PASS for both; from S20 (8 deg) the bearing fails by 20 deg: FAIL; S18 FAIL too (bearing 198 from S4). So B is S2 or S9 (9 m apart). From the drop-in (sp5, assumed) B 142 m at 213: S2 212 deg at 12.5 u/m PASS, S9 209 deg at 12.2 PASS. Nothing in the frames separates S2 from S9: the room has a Real Fruit poster and green floor tape (S2's [mine] entry: white room, lime floor tape, 'Real Fruit'), but my look at Perzzon 0:27:08 (S9) also shows a 'Real Fruit' banner and green doors, and S9's [mine] tell (white tanks on a steel frame) is on the roof we crossed 10 m before the box. Scale: script answers 13.1, refs 11.6, this match's confirmed pair (the user's 1:58:03 arcade spot (1734, 1832) to the linked S19: 1118 u, B 78 m at 1:57:58) 14.3; fits here at 12.2-12.7. at = sp5 + 142 m at 213 deg x 12.3 u/m (from the assumed spawn), 3 m from S2. Runner-up S9 (coin flip, 9 m apart; both icons linked once). Same cashout as the 1:50:49 Defend (predicted S2): answer both together. zone only"
+ },
+ {
+  "t": 6753,
+  "station": "4",
+  "runner_up": "22",
+  "at": [
+   1810,
+   3930
+  ],
+  "target": "the purple team's +$8,000 row (SIRMOISTCLIPZ 'STOLE CASHOUT 1'), marker A 'CASHOUT $8000'",
+  "player": {
+   "t": "1:52:28",
+   "x": 1800,
+   "y": 3480,
+   "facing": "N (compass N centred)",
+   "zone": "Chapel (inside the church nave)",
+   "anchor": "inside the church's nave at its S end (chandeliers, green arches), assumed from the look and the route; not a user spot",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "attempts": [
+   {
+    "t": "1:52:33",
+    "spawn_t": null,
+    "ends": "attack ended (1:52:42); enemy team wiped 1:52:46",
+    "saw_box": true
+   }
+  ],
+  "why": "Not a not-attack: from 1:52:13 (our B box 25 m behind, 'Let's attack Cashout A!' ping) the team went straight for the purple row's A ($8,000, 'SIRMOISTCLIPZ STOLE CASHOUT 1'): A 162 m at ~348 (1:52:13, facing N), 150 m at ~346 (1:52:15, zipline ATTACH), 108 m (1:52:19 on roofs, ziplines: B 37 -> 102 m in 4 s, so we were moved), 72 m at 1:52:25 on a roof with the yellow 'BAR' lettering on the left (Apartments' BAR building, S5's tell [you: Perzzon 0:18:01]) and an orange church front with a bell tower ahead, A at its right; 1:52:28 inside a nave with chandeliers and green arches, compass N, A 41 m dead ahead; 1:52:36 A 10 m on the left in a fight (ELIMINATED analytical), 1:52:40 facing ~355 A 9 m ahead. The box is at the nave's N end = S4's dome [S4 entry: 'from the nave roof facing N, CASHOUT 27 m dead ahead on the dome'; Perzzon's S4 approach inside the nave heading ~9, [mine] but linked S4]. From the nave's S end (where the bell tower S22 is, 1712, 3509) S22 would be beside / behind-left, not 41 m ahead: FAIL for S22; S15 (gazebo, W of the church) would be left / behind: FAIL. A 162 m from ~25 m N of S2 at ~348 lands on S4 (2352 u at 352 deg, 12.6 u/m): PASS. The same A was 130 m at ~314 from the drop-in (sp5 assumed, S4 at 303 deg, 11.8 u/m): PASS. at = the assumed nave S end (1800, 3480) + 41 m N at ~11 u/m (the dome is high, so the reading runs long): (1810, 3930), ~3 m from S4. Runner-up S22 (the bell tower, the other dome in the Chapel). likely"
+ }
+]

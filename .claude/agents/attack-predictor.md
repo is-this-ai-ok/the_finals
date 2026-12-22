@@ -33,11 +33,17 @@ Trust only `[you: …]` and `[data]` entries.
 ## Per Attack
 
 1. **What the script knows:** since `attack.py split` (2026-12-17) each Attack is one attempt:
-   our team wipe ends it and the respawn starts the next Attack. `attack.py attempts KEY T` lists
-   it (an older, unsplit one has several, cut at our team wipes), each with the Spawn it starts
-   from (or none: we were already out on the map) and how it ended (our wipe, our steal, the Attack's end). `spawn.py context KEY <spawn T>` gives the
+   our team wipe ends it and the respawn starts the next Attack; since 2026-12-21 the creator's
+   **coin-in** does too (a Spawn with `why: coin-in`: they died with a teammate alive and spawned
+   alone after `RESPAWN AVAILABLE IN n` and the credits screen; `coin.died` is the death).
+   `attack.py attempts KEY T` lists it (an older, unsplit one has several), each with the Spawn it
+   starts from (or none: we were already out on the map) and how it ended (our wipe, the
+   creator's death, our steal, the Attack's end). Predict a coin-in's Spawn like a respawn (a
+   teammate can still be close: Appoh 6:18:22 had one 8 m away, so labels aren't markers). `spawn.py context KEY <spawn T>` gives the
    linked stations after a spawn and each Spawn icon's distance to them.
    **Is that spawn the Attack's?** One that starts the Attack (the respawn, same second) is. One
+   during our own Defend more than ~5 s before the steal isn't (we came back to defend; `attempts`
+   leaves it out) [you: carnifex 6:16:49 Galaxy, 2026-12-21]. One
    *before* the start (the match start, or a respawn up to 90 s earlier) is only if the frames
    between show us heading straight for this cashout; we often went for a vault, a fight or our
    own box first [you: 2026-12-18, 2955123035 0:49:58 "going toward a vault", 2952256378 0:39:24].

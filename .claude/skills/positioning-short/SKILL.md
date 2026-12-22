@@ -7,9 +7,10 @@ description: Build a "map positioning" Short (vertical, 1080×1920) for THE FINA
 
 A ~60–120 s vertical Short teaching positioning at one cashout station, for players who
 find positioning hard. Since 006 a Short compares **several top players** at the same
-station. Copy the spec from the latest one, `shorts/008_Fortune-Stadium_Sector-4_Defend/`
-(006 and 007 are the same format): it has the current caption, header, inset, pop-up,
-drawing and music settings. 001–005 are the older single-creator format; leave them
+station. Copy the spec from the latest one, `shorts/012_SYS-HORIZON_Work-Space_Defend/`
+(the model since 2026-12-22): it has the current caption, header, inset, kill-feed, lessons
+list (`hot` / `lit`), card, drawing, timed-arrow and music (loop, per-song levels) settings.
+008 is the model for a HUD-still team-wipe scene (`pop`), which 012 doesn't have. 001–005 are the older single-creator format; leave them
 as they are. Run everything from the repo root.
 
 **Who does what.** The user plans the Short as a Short idea in the app (step 0), picks
@@ -48,24 +49,42 @@ puts it out of story order (008: Perzzon's goo clip came just before the wipe st
    `hot` (others `dim`), followed by its enemy clips.
 8. **Enemy-appears clips:** usually `**Say:** (silent)`, letting the push play.
 9. **Outro over the last clip** (no separate outro scene): "N top players …", the
-   takeaways ("One, … Two, …"), "Next time on <Map>, try …", and always the question
-   "Tell me your advice to low rank players like me in the comments."
+   takeaways ("One, … Two, …"), "Next match on <Map>, try …", and the question. Since 010 the
+   user closes with their own "Tell me in the comments which map you struggle to defend."
+   (they replaced "Tell me your advice to low-rank players like me" in 010, 011 and 012): draft
+   that one. The outro line starts right at the scene start (`voDelay` ≈ 0.1; 012: "start the
+   voiceover immediately"), and the clip ends ~2 s after the line (`post` = voice + 2).
 
-**Numbered bullets** (006): when the outro lists takeaways, show them as a numbered list
-(`bullets`, each item's `at` on its number word). Not every Short: decide from the
-idea's description and notes. Use them when the user writes the takeaways as a list or
-says the players all did the same few things (006: "get to the roof, break the
-zipline, deal damage"); leave them out when the players each did something different
-(007, 008) or the outro is just a question. Mention the choice when showing the draft.
+**The lessons list (the default since 011/012; build it in the draft, don't wait for a note).**
+When the Short teaches numbered lessons ("Lesson one: …", "First lesson: …"; 009, 011, 012
+all did), the takeaways show as a numbered list (`bullets: { at: [50, 380], hot?, items: [{ at,
+lit?, text }] }`, the lesson in 3–5 words, e.g. "Go to the highest ledge"):
+- **Lesson clips** (from the clip that says "Lesson one" to the last top-player clip): only the
+  lessons said so far are listed; the current lesson is lit (`hot`: its index, the others
+  dimmed). The clip that brings a lesson in fades it in on its **number word** ("one", "two",
+  not "Lesson": the reviewer found 0.35 s early), the rest have `at: 0`.
+- **Enemy-appears clips** after the lessons: all lessons listed, **all lit** (no `hot`; 012
+  note 14: "I want both bullet points to be highlighted").
+- **Maps and the card:** no list (bullets are clip-only in the renderer).
+- **Outro:** all lessons listed **from the scene start, dimmed**, each lit on its number word
+  ("One," / "Two,"): `at: 0, lit: <word time>` (012 note 8: "show the numbered bullet points from
+  the start. you can keep it dimmed until its mentioned").
+Leave the list out only when the players each did something different and the Short has
+no numbered lessons (007, 008). Mention the choice when showing the draft.
 
-**Points that run over several scenes** (009): when the user wants the takeaways listed
-while their clips play, with the current one lit, give each of those clips `bullets` with
-`hot` (the point's index; the others dimmed) and `at: 0` on all but the scene that brings a
-point in (that one fades it in, e.g. `at: 0.3`). Only the points said so far are listed.
-**Kill feed on a played clip** (009): an `inset` with `show: [from]` (s into the clip) grows
-the streamer's kill feed into the band's top third once the kill shows (carnifex's
-`{ crop: [1500, 10, 380, 95], at: [46, 600], scale: 2.6 }`); give the clip a `hold` so it
-stays up long enough to read. **Naming the players** (009): a `card` scene shows their logos
+**Scene numbers in the user's notes:** the app numbers scenes from 1 (script.md too); the
+note's `scene` field is 0-based. In 012 note 2 the user's list read one lower than the app
+("9–12, 14, 15, 17–18" meant scenes 10–13, 15, 16, 18, 19). When a list of scene numbers only
+makes sense shifted (it skips a matching clip, or names a map for a clip-only feature), take
+the coherent reading and say which scenes you used in the reply.
+**Kill feed on a played clip** (009; 012 the default): an `inset` with `show: [from]` (s into
+the clip) grows the streamer's kill feed into the band's top third (`at: [46, 600]`, scale so
+it's ~990 px wide). **Every enemy-appears clip that ends on a kill gets it for its last 1.3 s**
+(`show: [post − 1.3]`; 012: 0.6 s → "0.8" → "1.3 sec"). Measure the crop per VOD on a frame
+0.5 s before the clip's end (the rows fade out after ~5 s; take the whole feed, the top row
+uncut, a few px above it): carnifex `[1500,10,380,95]` ×2.6, commit (bZsmUqUAiNw)
+`[1480,20,390,70]` ×2.5, AztractTV `[1450,12,420,118]` ×2.35, NAGHOSTX6 `[1430,15,430,75]` ×2.3.
+Check it doesn't meet the lessons list (list rows end at y ≈ 592; the feed starts at 600). **Naming the players** (009): a `card` scene shows their logos
 and names in the middle of the band (`header: "none"`). Give it `vod`, `match`, `t` (and `crop`) to play a clip behind them, blurred and dimmed
 (`dim`, default 0.7) so the names read and the clip shows faintly (009: commit's clip of the station).
 
@@ -89,10 +108,26 @@ their counts are what matter). The user liked this layout: use it on every new S
 | commit | `[58,910,428,120]` | `[1510,905,350,98]` |
 | lost (LostBoyKaleido) | `[58,912,400,112]` | `[1475,893,424,119]` |
 | perzzon (11-25, 12-14 VODs) | `[62,926,390,109]` | `[1510,928,348,98]` |
-| impieux (12-03 VOD; controller HUD, a cross, so it fits small) | `[70,922,422,118]` | `[1508,818,345,238]` |
+| impieux (12-03 VOD; controller HUD) | `[70,922,422,118]` | own box: `{crop:[1508,818,345,238], at:[653,1479], scale:0.8}` |
+| AztractTV (12-16 VOD; controller HUD) | `[70,930,470,132]` | `[1170,805,714,200]` (or an own box as impieux's) |
+| NAGHOSTX6 (12-14 2958445315 VOD) | `[75,935,470,132]` | `[1425,915,420,118]` |
 | uni (uni_, 12-12 VOD) | `[62,922,372,104]` | `[1490,910,393,110]` |
 | NotBubba (notbubbaa_, 12-14 2958849301 VOD) | `[62,927,390,109]` | `[1495,927,378,106]` |
 | Lamp (lamp, 11-18 VOD) | `[62,935,390,109]` | `[1510,915,345,97]` |
+
+**Controller HUDs** (a cross of gadget icons, impieux, AztractTV): the cross is ~1.5:1, so in
+the standard 3.57:1 plate it comes out tiny or half empty (012's first render: 218×136 in a
+484 plate). Give it its own box instead, as the user asked on 010 ("lets not have the box for
+health bar and loadout be the same … adjust the size and y position"): `at`/`scale` keeping
+the right slot's x, lower and larger (impieux: `at: [653, 1479], scale: 0.8`, 276×190). The
+health bar keeps the standard left box.
+
+**Stream overlays inside the 4:5 crop** (012 AztractTV: a purple name bar across the top and a
+controller widget bottom-centre): look at the whole VOD frame when measuring the boxes. If an
+overlay sits in the centre 864 px, give that VOD's clips a `crop` [x, y, w, h] (4:5) that leaves
+it out (012: `[612, 30, 696, 870]` hides the bar and puts the widget under the plates), and
+check a rendered frame of a *moving* part of the clip (a crop bug once stretched a 612×30 strip
+over the whole scene and only the user caught it).
 
 The older Shorts (006–008) placed them with `at`/`scale`; those crops, for creators not
 yet measured for the boxes:
@@ -170,6 +205,23 @@ under the voice; `"musicGapVolume": 0.45` raises it wherever the voice pauses fo
 voice returns, so silences aren't dead air but the music stays under the voice level
 (0.65 made the gaps louder than the voice in 006).
 
+**Music check: do it when writing the spec, every time, including a song the user picked**
+(010: the audio stopped dead at the end; 011: a near-silent stretch of the song; 012: the
+user's song was 79.8 s for a 2:05 Short and faded out under the silent clips, "the music
+needs to be intense when (silent)"). Before showing the draft:
+1. `ffprobe` the song's length against the draft's length. Shorter (or within ~10 s): set
+   `musicLoop` to its loud part straight away.
+2. Map its loudness every 2 s (`ebur128=metadata=1`, short-term `S`) and find the loud part
+   (012: -8 to -10 LUFS from 18 to 76 s, -12 before, a fade after 76). Loop that part
+   (`musicLoop: [18, 76]`, which also starts the Short loud) or `musicStart` past a quiet intro.
+   No stretch under the silent (`(silent)`) clips may land on a quiet part or the fade.
+3. Set the levels from that loudness, not the defaults: the song at volume 1 measures L
+   (short-term, its loud part); `musicVolume` = 10^((−28.5 − L)/20) puts it ~12 dB under the
+   −16.5 LUFS voice, `musicGapVolume` = 10^((−19 − L)/20) keeps silent clips intense but ~2 dB
+   under the voice. 012's song (L ≈ −8.7) needed 0.10 / 0.30, not 0.16 / 0.45 (the reviewer
+   measured the gaps louder than the voice).
+Say in the draft message which song it is, its length, and the loop.
+
 ## Steps
 
 0. **Short idea (from 2026-12-08).** The user plans a Short in the app as a Short idea:
@@ -216,10 +268,24 @@ voice returns, so silences aren't dead air but the music stays under the voice l
      4:5 crop; when the user moved or zoomed the crop, `crop` [x, y, w, h]: copy it onto the still clip scene; `t` = `vodT` − the match's Start). `outside` counts shapes the crop
      cuts off: tell the user. Each `at` is a placeholder (0.8 s apart, in order); retime
      them to the words (step 7), keeping the order.
+   - **Never reorder the user's marks**, even when the line names them in another order
+     (012 note 1: I drew the red polygon first because the line said "open space" first; "the
+     purple box needs to appear first"). Spread them over the words in their order; if the
+     words and the order really clash, ask in the draft message.
    - A map drawing gives `arrows` (`{ from, to }`, or `{ path }` for a route; merge into the spec's `arrows`, keeping the names) and
      a map `scene` entry (`arrows` with `draw` windows, `rings`, `cones` and `shapes` with `draw`), in order;
      `bounds` is the box around the drawing, a start for that scene's view. Its `text`
-     says what it's for (e.g. where enemies come from).
+     says what it's for (e.g. where enemies come from). **Frame the view tight** on `bounds`
+     plus the station, ~10% margin (010 note: "the map view is too zoomed out"); if the
+     caption band would cover the drawing, shift the view rather than zoom out.
+   - **The arrows keep the drawing's colours in every scene that shows them.** A map item
+     the user describes as "same as the previous map but highlight the arrow from the north"
+     copies that scene's arrows, colours, cones and shapes (shown from the start), with the
+     named arrow `hot` and the others `dim` (012 note 5: I rebuilt it with default red
+     arrows; "arrow color needs to be yellow").
+   - **Light an arrow when its route is named** (012 note 9): `hot` / `dim` take a time (s into
+     the scene), so the route said last ("let's see them come from the south") pulses from
+     that word and the others dim from then: `{ id, hot: 8.3 }`, `{ id, dim: 8.3 }`.
 
 1. **Pick the VOD and spot.** The VOD must be reviewed in the map app (timestamps
    linked to icons in `app/data/map-data.json`) and downloaded by map-my-vod
@@ -282,6 +348,21 @@ voice returns, so silences aren't dead air but the music stays under the voice l
    each line. Show the user the draft, the table of lines, and anything you're unsure of
    (a guessed jump pad, a direction, story order, bullets or not).
 
+   **Before saying a draft or a voiced cut is ready, check it yourself** (each item was a
+   user note on 010–012 that a check would have caught):
+   - Defaults built in, not left for notes: the lessons list on lesson and enemy clips and the
+     outro (dimmed then lit), kill feed for the last 1.3 s on enemy clips ending in a kill,
+     controller HUDs in their own box, maps and the outro starting their line at once.
+   - Music: the song's length and loudness map done, loop set, levels from its loudness
+     (the music check above).
+   - Each new creator's VOD: boxes measured, overlays looked for, a `crop` if needed.
+   - The user's drawings in their order, arrows in their drawn colours in every scene.
+   - With a voice: `voiceover.words` set in the spec (011's first render had no captions), every
+     range's start and end checked by level (above), no dropped retake in a range.
+   - After any render: look at frames from *every* scene (a 2-per-scene contact sheet,
+     `fps=…,scale=270:-1,tile=…`) and read each one; a streaked, stretched or black frame is a
+     render fault, not motion (012: the frame at 0:42 showed it and was passed over).
+
 6. **Script feedback.** When the user has written their lines, check them for the
    beginner audience: a hook in the first 2 s (the problem, not the map name), the
    lesson said out loud so it carries to other spots, cause → effect in the clips
@@ -314,13 +395,24 @@ voice returns, so silences aren't dead air but the music stays under the voice l
    voice-cuts lists as not in the script (misheard: "bond"→spawn, "Kmit"→Commit,
    "cash app"/"cash out"/"kesha"→cashout, "glamour"→Glamor, "respond"→respawn,
    "lowering"→low-rank, "goose"→goos, "going"→gooing (the goo grenade), "Appo"→Appoh,
-   "Perzan"→Perzzon, digits→words ("2nd"→second, "2 ideas"→two) but keep zone numbers
+   "Perzan"→Perzzon, "Cs/Cis Horizon"→SYS-HORIZON, "workspace"→Work Space, "Carnifax"→carnifex,
+   "abstract"/"Astract"→Aztract, "Nagos"→NaGhost, "Listen to"→Lesson two, "high sledge"→highest
+   ledge, "firth"→first, digits→words ("2nd"→second, "2 ideas"→two) but keep zone numbers
    as on the map ("Sector 4"), joined names like "Cybercafe") and capitals, keeping
    each `t`. Add the comma that splits a place name cleanly ("Fangwai City," /
    "Transfer Station."). Creators' names are written as they style them: commit,
    carnifex, impieux lower-case; Appoh, Perzzon, MatoTM. Check where it split lines between
    scenes: move a `vo` boundary into the pause if a scene ends on the start of the
    next line ("Let's look at the"). Captions follow what was said, not the script.
+
+   **When voice-cuts can't find a section** (012: "can't find section 2" because "SYS-HORIZON,
+   Work Space" was heard as "Cs Horizon workspace"): fix those words in its transcript cache
+   `words.raw.txt` (same times; split or join words to match the script) and run it again;
+   don't hand-place ranges. **Retakes:** the user may say a line twice and ask you to drop
+   one (012: "Now from the south." then "Now from the north."). Delete the dropped take's words
+   from `words.raw.txt`, run voice-cuts, then set that scene's `vo` start to the onset of the
+   kept take: voice-cuts cuts in the pause *before* the dropped take, so its range still
+   holds it. Check the dropped take's time is in no `vo` range.
 
    **Check each range start against the real voice onset.** voice-cuts can start a
    range in silence before the voice (the first caption then lights up early: 006 by
@@ -332,10 +424,25 @@ voice returns, so silences aren't dead air but the music stays under the voice l
    ```
    (-40 dB catches breaths and room noise as voice.) Even at -32 dB a breath before a line
   shows as voice (009: five scenes started on one, captions 0.4–0.5 s early and lines off-centre),
-  and a short last word after a pause can look like a breath (009 lost "chaos."): check each
-  range's first and last word against its voiced stretch, and nothing voiced left outside a range. When a start moves, recompute that
-   scene's `voDelay` so the line stays centred. Then:
-   - **Default since 006: every scene keeps its planned length with its line centred**
+  and a short last word after a pause can look like a breath (009 lost "chaos.", 012 lost "both
+  ways." and the user heard it cut). silencedetect alone can't tell them apart; measure the level
+  every 0.1 s around each range start and end:
+   ```bash
+   ffmpeg -v error -ss <a−1> -t 3 -i shorts/NNN_.../voiceover_post.wav -af "asetnsamples=4800,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=/tmp/rms.txt" -f null -
+   ```
+   Speech is about −10 to −25 dB RMS; a breath or room noise −35 to −45 (012: scene 14's "All"
+   started at 50.2 s, after a −37 to −41 dB breath from 49.5 that silencedetect called voice).
+   **A voiced stretch the transcript has words in is speech, however short** ("both ways" was a
+   0.7 s stretch after a 0.4 s pause, at −20 dB): it belongs to the range. Then check nothing
+   voiced is left outside a range. When a start moves, recompute that scene's `voDelay`. Then:
+   - **Maps and the outro: the voice starts at once** (012 notes: "long silence in the
+     beginning. chop it out make this scene shorter", "start the voiceover immediately when the
+     scene starts"): `voDelay` 0.1–0.2 and the map's `dur` = voDelay + voice + 0.5 (the outro
+     clip's `post` = voice + ~2). Time its drawings from the new start.
+   - **A line split over two scenes** ("…open space, / with tall columns…"): end the first
+     part on the cut (`voDelay` = length − voice) and start the second at once (`voDelay` 0),
+     so the sentence doesn't stop in the middle.
+   - **Clips: default since 006, every clip keeps its planned length with its line centred**
      (the user asked for it on 006 and 007; 008 too). Give each voiced scene `"full":
      true` (maps too: a `full` map keeps its `dur`) and `"voDelay": (length − voice) /
      2`. A line longer than its scene still lengthens it; lengthen a map's `dur` or a
@@ -392,10 +499,28 @@ voice returns, so silences aren't dead air but the music stays under the voice l
    Overall loudness lands around -18 LUFS on these Shorts (006 -17.8, 007 -18.2, 008
    -18.3) because of silent clips and centred-line gaps; that's expected, not a fault.
 
-9. Thumbnail: `short-thumbnail` skill. Upload rows and scheduling: `short-upload` skill
+9. Thumbnail: `short-thumbnail` skill, **before the upload** (012 was uploaded first and the
+   user had to ask for it). Upload rows and scheduling: `short-upload` skill
    (Tuesday/Wednesday/Thursday slots; each creator's handle per platform).
 
 Remind the user to get every creator's OK before publishing their footage.
+
+## After the upload: review the notes (from 2026-12-22, the user's ask)
+
+Once a Short is on YouTube, go back over everything the user had to tell you for it, so the
+next Short needs fewer notes: its `short-notes.json` notes (with your replies), the chat
+corrections (skipped scenes, retakes, handles, schedule), script.md (your `_Suggestion:_`s
+against the recorded lines: which the user took, which they replaced), and what the
+reviewer caught. Sort each into:
+- **a new preference** → write it into this skill (or short-thumbnail / short-upload /
+  the short-reviewer agent) as the default, with the Short number and the user's words;
+- **a rule that was already here and wasn't followed** → make it a check (the list in step 5,
+  or the reviewer's), not just a sentence;
+- **a fault you could have seen** → a check before handing over.
+Then tell the user, briefly, what changed and which notes it would have saved. 010–012's
+review (2026-12-22) added the lessons-list defaults, the 1.3 s kill feed, the music check,
+the level-based voice-range check, retakes, arrow colours and timed highlights, controller
+HUD boxes, overlay crops, the outro question, and the pre-handoff checks.
 
 ## Reviewing in the app (from 2026-12-16)
 
@@ -413,7 +538,8 @@ that survives retiming), `items` (ids of the idea's items on screen), `shapes` (
 circles, arrows, polygons in **fractions of the 1080×1920 frame**: × 1080, × 1920 for output
 px; their letters A, B… are what the text's "A: …" lines mean), `text`, `status`, `thread`,
 `spec` (the folder it was written on). `scene: null` is a note on the whole Short;
-`render: true` is "Ready to render". When the user asks you to go through their notes (or
+`render: true` is "Ready to render". A note the user sets back to `open` after you
+addressed it (012 note 11) means the fix didn't work: measure again rather than nudge. When the user asks you to go through their notes (or
 names the Short), take its `open` notes, make the changes in the spec / script.md, then
 for each set `status: "addressed"` and append `{ "by": "claude", "text": <what you changed,
 one or two sentences>, "at": <ISO time> }` to `thread`. Never set `resolved`: the user

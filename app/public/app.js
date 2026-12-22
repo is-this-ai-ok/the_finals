@@ -3942,8 +3942,32 @@ function pickImg(src, alt, cls) {
   return img;
 }
 
+// The Shorts scheduled or uploaded on YouTube (a youtube_id in shorts/youtube_uploads.csv), per
+// map: { Defend, Attack }, for the Matches page's map cards. Fetched again (at most every few
+// seconds) whenever the page draws, so a Short just scheduled shows up; not on the hosted site.
+const matchShorts = { byMap: new Map(), sig: null, at: 0 };
+async function loadMatchShorts() {
+  if (hosted() || state.readOnly || Date.now() - matchShorts.at < 5000) return;
+  matchShorts.at = Date.now();
+  try {
+    const r = await fetch('api/shorts').then((x) => x.json());
+    const byMap = new Map();
+    for (const s of r.shorts || []) {
+      if (!s.youtube || !s.map || !s.side) continue;
+      const c = byMap.get(s.map) || { Defend: 0, Attack: 0 };
+      c[s.side]++;
+      byMap.set(s.map, c);
+    }
+    const sig = JSON.stringify([...byMap]);
+    if (sig === matchShorts.sig) return;
+    Object.assign(matchShorts, { byMap, sig });
+    renderMatches();
+  } catch {} // no counts until the server answers
+}
+
 function renderMatches() {
   if ($('matches-view').hidden) return;
+  loadMatchShorts();
   const all = taggedMatches();
   // A pick that no longer has any match (after an earlier pick changed) is dropped.
   PICK_STEPS.forEach((s, k) => {
@@ -4035,6 +4059,20 @@ function renderMatches() {
       sn.textContent = `${c[k].done} / ${c[k].total}`;
       sn.title = `${what} predictions: ${c[k].done} evaluated of ${c[k].total} made`;
       b.appendChild(sn);
+    }
+    // Top left on a map: its Shorts on YouTube, the Defends' and the Attacks'.
+    const sh = step.key === 'map' && v && !state.readOnly && matchShorts.byMap.get(v);
+    if (sh) {
+      const box = document.createElement('span');
+      box.className = 'pk-card-shorts';
+      box.title = `Shorts scheduled or uploaded: ${sh.Defend} Defend, ${sh.Attack} Attack`;
+      for (const [n, cls, what] of [[sh.Defend, 'defend', 'Defend'], [sh.Attack, 'attack', 'Attack']]) {
+        const sn = document.createElement('span');
+        sn.className = 'pk-card-short ' + cls + (n ? '' : ' none');
+        sn.textContent = `${what[0]} ${n}`;
+        box.appendChild(sn);
+      }
+      b.appendChild(box);
     }
     b.onclick = () => {
       if (step.multi) {
@@ -4957,12 +4995,17 @@ function attackSpawns(file, a) {
   const wipes = ts.filter((x) => x.tag === 'team_wipe_ours' && near(x)).map((x) => x.t);
   const spawns = ts.filter((x) => isSpawnTs(x) && near(x)).sort((x, y) => x.t - y.t);
   const phaseEnds = ts.filter((x) => x !== a && INTERVAL_TAGS.includes(x.tag) && x.end != null).map((x) => x.end);
+  // A spawn while our Defend runs was to defend it, unless within 5 s of the Attack (the box being stolen as we spawned).
+  const defends = ts.filter((x) => x.tag === 'cashout_defend' && x.end != null);
+  const inDefend = (s) => a.t - s.t > 5 && defends.some((d) => d.t <= s.t && s.t < d.end);
   let first = null;
   for (const s of spawns) {
-    if (s.t <= a.t && !wipes.some((w) => s.t < w && w <= a.t) && !phaseEnds.some((e) => s.t < e && e < a.t - 3)) first = s;
+    if (s.t <= a.t && !wipes.some((w) => s.t < w && w <= a.t) && !phaseEnds.some((e) => s.t < e && e < a.t - 3) && !inDefend(s)) first = s;
   }
   const lastWipe = Math.max(...wipes.filter((w) => w <= a.t), -Infinity);
-  const dead = lastWipe > -Infinity && !spawns.some((s) => lastWipe < s.t && s.t <= a.t);
+  // Or the creator dead (a coin-in during it, `coin.died` before its start).
+  const dead = (lastWipe > -Infinity && !spawns.some((s) => lastWipe < s.t && s.t <= a.t))
+    || spawns.some((s) => s.coin?.died != null && s.coin.died <= a.t && a.t < s.t);
   return [...(dead || !first ? [] : [first]), ...spawns.filter((s) => s.t > a.t)];
 }
 
@@ -5445,7 +5488,7 @@ function shortsPoll() {
 // ------- the Short being worked on
 // sv: its player and note layer, the note being written, the In of an interval note, the selected
 // note, and what's loaded (`key`: the spec folder and its files' times, or the rough cut's JSON).
-const sv = { id: null, player: null, overlay: null, composer: null, inPoint: null, selected: null, key: '', seq: 0, folder: null, script: null, words: null, draft: false, el: {}, live: '' };
+const sv = { id: null, player: null, overlay: null, composer: null, inPoint: null, selected: null, key: '', seq: 0, folder: null, script: null, words: null, draft: false, el: {}, live: '', open: new Set() };
 const SHORT_NOTE_COLOR = { open: '#ffd400', addressed: '#5fb4ff', resolved: '#5fc98a' };
 const SHORT_NOTE_LABEL = { open: 'waiting on Claude', addressed: 'ready for you to review', resolved: '✓ complete' };
 const SCENE_KINDS = { clip: 'Clip', still: 'Still', map: 'Map', zoom: 'Zoom', text: 'Described' };
@@ -5479,7 +5522,7 @@ function shortViewClose() {
   sv.player?.destroy();
   sv.ro?.disconnect();
   sv.roW?.disconnect();
-  Object.assign(sv, { id: null, player: null, overlay: null, composer: null, inPoint: null, selected: null, key: '', folder: null, script: null, words: null, el: {}, live: '' });
+  Object.assign(sv, { id: null, player: null, overlay: null, composer: null, inPoint: null, selected: null, key: '', folder: null, script: null, words: null, el: {}, live: '', open: new Set() });
 }
 
 function shortViewOpen(idea) {
@@ -5882,6 +5925,16 @@ function renderShortSide(idea) {
 function shortItemsPane(idea, pane) {
   const usage = shortItemUsage(), f = shortFolderOf(idea);
   if (sp.idea === idea && sp.mode === 'edit' && !idea.items.includes(sp.item)) spStop(); // its clip was removed
+  if (idea.items.some((it) => itemOpen(idea, it))) {
+    const all = Object.assign(document.createElement('button'), { className: 'si-compact-all', textContent: '▴ Compact all', title: 'Fold every item back to one line' });
+    all.onclick = () => {
+      sv.open.clear();
+      if (sp.mode === 'edit') spStop();
+      sv.selected = null;
+      renderShortSide(idea);
+    };
+    pane.appendChild(all);
+  }
   idea.items.forEach((it, i) => {
     pane.appendChild(ideaItemRow(idea, it, i, usage.get(it.id) || [], f));
     if (sp.mode === 'edit' && sp.item === it) {
@@ -5960,6 +6013,7 @@ function shortAddScene() {
   sv.player.pause();
   const it = { id: newId(), kind: 'scene', text: '' };
   idea.items.splice(shortInsertAt(idea), 0, it);
+  sv.open.add(it.id);
   touchItem(it);
   scheduleSave();
   shortsUi.side = 'items';
@@ -5992,23 +6046,49 @@ function skippedItemRow(idea, it, i) {
   return r;
 }
 
+// Items start compact (one line each, so a long list fits and reorders with a short drag); a row
+// opens when clicked, or while its clip is being trimmed or one of its notes is selected.
+const itemOpen = (idea, it) => sv.open.has(it.id) || (sp.mode === 'edit' && sp.item === it)
+  || (!!sv.selected && ideaNotes(idea).some((n) => n.id === sv.selected && n.items?.includes(it.id)));
+
+// A compact item: its number, kind and the first line of its text. Click: open it and go to where
+// the Short shows it (or to its frame).
+function compactItemRow(idea, it, i, uses) {
+  const r = document.createElement('div');
+  r.className = 'si-item si-compact';
+  r.dataset.id = it.id;
+  r.title = (it.text ? it.text + '\n\n' : '') + 'Click: open it' + (uses.length ? ' and go to where the Short shows it' : '');
+  const text = it.text.split('\n')[0];
+  r.append(Object.assign(document.createElement('span'), { className: 'si-no', textContent: i + 1 }),
+    Object.assign(document.createElement('span'), { className: `si-kind k-${it.kind}`, textContent: it.kind === 'shot' ? 'Shot' : it.kind === 'map' ? 'Map' : ideaKinds[it.kind] }),
+    Object.assign(document.createElement('span'), { className: 'si-ctext' + (text ? '' : ' muted'), textContent: text || '(no description)' }));
+  r.onclick = () => {
+    sv.open.add(it.id);
+    if (uses.length) {
+      sv.player.pause();
+      sv.player.seek(uses[0].start + 1e-3);
+    } else if (it.kind === 'shot') playIdeaItem(it);
+    renderShortSide(idea);
+  };
+  if (!state.readOnly) dragIdeaItem(r, idea, it);
+  return r;
+}
+
 function ideaItemRow(idea, it, i, uses, folder) {
   if (it.skip) return skippedItemRow(idea, it, i);
+  if (!itemOpen(idea, it)) return compactItemRow(idea, it, i, uses);
   const r = document.createElement('div');
   const editing = sp.mode === 'edit' && sp.item === it;
   r.className = 'si-item' + (editing ? ' editing' : '');
   r.dataset.id = it.id;
   const clip = it.kind === 'clip';
   const drawable = it.kind === 'map' || (it.kind === 'shot' && it.photo);
-  r.title = uses.length ? 'Go to where the Short shows it' : clip ? 'Play and trim the clip here' : it.kind === 'map' ? 'Draw circles and arrows on the map' : 'Go to this frame';
+  r.title = 'Click: fold it back to one line';
   r.onclick = () => {
-    if (uses.length) {
-      sv.player.pause();
-      return sv.player.seek(uses[0].start + 1e-3);
-    }
-    if (clip) spEdit(idea, it);
-    else if (it.kind === 'map') openAnnotator(idea, it);
-    else if (it.kind === 'shot') playIdeaItem(it);
+    sv.open.delete(it.id);
+    if (editing) spStop();
+    if (sv.selected && ideaNotes(idea).some((n) => n.id === sv.selected && n.items?.includes(it.id))) sv.selected = null;
+    renderShortSide(idea);
   };
   if (drawable && (it.marks?.length || it.kind === 'map')) {
     const thumb = markThumb(idea, it);

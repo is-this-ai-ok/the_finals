@@ -1,0 +1,9 @@
+## commit (lycommit 2026-12-01_yt_bZsmUqUAiNw) R2 11:36:05, Seoul Standard Issue: Attacks 11:40:39, 11:41:10, 11:42:06
+
+- All three Attacks are on one cashout: the orange crown team's (The Powerhouses?) $12,000, marker C, on the board from 11:40:39 and doubled to $24,000 by Double Jeopardy at 11:41:20. D (white, empty) was an empty station the whole time; at 11:44:29 we plugged our vault-5 box into D, which the user linked to S5. I took D as S5 from 11:40 on (same letter, still empty) [mine].
+- Both respawns (11:41:10, 11:42:06) look like the same spot: under a concrete overhang, tree planters W, a tall red block with white vertical lettering and a cyan "THE FINALS" sign N-NW, an open railing E. D at ~317, ~35-39 m puts it near (2460, 450), E of the Apartments' south garden, 21-28 m from sp20 / sp18 / sp19. Could be a spawn with no icon yet [mine].
+- A sign "…리스은 진료소" with English under it (clinic / INFIRMARY) on a white roof with green turf, right below the roof we stood on at 11:41:24 and 11:42:22 (facing ~50-60). The same sign as rework view p9w7's "…진료소 INFIRMARY"? [mine]
+- A red-walled roof with a green helipad (white markings) seen below on the S side at 11:42:36-41 from a high roof. map.md says the rework removed such a pen E of the west block: it seems to be still there somewhere [mine].
+- A "안내 데스크" counter lobby at 11:40:29 (beige walls, plants, a fight at a revive). map.md puts that counter in the Hospital east block (S3's route), but D read 104-123 m in the next 10 s puts us nearer the west block: the counter may repeat [mine].
+- Field of view for this stream wasn't measured (no user position with a marker in this window); bearings assume 100-120 [mine].
+- 11:40:39 is 7 s long and ends in our wipe ~75+ m from C, fighting the C team. I predicted it as an Attack; it may be "not an attack" for the user [mine].

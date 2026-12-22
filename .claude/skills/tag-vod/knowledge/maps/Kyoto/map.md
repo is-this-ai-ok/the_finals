@@ -82,6 +82,29 @@ and from the predictors' marker readings between stations the user then linked: 
   is the Ape Squad image's own pixels (1616 units across), not the larger grid the other maps
   use; ~2.9 is right for it, checked against the user's spots 11 times. [data]
 
+## Spawns
+
+The first 4 Spawn icons, made by the user in the 2026-12-21 review (Attack round r6, lamp R2
+Suspended Structures 0:15:50); photos on the icons (`spawn.py evidence Kyoto`).
+- **sp1 (761, 795), Residential's SE edge by Temples**: team respawn; facing ~73°, S12 (A) ~72–75 m
+  at ~61°, the route over the big temple hall roof. [you: lamp 0:17:15, photo `mxxtm2q35wrhm.jpg`;
+  predicted "none" ✕ ~0.5 m]
+- **sp2 (1036, 1066)**: a coin-in, before the 0:18:09 S12 Attack. [you: lamp 0:18:17, photo
+  `mxxtmo3d4xjdc.jpg`; the detector missed it then (the countdown went unread under other text)]
+- **sp3 (1069, 554), Villa Compound east of the pond (~35 m S of S5)**: a coin-in; upstairs in a
+  dark tatami room, D (S14) 51 m at ~281°. [you: lamp 0:21:54, photo `mxxtqfqqae170.jpg`;
+  predicted "none" ✕ ~15 m]
+- **sp4 (885, 407), Villa Compound south**: team respawn; A (S9) ~76–79 m, the Temples pagoda
+  40–41° clockwise of A (no compass digits under a bright sky). [you: lamp 0:23:47, photo
+  `mxxtrxm97qy7x.jpg`; predicted "none" ✕ ~6 m]
+
+## Attack round r6 (2026-12-21: lamp 0:15:50, impieux 2:37:12, carnifex 0:44:10)
+
+- **Stations 10 of 10**: 9 from the chain (all your Defends linked), carnifex 0:46:29 checked on
+  frames (S5: we left our S2 box before it was stolen and went for B), impieux 2:47:09 S5 from the
+  S4 marker + the pagoda line (likely). Spawns 3 of 3 "none" right (new sp1, sp3, sp4). [you; data]
+- At 2.9 u/m the S2 → S5 reading (148 m, 416 u) gave 2.81: the scale holds. [data]
+
 ## Zones and how to recognise them
 
 Zones are the app's (the user's) zone polygons. Answers so far by zone (39, after round 5):

@@ -1,0 +1,63 @@
+[
+ {
+  "t": 8442,
+  "station": "2",
+  "runner_up": "9",
+  "at": [
+   1960,
+   1280
+  ],
+  "player": {
+   "t": "2:20:42",
+   "x": 1707,
+   "y": 1768,
+   "facing": "W (~266)",
+   "zone": "Library (east block)",
+   "anchor": "green Library hall with a big staircase with black railings on the left and tall windows on the right, the S5 photo's hall look [you: Perzzon 7:14:35 spot (1707, 1768)] — same look, not re-found from the same side",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Scale: script 11.4, map.md 15.3 (long readings); used 15.3. Same cashout: nothing linked in this match. Teammate SnugRelic carried vault 2's box ('2 $10000') to B and plugged in at 2:20:42 (our TEAM STARTED pop-up); we were 25 m (2:20:40, pinned left) to 37 m (2:20:42, 'B 37m' pinned left, facing ~266) from it. Zone by look: green / teal rooms with bookshelves, long reading tables, stairs with black railings = Library [you]. Spawn (2:19:55, compass ~0, a teal corridor): B 15 m pinned left, A 129 m ~50 deg left (~310). From sp14 (2145, 1231) S2 is 12 m at 288 (PASS) and S1 141 m at 307 (A, PASS 9 %); from sp15 S2 15 m behind; W-block spawns fail: sp21 has S9 on the right (82 deg), sp32 / sp19 have S9 at 25 m (FAIL vs 15). At the start (2:20:42) from the S5-like hall (1707, 1768): B 37 m behind-left fits S2 (36 m at 151); grey A 98 m ~27 deg right (~293) fits S1 (97 m at 301); S9 from any spot where A = S1 at 98 m is ~65 m (FAIL). Close box: 2:21:38-40 B 5 m dead ahead facing E (~85-88), the box on a dark teal floor with long tables, the glowing pink-lit grid glass wall on the RIGHT (S) = S2's south corridor by the edge glass [you: Perzzon 7:04:01] (also 2:21:42 B 2 m). at = the spawn and hall projections' middle (12 m from S2; spawn and A unlinked). Runner-up S9: the twin corridor in the west block. likely"
+ },
+ {
+  "t": 8668,
+  "station": "9",
+  "runner_up": "2",
+  "at": [
+   1200,
+   1270
+  ],
+  "player": {
+   "t": "2:23:40",
+   "x": 1967,
+   "y": 2597,
+   "facing": "S (~183)",
+   "zone": "Art Gallery (S part)",
+   "anchor": "red-lit hall with glass railings, a red staircase and huge 'THE F(INALS)' lettering (2:23:32-2:23:40), the Art Gallery S17 staircase look [you: balise 1:17:40 spot; the lettering is mine]; spot ±40 m",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "A new cashout (D, CASHOUT $12000; the B one ended 2:22:52). SnugRelic carried vault 4's box ($15000) to D and plugged in; at 2:24:26 (T-2) D 5 m ahead (~288, facing ~297), at 2:24:28 D 10 m in the bottom band (behind, we ran past it) = at the box. Close box (2:24:24-28): a dark teal corridor with a long glowing pink-lit grid glass wall on the LEFT facing WNW (S side), long tables, light-green pigeonhole shelves at 2:24:32 = the Library's south-edge corridor [you: zone table], which both S2 and S9 have. Telling the blocks apart: 2:23:40 in the Art Gallery's red hall (compass ~183), D 'D 100m' ~23 deg right (~206); from the S17 staircase spot (1967, 2597) S9 is 103 m at 215 (PASS: 3 %, 9 deg), S2 86 m at 180 (FAIL: 14 % short, 26 deg off), S15 101 m at 230 (24 deg off; its blue open stairwell isn't the box's corridor). For S2 to fit, the red hall would be at Work Space's west edge (2644, 2662): the glass railings and THE FINALS lettering are the Art Gallery look, not Work Space wood. 2:24:16 (T-12): outside a purple doorway, D 34 m at ~149: from S9 that's the W block's north side (790, 1749), from S2 inside the E block (1705, 1733), mild support for S9. Then a jump pad (2:23:44: D 100 -> 32 m in 4 s) and D 36-39 m due S (2:23:52 compass 180, 2:24:08 compass 231, D ~176) from a green hall. at = the 2:23:40 projection (1296, 1222), pulled N onto the corridor (17 m from S9). Anchor assumed and one reading: guess. Runner-up S2 (the twin corridor, east block; the B cashout of this round was there)."
+ },
+ {
+  "t": 8872,
+  "station": "18",
+  "runner_up": "7",
+  "at": [
+   3158,
+   2542
+  ],
+  "at_from": "icon",
+  "player": {
+   "t": "2:28:06",
+   "x": 3000,
+   "y": 2520,
+   "facing": "NE (~43)",
+   "zone": "Work Space",
+   "anchor": "skylight hall with wood beams, taken as the glass ceiling (2994, 2542) [you: 2026-12-09 answer] — the skylight's identity is mine (several skylights), ±40 m",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Our steal of team 2's B CASHOUT $18000 (Attack 2:27:09 near station, ends in our steal 2:27:52); nothing linked. Revived at 2:27:26 with B 21 m; 2:27:32 B 19 m at ~165; 2:27:38 B 5 m at ~276; 2:27:46 B 2 m, STEAL, the yellow THE FINALS terminal in an orange room with wooden slat walls and goo; 2:27:52 CASHOUT STOLEN at the box. Zone sure by look: orange / red-lit rooms with wood slat walls and wood beams, then (2:28:06, compass ~43) a big hall with a blue-sky glass skylight roof on wood beams and tall windows on the left = Work Space [you: 'orange wood building with vaults, wooden slat walls, wide wooden stairs and a glass dome']. B was 9 m ahead (~70) at 2:27:58 and 15 m behind (~130) at 2:28:02 facing 310, so the box is within ~15-20 m E/NE of the skylight hall; if that skylight is the glass ceiling (2994, 2542) [you], the box is around S18 (11 m E of it), not S12 (68 m S of S7, ~30 m S of the ceiling) or S7 (~40 m NE) — the skylight's identity is mine (Work Space has several skylights). Cross-check only (A unlinked): grey A 188-190 m at ~291-297 from the box (2:27:52 compass 258, A 33 deg right; 2:27:54 compass 300, A dead ahead): from S18 it lands 2 m from S11, from S12 17 m from S4, from S7 ~30 m from S8 / S10. S18 is also Work Space's most frequent answer (5 linked). at = S18's icon (no placed spot). Runner-up S7. zone only"
+ }
+]

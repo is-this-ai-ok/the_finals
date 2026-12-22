@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Predicted / actual Spawn icon for each Spawn timestamp (match start + team-wipe respawns), and
+"""Predicted / actual Spawn icon for each Spawn timestamp (match start, team-wipe respawns and the
+creator's coin-ins), and
 what the user's answers teach. The counterpart of station.py for spawns (knowledge/README.md →
 "Spawns").
 
@@ -10,6 +11,7 @@ what the user's answers teach. The counterpart of station.py for spawns (knowled
   spawn.py apply KEY FILE.json ...
   spawn.py report KEY
   spawn.py evidence [MAP ...] [--out DIR] [--photos]
+  spawn.py coins KEY START ... [--dry-run]
 
 KEY: a VOD in map-data.json; T: seconds or H:MM:SS (within 2 s of the Spawn).
 
@@ -33,6 +35,14 @@ evidence: per map, every Spawn icon (number, id, x/y, zone, how often linked) an
   Spawn in any VOD (start / respawn, round, variant, actual vs predicted, the user's note and
   photos, the first station after it). Writes DIR/<Map>.md (default /tmp/tag-vod/spawn-evidence);
   --photos copies the user's photos of linked Spawns to knowledge/maps/<Map>/photos/spawns/.
+coins: the creator's coin-ins in the matches starting at START (H:MM:SS): the creator died with a
+  teammate still alive, `RESPAWN AVAILABLE IN n` ran to 0, the "PRESS START / CREDITS" screen, and
+  they spawned alone (the user, 2026-12-21: link these to the Attack like a team respawn). OCRs
+  the match (cached in /tmp/tag-vod/coin/) and adds a Spawn at the first second back in the world
+  (no death screen) + 1 s, with why "coin-in" and coin { died }: the death screen's first second. A
+  countdown cut short, or GETTING REVIVED under the credits prompt, is a teammate's revive (no spawn); one followed by TEAM RESPAWNING is a team
+  wipe (its respawn is tagged already). Only a coin-in that starts one of an Attack's attempts is
+  added (one in a Defend isn't wanted). Then run `attack.py split`: a coin-in starts a new attempt.
 """
 import argparse, collections, json, math, os, shutil, subprocess, sys, time
 
@@ -145,7 +155,7 @@ def cmd_context(key, t):
             f' @ {spawns[l["poi"]][1]}' if l.get('poi') in spawns else '')
         name = vodlib.TAGS.get(y.get('tag'), y.get('text'))
         print(f'  {st.hms(y["t"])} ({y["t"] - x["t"]:+.0f} s) {name}{at}' + (f' [{y["why"]}]' if y.get('why') else ''))
-    upm = st.map_scale(data, m_id) or 12
+    upm = st.map_scale(data, m_id) or st.KNOWN_UPM.get(m_id, 12)
     fs = first_station(data, rest, x)
     target = None
     if fs:
@@ -206,7 +216,7 @@ def cmd_set(key, t, spawn, why, data=None, runner_up=None, at=None):
     if none and not xy:
         sys.exit('"none" needs the estimated spot (--at X,Y / "at"): the app draws it')
     if xy and poi:
-        upm = st.map_scale(data, m_id) or 12
+        upm = st.map_scale(data, m_id) or st.KNOWN_UPM.get(m_id, 12)
         icons = [p for p in data['maps'][m_id]['pois'] if p['type'] == 'spawn']
         near = min(icons, key=lambda p: math.dist(st.grid_xy(p), xy))
         pick_m = math.dist(st.grid_xy(next(p for p in icons if p['id'] == poi)), xy) / upm
@@ -245,7 +255,7 @@ def verdict(data, x):
     actual = next((q for q in mp.get('pois', []) if q['id'] == l.get('poi')), None)
     off = None
     if actual and p.get('at'):
-        off = math.dist(st.grid_xy(actual), (p['at']['x'], p['at']['y'])) / (st.map_scale(data, l['map']) or 12)
+        off = math.dist(st.grid_xy(actual), (p['at']['x'], p['at']['y'])) / (st.map_scale(data, l['map']) or st.KNOWN_UPM.get(l['map'], 12))
     if p.get('poi'):
         res = 'right' if p['poi'] == l.get('poi') else 'runner-up' if p.get('runnerUp') == l.get('poi') else 'wrong'
     else:
@@ -297,7 +307,7 @@ def cmd_evidence(maps, out, photos):
             continue
         items = by_map.get(m_id, [])
         pois = {p['id']: p for p in mp['pois']}
-        upm = st.map_scale(data, m_id) or 12
+        upm = st.map_scale(data, m_id) or st.KNOWN_UPM.get(m_id, 12)
         count = collections.Counter(it[4]['link']['poi'] for it in items)
         lines = [f'# Spawn evidence: {name}', '', f'Grid x/y as the app shows them (SW = 0, 0). {upm:.1f} grid units per HUD metre.', '',
                  '## Spawn icons', '', '| Spawn | id | x, y | zone | variant | Spawns linked | photos on the icon |', '|---|---|---|---|---|---|---|']
@@ -345,16 +355,132 @@ def cmd_evidence(maps, out, photos):
         print(f'{path}: {len(items)} linked Spawns')
 
 
+COIN_DIR = '/tmp/tag-vod/coin'
+
+
+def coin_ins(tsv, lo, hi):
+    """[(died, coin-in, how)] from an ocr-scan TSV of one match; how is 'coin-in', 'revived' or 'team wipe'."""
+    import re
+    rows = collections.defaultdict(list)
+    for line in open(tsv):
+        t, x, y, w, h, text = line.rstrip('\n').split('\t', 5)
+        if lo <= float(t) <= hi:
+            rows[float(t)].append((float(x), float(y), text))
+    solo, team, dead, revive, prompt = [], [], set(), set(), set()
+    for t, boxes in rows.items():
+        for x, y, text in boxes:
+            # "AVAILABLE IN" alone: a controller overlay can hide the rest and the digits (aztract).
+            m = re.search(r'AVAILABLE IN\s*(\d+)?', text)
+            if m and y > 0.85 and 'TEAM' not in text:
+                solo.append((t, int(m.group(1)) if m.group(1) else None))
+            if 'TEAM RESPAWNING' in text:
+                team.append(t)
+            if 'GETTING REVIVED' in text:
+                revive.add(t)
+            if re.search(r'PRESS START|CREDITS', text) or (y > 0.9 and 0.25 < x < 0.6 and re.search(r'\bRespawn$', text)):
+                prompt.add(t)
+            # The death screen: its banner, the countdown, the credits prompt. ("Respawn Credit!" at
+            # the left is a teammate's comms line, not ours.)
+            if (re.search(r'ELIMINATED BY|AVAILABLE IN|PRESS START|CREDITS', text)
+                    or (y > 0.9 and x > 0.25 and re.search(r'\bRespawn$', text))
+                    or (y > 0.9 and x > 0.85 and re.search(r'PREV|NEXT', text))):  # the spectator bar
+                dead.add(t)
+    out, run = [], []
+    for t, n in sorted(solo) + [(math.inf, 0)]:
+        if run and t - run[-1][0] > 3:
+            t0, t1 = run[0][0], run[-1][0]
+            read = [(t, n) for t, n in run if n is not None]
+            # What's left at the last reading, from the last one with digits (none read: unknown).
+            n1 = max(read[-1][1] - (t1 - read[-1][0]), 0) if read else None
+            zero = t1 + n1 if n1 is not None else t1 + 1
+            died = min((d for d in dead if t0 - 6 <= d <= t0), default=t0)
+            if any(t0 - 2 <= w <= zero + 20 for w in team):
+                out.append((died, None, 'team wipe'))
+            # Cut short with no credits prompt after it: a teammate's revive. (The countdown's last
+            # seconds can go unread under other text: lamp 0:18:15 read to 6, then the prompt.)
+            elif (n1 is None or n1 > 2) and not any(t1 < p <= zero + 3 for p in prompt):
+                out.append((died, None, 'revived'))
+            else:
+                # Back in the world: the first second from the countdown's 0 with no death screen.
+                # Three clear seconds in a row: the scoreboard (Tab) can hide the death screen for 2–3 s
+                # (carnifex 2:43:16 / 2:43:19 Seoul, 2026-12-21).
+                back = next((s for s in range(int(zero), int(zero) + 60)
+                             if all(u not in dead and u in rows for u in (s, s + 1, s + 2))), None)
+                if back is None:
+                    out.append((died, None, 'no coin-in seen'))
+                # GETTING REVIVED under the credits prompt: a teammate picked us up after all (Kyoto
+                # carnifex 0:19:18, 2026-12-21).
+                elif any(back - 6 <= r <= back for r in revive):
+                    out.append((died, None, 'revived after the countdown'))
+                else:
+                    # The OCR frame is ~1 s early: the landing (the user's moment, Appoh 6:18:22) is the next second.
+                    out.append((died, back + 1, 'coin-in'))
+            run = []
+        run.append((t, n))
+    # One death read as two countdowns (a few readings lost): the same coin-in once, with the first death.
+    seen, uniq = set(), []
+    for died, back, how in out:
+        if back is not None and back in seen:
+            continue
+        seen.add(back)
+        uniq.append((died, back, how))
+    return uniq
+
+
+def cmd_coins(key, starts, dry):
+    data = vodlib.load_data()
+    v = data['vods'][key]
+    video = st.video_of(key)
+    if not video:
+        sys.exit('no video for ' + key)
+    import attack
+    new_id = vodlib.id_maker()
+    os.makedirs(COIN_DIR, exist_ok=True)
+    n = 0
+    for start, rest in matches(v):
+        if not any(abs(start['t'] - st.secs(s)) <= 2 for s in starts):
+            continue
+        fin = next((x['t'] for x in rest if x.get('text') == 'Finish'), rest[-1]['t'] if rest else start['t'])
+        tsv = os.path.join(COIN_DIR, f'{key.split(".")[0]}_{int(start["t"])}.tsv')
+        subprocess.run([sys.executable, os.path.join(HERE, 'ocr-scan.py'), video, str(int(start['t']) - 5),
+                        str(int(fin) + 5), tsv], check=True, stdout=subprocess.DEVNULL)
+        print(f'match {st.hms(start["t"])}–{st.hms(fin)} {st.map_label(start.get("map"))}:')
+        for died, back, how in coin_ins(tsv, start['t'], fin):
+            if back is None:
+                print(f'  died {st.hms(died)}: {how}')
+                continue
+            near = next((x for x in v['timestamps'] if is_spawn(x) and abs(x['t'] - back) <= 3), None)
+            if near:
+                print(f'  died {st.hms(died)}, coin-in {st.hms(back)}: Spawn {st.hms(near["t"])} there already')
+                continue
+            x = {'id': new_id(), 't': float(back), 'text': 'Spawn', 'pending': 'spawn',
+                 'map': start.get('map'), 'why': 'coin-in', 'coin': {'died': float(died)}}
+            ts = sorted(v['timestamps'] + [x], key=lambda y: y['t'])
+            if not any(p[2] is x for a in ts if a.get('tag') == 'cashout_attack' and not attack.not_attack(a)
+                       for p in attack.attempts(ts, a)):
+                print(f'  died {st.hms(died)}, coin-in {st.hms(back)}: no Attack starts from it, skipped')
+                continue
+            v['timestamps'].append(x)
+            n += 1
+            print(f'  died {st.hms(died)}, coin-in {st.hms(back)}: Spawn added')
+    print(f'{n} coin-in Spawns added' + (' (dry run, nothing written)' if dry else ''))
+    if n and not dry:
+        vodlib.write_data(data)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('cmd', choices=('todo', 'context', 'frames', 'set', 'apply', 'report', 'evidence'))
+    ap.add_argument('cmd', choices=('todo', 'context', 'frames', 'set', 'apply', 'report', 'evidence', 'coins'))
     ap.add_argument('key', nargs='*')
     ap.add_argument('--why')
     ap.add_argument('--runner-up')
     ap.add_argument('--at')
     ap.add_argument('--out')
     ap.add_argument('--photos', action='store_true')
+    ap.add_argument('--dry-run', action='store_true')
     a = ap.parse_args()
+    if a.cmd == 'coins':
+        return cmd_coins(a.key[0], a.key[1:], a.dry_run)
     if a.cmd == 'evidence':
         return cmd_evidence(a.key, a.out or '/tmp/tag-vod/spawn-evidence', a.photos)
     if a.cmd == 'todo':

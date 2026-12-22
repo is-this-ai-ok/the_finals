@@ -1,0 +1,52 @@
+[
+ {
+  "t": "3:43:15",
+  "spawn": "none",
+  "runner_up": "3",
+  "at": [
+   1100,
+   690
+  ],
+  "why": "Match start (not this batch's Attacks' spawn: we opened vault 1 at 3:43:24-27, took a Gateway and plugged in on the S19 platform at 3:43:48). Drop-in: a dark tatami room with shoji, facing 315 (3:43:17.5), VAULT 1 headline 97 -> 92 m pinned left of centre, then 87 m at ~299 deg through a red-railed window (3:43:18.5, facing ~302); B (grey) 222 m ~20 deg left. Outside (3:43:20.5) the five-tier pagoda stands ~20 deg LEFT of the red temple hall holding the vault, and farther; vault 1 at 3:43:27 is in an all-red hall with gold-black murals (the big temple hall's look [mine: EkaZo]). Fit: vault = the big temple hall (877,852) at 96 m / ~305 deg puts us at ~(1100, 690), in S5's house area (matching its dark tatami look [mine]); there the pagoda is at 279 deg, 20-27 deg left of the hall (PASS). sp3 (1069,554), 48 m S: the hall would be 122 m at 327 deg (FAIL: 25 m long and right of the 315 facing, not left), and any vault at 87 m / 299 deg from sp3 would have the pagoda 6 deg to its RIGHT (FAIL vs ~20 deg left, a check that doesn't need the hall's identity). B 222 m fits either. No user photo matches. Scale 2.9 u/m; FOV ~110-120 assumed. guess"
+ },
+ {
+  "t": "3:45:10",
+  "spawn": "2",
+  "runner_up": "none",
+  "at": [
+   1040,
+   1060
+  ],
+  "why": "Respawn after the 3:44:45 wipe. 3:45:12: a snowy bamboo path with rocks (Bamboo Forest / Hillside look, like your sp2 photo's woodland path with mossy rocks), the pink-white boundary banner left, red stairs and a red-railed building below to the S; A CASHOUT 114 m slightly right (our stolen box on the S19 platform), B 210 m pinned right. sp2 (1036,1066) -> S19 (1140,757) = 326 u = 112 m at 161 deg: PASS (2 m) with our heading SSE (compass 150-165 by 3:45:20-22). B: sp2 -> S1 220 m vs 210 (PASS, the station I predict for B). No other icon is within 100 m of a 114 m reading to the S19 circuit from the N (sp3 is 69 u from S19, sp1 150 m). likely"
+ },
+ {
+  "t": "3:46:20",
+  "spawn": "1",
+  "runner_up": "none",
+  "at": [
+   770,
+   800
+  ],
+  "why": "Respawn after the 3:45:55 wipe (the Attack's start is 3:46:50; we spawned, a teammate opened vault 2 next door, and we went straight W after the B box, B 114 -> 109 -> 41 m by 3:47:00, so I count it as this Attack's spawn). Drop-in: beside an ornate red-and-gold temple hall on a stone base with stone lanterns and a rope barrier (Temples), facing ~150; VAULT 2 100 m right of centre, B 106 m pinned right; 3:46:28 facing ~205 B 114 m still pinned right (bearing > ~265); 3:46:40 facing ~15 B 109 m pinned left. sp1 (761,795, 'Residential's SE edge by Temples') -> S1 113 m at 279 deg, -> B's trilaterated spot (477,826) 99 m: PASS on both, the side PASS. Every other icon is 190 m+ from B (sp2 220, sp3 240, sp4 216). The look isn't your sp1 photo's veranda (that was autumn, facing 73), so the drop-in isn't matched by photo. likely"
+ },
+ {
+  "t": "3:47:46",
+  "spawn": "none",
+  "runner_up": "1",
+  "at": [
+   500,
+   765
+  ],
+  "why": "Respawn after the 3:47:21 wipe. B CASHOUT 33 m ahead at 3:47:46.5 (up stone steps, a red-white wall on the left, a wooden building right), 35 m at 3:47:48, 34 m dead ahead facing 325 at 3:47:56: we landed ~30-35 m SE of B. B is trilaterated (from the start and the 3:45:10 respawn, not from this spawn) to ~(477,826) in Training Quarters' W part; every Spawn icon is 85 m+ from it (sp1 99 m, sp2 210+), so none fits a 30-35 m reading, whether B is S1 or S4. at: 99 u from B at ~145 deg (from the 3:47:56 reading). Training Quarters / Guest House border. likely (none); the spot itself a guess (+-15 m)"
+ },
+ {
+  "t": "3:48:39",
+  "spawn": "1",
+  "runner_up": "none",
+  "at": [
+   740,
+   830
+  ],
+  "why": "Respawn after the 3:48:13 wipe. Drop-in: a snowy courtyard with a decorated Christmas tree, a red THE FINALS lettered rim wall, a small 3-tier pagoda ahead-left (not placed; it doesn't fit the five-tier pagoda's spot); B CASHOUT 99 m (3:48:40), 101 m right of centre (3:48:41); after a jump-pad hop, facing E (~80-85) at 3:48:49, B ~100 m straight behind. That puts us ~100 m E of B (~(740, 830)), 30 m from sp1 (761,795), whose S1 / B distances (113 / 99 m) fit. No compass in the first frames (bright snow), no photo match, and its look differs from the 3:46:20 drop-in also given sp1. guess"
+ }
+]

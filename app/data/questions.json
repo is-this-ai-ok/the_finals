@@ -2057,6 +2057,160 @@
       "answer": "",
       "status": "open",
       "created": "2026-12-19"
+    },
+    {
+      "id": "mxxyvuvx001aa4c",
+      "title": "Bernal: digcron 1:57:24, was this coin-in attempt really at S19?",
+      "map": "Bernal.webp",
+      "body": "The chain says S19 (Sure): the attempt ends in our steal at a Defend you linked to S19. But the agent says that after the 1:57:24 coin-in the creator ran south-west to your 1:58:03 arcade spot, not east toward S19. Which station was this attempt attacking?",
+      "points": [
+        {
+          "x": 2852,
+          "y": 1858,
+          "label": "S19 (the chain)"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mxxyvuvx0023224",
+          "vod": "2026-12-09_twitch_2953549055.mp4",
+          "t": 7044.0,
+          "label": "coin-in, start of the attempt"
+        },
+        {
+          "id": "mxxyvuvx00355f9",
+          "vod": "2026-12-09_twitch_2953549055.mp4",
+          "t": 7083.0,
+          "label": "your arcade spot"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": 1797899404317
+    },
+    {
+      "id": "mxxyvuvx0044726",
+      "title": "Bernal: commit 11:08:52–11:09:34, two attacks at once?",
+      "map": "Bernal.webp",
+      "body": "The agent predicted S17 for the tagged 11:09:26 Attack. From about 11:08:52, while our own Defend was still running, the creator left our box (B) and went for pink's A at S17; a teammate went back for our stolen B (the 11:07:37 Defend, predicted S10). Should there be a separate Attack from 11:08:52 for the creator's attempt on A, and which station is the tagged one?",
+      "points": [
+        {
+          "x": 2524,
+          "y": 3588,
+          "label": "S17 (pink's A, predicted)"
+        },
+        {
+          "x": 461,
+          "y": 2746,
+          "label": "S10 (our B, predicted)"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mxxyvuvx005e1e8",
+          "vod": "2026-12-01_yt_bZsmUqUAiNw",
+          "t": 40132.0,
+          "label": "the creator leaves our B for A"
+        },
+        {
+          "id": "mxxyvuvx0062d68",
+          "vod": "2026-12-01_yt_bZsmUqUAiNw",
+          "t": 40166.0,
+          "label": "tagged Attack starts"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": 1797899404317
+    },
+    {
+      "id": "mxxyvuvx007f477",
+      "title": "Seoul: 2952256378 8:16:35 Defend, stolen or completed?",
+      "map": "Seoul.webp",
+      "body": "This Defend is tagged as ending in a steal, but the agent reads the scoreboard going from $3,500 + $8,000 to $11,500 around 8:18:25: our $8,000 completed. Its station prediction is S3, while the 8:16:16 Attack frames put the same area at S7. Could you check the Defend's station and how it ended?",
+      "points": [
+        {
+          "x": 4196,
+          "y": 2237,
+          "label": "S3 (the Defend's prediction)"
+        },
+        {
+          "x": 4474,
+          "y": 1488,
+          "label": "S7 (the agent's reading)"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mxxyvuvx0088de0",
+          "vod": "2026-12-07_twitch_2952256378.mp4",
+          "t": 29795.0,
+          "label": "Defend starts"
+        },
+        {
+          "id": "mxxyvuvx009706d",
+          "vod": "2026-12-07_twitch_2952256378.mp4",
+          "t": 29905.0,
+          "label": "completed?"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": 1797899404317
+    },
+    {
+      "id": "mxxyvuvx010ace7",
+      "title": "Skyway: Appoh 2:01:26, a Spawn that isn't one",
+      "map": "Skyway Stadium.webp",
+      "body": "The Spawn at 2:01:26 looks like a tagging error: Appoh is alive at full health on the Market roofs at 2:01:24–2:01:28, with no wipe and no countdown. It cut one attempt (2:01:01–2:01:58, ending in our steal at S12) into two Attacks. Should I delete that Spawn and merge the two Attacks?",
+      "points": [
+        {
+          "x": 3324,
+          "y": 423,
+          "label": "S12 (both attempts, predicted)"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mxxyvuvx011c60f",
+          "vod": "2026-11-22_twitch_2937768620.mp4",
+          "t": 7286.0,
+          "label": "the Spawn"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": 1797899404317
+    },
+    {
+      "id": "mxxyvuvx0122efb",
+      "title": "Skyway: MatoTM 1:03:34, S22 or a new moving-platform station?",
+      "map": "Skyway Stadium.webp",
+      "body": "Predicted S22 (guess). We got inside a hanging yellow block that looks like S22, but marker A stayed 34–45 m away, and at 1:03:56 A sat on a flat yellow platform with low walls and a white goal frame, like S12's moving platforms but over the Estate. Is this S22, or a station with no icon yet?",
+      "points": [
+        {
+          "x": 1868,
+          "y": 643,
+          "label": "S22 (predicted)"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mxxyvuvx01395fb",
+          "vod": "2026-12-03_twitch_2948315636.mp4",
+          "t": 3814.0,
+          "label": "Attack starts"
+        },
+        {
+          "id": "mxxyvuvx0140f77",
+          "vod": "2026-12-03_twitch_2948315636.mp4",
+          "t": 3836.0,
+          "label": "A on a yellow platform"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": 1797899404317
     }
   ]
 }

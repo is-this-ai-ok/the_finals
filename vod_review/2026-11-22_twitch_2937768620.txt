@@ -274,13 +274,15 @@
 3:01:38 Cashout Defend
 3:02:07 Cashout Complete
 3:02:27 Cashout Attack
+3:03:32 Spawn
 3:03:40 Team Opened Vault
 3:04:01 Team Started Cashout
 3:04:01 Cashout Defend
 3:04:11 Cashout Attack
 3:04:25 Team Stole a Cashout
 3:04:25 Cashout Defend
-3:04:42 Cashout Attack
+3:04:45 Cashout Attack
+3:04:45 Spawn
 3:06:15 Finish
 3:07:44 Start
 3:07:44 Spawn
@@ -558,6 +560,7 @@
 6:16:14 Team Opened Vault
 6:16:30 Team Started Cashout
 6:16:30 Cashout Defend
+6:18:22 Spawn
 6:18:23 Cashout Attack
 6:20:15 Cashout Attack
 6:20:40 Grief

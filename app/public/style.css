@@ -761,6 +761,17 @@ body[data-view="shorts"] #sidebar > section { display: none; }
 .si-item.dragging { opacity: .45; }
 .si-item.drop-before { box-shadow: inset 0 3px 0 var(--accent); }
 .si-item.drop-after { box-shadow: inset 0 -3px 0 var(--accent); }
+/* A compact item: one line (number, kind, its text), so 20+ fit and reorder with a short drag. */
+.si-item.si-compact { align-items: center; gap: 8px; padding: 2px 6px; cursor: grab; }
+.si-no { flex: none; min-width: 22px; text-align: right; font: 700 13px var(--fx-font); color: #fff; font-variant-numeric: tabular-nums; }
+.si-kind { flex: none; width: 52px; padding: 0 4px; border-radius: 3px; text-align: center; background: rgba(255, 255, 255, .1);
+  font: 700 11px/17px var(--fx-font); letter-spacing: .06em; text-transform: uppercase; color: var(--fx-muted); }
+.si-kind.k-clip { color: #f5c518; }
+.si-kind.k-shot { color: #5fb4ff; }
+.si-kind.k-map { color: #5fc98a; }
+.si-kind.k-scene { color: #d7a6ff; }
+.si-ctext { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 13px system-ui, sans-serif; }
+.si-compact-all { align-self: flex-end; padding: 1px 8px; font-size: 12px; }
 .si-thumb { width: 128px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 2px; flex: none; cursor: zoom-in; }
 .si-thumb.si-clip { display: flex; align-items: center; justify-content: center; background: rgba(255, 255, 255, .06); color: var(--fx-muted); font-size: 22px; cursor: pointer; }
 .si-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
@@ -1111,6 +1122,15 @@ body.remote #vod-video { display: none; }
 .pk-card-pred.spawn::before { content: '⤓ '; }
 .pk-card-pred.attack { color: #ffab40; }
 .pk-card-pred.attack::before { content: '⚔ '; }
+/* A map's Shorts on YouTube: Defend · Attack, top left. */
+.pk-card-shorts {
+  position: absolute; top: 6px; left: 6px; display: flex; gap: 6px; padding: 2px 7px 1px; border-radius: 9px;
+  background: rgba(13, 11, 24, .85); font: 700 13px var(--fx-font);
+}
+.pk-card-shorts::before { content: '▶'; color: #ff4e45; }
+.pk-card-short.defend { color: #4fc3f7; }
+.pk-card-short.attack { color: #ffab40; }
+.pk-card-short.none { opacity: .45; }
 .pk-noimg { display: flex; align-items: center; justify-content: center; font: 600 11px var(--fx-font); color: var(--fx-muted); text-align: center; }
 .pk-list-head { display: flex; align-items: baseline; justify-content: space-between; }
 .pk-filters { display: flex; align-items: baseline; gap: 16px; }

@@ -34,8 +34,8 @@ already on YouTube unasked.
   the Short's own story (006–008: "How do top players defend a cashout? Your team just
   wiped the enemy and you have time to set up at <station/zone> on <Map>. A low-rank
   player like me would … <each top player> … The enemies come from … <takeaways>");
-  the comment question ("Tell me your advice to low-rank players like me in the
-  comments."); then credits in the Map My VOD style, **one line per creator, in the
+  the comment question as the user said it in the outro (since 010: "Tell me in the
+  comments which map you struggle to defend."); then credits in the Map My VOD style, **one line per creator, in the
   order they first appear in the Short**:
   `clips from <creator>: https://www.youtube.com/@<YouTube handle> (original VOD <link>)`
   (the VOD's Twitch `https://www.twitch.tv/videos/<id>` or `https://youtu.be/<id>`),
@@ -63,17 +63,33 @@ already on YouTube unasked.
 `@handle`. With no known TikTok, put their YouTube channel in the TikTok caption
 (`youtube.com/@<handle>`) and tell the user, who may find one. Known handles (add new
 ones here when the user gives them or you find them on the creator's Twitch panels /
-YouTube About links; don't guess a TikTok):
+YouTube About links; don't guess a TikTok). **Look up a new creator's handles when they
+first appear in a Short (at the spec), not at upload:** Twitch is blocked here, but
+`https://www.youtube.com/@<name>/about` and `https://www.tiktok.com/@<name>` load; a YouTube
+channel whose links include their twitch.tv counts as confirmed, and its linked TikTok too;
+an account whose bio is about THE FINALS is "likely" (ask the user once). 2026-12-22's
+lookup found most of the table below that way.
 
 | creator | YouTube | TikTok |
 |---|---|---|
 | Appoh | @Appoh | @appohcustoms |
+| AztractTV (Aztract) | @Aztract | @aztract1 |
 | carnifexGG | @carnifexGG | @carnifexgg |
 | commit | @lycommit | @ly.commit |
+| digcron | @digcron | @digcron |
+| EkaZo (Twitch ekazoko) | @EkaZo | @ekazo |
+| HotCrossBunTV | @hotcrossbuntv | @hotcrossbuntv |
 | impieux | @impieuxLIVE | none known (youtube.com/@impieuxLIVE) |
-| LostBoyKaleido | none known (twitch.tv/lostboykaleido) | none known (twitch.tv/lostboykaleido) |
+| LostBoyKaleido | @lostboykaleido | @lostboykaleido |
+| luiboolin | @luiboolin | @luiboolinontwitch |
 | MatoTM | @MatoTM | @matotm |
+| NAGHOSTX6 (NaGhost) | @naghostx6 | @naghostx6 |
+| NotBubba (notbubbaa_) | @notbubbaa | @notbubbaa |
 | Perzzon | @Perzzon | none known (youtube.com/@Perzzon) |
+| Splashhh006 | @splashhh006 | none known (youtube.com/@splashhh006) |
+
+Not found yet (2026-12-22; credit their Twitch): Balise, Grad, mrllamacr, and lamp, uni_, stewj
+(accounts with those names exist but nothing ties them to the creator).
 
 ## YouTube
 
@@ -84,6 +100,8 @@ python3 tools/shorts/youtube_upload.py                          # plan: nothing 
 python3 tools/shorts/youtube_upload.py --upload --only 002      # upload pending rows (private, publishAt)
 python3 tools/shorts/youtube_upload.py --thumbnails --only 002  # set thumbnail.png
 ```
+**Before the upload, have the thumbnail** (`short-thumbnail` skill) so `--upload` is followed
+by `--thumbnails` in the same step (012 was uploaded without one and the user had to ask).
 Confirm the date and time with the user before `--upload` ("tomorrow" said just after
 midnight is ambiguous). The upload is the outward step: run it only when asked. After
 it, the row has `youtube_id`; the video stays private until the publish time. The
@@ -93,6 +111,10 @@ Custom thumbnails need a phone-verified channel (a 403 says so).
 
 Remind the user: every creator's OK for the footage, and Embark's music can draw a Content
 ID claim (the video normally stays up).
+
+**After the upload, review the Short's notes** (the user's ask, 2026-12-22): follow
+positioning-short's "After the upload: review the notes" and tell the user what you changed
+in the skills so the next Short needs fewer notes.
 
 ## TikTok
 

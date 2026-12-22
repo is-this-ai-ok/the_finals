@@ -1,0 +1,1361 @@
+{
+  "idea": "mxy49vydezueu",
+  "vod": "2026-12-04_twitch_2948777350.mp4",
+  "match": 24,
+  "map": "SYS-HORIZON.webp",
+  "types": [],
+  "volume": 0,
+  "music": "shorts/music/008-Transcending Realities.mp3",
+  "musicVolume": 0.1,
+  "musicGapVolume": 0.3,
+  "musicNote": "Transcending Realities, THE FINALS soundtrack (Embark Studios): https://youtube.com/playlist?list=PLBO2h-GzDvIay21NXskw5g6s9k7tBkhOY",
+  "captionTop": 1380,
+  "captionSize": 68,
+  "headers": {
+    "carnifex": {
+      "logo": "vod_review/logos/carnifexgg.png",
+      "round": true,
+      "text": "Clips from carnifex",
+      "sub": "twitch.tv/carnifexgg"
+    },
+    "commit": {
+      "logo": "vod_review/logos/lycommit.png",
+      "round": true,
+      "text": "Clips from commit",
+      "sub": "youtube.com/@lycommit"
+    },
+    "aztract": {
+      "logo": "vod_review/logos/aztracttv.png",
+      "round": true,
+      "text": "Clips from AztractTV",
+      "sub": "twitch.tv/aztracttv"
+    },
+    "naghost": {
+      "logo": "vod_review/logos/naghostx6.png",
+      "round": true,
+      "text": "Clips from NAGHOSTX6",
+      "sub": "twitch.tv/naghostx6"
+    },
+    "map": {
+      "logo": "vod_review/logos/ape-squad.png",
+      "text": "Map by Ape Squad",
+      "sub": "apesquad.org/maps"
+    }
+  },
+  "views": {
+    "overview": {
+      "x0": -1752,
+      "x1": 1752,
+      "y0": -2123,
+      "y1": 1823
+    },
+    "route": {
+      "x0": 20,
+      "x1": 1752,
+      "y0": -1100,
+      "y1": 850
+    }
+  },
+  "arrows": {
+    "13-5": {
+      "from": [
+        678,
+        -1041
+      ],
+      "to": [
+        781,
+        -759
+      ]
+    },
+    "13-6": {
+      "from": [
+        718,
+        349
+      ],
+      "to": [
+        854,
+        3
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "type": "map",
+      "view": "overview",
+      "dur": 2.5,
+      "show": [
+        "mxgplpsqethrw"
+      ],
+      "hilite": "mxgplpsqethrw",
+      "items": [
+        "mxy5c3mwg4hb8"
+      ],
+      "note": "Hook: SYS-HORIZON overview, Cashout Station 7",
+      "full": true,
+      "vo": [
+        [
+          1.29,
+          3.3
+        ]
+      ],
+      "voDelay": 0.25
+    },
+    {
+      "type": "zoom",
+      "from": "overview",
+      "to": "route",
+      "move": 2,
+      "dur": 3,
+      "show": [
+        "mxgplpsqethrw"
+      ],
+      "hilite": "mxgplpsqethrw",
+      "items": [
+        "mxy5c3mwg4hb8"
+      ],
+      "note": "Zoom into Station 7 (Work Space)",
+      "full": true,
+      "vo": [
+        [
+          3.75,
+          5.33
+        ]
+      ],
+      "voDelay": 0.71
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-04_twitch_2948777350.mp4",
+      "match": 24,
+      "header": "carnifex",
+      "t": 32,
+      "pre": 0,
+      "post": 2.2,
+      "inset": [
+        {
+          "crop": [
+            70,
+            905,
+            450,
+            126
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1440,
+            912,
+            420,
+            118
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxy4bnfc9ygbo"
+      ],
+      "note": "Where the station is: inside Work Space",
+      "full": true,
+      "vo": [
+        [
+          6.05,
+          7.82
+        ]
+      ],
+      "voDelay": 0.43
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-04_twitch_2948777350.mp4",
+      "match": 24,
+      "header": "carnifex",
+      "t": 34.2,
+      "pre": 0,
+      "post": 3.5,
+      "inset": [
+        {
+          "crop": [
+            70,
+            905,
+            450,
+            126
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1440,
+            912,
+            420,
+            118
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxy5ichts45ow"
+      ],
+      "note": "Open space, tall columns and wide stairs (your drawing)",
+      "full": true,
+      "still": true,
+      "rings": [
+        {
+          "at": 1.9,
+          "c": [
+            469,
+            991
+          ],
+          "rx": 89,
+          "ry": 91,
+          "color": "#c06bff"
+        }
+      ],
+      "shapes": [
+        {
+          "at": 0.2,
+          "pts": [
+            [
+              808,
+              826
+            ],
+            [
+              788,
+              1418
+            ],
+            [
+              940,
+              1422
+            ],
+            [
+              966,
+              768
+            ]
+          ],
+          "color": "#c06bff"
+        },
+        {
+          "at": 1.25,
+          "pts": [
+            [
+              546,
+              1301
+            ],
+            [
+              491,
+              1377
+            ],
+            [
+              699,
+              1587
+            ],
+            [
+              836,
+              1403
+            ],
+            [
+              663,
+              1303
+            ]
+          ],
+          "color": "#c06bff"
+        }
+      ],
+      "vo": [
+        [
+          7.99,
+          10.25
+        ]
+      ],
+      "voDelay": 0
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-01_yt_bZsmUqUAiNw",
+      "match": 47,
+      "header": "commit",
+      "t": 47.3,
+      "pre": 0,
+      "post": 1.4,
+      "inset": [
+        {
+          "crop": [
+            58,
+            910,
+            428,
+            120
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1510,
+            905,
+            350,
+            98
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxy4mprgnne4a"
+      ],
+      "note": "The outside",
+      "full": true,
+      "vo": [
+        [
+          10.86,
+          11.79
+        ]
+      ],
+      "voDelay": 0.47
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-01_yt_bZsmUqUAiNw",
+      "match": 47,
+      "header": "commit",
+      "t": 48.7,
+      "pre": 0,
+      "post": 2.5,
+      "inset": [
+        {
+          "crop": [
+            58,
+            910,
+            428,
+            120
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1510,
+            905,
+            350,
+            98
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxy5lzfjbn5xz"
+      ],
+      "note": "The outside (your drawing)",
+      "full": true,
+      "still": true,
+      "shapes": [
+        {
+          "at": 0,
+          "pts": [
+            [
+              903,
+              356
+            ],
+            [
+              680,
+              516
+            ],
+            [
+              671,
+              944
+            ],
+            [
+              831,
+              996
+            ],
+            [
+              946,
+              976
+            ],
+            [
+              1066,
+              404
+            ]
+          ],
+          "color": "#ff6b81"
+        }
+      ],
+      "vo": [
+        [
+          11.79,
+          12.75
+        ]
+      ],
+      "voDelay": 0
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-01_yt_bZsmUqUAiNw",
+      "match": 47,
+      "header": "commit",
+      "t": 53.5,
+      "pre": 0,
+      "post": 3.2,
+      "inset": [
+        {
+          "crop": [
+            58,
+            910,
+            428,
+            120
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1510,
+            905,
+            350,
+            98
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxy5niegxz88w"
+      ],
+      "note": "The outside, let it play",
+      "full": true,
+      "vo": []
+    },
+    {
+      "type": "map",
+      "view": "route",
+      "dur": 6.5,
+      "show": [
+        "mxgplpsqethrw"
+      ],
+      "hilite": "mxgplpsqethrw",
+      "iconsOnTop": true,
+      "items": [
+        "mxy5ohx7psvh8"
+      ],
+      "arrows": [],
+      "rings": [],
+      "cones": [
+        {
+          "c": [
+            749,
+            -760
+          ],
+          "to": [
+            888,
+            -690
+          ],
+          "draw": [
+            3.9,
+            4.5
+          ]
+        }
+      ],
+      "shapes": [
+        {
+          "pts": [
+            [
+              1091,
+              86
+            ],
+            [
+              1277,
+              86
+            ],
+            [
+              1277,
+              284
+            ],
+            [
+              1091,
+              284
+            ]
+          ],
+          "color": "#c06bff",
+          "draw": [
+            2.88,
+            3.48
+          ]
+        },
+        {
+          "pts": [
+            [
+              949,
+              -492
+            ],
+            [
+              1116,
+              -493
+            ],
+            [
+              946,
+              -327
+            ]
+          ],
+          "color": "#ff6b81",
+          "draw": [
+            4.62,
+            5.22
+          ]
+        }
+      ],
+      "note": "On the map: the open space and the view outside (your drawing)",
+      "full": true,
+      "vo": [
+        [
+          15.5,
+          20.52
+        ]
+      ],
+      "voDelay": 0.74
+    },
+    {
+      "type": "card",
+      "dur": 5.2,
+      "header": "none",
+      "items": [
+        "mxy5r0azkfnrz"
+      ],
+      "note": "Let us learn from carnifex, commit, AztractTV and NAGHOSTX6",
+      "people": [
+        {
+          "logo": "vod_review/logos/carnifexgg.png",
+          "round": true,
+          "text": "carnifex",
+          "sub": "twitch.tv/carnifexgg"
+        },
+        {
+          "logo": "vod_review/logos/lycommit.png",
+          "round": true,
+          "text": "commit",
+          "sub": "youtube.com/@lycommit"
+        },
+        {
+          "logo": "vod_review/logos/aztracttv.png",
+          "round": true,
+          "text": "AztractTV",
+          "sub": "twitch.tv/aztracttv"
+        },
+        {
+          "logo": "vod_review/logos/naghostx6.png",
+          "round": true,
+          "text": "NAGHOSTX6",
+          "sub": "twitch.tv/naghostx6"
+        }
+      ],
+      "vod": "2026-12-04_twitch_2948777350.mp4",
+      "match": 24,
+      "t": 32,
+      "full": true,
+      "vo": [
+        [
+          21.17,
+          26.08
+        ]
+      ],
+      "voDelay": 0.15
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-01_yt_bZsmUqUAiNw",
+      "match": 46,
+      "header": "commit",
+      "t": 362.3,
+      "pre": 0,
+      "post": 8,
+      "inset": [
+        {
+          "crop": [
+            58,
+            910,
+            428,
+            120
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1510,
+            905,
+            350,
+            98
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxy4iz9k8mt8r"
+      ],
+      "note": "Lesson 1: the highest ledge. commit takes the stairs",
+      "full": true,
+      "vo": [
+        [
+          27.1,
+          33.92
+        ]
+      ],
+      "voDelay": 0.59,
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "hot": 0,
+        "items": [
+          {
+            "at": 1.03,
+            "text": "Go to the highest ledge"
+          }
+        ]
+      }
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-16_twitch_2959963210.mp4",
+      "match": 13,
+      "header": "aztract",
+      "t": 206.9,
+      "pre": 0,
+      "post": 7.8,
+      "inset": [
+        {
+          "crop": [
+            70,
+            930,
+            470,
+            132
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1170,
+            805,
+            714,
+            200
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxy4yz9sorddc"
+      ],
+      "note": "AztractTV goes to the outside ledge",
+      "full": true,
+      "vo": [
+        [
+          34.54,
+          37.06
+        ]
+      ],
+      "voDelay": 2.64,
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "hot": 0,
+        "items": [
+          {
+            "at": 0,
+            "text": "Go to the highest ledge"
+          }
+        ]
+      },
+      "crop": [
+        612,
+        30,
+        696,
+        870
+      ]
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-04_twitch_2948777350.mp4",
+      "match": 24,
+      "header": "carnifex",
+      "t": 56.7,
+      "pre": 0,
+      "post": 5.5,
+      "inset": [
+        {
+          "crop": [
+            70,
+            905,
+            450,
+            126
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1440,
+            912,
+            420,
+            118
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxy67e2y7lvhm"
+      ],
+      "note": "Lesson 2: scout north and south. carnifex on the outside ledge",
+      "full": true,
+      "vo": [
+        [
+          37.87,
+          44.26
+        ]
+      ],
+      "voDelay": 0,
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "hot": 1,
+        "items": [
+          {
+            "at": 0,
+            "text": "Go to the highest ledge"
+          },
+          {
+            "at": 0.41,
+            "text": "Scout north and south"
+          }
+        ]
+      }
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-14_twitch_2958445315.mp4",
+      "match": 13,
+      "header": "naghost",
+      "t": 55.5,
+      "pre": 0,
+      "post": 7.4,
+      "inset": [
+        {
+          "crop": [
+            75,
+            935,
+            470,
+            132
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1425,
+            915,
+            420,
+            118
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxy56tzydkjmf"
+      ],
+      "note": "NAGHOSTX6 ziplines up to the roof and scouts",
+      "full": true,
+      "vo": [
+        [
+          44.74,
+          48.9
+        ]
+      ],
+      "voDelay": 1.62,
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "hot": 1,
+        "items": [
+          {
+            "at": 0,
+            "text": "Go to the highest ledge"
+          },
+          {
+            "at": 0,
+            "text": "Scout north and south"
+          }
+        ]
+      }
+    },
+    {
+      "type": "map",
+      "view": "route",
+      "dur": 9.8,
+      "show": [
+        "mxgplpsqethrw"
+      ],
+      "hilite": "mxgplpsqethrw",
+      "iconsOnTop": true,
+      "items": [
+        "mxy6ao3ppeen6"
+      ],
+      "arrows": [
+        {
+          "id": "13-5",
+          "draw": [
+            5.27,
+            5.87
+          ],
+          "color": "#f5c518",
+          "dim": 8.33
+        },
+        {
+          "id": "13-6",
+          "draw": [
+            5.99,
+            6.59
+          ],
+          "color": "#f5c518",
+          "hot": 8.33
+        }
+      ],
+      "rings": [],
+      "cones": [
+        {
+          "c": [
+            876,
+            -458
+          ],
+          "to": [
+            775,
+            -644
+          ],
+          "draw": [
+            3.89,
+            4.49
+          ]
+        },
+        {
+          "c": [
+            890,
+            -289
+          ],
+          "to": [
+            791,
+            -102
+          ],
+          "draw": [
+            4.25,
+            4.85
+          ]
+        }
+      ],
+      "shapes": [
+        {
+          "pts": [
+            [
+              929,
+              -500
+            ],
+            [
+              1081,
+              -499
+            ],
+            [
+              928,
+              -287
+            ]
+          ],
+          "color": "#ff6b81",
+          "draw": [
+            1.79,
+            2.39
+          ]
+        },
+        {
+          "pts": [
+            [
+              925,
+              122
+            ],
+            [
+              1010,
+              122
+            ],
+            [
+              1010,
+              251
+            ],
+            [
+              925,
+              251
+            ]
+          ],
+          "color": "#ff6b81",
+          "draw": [
+            2.87,
+            3.47
+          ]
+        }
+      ],
+      "note": "All on the corner edge or roof; enemies from north and south (your drawing)",
+      "full": true,
+      "vo": [
+        [
+          50.15,
+          59.35
+        ]
+      ],
+      "voDelay": 0.1
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-04_twitch_2948777350.mp4",
+      "match": 24,
+      "header": "carnifex",
+      "t": 62.2,
+      "pre": 0,
+      "post": 3.8,
+      "inset": [
+        {
+          "crop": [
+            70,
+            905,
+            450,
+            126
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1440,
+            912,
+            420,
+            118
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxy4cwvsgjpw4"
+      ],
+      "note": "Enemy from the south",
+      "full": true,
+      "vo": [],
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "items": [
+          {
+            "at": 0,
+            "text": "Go to the highest ledge"
+          },
+          {
+            "at": 0,
+            "text": "Scout north and south"
+          }
+        ]
+      }
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-14_twitch_2958445315.mp4",
+      "match": 13,
+      "header": "naghost",
+      "t": 75.1,
+      "pre": 0,
+      "post": 9.5,
+      "inset": [
+        {
+          "crop": [
+            75,
+            935,
+            470,
+            132
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1425,
+            915,
+            420,
+            118
+          ],
+          "slot": "right"
+        },
+        {
+          "crop": [
+            1430,
+            15,
+            430,
+            75
+          ],
+          "at": [
+            46,
+            600
+          ],
+          "scale": 2.3,
+          "show": [
+            8.2
+          ]
+        }
+      ],
+      "items": [
+        "mxy6ev583ga83"
+      ],
+      "note": "Enemy from the south, kill feed for the last 1.3 s",
+      "full": true,
+      "vo": [],
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "items": [
+          {
+            "at": 0,
+            "text": "Go to the highest ledge"
+          },
+          {
+            "at": 0,
+            "text": "Scout north and south"
+          }
+        ]
+      }
+    },
+    {
+      "type": "map",
+      "view": "route",
+      "dur": 2.5,
+      "show": [
+        "mxgplpsqethrw"
+      ],
+      "hilite": "mxgplpsqethrw",
+      "iconsOnTop": true,
+      "items": [
+        "mxy6svit5z5h1"
+      ],
+      "arrows": [
+        {
+          "id": "13-5",
+          "draw": [
+            0,
+            0.3
+          ],
+          "hot": true,
+          "color": "#f5c518"
+        },
+        {
+          "id": "13-6",
+          "draw": [
+            0,
+            0.3
+          ],
+          "dim": true,
+          "color": "#f5c518"
+        }
+      ],
+      "rings": [],
+      "cones": [
+        {
+          "c": [
+            876,
+            -458
+          ],
+          "to": [
+            775,
+            -644
+          ],
+          "draw": [
+            0,
+            0.3
+          ]
+        },
+        {
+          "c": [
+            890,
+            -289
+          ],
+          "to": [
+            791,
+            -102
+          ],
+          "draw": [
+            0,
+            0.3
+          ]
+        }
+      ],
+      "shapes": [
+        {
+          "pts": [
+            [
+              929,
+              -500
+            ],
+            [
+              1081,
+              -499
+            ],
+            [
+              928,
+              -287
+            ]
+          ],
+          "color": "#ff6b81",
+          "draw": [
+            0,
+            0.3
+          ]
+        },
+        {
+          "pts": [
+            [
+              925,
+              122
+            ],
+            [
+              1010,
+              122
+            ],
+            [
+              1010,
+              251
+            ],
+            [
+              925,
+              251
+            ]
+          ],
+          "color": "#ff6b81",
+          "draw": [
+            0,
+            0.3
+          ]
+        }
+      ],
+      "note": "Now from the north: the north arrow lit",
+      "full": true,
+      "vo": [
+        [
+          64.45,
+          65.66
+        ]
+      ],
+      "voDelay": 0.65
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-16_twitch_2959963210.mp4",
+      "match": 13,
+      "header": "aztract",
+      "t": 218.1,
+      "pre": 0,
+      "post": 10.5,
+      "inset": [
+        {
+          "crop": [
+            70,
+            930,
+            470,
+            132
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1170,
+            805,
+            714,
+            200
+          ],
+          "slot": "right"
+        },
+        {
+          "crop": [
+            1450,
+            12,
+            420,
+            118
+          ],
+          "at": [
+            46,
+            600
+          ],
+          "scale": 2.35,
+          "show": [
+            9.2
+          ]
+        }
+      ],
+      "items": [
+        "mxy4zpm2fu45c"
+      ],
+      "note": "Enemy from the north, kill feed for the last 1.3 s",
+      "full": true,
+      "vo": [],
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "items": [
+          {
+            "at": 0,
+            "text": "Go to the highest ledge"
+          },
+          {
+            "at": 0,
+            "text": "Scout north and south"
+          }
+        ]
+      },
+      "crop": [
+        612,
+        30,
+        696,
+        870
+      ]
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-01_yt_bZsmUqUAiNw",
+      "match": 46,
+      "header": "commit",
+      "t": 370.3,
+      "pre": 0,
+      "post": 8.4,
+      "inset": [
+        {
+          "crop": [
+            58,
+            910,
+            428,
+            120
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1510,
+            905,
+            350,
+            98
+          ],
+          "slot": "right"
+        },
+        {
+          "crop": [
+            1480,
+            20,
+            390,
+            70
+          ],
+          "at": [
+            46,
+            600
+          ],
+          "scale": 2.5,
+          "show": [
+            7.1
+          ]
+        }
+      ],
+      "items": [
+        "mxy4jkx4sd9bd"
+      ],
+      "note": "Enemy from the north, kill feed for the last 1.3 s",
+      "full": true,
+      "vo": [],
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "items": [
+          {
+            "at": 0,
+            "text": "Go to the highest ledge"
+          },
+          {
+            "at": 0,
+            "text": "Scout north and south"
+          }
+        ]
+      }
+    },
+    {
+      "type": "clip",
+      "vod": "2026-12-04_twitch_2948777350.mp4",
+      "match": 24,
+      "header": "carnifex",
+      "t": 148.9,
+      "pre": 0,
+      "post": 14.8,
+      "inset": [
+        {
+          "crop": [
+            70,
+            905,
+            450,
+            126
+          ],
+          "slot": "left"
+        },
+        {
+          "crop": [
+            1440,
+            912,
+            420,
+            118
+          ],
+          "slot": "right"
+        }
+      ],
+      "items": [
+        "mxy4as2lh2dnk"
+      ],
+      "note": "Outro: two lessons as a numbered list + the question",
+      "full": true,
+      "vo": [
+        [
+          68.62,
+          81.37
+        ]
+      ],
+      "voDelay": 0.1,
+      "bullets": {
+        "at": [
+          50,
+          380
+        ],
+        "items": [
+          {
+            "at": 0,
+            "lit": 5.28,
+            "text": "Go to the highest ledge"
+          },
+          {
+            "at": 0,
+            "lit": 7.38,
+            "text": "Scout north and south"
+          }
+        ]
+      }
+    }
+  ],
+  "voiceover": {
+    "file": "shorts/012_SYS-HORIZON_Work-Space_Defend/voiceover_post.wav",
+    "words": "shorts/012_SYS-HORIZON_Work-Space_Defend/words.json"
+  },
+  "musicLoop": [
+    18,
+    76
+  ],
+  "labels": {
+    "overview": {
+      "Library": [
+        -250,
+        1330
+      ]
+    }
+  }
+}

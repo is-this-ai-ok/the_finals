@@ -161,11 +161,50 @@ function readShortNotes() {
   }
 }
 
-// Every Short folder with a spec: { folder, idea, spec, script, words, voice, mp4 } (the files'
-// mtimes, null when missing), so the Shorts tab knows which idea has one and when to reload it.
+// The rows of a CSV file as objects keyed by its header ([] when it's missing).
+function readCsv(file) {
+  let text;
+  try {
+    text = fs.readFileSync(file, 'utf8');
+  } catch {
+    return [];
+  }
+  const rows = [[]];
+  let cell = '', quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (quoted) {
+      if (c === '"' && text[i + 1] === '"') cell += '"', i++;
+      else if (c === '"') quoted = false;
+      else cell += c;
+    } else if (c === '"') quoted = true;
+    else if (c === ',') rows.at(-1).push(cell), (cell = '');
+    else if (c === '\n') rows.at(-1).push(cell.replace(/\r$/, '')), (cell = ''), rows.push([]);
+    else cell += c;
+  }
+  rows.at(-1).push(cell);
+  const [head, ...body] = rows;
+  return body.filter((r) => r.some((x) => x.trim())).map((r) => Object.fromEntries(head.map((k, i) => [k.trim(), r[i] ?? ''])));
+}
+
+// The YouTube id of each Short folder scheduled or uploaded (short-upload skill: a row of
+// shorts/youtube_uploads.csv with its youtube_id).
+function uploadedShorts() {
+  const ids = new Map();
+  for (const row of readCsv(path.join(SHORTS_DIR, 'youtube_uploads.csv'))) {
+    const folder = (row.file || '').split('/').find((d) => /^\d{3}_/.test(d));
+    if (folder && row.youtube_id?.trim()) ids.set(folder, row.youtube_id.trim());
+  }
+  return ids;
+}
+
+// Every Short folder with a spec: { folder, idea, side, youtube, spec, script, words, voice, mp4 } (the
+// files' mtimes, null when missing), so the Shorts tab knows which idea has one and when to reload it.
+// `youtube` is its YouTube id once scheduled or uploaded; the Matches tab counts those per map.
 function listShorts() {
   if (!fs.existsSync(SHORTS_DIR)) return [];
   const mtime = (f) => fs.statSync(f, { throwIfNoEntry: false })?.mtimeMs ?? null;
+  const uploaded = uploadedShorts();
   return fs.readdirSync(SHORTS_DIR).filter((d) => /^\d{3}_/.test(d)).sort().flatMap((folder) => {
     const dir = path.join(SHORTS_DIR, folder), specFile = path.join(dir, folder + '.json');
     if (!fs.existsSync(specFile)) return [];
@@ -176,7 +215,8 @@ function listShorts() {
       return [{ folder, idea: null, spec: mtime(specFile), broken: true }];
     }
     const voice = spec.voiceover?.file && path.join(REPO_DIR, spec.voiceover.file);
-    return [{ folder, idea: spec.idea || null, music: spec.music || null, spec: mtime(specFile), script: mtime(path.join(dir, 'script.md')),
+    return [{ folder, idea: spec.idea || null, map: spec.map || null, side: folder.match(/_(Attack|Defend)$/)?.[1] || null,
+      youtube: uploaded.get(folder) || null, music: spec.music || null, spec: mtime(specFile), script: mtime(path.join(dir, 'script.md')),
       words: mtime(path.join(dir, 'words.json')), voice: voice ? mtime(voice) : null, mp4: mtime(path.join(dir, folder + '.mp4')) }];
   });
 }

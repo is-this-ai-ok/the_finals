@@ -36,6 +36,8 @@
 0:35:38 Team Opened Vault
 0:36:54 Cashout Attack
 0:37:35 Enemy Team Wiped
+0:38:10 Spawn
+0:38:10 Cashout Attack
 0:38:32 Team Stole a Cashout
 0:38:32 Cashout Defend
 0:38:34 Cashout Complete
@@ -46,6 +48,8 @@
 0:41:55 Cashout Complete
 0:42:27 Team Opened Vault
 0:43:33 Cashout Attack
+0:45:37 Spawn
+0:45:37 Cashout Attack
 0:45:44 Finish
 0:49:27 Start
 0:49:27 Spawn

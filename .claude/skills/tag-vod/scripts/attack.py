@@ -27,10 +27,12 @@ chain: the station from a Defend the user linked (never from a predicted one: th
   the user links Defends: chain predictions are refreshed (and dropped when their Defend is
   unlinked); any other prediction is left alone.
 
-attempts: an Attack cut at our team wipes. Each attempt starts at the Attack's start or at the
-  Spawn after a wipe; the first one's spawn is the last Spawn up to SPAWN_BEFORE s before the
+attempts: an Attack cut at our team wipes and the creator's coin-ins (`spawn.py coins`; the user,
+  2026-12-21). Each attempt starts at the Attack's start or at the Spawn after a wipe or a coin-in;
+  the one before a coin-in ends at the creator's death. The first one's spawn is the last Spawn up to SPAWN_BEFORE s before the
   start with no wipe of ours in between (we spawned and went for it), else none (we were already
-  out on the map). Each ends in our wipe, our steal, or the Attack's end.
+  out on the map), or the coin-in when the creator was dead as it started. Each ends in our wipe,
+  the creator's death, our steal, or the Attack's end.
 
 todo: the unlinked Attacks with no chain prediction: what's left for the attack-predictor.
 
@@ -54,10 +56,16 @@ from station import station_index, hms, map_label, secs  # noqa: E402
 NEAR = 3  # s between an Attack's start / end and the Defend's end / start in one chain
 SPAWN_BEFORE = 90  # s: a Spawn this long before an Attack can be where it started from
 MIN_PART = 5  # s: `split` drops shorter attempts
+IN_DEFEND = 5  # s: a spawn during our Defend this close to the Attack's start is still its spawn
 
 
 def is_spawn(x):
     return (x.get('text') or '').strip().lower() == 'spawn' and not x.get('tag')
+
+
+def died(s):
+    """A coin-in Spawn's death: the creator died at this time with a teammate alive."""
+    return (s.get('coin') or {}).get('died') if s else None
 
 
 def not_attack(x):
@@ -130,14 +138,20 @@ def attempts(ts, a):
     steal = next((x['t'] for x in ts if x.get('tag') == 'team_stole_cashout' and abs(x['t'] - end) <= NEAR), None)
     # A Spawn that another phase ended after was where that one started from, not this one.
     phase_ends = [x['end'] for x in ts if x is not a and x.get('tag') in vodlib.INTERVALS and x.get('end') is not None]
+    # A spawn while our Defend runs was to defend it, not this Attack's, unless the box was being stolen
+    # as we spawned (the user: carnifex 6:16:49 Galaxy "coming back" vs Appoh 6:18:22, 1 s before the steal).
+    defends = [(x['t'], x['end']) for x in ts if x.get('tag') == 'cashout_defend' and x.get('end') is not None]
     first = None
     for s in spawns:
         if (s['t'] <= a['t'] and not any(s['t'] < w <= a['t'] for w in wipes)
-                and not any(s['t'] < e < a['t'] - NEAR for e in phase_ends)):
+                and not any(s['t'] < e < a['t'] - NEAR for e in phase_ends)
+                and not (a['t'] - s['t'] > IN_DEFEND and any(d0 <= s['t'] < d1 for d0, d1 in defends))):
             first = s
     # Dead when the Attack starts (our wipe before it, the respawn after): the first attempt is that respawn.
     last_wipe = max((w for w in wipes if w <= a['t']), default=None)
     dead = last_wipe is not None and not any(last_wipe < s['t'] <= a['t'] for s in spawns)
+    # The creator dead as it starts, coining in during it: the first attempt is the coin-in.
+    dead = dead or any(died(s) is not None and died(s) <= a['t'] < s['t'] for s in spawns)
     starts = [(a['t'], first)] if not dead else []
     for s in spawns:
         if s['t'] > a['t']:
@@ -145,7 +159,11 @@ def attempts(ts, a):
     out = []
     for i, (t0, s) in enumerate(starts):
         t1 = starts[i + 1][0] if i + 1 < len(starts) else end
+        d = died(starts[i + 1][1]) if i + 1 < len(starts) else None
         w = next((w for w in wipes if t0 < w <= t1), None)
+        if w is None and d is not None and t0 < d < t1:
+            out.append((t0, d, s, 'the creator died'))
+            continue
         how = 'our wipe' if w is not None else 'our steal' if steal is not None and i == len(starts) - 1 else 'attack ended'
         out.append((t0, w if w is not None else t1, s, how))
     return out
@@ -299,14 +317,18 @@ def cmd_split(keys, dry):
             parts = [p for p in parts if p[1] - p[0] >= MIN_PART] or sorted(parts, key=lambda p: p[0] - p[1])[:1]
             if not parts or (len(parts) == 1 and parts[0][0] == a['t'] and parts[0][1] == (a.get('end') or a['t'])):
                 continue
-            orig, why = a['t'], a.get('why') or ''
-            for i, (t0, t1, s, how) in enumerate(parts, 1):
+            # Cut again (a coin-in tagged later): its attempts keep the original start and are renumbered.
+            orig, why = (a.get('cut') or {}).get('from', a['t']), a.get('why') or ''
+            n0 = (a.get('cut') or {}).get('n', 1)
+            for i, (t0, t1, s, how) in enumerate(parts, n0):
                 # The first attempt keeps the Attack itself: its id, the user's link, notes and photos.
-                x = a if i == 1 else {k: a[k] for k in ('tag', 'map', 'text') if k in a} | {'id': new_id()}
+                x = a if i == n0 else {k: a[k] for k in ('tag', 'map', 'text') if k in a} | {'id': new_id()}
                 x['t'], x['end'] = t0, t1
                 x['cut'] = {'from': orig, 'n': i}
-                if i > 1:
-                    x['why'] = f'{why}; attempt {i}, after our wipe' if why else f'attempt {i}, after our wipe'
+                if i > n0:
+                    after = "the creator's coin-in" if died(s) is not None else 'our wipe'
+                    base = why.split('; attempt ')[0]
+                    x['why'] = f'{base}; attempt {i}, after {after}' if base else f'attempt {i}, after {after}'
                     add.append(x)
             if len(parts) > 1:
                 n_split += 1
@@ -316,6 +338,15 @@ def cmd_split(keys, dry):
             print(f'{key[:30]:<30} {hms(orig)} → ' + ', '.join(f'{hms(t0)}–{hms(t1)}' for t0, t1, *_ in parts)
                   + (' [linked: check its note]' if a.get('link') and len(parts) > 1 and note else ''))
         v['timestamps'] += add
+        if add:
+            # Number each Attack's attempts in time order again (a re-cut attempt's new parts come before later ones).
+            groups = collections.defaultdict(list)
+            for x in v['timestamps']:
+                if x.get('tag') == 'cashout_attack' and x.get('cut'):
+                    groups[x['cut']['from']].append(x)
+            for xs in groups.values():
+                for i, x in enumerate(sorted(xs, key=lambda x: x['t']), 1):
+                    x['cut']['n'] = i
     print(f'{n_split} Attacks split into attempts, {n_trim} trimmed to their one attempt'
           + (' (dry run, nothing written)' if dry else ''))
     if (n_split or n_trim) and not dry:

@@ -1,0 +1,286 @@
+[
+ {
+  "key": "2026-12-19_twitch_2963350704.mp4",
+  "map": "Kyoto",
+  "variant": "Suspended Structures",
+  "round": "Round 1",
+  "start": 278.0,
+  "defends": [
+   360.0,
+   512.0,
+   694.0
+  ],
+  "out": "vod_review/station-predictions/ya_2963350704_278.json"
+ },
+ {
+  "key": "2026-12-19_twitch_2963350704.mp4",
+  "map": "Kyoto",
+  "variant": "Moving Platforms",
+  "round": "Round 2",
+  "start": 963.0,
+  "defends": [
+   1046.0,
+   1280.0,
+   1440.0
+  ],
+  "out": "vod_review/station-predictions/ya_2963350704_963.json"
+ },
+ {
+  "key": "2026-12-19_twitch_2963350704.mp4",
+  "map": "Kyoto",
+  "variant": "Moving Platforms",
+  "round": "Final",
+  "start": 1692.0,
+  "defends": [
+   1796.0,
+   1910.0,
+   2026.0
+  ],
+  "out": "vod_review/station-predictions/ya_2963350704_1692.json"
+ },
+ {
+  "key": "2026-12-19_twitch_2963350704.mp4",
+  "map": "Galaxy Estates",
+  "variant": "Standard Issue",
+  "round": "Round 1",
+  "start": 2371.0,
+  "defends": [
+   2448.0,
+   2635.0,
+   2825.0
+  ],
+  "out": "vod_review/station-predictions/ga_2963350704_2371.json"
+ },
+ {
+  "key": "2026-12-19_twitch_2963350704.mp4",
+  "map": "Galaxy Estates",
+  "variant": "Standard Issue",
+  "round": "Round 2",
+  "start": 3042.0,
+  "defends": [
+   3157.0,
+   3283.0,
+   3540.0
+  ],
+  "out": "vod_review/station-predictions/ga_2963350704_3042.json"
+ },
+ {
+  "key": "2026-12-19_twitch_2963350704.mp4",
+  "map": "Galaxy Estates",
+  "variant": "Standard Issue",
+  "round": "Final",
+  "start": 3687.0,
+  "defends": [
+   3781.0,
+   4066.0
+  ],
+  "out": "vod_review/station-predictions/ga_2963350704_3687.json"
+ },
+ {
+  "key": "2026-12-19_twitch_2963350704.mp4",
+  "map": "Nozomi-Citadel",
+  "variant": "Standard Issue",
+  "round": "Round 1",
+  "start": 4578.0,
+  "defends": [
+   4706.0,
+   4853.0,
+   5062.0
+  ],
+  "out": "vod_review/station-predictions/na_2963350704_4578.json"
+ },
+ {
+  "key": "2026-12-19_twitch_2963350704.mp4",
+  "map": "Nozomi-Citadel",
+  "variant": "Standard Issue",
+  "round": "Round 2",
+  "start": 5325.0,
+  "defends": [
+   5371.0,
+   5551.0,
+   5727.0
+  ],
+  "out": "vod_review/station-predictions/na_2963350704_5325.json"
+ },
+ {
+  "key": "2026-12-19_twitch_2963350704.mp4",
+  "map": "Nozomi-Citadel",
+  "variant": "Standard Issue",
+  "round": "Final",
+  "start": 5940.0,
+  "defends": [
+   6090.0,
+   6549.0
+  ],
+  "out": "vod_review/station-predictions/na_2963350704_5940.json"
+ },
+ {
+  "key": "2026-12-19_twitch_2963350704.mp4",
+  "map": "Galaxy Estates",
+  "variant": "Standard Issue",
+  "round": "Round 1",
+  "start": 8293.0,
+  "defends": [
+   8342.0,
+   8536.0,
+   8691.0
+  ],
+  "out": "vod_review/station-predictions/ga_2963350704_8293.json"
+ },
+ {
+  "key": "2026-12-19_twitch_2963350704.mp4",
+  "map": "Galaxy Estates",
+  "variant": "Standard Issue",
+  "round": "Round 2",
+  "start": 8974.0,
+  "defends": [
+   9040.0,
+   9132.0,
+   9213.0,
+   9376.0
+  ],
+  "out": "vod_review/station-predictions/ga_2963350704_8974.json"
+ },
+ {
+  "key": "2026-12-19_twitch_2963350704.mp4",
+  "map": "Galaxy Estates",
+  "variant": "Standard Issue",
+  "round": "Final",
+  "start": 9608.0,
+  "defends": [
+   9663.0,
+   9918.0
+  ],
+  "out": "vod_review/station-predictions/ga_2963350704_9608.json"
+ },
+ {
+  "key": "2026-12-19_twitch_2963350704.mp4",
+  "map": "Nozomi-Citadel",
+  "variant": "Standard Issue",
+  "round": "Round 1",
+  "start": 10283.0,
+  "defends": [
+   10339.0,
+   10531.0,
+   10716.0
+  ],
+  "out": "vod_review/station-predictions/na_2963350704_10283.json"
+ },
+ {
+  "key": "2026-12-19_twitch_2963350704.mp4",
+  "map": "Nozomi-Citadel",
+  "variant": "Standard Issue",
+  "round": "Round 2",
+  "start": 10952.0,
+  "defends": [
+   10984.0,
+   11160.0,
+   11358.0,
+   11450.0
+  ],
+  "out": "vod_review/station-predictions/na_2963350704_10952.json"
+ },
+ {
+  "key": "2026-12-19_twitch_2963350704.mp4",
+  "map": "Nozomi-Citadel",
+  "variant": "Standard Issue",
+  "round": "Final",
+  "start": 11573.0,
+  "defends": [
+   11618.0,
+   11802.0
+  ],
+  "out": "vod_review/station-predictions/na_2963350704_11573.json"
+ },
+ {
+  "key": "2026-12-19_twitch_2963350704.mp4",
+  "map": "Las Vegas",
+  "variant": "Sandstorm",
+  "round": "Round 1",
+  "start": 12158.0,
+  "defends": [
+   12192.0,
+   12416.0,
+   12508.0
+  ],
+  "out": "vod_review/station-predictions/va_2963350704_12158.json"
+ },
+ {
+  "key": "2026-12-19_twitch_2963350704.mp4",
+  "map": "Las Vegas",
+  "variant": "Standard Issue",
+  "round": "Round 2",
+  "start": 12806.0,
+  "defends": [
+   13031.0,
+   13259.0
+  ],
+  "out": "vod_review/station-predictions/va_2963350704_12806.json"
+ },
+ {
+  "key": "2026-12-19_twitch_2963350704.mp4",
+  "map": "Las Vegas",
+  "variant": "Standard Issue",
+  "round": "Final",
+  "start": 13482.0,
+  "defends": [
+   13550.0,
+   13730.0
+  ],
+  "out": "vod_review/station-predictions/va_2963350704_13482.json"
+ },
+ {
+  "key": "2026-12-19_twitch_2963350704.mp4",
+  "map": "Galaxy Estates",
+  "variant": "Standard Issue",
+  "round": "Round 1",
+  "start": 14139.0,
+  "defends": [
+   14183.0,
+   14376.0,
+   14624.0
+  ],
+  "out": "vod_review/station-predictions/ga_2963350704_14139.json"
+ },
+ {
+  "key": "2026-12-19_twitch_2963350704.mp4",
+  "map": "Galaxy Estates",
+  "variant": "Standard Issue",
+  "round": "Round 2",
+  "start": 14791.0,
+  "defends": [
+   14873.0,
+   15064.0,
+   15244.0,
+   15290.0,
+   15336.0
+  ],
+  "out": "vod_review/station-predictions/ga_2963350704_14791.json"
+ },
+ {
+  "key": "2026-12-19_twitch_2963350704.mp4",
+  "map": "Galaxy Estates",
+  "variant": "Standard Issue",
+  "round": "Final",
+  "start": 15456.0,
+  "defends": [
+   15524.0,
+   15760.0
+  ],
+  "out": "vod_review/station-predictions/ga_2963350704_15456.json"
+ },
+ {
+  "key": "2026-12-19_twitch_2963350704.mp4",
+  "map": "Nozomi-Citadel",
+  "variant": "Standard Issue",
+  "round": "Round 1",
+  "start": 16101.0,
+  "defends": [
+   16157.0,
+   16270.0,
+   16360.0,
+   16549.0
+  ],
+  "out": "vod_review/station-predictions/na_2963350704_16101.json"
+ }
+]

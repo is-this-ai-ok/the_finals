@@ -1,0 +1,123 @@
+[
+ {
+  "t": 13510,
+  "station": "19",
+  "runner_up": "5",
+  "at": [
+   1140,
+   770
+  ],
+  "target": "the orange row's + $25,000 (our stolen 3:43:48 cashout), marker A CASHOUT $25000",
+  "spawn_of_attack": true,
+  "player": {
+   "t": "3:45:12",
+   "x": 1036,
+   "y": 1066,
+   "facing": "SSE (~150-165, compass washed out by snow until 3:45:20)",
+   "zone": "Bamboo Forest / Hillside edge",
+   "anchor": "respawn fitted to sp2 (assumed: A 114 m vs sp2->S19 112 m)",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "attempts": [
+   {
+    "t": "3:45:10",
+    "spawn_t": "3:45:10",
+    "ends": "the cashout's completion (3:45:47) / attack end",
+    "saw_box": false
+   }
+  ],
+  "why": "Same cashout: our Defend 3:43:48 (you linked S19, the NE Villa Compound platform) was stolen at 3:44:37; Final = 120 s, so that cashout completes at 3:45:48, and this Attack ends at 3:45:47, the opponent's first $25,000 completion in the match note. The scoreboard shows only the orange row with '$0 + $25,000' (3:45:12-3:45:50), and the marker we chase is A CASHOUT $25000: 114 m at 3:45:12, 25 m at 3:45:28, 30 m at 3:45:35 (inside an S5-style house: red/white kimono murals, shoji), 21 m at 3:45:44, 9 m at 3:45:40-41 in fights; wiped before seeing the box. Same station as the user-linked Defend's cashout = S19 (the platform moves; one icon per circuit). Runner-up S5 (28 m SSW, ground) only if the box was knocked off the deck. Scale 2.9 u/m (map.md, held by every long reading). sure"
+ },
+ {
+  "t": 13610,
+  "station": "1",
+  "runner_up": "4",
+  "at": [
+   477,
+   826
+  ],
+  "target": "the orange row's + $25,000 (opponent's second cashout, started 3:46:50, completed 3:48:50), marker B CASHOUT $25000",
+  "spawn_of_attack": true,
+  "player": {
+   "t": "3:47:00",
+   "x": 549,
+   "y": 810,
+   "facing": "NW (315)",
+   "zone": "Training Quarters (east roofs)",
+   "anchor": "B trilaterated from two earlier readings (222 m from the match start, 210 m from the 3:45:10 respawn); the 3:47:00 spot worked from it",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "attempts": [
+   {
+    "t": "3:46:50",
+    "spawn_t": "3:46:20",
+    "ends": "our wipe 3:47:21",
+    "saw_box": false
+   }
+  ],
+  "why": "Target: at 3:47:00 the orange row reads '$25,000 + $25,000' and the marker is B CASHOUT $25000; B was a grey (inactive) station marker all match, so it's a fixed ground station, not a platform. Where B is: its readings from three spots - 222 m at the start (3:43:17), 210 m at the 3:45:12 respawn, 106-114 m from the 3:46:20 respawn - trilaterate (at 2.9 u/m; 2.7-3.1 tested) to ~(473-481, 816-835), Training Quarters' W part, 45 u from S1 (436,845) and 65 u from S4 (542,832). Bearings PASS for S1: at 3:46:28 facing ~205 B is pinned off the right edge (bearing > ~265), S1 from sp1 is 279 deg; at 3:47:56 facing 325 B is dead ahead at 34 m. Distances: from sp2 S1 220 m vs 210 read (PASS, 5 %), S4 188 m (10 % short); from sp1 S1 113 m vs 106 read (PASS), S4 77 m (FAIL, 27 %). At 3:47:00 B 41 m ~285-290 deg puts us at ~(549, 810), 4 u from the user's TQ thatched-roof spot (547,798) from which S1 was 45 m W [you: impieux 2:39:18]. Close-in (3:47:12-3:47:21, B 22 -> 10 m; attempt 2 B 34-39 m): dark tatami rooms with ink mountain murals on gold walls, a red-lit hall, the red-white edge wall by stone steps - S1's entry ('tatami rooms with gold mountain murals', the W edge wall) [mine]. Never saw the box planted (wiped at 10 m). Same cashout as 3:47:46 and 3:48:39 (all inside 3:46:50 + 120 s). Runner-up S4 (TQ east, 37 m E). Not S17 (platform; B is a static grey station). likely"
+ },
+ {
+  "t": 13666,
+  "station": "1",
+  "runner_up": "4",
+  "at": [
+   477,
+   826
+  ],
+  "target": "the orange row's + $25,000, marker B CASHOUT $25000 (same cashout as 3:46:50)",
+  "spawn_of_attack": true,
+  "player": {
+   "t": "3:47:56",
+   "x": 500,
+   "y": 765,
+   "facing": "NW (325)",
+   "zone": "Training Quarters / Guest House border",
+   "anchor": "B 34 m dead ahead at 325 deg from B's trilaterated spot",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "attempts": [
+   {
+    "t": "3:47:46",
+    "spawn_t": "3:47:46",
+    "ends": "our wipe 3:48:13",
+    "saw_box": false
+   }
+  ],
+  "why": "Same cashout as 3:46:50 (B CASHOUT $25000, the orange '+ $25,000' row, inside 3:46:50 + 120 s): see that entry for the station. This attempt: dropped in 30-35 m from B (3:47:46.5 B 33 m ahead up stone steps, a red-white wall on the left), B 39 m pinned right facing W (3:47:55), 34 m dead ahead facing 325 (3:47:56), 36-37 m in fights in tatami rooms with ink mountain murals (3:47:58-3:48:06, facing 105 B behind, facing 300 B ahead-right), 34 m pinned right facing ~255 (3:48:10), wiped 3:48:13. Consistent with B ~35 m NW of us in TQ's W part. Runner-up S4. likely"
+ },
+ {
+  "t": 13719,
+  "station": "none",
+  "not_attack": true,
+  "runner_up": "1",
+  "at": [
+   477,
+   826
+  ],
+  "target": "the orange row's + $25,000, marker B (same cashout), 99-101 m away",
+  "spawn_of_attack": true,
+  "player": {
+   "t": "3:48:49",
+   "x": 740,
+   "y": 840,
+   "facing": "E (~80-85)",
+   "zone": "Residential / Temples edge",
+   "anchor": "B ~100 m straight behind facing E (bottom band) from B's trilaterated spot",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "attempts": [
+   {
+    "t": "3:48:39",
+    "spawn_t": "3:48:39",
+    "ends": "match end 3:48:50 (the cashout completes)",
+    "saw_box": false
+   }
+  ],
+  "why": "Not an attack? 11 s from the respawn to the match end, the cashout completing at 3:48:50. B CASHOUT reads 99 m (3:48:40), 101 m (3:48:41), then after a jump-pad hop we face E at 3:48:49 with B ~100 m behind (bottom band, no distance gain): no frame moves toward or fights at the box. If you count it as an attempt, it's the 3:46:50 cashout's station (S1, likely; runner-up S4). Look at the drop-in: a snowy courtyard with a decorated Christmas tree and a red THE FINALS lettered rim wall, a small 3-tier pagoda ahead-left (not placed). zone only for the station if counted"
+ }
+]

@@ -195,7 +195,8 @@
 1:56:30 Cashout Attack
 1:57:06 Team Stole a Cashout
 1:57:06 Cashout Defend
-1:57:19 Cashout Attack
+1:57:24 Cashout Attack
+1:57:24 Spawn
 1:57:59 Enemy Team Wiped
 1:58:03 Team Started Cashout
 1:58:03 Cashout Defend

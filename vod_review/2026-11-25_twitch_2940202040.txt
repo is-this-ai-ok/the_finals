@@ -97,7 +97,8 @@
 1:07:27 Team Opened Vault
 1:07:59 Team Started Cashout
 1:07:59 Cashout Defend
-1:08:47 Cashout Attack
+1:09:17 Cashout Attack
+1:09:17 Spawn
 1:09:50 Team Stole a Cashout
 1:09:50 Cashout Defend
 1:09:55 Our Team Wiped

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512">
+  <!-- The app's variant badge (app.js VARIANT_COLOR disc, white ring) with the wiki's
+       moving-platforms icon (app/public/icons/arena_moving_platforms.png) redrawn as vectors. -->
+  <circle cx="32" cy="32" r="30" fill="#7e57c2" stroke="#fff" stroke-width="3"/>
+  <g transform="translate(32 32) scale(0.78) translate(-32 -32)">
+    <path fill="#fff" d="M11 13 H53 Q56 13 56 16 V23 H52 V40 H56 V47.5 Q56 50.5 53 50.5 H11 Q8 50.5 8 47.5 V40 H12 V23 H8 V16 Q8 13 11 13 Z"/>
+    <path fill="#7e57c2" d="M22.5 27 H25.5 V36.5 H22.5 Z M27.5 27.8 H37 V24 L46 32 L37 40 V36 H27.5 Z"/>
+  </g>
+</svg>

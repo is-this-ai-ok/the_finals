@@ -12,8 +12,9 @@ don't change files or re-render: the parent fixes things. Work from the repo roo
 `voiceover.wav` (the raw recording) and `voiceover_post.wav` (cleaned by the audio-post
 skill; the spec's `voiceover.file` says which one the Short uses). `tools/shorts/make-short.mjs`'s header documents the spec;
 `.claude/skills/positioning-short/SKILL.md` documents the format. The current model
-is `shorts/008_Fortune-Stadium_Sector-4_Defend/` (006–008: several creators, insets,
-HUD stills, the user's drawings, lines centred in each scene); 001–005 are older.
+is `shorts/012_SYS-HORIZON_Work-Space_Defend/` (several creators, standard inset boxes, kill
+feeds, the lessons list, the user's drawings, timed arrow highlights, a looped song); 008 has
+the HUD stills (`pop`); 001–005 are older.
 
 Check, and measure rather than assume:
 
@@ -22,9 +23,9 @@ Check, and measure rather than assume:
    scene's `vo` ranges plus `gap` between cut pauses plus each scene's `voDelay` plus
    `tail`, with a `full` clip lasting at least its `pre` + `post`; within 0.1 s). If the
    folder has `voiceover_post.wav`, the spec should use it, not `voiceover.wav`.
-2. **Scenes:** work out each scene's start, then grab a frame inside every scene
-   (`ffmpeg -ss <t> -i <mp4> -frames:v 1 -vf scale=540:-1 /tmp/review/<n>.png`) and
-   look at it with Read. Map scenes: zone overlay on, no grid, only the spec's POI
+2. **Scenes:** work out each scene's start, then grab two frames inside every scene (a third
+   and two thirds in: `ffmpeg -ss <t> -i <mp4> -frames:v 1 -vf scale=540:-1 /tmp/review/<n>.png`),
+   tile them into contact sheets, and read every frame with Read. Map scenes: zone overlay on, no grid, only the spec's POI
    `types`, no black strip at the map's edges, zone names not cut off or covered by
    arrows, the highlighted POI visible. Spawn point icons have no text under them
    (no "Spawn 5" or other name tag); a name under a shown icon is only allowed where
@@ -44,7 +45,20 @@ Check, and measure rather than assume:
      and `tools/shorts/idea-marks.mjs <idea>`): they appear where drawn, in the drawn
      order, each timed to its word, and nothing is drawn that the user didn't draw on
      those items.
-   - **Bullets** (`bullets`): each number appears on its number word ("One", "Two").
+   - **Bullets** (`bullets`): each number appears on its number word ("one", "two", not on
+     "Lesson"). The lessons list (011/012 format): on lesson clips only the lessons said so far,
+     the current one lit (`hot`) and the others dimmed; on enemy-appears clips all lit; in the
+     outro all shown dimmed from the start, each lighting on its number word (`lit`). Grab a
+     frame before and after each `lit` time and compare the item's brightness.
+   - **Kill feed pop-ups** (an inset with `show`): a real kill feed (names, icons), its top row
+     not cut, up for the last ~1.3 s of the clip, not touching the list (rows end y ≈ 592).
+   - **Clips with a `crop`, and every moving clip:** grab frames from the middle of the clip,
+     not just its start; the picture must be the gameplay, not stretched streaks or a smear
+     (012: a crop bug stretched a 612×30 strip over a whole clip and the review missed it).
+     Also look for stream overlays (name bars, controller or music widgets) inside the crop.
+   - **Map arrows:** an arrow keeps its colour in every scene that shows it (012: a repeat map
+     turned the user's yellow arrows red); a timed `hot` / `dim` (a number) starts pulsing /
+     dimming at that time, on the word naming the route.
    - Zone labels not hidden under the caption band in any map scene, the overview's too
      (008: the opening caption covered "Sector 3").
 3. **Header and captions:** clips show the creator's header (round logo, "Clips from
@@ -73,12 +87,14 @@ Check, and measure rather than assume:
    word in half unless the spec deliberately runs a line across a cut.
 5. **Sound:** `ffmpeg -i <mp4> -af ebur128=peak=true -f null -` → integrated about −16 to
    −18 LUFS, true peak ≤ −1 dBFS. No game audio when `volume` is 0. Music audible but
-   well under the voice (about 12 dB at `musicVolume` 0.16): compare the loudness of a
+   well under the voice (about 12 dB; the spec's volumes are set per song, so measure rather than
+   trust 0.16): compare the loudness of a
    stretch with speech against the music alone (`-ss/-t` + `volumedetect`, or
    short-term LUFS from `ebur128=metadata=1`). With `musicGapVolume`, the music rises in
    each voice pause of 1.5 s or more (quiet clip openings and `full` clip endings; 002
    measured about −17 to −24 LUFS there, against −16 to −17 with speech) and is back
-   down before the voice returns: it must not be louder than the speech, and the voice
+   down before the voice returns: it must not be louder than the speech (measure the `(silent)` clips: about 1–3 dB under
+   the speech, strong, never louder; 012's first render had them 1.5 dB over), and the voice
    must not start over loud music. The music fades out at the end. The song is new
    for this round: `node tools/shorts/pick-music.mjs <folder>` lists the other Shorts'
    songs and must say its song "is free this round" (no other Short has used it, or

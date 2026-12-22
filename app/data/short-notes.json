@@ -260,6 +260,348 @@
       ],
       "st": 2.703,
       "spec": "010_Monaco_Villas_Defend"
+    },
+    {
+      "id": "mxy8xe52l0gl3",
+      "idea": "mxy49vydezueu",
+      "no": 1,
+      "t": 23.845,
+      "scene": 7,
+      "items": [
+        "mxy5ohx7psvh8"
+      ],
+      "shapes": [],
+      "text": "the purple box needs to appear first before the red polygon",
+      "status": "resolved",
+      "created": "2026-12-22T05:11:12.086Z",
+      "thread": [
+        {
+          "by": "claude",
+          "text": "The purple box now draws first (on \"open space\"), then the view cone, then the red polygon (on \"the view to the outside\").",
+          "at": "2026-12-22T05:18:32.356Z"
+        }
+      ],
+      "st": 5.212,
+      "spec": "012_SYS-HORIZON_Work-Space_Defend"
+    },
+    {
+      "id": "mxy8ykcelrdrj",
+      "idea": "mxy49vydezueu",
+      "no": 2,
+      "t": 31.058,
+      "scene": 9,
+      "items": [
+        "mxy4iz9k8mt8r"
+      ],
+      "shapes": [],
+      "text": "numbered bullet point for each lesson needs to be shown from scene 9 - 12,14,15,17-18\nhighlight the lesson which is being shown on the scene, dim the other one",
+      "status": "resolved",
+      "created": "2026-12-22T05:12:06.782Z",
+      "thread": [
+        {
+          "by": "claude",
+          "text": "Read as scenes 10–13, 15, 16, 18 and 19 in the app (the four lesson clips and the four enemy clips; your numbers looked one lower than the app shows, and maps/card have no lesson to light). Lesson 1 lit in 10–11, both listed from 12 with Lesson 2 lit, fading in on \"Lesson one\"/\"Lesson two\". Tell me if you meant the maps or card too.",
+          "at": "2026-12-22T05:18:32.356Z"
+        }
+      ],
+      "st": 0.691,
+      "spec": "012_SYS-HORIZON_Work-Space_Defend"
+    },
+    {
+      "id": "mxy8zxr6k5a89",
+      "idea": "mxy49vydezueu",
+      "no": 3,
+      "t": 61.927,
+      "scene": 13,
+      "items": [
+        "mxy6ao3ppeen6"
+      ],
+      "shapes": [],
+      "text": "transcript for \"ways\" is shown way too late. \nit should be connected with \"both\" \"ways\"",
+      "status": "resolved",
+      "created": "2026-12-22T05:13:10.818Z",
+      "thread": [
+        {
+          "by": "claude",
+          "text": "The transcript put \"both ways.\" after the line had ended; moved \"scouts both ways.\" back inside scene 13 so it shows with the voice.",
+          "at": "2026-12-22T05:18:32.356Z"
+        }
+      ],
+      "st": 1.793,
+      "spec": "012_SYS-HORIZON_Work-Space_Defend"
+    },
+    {
+      "id": "mxy919banalvo",
+      "idea": "mxy49vydezueu",
+      "no": 4,
+      "t": 84.694,
+      "scene": 15,
+      "items": [
+        "mxy6ev583ga83"
+      ],
+      "shapes": [],
+      "text": "lets extend the kill feed showing up to 0.8 sec",
+      "status": "resolved",
+      "created": "2026-12-22T05:14:12.454Z",
+      "thread": [
+        {
+          "by": "claude",
+          "text": "Kill feed now shows for the last 0.8 s.",
+          "at": "2026-12-22T05:18:32.356Z"
+        },
+        {
+          "by": "claude",
+          "text": "Kill feed now shows for the last 1.3 s (your ask in chat).",
+          "at": "2026-12-22T05:35:16.019Z"
+        }
+      ],
+      "st": 8.261,
+      "spec": "012_SYS-HORIZON_Work-Space_Defend"
+    },
+    {
+      "id": "mxy922v0kzueq",
+      "idea": "mxy49vydezueu",
+      "no": 5,
+      "t": 86.333,
+      "scene": 16,
+      "items": [
+        "mxy6svit5z5h1"
+      ],
+      "shapes": [],
+      "text": "arrow color needs to be yellow",
+      "status": "resolved",
+      "created": "2026-12-22T05:14:50.748Z",
+      "thread": [
+        {
+          "by": "claude",
+          "text": "The north map arrows are yellow now.",
+          "at": "2026-12-22T05:18:32.356Z"
+        }
+      ],
+      "st": 0.399,
+      "spec": "012_SYS-HORIZON_Work-Space_Defend"
+    },
+    {
+      "id": "mxy92omkbekwh",
+      "idea": "mxy49vydezueu",
+      "no": 6,
+      "t": 97.532,
+      "scene": 17,
+      "items": [
+        "mxy4zpm2fu45c"
+      ],
+      "shapes": [],
+      "text": "show the kill feed to 0.8 sec",
+      "status": "resolved",
+      "created": "2026-12-22T05:15:18.956Z",
+      "thread": [
+        {
+          "by": "claude",
+          "text": "Kill feed now shows for the last 0.8 s.",
+          "at": "2026-12-22T05:18:32.356Z"
+        },
+        {
+          "by": "claude",
+          "text": "Kill feed now shows for the last 1.3 s (your ask in chat).",
+          "at": "2026-12-22T05:35:16.019Z"
+        }
+      ],
+      "st": 9.099,
+      "spec": "012_SYS-HORIZON_Work-Space_Defend"
+    },
+    {
+      "id": "mxy93ber5jtbi",
+      "idea": "mxy49vydezueu",
+      "no": 7,
+      "t": 105.528,
+      "scene": 18,
+      "items": [
+        "mxy4jkx4sd9bd"
+      ],
+      "shapes": [],
+      "text": "increase kill feed shown time to 0.8 sec",
+      "status": "resolved",
+      "created": "2026-12-22T05:15:48.483Z",
+      "thread": [
+        {
+          "by": "claude",
+          "text": "Kill feed now shows for the last 0.8 s.",
+          "at": "2026-12-22T05:18:32.356Z"
+        },
+        {
+          "by": "claude",
+          "text": "Kill feed now shows for the last 1.3 s (your ask in chat).",
+          "at": "2026-12-22T05:35:16.019Z"
+        }
+      ],
+      "st": 6.594,
+      "spec": "012_SYS-HORIZON_Work-Space_Defend"
+    },
+    {
+      "id": "mxy944w2ytw37",
+      "idea": "mxy49vydezueu",
+      "no": 8,
+      "t": 109.695,
+      "scene": 19,
+      "items": [
+        "mxy4as2lh2dnk"
+      ],
+      "shapes": [],
+      "text": "show the numbered bullet points from the start.\nyou can keep it dimmed until its mentioned",
+      "status": "resolved",
+      "created": "2026-12-22T05:16:26.690Z",
+      "thread": [
+        {
+          "by": "claude",
+          "text": "Both points show from the outro start, dimmed, and each lights up on its number word (\"One,\" / \"Two,\"). New bullet option `lit`, in the preview and the renderer.",
+          "at": "2026-12-22T05:18:32.356Z"
+        }
+      ],
+      "st": 2.361,
+      "spec": "012_SYS-HORIZON_Work-Space_Defend"
+    },
+    {
+      "id": "mxy99grmj472u",
+      "idea": "mxy49vydezueu",
+      "no": 9,
+      "t": 69.182,
+      "scene": 13,
+      "items": [
+        "mxy6ao3ppeen6"
+      ],
+      "shapes": [],
+      "text": "arrow for the south needs to be highlighted when mentioned",
+      "status": "resolved",
+      "created": "2026-12-22T05:20:35.362Z",
+      "thread": [
+        {
+          "by": "claude",
+          "text": "The south arrow now pulses from \"south\" in \"Let's see them come from the south first\", and the north one dims then. (New: an arrow's hot/dim can take a start time.)",
+          "at": "2026-12-22T05:26:42.935Z"
+        }
+      ],
+      "st": 9.049,
+      "spec": "012_SYS-HORIZON_Work-Space_Defend"
+    },
+    {
+      "id": "mxy9armx36e76",
+      "idea": "mxy49vydezueu",
+      "no": 10,
+      "t": 58.691,
+      "scene": 12,
+      "items": [
+        "mxy56tzydkjmf"
+      ],
+      "shapes": [],
+      "text": "audio goes out and doesnt say \"both ways\"",
+      "status": "resolved",
+      "created": "2026-12-22T05:21:36.105Z",
+      "thread": [
+        {
+          "by": "claude",
+          "text": "My mistake: I had cut \"both ways\" off as a breath. Scene 13's voice now runs to the end of \"both ways.\", and its captions are back on the words.",
+          "at": "2026-12-22T05:26:42.935Z"
+        }
+      ],
+      "st": 5.958,
+      "spec": "012_SYS-HORIZON_Work-Space_Defend"
+    },
+    {
+      "id": "mxy9bc1cxcn0x",
+      "idea": "mxy49vydezueu",
+      "no": 11,
+      "t": 61.67,
+      "scene": 13,
+      "items": [
+        "mxy6ao3ppeen6"
+      ],
+      "shapes": [],
+      "text": "long silence in the beginning. chop it out make this scene shorter",
+      "status": "resolved",
+      "created": "2026-12-22T05:22:02.544Z",
+      "thread": [
+        {
+          "by": "claude",
+          "text": "The line now starts 0.2 s into the scene and the map ends 0.5 s after it: 12.5 s → 10.5 s. Drawings and arrows moved with it.",
+          "at": "2026-12-22T05:26:42.935Z"
+        },
+        {
+          "by": "claude",
+          "text": "There was still ~0.9 s of quiet: what I took for the start of \"All\" was a breath. The scene now starts right on \"All\" (0.1 s in) and is 9.8 s; drawings and the south-arrow highlight moved with it.",
+          "at": "2026-12-22T05:35:16.019Z"
+        }
+      ],
+      "st": 1.537,
+      "spec": "012_SYS-HORIZON_Work-Space_Defend"
+    },
+    {
+      "id": "mxy9cy8x42ky9",
+      "idea": "mxy49vydezueu",
+      "no": 12,
+      "t": 79.468,
+      "scene": 15,
+      "items": [
+        "mxy6ev583ga83"
+      ],
+      "shapes": [],
+      "text": "the music fades out here. we need the music to start at a different time or a different song. I dont want any silence from the music when the transcript has (silent). the music needs to be intense when (silent)",
+      "status": "resolved",
+      "created": "2026-12-22T05:23:17.985Z",
+      "thread": [
+        {
+          "by": "claude",
+          "text": "The song is only 79.8 s, so it ran out and faded at ~1:20 in the silent clips. It now loops its loud part (18–76 s, crossfaded) for the whole Short, starting loud, and the music rises to 0.45 (was 0.28) wherever the voice pauses, so silent clips stay intense. Same song.",
+          "at": "2026-12-22T05:26:42.935Z"
+        }
+      ],
+      "st": 3.034,
+      "spec": "012_SYS-HORIZON_Work-Space_Defend"
+    },
+    {
+      "id": "mxy9eokq9wkhb",
+      "idea": "mxy49vydezueu",
+      "no": 13,
+      "t": 109.122,
+      "scene": 19,
+      "items": [
+        "mxy4as2lh2dnk"
+      ],
+      "shapes": [],
+      "text": "long silence in the beginning of the scene before voiceover comes in.\nstart the voiceover immediately when the scene starts.",
+      "status": "resolved",
+      "created": "2026-12-22T05:24:38.762Z",
+      "thread": [
+        {
+          "by": "claude",
+          "text": "The outro voice now starts 0.1 s into the scene (was 1.4 s); the list items light up on \"One,\"/\"Two,\" as before, and the clip ends 2 s after the line.",
+          "at": "2026-12-22T05:26:42.935Z"
+        }
+      ],
+      "st": 1.789,
+      "spec": "012_SYS-HORIZON_Work-Space_Defend"
+    },
+    {
+      "id": "mxy9xo6h2m4oj",
+      "idea": "mxy49vydezueu",
+      "no": 14,
+      "t": 69.934,
+      "scene": 14,
+      "items": [
+        "mxy4cwvsgjpw4"
+      ],
+      "shapes": [],
+      "text": "I want both bullet points to be highlighted for scene 15,16,17,18",
+      "status": "addressed",
+      "created": "2026-12-22T05:39:24.713Z",
+      "thread": [
+        {
+          "by": "claude",
+          "text": "Both points are lit (none dimmed) in the four enemy clips: scenes 15, 16, 18 and 19. Scene 17 is the north map, which has no list (bullets only go on clips); tell me if you want it there too.",
+          "at": "2026-12-22T05:39:43.821Z"
+        }
+      ],
+      "st": 0.001,
+      "spec": "012_SYS-HORIZON_Work-Space_Defend"
     }
   ]
 }
