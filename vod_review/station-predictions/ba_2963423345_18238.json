@@ -1,0 +1,63 @@
+[
+ {
+  "t": 18323,
+  "station": "3",
+  "runner_up": "none",
+  "at": [
+   2950,
+   2665
+  ],
+  "player": {
+   "t": "5:05:25",
+   "x": 2760,
+   "y": 2660,
+   "facing": "E (~85)",
+   "zone": "Industrial",
+   "anchor": "the west end of the big corrugated (striped-roof) hut in Industrial's tree garden, the one building of its kind on the map image at ~(2740-3010, 2565-2785) [mine, assumed]",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Scale: script 13.1, map.md 'use ~12 for ground readings over 25 m'; used 12. Approach: Hotels' FIRST ELIMINATION billboard (5:04:53), then the church front with its bell tower on the left and dome on the right facing ~310 from a roof SE of it, B 83 m in the bottom band (behind, ~130 deg) (5:04:58). At 5:05:03 facing ~262, B 106 m behind. Then E: a glass roof facing ~95 (5:05:08), a cobbled lane by a blue building facing ~95 with 'B 66m' ahead slightly right (5:05:13), a garden with trees and gravel, 'B CASHOUT 43m' ahead (5:05:18), red poppies and a white wall facing ~165 with 'B CASHOUT 23m' ahead-left (5:05:21). At the start (5:05:23) we're inside a big corrugated hut with glass gable ends and Christmas lights, facing ~182, B 12 m pinned left (E); 5:05:25 facing ~85 inside it, 'B CASHOUT $8000 17m' ahead slightly left, the teammate who carried vault 2 plugging in (TEAM STARTED CASHOUT). 5:05:38 on the hut's corrugated roof facing ~100, 'B CASHOUT $8000 22m' ahead-left, a garden arch gate and poppies beyond; 5:05:43 back inside facing ~180, B 16 m pinned left. Look: a tree garden with one big corrugated-roof building = Industrial's middle, the map image's striped-roof building (Industrial's zone entry). S3's entry [you]: 'inside a hut-like structure' in Industrial, Standard Issue ground station; S11 above it is Suspended Structures only and this is Standard Issue. at from the 5:05:25 reading (17 m x 12 at ~80 deg) from an assumed spot at the hut's west end: 16 m from S3 (2932, 2637). Runner-up none: a second hut / box just E of this building. Readings 12-22 m stay E/ENE of us across the Defend. Likely (zone by look, the only icon in that building; the anchor is assumed)."
+ },
+ {
+  "t": 18623,
+  "station": "20",
+  "runner_up": "14",
+  "at": [
+   1433,
+   1699
+  ],
+  "player": {
+   "t": "5:09:52",
+   "x": 2441,
+   "y": 1429,
+   "facing": "NW (~310)",
+   "zone": "Residential [VAIIYA]",
+   "anchor": "the team respawn at 5:09:50, assumed to be sp12 (2441, 1429), not linked; white building with green trim and big green lettering (VAIIYA-like) beside us",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Scale 12 (script 13.1). Respawn at 5:09:50 (team wipe 5:09:24). 5:09:52 facing ~310, 'D 87m' ahead-left (~285), by a white building with green trim and green lettering, the arena ring overhead on the left. 5:09:55 facing ~270, 'D CASHOUT $12000 68m' ahead; 5:10:02 facing ~270, 'D CASHOUT $12000 29m' ahead (~277); 5:10:05 on a corrugated roof facing ~0, D 11 m below; 5:10:07 on a big flat concrete roof with a hole and a concrete arch, D 12 m below; 5:10:10 indoors, D 8 m; 5:10:20 'STEAL', 'D CASHOUT $12000 2m', a yellow box in a room with rough concrete / plaster walls, terracotta floor tiles, a wooden window; steal at 5:10:23, complete 5:10:31 (+$12000 to us). 5:10:34: a plaza with a bright green floor, a round stepped base (a Christmas tree on it) and arcades, VAULT 6 43 m ahead N. Spawn fit (87 m at ~285 from every Spawn icon): sp12 -> lands 15 m from S20, sp2 -> 14 m from S14, sp24 -> S7, sp10 -> S22, sp14 -> S23, others. sp12 picked by the look: white / green VAIIYA-like building = Residential, which is E of S20 [mine]. S20's user entry: 'on a big concrete roof' in Backyards' SE corner [you: S20 added]; the 5:10:07 big concrete roof over the box fits it, and the green round-well plaza with arcades right after fits the Backyards / Residential edge plaza (Backyards / Residential zone rows, [mine]). One icon per building: the box was in the building under that roof. at from the 87 m reading from sp12 (assumed): 15 m N of S20. Runner-up S14 (the sp2 fit; S14 also has a wooden-door, terracotta-tile room in its [mine] entry). Guess-to-likely: box 2 m at the steal but the spot rests on an unlinked spawn; call it guess."
+ },
+ {
+  "t": 18670,
+  "station": "18",
+  "runner_up": "7",
+  "at": [
+   1146,
+   1811
+  ],
+  "at_from": "icon",
+  "player": {
+   "t": "5:11:25",
+   "x": 1179,
+   "y": 1721,
+   "facing": "NNW (~340)",
+   "zone": "Backyards",
+   "anchor": "none placed: chained from vault 6 (opened 5:10:44, no vault icon confirmed) near the green round-well plaza [mine] ; x, y worked back from S18 (box 8 m at ~340)",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Scale 12. After the steal: the green-floored plaza with arcades and a round stepped base (5:10:34), vault 6 opened on a corrugated roof (5:10:44); 5:10:45 facing ~246, B '6?m' (60-68, blurred) ahead slightly right; 'Let's move to Cashout B!'; 5:11:04 facing ~315 on a green wall-top above arcades, 'B CASHOUT 48m' ahead-left (~260), the teammate carrying vault 6 ($22000) 10 m; 5:11:07 facing ~235, B ~30 m (blurred) ahead-right; 5:11:10 TEAM STARTED CASHOUT facing ~265, 'B CASHOUT $18000 18m' ahead slightly right, the arena stands close ahead (W side); 5:11:15 on a tiled roof facing ~40, B 9 m below. 5:11:25 facing ~340: the box 8 m ahead ('B CASHOUT $18000 8m') on a red-floored roof terrace under a slanted canopy on posts, a low parapet, stacked white chairs. 5:11:50 facing ~10: a building lettered HOTEL on the right (E). Matches S18's user-given look ('a concrete roof under a metal canopy' [you: Perzzon 0:30:19 via general.md]) and its entry (slanted canopy, low wall, the green-floored plaza ~27 m E [mine]); HOTEL lettering on the right facing N fits the copy W of the fountain plaza, E of S18 [Repeated features: HOTEL repeats, so weak]. Runner-up S7 (892, 2118): if vault 6 is the Shopping District vault (1453, 2268), the 60-68 m at ~253 lands 16 m from S7 (41 m from S18); the vault isn't placed, so geometry can't decide. at is S18's icon (no placed spot). Likely by the close-box look (8 m), not by geometry."
+ }
+]

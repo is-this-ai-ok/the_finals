@@ -2211,6 +2211,315 @@
       "answer": "",
       "status": "open",
       "created": 1797899404317
+    },
+    {
+      "id": "mz9zhr8tu0n4zbn",
+      "title": "Kyoto: a Cliffside station with no icon?",
+      "map": "Kyoto.webp",
+      "body": "Two Defends point at a station in Cliffside by the red two-tier pagoda, where there's no icon. aztracttv 5:55:32: B was 3–12 m from a bamboo walkway by the pagoda, so I predicted \"none\" (runner-up S5, 77 m away). splashhh006 1:58:59: a teammate stole A at a red tiered tower with a big sponsor board, ~70 m off any icon; I put S5 only because it's the nearest icon. Is there a station by the Cliffside pagoda? If so, where exactly?",
+      "points": [
+        {
+          "x": 1150,
+          "y": 900,
+          "label": "aztracttv 5:55:32 (none, predicted)"
+        },
+        {
+          "x": 1110,
+          "y": 880,
+          "label": "splashhh006 1:58:59 (estimate)"
+        },
+        {
+          "x": 1160,
+          "y": 874,
+          "label": "Cliffside pagoda"
+        },
+        {
+          "x": 1116,
+          "y": 679,
+          "label": "S5"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mz6poy3wvwls8pd",
+          "vod": "2026-12-16_twitch_2959963210.mp4",
+          "t": 21332.0,
+          "label": "aztracttv Defend"
+        },
+        {
+          "id": "mzidniwncpdqgxt",
+          "vod": "2026-12-19_twitch_2963423345.mp4",
+          "t": 7139.0,
+          "label": "splashhh006 steal"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": 1797925311536
+    },
+    {
+      "id": "mzvjxcqa36hwbc2",
+      "title": "Kyoto: splashhh006 1:56:12, S8, S3 or a ground station under S15?",
+      "map": "Kyoto.webp",
+      "body": "Predicted S8 (guess). B was 8–11 m away in a dark wooden house with big orange vases, then a snowy courtyard with a Christmas tree, a big rock and a red THE FINALS wall (1:58:15). My estimate (815, 485) sits between S8 and S3, right under S15's icon (a Moving Platforms icon, but this was Standard Issue). Which one is it?",
+      "points": [
+        {
+          "x": 815,
+          "y": 485,
+          "label": "estimate"
+        },
+        {
+          "x": 907,
+          "y": 514,
+          "label": "S8 (predicted)"
+        },
+        {
+          "x": 711,
+          "y": 449,
+          "label": "S3"
+        },
+        {
+          "x": 822,
+          "y": 464,
+          "label": "S15 (Moving Platforms)"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mzsofo1z7g8yixw",
+          "vod": "2026-12-19_twitch_2963423345.mp4",
+          "t": 6972.0,
+          "label": "Cashout starts"
+        },
+        {
+          "id": "mz3sau4o31ddj37",
+          "vod": "2026-12-19_twitch_2963423345.mp4",
+          "t": 7095.0,
+          "label": "courtyard, 1:58:15"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": 1797925311536
+    },
+    {
+      "id": "mzm5g01h5qje7ce",
+      "title": "Fortune Stadium: a second jump pad on Sector 5's north edge?",
+      "map": "Fortune Stadium.webp",
+      "body": "From your pad spot (1906, 3632), the marker bearings don't fit: aztracttv 6:48:53 read A 76 m at ~16–23° right of north (S2 is at 358° from the pad), and at uni_ 3:10:27 S9 was at ~351° when it should be ~320°. Both fit a twin pad at about (1508, 3700). Is there a second pad there, and which pad is your Perzzon 1:07:50 photo from? Against the twin pad: splashhh006 2:25:19, on the pad with the same view as your photo, read A 62 m at ~355°, which lands 4 m from S2 from (1906, 3632).",
+      "points": [
+        {
+          "x": 1906,
+          "y": 3632,
+          "label": "your pad spot"
+        },
+        {
+          "x": 1508,
+          "y": 3700,
+          "label": "possible twin pad"
+        },
+        {
+          "x": 1873,
+          "y": 4714,
+          "label": "S2"
+        },
+        {
+          "x": 1308,
+          "y": 4332,
+          "label": "S9"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mz3x0w0kxwxmwkd",
+          "vod": "2026-12-16_twitch_2959963210.mp4",
+          "t": 24533.0,
+          "label": "aztracttv on the pad"
+        },
+        {
+          "id": "mzhc2ed9suo1xz9",
+          "vod": "2026-12-12_twitch_2956764963.mp4",
+          "t": 11427.0,
+          "label": "uni_ on the pad"
+        },
+        {
+          "id": "mzubgbw0it1zvqh",
+          "vod": "2026-12-19_twitch_2963423345.mp4",
+          "t": 8719.0,
+          "label": "splashhh006 on the pad"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": 1797925311536
+    },
+    {
+      "id": "mzinjpsurcqtjaq",
+      "title": "Fortune Stadium: aztracttv 3:30:53, a station in east Sector 2?",
+      "map": "Fortune Stadium.webp",
+      "body": "Predicted S17 (zone only). The marker read 33 m at ~87° from the court's north side, which points at east Sector 2 (~3000–3200, 2500), where there's no icon. S17 is ~45° off that bearing. Is it S17, or a station with no icon east of it?",
+      "points": [
+        {
+          "x": 3000,
+          "y": 2560,
+          "label": "bearing points here"
+        },
+        {
+          "x": 2877,
+          "y": 2747,
+          "label": "S17 (predicted)"
+        },
+        {
+          "x": 3009,
+          "y": 2079,
+          "label": "S5"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mznad82p1t2xzwp",
+          "vod": "2026-12-16_twitch_2959963210.mp4",
+          "t": 12653.0,
+          "label": "Defend starts"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": 1797925311536
+    },
+    {
+      "id": "mzuz0ypyffsmg8m",
+      "title": "Las Vegas: aztracttv 0:08:17 and 0:09:07, S21 or the Parking garage S5?",
+      "map": "Las Vegas.webp",
+      "body": "Predicted S21 for both (guess). Clues: a red track roof, white THE FINALS blocks, Alfa Acta 'Official Sponsor' boards on a terrace, and a red stairwell with a big '1' on a pillar. That fits S21 (if C is S23) but also the Parking garage, S5. The spectate at 0:08:08–0:08:18 puts D next to Fremont, so I leaned S21. Both Defends have the same answer. Which is it?",
+      "points": [
+        {
+          "x": 2191,
+          "y": 3083,
+          "label": "S21 (predicted)"
+        },
+        {
+          "x": 2746,
+          "y": 4322,
+          "label": "S5 (Parking)"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mzozj6nbk2so16a",
+          "vod": "2026-12-16_twitch_2959963210.mp4",
+          "t": 497.0,
+          "label": "first Defend"
+        },
+        {
+          "id": "mzf7dia1r5bk0lz",
+          "vod": "2026-12-16_twitch_2959963210.mp4",
+          "t": 547.0,
+          "label": "second Defend"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": 1797925311536
+    },
+    {
+      "id": "mzdiggrqick2ub3",
+      "title": "Bernal: aztracttv 7:19:51, S20?",
+      "map": "Bernal.webp",
+      "body": "Predicted S20 (guess). It only fits at ~10.5 units/m, while the script says 13.1 and map.md ~12. Two readings agree on S20 at that scale, but both rest on an unlinked spawn. The box room had plaster walls, wainscot and a wooden ceiling, which is closer to S14's look. S20 or S14?",
+      "points": [
+        {
+          "x": 1476,
+          "y": 1520,
+          "label": "S20 (predicted)"
+        },
+        {
+          "x": 863,
+          "y": 1790,
+          "label": "S14 (runner-up)"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mzlp8xm77wtdus4",
+          "vod": "2026-12-16_twitch_2959963210.mp4",
+          "t": 26391.0,
+          "label": "Defend starts"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": 1797925311536
+    },
+    {
+      "id": "mzeabsqu2rn0tmg",
+      "title": "Bernal: aztracttv 3:03:18, S22 in Standard Issue?",
+      "map": "Bernal.webp",
+      "body": "Predicted S22 (likely). The box was in an octagonal belfry with bells in the arched windows (3:04:08), so it's the bell tower. That was Standard Issue, and S22 was only known from Suspended Structures before. Is S22 in both variants?",
+      "points": [
+        {
+          "x": 1712,
+          "y": 3509,
+          "label": "S22 (predicted)"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mz7c5okwjrrmbg5",
+          "vod": "2026-12-16_twitch_2959963210.mp4",
+          "t": 10998.0,
+          "label": "Defend starts"
+        },
+        {
+          "id": "mzkff2umfy7zb7q",
+          "vod": "2026-12-16_twitch_2959963210.mp4",
+          "t": 11048.0,
+          "label": "in the belfry"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": 1797925311536
+    },
+    {
+      "id": "mzrdoko289fwr3c",
+      "title": "Galaxy Estates: mrllamacr 4:11:04 and 4:14:04, S19 twice in one round?",
+      "map": "Galaxy Estates.webp",
+      "body": "Two different cashouts in one round both came out as S19. 4:11:04 (guess): a teammate plugged in while we rode the teal gravity-beam tube, and D read 51 m to the SSE. 4:14:04 (likely): after the coin-in respawn by the beam, B read 51 m at ~150°, 6 m from S19, and then the steal was in a teal room. Can the same station come back in the same round? If not, 4:11:04 is more likely S16.",
+      "points": [
+        {
+          "x": 2058,
+          "y": 1316,
+          "label": "S19 (both predicted)"
+        },
+        {
+          "x": 1807,
+          "y": 1266,
+          "label": "S16 (runner-up)"
+        },
+        {
+          "x": 1979,
+          "y": 1377,
+          "label": "4:11:04 estimate"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mzlhwhw0hyfisyi",
+          "vod": "2026-12-19_twitch_2963350704.mp4",
+          "t": 15064.0,
+          "label": "first cashout"
+        },
+        {
+          "id": "mzr1n1ptc0dq4ox",
+          "vod": "2026-12-19_twitch_2963350704.mp4",
+          "t": 15244.0,
+          "label": "second cashout"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": 1797930872219
     }
   ]
 }

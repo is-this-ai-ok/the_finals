@@ -1,0 +1,64 @@
+[
+ {
+  "t": 10367,
+  "station": "14",
+  "runner_up": "3",
+  "at": [
+   1955,
+   4553
+  ],
+  "player": {
+   "t": "2:52:43",
+   "x": 1665,
+   "y": 4050,
+   "facing": "350",
+   "zone": "Campus",
+   "anchor": "the Campus sunken-courtyard jump pad (~1665, 4050), a glass-walled courtyard with trees, seen from above at 2:52:37 and stood on at 2:52:43 [mine: map-image feature, its copy not ruled out against the void-floor pads]",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Scale: script 11.4, map.md 15.3 (long readings); used 15.3. Zone by look: pink-beige roofs with parapets, gravel and vent fans (Campus look [you: Perzzon 7:06:36]) at 2:52:47 and after it; daylight. Route: vault 1 opened in a blue-lit room with THE FINALS lettering and an EXIT door (2:52:20), out over pink roofs; 2:52:37 looking down into a glass-walled courtyard with trees; 2:52:43 standing on a round jump pad in that courtyard, facing ~350, A (yellow CASHOUT; a teammate, TTVAnimate_Snow, had just plugged in) 43 m up-right at ~30 deg (offset ~40 deg: side only, bearing rough); 2:52:40 A 59 m at ~63 deg facing 73; 2:52:47 (start) the yellow terminal ~5-8 m ahead on a pink-beige roof, facing ~169, a tall white tower far ahead. Placed from the pad: 43 m (slant, ~38 m on the ground) at ~30 deg lands at (1955, 4553), 12 m from S14 (2128, 4482); from the pad S14 is 41 m at 47 deg (distance PASS, 5 %; bearing 17 deg off, side-only offset). Others from the pad: S16 19 m at 0 deg (FAIL, reading 43 m), S19 15 m W (FAIL), S3 56 m at 66 deg (FAIL, 30 % / 36 deg), S13 far S (FAIL), S8 34 m W (FAIL). Cross-check not leaning on the pad but on an unlinked B: at 2:52:34 A 72 m and B 143 m (both edge-pinned, distances only); if B = S7 (B read 189 m from the S15 box and 103-118 m from the Art Gallery later in this match, which fits S7 best), A = S14 puts the player at (1231, 3841), 31 m WSW of the pad, consistent with running E onto it (PASS, chained, not independent). 2:53:27 B 107 m pinned left facing 220 also fits S7 from S14 (117 m at 139). Runner-up S3 (22 m E, but its entry is the walkway over the void strip, the box here was on a Campus roof); if the pad is a different copy, S16. guess"
+ },
+ {
+  "t": 10535,
+  "station": "15",
+  "runner_up": "9",
+  "at": [
+   780,
+   1606
+  ],
+  "at_from": "icon",
+  "player": {
+   "t": "2:55:33",
+   "x": 800,
+   "y": 1790,
+   "facing": "167",
+   "zone": "Library (west block, N side)",
+   "anchor": "the Museum's gold / mustard hall with vault 3 (2:55:15) [you: gold halls = Museum, Perzzon 7:17:29]; no spot in it placed; x, y worked back from S15 (C 12 m ahead at ~167)",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Scale 15.3 (map.md; script 11.4). We carried vault 3's box ourselves. 2:55:15 vault 3 at 3 m in a gold / mustard-lit hall with track lights (Museum look [you]); 2:55:22 facing ~237, C (grey) 66 m at ~185 deg (left of centre, offset ~50 deg: rough); 2:55:27 outside facing ~171 at white-lilac buildings across a dark purple-grid void floor (the Library seen from the Museum [you: Perzzon 7:01:10]); 2:55:31 C 16 m at ~145 deg high up on a lilac building's open white staircase; 2:55:33 facing ~167, box in hand, C 12 m ahead and below, a wall with light tile panels on the left and a railing (the S15 photo's layout: walkway facing S, tiled wall left, railing; daylight here, blue light in impieux's); 2:55:35 CASHOUT STARTED on the balcony, facing ~260 over trees and a low void area to the sea (the map's W side); 2:55:45 the box beside us on the white exterior stair landing; 2:55:50 inside a green room with bookshelves (Library [you: Perzzon 7:14:35]), C 15 m; 2:56:15 a grey cloud sculpture in a green-lit room, C 16 m (S15's entry mentions a grey cloud-like mass [mine]). No teleport: 66 -> 16 m in 9 s (5.5 m/s). West vs east block: from anywhere in the Museum (x <= 1412) a 66 m run at ~185 ends at x <= ~1330, the west block; the sea view W at a low height fits its NW side. S15 vs S9 (27 m, same block): the box was outdoors on an open stair on the block's N side, not the dark teal south corridor with the edge glass (S9's entry). S2 / S5 (east block) need the reading ~20+ deg further E. likely"
+ },
+ {
+  "t": 10722,
+  "station": "17",
+  "runner_up": "none",
+  "at": [
+   1972,
+   2453
+  ],
+  "at_from": "icon",
+  "player": {
+   "t": "2:58:57",
+   "x": 1990,
+   "y": 2760,
+   "facing": "174",
+   "zone": "Art Gallery",
+   "anchor": "none placed: the zone from S17's user photo look (red-lit hall, white light-panel ceiling, glass railings) [you: balise 1:17:40 photo]; x, y worked back from S17 (A 20 m ahead at ~174)",
+   "anchor_kind": "assumed",
+   "independent_checks": []
+  },
+  "why": "Scale 15.3. A teammate plugged in A while we were outside: 2:58:32-2:58:39 facing ~345-22, A 27-29 m at ~325 deg, outdoors on a dark purple-grid floor by a white / red facade with '...SPA(CE)' lettering and an ATTACH prompt (S17's approach in the entry: the jump pad at the S end of the Art Gallery-Work Space void strip, Work Space's lettering beside it [mine]); 2:58:45 inside a dark red hall with huge THE FINALS lettering, A on screen; 2:58:57 facing ~174, A 20 m dead ahead up a long wide red staircase; 2:59:00 facing ~158, A 14 m, a hall with a white light-panel ceiling and glass railings (S17's photo look [you]); 2:59:02-2:59:50 we defended in red-lit halls with white panel ceilings, a green wall, a grey cloud sculpture, A 10-18 m throughout; no wood beams or slat walls (not Work Space's S18 / S12 / S7). No placed spot, so `at` is the icon. Runner-up none (a second Art Gallery station; the zone is ~75 x 90 m with one icon). likely"
+ }
+]
