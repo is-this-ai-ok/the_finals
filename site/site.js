@@ -43,6 +43,7 @@ const S = {
   selected: null,     // a POI
   hover: null,
   focus: null,        // a legend item picked: its icons are drawn a level up, the rest a level down
+  bare: false,        // icons hidden: just the map and its zones
 };
 
 // ------------------------------ data helpers ------------------------------
@@ -219,6 +220,7 @@ function draw() {
     ctx.fillStyle = 'rgba(255,255,255,0.75)';
     ctx.fillText(z.name.toUpperCase(), s.x, s.y);
   }
+  if (S.bare) return placeBeacons(null);
 
   const sel = S.selected;
   const station = sel?.type === 'cashout_station' ? sel : null;
@@ -415,7 +417,7 @@ function centerOn(p) {
 // The icon or station view under a point: the selected station's views first (they're drawn on
 // top), then the icons (the most interesting on top).
 function hitTest(sx, sy) {
-  if (!S.map || !S.img) return null;
+  if (!S.map || !S.img || S.bare) return null;
   const g = geometry();
   const slack = touch() ? 10 : 4;
   const nearest = (list, reach, better = () => false) => {
@@ -548,6 +550,21 @@ function setFocus(key) {
   render();
 }
 document.querySelectorAll('[data-focus]').forEach((b) => (b.onclick = () => setFocus(b.dataset.focus)));
+
+// Hiding the icons leaves just the map and its zones; showing them puts everything back.
+function setBare(on) {
+  S.bare = on;
+  S.hover = null;
+  hidePeek();
+  for (const b of [$('icons-toggle'), $('legend-bare')]) {
+    b.setAttribute('aria-pressed', on);
+    b.title = on ? 'Show the icons (H)' : 'Hide the icons: just the map and its zones (H)';
+  }
+  $('legend-bare').querySelector('span').textContent = on ? 'Show icons' : 'Hide icons';
+  document.querySelector('.map-wrap').classList.toggle('bare', on);
+  render();
+}
+$('icons-toggle').onclick = $('legend-bare').onclick = () => setBare(!S.bare);
 
 // ------------------------------ cards -------------------------------------
 
@@ -795,6 +812,8 @@ document.addEventListener('click', (e) => {
 });
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') document.querySelectorAll('.modal:not([hidden])').forEach(closeModal);
+  if ((e.key === 'h' || e.key === 'H') && !e.metaKey && !e.ctrlKey && !e.altKey && !$('map-view').hidden
+    && !e.target.closest('input, select, textarea') && !document.querySelector('.modal:not([hidden])')) setBare(!S.bare);
   if (!$('lightbox').hidden && gallery.items.length > 1 && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) {
     showShot(gallery.at + (e.key === 'ArrowRight' ? 1 : -1));
   }
