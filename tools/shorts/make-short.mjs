@@ -26,10 +26,13 @@
 //       puts an X at its cross point and fades the rest to a dashed line, `pause` (s)
 //       stops a drawing arrow that long at its first mark, highlighting it
 //   { type: "zoom", dur, move, from, to, hilite? }    eases from one view to the other over `move` s
-//   { type: "clip", t, pre, post, full?, inset?, hold?, still?, vod?, match?, header?, crop? }
+//   { type: "clip", t, pre, post, full?, inset?, hold?, still?, vod?, match?, header?, crop?, restore? }
 //       the VOD from t - pre to t + post, its audio at spec.volume (default 1);
 //       vod/match take it from another VOD than spec.vod/spec.match; header names the
-//       spec.headers entry above it (default "clip"); crop: [x, y, w, h] (VOD px, 4:5) is
+//       spec.headers entry above it (default "clip"); restore: true plays a denoised, sharpened
+//       copy of that stretch (RESTORE_FILTER, for grainy footage; made on the first render and kept in
+//       the Short's restored/ folder); src: { file, offset } plays it from that file
+//       instead (the clip starts at file second offset + t - pre: a restored copy of that stretch); crop: [x, y, w, h] (VOD px, 4:5) is
 //       the part it shows (default the centre, full height; smaller zooms in); still shows the frame at t,
 //       silent, for pre + post s; on a still, pop: [{ crop: [x, y, w, h] VOD px, from: [x, y, w],
 //       to: [x, y, w] (output px, w its width), show: [grow, back?], move, highlight?: [x, y, w, h]
@@ -81,6 +84,7 @@
 // Short. `words` ([{ t, w }], t in the recording) become captions
 // between the header and the band, a few words at a time, the spoken word in yellow.
 import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import { createRequire } from 'node:module';
 import os from 'node:os';
@@ -98,6 +102,10 @@ let captionCues = null;
 const SERVER_PORT = Number(process.env.SHORT_PORT) || await freePort(); // a free port unless SHORT_PORT is set, so Shorts can render at once
 // A spec crop [x, y, w, h] as ffmpeg's crop=w:h:x:y.
 const ffCrop = ([x, y, w, h]) => `${w}:${h}:${x}:${y}`;
+// A `restore` clip's filter (restored() below) and the s of VOD it reads past the clip's end
+// (the denoisers look at neighbouring frames).
+const RESTORE_FILTER = 'hqdn3d=0:0:4:4,nlmeans=s=2.5:p=7:r=9,cas=0.6';
+const RESTORE_PAD = 0.5;
 
 const specFile = process.argv[2];
 if (!specFile) {
@@ -111,15 +119,18 @@ const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'app/data/map-data.json'
 // A clip's own `vod`/`match` override the spec's, so one Short can use several VODs.
 const sources = new Map();
 const clipSource = (s) => {
+  // `src` { file, offset }: play the clip from another file (e.g. a restored copy of that stretch).
+  if (s.src) return { file: path.resolve(ROOT, s.src.file), offset: s.src.offset };
   const key = `${s.vod || spec.vod}#${s.match || spec.match || 1}`;
   if (!sources.has(key)) sources.set(key, sourceVideo(s.vod || spec.vod, s.match || spec.match || 1));
-  return sources.get(key);
+  return s.restore && s.type === 'clip' ? restored(s, sources.get(key)) : sources.get(key);
 };
-spec.scenes.filter((s) => s.type === 'clip' || (s.type === 'card' && s.t != null)).forEach(clipSource);
 
 // The caption strip (spec.captionTop / captionSize) and where the header sits.
 const { caption: CAPTION, headerTop: HEADER_TOP } = ST.layout(spec);
 const voice = spec.voiceover && ST.voiceTimeline(spec);
+// After the voice timeline: it sets the clips' lengths, which a restored copy must cover.
+spec.scenes.filter((s) => s.type === 'clip' || (s.type === 'card' && s.t != null)).forEach(clipSource);
 
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'short-'));
 const esc = (s = '') => s.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c]);
@@ -248,6 +259,32 @@ function captionTimeline() {
   });
   fs.writeFileSync(list, txt + 'file cap_blank.png\n');
   return list;
+}
+
+// A `restore` clip's stretch of VOD (what segment() reads: pre + post s from t - pre, a
+// still's frame at t), denoised (hqdn3d over time, then NL-means) and sharpened (cas): picked
+// over RealBasicVSR on Shorts 010–012 (tools/upscale/), which cleans more but invents HUD text.
+// Made at 30 fps from the clip's first frame, so the renderer reads the same frames as from
+// the VOD; kept in the Short's restored/ folder under a name from the stretch and the filter,
+// so a retimed clip gets a new copy.
+function restored(s, { file, offset }) {
+  const from = +(offset + s.t - (s.still ? 0 : s.pre)).toFixed(3);
+  const len = +((s.still ? 1 : s.pre + s.post) + RESTORE_PAD).toFixed(3);
+  const hash = createHash('sha1').update(JSON.stringify([path.relative(ROOT, file), from, len, RESTORE_FILTER])).digest('hex').slice(0, 8);
+  const dir = path.join(path.dirname(path.resolve(specFile)), 'restored');
+  const f = path.join(dir, `${path.parse(file).name}_${from}_${hash}.mp4`);
+  if (!fs.existsSync(f)) {
+    fs.mkdirSync(dir, { recursive: true });
+    const t0 = Date.now();
+    const part = f.replace(/\.mp4$/, '.part.mp4'); // renamed when whole, so a killed render leaves no half copy
+    execFileSync('ffmpeg', ['-v', 'error', '-y', '-ss', String(from), '-t', String(len), '-i', file,
+      '-vf', `fps=${FPS},${RESTORE_FILTER}`, '-c:v', 'libx264', '-crf', '12', '-preset', 'fast', '-pix_fmt', 'yuv420p',
+      '-c:a', 'aac', '-b:a', '192k', part], { stdio: ['ignore', 'ignore', 'inherit'] });
+    fs.renameSync(part, f);
+    console.log(`restored ${path.relative(ROOT, f)} (${((Date.now() - t0) / 1000).toFixed(0)} s for ${len} s)`);
+  }
+  // The renderer seeks offset + t - pre (a still: offset + t), the copy's first frame.
+  return { file: f, offset: -(s.t - (s.still ? 0 : s.pre)) };
 }
 
 // The match's downloaded section of a YouTube VOD (which starts at the match's

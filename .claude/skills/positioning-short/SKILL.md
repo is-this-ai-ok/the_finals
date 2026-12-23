@@ -491,7 +491,16 @@ Say in the draft message which song it is, its length, and the loop.
 
 8. **Final render** once the user says it's ready (a "Ready to render" note, `render: true`,
    or they ask), then hand the `.mp4` to the `short-reviewer` agent and fix what it
-   finds. Check frames (`ffmpeg -ss <t> -i <mp4> -frames:v 1 f.png`) of the overview, the
+   finds. **Grainy clips first (from 2026-12-22):** set `"restore": true` on every clip whose
+   footage is grainy or blocky (most Twitch VODs). The renderer plays an ffmpeg denoise and
+   sharpen of that stretch instead, made on the first render (~6 s per second of clip, so
+   about 5–8 extra minutes) and cached in the Short's `restored/` folder.
+   `node tools/upscale/clip-windows.mjs <spec> --score` lists each clip's blockiness and blur.
+   Clean streams score low on both (NotBubba, AztractTV: block ≤ 1.4, blur ≤ 5.2) and can stay
+   as they are. The scores only hint, so check a clip's worst frame by eye before leaving it
+   out. The user compared this with RealBasicVSR on 010–012 (`tools/upscale/`): RealBasicVSR
+   looked slightly better but invents HUD text ("17m" → "1Ym") and is ~3× slower, so ffmpeg it is.
+   Check frames (`ffmpeg -ss <t> -i <mp4> -frames:v 1 f.png`) of the overview, the
    zoom's end, each pop-up, each drawing, each arrow and a clip's insets. Mark the render
    note addressed with what the reviewer found and fixed. Update script.md's scene times to the rendered cut (its heading lines
    `## N. Type · start–end (len s, ~words)`, and the total). After any later change
@@ -565,3 +574,6 @@ the notes; writing the spec clears the mark.
 - `tools/shorts/mapframes.js`: in-page map drawing (zones, POIs, arrows, rings, labels).
 - `tools/shorts/idea-marks.mjs`: a Short idea's drawings (Shorts tab) as spec entries.
 - `tools/shorts/voice-cuts.mjs`, `transcribe.swift`, `script-skeleton.mjs`.
+- `tools/upscale/`: `clip-windows.mjs` (each clip's stretch of VOD, `--score` for grain), and the
+  2026-12-22 comparison: `realbasicvsr.py` (RealBasicVSR ×4 in PyTorch on MPS, `uv run`) and
+  `make-variants.mjs` (original / ffmpeg / RealBasicVSR test renders through a clip's `src`).
