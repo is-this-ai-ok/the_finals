@@ -18,7 +18,7 @@ PLAN.json: { map, poi, title, description?, music?, items: [ item ] }, items in 
   { kind: 'clip', file, t, end, text, say?, skip? }            (t/end: VOD seconds, the app's clock)
   { kind: 'shot', file, t, text, say?, marks?, crop? }         (marks in the frame's px, 1920x1080)
   { kind: 'map', text, say?, marks, grid? }                    (grid: true = marks in grid coords)
-Marks as the app's (app.js "markBackdrop"): ring { c, rx, ry }, arrow { a, b }, box { a, b },
+Marks as the app's (app.js "markBackdrop"): ring { c, rx, ry }, arrow { from, to }, box { a, b },
 poly { pts }, cone { c, to }, route { pts }, each with a color. Ids are added.
 """
 import argparse, copy, datetime, json, math, os, random, string, subprocess, sys, time
@@ -178,9 +178,17 @@ def cmd_frames(key, a, b, every, out):
           f'24 frames each, 6 across, left to right and top to bottom: sheet n, cell c (0-based) = frame (n-1)*24 + c')
 
 
+def arrow_ends(mk):
+    # The app (and the Shorts preview) draw an arrow from `from` to `to`; a plan's { a, b } would
+    # break the idea's rough cut (2026-12-22, Skyway S6).
+    if mk.get('type') == 'arrow' and 'a' in mk:
+        mk = {k: v for k, v in mk.items() if k not in ('a', 'b')} | {'from': mk['a'], 'to': mk['b']}
+    return mk
+
+
 def mark_to_frame(m, mk):
     mk = copy.deepcopy(mk)
-    for k in ('c', 'to', 'a', 'b'):
+    for k in ('c', 'to', 'from', 'a', 'b'):
         if k in mk:
             mk[k] = grid2frame(m, *mk[k])
     if 'pts' in mk:
@@ -214,7 +222,7 @@ def cmd_build(plan_file, replace):
         if it['kind'] == 'shot':
             it['photo'], it['size'] = grab(it['file'], it['t'])
         if it.get('marks'):
-            it['marks'] = [(mark_to_frame(m, mk) if grid else mk) | {'id': new_id()} for mk in it['marks']]
+            it['marks'] = [(mark_to_frame(m, arrow_ends(mk)) if grid else arrow_ends(mk)) | {'id': new_id()} for mk in it['marks']]
         it.setdefault('text', '')
         items.append(it)
     idea = {'id': replace or new_id(), 'title': plan['title'], 'map': mid, 'poi': plan['poi'],

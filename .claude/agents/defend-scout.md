@@ -65,7 +65,7 @@ The station is certain (the user linked it). Your job is the player and the enem
   view outside), usually the last frame of an arrival clip. Marks are in **VOD px (1920×1080)**,
   inside the centre 4:5 crop (x 528–1392) or the Short cuts them off. Colours: yellow `#f5c518` the
   station, purple `#c06bff` landmarks and player views, red `#ff6b81` enemies / open space. Types:
-  ring `{c, rx, ry}`, box `{a, b}`, poly `{pts}`, arrow `{a, b}`.
+  ring `{c, rx, ry}`, box `{a, b}`, poly `{pts}`, arrow `{from, to}`.
 - **Position** in grid coords: from the station's grid spot, the cashout marker's distance and
   bearing (compass) and the map's scale, checked against the landmarks in `map.md`. `view` is a
   grid point the player looks toward (for the map's view cone). `fromGrid` is where an enemy came

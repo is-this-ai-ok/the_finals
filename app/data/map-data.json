@@ -180031,42 +180031,42 @@
             },
             {
               "type": "arrow",
-              "a": [
+              "color": "#f5c518",
+              "id": "mxzinqng62cxu",
+              "from": [
                 1497,
                 372
               ],
-              "b": [
+              "to": [
                 1457,
                 52
-              ],
-              "color": "#f5c518",
-              "id": "mxzinqng62cxu"
+              ]
             },
             {
               "type": "arrow",
-              "a": [
+              "color": "#f5c518",
+              "id": "mxzinqniqr3lh",
+              "from": [
                 1452,
                 -278
               ],
-              "b": [
+              "to": [
                 1452,
                 -48
-              ],
-              "color": "#f5c518",
-              "id": "mxzinqniqr3lh"
+              ]
             },
             {
               "type": "arrow",
-              "a": [
+              "color": "#ff6b81",
+              "id": "mxzinqnl0fzq9",
+              "from": [
                 1267,
                 32
               ],
-              "b": [
+              "to": [
                 1407,
                 2
-              ],
-              "color": "#ff6b81",
-              "id": "mxzinqnl0fzq9"
+              ]
             }
           ],
           "id": "mxzinqn3kqoim"

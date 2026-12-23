@@ -355,42 +355,42 @@
         },
         {
           "type": "arrow",
-          "a": [
+          "color": "#f5c518",
+          "id": "mxzinqng62cxu",
+          "from": [
             1497.0,
             372.0
           ],
-          "b": [
+          "to": [
             1457.0,
             52.0
-          ],
-          "color": "#f5c518",
-          "id": "mxzinqng62cxu"
+          ]
         },
         {
           "type": "arrow",
-          "a": [
+          "color": "#f5c518",
+          "id": "mxzinqniqr3lh",
+          "from": [
             1452.0,
             -278.0
           ],
-          "b": [
+          "to": [
             1452.0,
             -48.0
-          ],
-          "color": "#f5c518",
-          "id": "mxzinqniqr3lh"
+          ]
         },
         {
           "type": "arrow",
-          "a": [
+          "color": "#ff6b81",
+          "id": "mxzinqnl0fzq9",
+          "from": [
             1267.0,
             32.0
           ],
-          "b": [
+          "to": [
             1407.0,
             2.0
-          ],
-          "color": "#ff6b81",
-          "id": "mxzinqnl0fzq9"
+          ]
         }
       ],
       "id": "mxzinqn3kqoim"
