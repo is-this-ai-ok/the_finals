@@ -282,7 +282,11 @@ for (const m of maps) for (const p of m.pois) if (p.photos) p.photos = p.photos.
 // ------- write _site/
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
-for (const f of ['index.html', 'site.js', 'style.css', 'the-finals-logo.png']) fs.copyFileSync(path.join(SRC, f), path.join(OUT, f));
+for (const f of ['site.js', 'style.css', 'the-finals-logo.png']) fs.copyFileSync(path.join(SRC, f), path.join(OUT, f));
+// The page asks for this build's site.js and style.css, so a browser that cached the last ones fetches the new.
+const stamp = now.getTime().toString(36);
+fs.writeFileSync(path.join(OUT, 'index.html'), fs.readFileSync(path.join(SRC, 'index.html'), 'utf8')
+  .replace('href="style.css"', `href="style.css?v=${stamp}"`).replace('src="site.js"', `src="site.js?v=${stamp}"`));
 if (fs.existsSync(path.join(SRC, 'promo'))) fs.cpSync(path.join(SRC, 'promo'), path.join(OUT, 'promo'), { recursive: true });
 
 const copyInto = (dir, files, from) => {
