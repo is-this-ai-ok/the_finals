@@ -1,0 +1,901 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "ggml-large-v3-turbo-q5_0.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,760"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 760
+			},
+			"text": " USING A GATEWAY!"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,260",
+				"to": "00:00:15,180"
+			},
+			"offsets": {
+				"from": 9260,
+				"to": 15180
+			},
+			"text": " I don't know what that guy's doing."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,560",
+				"to": "00:00:28,160"
+			},
+			"offsets": {
+				"from": 20560,
+				"to": 28160
+			},
+			"text": " I'm on them, I'm on them, I'm on them."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:46,060"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 46060
+			},
+			"text": " It's so fucking broken, man, it's crazy."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,720",
+				"to": "00:00:50,140"
+			},
+			"offsets": {
+				"from": 46720,
+				"to": 50140
+			},
+			"text": " Hello, I'm Piggy and welcome to my in-depth gateway guide."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,140",
+				"to": "00:00:52,400"
+			},
+			"offsets": {
+				"from": 50140,
+				"to": 52400
+			},
+			"text": " If you have no idea who I am, here's a little recap."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:52,580",
+				"to": "00:00:59,540"
+			},
+			"offsets": {
+				"from": 52580,
+				"to": 59540
+			},
+			"text": " I am one of the few remaining Light mains in the world, and I was one of the first people to reach the Diamond quickest in Season 2 playing Light only."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,000",
+				"to": "00:01:02,200"
+			},
+			"offsets": {
+				"from": 60000,
+				"to": 62200
+			},
+			"text": " First, I want to talk about the basic usage of the gateway."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,560",
+				"to": "00:01:04,360"
+			},
+			"offsets": {
+				"from": 62560,
+				"to": 64360
+			},
+			"text": " So, how does the gateway actually work?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,640",
+				"to": "00:01:07,480"
+			},
+			"offsets": {
+				"from": 64640,
+				"to": 67480
+			},
+			"text": " Well, you have two parts of the gateway, point A and point B."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,700",
+				"to": "00:01:17,040"
+			},
+			"offsets": {
+				"from": 67700,
+				"to": 77040
+			},
+			"text": " Once you toss down point A, it does nothing, but once you toss down point B, it creates a portal that lasts for half the duration of the portal icon, and that is also 20 seconds blank."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,600",
+				"to": "00:01:21,500"
+			},
+			"offsets": {
+				"from": 77600,
+				"to": 81500
+			},
+			"text": " Point A never disappears as long as you are within 70 meters of it."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,500",
+				"to": "00:01:27,220"
+			},
+			"offsets": {
+				"from": 81500,
+				"to": 87220
+			},
+			"text": " It stays up for an infinite amount of time, until you place the second gate down, also known as point B."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:27,360",
+				"to": "00:01:29,940"
+			},
+			"offsets": {
+				"from": 87360,
+				"to": 89940
+			},
+			"text": " Or, if you go past 70 meters, point A disappears."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,520",
+				"to": "00:01:32,360"
+			},
+			"offsets": {
+				"from": 90520,
+				"to": 92360
+			},
+			"text": " There's a way to extend the range as well."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,780",
+				"to": "00:01:39,320"
+			},
+			"offsets": {
+				"from": 92780,
+				"to": 99320
+			},
+			"text": " The way you extend the range is that you toss your second portal at 70 meters, and then it gets extended by around 10 meters."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,860",
+				"to": "00:01:44,660"
+			},
+			"offsets": {
+				"from": 99860,
+				"to": 104660
+			},
+			"text": " As long as you are less than 70 meters when tossing the second portal, it will not disappear."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,460",
+				"to": "00:01:47,340"
+			},
+			"offsets": {
+				"from": 105460,
+				"to": 107340
+			},
+			"text": " Now, for how the portal works in-game."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,040",
+				"to": "00:01:49,080"
+			},
+			"offsets": {
+				"from": 108040,
+				"to": 109080
+			},
+			"text": " Everyone can take a portal."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,340",
+				"to": "00:01:53,100"
+			},
+			"offsets": {
+				"from": 109340,
+				"to": 113100
+			},
+			"text": " That means once the gateway is active, enemies can also take it and follow you."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,340",
+				"to": "00:01:54,920"
+			},
+			"offsets": {
+				"from": 113340,
+				"to": 114920
+			},
+			"text": " So, that's something you have to be aware of."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,140",
+				"to": "00:01:59,400"
+			},
+			"offsets": {
+				"from": 115140,
+				"to": 119400
+			},
+			"text": " But you can also use this to your advantage to bait people into positions they don't want to be in."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,760",
+				"to": "00:02:04,400"
+			},
+			"offsets": {
+				"from": 119760,
+				"to": 124400
+			},
+			"text": " An example of this is a strategy I have developed that is named the Chimney Strat,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,400",
+				"to": "00:02:09,240"
+			},
+			"offsets": {
+				"from": 124400,
+				"to": 129240
+			},
+			"text": " where I bait people to take the portal into a chimney, and they cannot escape unless they use explosives."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,640",
+				"to": "00:02:15,820"
+			},
+			"offsets": {
+				"from": 129640,
+				"to": 135820
+			},
+			"text": " Anything can go through the portal, things like RPG rockets, mines, barrels, kind of any object can go through it."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,160",
+				"to": "00:02:17,820"
+			},
+			"offsets": {
+				"from": 136160,
+				"to": 137820
+			},
+			"text": " But bullets do not go through the gateway."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:18,280",
+				"to": "00:02:22,120"
+			},
+			"offsets": {
+				"from": 138280,
+				"to": 142120
+			},
+			"text": " Now, with the basic information of the gateway gone, I'm going to talk about macro usage."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,380",
+				"to": "00:02:26,380"
+			},
+			"offsets": {
+				"from": 142380,
+				"to": 146380
+			},
+			"text": " When talking about the fact that anything goes through the gateway, this also includes vaults."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,380",
+				"to": "00:02:33,560"
+			},
+			"offsets": {
+				"from": 146380,
+				"to": 153560
+			},
+			"text": " This basically means you can steal vaults and deposit the vault into cashout super quick before other teams even have a chance to contest the vault."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,820",
+				"to": "00:02:37,360"
+			},
+			"offsets": {
+				"from": 153820,
+				"to": 157360
+			},
+			"text": " The way you do this is place your first gateway on top of the vault and activate it."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:37,600",
+				"to": "00:02:41,840"
+			},
+			"offsets": {
+				"from": 157600,
+				"to": 161840
+			},
+			"text": " Run towards the cashout, and remember to stay within 70 meters of the first portal."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,120",
+				"to": "00:02:47,240"
+			},
+			"offsets": {
+				"from": 162120,
+				"to": 167240
+			},
+			"text": " Then you toss your second portal once the vault timer is almost done, and the vault just gets sucked up into the gateway."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,520",
+				"to": "00:02:48,960"
+			},
+			"offsets": {
+				"from": 167520,
+				"to": 168960
+			},
+			"text": " And exit where the portal is."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:49,180",
+				"to": "00:02:51,280"
+			},
+			"offsets": {
+				"from": 169180,
+				"to": 171280
+			},
+			"text": " But be careful, teams might take your portal as well."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:51,480",
+				"to": "00:02:55,180"
+			},
+			"offsets": {
+				"from": 171480,
+				"to": 175180
+			},
+			"text": " Another tip, if you're playing against a light that is doing the exact same that you're doing,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,180",
+				"to": "00:02:58,600"
+			},
+			"offsets": {
+				"from": 175180,
+				"to": 178600
+			},
+			"text": " you can glitch the gateway and steal it from the other team."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,880",
+				"to": "00:03:01,780"
+			},
+			"offsets": {
+				"from": 178880,
+				"to": 181780
+			},
+			"text": " Yes, you can actually disable the gateway by glitching it."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,040",
+				"to": "00:03:03,420"
+			},
+			"offsets": {
+				"from": 182040,
+				"to": 183420
+			},
+			"text": " Why is this so OP, you might ask."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,660",
+				"to": "00:03:08,380"
+			},
+			"offsets": {
+				"from": 183660,
+				"to": 188380
+			},
+			"text": " The fact that you can deposit the first vault before the other team puts theirs in creates a tempo advantage."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:08,740",
+				"to": "00:03:13,940"
+			},
+			"offsets": {
+				"from": 188740,
+				"to": 193940
+			},
+			"text": " Basically, we already put our vault in, and the other team is trying to put theirs in, and it's going to become delayed."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,340",
+				"to": "00:03:21,880"
+			},
+			"offsets": {
+				"from": 194340,
+				"to": 201880
+			},
+			"text": " This makes it so we have a huge advantage with the fact that we can go and third party the second cashout on the map and potentially steal that as well."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:21,880",
+				"to": "00:03:26,100"
+			},
+			"offsets": {
+				"from": 201880,
+				"to": 206100
+			},
+			"text": " All of this happened because we teleported the first vault to the cashout super quickly."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:26,380",
+				"to": "00:03:28,680"
+			},
+			"offsets": {
+				"from": 206380,
+				"to": 208680
+			},
+			"text": " That's only the first OP use case for the teleport."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:29,080",
+				"to": "00:03:34,260"
+			},
+			"offsets": {
+				"from": 209080,
+				"to": 214260
+			},
+			"text": " The second OP thing you can do is third party an ongoing cashout if they both have the same timer."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:34,480",
+				"to": "00:03:38,740"
+			},
+			"offsets": {
+				"from": 214480,
+				"to": 218740
+			},
+			"text": " So let's say you are uncontested on your cashout, and the second cashout is fighting."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:39,020",
+				"to": "00:03:45,480"
+			},
+			"offsets": {
+				"from": 219020,
+				"to": 225480
+			},
+			"text": " You can pre-place a gateway next to your cashout, try and third party the second ongoing cashout, and steal it."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:45,680",
+				"to": "00:03:50,460"
+			},
+			"offsets": {
+				"from": 225680,
+				"to": 230460
+			},
+			"text": " And once you're done, you TP back to your original cashout that you were holding, and defend it."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:50,860",
+				"to": "00:03:55,000"
+			},
+			"offsets": {
+				"from": 230860,
+				"to": 235000
+			},
+			"text": " Now you have gotten two cashouts just because you have gap closed in the form of the gateway."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:55,420",
+				"to": "00:03:57,500"
+			},
+			"offsets": {
+				"from": 235420,
+				"to": 237500
+			},
+			"text": " Next up, I want to talk about safety gateways."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:57,900",
+				"to": "00:04:01,520"
+			},
+			"offsets": {
+				"from": 237900,
+				"to": 241520
+			},
+			"text": " Whenever I'm pushing an objective, I always have a TP around the area I'm fighting,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:01,520",
+				"to": "00:04:05,520"
+			},
+			"offsets": {
+				"from": 241520,
+				"to": 245520
+			},
+			"text": " so I can teleport away if I'm in a bad spot or I need to TP my teammates out."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:05,800",
+				"to": "00:04:11,100"
+			},
+			"offsets": {
+				"from": 245800,
+				"to": 251100
+			},
+			"text": " I only use this whenever I'm about to engage a team, or I know my teammates are about to take a fight."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:11,460",
+				"to": "00:04:13,820"
+			},
+			"offsets": {
+				"from": 251460,
+				"to": 253820
+			},
+			"text": " Here's an example of how to use safety gateways."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:16,120",
+				"to": "00:04:16,620"
+			},
+			"offsets": {
+				"from": 256120,
+				"to": 256620
+			},
+			"text": " Here."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:20,140",
+				"to": "00:04:22,140"
+			},
+			"offsets": {
+				"from": 260140,
+				"to": 262140
+			},
+			"text": " Oh my goodness, what the fuck?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:23,140",
+				"to": "00:04:24,140"
+			},
+			"offsets": {
+				"from": 263140,
+				"to": 264140
+			},
+			"text": " You guys are only hanging heads."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:28,280",
+				"to": "00:04:29,040"
+			},
+			"offsets": {
+				"from": 268280,
+				"to": 269040
+			},
+			"text": " I'm coming, Piggy."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:31,480",
+				"to": "00:04:32,480"
+			},
+			"offsets": {
+				"from": 271480,
+				"to": 272480
+			},
+			"text": " I'm chilling."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:35,920",
+				"to": "00:04:36,420"
+			},
+			"offsets": {
+				"from": 275920,
+				"to": 276420
+			},
+			"text": " Yeah."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:36,760",
+				"to": "00:04:37,160"
+			},
+			"offsets": {
+				"from": 276760,
+				"to": 277160
+			},
+			"text": " Over here."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:37,320",
+				"to": "00:04:38,780"
+			},
+			"offsets": {
+				"from": 277320,
+				"to": 278780
+			},
+			"text": " I'm taking that TP."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:41,460",
+				"to": "00:04:52,800"
+			},
+			"offsets": {
+				"from": 281460,
+				"to": 292800
+			},
+			"text": " Next is what I call cashout gateways."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:53,300",
+				"to": "00:04:55,760"
+			},
+			"offsets": {
+				"from": 293300,
+				"to": 295760
+			},
+			"text": " This gateway setup is when I'm defending cashouts."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:56,220",
+				"to": "00:04:59,900"
+			},
+			"offsets": {
+				"from": 296220,
+				"to": 299900
+			},
+			"text": " I usually throw the gateway in a corner around point or high above the cashout."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:00,440",
+				"to": "00:05:04,380"
+			},
+			"offsets": {
+				"from": 300440,
+				"to": 304380
+			},
+			"text": " The reason I have this TP is so I can contest the cashout while roaming around it."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:04,860",
+				"to": "00:05:08,560"
+			},
+			"offsets": {
+				"from": 304860,
+				"to": 308560
+			},
+			"text": " If they try and steal the cashout, I can TP and taser the person stealing."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:08,620",
+				"to": "00:05:12,040"
+			},
+			"offsets": {
+				"from": 308620,
+				"to": 312040
+			},
+			"text": " This will usually buy my team time to contest the objective."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:12,360",
+				"to": "00:05:17,500"
+			},
+			"offsets": {
+				"from": 312360,
+				"to": 317500
+			},
+			"text": " A call strat I like doing when I have the gateway super high above the cashout is placing the second gateway,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:18,080",
+				"to": "00:05:23,640"
+			},
+			"offsets": {
+				"from": 318080,
+				"to": 323640
+			},
+			"text": " then tossing a glitch grenade so the glitch explodes on the enemy's stealing before I enter and try and use taser."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:23,900",
+				"to": "00:05:27,440"
+			},
+			"offsets": {
+				"from": 323900,
+				"to": 327440
+			},
+			"text": " This is going to remove dome shields and mesh shields when I'm trying to taser."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:27,600",
+				"to": "00:05:30,240"
+			},
+			"offsets": {
+				"from": 327600,
+				"to": 330240
+			},
+			"text": " Next up is using the portal to engage on teams."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:30,440",
+				"to": "00:05:33,220"
+			},
+			"offsets": {
+				"from": 330440,
+				"to": 333220
+			},
+			"text": " Here we are playing against a team that is going to camp the jump pad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:33,220",
+				"to": "00:05:38,040"
+			},
+			"offsets": {
+				"from": 333220,
+				"to": 338040
+			},
+			"text": " so I go in this and toss the TP on top of the head so my heavy with shotgun melts the medium"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:38,040",
+				"to": "00:05:40,640"
+			},
+			"offsets": {
+				"from": 338040,
+				"to": 340640
+			},
+			"text": " and we instantly win the fight because of that TP."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:40,900",
+				"to": "00:05:47,160"
+			},
+			"offsets": {
+				"from": 340900,
+				"to": 347160
+			},
+			"text": " The entire point of this push is that we can be on top of an entire enemy team without taking damage for walking up on them."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:53,960",
+				"to": "00:05:59,600"
+			},
+			"offsets": {
+				"from": 353960,
+				"to": 359600
+			},
+			"text": " That is pretty much everything I can teach you in terms of gateways."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:59,780",
+				"to": "00:06:03,420"
+			},
+			"offsets": {
+				"from": 359780,
+				"to": 363420
+			},
+			"text": " Smash the like button and smash the subscribe button if you like this type of content."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:03,720",
+				"to": "00:06:07,640"
+			},
+			"offsets": {
+				"from": 363720,
+				"to": 367640
+			},
+			"text": " Also go follow my Twitch, I'm live every single day grinding, so I hope to see you there."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:07,900",
+				"to": "00:06:08,140"
+			},
+			"offsets": {
+				"from": 367900,
+				"to": 368140
+			},
+			"text": " Bye bye."
+		}
+	]
+}

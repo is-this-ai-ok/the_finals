@@ -1,0 +1,187 @@
+# Closed Qualifiers Revealed How Strong 3rd Partying Is - THE FINALS
+# channel: Appoh | uploaded 20260928 | 13:28 | https://youtu.be/9c2jwxbZWE0
+
+[0:00] So the NA closed qualifiers just concluded. First, I just want to congratulate every team that is going to the Grand Majors.
+[0:08] The first team being Luminum Gaming that made it through the cycle phases and they were the top team there, so they got the auto qual.
+[0:15] During the closed qualifiers, the first team to make it through was Envy. No surprise to anybody, Envy has been a phenomenal team.
+[0:21] Next was Holtau's Finest, a team that actually formed relatively recently. While they all have been, you know, playing and competing for a while,
+[0:29] it was very interesting to see a team sort of form so quickly and just dominate so fast, especially since some of these players have been dropped from previous teams that they played on
+[0:39] and then they formed and it was Sinema. They knew how to play together. They were extremely good. The synergy was on point.
+[0:46] So good job to Holtau's Finest. Next team was NTMR. I think this is no surprise. We have an all-star lineup of Lasagna, Busy, and StuJay, all people who've been competing at the top for a long time.
+[0:59] Next, we had Pulsar, again, formerly known as Retwist, a phenomenal team. Every team that's qualifying are some of the top dogs, so it is really nice to see this.
+[1:10] Next, we have the KCP lineup. Again, I think this is no surprise. Another phenomenal team. While they were looking a little bit shaky throughout this tournament,
+[1:17] they really locked in near the end and claimed one of the last tickets.
+[1:21] Now, the very last team to make it through is Team Sub. This team consists of Belize, Udrakoni, and Sparrow. A team that, again, formed relatively recently, but they looked quite strong throughout a lot of this tournament.
+[1:33] And near the end, they actually had a ton of technical issues where the game continuously had to be paused.
+[1:38] They had players crashing throughout some of the games, but they were able to push through some of these struggles and end up getting the final ticket to the Grand Majors.
+[1:46] But throughout a lot of these closed qualifiers, the way that the format worked was essentially like a ranked match.
+[1:51] So it was two cashout rounds that go into another cashout round, and then a final round where it's a best of three to determine who wins.
+[2:00] Now, something really interesting about the way that the meta has been shifting, and particularly how it is shifting in the cashout meta, is something that is really interesting.
+[2:09] Now, we did see the meta shift in the previous open qualifiers, and I talked about that in my previous video.
+[2:14] However, in this particular format, we played a ton of cashout, and the meta was slightly different.
+[2:20] But a big thing that really changed for me was the playstyle.
+[2:24] Basically, how teams are playing cashout specifically versus, you know, what they're bringing in, such as weapons and gadgets, wasn't as important as the meta strategies that are now forming.
+[2:34] And I have to say, it's a little bit of a shift back to what we had previously in terms of, like, how people used to play, which was revolving around third parties and griefing.
+[2:45] Now, obviously, griefing is sort of, like, you know, depending on how you want to look at it, this is either, like, a reasonable strategy or something that's just sort of bullshit, depending on how you look at it.
+[2:54] I understand that it is just a strategy, and especially in the competitive scene, people want every single competitive edge, so it makes sense people would go for this.
+[3:00] But the ability to do it is much easier now, and being able to control the lobby is really, really important to understand how to do.
+[3:07] So let's talk about what has changed in the loadouts, in the pick rates, and everything that's going on in the meta, and how we got to this new phase of cashout, where third partying is extremely powerful again.
+[3:19] And after that, I'll talk about my team AGB's journey, and what's going to be happening after the closed qualifiers.
+[3:26] So let's first talk about Light.
+[3:28] Light has been a pretty powerful class for a very long time, and it revolved around Dash back in the day, but we are currently in a cloak meta.
+[3:36] What this has done is given Light an opportunity to play a lot safer, and to scout a lot more effectively.
+[3:43] Being able to scout and gather information really does help you with making better macro decisions, being able to gather information around your point, around the enemy point.
+[3:51] Overall, it does a lot for you.
+[3:53] And that information, I think, leads into the ability to make some better decisions around third partying, and why it is becoming a little bit more effective.
+[4:01] But we're going to get into the bigger reason, and that is on Heavy.
+[4:03] But first, let's quickly talk about Medium, because obviously, Medium is finally back in the meta.
+[4:08] We're seeing HML as a standard, and throughout these pro play games, HML was definitely the most common pick.
+[4:14] That revolving around a cloak player, a shockwave player, and a mesh player.
+[4:19] Now, the shockwave is one of the bigger parts as to why we're kind of getting into this sort of third party meta.
+[4:26] Now, the way that shockwave works is if you shockwave some sort of placed object, such as a C4, Pyromine, something like that, what happens is the shockwave will knock those things off of whatever it is.
+[4:37] So, if it is on top of a cache-out and you shockwave it, then the C4 will just kind of go flying.
+[4:43] We also have Data Reshaper that can completely remove stuff like C4, and since that's on the menu, obviously, it's another thing on top of shockwave.
+[4:52] Meaning that going for stall setups is a lot less reliable.
+[4:55] There are ways, like placing C4, knocking the cache-out over.
+[4:59] That way, the C4 is a little bit hidden, but you can actually just send two shockwaves at it and get it off anyways.
+[5:04] So, in the current moment, there's not really a reliable setup for stall using something like C4 and Pyro like we used to do back in the day.
+[5:11] And since we're in cache-out, there's multiple teams that will be running shockwave most likely, so this becomes a big problem when you want to use stuff like C4.
+[5:18] So, a lot of teams are opting to just drop this instead.
+[5:22] Now, when it comes to Heavy, this shift that we're seeing is, like I said, basically just dropping that C4 and often opting for a RPG, Heel Ball, and Dome Shield.
+[5:30] We're also seeing a lot of Boo Grenade on Heavy as well, basically stuff to just sort of bunker and stay alive a little bit longer, along with increasing your brawl potential, but not necessarily going for any stalls.
+[5:41] This means when it comes to defending your point, your team needs to push the point and brawl out.
+[5:45] You need to play a lot more aggressively, and you need to go for those fights.
+[5:48] Now, where third-partying comes in is, if you are a team that is going to third-party a cache-out, you can wait for a team to fight, then you go in to go for a flip.
+[5:57] So, we saw some teams that ran double-heavy, and what they would do is basically drop the cache-out with KS, winch it off into a corner, and then place a bunch of Goo Grenades, Dome Shields, and then just steal it.
+[6:07] Since there's no C4, the teams don't get a stall, and, you know, teams were using C4 with Pyramind in order to delay it even longer.
+[6:15] But, obviously, since we're not in that meta anymore, we're currently seeing teams able to just third-party and instantly flip.
+[6:22] Because teams are distracted, they might be missing somebody, it's extremely difficult to go and push back to that cache-out and defend it.
+[6:29] So, a lot of teams just kind of adapted and started doing this a lot more, including our team.
+[6:33] Even throughout some of the cache-out games, we realized, well, it's probably more effective to just go for a third-party and go for a steal while the two teams are fighting.
+[6:40] After it's flipped, you just kind of play your stall, just play close with Charging Slam, Goo Grenade, Shockwave, and Goo Gun.
+[6:47] We had multiple stall options, but obviously we have to be close to it.
+[6:51] So, if we end up getting distracted and start fighting, people can do the same to us.
+[6:54] And this happened a lot throughout this tournament.
+[6:57] There were plenty of times where we were defending a point, we end up fighting, and then another team just comes in and quickly steals it while we're distracted fighting.
+[7:04] Now, back in the day when we had C4, if we ever had a third-party happen, we would just instantly pop the C4, delay that stall,
+[7:10] regroup, and then go and, you know, play for our defense.
+[7:13] What happened is, with all this third-partying happening, there were so many teams that were pushing to the other side of the map
+[7:18] just to go for these easy steals to try and get some sort of advantage.
+[7:22] It ended up meaning that there was usually one team that got a free pass.
+[7:26] That happened to us throughout some of the cache-outs, which is how we ended up going to the final round versus NTMR,
+[7:32] which is the gameplay you guys are watching.
+[7:34] And that was the only time we got to play in the final round because we ended up getting griefed or third-party most of the games.
+[7:39] This happened to be the only series where we didn't have to experience that.
+[7:43] And we ended up just kind of being ignored for most of the match.
+[7:45] And personally, I think this is an unhealthy shift in the cash-out meta.
+[7:49] I think before, when we had C4 and Pyro, it was really discouraged third-party.
+[7:54] And I talked about that in one of my macro videos where third-partying was horrible.
+[7:57] You almost always want to go for 3v3s.
+[7:59] And simple changes like this, where C4 becomes way less effective,
+[8:03] well, we're definitely shifting back to third-party meta.
+[8:06] So an interesting snowball effect from Shockwave getting buffed,
+[8:10] now being in a completely different meta, revolving around defending and attacking cash-outs.
+[8:16] When it comes to 3v3s, though, I think this meta is much healthier and I am having a ton of fun in it.
+[8:22] But cash-out is definitely suffering from it.
+[8:24] And obviously, this is pertaining to pro play specifically.
+[8:27] I'm very curious if you guys are in any lower ELO.
+[8:30] What you guys are experiencing, is third-party extremely common in some of the lower ELOs?
+[8:34] Is it kind of non-existent?
+[8:36] Does griefing still happen in stuff like gold and platinum?
+[8:39] And also, did you guys watch the closed qualifiers?
+[8:42] It was a long battle of close to 12 hours of gameplay.
+[8:48] So if you were there throughout all of it,
+[8:49] let me know what your guys' favorite part was throughout the tournament.
+[8:52] Mine was definitely the 3v3 versus NTMR,
+[8:55] which you guys also had mentioned while I was streaming how exciting that series was.
+[9:00] And I totally agree.
+[9:01] Now when it comes to AGB, like I mentioned before, we did not punch our ticket.
+[9:05] We were extremely close to qualifying when we faced NTMR in the final round.
+[9:09] But we were just struggling throughout a lot of the cash-out games
+[9:11] and we were unable to punch that ticket.
+[9:14] Now going into the open qualifiers and then the closed qualifiers,
+[9:18] we definitely had the misfortune of basically having the lowest amount of
+[9:22] playtime as a team going into these,
+[9:24] which I think really hindered our effectiveness and cash-out.
+[9:28] And we really had to adapt quickly to this sort of third-party meta
+[9:31] and we kind of failed to do so.
+[9:33] We spent a lot of our time going into this just playing 3v3s and scrims.
+[9:38] And I think right under our noses,
+[9:39] the cash-out meta was shifting and we just didn't really notice
+[9:42] until we were in it a little bit too deep.
+[9:44] Now what had happened is about a month ago, I adopted two puppies,
+[9:47] which meant that my schedule kind of had to shift for this
+[9:50] and they get on extremely late for my time.
+[9:53] We also are in different time zones.
+[9:55] So this meant on average, we had about two hours of time to play together.
+[9:59] And I would sometimes push this to about three hours,
+[10:01] but then I would end up losing sleep.
+[10:03] I'd end up having to nap throughout the day to try and compensate for this.
+[10:06] So it was a really unhealthy sleep schedule.
+[10:08] Just trying to accommodate about two hours of gameplay a day.
+[10:12] So while our 3v3s were looking very strong,
+[10:14] as you guys can see in the matches that we had,
+[10:17] our cash-out just wasn't.
+[10:18] Historically, our cash-out has been pretty good,
+[10:20] but obviously since this shift away from the C4 and Pyro that we were so good at,
+[10:25] we just didn't really adapt quick enough to all the third parties that were happening.
+[10:28] Then another thing is, I am now engaged.
+[10:31] So that had happened relatively recently.
+[10:33] And just in general, my real life just felt like it was getting busier and busier.
+[10:37] And while I could squeeze in time to play, it just wasn't time that they had available.
+[10:42] Now, ultimately, in the end, we just made too many mistakes to end up qualifying.
+[10:46] We tried our best and honestly, I'm extremely proud of the boys.
+[10:48] And going forward after this, I'm taking a bit of a competitive break.
+[10:52] Obviously, like I said, trying to accommodate some of these hours has been really difficult for me.
+[10:56] And I'd rather just focus on raising my puppies fully.
+[10:59] And then obviously streaming some cash-out games, some ranked games, and just vibing,
+[11:03] making some content again, and playing a little bit less competitively for the next little bit.
+[11:08] I hope that in the future, whenever things start to settle, I can get back into competitive.
+[11:13] Whether that's with AGB or whether that's a different team, that is completely undecided.
+[11:17] But I've obviously talked to AGB about this,
+[11:20] and I'm completely understanding if they want to find a different heavy or player to replace me
+[11:24] going forward. And whether I stick with them or we end up separating, I'm obviously hoping for the
+[11:29] best. Maybe 2027 will be my year to make TGM, but unfortunately this year was not the year.
+[11:35] Now get back on the game, start third partying, and I'll see you in the finals.
+[11:40] Push through.
+[11:45] Back up, back up, back up, back up, back up, back up. They might push.
+[11:49] Back up, okay.
+[11:50] I'm looking over you, looking over you.
+[11:51] I think one's going for a flank here. We might be able to catch him out on the flank.
+[11:54] I'm walking with you.
+[11:57] Right here, right here! Alone, alone!
+[11:59] Coming, coming, coming!
+[12:02] He's one bar, he's one bar!
+[12:04] Left, left, left! Push it, push it, push it!
+[12:06] Above, above, careful, above!
+[12:07] Get pad yet?
+[12:09] I do, I do, I do, I do, right here!
+[12:11] Lasagna attack twice!
+[12:18] You gotta die, they're gonna kill you.
+[12:22] Fire here, right here, right here.
+[12:31] They're gonna be playing for a gateway.
+[12:32] Alright, pad over, pad over, pad over.
+[12:35] They're probably inside, they're probably inside!
+[12:40] Cool, I'm dead.
+[12:41] I gotta chuckle it up.
+[12:42] One's on the arches.
+[12:43] They're on me.
+[12:47] Good try.
+[12:48] Nice.
+[12:48] Give him help!
+[12:49] Give him help!
+[12:50] Give him help!
+[12:50] Get ready!
+[12:51] Come on, he's...
+[12:52] Come on, he's...
+[12:52] Nice try, boys.
+[12:58] Nice try, boys.
+[13:14] Nice try.
+[13:16] Guess what?
+[13:17] Three more chances!
+[13:19] Bully, we were looking so good, though.
+[13:21] I'm just...
+[13:22] We got performance, though?
+[13:23] I'm so happy.
+[13:24] Yeah, dude, I can't even be upset about losing, bro.
+[13:26] I'm just so happy we performed.

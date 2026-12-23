@@ -30,6 +30,12 @@ const QUESTIONS_FILE = path.join(APP_DIR, 'data', 'questions.json');
 // 1080×1920 frame), text, status: 'open' | 'addressed' | 'resolved', created, thread: [{ by:
 // 'you' | 'claude', text, at }] }] }. Claude works through the open ones (positioning-short skill).
 const SHORT_NOTES_FILE = path.join(APP_DIR, 'data', 'short-notes.json');
+// What top coaches teach, as lessons to look out for in a VOD (the Coaches tab, read-only):
+// { version, coaches: [{ name, channel, url, who }], videos: { <YouTube id>: { title, channel,
+// date, duration } }, topics: [{ id, title, intro, lessons: [{ id, title, why, lookFor: [],
+// short?, sources: [{ video, start, end, quote, note }] }] }] }. Built from the transcripts in
+// coaching/library/ by Claude.
+const COACH_GUIDE_FILE = path.join(APP_DIR, 'data', 'coach-guide.json');
 // Photos attached to POIs / secondary icons (resized in the browser before upload).
 const PHOTO_DIR = path.join(APP_DIR, 'data', 'photos');
 const PHOTO_EXT = new Set(['.jpg', '.jpeg', '.png', '.webp']);
@@ -594,6 +600,14 @@ const server = http.createServer((req, res) => {
 
   if (pathname === '/api/config' && req.method === 'GET') {
     return send(res, 200, JSON.stringify({ ...buildConfig(), git: HAS_GIT }));
+  }
+
+  if (pathname === '/api/coach-guide' && req.method === 'GET') {
+    try {
+      return send(res, 200, fs.readFileSync(COACH_GUIDE_FILE, 'utf8'));
+    } catch {
+      return send(res, 200, JSON.stringify({ version: 1, coaches: [], videos: {}, topics: [] }));
+    }
   }
 
   if (pathname === '/api/pull' && req.method === 'POST') {

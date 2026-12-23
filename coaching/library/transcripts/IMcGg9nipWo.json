@@ -1,0 +1,7193 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "ggml-large-v3-turbo-q5_0.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:28,140"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 28140
+			},
+			"text": " Team compositions is a difficult topic to kind of broach because I find a lot of people are just simply looking for a what is the best team composition and if I tell them HML, HHM, or whatever, then they just sort of take that as any of those sort of work and it's very difficult because I feel like there are a lot of things that can work and a lot of things that really just don't because they don't have the proper synergy, they don't complement each other, and there's a lot of things that you need to understand when building a team composition."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,480",
+				"to": "00:00:40,740"
+			},
+			"offsets": {
+				"from": 28480,
+				"to": 40740
+			},
+			"text": " There's a lot of different roles that you might want to focus on when it comes to the specs and the gadgets that you bring, along with how you're going to be playing into your pros and your cons of your specific composition."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,960",
+				"to": "00:00:56,000"
+			},
+			"offsets": {
+				"from": 40960,
+				"to": 56000
+			},
+			"text": " For example, yes, HML is meta, but if you don't bring a lot of things that you kind of need for the team, such as some form of drop or stall, like if you don't bring C4, if you don't have any sort of healing, so no heal beam, no heal infuser,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,000",
+				"to": "00:01:07,820"
+			},
+			"offsets": {
+				"from": 56000,
+				"to": 67820
+			},
+			"text": " and you end up always having the light engage first, then yeah, it's probably going to look like HML is a very bad composition because you're not really bringing the things that the team needs or at least the team wants."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,980",
+				"to": "00:01:16,520"
+			},
+			"offsets": {
+				"from": 67980,
+				"to": 76520
+			},
+			"text": " As a heavy, obviously the heavy needs to be the one engaging first because they're the tank, they're the front line of the team, and it makes it a lot easier when they get some heal and some sustain,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,720",
+				"to": "00:01:21,900"
+			},
+			"offsets": {
+				"from": 76720,
+				"to": 81900
+			},
+			"text": " and when the light ends up going for flanks, it can kind of synergize in a very nice way."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,200",
+				"to": "00:01:28,760"
+			},
+			"offsets": {
+				"from": 82200,
+				"to": 88760
+			},
+			"text": " So what I want to do today is I want to explain all of the roles that the team should be at least focusing on."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:29,100",
+				"to": "00:01:33,420"
+			},
+			"offsets": {
+				"from": 89100,
+				"to": 93420
+			},
+			"text": " So if you're trying to form some form of team composition, these are things to sort of focus on."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,700",
+				"to": "00:01:38,660"
+			},
+			"offsets": {
+				"from": 93700,
+				"to": 98660
+			},
+			"text": " Now, these are not the be all end all, it doesn't mean that you have to basically check all these boxes and you're good."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:39,180",
+				"to": "00:01:44,200"
+			},
+			"offsets": {
+				"from": 99180,
+				"to": 104200
+			},
+			"text": " But it's really important to know that if you are going to be bringing these things, that they have a purpose."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,600",
+				"to": "00:01:51,480"
+			},
+			"offsets": {
+				"from": 104600,
+				"to": 111480
+			},
+			"text": " And if you want to double up or even hard focus on certain particular aspects of a team composition, then you need to play into that."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,480",
+				"to": "00:01:58,900"
+			},
+			"offsets": {
+				"from": 111480,
+				"to": 118900
+			},
+			"text": " Along with knowing that if you're going to be dropping certain things or not bringing or focusing on certain gadgets or specs or roles of a team,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,160",
+				"to": "00:02:04,980"
+			},
+			"offsets": {
+				"from": 119160,
+				"to": 124980
+			},
+			"text": " then you need to again play into that and understand your weaknesses so that you can kind of compensate for that,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:05,040",
+				"to": "00:02:10,480"
+			},
+			"offsets": {
+				"from": 125040,
+				"to": 130480
+			},
+			"text": " or at least approach fights very differently, given that you cannot deal with every single situation."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,820",
+				"to": "00:02:15,380"
+			},
+			"offsets": {
+				"from": 130820,
+				"to": 135380
+			},
+			"text": " So when it comes to a team composition, these are the rules that I think are really important to focus on."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,960",
+				"to": "00:02:20,640"
+			},
+			"offsets": {
+				"from": 135960,
+				"to": 140640
+			},
+			"text": " And oftentimes these are covered by gadgets or specializations that each class is going to bring."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,640",
+				"to": "00:02:25,080"
+			},
+			"offsets": {
+				"from": 140640,
+				"to": 145080
+			},
+			"text": " So drop, stall, or set up, all these sort of get lumped together."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:25,480",
+				"to": "00:02:30,940"
+			},
+			"offsets": {
+				"from": 145480,
+				"to": 150940
+			},
+			"text": " This could be something like a C4 that the heavy brings, because if you press that button, it drops the cash out,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,980",
+				"to": "00:02:36,040"
+			},
+			"offsets": {
+				"from": 150980,
+				"to": 156040
+			},
+			"text": " which can stall someone from stealing, or something like breach charge as an alternative on light,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,460",
+				"to": "00:02:41,140"
+			},
+			"offsets": {
+				"from": 156460,
+				"to": 161140
+			},
+			"text": " or you have stuff like gravity vortex or dematerializer that might be a little bit different,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,140",
+				"to": "00:02:46,680"
+			},
+			"offsets": {
+				"from": 161140,
+				"to": 166680
+			},
+			"text": " because with demat you have to be there, with gravity vortex it is a stall, but it's not a drop of the cash out."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,860",
+				"to": "00:02:53,600"
+			},
+			"offsets": {
+				"from": 166860,
+				"to": 173600
+			},
+			"text": " There's plenty of different ways to do this, even something as simple as a gas mine and putting gas on the cash can stall a steel."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,880",
+				"to": "00:02:55,960"
+			},
+			"offsets": {
+				"from": 173880,
+				"to": 175960
+			},
+			"text": " The next thing is your front line or your tank."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:56,340",
+				"to": "00:02:59,640"
+			},
+			"offsets": {
+				"from": 176340,
+				"to": 179640
+			},
+			"text": " Now, we could simply just chalk this up to being, yeah, just bring a heavy,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,060",
+				"to": "00:03:02,160"
+			},
+			"offsets": {
+				"from": 180060,
+				"to": 182160
+			},
+			"text": " but there's a lot of other ways that you can do this."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,160",
+				"to": "00:03:06,500"
+			},
+			"offsets": {
+				"from": 182160,
+				"to": 186500
+			},
+			"text": " If you're not bringing a heavy, sometimes it might be good to bring something like a smoke grenade,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,880",
+				"to": "00:03:09,360"
+			},
+			"offsets": {
+				"from": 186880,
+				"to": 189360
+			},
+			"text": " because what that does is essentially gives you a front line."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:09,440",
+				"to": "00:03:11,400"
+			},
+			"offsets": {
+				"from": 189440,
+				"to": 191400
+			},
+			"text": " It gives you some cover to then push up."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:11,580",
+				"to": "00:03:14,300"
+			},
+			"offsets": {
+				"from": 191580,
+				"to": 194300
+			},
+			"text": " This is what a lot of teams that use sword tend to do."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,560",
+				"to": "00:03:19,600"
+			},
+			"offsets": {
+				"from": 194560,
+				"to": 199600
+			},
+			"text": " If you have double sword or even triple sword, and maybe they're not running a heavy for that front line,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:19,860",
+				"to": "00:03:24,740"
+			},
+			"offsets": {
+				"from": 199860,
+				"to": 204740
+			},
+			"text": " they're just going to be throwing smokes all over points, so that it makes it really hard for enemies to see."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,940",
+				"to": "00:03:29,620"
+			},
+			"offsets": {
+				"from": 204940,
+				"to": 209620
+			},
+			"text": " This means that they can just sort of swing in and out of the smoke, getting some hit markers,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:29,660",
+				"to": "00:03:32,980"
+			},
+			"offsets": {
+				"from": 209660,
+				"to": 212980
+			},
+			"text": " and that smoke sort of acts as the front line or the tank for the team."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:33,260",
+				"to": "00:03:36,780"
+			},
+			"offsets": {
+				"from": 213260,
+				"to": 216780
+			},
+			"text": " So sometimes it's about getting creative with what type of composition you want to bring in"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:36,780",
+				"to": "00:03:39,420"
+			},
+			"offsets": {
+				"from": 216780,
+				"to": 219420
+			},
+			"text": " and cover all of the weaknesses that you have."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:39,640",
+				"to": "00:03:40,820"
+			},
+			"offsets": {
+				"from": 219640,
+				"to": 220820
+			},
+			"text": " The next would be a mobility."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:41,040",
+				"to": "00:03:45,140"
+			},
+			"offsets": {
+				"from": 221040,
+				"to": 225140
+			},
+			"text": " So this could be something like a jump pad, a zip line, a gateway,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:45,580",
+				"to": "00:03:48,140"
+			},
+			"offsets": {
+				"from": 225580,
+				"to": 228140
+			},
+			"text": " whatever it may be when it comes to cash out specifically,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:48,540",
+				"to": "00:03:51,120"
+			},
+			"offsets": {
+				"from": 228540,
+				"to": 231120
+			},
+			"text": " and that game of mobility is very, very important."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:51,680",
+				"to": "00:03:54,760"
+			},
+			"offsets": {
+				"from": 231680,
+				"to": 234760
+			},
+			"text": " Now, it becomes a little less important when it comes to the final round."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:55,060",
+				"to": "00:03:56,900"
+			},
+			"offsets": {
+				"from": 235060,
+				"to": 236900
+			},
+			"text": " The 3v3s are a lot about winning the fights,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,900",
+				"to": "00:04:00,260"
+			},
+			"offsets": {
+				"from": 236900,
+				"to": 240260
+			},
+			"text": " so mobility does become a little bit less important,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:00,260",
+				"to": "00:04:03,380"
+			},
+			"offsets": {
+				"from": 240260,
+				"to": 243380
+			},
+			"text": " but it is important to at least be able to push through those cash out rounds,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:03,380",
+				"to": "00:04:05,860"
+			},
+			"offsets": {
+				"from": 243380,
+				"to": 245860
+			},
+			"text": " and if you are on a team with something like triple heavy,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:06,180",
+				"to": "00:04:08,940"
+			},
+			"offsets": {
+				"from": 246180,
+				"to": 248940
+			},
+			"text": " it can be really difficult getting from point A to point B,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:09,780",
+				"to": "00:04:12,940"
+			},
+			"offsets": {
+				"from": 249780,
+				"to": 252940
+			},
+			"text": " and oftentimes you just need to hunker down on whatever is closest to you."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:13,120",
+				"to": "00:04:16,340"
+			},
+			"offsets": {
+				"from": 253120,
+				"to": 256340
+			},
+			"text": " The next role would be scouting or information gathering,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:16,620",
+				"to": "00:04:19,920"
+			},
+			"offsets": {
+				"from": 256620,
+				"to": 259920
+			},
+			"text": " and the way that this works would be something like having a light"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:19,920",
+				"to": "00:04:23,220"
+			},
+			"offsets": {
+				"from": 259920,
+				"to": 263220
+			},
+			"text": " that sits up on a crane or on a rooftop and gathers information."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:23,220",
+				"to": "00:04:26,540"
+			},
+			"offsets": {
+				"from": 263220,
+				"to": 266540
+			},
+			"text": " They watch where people are spawning from, they watch where they're approaching from,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:26,640",
+				"to": "00:04:29,340"
+			},
+			"offsets": {
+				"from": 266640,
+				"to": 269340
+			},
+			"text": " they try to call out what team compositions they're seeing,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:29,400",
+				"to": "00:04:32,440"
+			},
+			"offsets": {
+				"from": 269400,
+				"to": 272440
+			},
+			"text": " if there's a double heavy medium approaching you, if it's an HML,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:32,740",
+				"to": "00:04:34,640"
+			},
+			"offsets": {
+				"from": 272740,
+				"to": 274640
+			},
+			"text": " and they feed this information back to the team."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:35,120",
+				"to": "00:04:39,200"
+			},
+			"offsets": {
+				"from": 275120,
+				"to": 279200
+			},
+			"text": " This is a really important and a very crucial role in something like a pro league,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:39,280",
+				"to": "00:04:41,880"
+			},
+			"offsets": {
+				"from": 279280,
+				"to": 281880
+			},
+			"text": " because once you know where the enemies are approaching from,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:41,960",
+				"to": "00:04:43,180"
+			},
+			"offsets": {
+				"from": 281960,
+				"to": 283180
+			},
+			"text": " you can set up accordingly."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:43,540",
+				"to": "00:04:45,920"
+			},
+			"offsets": {
+				"from": 283540,
+				"to": 285920
+			},
+			"text": " This could be something like moving to a different building"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:45,920",
+				"to": "00:04:48,340"
+			},
+			"offsets": {
+				"from": 285920,
+				"to": 288340
+			},
+			"text": " that gives you a better line of sight of the enemies."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:48,880",
+				"to": "00:04:53,240"
+			},
+			"offsets": {
+				"from": 288880,
+				"to": 293240
+			},
+			"text": " Sustain or defense, this is a little bit different than the frontline or the tank."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:53,460",
+				"to": "00:04:56,400"
+			},
+			"offsets": {
+				"from": 293460,
+				"to": 296400
+			},
+			"text": " It's frontline and tanking is a little bit more about fighting,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:56,960",
+				"to": "00:05:00,220"
+			},
+			"offsets": {
+				"from": 296960,
+				"to": 300220
+			},
+			"text": " whereas defense and sustain would be something like a healing beam,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:00,540",
+				"to": "00:05:04,500"
+			},
+			"offsets": {
+				"from": 300540,
+				"to": 304500
+			},
+			"text": " a healing infuser, maybe even something like barricade or a goo gun,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:04,620",
+				"to": "00:05:06,620"
+			},
+			"offsets": {
+				"from": 304620,
+				"to": 306620
+			},
+			"text": " something where you can set up some sort of defense."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:07,340",
+				"to": "00:05:09,380"
+			},
+			"offsets": {
+				"from": 307340,
+				"to": 309380
+			},
+			"text": " Once you have plugged the cash box,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:09,480",
+				"to": "00:05:12,560"
+			},
+			"offsets": {
+				"from": 309480,
+				"to": 312560
+			},
+			"text": " then it's really important to set up some form of defense."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:12,960",
+				"to": "00:05:16,780"
+			},
+			"offsets": {
+				"from": 312960,
+				"to": 316780
+			},
+			"text": " If everybody's just standing on the rooftop with no cover at all,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:16,780",
+				"to": "00:05:19,140"
+			},
+			"offsets": {
+				"from": 316780,
+				"to": 319140
+			},
+			"text": " there's a good chance that one of you guys are going to get picked off."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:19,260",
+				"to": "00:05:23,080"
+			},
+			"offsets": {
+				"from": 319260,
+				"to": 323080
+			},
+			"text": " Maybe there is a light LH1 nearby that just gets some free headshots,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:23,180",
+				"to": "00:05:28,120"
+			},
+			"offsets": {
+				"from": 323180,
+				"to": 328120
+			},
+			"text": " and you have no cover to go for any revive or to sustain during that situation."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:28,380",
+				"to": "00:05:32,280"
+			},
+			"offsets": {
+				"from": 328380,
+				"to": 332280
+			},
+			"text": " So it's important to know when you don't have a lot of sustain or a lot of defense"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:32,280",
+				"to": "00:05:34,660"
+			},
+			"offsets": {
+				"from": 332280,
+				"to": 334660
+			},
+			"text": " that you need to play potentially a little bit more aggressive,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:35,080",
+				"to": "00:05:40,240"
+			},
+			"offsets": {
+				"from": 335080,
+				"to": 340240
+			},
+			"text": " and overall try to give your enemies less opportunity to get those free damage openings on you."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:40,520",
+				"to": "00:05:44,380"
+			},
+			"offsets": {
+				"from": 340520,
+				"to": 344380
+			},
+			"text": " And the opposite of that would be something like offense and engage."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:44,680",
+				"to": "00:05:49,000"
+			},
+			"offsets": {
+				"from": 344680,
+				"to": 349000
+			},
+			"text": " So some of the specs and gadgets that are really important for this would be something like Dome Shield."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:49,160",
+				"to": "00:05:51,080"
+			},
+			"offsets": {
+				"from": 349160,
+				"to": 351080
+			},
+			"text": " Dome Shield obviously is quite defensive,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:51,480",
+				"to": "00:05:54,420"
+			},
+			"offsets": {
+				"from": 351480,
+				"to": 354420
+			},
+			"text": " but being able to throw this towards an enemy as you push them"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:54,420",
+				"to": "00:05:57,420"
+			},
+			"offsets": {
+				"from": 354420,
+				"to": 357420
+			},
+			"text": " gives you and your team a very strong engage tool."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:57,820",
+				"to": "00:06:01,200"
+			},
+			"offsets": {
+				"from": 357820,
+				"to": 361200
+			},
+			"text": " Something like RPG, being able to do some really big AoE damage,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:01,900",
+				"to": "00:06:04,900"
+			},
+			"offsets": {
+				"from": 361900,
+				"to": 364900
+			},
+			"text": " again, can be a fantastic offensive engage tool."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:05,280",
+				"to": "00:06:07,320"
+			},
+			"offsets": {
+				"from": 365280,
+				"to": 367320
+			},
+			"text": " Lock Bolt is another good example of this,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:07,320",
+				"to": "00:06:12,120"
+			},
+			"offsets": {
+				"from": 367320,
+				"to": 372120
+			},
+			"text": " and heavy for the most part has tons of offensive and engage tools."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:12,340",
+				"to": "00:06:14,840"
+			},
+			"offsets": {
+				"from": 372340,
+				"to": 374840
+			},
+			"text": " And one of the most important ones actually is on the medium,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:15,000",
+				"to": "00:06:16,020"
+			},
+			"offsets": {
+				"from": 375000,
+				"to": 376020
+			},
+			"text": " which is the jump pad."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:16,120",
+				"to": "00:06:19,600"
+			},
+			"offsets": {
+				"from": 376120,
+				"to": 379600
+			},
+			"text": " Being able to jump pad into a fight is really, really powerful."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:19,740",
+				"to": "00:06:22,800"
+			},
+			"offsets": {
+				"from": 379740,
+				"to": 382800
+			},
+			"text": " We've been doing this in season one, and it has not changed."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:22,900",
+				"to": "00:06:26,160"
+			},
+			"offsets": {
+				"from": 382900,
+				"to": 386160
+			},
+			"text": " A lot of people will just set up a jump pad just before they get to the fight,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:26,300",
+				"to": "00:06:31,320"
+			},
+			"offsets": {
+				"from": 386300,
+				"to": 391320
+			},
+			"text": " and then an RPG comes out of the heavy raining from above on an enemy,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:31,480",
+				"to": "00:06:34,460"
+			},
+			"offsets": {
+				"from": 391480,
+				"to": 394460
+			},
+			"text": " setting up some form of defense, and it is really, really strong."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:34,700",
+				"to": "00:06:38,180"
+			},
+			"offsets": {
+				"from": 394700,
+				"to": 398180
+			},
+			"text": " So if you're going to be lacking a lot of the offensive and engage tools,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:38,280",
+				"to": "00:06:40,540"
+			},
+			"offsets": {
+				"from": 398280,
+				"to": 400540
+			},
+			"text": " and that means you're going to be setting up a lot more sustain,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:40,940",
+				"to": "00:06:42,240"
+			},
+			"offsets": {
+				"from": 400940,
+				"to": 402240
+			},
+			"text": " you're going to be setting up your defenses,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:42,660",
+				"to": "00:06:46,820"
+			},
+			"offsets": {
+				"from": 402660,
+				"to": 406820
+			},
+			"text": " and you're going to be trying to survive these fights and these long engagements"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:46,820",
+				"to": "00:06:50,020"
+			},
+			"offsets": {
+				"from": 406820,
+				"to": 410020
+			},
+			"text": " versus trying to go full aggro and win them."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:50,280",
+				"to": "00:06:53,520"
+			},
+			"offsets": {
+				"from": 410280,
+				"to": 413520
+			},
+			"text": " And the last role to consider is disable or counters."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:53,920",
+				"to": "00:06:57,120"
+			},
+			"offsets": {
+				"from": 413920,
+				"to": 417120
+			},
+			"text": " This would be something like a glitch grenade or a glitch trap,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:57,440",
+				"to": "00:06:59,780"
+			},
+			"offsets": {
+				"from": 417440,
+				"to": 419780
+			},
+			"text": " potentially even an APS turret if used correctly."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:00,040",
+				"to": "00:07:02,640"
+			},
+			"offsets": {
+				"from": 420040,
+				"to": 422640
+			},
+			"text": " But a lot of these are going to essentially just disable the enemy"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:02,640",
+				"to": "00:07:03,900"
+			},
+			"offsets": {
+				"from": 422640,
+				"to": 423900
+			},
+			"text": " from doing what they need to do."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:04,060",
+				"to": "00:07:06,700"
+			},
+			"offsets": {
+				"from": 424060,
+				"to": 426700
+			},
+			"text": " For example, if you are getting pushed by an enemy,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:07,020",
+				"to": "00:07:11,160"
+			},
+			"offsets": {
+				"from": 427020,
+				"to": 431160
+			},
+			"text": " having somebody throw a glitch grenade or even a glitch barrel at a bubble"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:11,160",
+				"to": "00:07:14,500"
+			},
+			"offsets": {
+				"from": 431160,
+				"to": 434500
+			},
+			"text": " is a really big way to disable the enemies."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:15,140",
+				"to": "00:07:17,460"
+			},
+			"offsets": {
+				"from": 435140,
+				"to": 437460
+			},
+			"text": " This can flip a fight completely in your favor,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:17,640",
+				"to": "00:07:23,120"
+			},
+			"offsets": {
+				"from": 437640,
+				"to": 443120
+			},
+			"text": " or if they push over a goo wall and all of a sudden they are getting glitched by a glitch trap,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:23,460",
+				"to": "00:07:25,640"
+			},
+			"offsets": {
+				"from": 443460,
+				"to": 445640
+			},
+			"text": " this again gives you and your team a really good opportunity"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:25,640",
+				"to": "00:07:27,300"
+			},
+			"offsets": {
+				"from": 445640,
+				"to": 447300
+			},
+			"text": " to turn the fight around in your favor."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:27,620",
+				"to": "00:07:29,720"
+			},
+			"offsets": {
+				"from": 447620,
+				"to": 449720
+			},
+			"text": " Now as an extra note, when it comes to solo queue,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:30,280",
+				"to": "00:07:33,040"
+			},
+			"offsets": {
+				"from": 450280,
+				"to": 453040
+			},
+			"text": " disables and counters are a really big determining factor."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:33,440",
+				"to": "00:07:36,020"
+			},
+			"offsets": {
+				"from": 453440,
+				"to": 456020
+			},
+			"text": " The main reason is because a lot of solo queue"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:36,020",
+				"to": "00:07:38,340"
+			},
+			"offsets": {
+				"from": 456020,
+				"to": 458340
+			},
+			"text": " are not going to understand how to kite in a fight."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:38,600",
+				"to": "00:07:41,800"
+			},
+			"offsets": {
+				"from": 458600,
+				"to": 461800
+			},
+			"text": " Now kiting is essentially running away from the enemy as they approach you"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:41,800",
+				"to": "00:07:44,480"
+			},
+			"offsets": {
+				"from": 461800,
+				"to": 464480
+			},
+			"text": " and waiting for those opportunities to turn around and fight."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:44,760",
+				"to": "00:07:46,220"
+			},
+			"offsets": {
+				"from": 464760,
+				"to": 466220
+			},
+			"text": " This takes a little bit more coordination,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:46,480",
+				"to": "00:07:49,320"
+			},
+			"offsets": {
+				"from": 466480,
+				"to": 469320
+			},
+			"text": " than you're probably going to be used to in a solo queue game."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:49,720",
+				"to": "00:07:52,600"
+			},
+			"offsets": {
+				"from": 469720,
+				"to": 472600
+			},
+			"text": " So disabling the enemies means that you can just take those fights."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:52,900",
+				"to": "00:07:54,860"
+			},
+			"offsets": {
+				"from": 472900,
+				"to": 474860
+			},
+			"text": " Now when it comes to a team composition,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:55,220",
+				"to": "00:07:58,840"
+			},
+			"offsets": {
+				"from": 475220,
+				"to": 478840
+			},
+			"text": " there's basically four categories that I would look at"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:58,840",
+				"to": "00:08:01,860"
+			},
+			"offsets": {
+				"from": 478840,
+				"to": 481860
+			},
+			"text": " when it comes to what their team composition is going to be focusing on."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:02,240",
+				"to": "00:08:05,540"
+			},
+			"offsets": {
+				"from": 482240,
+				"to": 485540
+			},
+			"text": " And when I look at the scoreboard and I see HML or,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:06,020",
+				"to": "00:08:07,900"
+			},
+			"offsets": {
+				"from": 486020,
+				"to": 487900
+			},
+			"text": " you know, a triple heavy, maybe even a triple light,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:07,960",
+				"to": "00:08:10,440"
+			},
+			"offsets": {
+				"from": 487960,
+				"to": 490440
+			},
+			"text": " I can kind of categorize them into certain groups."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:10,560",
+				"to": "00:08:14,520"
+			},
+			"offsets": {
+				"from": 490560,
+				"to": 494520
+			},
+			"text": " And once I see what their specs are and how they're playing,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:14,640",
+				"to": "00:08:17,000"
+			},
+			"offsets": {
+				"from": 494640,
+				"to": 497000
+			},
+			"text": " then it kind of forms the full picture of what it is."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:17,080",
+				"to": "00:08:22,800"
+			},
+			"offsets": {
+				"from": 497080,
+				"to": 502800
+			},
+			"text": " Now these four categories are aggro, bunker, hybrid, and objective stall."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:23,080",
+				"to": "00:08:26,660"
+			},
+			"offsets": {
+				"from": 503080,
+				"to": 506660
+			},
+			"text": " So obviously hybrid would kind of encompass a lot of different things."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:26,740",
+				"to": "00:08:29,800"
+			},
+			"offsets": {
+				"from": 506740,
+				"to": 509800
+			},
+			"text": " You kind of are the master of none, but jack of all trades."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:30,100",
+				"to": "00:08:32,400"
+			},
+			"offsets": {
+				"from": 510100,
+				"to": 512400
+			},
+			"text": " Whereas aggro, obviously they want to take a lot of fights."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:32,520",
+				"to": "00:08:35,880"
+			},
+			"offsets": {
+				"from": 512520,
+				"to": 515880
+			},
+			"text": " So these would be the team compositions that you have to worry about third partying you a lot."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:36,160",
+				"to": "00:08:41,280"
+			},
+			"offsets": {
+				"from": 516160,
+				"to": 521280
+			},
+			"text": " Something like a triple light is a pretty annoying team composition to deal with,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:41,320",
+				"to": "00:08:43,520"
+			},
+			"offsets": {
+				"from": 521320,
+				"to": 523520
+			},
+			"text": " because obviously the defenses aren't that good."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:43,840",
+				"to": "00:08:46,660"
+			},
+			"offsets": {
+				"from": 523840,
+				"to": 526660
+			},
+			"text": " They're not able to bunker up too well, but they're going to be quite aggressive."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:47,280",
+				"to": "00:08:49,560"
+			},
+			"offsets": {
+				"from": 527280,
+				"to": 529560
+			},
+			"text": " And so third partying is going to be where they shine."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:49,820",
+				"to": "00:08:52,160"
+			},
+			"offsets": {
+				"from": 529820,
+				"to": 532160
+			},
+			"text": " When it comes to bunkers, they're probably not going to be third partying."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:52,220",
+				"to": "00:08:54,740"
+			},
+			"offsets": {
+				"from": 532220,
+				"to": 534740
+			},
+			"text": " They're going to be trying to set up some form of defense."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:55,020",
+				"to": "00:08:56,400"
+			},
+			"offsets": {
+				"from": 535020,
+				"to": 536400
+			},
+			"text": " And when it comes to them stealing,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:56,540",
+				"to": "00:09:00,440"
+			},
+			"offsets": {
+				"from": 536540,
+				"to": 540440
+			},
+			"text": " they're going to try and drop it or manipulate the cash out into a location"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:00,440",
+				"to": "00:09:03,380"
+			},
+			"offsets": {
+				"from": 540440,
+				"to": 543380
+			},
+			"text": " where they can actually go for a steal a lot more safely."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:03,660",
+				"to": "00:09:08,640"
+			},
+			"offsets": {
+				"from": 543660,
+				"to": 548640
+			},
+			"text": " The cons of it though, are that they're not going to be that good at chasing or engaging in every fight."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:08,900",
+				"to": "00:09:12,540"
+			},
+			"offsets": {
+				"from": 548900,
+				"to": 552540
+			},
+			"text": " If they get onto you as a fight, then it might be a little bit risky,"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:12,820",
+				"to": "00:09:15,620"
+			},
+			"offsets": {
+				"from": 552820,
+				"to": 555620
+			},
+			"text": " but they can't really chase too well as a bunker comp."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:15,880",
+				"to": "00:09:18,360"
+			},
+			"offsets": {
+				"from": 555880,
+				"to": 558360
+			},
+			"text": " So it's best to sort of slowly whittle them down,"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:18,540",
+				"to": "00:09:20,940"
+			},
+			"offsets": {
+				"from": 558540,
+				"to": 560940
+			},
+			"text": " find different angles until you can kind of approach that."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:21,380",
+				"to": "00:09:23,000"
+			},
+			"offsets": {
+				"from": 561380,
+				"to": 563000
+			},
+			"text": " Then when it comes to the objective stall,"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:23,100",
+				"to": "00:09:27,960"
+			},
+			"offsets": {
+				"from": 563100,
+				"to": 567960
+			},
+			"text": " this is sort of a different category where I would say the other three are sort of the main three,"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:28,080",
+				"to": "00:09:29,680"
+			},
+			"offsets": {
+				"from": 568080,
+				"to": 569680
+			},
+			"text": " the aggro, bunker, and hybrid."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:30,040",
+				"to": "00:09:34,580"
+			},
+			"offsets": {
+				"from": 570040,
+				"to": 574580
+			},
+			"text": " Whereas objective stall is something where their focus is primarily around making sure"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:34,580",
+				"to": "00:09:38,320"
+			},
+			"offsets": {
+				"from": 574580,
+				"to": 578320
+			},
+			"text": " that they get the objective, that they're stalling it for as much as they can."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:38,520",
+				"to": "00:09:41,320"
+			},
+			"offsets": {
+				"from": 578520,
+				"to": 581320
+			},
+			"text": " But obviously this means that their fighting can lack a little bit."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:41,320",
+				"to": "00:09:44,620"
+			},
+			"offsets": {
+				"from": 581320,
+				"to": 584620
+			},
+			"text": " The obvious cons of something like this is that since their fights are difficult,"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:44,780",
+				"to": "00:09:49,140"
+			},
+			"offsets": {
+				"from": 584780,
+				"to": 589140
+			},
+			"text": " it can be kind of tricky to actually steal an objective or win a lot of these fights."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:49,380",
+				"to": "00:09:53,180"
+			},
+			"offsets": {
+				"from": 589380,
+				"to": 593180
+			},
+			"text": " But if they do own an objective, it can be very, very beneficial,"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:53,180",
+				"to": "00:09:56,020"
+			},
+			"offsets": {
+				"from": 593180,
+				"to": 596020
+			},
+			"text": " and they're almost guaranteeing themselves by getting this."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:56,420",
+				"to": "00:10:00,480"
+			},
+			"offsets": {
+				"from": 596420,
+				"to": 600480
+			},
+			"text": " Now having tons of different objective stall oriented gadgets,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:00,740",
+				"to": "00:10:07,980"
+			},
+			"offsets": {
+				"from": 600740,
+				"to": 607980
+			},
+			"text": " something like Gravity Vortex, Breach Charge, C4, Pyromine, Gas Mine, Grav Cube, Bring Goo Gun."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:08,240",
+				"to": "00:10:11,420"
+			},
+			"offsets": {
+				"from": 608240,
+				"to": 611420
+			},
+			"text": " A lot of these are very focused around objective stall,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:11,480",
+				"to": "00:10:17,160"
+			},
+			"offsets": {
+				"from": 611480,
+				"to": 617160
+			},
+			"text": " and they can stall for up to 40 seconds in really good scenarios without even needing to kill anybody."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:17,160",
+				"to": "00:10:19,800"
+			},
+			"offsets": {
+				"from": 617160,
+				"to": 619800
+			},
+			"text": " So let's take a look at five different team compositions,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:20,080",
+				"to": "00:10:24,660"
+			},
+			"offsets": {
+				"from": 620080,
+				"to": 624660
+			},
+			"text": " and I'll try to explain how they work, along with giving you an example of what they might look like."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:24,940",
+				"to": "00:10:28,180"
+			},
+			"offsets": {
+				"from": 624940,
+				"to": 628180
+			},
+			"text": " Now please understand before we get into this, this is not meant to be a meta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:28,800",
+				"to": "00:10:31,400"
+			},
+			"offsets": {
+				"from": 628800,
+				"to": 631400
+			},
+			"text": " or this is exactly how you are supposed to play."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:31,620",
+				"to": "00:10:36,480"
+			},
+			"offsets": {
+				"from": 631620,
+				"to": 636480
+			},
+			"text": " This is meant to just sort of get your brain going and sort of conceptualize some different team compositions."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:36,740",
+				"to": "00:10:39,380"
+			},
+			"offsets": {
+				"from": 636740,
+				"to": 639380
+			},
+			"text": " All these are definitely something that you can bring into your game,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:39,600",
+				"to": "00:10:42,940"
+			},
+			"offsets": {
+				"from": 639600,
+				"to": 642940
+			},
+			"text": " and we're first going to start with the main meta composition that you're seeing,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:43,540",
+				"to": "00:10:48,140"
+			},
+			"offsets": {
+				"from": 643540,
+				"to": 648140
+			},
+			"text": " along with the newer meta that is sort of peaking up, or at least a theory of it."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:48,480",
+				"to": "00:10:51,400"
+			},
+			"offsets": {
+				"from": 648480,
+				"to": 651400
+			},
+			"text": " And then we're going to get into some other compositions that are a little bit different,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:51,560",
+				"to": "00:10:54,320"
+			},
+			"offsets": {
+				"from": 651560,
+				"to": 654320
+			},
+			"text": " or at least sort of explore some of these concepts a little bit further,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:54,700",
+				"to": "00:10:58,120"
+			},
+			"offsets": {
+				"from": 654700,
+				"to": 658120
+			},
+			"text": " and explain how a team composition has pros and weaknesses."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:58,520",
+				"to": "00:11:01,600"
+			},
+			"offsets": {
+				"from": 658520,
+				"to": 661600
+			},
+			"text": " So the current meta and the meta that we've had for a while is HML."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:02,100",
+				"to": "00:11:05,540"
+			},
+			"offsets": {
+				"from": 662100,
+				"to": 665540
+			},
+			"text": " This is obviously a hybrid, and it provides a little bit of everything."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:05,720",
+				"to": "00:11:08,400"
+			},
+			"offsets": {
+				"from": 665720,
+				"to": 668400
+			},
+			"text": " There's no particular focus in one sort of category,"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:08,580",
+				"to": "00:11:14,580"
+			},
+			"offsets": {
+				"from": 668580,
+				"to": 674580
+			},
+			"text": " and it can work in basically every scenario, which is why HML is so common in the meta,"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:14,780",
+				"to": "00:11:16,280"
+			},
+			"offsets": {
+				"from": 674780,
+				"to": 676280
+			},
+			"text": " and why most people try to get it."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:16,480",
+				"to": "00:11:18,280"
+			},
+			"offsets": {
+				"from": 676480,
+				"to": 678280
+			},
+			"text": " So let's look at the loadouts here."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:18,420",
+				"to": "00:11:23,080"
+			},
+			"offsets": {
+				"from": 678420,
+				"to": 683080
+			},
+			"text": " For heavy, we have a mesh shield, SA-12, RPG, C4, and dome shield."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:23,480",
+				"to": "00:11:26,380"
+			},
+			"offsets": {
+				"from": 683480,
+				"to": 686380
+			},
+			"text": " So obviously this provides a bit of a mix of everything."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:26,540",
+				"to": "00:11:31,580"
+			},
+			"offsets": {
+				"from": 686540,
+				"to": 691580
+			},
+			"text": " We have some aggression, we have some defense, we have some good engage, some drop,"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:31,780",
+				"to": "00:11:34,960"
+			},
+			"offsets": {
+				"from": 691780,
+				"to": 694960
+			},
+			"text": " and overall provides a really strong frontline for the team."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:34,960",
+				"to": "00:11:40,800"
+			},
+			"offsets": {
+				"from": 694960,
+				"to": 700800
+			},
+			"text": " Then when we look at the medium, we have Healing Beam, Revolver, Defib, Jump Pad, and Goo Grenade."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:41,000",
+				"to": "00:11:44,780"
+			},
+			"offsets": {
+				"from": 701000,
+				"to": 704780
+			},
+			"text": " Now since the medium tends to get victimized, this is why we're bringing the Goo Grenade."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:45,320",
+				"to": "00:11:48,700"
+			},
+			"offsets": {
+				"from": 705320,
+				"to": 708700
+			},
+			"text": " It just provides a little bit of self-sustain for the medium."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:49,040",
+				"to": "00:11:52,220"
+			},
+			"offsets": {
+				"from": 709040,
+				"to": 712220
+			},
+			"text": " We have Jump Pad that is really good for engaging and some mobility."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:52,640",
+				"to": "00:11:57,560"
+			},
+			"offsets": {
+				"from": 712640,
+				"to": 717560
+			},
+			"text": " The Defib is going to be really good at synergizing with the heavy, provides tons of sustain,"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:57,920",
+				"to": "00:12:00,360"
+			},
+			"offsets": {
+				"from": 717920,
+				"to": 720360
+			},
+			"text": " and the Healing Beam obviously is going to help keep the heavy alive."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:00,360",
+				"to": "00:12:06,280"
+			},
+			"offsets": {
+				"from": 720360,
+				"to": 726280
+			},
+			"text": " The Revolver is a really strong meta pick right now that can help provide some chip damage for the heavy."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:06,540",
+				"to": "00:12:08,760"
+			},
+			"offsets": {
+				"from": 726540,
+				"to": 728760
+			},
+			"text": " Assuming that you guys are going to be engaging together here."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:09,020",
+				"to": "00:12:10,400"
+			},
+			"offsets": {
+				"from": 729020,
+				"to": 730400
+			},
+			"text": " And the last loadout is the Light."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:10,500",
+				"to": "00:12:15,160"
+			},
+			"offsets": {
+				"from": 730500,
+				"to": 735160
+			},
+			"text": " So we have Evasive Dash, ARN, H-plus Infuser, Gateway, and the Glitch Grenade."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:15,240",
+				"to": "00:12:18,580"
+			},
+			"offsets": {
+				"from": 735240,
+				"to": 738580
+			},
+			"text": " Now the Gateway is a pretty important one here because so far we've been lacking some mobility,"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:19,000",
+				"to": "00:12:20,260"
+			},
+			"offsets": {
+				"from": 739000,
+				"to": 740260
+			},
+			"text": " so this provides a little bit more."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:20,520",
+				"to": "00:12:23,220"
+			},
+			"offsets": {
+				"from": 740520,
+				"to": 743220
+			},
+			"text": " We're even adding more sustain with the H-plus Infuser,"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:23,400",
+				"to": "00:12:26,040"
+			},
+			"offsets": {
+				"from": 743400,
+				"to": 746040
+			},
+			"text": " so this is going to help us in basically every scenario,"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:26,420",
+				"to": "00:12:29,560"
+			},
+			"offsets": {
+				"from": 746420,
+				"to": 749560
+			},
+			"text": " whether it's defensive, offensive, or just sustain in general."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:30,280",
+				"to": "00:12:33,640"
+			},
+			"offsets": {
+				"from": 750280,
+				"to": 753640
+			},
+			"text": " Now bringing the Light means that we can put this Light up on some high ground"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:33,640",
+				"to": "00:12:36,360"
+			},
+			"offsets": {
+				"from": 753640,
+				"to": 756360
+			},
+			"text": " with the Evasive Dash and Gateway that can quickly get out of there,"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:36,640",
+				"to": "00:12:41,100"
+			},
+			"offsets": {
+				"from": 756640,
+				"to": 761100
+			},
+			"text": " which means that we now have a really good way to get some scouting and some information gathering."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:41,420",
+				"to": "00:12:44,300"
+			},
+			"offsets": {
+				"from": 761420,
+				"to": 764300
+			},
+			"text": " The Glitch provides a really good counter or disable,"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:44,640",
+				"to": "00:12:46,800"
+			},
+			"offsets": {
+				"from": 764640,
+				"to": 766800
+			},
+			"text": " and the ARN is going to provide us with some long range."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:46,800",
+				"to": "00:12:50,380"
+			},
+			"offsets": {
+				"from": 766800,
+				"to": 770380
+			},
+			"text": " So now we're no longer a close-ranging, engaging, brawling fight."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:50,500",
+				"to": "00:12:53,940"
+			},
+			"offsets": {
+				"from": 770500,
+				"to": 773940
+			},
+			"text": " We kind of have weapons that can kind of spin across a bunch of different scenarios."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:54,080",
+				"to": "00:12:57,360"
+			},
+			"offsets": {
+				"from": 774080,
+				"to": 777360
+			},
+			"text": " So this is going to be able to cover basically every map, every scenario,"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:57,360",
+				"to": "00:13:00,460"
+			},
+			"offsets": {
+				"from": 777360,
+				"to": 780460
+			},
+			"text": " and is a really good hybrid of a team composition."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:00,820",
+				"to": "00:13:03,340"
+			},
+			"offsets": {
+				"from": 780820,
+				"to": 783340
+			},
+			"text": " Next we're going to look at the HHM."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:03,480",
+				"to": "00:13:07,560"
+			},
+			"offsets": {
+				"from": 783480,
+				"to": 787560
+			},
+			"text": " So this is a bit more of a bunker focus, but it does provide a lot of good aggression,"
+		},
+		{
+			"timestamps": {
+				"from": "00:13:07,920",
+				"to": "00:13:12,120"
+			},
+			"offsets": {
+				"from": 787920,
+				"to": 792120
+			},
+			"text": " and we try to compensate for some of the lack of mobility that we might have by not having a Light,"
+		},
+		{
+			"timestamps": {
+				"from": "00:13:12,340",
+				"to": "00:13:14,940"
+			},
+			"offsets": {
+				"from": 792340,
+				"to": 794940
+			},
+			"text": " which means that we do lean a little bit into that hybrid category."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:14,940",
+				"to": "00:13:18,260"
+			},
+			"offsets": {
+				"from": 794940,
+				"to": 798260
+			},
+			"text": " The one thing, though, is that we do lack a bit of mobility mid-fight,"
+		},
+		{
+			"timestamps": {
+				"from": "00:13:18,380",
+				"to": "00:13:22,340"
+			},
+			"offsets": {
+				"from": 798380,
+				"to": 802340
+			},
+			"text": " and this is really important to understand because fights become a lot less about wiping"
+		},
+		{
+			"timestamps": {
+				"from": "00:13:22,340",
+				"to": "00:13:25,440"
+			},
+			"offsets": {
+				"from": 802340,
+				"to": 805440
+			},
+			"text": " and become a little bit more about just controlling areas."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:25,740",
+				"to": "00:13:27,720"
+			},
+			"offsets": {
+				"from": 805740,
+				"to": 807720
+			},
+			"text": " So this is actually really good for objective control."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:27,860",
+				"to": "00:13:33,680"
+			},
+			"offsets": {
+				"from": 807860,
+				"to": 813680
+			},
+			"text": " If you want to engage on an objective and take it over, you can do so, and you can do it very well."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:33,880",
+				"to": "00:13:35,220"
+			},
+			"offsets": {
+				"from": 813880,
+				"to": 815220
+			},
+			"text": " So let's look at an example."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:36,200",
+				"to": "00:13:40,400"
+			},
+			"offsets": {
+				"from": 816200,
+				"to": 820400
+			},
+			"text": " First we have the Meshield Shack, Lock Bolt, C4, and Dome Shield Heavy."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:40,460",
+				"to": "00:13:45,640"
+			},
+			"offsets": {
+				"from": 820460,
+				"to": 825640
+			},
+			"text": " So this is pretty similar to our Meta Heavy, but what we're changing here is instead of RPG, we have Lock Bolt."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:46,180",
+				"to": "00:13:50,640"
+			},
+			"offsets": {
+				"from": 826180,
+				"to": 830640
+			},
+			"text": " Now a big reason for this is because we don't have a Light with Dash to chase off after targets,"
+		},
+		{
+			"timestamps": {
+				"from": "00:13:50,940",
+				"to": "00:13:56,580"
+			},
+			"offsets": {
+				"from": 830940,
+				"to": 836580
+			},
+			"text": " which means we just need to kind of lock down the targets that we do see and hopefully are able to finish off fights."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:56,900",
+				"to": "00:14:00,040"
+			},
+			"offsets": {
+				"from": 836900,
+				"to": 840040
+			},
+			"text": " I'm also going with the Shack here because it's fantastic at dealing with lights,"
+		},
+		{
+			"timestamps": {
+				"from": "00:14:00,160",
+				"to": "00:14:03,640"
+			},
+			"offsets": {
+				"from": 840160,
+				"to": 843640
+			},
+			"text": " and lights tend to be the biggest issue for a team composition like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:03,980",
+				"to": "00:14:06,660"
+			},
+			"offsets": {
+				"from": 843980,
+				"to": 846660
+			},
+			"text": " If you can kill the enemy Light, you essentially just win the fight."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:06,660",
+				"to": "00:14:10,880"
+			},
+			"offsets": {
+				"from": 846660,
+				"to": 850880
+			},
+			"text": " So instead of going with an SA-12, we're providing ourselves with a little bit more range,"
+		},
+		{
+			"timestamps": {
+				"from": "00:14:10,980",
+				"to": "00:14:15,260"
+			},
+			"offsets": {
+				"from": 850980,
+				"to": 855260
+			},
+			"text": " but the Shack is still fantastic up close, so this rounds out what the team kind of needs."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:15,420",
+				"to": "00:14:18,100"
+			},
+			"offsets": {
+				"from": 855420,
+				"to": 858100
+			},
+			"text": " Since we can't really chase as well, might as well bring some more range."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:18,540",
+				"to": "00:14:20,740"
+			},
+			"offsets": {
+				"from": 858540,
+				"to": 860740
+			},
+			"text": " And speaking of range, we're going to look at the next Heavy."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:21,080",
+				"to": "00:14:27,540"
+			},
+			"offsets": {
+				"from": 861080,
+				"to": 867540
+			},
+			"text": " This is going to be a Winch Claw BFR build, where we're going to bring RPG, Healing Emitter, and Dome Shield."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:28,360",
+				"to": "00:14:30,500"
+			},
+			"offsets": {
+				"from": 868360,
+				"to": 870500
+			},
+			"text": " Now the Healing Emitter provides a little bit more sustain."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:30,640",
+				"to": "00:14:36,400"
+			},
+			"offsets": {
+				"from": 870640,
+				"to": 876400
+			},
+			"text": " With having so much HP across an HHM, Healing Emitter feels a little bit more essential here."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:36,660",
+				"to": "00:14:41,040"
+			},
+			"offsets": {
+				"from": 876660,
+				"to": 881040
+			},
+			"text": " The RPG provides really strong engage damage or disengage damage."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:41,320",
+				"to": "00:14:44,720"
+			},
+			"offsets": {
+				"from": 881320,
+				"to": 884720
+			},
+			"text": " And the combination of Winch Claw and BFR Titan we've known since last season."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:44,820",
+				"to": "00:14:48,340"
+			},
+			"offsets": {
+				"from": 884820,
+				"to": 888340
+			},
+			"text": " Basically, you just winch into a headshot melee, and you can one-shot a Light."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:48,480",
+				"to": "00:14:50,080"
+			},
+			"offsets": {
+				"from": 888480,
+				"to": 890080
+			},
+			"text": " So very, very strong combo there."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:50,400",
+				"to": "00:14:52,520"
+			},
+			"offsets": {
+				"from": 890400,
+				"to": 892520
+			},
+			"text": " And again, the BFR Titan has some really good range,"
+		},
+		{
+			"timestamps": {
+				"from": "00:14:52,600",
+				"to": "00:14:55,940"
+			},
+			"offsets": {
+				"from": 892600,
+				"to": 895940
+			},
+			"text": " so that means that at further ranges, we can harass the enemy."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:56,700",
+				"to": "00:14:58,780"
+			},
+			"offsets": {
+				"from": 896700,
+				"to": 898780
+			},
+			"text": " BFR Titan is really good at dealing with lights as well,"
+		},
+		{
+			"timestamps": {
+				"from": "00:14:58,780",
+				"to": "00:15:01,920"
+			},
+			"offsets": {
+				"from": 898780,
+				"to": 901920
+			},
+			"text": " so we have two weapons that are pretty strong at dealing with our biggest threat here."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:02,280",
+				"to": "00:15:06,800"
+			},
+			"offsets": {
+				"from": 902280,
+				"to": 906800
+			},
+			"text": " Along with the BFR and the Shack, just providing pretty good teamfight damage in general."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:07,280",
+				"to": "00:15:11,380"
+			},
+			"offsets": {
+				"from": 907280,
+				"to": 911380
+			},
+			"text": " The Winch Claw allows for this team composition to pull in enemies."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:11,760",
+				"to": "00:15:14,000"
+			},
+			"offsets": {
+				"from": 911760,
+				"to": 914000
+			},
+			"text": " Instead of having to chase after them, you can pull them towards you."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:14,100",
+				"to": "00:15:16,820"
+			},
+			"offsets": {
+				"from": 914100,
+				"to": 916820
+			},
+			"text": " So we're trying to basically deal with a lot of our weaknesses here."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:17,500",
+				"to": "00:15:19,860"
+			},
+			"offsets": {
+				"from": 917500,
+				"to": 919860
+			},
+			"text": " And last we have our Medium, which is Healing Beam,"
+		},
+		{
+			"timestamps": {
+				"from": "00:15:20,240",
+				"to": "00:15:22,620"
+			},
+			"offsets": {
+				"from": 920240,
+				"to": 922620
+			},
+			"text": " CB01 Repeater, Defib, Jump Pad,"
+		},
+		{
+			"timestamps": {
+				"from": "00:15:22,760",
+				"to": "00:15:26,000"
+			},
+			"offsets": {
+				"from": 922760,
+				"to": 926000
+			},
+			"text": " and the change-up here from the typical meta is a Zipline."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:26,340",
+				"to": "00:15:29,800"
+			},
+			"offsets": {
+				"from": 926340,
+				"to": 929800
+			},
+			"text": " Since we do have two heavies, the Zipline feels a little bit more essential"
+		},
+		{
+			"timestamps": {
+				"from": "00:15:29,800",
+				"to": "00:15:31,580"
+			},
+			"offsets": {
+				"from": 929800,
+				"to": 931580
+			},
+			"text": " to make sure we are getting them around the map"
+		},
+		{
+			"timestamps": {
+				"from": "00:15:31,580",
+				"to": "00:15:35,220"
+			},
+			"offsets": {
+				"from": 931580,
+				"to": 935220
+			},
+			"text": " and providing them the mobility to get from point A to point B a lot faster."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:36,180",
+				"to": "00:15:38,600"
+			},
+			"offsets": {
+				"from": 936180,
+				"to": 938600
+			},
+			"text": " Healing Beam makes a lot of sense because we need tons of sustain."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:38,980",
+				"to": "00:15:41,700"
+			},
+			"offsets": {
+				"from": 938980,
+				"to": 941700
+			},
+			"text": " The Jump Pad can allow for some really strong engages."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:42,320",
+				"to": "00:15:46,320"
+			},
+			"offsets": {
+				"from": 942320,
+				"to": 946320
+			},
+			"text": " If you Jump Pad both of your heavies and they land a lock bolt and an RPG on the enemy team,"
+		},
+		{
+			"timestamps": {
+				"from": "00:15:46,760",
+				"to": "00:15:48,080"
+			},
+			"offsets": {
+				"from": 946760,
+				"to": 948080
+			},
+			"text": " it's basically over from there."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:48,440",
+				"to": "00:15:50,200"
+			},
+			"offsets": {
+				"from": 948440,
+				"to": 950200
+			},
+			"text": " The Defib obviously is..."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:50,200",
+				"to": "00:15:53,540"
+			},
+			"offsets": {
+				"from": 950200,
+				"to": 953540
+			},
+			"text": " Because no matter what, defibing your heavy is going to be strong."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:53,720",
+				"to": "00:15:57,380"
+			},
+			"offsets": {
+				"from": 953720,
+				"to": 957380
+			},
+			"text": " So whoever you defib, it's going to feel very impactful in the middle of a fight."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:57,900",
+				"to": "00:16:01,840"
+			},
+			"offsets": {
+				"from": 957900,
+				"to": 961840
+			},
+			"text": " And the CB01 Repeater, since a lot of our focus is around supporting our allies,"
+		},
+		{
+			"timestamps": {
+				"from": "00:16:02,080",
+				"to": "00:16:04,860"
+			},
+			"offsets": {
+				"from": 962080,
+				"to": 964860
+			},
+			"text": " getting one CB01 Repeater shot off every once in a while"
+		},
+		{
+			"timestamps": {
+				"from": "00:16:04,860",
+				"to": "00:16:09,140"
+			},
+			"offsets": {
+				"from": 964860,
+				"to": 969140
+			},
+			"text": " is going to find a lot of DPS versus having to hold your left-click"
+		},
+		{
+			"timestamps": {
+				"from": "00:16:09,140",
+				"to": "00:16:12,800"
+			},
+			"offsets": {
+				"from": 969140,
+				"to": 972800
+			},
+			"text": " or something like an AKM or an F-car."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:12,900",
+				"to": "00:16:16,600"
+			},
+			"offsets": {
+				"from": 972900,
+				"to": 976600
+			},
+			"text": " We just want to do some quick poke and get back to helping and supporting our heavies."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:16,600",
+				"to": "00:16:20,560"
+			},
+			"offsets": {
+				"from": 976600,
+				"to": 980560
+			},
+			"text": " Next, we are going to look at an HMM team composition."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:21,060",
+				"to": "00:16:23,180"
+			},
+			"offsets": {
+				"from": 981060,
+				"to": 983180
+			},
+			"text": " Now, this is going to lean a lot more on the aggro side"
+		},
+		{
+			"timestamps": {
+				"from": "00:16:23,180",
+				"to": "00:16:26,360"
+			},
+			"offsets": {
+				"from": 983180,
+				"to": 986360
+			},
+			"text": " because we do have some good mobility and some good disabling."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:26,840",
+				"to": "00:16:28,900"
+			},
+			"offsets": {
+				"from": 986840,
+				"to": 988900
+			},
+			"text": " And assuming that we're not bringing two Heal Beams,"
+		},
+		{
+			"timestamps": {
+				"from": "00:16:29,020",
+				"to": "00:16:31,160"
+			},
+			"offsets": {
+				"from": 989020,
+				"to": 991160
+			},
+			"text": " which in this case, we will be bringing Dematerializer,"
+		},
+		{
+			"timestamps": {
+				"from": "00:16:31,420",
+				"to": "00:16:33,560"
+			},
+			"offsets": {
+				"from": 991420,
+				"to": 993560
+			},
+			"text": " this means we can approach from so many different angles."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:33,740",
+				"to": "00:16:37,900"
+			},
+			"offsets": {
+				"from": 993740,
+				"to": 997900
+			},
+			"text": " We just need to get into there, find an angle to approach from, and then fully engage."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:38,120",
+				"to": "00:16:40,100"
+			},
+			"offsets": {
+				"from": 998120,
+				"to": 1000100
+			},
+			"text": " This does have some pretty good sustain,"
+		},
+		{
+			"timestamps": {
+				"from": "00:16:40,420",
+				"to": "00:16:43,360"
+			},
+			"offsets": {
+				"from": 1000420,
+				"to": 1003360
+			},
+			"text": " but because we're going to be bringing a second medium,"
+		},
+		{
+			"timestamps": {
+				"from": "00:16:43,360",
+				"to": "00:16:48,060"
+			},
+			"offsets": {
+				"from": 1003360,
+				"to": 1008060
+			},
+			"text": " we're going to try and turn this second medium into more of a light than they are a medium."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:48,360",
+				"to": "00:16:49,420"
+			},
+			"offsets": {
+				"from": 1008360,
+				"to": 1009420
+			},
+			"text": " And we can go two routes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:49,580",
+				"to": "00:16:51,460"
+			},
+			"offsets": {
+				"from": 1009580,
+				"to": 1011460
+			},
+			"text": " We could also bring two defibs,"
+		},
+		{
+			"timestamps": {
+				"from": "00:16:51,480",
+				"to": "00:16:54,720"
+			},
+			"offsets": {
+				"from": 1011480,
+				"to": 1014720
+			},
+			"text": " which means we have tons of sustain and tons of aggression in the fight."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:55,060",
+				"to": "00:16:58,720"
+			},
+			"offsets": {
+				"from": 1015060,
+				"to": 1018720
+			},
+			"text": " Or we can just sort of not have the second defib on one of the mediums"
+		},
+		{
+			"timestamps": {
+				"from": "00:16:58,720",
+				"to": "00:17:00,380"
+			},
+			"offsets": {
+				"from": 1018720,
+				"to": 1020380
+			},
+			"text": " and just provide a little bit more utility."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:00,740",
+				"to": "00:17:02,660"
+			},
+			"offsets": {
+				"from": 1020740,
+				"to": 1022660
+			},
+			"text": " So in this example, we're going to be bringing the Mesh Shield,"
+		},
+		{
+			"timestamps": {
+				"from": "00:17:02,800",
+				"to": "00:17:05,620"
+			},
+			"offsets": {
+				"from": 1022800,
+				"to": 1025620
+			},
+			"text": " the Shaq 50, the RPG, C4, and the Dome Shield."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:05,760",
+				"to": "00:17:09,660"
+			},
+			"offsets": {
+				"from": 1025760,
+				"to": 1029660
+			},
+			"text": " So pretty standard meta composition when it comes to a heavy."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:09,840",
+				"to": "00:17:11,340"
+			},
+			"offsets": {
+				"from": 1029840,
+				"to": 1031340
+			},
+			"text": " Then we have the first medium,"
+		},
+		{
+			"timestamps": {
+				"from": "00:17:11,480",
+				"to": "00:17:14,220"
+			},
+			"offsets": {
+				"from": 1031480,
+				"to": 1034220
+			},
+			"text": " which is essentially the meta medium with the Heal Beam,"
+		},
+		{
+			"timestamps": {
+				"from": "00:17:14,360",
+				"to": "00:17:17,140"
+			},
+			"offsets": {
+				"from": 1034360,
+				"to": 1037140
+			},
+			"text": " the CBO-1, defib, jump pad, and the Koo Grenade."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:17,560",
+				"to": "00:17:21,020"
+			},
+			"offsets": {
+				"from": 1037560,
+				"to": 1041020
+			},
+			"text": " And then the third medium is going to be sort of our Pseudo Light."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:21,160",
+				"to": "00:17:23,280"
+			},
+			"offsets": {
+				"from": 1041160,
+				"to": 1043280
+			},
+			"text": " So what we're doing is we're going to be bringing Dematerializer,"
+		},
+		{
+			"timestamps": {
+				"from": "00:17:23,740",
+				"to": "00:17:27,320"
+			},
+			"offsets": {
+				"from": 1043740,
+				"to": 1047320
+			},
+			"text": " Revolver, Glitch Trap, jump pad, and the Zip Line."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:27,620",
+				"to": "00:17:29,940"
+			},
+			"offsets": {
+				"from": 1047620,
+				"to": 1049940
+			},
+			"text": " The Dematerializer is going to allow us to approach fights"
+		},
+		{
+			"timestamps": {
+				"from": "00:17:29,940",
+				"to": "00:17:31,860"
+			},
+			"offsets": {
+				"from": 1049940,
+				"to": 1051860
+			},
+			"text": " from basically any angle that we want."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:32,260",
+				"to": "00:17:34,840"
+			},
+			"offsets": {
+				"from": 1052260,
+				"to": 1054840
+			},
+			"text": " The Revolver does some pretty insane DPS,"
+		},
+		{
+			"timestamps": {
+				"from": "00:17:35,000",
+				"to": "00:17:36,420"
+			},
+			"offsets": {
+				"from": 1055000,
+				"to": 1056420
+			},
+			"text": " especially if you can land a headshot."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:36,580",
+				"to": "00:17:40,280"
+			},
+			"offsets": {
+				"from": 1056580,
+				"to": 1060280
+			},
+			"text": " That combined with the CBO-1 repeater can absolutely melt targets."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:40,540",
+				"to": "00:17:41,580"
+			},
+			"offsets": {
+				"from": 1060540,
+				"to": 1061580
+			},
+			"text": " And then we have the Glitch Trap."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:41,720",
+				"to": "00:17:45,100"
+			},
+			"offsets": {
+				"from": 1061720,
+				"to": 1065100
+			},
+			"text": " This is going to allow us to set up some form of bunker or defense"
+		},
+		{
+			"timestamps": {
+				"from": "00:17:45,100",
+				"to": "00:17:46,680"
+			},
+			"offsets": {
+				"from": 1065100,
+				"to": 1066680
+			},
+			"text": " whenever we are on the defense."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:47,020",
+				"to": "00:17:47,900"
+			},
+			"offsets": {
+				"from": 1067020,
+				"to": 1067900
+			},
+			"text": " And when we're on the offense,"
+		},
+		{
+			"timestamps": {
+				"from": "00:17:48,080",
+				"to": "00:17:51,940"
+			},
+			"offsets": {
+				"from": 1068080,
+				"to": 1071940
+			},
+			"text": " we can actually Dematerializer these Glitch Traps into the enemies"
+		},
+		{
+			"timestamps": {
+				"from": "00:17:51,940",
+				"to": "00:17:53,120"
+			},
+			"offsets": {
+				"from": 1071940,
+				"to": 1073120
+			},
+			"text": " if we figure out where they are,"
+		},
+		{
+			"timestamps": {
+				"from": "00:17:53,480",
+				"to": "00:17:55,320"
+			},
+			"offsets": {
+				"from": 1073480,
+				"to": 1075320
+			},
+			"text": " which can disable a lot of what they're trying to do."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:55,380",
+				"to": "00:17:56,680"
+			},
+			"offsets": {
+				"from": 1075380,
+				"to": 1076680
+			},
+			"text": " If there's some Mesh player,"
+		},
+		{
+			"timestamps": {
+				"from": "00:17:56,780",
+				"to": "00:17:58,300"
+			},
+			"offsets": {
+				"from": 1076780,
+				"to": 1078300
+			},
+			"text": " maybe they're trying to Dome Shield or whatever,"
+		},
+		{
+			"timestamps": {
+				"from": "00:17:58,440",
+				"to": "00:18:00,140"
+			},
+			"offsets": {
+				"from": 1078440,
+				"to": 1080140
+			},
+			"text": " this is going to disable them from doing a lot."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:00,280",
+				"to": "00:18:02,300"
+			},
+			"offsets": {
+				"from": 1080280,
+				"to": 1082300
+			},
+			"text": " We can also try to bait them into these."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:02,400",
+				"to": "00:18:03,520"
+			},
+			"offsets": {
+				"from": 1082400,
+				"to": 1083520
+			},
+			"text": " So if you know where they are,"
+		},
+		{
+			"timestamps": {
+				"from": "00:18:03,620",
+				"to": "00:18:05,100"
+			},
+			"offsets": {
+				"from": 1083620,
+				"to": 1085100
+			},
+			"text": " you can kind of scare them from one angle"
+		},
+		{
+			"timestamps": {
+				"from": "00:18:05,100",
+				"to": "00:18:07,640"
+			},
+			"offsets": {
+				"from": 1085100,
+				"to": 1087640
+			},
+			"text": " and make them run into the Glitch Traps on a different angle,"
+		},
+		{
+			"timestamps": {
+				"from": "00:18:08,040",
+				"to": "00:18:10,140"
+			},
+			"offsets": {
+				"from": 1088040,
+				"to": 1090140
+			},
+			"text": " which is why we're going to have this third medium"
+		},
+		{
+			"timestamps": {
+				"from": "00:18:10,140",
+				"to": "00:18:11,640"
+			},
+			"offsets": {
+				"from": 1090140,
+				"to": 1091640
+			},
+			"text": " set up a bunch of flanks"
+		},
+		{
+			"timestamps": {
+				"from": "00:18:11,640",
+				"to": "00:18:14,320"
+			},
+			"offsets": {
+				"from": 1091640,
+				"to": 1094320
+			},
+			"text": " and go for more of a stealthy approach."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:14,720",
+				"to": "00:18:15,760"
+			},
+			"offsets": {
+				"from": 1094720,
+				"to": 1095760
+			},
+			"text": " The jump pad and the Zip Line"
+		},
+		{
+			"timestamps": {
+				"from": "00:18:15,760",
+				"to": "00:18:17,980"
+			},
+			"offsets": {
+				"from": 1095760,
+				"to": 1097980
+			},
+			"text": " is going to provide tons of mobility in this case,"
+		},
+		{
+			"timestamps": {
+				"from": "00:18:18,180",
+				"to": "00:18:19,920"
+			},
+			"offsets": {
+				"from": 1098180,
+				"to": 1099920
+			},
+			"text": " which means that this is obviously going to be good"
+		},
+		{
+			"timestamps": {
+				"from": "00:18:19,920",
+				"to": "00:18:21,500"
+			},
+			"offsets": {
+				"from": 1099920,
+				"to": 1101500
+			},
+			"text": " for a scouting role as well."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:21,660",
+				"to": "00:18:23,600"
+			},
+			"offsets": {
+				"from": 1101660,
+				"to": 1103600
+			},
+			"text": " So this actually plays a lot like the HML,"
+		},
+		{
+			"timestamps": {
+				"from": "00:18:23,760",
+				"to": "00:18:25,580"
+			},
+			"offsets": {
+				"from": 1103760,
+				"to": 1105580
+			},
+			"text": " but I would say it's a little bit more aggressive"
+		},
+		{
+			"timestamps": {
+				"from": "00:18:25,580",
+				"to": "00:18:27,840"
+			},
+			"offsets": {
+				"from": 1105580,
+				"to": 1107840
+			},
+			"text": " because with that extra HP that you get here,"
+		},
+		{
+			"timestamps": {
+				"from": "00:18:27,920",
+				"to": "00:18:29,860"
+			},
+			"offsets": {
+				"from": 1107920,
+				"to": 1109860
+			},
+			"text": " you can take a little bit more fights."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:30,220",
+				"to": "00:18:31,560"
+			},
+			"offsets": {
+				"from": 1110220,
+				"to": 1111560
+			},
+			"text": " And if you want to play fully aggression,"
+		},
+		{
+			"timestamps": {
+				"from": "00:18:31,940",
+				"to": "00:18:34,000"
+			},
+			"offsets": {
+				"from": 1111940,
+				"to": 1114000
+			},
+			"text": " I would recommend picking up another D-Fib"
+		},
+		{
+			"timestamps": {
+				"from": "00:18:34,000",
+				"to": "00:18:37,400"
+			},
+			"offsets": {
+				"from": 1114000,
+				"to": 1117400
+			},
+			"text": " and just spam healing when you get to these engages."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:37,680",
+				"to": "00:18:40,260"
+			},
+			"offsets": {
+				"from": 1117680,
+				"to": 1120260
+			},
+			"text": " Now let's look at some more unique kind of compositions"
+		},
+		{
+			"timestamps": {
+				"from": "00:18:40,260",
+				"to": "00:18:43,060"
+			},
+			"offsets": {
+				"from": 1120260,
+				"to": 1123060
+			},
+			"text": " because I feel like those first three are more common"
+		},
+		{
+			"timestamps": {
+				"from": "00:18:43,060",
+				"to": "00:18:44,920"
+			},
+			"offsets": {
+				"from": 1123060,
+				"to": 1124920
+			},
+			"text": " and those are probably the ones that you see the most."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:44,920",
+				"to": "00:18:47,080"
+			},
+			"offsets": {
+				"from": 1124920,
+				"to": 1127080
+			},
+			"text": " I mean, probably outside of triple light"
+		},
+		{
+			"timestamps": {
+				"from": "00:18:47,080",
+				"to": "00:18:48,640"
+			},
+			"offsets": {
+				"from": 1127080,
+				"to": 1128640
+			},
+			"text": " that you guys probably see quite a bit."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:49,620",
+				"to": "00:18:51,640"
+			},
+			"offsets": {
+				"from": 1129620,
+				"to": 1131640
+			},
+			"text": " Don't really know why, but let's go on."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:52,340",
+				"to": "00:18:55,240"
+			},
+			"offsets": {
+				"from": 1132340,
+				"to": 1135240
+			},
+			"text": " This is going to be a double heavy light composition,"
+		},
+		{
+			"timestamps": {
+				"from": "00:18:55,660",
+				"to": "00:18:57,420"
+			},
+			"offsets": {
+				"from": 1135660,
+				"to": 1137420
+			},
+			"text": " and this is going to be a lot more focused"
+		},
+		{
+			"timestamps": {
+				"from": "00:18:57,420",
+				"to": "00:19:00,080"
+			},
+			"offsets": {
+				"from": 1137420,
+				"to": 1140080
+			},
+			"text": " on bunkering, stalling the objective"
+		},
+		{
+			"timestamps": {
+				"from": "00:19:00,080",
+				"to": "00:19:03,240"
+			},
+			"offsets": {
+				"from": 1140080,
+				"to": 1143240
+			},
+			"text": " and not really taking as many aggressive fights."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:03,520",
+				"to": "00:19:04,600"
+			},
+			"offsets": {
+				"from": 1143520,
+				"to": 1144600
+			},
+			"text": " Now looking at this already,"
+		},
+		{
+			"timestamps": {
+				"from": "00:19:04,680",
+				"to": "00:19:06,260"
+			},
+			"offsets": {
+				"from": 1144680,
+				"to": 1146260
+			},
+			"text": " we know that the light is very vulnerable,"
+		},
+		{
+			"timestamps": {
+				"from": "00:19:06,260",
+				"to": "00:19:08,140"
+			},
+			"offsets": {
+				"from": 1146260,
+				"to": 1148140
+			},
+			"text": " so it's going to be really important to play safe"
+		},
+		{
+			"timestamps": {
+				"from": "00:19:08,140",
+				"to": "00:19:10,100"
+			},
+			"offsets": {
+				"from": 1148140,
+				"to": 1150100
+			},
+			"text": " and calculated as a team here."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:10,680",
+				"to": "00:19:11,580"
+			},
+			"offsets": {
+				"from": 1150680,
+				"to": 1151580
+			},
+			"text": " With a lack of mobility,"
+		},
+		{
+			"timestamps": {
+				"from": "00:19:11,820",
+				"to": "00:19:13,420"
+			},
+			"offsets": {
+				"from": 1151820,
+				"to": 1153420
+			},
+			"text": " we're going to be setting up a lot of defenses"
+		},
+		{
+			"timestamps": {
+				"from": "00:19:13,420",
+				"to": "00:19:15,300"
+			},
+			"offsets": {
+				"from": 1153420,
+				"to": 1155300
+			},
+			"text": " and trying to go for some outplays."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:15,540",
+				"to": "00:19:19,400"
+			},
+			"offsets": {
+				"from": 1155540,
+				"to": 1159400
+			},
+			"text": " So our first loadout is Gugun 50 Akimbos,"
+		},
+		{
+			"timestamps": {
+				"from": "00:19:19,480",
+				"to": "00:19:21,520"
+			},
+			"offsets": {
+				"from": 1159480,
+				"to": 1161520
+			},
+			"text": " C4 Pyromine, and Anti-Grab Cube."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:21,640",
+				"to": "00:19:22,620"
+			},
+			"offsets": {
+				"from": 1161640,
+				"to": 1162620
+			},
+			"text": " You guys know Akazo."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:23,000",
+				"to": "00:19:24,620"
+			},
+			"offsets": {
+				"from": 1163000,
+				"to": 1164620
+			},
+			"text": " This is basically his loadout here."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:24,860",
+				"to": "00:19:27,020"
+			},
+			"offsets": {
+				"from": 1164860,
+				"to": 1167020
+			},
+			"text": " This is full of objective stalling"
+		},
+		{
+			"timestamps": {
+				"from": "00:19:27,020",
+				"to": "00:19:29,620"
+			},
+			"offsets": {
+				"from": 1167020,
+				"to": 1169620
+			},
+			"text": " and it is very, very focused on making sure"
+		},
+		{
+			"timestamps": {
+				"from": "00:19:29,620",
+				"to": "00:19:31,460"
+			},
+			"offsets": {
+				"from": 1169620,
+				"to": 1171460
+			},
+			"text": " that you can sustain long enough"
+		},
+		{
+			"timestamps": {
+				"from": "00:19:31,460",
+				"to": "00:19:33,560"
+			},
+			"offsets": {
+				"from": 1171460,
+				"to": 1173560
+			},
+			"text": " and stall long enough to win objectives,"
+		},
+		{
+			"timestamps": {
+				"from": "00:19:33,740",
+				"to": "00:19:34,880"
+			},
+			"offsets": {
+				"from": 1173740,
+				"to": 1174880
+			},
+			"text": " even if you don't get the kills."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:35,220",
+				"to": "00:19:36,940"
+			},
+			"offsets": {
+				"from": 1175220,
+				"to": 1176940
+			},
+			"text": " The Gugun provides tons of defense."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:37,400",
+				"to": "00:19:39,900"
+			},
+			"offsets": {
+				"from": 1177400,
+				"to": 1179900
+			},
+			"text": " The C4 Pyro combo on a crashout"
+		},
+		{
+			"timestamps": {
+				"from": "00:19:39,900",
+				"to": "00:19:41,920"
+			},
+			"offsets": {
+				"from": 1179900,
+				"to": 1181920
+			},
+			"text": " means that you get a pretty long stall"
+		},
+		{
+			"timestamps": {
+				"from": "00:19:41,920",
+				"to": "00:19:43,860"
+			},
+			"offsets": {
+				"from": 1181920,
+				"to": 1183860
+			},
+			"text": " and then the Anti-Grab Cube again"
+		},
+		{
+			"timestamps": {
+				"from": "00:19:43,860",
+				"to": "00:19:45,320"
+			},
+			"offsets": {
+				"from": 1183860,
+				"to": 1185320
+			},
+			"text": " provides even more stall"
+		},
+		{
+			"timestamps": {
+				"from": "00:19:45,320",
+				"to": "00:19:47,800"
+			},
+			"offsets": {
+				"from": 1185320,
+				"to": 1187800
+			},
+			"text": " and allows you to manipulate the Casho quite a bit"
+		},
+		{
+			"timestamps": {
+				"from": "00:19:47,800",
+				"to": "00:19:49,660"
+			},
+			"offsets": {
+				"from": 1187800,
+				"to": 1189660
+			},
+			"text": " to move it into the perfect position."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:50,060",
+				"to": "00:19:51,740"
+			},
+			"offsets": {
+				"from": 1190060,
+				"to": 1191740
+			},
+			"text": " So while it is a very long setup,"
+		},
+		{
+			"timestamps": {
+				"from": "00:19:51,960",
+				"to": "00:19:53,260"
+			},
+			"offsets": {
+				"from": 1191960,
+				"to": 1193260
+			},
+			"text": " it is a very strong one."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:53,440",
+				"to": "00:19:54,760"
+			},
+			"offsets": {
+				"from": 1193440,
+				"to": 1194760
+			},
+			"text": " Next we have another heavy,"
+		},
+		{
+			"timestamps": {
+				"from": "00:19:54,900",
+				"to": "00:19:56,420"
+			},
+			"offsets": {
+				"from": 1194900,
+				"to": 1196420
+			},
+			"text": " so this is going to be Mesh Shield,"
+		},
+		{
+			"timestamps": {
+				"from": "00:19:57,080",
+				"to": "00:19:59,660"
+			},
+			"offsets": {
+				"from": 1197080,
+				"to": 1199660
+			},
+			"text": " KS-23, RPG, Healing Emitter,"
+		},
+		{
+			"timestamps": {
+				"from": "00:19:59,920",
+				"to": "00:20:00,660"
+			},
+			"offsets": {
+				"from": 1199920,
+				"to": 1200660
+			},
+			"text": " and Dome Shield."
+		},
+		{
+			"timestamps": {
+				"from": "00:20:01,120",
+				"to": "00:20:03,320"
+			},
+			"offsets": {
+				"from": 1201120,
+				"to": 1203320
+			},
+			"text": " Now the focus here is to sustain"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:03,320",
+				"to": "00:20:05,180"
+			},
+			"offsets": {
+				"from": 1203320,
+				"to": 1205180
+			},
+			"text": " and to try to live as long as we can,"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:05,560",
+				"to": "00:20:07,940"
+			},
+			"offsets": {
+				"from": 1205560,
+				"to": 1207940
+			},
+			"text": " and the KS-23 is going to provide some different angles."
+		},
+		{
+			"timestamps": {
+				"from": "00:20:08,080",
+				"to": "00:20:09,200"
+			},
+			"offsets": {
+				"from": 1208080,
+				"to": 1209200
+			},
+			"text": " So if you need to run away,"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:09,560",
+				"to": "00:20:11,680"
+			},
+			"offsets": {
+				"from": 1209560,
+				"to": 1211680
+			},
+			"text": " if you need to escape,"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:11,820",
+				"to": "00:20:14,380"
+			},
+			"offsets": {
+				"from": 1211820,
+				"to": 1214380
+			},
+			"text": " then you have some form of escape"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:14,380",
+				"to": "00:20:15,920"
+			},
+			"offsets": {
+				"from": 1214380,
+				"to": 1215920
+			},
+			"text": " because the KS-23 means"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:15,920",
+				"to": "00:20:17,560"
+			},
+			"offsets": {
+				"from": 1215920,
+				"to": 1217560
+			},
+			"text": " that you can just sort of open up any wall"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:17,560",
+				"to": "00:20:18,600"
+			},
+			"offsets": {
+				"from": 1217560,
+				"to": 1218600
+			},
+			"text": " and just sort of run through it."
+		},
+		{
+			"timestamps": {
+				"from": "00:20:18,820",
+				"to": "00:20:20,700"
+			},
+			"offsets": {
+				"from": 1218820,
+				"to": 1220700
+			},
+			"text": " The Mesh Shield is going to help keep you alive,"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:21,120",
+				"to": "00:20:22,980"
+			},
+			"offsets": {
+				"from": 1221120,
+				"to": 1222980
+			},
+			"text": " and when you combine this with the Healing Emitter,"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:23,460",
+				"to": "00:20:25,600"
+			},
+			"offsets": {
+				"from": 1223460,
+				"to": 1225600
+			},
+			"text": " both the heavies can sort of stack on top of each other"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:25,600",
+				"to": "00:20:28,020"
+			},
+			"offsets": {
+				"from": 1225600,
+				"to": 1228020
+			},
+			"text": " and just keep the sustain going with this Healing Emitter."
+		},
+		{
+			"timestamps": {
+				"from": "00:20:28,420",
+				"to": "00:20:29,580"
+			},
+			"offsets": {
+				"from": 1228420,
+				"to": 1229580
+			},
+			"text": " Since we don't have a medium,"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:29,780",
+				"to": "00:20:33,940"
+			},
+			"offsets": {
+				"from": 1229780,
+				"to": 1233940
+			},
+			"text": " this Heavy almost acts as the shield and heal"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:33,940",
+				"to": "00:20:35,360"
+			},
+			"offsets": {
+				"from": 1233940,
+				"to": 1235360
+			},
+			"text": " for the other Heavy."
+		},
+		{
+			"timestamps": {
+				"from": "00:20:35,900",
+				"to": "00:20:36,980"
+			},
+			"offsets": {
+				"from": 1235900,
+				"to": 1236980
+			},
+			"text": " And with all this distraction"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:36,980",
+				"to": "00:20:38,500"
+			},
+			"offsets": {
+				"from": 1236980,
+				"to": 1238500
+			},
+			"text": " and all this sustain and bunkering,"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:39,020",
+				"to": "00:20:40,220"
+			},
+			"offsets": {
+				"from": 1239020,
+				"to": 1240220
+			},
+			"text": " then we have a Light."
+		},
+		{
+			"timestamps": {
+				"from": "00:20:40,400",
+				"to": "00:20:42,300"
+			},
+			"offsets": {
+				"from": 1240400,
+				"to": 1242300
+			},
+			"text": " This is where it kind of changes up a little bit"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:42,300",
+				"to": "00:20:44,460"
+			},
+			"offsets": {
+				"from": 1242300,
+				"to": 1244460
+			},
+			"text": " where we have a quote-unquote meta build"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:44,460",
+				"to": "00:20:45,900"
+			},
+			"offsets": {
+				"from": 1244460,
+				"to": 1245900
+			},
+			"text": " where we have the H-plus Infuser,"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:46,020",
+				"to": "00:20:47,580"
+			},
+			"offsets": {
+				"from": 1246020,
+				"to": 1247580
+			},
+			"text": " the Gateway, and the Glitch,"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:47,700",
+				"to": "00:20:48,980"
+			},
+			"offsets": {
+				"from": 1247700,
+				"to": 1248980
+			},
+			"text": " but we bring Cloaking Device."
+		},
+		{
+			"timestamps": {
+				"from": "00:20:49,120",
+				"to": "00:20:51,220"
+			},
+			"offsets": {
+				"from": 1249120,
+				"to": 1251220
+			},
+			"text": " Now the main reason is because this Light"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:51,220",
+				"to": "00:20:53,160"
+			},
+			"offsets": {
+				"from": 1251220,
+				"to": 1253160
+			},
+			"text": " is going to be playing a lot more tricky,"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:53,300",
+				"to": "00:20:54,040"
+			},
+			"offsets": {
+				"from": 1253300,
+				"to": 1254040
+			},
+			"text": " a lot more stealthy."
+		},
+		{
+			"timestamps": {
+				"from": "00:20:54,360",
+				"to": "00:20:55,820"
+			},
+			"offsets": {
+				"from": 1254360,
+				"to": 1255820
+			},
+			"text": " They're going to be trying to run off"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:55,820",
+				"to": "00:20:56,780"
+			},
+			"offsets": {
+				"from": 1255820,
+				"to": 1256780
+			},
+			"text": " into different angles"
+		},
+		{
+			"timestamps": {
+				"from": "00:20:56,780",
+				"to": "00:20:58,960"
+			},
+			"offsets": {
+				"from": 1256780,
+				"to": 1258960
+			},
+			"text": " to try and find some good flanks."
+		},
+		{
+			"timestamps": {
+				"from": "00:20:58,960",
+				"to": "00:21:01,040"
+			},
+			"offsets": {
+				"from": 1258960,
+				"to": 1261040
+			},
+			"text": " They're trying to stay out of the line of sight"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:01,040",
+				"to": "00:21:04,160"
+			},
+			"offsets": {
+				"from": 1261040,
+				"to": 1264160
+			},
+			"text": " and wait until the two heavies"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:04,160",
+				"to": "00:21:05,420"
+			},
+			"offsets": {
+				"from": 1264160,
+				"to": 1265420
+			},
+			"text": " have a lot of attention."
+		},
+		{
+			"timestamps": {
+				"from": "00:21:05,740",
+				"to": "00:21:07,180"
+			},
+			"offsets": {
+				"from": 1265740,
+				"to": 1267180
+			},
+			"text": " Once both the heavies have the attention,"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:07,400",
+				"to": "00:21:08,800"
+			},
+			"offsets": {
+				"from": 1267400,
+				"to": 1268800
+			},
+			"text": " then the Light can kind of free reign"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:08,800",
+				"to": "00:21:10,320"
+			},
+			"offsets": {
+				"from": 1268800,
+				"to": 1270320
+			},
+			"text": " and get some damage from behind."
+		},
+		{
+			"timestamps": {
+				"from": "00:21:10,440",
+				"to": "00:21:12,000"
+			},
+			"offsets": {
+				"from": 1270440,
+				"to": 1272000
+			},
+			"text": " With a really good entry from the Light,"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:12,080",
+				"to": "00:21:13,100"
+			},
+			"offsets": {
+				"from": 1272080,
+				"to": 1273100
+			},
+			"text": " whether it be a Glitch Grenade"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:13,100",
+				"to": "00:21:14,520"
+			},
+			"offsets": {
+				"from": 1273100,
+				"to": 1274520
+			},
+			"text": " or some really good DPS,"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:14,860",
+				"to": "00:21:15,920"
+			},
+			"offsets": {
+				"from": 1274860,
+				"to": 1275920
+			},
+			"text": " then the two other heavies"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:15,920",
+				"to": "00:21:17,580"
+			},
+			"offsets": {
+				"from": 1275920,
+				"to": 1277580
+			},
+			"text": " can kind of push off of that,"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:17,700",
+				"to": "00:21:19,480"
+			},
+			"offsets": {
+				"from": 1277700,
+				"to": 1279480
+			},
+			"text": " whether it be landing an RPG,"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:20,000",
+				"to": "00:21:21,540"
+			},
+			"offsets": {
+				"from": 1280000,
+				"to": 1281540
+			},
+			"text": " landing some good damage in general,"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:21,920",
+				"to": "00:21:23,520"
+			},
+			"offsets": {
+				"from": 1281920,
+				"to": 1283520
+			},
+			"text": " maybe even throwing an anti-grav cube"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:23,520",
+				"to": "00:21:25,640"
+			},
+			"offsets": {
+				"from": 1283520,
+				"to": 1285640
+			},
+			"text": " to make their push a little bit trickier."
+		},
+		{
+			"timestamps": {
+				"from": "00:21:26,040",
+				"to": "00:21:27,340"
+			},
+			"offsets": {
+				"from": 1286040,
+				"to": 1287340
+			},
+			"text": " But if one person can die,"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:27,340",
+				"to": "00:21:29,940"
+			},
+			"offsets": {
+				"from": 1287340,
+				"to": 1289940
+			},
+			"text": " then the whole team can kind of collapse"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:29,940",
+				"to": "00:21:31,700"
+			},
+			"offsets": {
+				"from": 1289940,
+				"to": 1291700
+			},
+			"text": " on whoever is remaining."
+		},
+		{
+			"timestamps": {
+				"from": "00:21:31,960",
+				"to": "00:21:32,880"
+			},
+			"offsets": {
+				"from": 1291960,
+				"to": 1292880
+			},
+			"text": " So this is pretty risky,"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:33,040",
+				"to": "00:21:34,640"
+			},
+			"offsets": {
+				"from": 1293040,
+				"to": 1294640
+			},
+			"text": " but it does rely a lot on the Light"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:34,640",
+				"to": "00:21:36,000"
+			},
+			"offsets": {
+				"from": 1294640,
+				"to": 1296000
+			},
+			"text": " to just survive"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:36,000",
+				"to": "00:21:38,700"
+			},
+			"offsets": {
+				"from": 1296000,
+				"to": 1298700
+			},
+			"text": " and make sure that they're in a perfect position."
+		},
+		{
+			"timestamps": {
+				"from": "00:21:39,080",
+				"to": "00:21:40,620"
+			},
+			"offsets": {
+				"from": 1299080,
+				"to": 1300620
+			},
+			"text": " And the last composition"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:40,620",
+				"to": "00:21:41,720"
+			},
+			"offsets": {
+				"from": 1300620,
+				"to": 1301720
+			},
+			"text": " that we're going to be looking at"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:41,720",
+				"to": "00:21:44,060"
+			},
+			"offsets": {
+				"from": 1301720,
+				"to": 1304060
+			},
+			"text": " is going to be taking a very different approach."
+		},
+		{
+			"timestamps": {
+				"from": "00:21:44,240",
+				"to": "00:21:45,120"
+			},
+			"offsets": {
+				"from": 1304240,
+				"to": 1305120
+			},
+			"text": " We're going to be kind of throwing"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:45,120",
+				"to": "00:21:47,760"
+			},
+			"offsets": {
+				"from": 1305120,
+				"to": 1307760
+			},
+			"text": " a lot of the rule book out here"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:47,760",
+				"to": "00:21:49,160"
+			},
+			"offsets": {
+				"from": 1307760,
+				"to": 1309160
+			},
+			"text": " now that we kind of understand it."
+		},
+		{
+			"timestamps": {
+				"from": "00:21:49,500",
+				"to": "00:21:50,500"
+			},
+			"offsets": {
+				"from": 1309500,
+				"to": 1310500
+			},
+			"text": " And we're going to be trying to create"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:50,500",
+				"to": "00:21:51,760"
+			},
+			"offsets": {
+				"from": 1310500,
+				"to": 1311760
+			},
+			"text": " something that is very different"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:51,760",
+				"to": "00:21:53,460"
+			},
+			"offsets": {
+				"from": 1311760,
+				"to": 1313460
+			},
+			"text": " and tries to form"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:53,460",
+				"to": "00:21:54,760"
+			},
+			"offsets": {
+				"from": 1313460,
+				"to": 1314760
+			},
+			"text": " a completely different play style."
+		},
+		{
+			"timestamps": {
+				"from": "00:21:54,760",
+				"to": "00:21:56,140"
+			},
+			"offsets": {
+				"from": 1314760,
+				"to": 1316140
+			},
+			"text": " This is going to be focused around"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:56,140",
+				"to": "00:21:57,520"
+			},
+			"offsets": {
+				"from": 1316140,
+				"to": 1317520
+			},
+			"text": " having one anchor,"
+		},
+		{
+			"timestamps": {
+				"from": "00:21:58,060",
+				"to": "00:22:00,180"
+			},
+			"offsets": {
+				"from": 1318060,
+				"to": 1320180
+			},
+			"text": " one sort of tank aggro,"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:00,460",
+				"to": "00:22:01,060"
+			},
+			"offsets": {
+				"from": 1320460,
+				"to": 1321060
+			},
+			"text": " and they're going to be trying"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:01,060",
+				"to": "00:22:02,260"
+			},
+			"offsets": {
+				"from": 1321060,
+				"to": 1322260
+			},
+			"text": " to apply a lot of pressure"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:02,260",
+				"to": "00:22:04,040"
+			},
+			"offsets": {
+				"from": 1322260,
+				"to": 1324040
+			},
+			"text": " while sustaining as much as they can."
+		},
+		{
+			"timestamps": {
+				"from": "00:22:04,160",
+				"to": "00:22:05,320"
+			},
+			"offsets": {
+				"from": 1324160,
+				"to": 1325320
+			},
+			"text": " So we have a loadout"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:05,320",
+				"to": "00:22:06,800"
+			},
+			"offsets": {
+				"from": 1325320,
+				"to": 1326800
+			},
+			"text": " that is fully about that,"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:07,000",
+				"to": "00:22:07,980"
+			},
+			"offsets": {
+				"from": 1327000,
+				"to": 1327980
+			},
+			"text": " while we have two lights"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:07,980",
+				"to": "00:22:08,600"
+			},
+			"offsets": {
+				"from": 1327980,
+				"to": 1328600
+			},
+			"text": " that are going to be"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:08,600",
+				"to": "00:22:10,300"
+			},
+			"offsets": {
+				"from": 1328600,
+				"to": 1330300
+			},
+			"text": " just taking the approach"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:10,300",
+				"to": "00:22:11,600"
+			},
+			"offsets": {
+				"from": 1330300,
+				"to": 1331600
+			},
+			"text": " of just harassing the enemies"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:11,600",
+				"to": "00:22:12,620"
+			},
+			"offsets": {
+				"from": 1331600,
+				"to": 1332620
+			},
+			"text": " as much as they can"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:12,620",
+				"to": "00:22:13,980"
+			},
+			"offsets": {
+				"from": 1332620,
+				"to": 1333980
+			},
+			"text": " and trying to find angles"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:13,980",
+				"to": "00:22:15,520"
+			},
+			"offsets": {
+				"from": 1333980,
+				"to": 1335520
+			},
+			"text": " where they can just melt targets."
+		},
+		{
+			"timestamps": {
+				"from": "00:22:15,660",
+				"to": "00:22:17,120"
+			},
+			"offsets": {
+				"from": 1335660,
+				"to": 1337120
+			},
+			"text": " You can get one pick early on."
+		},
+		{
+			"timestamps": {
+				"from": "00:22:17,460",
+				"to": "00:22:18,700"
+			},
+			"offsets": {
+				"from": 1337460,
+				"to": 1338700
+			},
+			"text": " This is going to be really easy"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:18,700",
+				"to": "00:22:19,580"
+			},
+			"offsets": {
+				"from": 1338700,
+				"to": 1339580
+			},
+			"text": " to follow up after"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:19,580",
+				"to": "00:22:21,020"
+			},
+			"offsets": {
+				"from": 1339580,
+				"to": 1341020
+			},
+			"text": " with the mobility that you have."
+		},
+		{
+			"timestamps": {
+				"from": "00:22:21,300",
+				"to": "00:22:22,820"
+			},
+			"offsets": {
+				"from": 1341300,
+				"to": 1342820
+			},
+			"text": " So let's first look at the Heavy here."
+		},
+		{
+			"timestamps": {
+				"from": "00:22:22,820",
+				"to": "00:22:23,740"
+			},
+			"offsets": {
+				"from": 1342820,
+				"to": 1343740
+			},
+			"text": " They are going to have"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:23,740",
+				"to": "00:22:25,540"
+			},
+			"offsets": {
+				"from": 1343740,
+				"to": 1345540
+			},
+			"text": " Mess Shield, M60, Lock Bolt,"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:25,740",
+				"to": "00:22:27,460"
+			},
+			"offsets": {
+				"from": 1345740,
+				"to": 1347460
+			},
+			"text": " Healing Emitter, and Dome Shield."
+		},
+		{
+			"timestamps": {
+				"from": "00:22:27,600",
+				"to": "00:22:28,120"
+			},
+			"offsets": {
+				"from": 1347600,
+				"to": 1348120
+			},
+			"text": " As you can see,"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:28,260",
+				"to": "00:22:29,740"
+			},
+			"offsets": {
+				"from": 1348260,
+				"to": 1349740
+			},
+			"text": " there is not a lot of aggression here."
+		},
+		{
+			"timestamps": {
+				"from": "00:22:29,840",
+				"to": "00:22:30,620"
+			},
+			"offsets": {
+				"from": 1349840,
+				"to": 1350620
+			},
+			"text": " This is extremely"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:30,620",
+				"to": "00:22:33,380"
+			},
+			"offsets": {
+				"from": 1350620,
+				"to": 1353380
+			},
+			"text": " sustain, bunker, defense,"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:33,640",
+				"to": "00:22:34,920"
+			},
+			"offsets": {
+				"from": 1353640,
+				"to": 1354920
+			},
+			"text": " frontline, kind of oriented."
+		},
+		{
+			"timestamps": {
+				"from": "00:22:35,160",
+				"to": "00:22:35,940"
+			},
+			"offsets": {
+				"from": 1355160,
+				"to": 1355940
+			},
+			"text": " They are a tank."
+		},
+		{
+			"timestamps": {
+				"from": "00:22:36,080",
+				"to": "00:22:38,360"
+			},
+			"offsets": {
+				"from": 1356080,
+				"to": 1358360
+			},
+			"text": " The Dome Shield provides tons of defense"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:38,360",
+				"to": "00:22:39,300"
+			},
+			"offsets": {
+				"from": 1358360,
+				"to": 1359300
+			},
+			"text": " along with the Mess Shield."
+		},
+		{
+			"timestamps": {
+				"from": "00:22:39,640",
+				"to": "00:22:40,320"
+			},
+			"offsets": {
+				"from": 1359640,
+				"to": 1360320
+			},
+			"text": " The Healing Emitter"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:40,320",
+				"to": "00:22:40,960"
+			},
+			"offsets": {
+				"from": 1360320,
+				"to": 1360960
+			},
+			"text": " is going to give them"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:40,960",
+				"to": "00:22:42,200"
+			},
+			"offsets": {
+				"from": 1360960,
+				"to": 1362200
+			},
+			"text": " tons of self-sustain."
+		},
+		{
+			"timestamps": {
+				"from": "00:22:42,580",
+				"to": "00:22:43,300"
+			},
+			"offsets": {
+				"from": 1362580,
+				"to": 1363300
+			},
+			"text": " And then the Lock Bolt"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:43,300",
+				"to": "00:22:44,080"
+			},
+			"offsets": {
+				"from": 1363300,
+				"to": 1364080
+			},
+			"text": " is going to allow them"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:44,080",
+				"to": "00:22:45,860"
+			},
+			"offsets": {
+				"from": 1364080,
+				"to": 1365860
+			},
+			"text": " to either chase or to disengage."
+		},
+		{
+			"timestamps": {
+				"from": "00:22:45,980",
+				"to": "00:22:47,260"
+			},
+			"offsets": {
+				"from": 1365980,
+				"to": 1367260
+			},
+			"text": " If they're getting engaged on,"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:47,300",
+				"to": "00:22:48,480"
+			},
+			"offsets": {
+				"from": 1367300,
+				"to": 1368480
+			},
+			"text": " they just quickly throw down"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:48,480",
+				"to": "00:22:48,920"
+			},
+			"offsets": {
+				"from": 1368480,
+				"to": 1368920
+			},
+			"text": " a Lock Bolt"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:48,920",
+				"to": "00:22:50,060"
+			},
+			"offsets": {
+				"from": 1368920,
+				"to": 1370060
+			},
+			"text": " and keep running back."
+		},
+		{
+			"timestamps": {
+				"from": "00:22:50,200",
+				"to": "00:22:51,160"
+			},
+			"offsets": {
+				"from": 1370200,
+				"to": 1371160
+			},
+			"text": " This is a lot about"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:51,160",
+				"to": "00:22:52,060"
+			},
+			"offsets": {
+				"from": 1371160,
+				"to": 1372060
+			},
+			"text": " just trying to survive"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:52,060",
+				"to": "00:22:53,160"
+			},
+			"offsets": {
+				"from": 1372060,
+				"to": 1373160
+			},
+			"text": " as long as you can."
+		},
+		{
+			"timestamps": {
+				"from": "00:22:53,600",
+				"to": "00:22:54,480"
+			},
+			"offsets": {
+				"from": 1373600,
+				"to": 1374480
+			},
+			"text": " The M60 means that"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:54,480",
+				"to": "00:22:55,040"
+			},
+			"offsets": {
+				"from": 1374480,
+				"to": 1375040
+			},
+			"text": " you're not going to have"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:55,040",
+				"to": "00:22:56,140"
+			},
+			"offsets": {
+				"from": 1375040,
+				"to": 1376140
+			},
+			"text": " to reload all the time."
+		},
+		{
+			"timestamps": {
+				"from": "00:22:56,580",
+				"to": "00:22:57,340"
+			},
+			"offsets": {
+				"from": 1376580,
+				"to": 1377340
+			},
+			"text": " You can just focus"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:57,340",
+				"to": "00:22:58,540"
+			},
+			"offsets": {
+				"from": 1377340,
+				"to": 1378540
+			},
+			"text": " on trying to sustain"
+		},
+		{
+			"timestamps": {
+				"from": "00:22:58,540",
+				"to": "00:23:00,080"
+			},
+			"offsets": {
+				"from": 1378540,
+				"to": 1380080
+			},
+			"text": " and just harass from afar."
+		},
+		{
+			"timestamps": {
+				"from": "00:23:00,280",
+				"to": "00:23:01,500"
+			},
+			"offsets": {
+				"from": 1380280,
+				"to": 1381500
+			},
+			"text": " If enemies are holding"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:01,500",
+				"to": "00:23:02,260"
+			},
+			"offsets": {
+				"from": 1381500,
+				"to": 1382260
+			},
+			"text": " up their shield,"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:02,620",
+				"to": "00:23:04,120"
+			},
+			"offsets": {
+				"from": 1382620,
+				"to": 1384120
+			},
+			"text": " then you can just continuously"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:04,120",
+				"to": "00:23:06,060"
+			},
+			"offsets": {
+				"from": 1384120,
+				"to": 1386060
+			},
+			"text": " spray all your bullets"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:06,060",
+				"to": "00:23:06,720"
+			},
+			"offsets": {
+				"from": 1386060,
+				"to": 1386720
+			},
+			"text": " with the M60"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:06,720",
+				"to": "00:23:07,960"
+			},
+			"offsets": {
+				"from": 1386720,
+				"to": 1387960
+			},
+			"text": " and draw as much attention"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:07,960",
+				"to": "00:23:08,920"
+			},
+			"offsets": {
+				"from": 1387960,
+				"to": 1388920
+			},
+			"text": " to you as you can"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:08,920",
+				"to": "00:23:09,920"
+			},
+			"offsets": {
+				"from": 1388920,
+				"to": 1389920
+			},
+			"text": " so that your two lights"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:09,920",
+				"to": "00:23:10,680"
+			},
+			"offsets": {
+				"from": 1389920,
+				"to": 1390680
+			},
+			"text": " can do their job."
+		},
+		{
+			"timestamps": {
+				"from": "00:23:11,120",
+				"to": "00:23:11,360"
+			},
+			"offsets": {
+				"from": 1391120,
+				"to": 1391360
+			},
+			"text": " Next,"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:11,980",
+				"to": "00:23:13,800"
+			},
+			"offsets": {
+				"from": 1391980,
+				"to": 1393800
+			},
+			"text": " we have an XP build."
+		},
+		{
+			"timestamps": {
+				"from": "00:23:14,040",
+				"to": "00:23:14,800"
+			},
+			"offsets": {
+				"from": 1394040,
+				"to": 1394800
+			},
+			"text": " So obviously,"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:14,900",
+				"to": "00:23:16,040"
+			},
+			"offsets": {
+				"from": 1394900,
+				"to": 1396040
+			},
+			"text": " you can probably switch up"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:16,040",
+				"to": "00:23:16,900"
+			},
+			"offsets": {
+				"from": 1396040,
+				"to": 1396900
+			},
+			"text": " this weapon to what you want,"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:16,940",
+				"to": "00:23:17,540"
+			},
+			"offsets": {
+				"from": 1396940,
+				"to": 1397540
+			},
+			"text": " but I just wanted to"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:17,540",
+				"to": "00:23:18,780"
+			},
+			"offsets": {
+				"from": 1397540,
+				"to": 1398780
+			},
+			"text": " explore some new ideas here."
+		},
+		{
+			"timestamps": {
+				"from": "00:23:18,780",
+				"to": "00:23:20,300"
+			},
+			"offsets": {
+				"from": 1398780,
+				"to": 1400300
+			},
+			"text": " But we have a cloaking device,"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:20,460",
+				"to": "00:23:20,740"
+			},
+			"offsets": {
+				"from": 1400460,
+				"to": 1400740
+			},
+			"text": " XP,"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:20,920",
+				"to": "00:23:21,380"
+			},
+			"offsets": {
+				"from": 1400920,
+				"to": 1401380
+			},
+			"text": " Breach Charge,"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:21,500",
+				"to": "00:23:21,720"
+			},
+			"offsets": {
+				"from": 1401500,
+				"to": 1401720
+			},
+			"text": " Gateway,"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:21,980",
+				"to": "00:23:22,740"
+			},
+			"offsets": {
+				"from": 1401980,
+				"to": 1402740
+			},
+			"text": " and Glitch Grenade."
+		},
+		{
+			"timestamps": {
+				"from": "00:23:23,080",
+				"to": "00:23:24,460"
+			},
+			"offsets": {
+				"from": 1403080,
+				"to": 1404460
+			},
+			"text": " So the idea here"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:24,460",
+				"to": "00:23:25,460"
+			},
+			"offsets": {
+				"from": 1404460,
+				"to": 1405460
+			},
+			"text": " is that the Breach Charge"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:25,460",
+				"to": "00:23:26,240"
+			},
+			"offsets": {
+				"from": 1405460,
+				"to": 1406240
+			},
+			"text": " is going to provide us"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:26,240",
+				"to": "00:23:26,940"
+			},
+			"offsets": {
+				"from": 1406240,
+				"to": 1406940
+			},
+			"text": " with some stalls"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:26,940",
+				"to": "00:23:27,760"
+			},
+			"offsets": {
+				"from": 1406940,
+				"to": 1407760
+			},
+			"text": " since the Heavy"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:27,760",
+				"to": "00:23:29,100"
+			},
+			"offsets": {
+				"from": 1407760,
+				"to": 1409100
+			},
+			"text": " is going full sustain"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:29,100",
+				"to": "00:23:30,200"
+			},
+			"offsets": {
+				"from": 1409100,
+				"to": 1410200
+			},
+			"text": " and full tank here."
+		},
+		{
+			"timestamps": {
+				"from": "00:23:30,460",
+				"to": "00:23:31,200"
+			},
+			"offsets": {
+				"from": 1410460,
+				"to": 1411200
+			},
+			"text": " And the cloaking device"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:31,200",
+				"to": "00:23:31,860"
+			},
+			"offsets": {
+				"from": 1411200,
+				"to": 1411860
+			},
+			"text": " is going to allow them"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:31,860",
+				"to": "00:23:33,100"
+			},
+			"offsets": {
+				"from": 1411860,
+				"to": 1413100
+			},
+			"text": " to get into whatever position"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:33,100",
+				"to": "00:23:33,740"
+			},
+			"offsets": {
+				"from": 1413100,
+				"to": 1413740
+			},
+			"text": " that they want,"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:33,820",
+				"to": "00:23:34,640"
+			},
+			"offsets": {
+				"from": 1413820,
+				"to": 1414640
+			},
+			"text": " try to be as sneaky"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:34,640",
+				"to": "00:23:36,000"
+			},
+			"offsets": {
+				"from": 1414640,
+				"to": 1416000
+			},
+			"text": " and stealthy as they can."
+		},
+		{
+			"timestamps": {
+				"from": "00:23:36,360",
+				"to": "00:23:37,200"
+			},
+			"offsets": {
+				"from": 1416360,
+				"to": 1417200
+			},
+			"text": " And if a lot of attention"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:37,200",
+				"to": "00:23:37,960"
+			},
+			"offsets": {
+				"from": 1417200,
+				"to": 1417960
+			},
+			"text": " is on the Heavy,"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:38,120",
+				"to": "00:23:38,780"
+			},
+			"offsets": {
+				"from": 1418120,
+				"to": 1418780
+			},
+			"text": " then this sneaking"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:38,780",
+				"to": "00:23:39,940"
+			},
+			"offsets": {
+				"from": 1418780,
+				"to": 1419940
+			},
+			"text": " is going to be even easier."
+		},
+		{
+			"timestamps": {
+				"from": "00:23:40,360",
+				"to": "00:23:40,700"
+			},
+			"offsets": {
+				"from": 1420360,
+				"to": 1420700
+			},
+			"text": " The Gateway"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:40,700",
+				"to": "00:23:41,780"
+			},
+			"offsets": {
+				"from": 1420700,
+				"to": 1421780
+			},
+			"text": " is going to be really important"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:41,780",
+				"to": "00:23:42,980"
+			},
+			"offsets": {
+				"from": 1421780,
+				"to": 1422980
+			},
+			"text": " if you need to get out of there"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:42,980",
+				"to": "00:23:43,660"
+			},
+			"offsets": {
+				"from": 1422980,
+				"to": 1423660
+			},
+			"text": " if you get caught"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:43,660",
+				"to": "00:23:44,560"
+			},
+			"offsets": {
+				"from": 1423660,
+				"to": 1424560
+			},
+			"text": " since you do have"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:44,560",
+				"to": "00:23:45,120"
+			},
+			"offsets": {
+				"from": 1424560,
+				"to": 1425120
+			},
+			"text": " cloaking device."
+		},
+		{
+			"timestamps": {
+				"from": "00:23:45,360",
+				"to": "00:23:45,880"
+			},
+			"offsets": {
+				"from": 1425360,
+				"to": 1425880
+			},
+			"text": " That's going to become"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:45,880",
+				"to": "00:23:46,500"
+			},
+			"offsets": {
+				"from": 1425880,
+				"to": 1426500
+			},
+			"text": " really important."
+		},
+		{
+			"timestamps": {
+				"from": "00:23:46,740",
+				"to": "00:23:47,500"
+			},
+			"offsets": {
+				"from": 1426740,
+				"to": 1427500
+			},
+			"text": " And since you have a Heavy,"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:47,500",
+				"to": "00:23:48,340"
+			},
+			"offsets": {
+				"from": 1427500,
+				"to": 1428340
+			},
+			"text": " you need to get them around."
+		},
+		{
+			"timestamps": {
+				"from": "00:23:49,100",
+				"to": "00:23:49,800"
+			},
+			"offsets": {
+				"from": 1429100,
+				"to": 1429800
+			},
+			"text": " The Glitch Grenade,"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:49,880",
+				"to": "00:23:50,860"
+			},
+			"offsets": {
+				"from": 1429880,
+				"to": 1430860
+			},
+			"text": " if you get a really good flank"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:50,860",
+				"to": "00:23:51,360"
+			},
+			"offsets": {
+				"from": 1430860,
+				"to": 1431360
+			},
+			"text": " and you can throw"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:51,360",
+				"to": "00:23:52,040"
+			},
+			"offsets": {
+				"from": 1431360,
+				"to": 1432040
+			},
+			"text": " this Glitch Grenade"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:52,040",
+				"to": "00:23:52,660"
+			},
+			"offsets": {
+				"from": 1432040,
+				"to": 1432660
+			},
+			"text": " at the enemies,"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:53,060",
+				"to": "00:23:54,360"
+			},
+			"offsets": {
+				"from": 1433060,
+				"to": 1434360
+			},
+			"text": " this can really just turn"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:54,360",
+				"to": "00:23:55,280"
+			},
+			"offsets": {
+				"from": 1434360,
+				"to": 1435280
+			},
+			"text": " fight in your favor."
+		},
+		{
+			"timestamps": {
+				"from": "00:23:55,400",
+				"to": "00:23:56,120"
+			},
+			"offsets": {
+				"from": 1435400,
+				"to": 1436120
+			},
+			"text": " So it's really important"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:56,120",
+				"to": "00:23:56,980"
+			},
+			"offsets": {
+				"from": 1436120,
+				"to": 1436980
+			},
+			"text": " to bring this to the table."
+		},
+		{
+			"timestamps": {
+				"from": "00:23:57,520",
+				"to": "00:23:58,360"
+			},
+			"offsets": {
+				"from": 1437520,
+				"to": 1438360
+			},
+			"text": " Then we have"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:58,360",
+				"to": "00:23:59,240"
+			},
+			"offsets": {
+				"from": 1438360,
+				"to": 1439240
+			},
+			"text": " the second Light,"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:59,340",
+				"to": "00:23:59,880"
+			},
+			"offsets": {
+				"from": 1439340,
+				"to": 1439880
+			},
+			"text": " which is going to be"
+		},
+		{
+			"timestamps": {
+				"from": "00:23:59,880",
+				"to": "00:24:00,880"
+			},
+			"offsets": {
+				"from": 1439880,
+				"to": 1440880
+			},
+			"text": " Evasive Dash,"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:01,220",
+				"to": "00:24:02,000"
+			},
+			"offsets": {
+				"from": 1441220,
+				"to": 1442000
+			},
+			"text": " the Double Barrel,"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:02,320",
+				"to": "00:24:03,120"
+			},
+			"offsets": {
+				"from": 1442320,
+				"to": 1443120
+			},
+			"text": " H-Plus Infuser,"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:03,260",
+				"to": "00:24:03,480"
+			},
+			"offsets": {
+				"from": 1443260,
+				"to": 1443480
+			},
+			"text": " Gateway,"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:03,700",
+				"to": "00:24:04,280"
+			},
+			"offsets": {
+				"from": 1443700,
+				"to": 1444280
+			},
+			"text": " and Vantage Bomb."
+		},
+		{
+			"timestamps": {
+				"from": "00:24:04,640",
+				"to": "00:24:05,440"
+			},
+			"offsets": {
+				"from": 1444640,
+				"to": 1445440
+			},
+			"text": " So this is going to"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:05,440",
+				"to": "00:24:06,780"
+			},
+			"offsets": {
+				"from": 1445440,
+				"to": 1446780
+			},
+			"text": " essentially be the support"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:06,780",
+				"to": "00:24:07,440"
+			},
+			"offsets": {
+				"from": 1446780,
+				"to": 1447440
+			},
+			"text": " for the Heavy."
+		},
+		{
+			"timestamps": {
+				"from": "00:24:07,580",
+				"to": "00:24:08,280"
+			},
+			"offsets": {
+				"from": 1447580,
+				"to": 1448280
+			},
+			"text": " So you're going to, again,"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:08,640",
+				"to": "00:24:09,840"
+			},
+			"offsets": {
+				"from": 1448640,
+				"to": 1449840
+			},
+			"text": " help sustain this Heavy."
+		},
+		{
+			"timestamps": {
+				"from": "00:24:09,960",
+				"to": "00:24:11,140"
+			},
+			"offsets": {
+				"from": 1449960,
+				"to": 1451140
+			},
+			"text": " They have tons of sustain"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:11,140",
+				"to": "00:24:11,680"
+			},
+			"offsets": {
+				"from": 1451140,
+				"to": 1451680
+			},
+			"text": " on their own"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:11,680",
+				"to": "00:24:12,660"
+			},
+			"offsets": {
+				"from": 1451680,
+				"to": 1452660
+			},
+			"text": " that you're going to be"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:12,660",
+				"to": "00:24:13,600"
+			},
+			"offsets": {
+				"from": 1452660,
+				"to": 1453600
+			},
+			"text": " providing even more"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:13,600",
+				"to": "00:24:14,700"
+			},
+			"offsets": {
+				"from": 1453600,
+				"to": 1454700
+			},
+			"text": " because it's really important"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:14,700",
+				"to": "00:24:15,300"
+			},
+			"offsets": {
+				"from": 1454700,
+				"to": 1455300
+			},
+			"text": " that your Heavy"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:15,300",
+				"to": "00:24:16,180"
+			},
+			"offsets": {
+				"from": 1455300,
+				"to": 1456180
+			},
+			"text": " stays alive"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:16,180",
+				"to": "00:24:17,240"
+			},
+			"offsets": {
+				"from": 1456180,
+				"to": 1457240
+			},
+			"text": " so that you"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:17,240",
+				"to": "00:24:17,840"
+			},
+			"offsets": {
+				"from": 1457240,
+				"to": 1457840
+			},
+			"text": " and the other Light"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:17,840",
+				"to": "00:24:18,660"
+			},
+			"offsets": {
+				"from": 1457840,
+				"to": 1458660
+			},
+			"text": " can do your job."
+		},
+		{
+			"timestamps": {
+				"from": "00:24:18,880",
+				"to": "00:24:19,660"
+			},
+			"offsets": {
+				"from": 1458880,
+				"to": 1459660
+			},
+			"text": " The Double Barrel"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:19,660",
+				"to": "00:24:20,840"
+			},
+			"offsets": {
+				"from": 1459660,
+				"to": 1460840
+			},
+			"text": " plus the Evasive Dash"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:20,840",
+				"to": "00:24:21,620"
+			},
+			"offsets": {
+				"from": 1460840,
+				"to": 1461620
+			},
+			"text": " means that we quickly"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:21,620",
+				"to": "00:24:22,360"
+			},
+			"offsets": {
+				"from": 1461620,
+				"to": 1462360
+			},
+			"text": " get in there,"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:22,720",
+				"to": "00:24:23,480"
+			},
+			"offsets": {
+				"from": 1462720,
+				"to": 1463480
+			},
+			"text": " deal some damage,"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:23,560",
+				"to": "00:24:24,020"
+			},
+			"offsets": {
+				"from": 1463560,
+				"to": 1464020
+			},
+			"text": " and get out."
+		},
+		{
+			"timestamps": {
+				"from": "00:24:24,360",
+				"to": "00:24:25,420"
+			},
+			"offsets": {
+				"from": 1464360,
+				"to": 1465420
+			},
+			"text": " This can also be replaced"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:25,420",
+				"to": "00:24:26,600"
+			},
+			"offsets": {
+				"from": 1465420,
+				"to": 1466600
+			},
+			"text": " with something like a sword"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:26,600",
+				"to": "00:24:27,280"
+			},
+			"offsets": {
+				"from": 1466600,
+				"to": 1467280
+			},
+			"text": " if you wanted to go"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:27,280",
+				"to": "00:24:27,920"
+			},
+			"offsets": {
+				"from": 1467280,
+				"to": 1467920
+			},
+			"text": " a sword route"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:27,920",
+				"to": "00:24:29,360"
+			},
+			"offsets": {
+				"from": 1467920,
+				"to": 1469360
+			},
+			"text": " or maybe even a dagger"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:29,360",
+				"to": "00:24:30,260"
+			},
+			"offsets": {
+				"from": 1469360,
+				"to": 1470260
+			},
+			"text": " if you're feeling"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:30,260",
+				"to": "00:24:31,080"
+			},
+			"offsets": {
+				"from": 1470260,
+				"to": 1471080
+			},
+			"text": " a little bit crazy."
+		},
+		{
+			"timestamps": {
+				"from": "00:24:31,340",
+				"to": "00:24:32,680"
+			},
+			"offsets": {
+				"from": 1471340,
+				"to": 1472680
+			},
+			"text": " But if they are on your Heavy"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:32,680",
+				"to": "00:24:33,120"
+			},
+			"offsets": {
+				"from": 1472680,
+				"to": 1473120
+			},
+			"text": " and they're trying"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:33,120",
+				"to": "00:24:34,220"
+			},
+			"offsets": {
+				"from": 1473120,
+				"to": 1474220
+			},
+			"text": " to kill them,"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:34,360",
+				"to": "00:24:34,980"
+			},
+			"offsets": {
+				"from": 1474360,
+				"to": 1474980
+			},
+			"text": " you should be playing"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:34,980",
+				"to": "00:24:35,520"
+			},
+			"offsets": {
+				"from": 1474980,
+				"to": 1475520
+			},
+			"text": " close by."
+		},
+		{
+			"timestamps": {
+				"from": "00:24:35,620",
+				"to": "00:24:36,480"
+			},
+			"offsets": {
+				"from": 1475620,
+				"to": 1476480
+			},
+			"text": " You quickly dash in,"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:36,600",
+				"to": "00:24:37,220"
+			},
+			"offsets": {
+				"from": 1476600,
+				"to": 1477220
+			},
+			"text": " do some damage,"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:37,300",
+				"to": "00:24:38,160"
+			},
+			"offsets": {
+				"from": 1477300,
+				"to": 1478160
+			},
+			"text": " and then you get out."
+		},
+		{
+			"timestamps": {
+				"from": "00:24:38,380",
+				"to": "00:24:39,400"
+			},
+			"offsets": {
+				"from": 1478380,
+				"to": 1479400
+			},
+			"text": " You also have the Vantage Bomb"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:39,400",
+				"to": "00:24:40,780"
+			},
+			"offsets": {
+				"from": 1479400,
+				"to": 1480780
+			},
+			"text": " for different types of engages"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:40,780",
+				"to": "00:24:41,640"
+			},
+			"offsets": {
+				"from": 1480780,
+				"to": 1481640
+			},
+			"text": " if you didn't want to use"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:41,640",
+				"to": "00:24:42,340"
+			},
+			"offsets": {
+				"from": 1481640,
+				"to": 1482340
+			},
+			"text": " your Evasive Dash"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:42,340",
+				"to": "00:24:42,900"
+			},
+			"offsets": {
+				"from": 1482340,
+				"to": 1482900
+			},
+			"text": " for the engage"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:42,900",
+				"to": "00:24:44,380"
+			},
+			"offsets": {
+				"from": 1482900,
+				"to": 1484380
+			},
+			"text": " or if you need to help"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:44,380",
+				"to": "00:24:45,560"
+			},
+			"offsets": {
+				"from": 1484380,
+				"to": 1485560
+			},
+			"text": " your Heavy get across."
+		},
+		{
+			"timestamps": {
+				"from": "00:24:45,680",
+				"to": "00:24:46,740"
+			},
+			"offsets": {
+				"from": 1485680,
+				"to": 1486740
+			},
+			"text": " Since you have a Light"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:46,740",
+				"to": "00:24:47,520"
+			},
+			"offsets": {
+				"from": 1486740,
+				"to": 1487520
+			},
+			"text": " with Cloaking Device,"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:47,960",
+				"to": "00:24:48,680"
+			},
+			"offsets": {
+				"from": 1487960,
+				"to": 1488680
+			},
+			"text": " they can kind of play"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:48,680",
+				"to": "00:24:49,280"
+			},
+			"offsets": {
+				"from": 1488680,
+				"to": 1489280
+			},
+			"text": " a little bit more"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:49,280",
+				"to": "00:24:49,880"
+			},
+			"offsets": {
+				"from": 1489280,
+				"to": 1489880
+			},
+			"text": " on their own."
+		},
+		{
+			"timestamps": {
+				"from": "00:24:50,000",
+				"to": "00:24:50,600"
+			},
+			"offsets": {
+				"from": 1490000,
+				"to": 1490600
+			},
+			"text": " They're meant to be"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:50,600",
+				"to": "00:24:51,160"
+			},
+			"offsets": {
+				"from": 1490600,
+				"to": 1491160
+			},
+			"text": " kind of split,"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:51,620",
+				"to": "00:24:53,020"
+			},
+			"offsets": {
+				"from": 1491620,
+				"to": 1493020
+			},
+			"text": " but the Evasive Dash"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:53,020",
+				"to": "00:24:53,800"
+			},
+			"offsets": {
+				"from": 1493020,
+				"to": 1493800
+			},
+			"text": " and the Mesh player"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:53,800",
+				"to": "00:24:54,840"
+			},
+			"offsets": {
+				"from": 1493800,
+				"to": 1494840
+			},
+			"text": " should be playing together."
+		},
+		{
+			"timestamps": {
+				"from": "00:24:55,200",
+				"to": "00:24:56,300"
+			},
+			"offsets": {
+				"from": 1495200,
+				"to": 1496300
+			},
+			"text": " So if you need to traverse"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:56,300",
+				"to": "00:24:57,260"
+			},
+			"offsets": {
+				"from": 1496300,
+				"to": 1497260
+			},
+			"text": " something like Skyway,"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:57,380",
+				"to": "00:24:57,960"
+			},
+			"offsets": {
+				"from": 1497380,
+				"to": 1497960
+			},
+			"text": " then boom,"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:58,040",
+				"to": "00:24:58,600"
+			},
+			"offsets": {
+				"from": 1498040,
+				"to": 1498600
+			},
+			"text": " you can just throw"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:58,600",
+				"to": "00:24:59,500"
+			},
+			"offsets": {
+				"from": 1498600,
+				"to": 1499500
+			},
+			"text": " your Vantage Bomb down"
+		},
+		{
+			"timestamps": {
+				"from": "00:24:59,500",
+				"to": "00:25:00,680"
+			},
+			"offsets": {
+				"from": 1499500,
+				"to": 1500680
+			},
+			"text": " and you guys have"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:00,680",
+				"to": "00:25:02,740"
+			},
+			"offsets": {
+				"from": 1500680,
+				"to": 1502740
+			},
+			"text": " some form of stealthiness"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:02,740",
+				"to": "00:25:04,900"
+			},
+			"offsets": {
+				"from": 1502740,
+				"to": 1504900
+			},
+			"text": " to traverse that big gap."
+		},
+		{
+			"timestamps": {
+				"from": "00:25:05,160",
+				"to": "00:25:05,440"
+			},
+			"offsets": {
+				"from": 1505160,
+				"to": 1505440
+			},
+			"text": " And again,"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:05,520",
+				"to": "00:25:06,600"
+			},
+			"offsets": {
+				"from": 1505520,
+				"to": 1506600
+			},
+			"text": " the gateway is"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:06,600",
+				"to": "00:25:07,540"
+			},
+			"offsets": {
+				"from": 1506600,
+				"to": 1507540
+			},
+			"text": " because you need"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:07,540",
+				"to": "00:25:08,380"
+			},
+			"offsets": {
+				"from": 1507540,
+				"to": 1508380
+			},
+			"text": " extra mobility"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:08,380",
+				"to": "00:25:09,920"
+			},
+			"offsets": {
+				"from": 1508380,
+				"to": 1509920
+			},
+			"text": " with this type of team comp"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:09,920",
+				"to": "00:25:10,460"
+			},
+			"offsets": {
+				"from": 1509920,
+				"to": 1510460
+			},
+			"text": " since you don't have"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:10,460",
+				"to": "00:25:11,040"
+			},
+			"offsets": {
+				"from": 1510460,
+				"to": 1511040
+			},
+			"text": " a jump pad."
+		},
+		{
+			"timestamps": {
+				"from": "00:25:11,300",
+				"to": "00:25:12,200"
+			},
+			"offsets": {
+				"from": 1511300,
+				"to": 1512200
+			},
+			"text": " This can also sort of"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:12,200",
+				"to": "00:25:13,340"
+			},
+			"offsets": {
+				"from": 1512200,
+				"to": 1513340
+			},
+			"text": " act as a jump pad"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:13,340",
+				"to": "00:25:14,060"
+			},
+			"offsets": {
+				"from": 1513340,
+				"to": 1514060
+			},
+			"text": " if you want to throw"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:14,060",
+				"to": "00:25:15,240"
+			},
+			"offsets": {
+				"from": 1514060,
+				"to": 1515240
+			},
+			"text": " your Heavy into the fight."
+		},
+		{
+			"timestamps": {
+				"from": "00:25:15,340",
+				"to": "00:25:15,720"
+			},
+			"offsets": {
+				"from": 1515340,
+				"to": 1515720
+			},
+			"text": " You just throw"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:15,720",
+				"to": "00:25:16,580"
+			},
+			"offsets": {
+				"from": 1515720,
+				"to": 1516580
+			},
+			"text": " the gateway above them."
+		},
+		{
+			"timestamps": {
+				"from": "00:25:17,140",
+				"to": "00:25:18,080"
+			},
+			"offsets": {
+				"from": 1517140,
+				"to": 1518080
+			},
+			"text": " And if you use"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:18,080",
+				"to": "00:25:18,600"
+			},
+			"offsets": {
+				"from": 1518080,
+				"to": 1518600
+			},
+			"text": " your Vantage Bomb"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:18,600",
+				"to": "00:25:19,240"
+			},
+			"offsets": {
+				"from": 1518600,
+				"to": 1519240
+			},
+			"text": " when going through"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:19,240",
+				"to": "00:25:19,720"
+			},
+			"offsets": {
+				"from": 1519240,
+				"to": 1519720
+			},
+			"text": " that gateway,"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:19,840",
+				"to": "00:25:20,400"
+			},
+			"offsets": {
+				"from": 1519840,
+				"to": 1520400
+			},
+			"text": " then you can just"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:20,400",
+				"to": "00:25:21,280"
+			},
+			"offsets": {
+				"from": 1520400,
+				"to": 1521280
+			},
+			"text": " sort of drop down"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:21,280",
+				"to": "00:25:21,840"
+			},
+			"offsets": {
+				"from": 1521280,
+				"to": 1521840
+			},
+			"text": " on somebody"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:21,840",
+				"to": "00:25:23,040"
+			},
+			"offsets": {
+				"from": 1521840,
+				"to": 1523040
+			},
+			"text": " with a double barrel"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:23,040",
+				"to": "00:25:24,120"
+			},
+			"offsets": {
+				"from": 1523040,
+				"to": 1524120
+			},
+			"text": " and potentially get a pick."
+		},
+		{
+			"timestamps": {
+				"from": "00:25:24,620",
+				"to": "00:25:25,300"
+			},
+			"offsets": {
+				"from": 1524620,
+				"to": 1525300
+			},
+			"text": " So it's really important"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:25,300",
+				"to": "00:25:25,800"
+			},
+			"offsets": {
+				"from": 1525300,
+				"to": 1525800
+			},
+			"text": " that you're basically"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:25,800",
+				"to": "00:25:26,600"
+			},
+			"offsets": {
+				"from": 1525800,
+				"to": 1526600
+			},
+			"text": " just playing behind"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:26,600",
+				"to": "00:25:27,020"
+			},
+			"offsets": {
+				"from": 1526600,
+				"to": 1527020
+			},
+			"text": " your Heavy,"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:27,140",
+				"to": "00:25:27,760"
+			},
+			"offsets": {
+				"from": 1527140,
+				"to": 1527760
+			},
+			"text": " keeping them alive"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:27,760",
+				"to": "00:25:28,540"
+			},
+			"offsets": {
+				"from": 1527760,
+				"to": 1528540
+			},
+			"text": " and then engaging"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:28,540",
+				"to": "00:25:29,740"
+			},
+			"offsets": {
+				"from": 1528540,
+				"to": 1529740
+			},
+			"text": " whenever they have"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:29,740",
+				"to": "00:25:30,200"
+			},
+			"offsets": {
+				"from": 1529740,
+				"to": 1530200
+			},
+			"text": " the aggro."
+		},
+		{
+			"timestamps": {
+				"from": "00:25:30,480",
+				"to": "00:25:31,680"
+			},
+			"offsets": {
+				"from": 1530480,
+				"to": 1531680
+			},
+			"text": " So I highly encourage"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:31,680",
+				"to": "00:25:32,260"
+			},
+			"offsets": {
+				"from": 1531680,
+				"to": 1532260
+			},
+			"text": " all of you guys"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:32,260",
+				"to": "00:25:32,980"
+			},
+			"offsets": {
+				"from": 1532260,
+				"to": 1532980
+			},
+			"text": " to get out there"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:32,980",
+				"to": "00:25:33,940"
+			},
+			"offsets": {
+				"from": 1532980,
+				"to": 1533940
+			},
+			"text": " and try out"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:33,940",
+				"to": "00:25:34,860"
+			},
+			"offsets": {
+				"from": 1533940,
+				"to": 1534860
+			},
+			"text": " some different combinations."
+		},
+		{
+			"timestamps": {
+				"from": "00:25:35,140",
+				"to": "00:25:35,900"
+			},
+			"offsets": {
+				"from": 1535140,
+				"to": 1535900
+			},
+			"text": " You don't have to stick"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:35,900",
+				"to": "00:25:36,740"
+			},
+			"offsets": {
+				"from": 1535900,
+				"to": 1536740
+			},
+			"text": " to the same thing,"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:36,840",
+				"to": "00:25:37,300"
+			},
+			"offsets": {
+				"from": 1536840,
+				"to": 1537300
+			},
+			"text": " the same meta"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:37,300",
+				"to": "00:25:38,160"
+			},
+			"offsets": {
+				"from": 1537300,
+				"to": 1538160
+			},
+			"text": " that everybody's running."
+		},
+		{
+			"timestamps": {
+				"from": "00:25:38,640",
+				"to": "00:25:39,920"
+			},
+			"offsets": {
+				"from": 1538640,
+				"to": 1539920
+			},
+			"text": " Try and approach"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:39,920",
+				"to": "00:25:40,880"
+			},
+			"offsets": {
+				"from": 1539920,
+				"to": 1540880
+			},
+			"text": " the game in a different way"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:40,880",
+				"to": "00:25:41,720"
+			},
+			"offsets": {
+				"from": 1540880,
+				"to": 1541720
+			},
+			"text": " and you'll be surprised"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:41,720",
+				"to": "00:25:42,840"
+			},
+			"offsets": {
+				"from": 1541720,
+				"to": 1542840
+			},
+			"text": " at how successful"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:42,840",
+				"to": "00:25:43,640"
+			},
+			"offsets": {
+				"from": 1542840,
+				"to": 1543640
+			},
+			"text": " some of these things"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:43,640",
+				"to": "00:25:44,600"
+			},
+			"offsets": {
+				"from": 1543640,
+				"to": 1544600
+			},
+			"text": " can be when you're"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:44,600",
+				"to": "00:25:45,140"
+			},
+			"offsets": {
+				"from": 1544600,
+				"to": 1545140
+			},
+			"text": " being creative."
+		},
+		{
+			"timestamps": {
+				"from": "00:25:45,500",
+				"to": "00:25:46,140"
+			},
+			"offsets": {
+				"from": 1545500,
+				"to": 1546140
+			},
+			"text": " Subscribe if you're"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:46,140",
+				"to": "00:25:46,820"
+			},
+			"offsets": {
+				"from": 1546140,
+				"to": 1546820
+			},
+			"text": " not already."
+		},
+		{
+			"timestamps": {
+				"from": "00:25:47,480",
+				"to": "00:25:48,180"
+			},
+			"offsets": {
+				"from": 1547480,
+				"to": 1548180
+			},
+			"text": " Come check me out"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:48,180",
+				"to": "00:25:49,020"
+			},
+			"offsets": {
+				"from": 1548180,
+				"to": 1549020
+			},
+			"text": " live on Twitch."
+		},
+		{
+			"timestamps": {
+				"from": "00:25:49,140",
+				"to": "00:25:49,700"
+			},
+			"offsets": {
+				"from": 1549140,
+				"to": 1549700
+			},
+			"text": " I try to stream"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:49,700",
+				"to": "00:25:50,420"
+			},
+			"offsets": {
+				"from": 1549700,
+				"to": 1550420
+			},
+			"text": " every day of the week."
+		},
+		{
+			"timestamps": {
+				"from": "00:25:50,700",
+				"to": "00:25:51,360"
+			},
+			"offsets": {
+				"from": 1550700,
+				"to": 1551360
+			},
+			"text": " Now get out there,"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:51,480",
+				"to": "00:25:52,140"
+			},
+			"offsets": {
+				"from": 1551480,
+				"to": 1552140
+			},
+			"text": " form whatever team"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:52,140",
+				"to": "00:25:53,160"
+			},
+			"offsets": {
+				"from": 1552140,
+				"to": 1553160
+			},
+			"text": " composition you want"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:53,160",
+				"to": "00:25:53,840"
+			},
+			"offsets": {
+				"from": 1553160,
+				"to": 1553840
+			},
+			"text": " to have fun with"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:53,840",
+				"to": "00:25:54,540"
+			},
+			"offsets": {
+				"from": 1553840,
+				"to": 1554540
+			},
+			"text": " and I will see you"
+		},
+		{
+			"timestamps": {
+				"from": "00:25:54,540",
+				"to": "00:25:55,460"
+			},
+			"offsets": {
+				"from": 1554540,
+				"to": 1555460
+			},
+			"text": " in the finals."
+		},
+		{
+			"timestamps": {
+				"from": "00:25:55,460",
+				"to": "00:26:23,360"
+			},
+			"offsets": {
+				"from": 1555460,
+				"to": 1583360
+			},
+			"text": " I'm going down there."
+		},
+		{
+			"timestamps": {
+				"from": "00:26:23,360",
+				"to": "00:26:42,720"
+			},
+			"offsets": {
+				"from": 1583360,
+				"to": 1602720
+			},
+			"text": " Oh no,"
+		},
+		{
+			"timestamps": {
+				"from": "00:26:42,820",
+				"to": "00:26:44,120"
+			},
+			"offsets": {
+				"from": 1602820,
+				"to": 1604120
+			},
+			"text": " not the evil bridge strat."
+		},
+		{
+			"timestamps": {
+				"from": "00:26:44,680",
+				"to": "00:26:45,700"
+			},
+			"offsets": {
+				"from": 1604680,
+				"to": 1605700
+			},
+			"text": " You know it."
+		},
+		{
+			"timestamps": {
+				"from": "00:26:46,700",
+				"to": "00:26:47,100"
+			},
+			"offsets": {
+				"from": 1606700,
+				"to": 1607100
+			},
+			"text": " Ugh."
+		}
+	]
+}

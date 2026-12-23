@@ -111,6 +111,21 @@ easy to confuse: they're grouped.
 | **S13** (first S16, then S14; added by the user) | 2033, 2674 | Administration | 1 | In the white Administration offices just north of the border street (above the Mall): from (2018, 2872) facing north it's close by, behind [you: Perzzon 4:38:21; photo]. The approach: a blue-lit atrium with shopfronts and an escalator, a broken wall into a white building, a stairwell to "LEVEL 04", a window looking north over white rooftops, "ALWAYS PROTECTING" wall text [mine, Perzzon 4:38:27]. 116 m from S2. [data] |
 | **S16** (added by the user) | 1478, 1192 | Apartments (west) | 1 | **"Station on top of apartments roof"**: from (1591, 1340) facing east, on a lavender roof with planter boxes, its marker read 16 m behind-right (13 m SW) [you: lycommit 2:16:56; photo `bZsmUqUAiNw_021656`]. The roof has the Arcade's look: AC fans, the round "回路の迷路" + "発見", "意識の接続に失敗" and "シー・エヌ・エス" signs in view [mine, 2:16:56–2:17:06]. 55 m east of S7, 51 m SE of S8, 39 m west of S3, 13 m from S5. |
 
+## Attack round b1 (2026-12-22: commit R1 1:57:51 (2:01–2:07) and R1 9:20:04 (9:22–9:29); MatoTM 2:34–2:41)
+
+- **Stations 15 of 15, spawns 2 of 2.** 9 from the chain (all Sure, all right), 6 from frames:
+  commit 2:01:04 S1 (✕ ~1 m), 2:06:28 and 2:07:43 S4 (✕ ~6 m, "likely-low" from the look + one
+  marker from an assumed spawn), MatoTM 2:37:01 and 2:38:05 S2 (✕ ~10–18 m). [you; data]
+- **sp5 (1635, 1440)**: a team respawn on a pink neon street with a stair on the left and an
+  orange-leaved tree ahead, facing N; then a corner with big '意識の…' / '発見' signs; B (S4) 81 m
+  to the WNW. [you: commit 2:07:43; predicted right, ✕ ~1 m]
+- **sp16 (2316, 3605)**: a coin-in on a street between white blocks, a blue grid-lit wall on the
+  left; B (S1) 88 m. [you: commit 9:22:37, photo `photos/spawns/mxzknqcxegt76.jpg`; predicted
+  right, ✕ ~2 m]
+- **2:07:43 (12 s, ending 5 s before the match's Finish)**: "this is not an attack. not much time
+  is left to do anything" [you]: the station (S4) was right, but no attempt that short and that
+  late is an attack.
+
 ## Mistakes made here
 
 Appoh and Perzzon, by reasoning (2026-12-05 predictions, answered 2026-12-07): 4 right of 15

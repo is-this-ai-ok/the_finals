@@ -221,8 +221,28 @@ from an icon is that icon, not a new one.
   The three distances met ~22 m S of the icon (the vault icon (4305, 1071) at 97 m from sp5, read
   78): a 10–20 m difference is normal (`general.md` → "Spawns"), so sp5 fitted all along. [you; data]
 
-Spawn predictions here: 0 right of 1 (Perzzon R1 6:19:42: `none`, runner-up sp5 right) [data].
+- **sp18 (2245, 1392)**: a team respawn in a narrow paved street between tall yellow and cream
+  houses with green shutters, yellow kerbs, chained bollards, light arches overhead (the yellow
+  block W of the Cathedral); facing ~303–323°, A (S1) 95 m. [you: MatoTM 0:24:18, photo
+  `photos/spawns/mxzk7x33m0doq.jpg`; predicted sp16 (2345, 951), ~37 m N, runner-up sp18 right]
+  The predictor failed sp18 on A's bearing (11–20° off) with a 100–120° FOV assumed; a too-small
+  FOV pulls screen offsets toward the centre (Kyoto's carnifex streams read ~0.6 of the real
+  angle), and sp18 lies on the far side, so it wasn't a real FAIL. [data]
 
+Spawn predictions here: 0 right of 2 (Perzzon R1 6:19:42: `none`, runner-up sp5 right; MatoTM
+0:24:18: sp16, runner-up sp18 right) [data].
+
+
+## Attack round b1 (2026-12-22: MatoTM 0:24:18, Standard Issue)
+
+- **Stations 1 of 1 real Attack** (0:24:23 S1 from frames, ✕ ~2 m); **not-attack flags 0 of 3**:
+  0:25:26 (4 s, the last seconds before our wipe: "too short"), 0:29:01 (13 s, starting at our own
+  Cashout Complete: "suspended structure fell down"), 0:33:10 (6 s after the steal, to the match's
+  end: "too short until cashout complete"). Spawn: sp16, runner-up sp18 right. [you; data]
+- 0:29:01's D: the user at (1820, 2646) facing W at 0:29:09, D ~9 m; a new icon **S33 (1728,
+  2530)** sits ~12 m from there, 15 m from the predictor's ✕ (S27 picked, 26 m off). The Attack
+  is linked to S3 (Royal Plaza's suspended structure, ~70 m W): **asked** in the Questions tab
+  whether S33 was meant. [you; data]
 
 ## Mistakes made here
 

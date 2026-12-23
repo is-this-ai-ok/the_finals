@@ -2576,6 +2576,51 @@
       "answer": "",
       "status": "open",
       "created": 1797995207781
+    },
+    {
+      "id": "mzgu7jx13mw9txg",
+      "title": "Monaco: MatoTM 0:29:01, linked to S3, or the new S33?",
+      "map": "Monaco.webp",
+      "body": "You marked this one Not an attack (\"suspended structure fell down\") and also linked it to S3, the suspended structure on Royal Plaza by the LED wall, ~70 m west of you. You also made a new S33 that isn't linked to anything yet: it's ~12 m from your 0:29:09 spot, right where the D marker read 9 m. Did you mean S33 for this cashout (S3 a mis-click)? And is S33 a suspended structure (the one that fell), or a ground station?",
+      "points": [
+        {
+          "x": 1003,
+          "y": 2532,
+          "label": "S3 (linked)"
+        },
+        {
+          "x": 1728,
+          "y": 2530,
+          "label": "S33 (new, not linked)"
+        },
+        {
+          "x": 1820,
+          "y": 2646,
+          "label": "your 0:29:09 spot, D ~9 m"
+        },
+        {
+          "x": 1662,
+          "y": 2225,
+          "label": "S27 (predicted)"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mzhqahkmjpzid1z",
+          "vod": "2026-12-03_twitch_2948315636.mp4",
+          "t": 1749.0,
+          "label": "0:29:09 your clue moment"
+        },
+        {
+          "id": "mz0f8lnbp8q92sc",
+          "vod": "2026-12-03_twitch_2948315636.mp4",
+          "t": 1752.0,
+          "label": "0:29:12 D 9 m, MONACO wall"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": 1797996018952
     }
   ]
 }

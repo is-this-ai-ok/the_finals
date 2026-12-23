@@ -1,0 +1,2056 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "ggml-large-v3-turbo-q5_0.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:07,980"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 7980
+			},
+			"text": " So the NA closed qualifiers just concluded. First, I just want to congratulate every team that is going to the Grand Majors."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,340",
+				"to": "00:00:14,900"
+			},
+			"offsets": {
+				"from": 8340,
+				"to": 14900
+			},
+			"text": " The first team being Luminum Gaming that made it through the cycle phases and they were the top team there, so they got the auto qual."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,460",
+				"to": "00:00:21,940"
+			},
+			"offsets": {
+				"from": 15460,
+				"to": 21940
+			},
+			"text": " During the closed qualifiers, the first team to make it through was Envy. No surprise to anybody, Envy has been a phenomenal team."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,940",
+				"to": "00:00:29,540"
+			},
+			"offsets": {
+				"from": 21940,
+				"to": 29540
+			},
+			"text": " Next was Holtau's Finest, a team that actually formed relatively recently. While they all have been, you know, playing and competing for a while,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,760",
+				"to": "00:00:39,920"
+			},
+			"offsets": {
+				"from": 29760,
+				"to": 39920
+			},
+			"text": " it was very interesting to see a team sort of form so quickly and just dominate so fast, especially since some of these players have been dropped from previous teams that they played on"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,920",
+				"to": "00:00:46,780"
+			},
+			"offsets": {
+				"from": 39920,
+				"to": 46780
+			},
+			"text": " and then they formed and it was Sinema. They knew how to play together. They were extremely good. The synergy was on point."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,780",
+				"to": "00:00:59,520"
+			},
+			"offsets": {
+				"from": 46780,
+				"to": 59520
+			},
+			"text": " So good job to Holtau's Finest. Next team was NTMR. I think this is no surprise. We have an all-star lineup of Lasagna, Busy, and StuJay, all people who've been competing at the top for a long time."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,520",
+				"to": "00:01:09,640"
+			},
+			"offsets": {
+				"from": 59520,
+				"to": 69640
+			},
+			"text": " Next, we had Pulsar, again, formerly known as Retwist, a phenomenal team. Every team that's qualifying are some of the top dogs, so it is really nice to see this."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,000",
+				"to": "00:01:17,760"
+			},
+			"offsets": {
+				"from": 70000,
+				"to": 77760
+			},
+			"text": " Next, we have the KCP lineup. Again, I think this is no surprise. Another phenomenal team. While they were looking a little bit shaky throughout this tournament,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:17,920",
+				"to": "00:01:21,500"
+			},
+			"offsets": {
+				"from": 77920,
+				"to": 81500
+			},
+			"text": " they really locked in near the end and claimed one of the last tickets."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:21,680",
+				"to": "00:01:33,560"
+			},
+			"offsets": {
+				"from": 81680,
+				"to": 93560
+			},
+			"text": " Now, the very last team to make it through is Team Sub. This team consists of Belize, Udrakoni, and Sparrow. A team that, again, formed relatively recently, but they looked quite strong throughout a lot of this tournament."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,920",
+				"to": "00:01:38,560"
+			},
+			"offsets": {
+				"from": 93920,
+				"to": 98560
+			},
+			"text": " And near the end, they actually had a ton of technical issues where the game continuously had to be paused."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,960",
+				"to": "00:01:46,560"
+			},
+			"offsets": {
+				"from": 98960,
+				"to": 106560
+			},
+			"text": " They had players crashing throughout some of the games, but they were able to push through some of these struggles and end up getting the final ticket to the Grand Majors."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,600",
+				"to": "00:01:51,820"
+			},
+			"offsets": {
+				"from": 106600,
+				"to": 111820
+			},
+			"text": " But throughout a lot of these closed qualifiers, the way that the format worked was essentially like a ranked match."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,940",
+				"to": "00:02:00,120"
+			},
+			"offsets": {
+				"from": 111940,
+				"to": 120120
+			},
+			"text": " So it was two cashout rounds that go into another cashout round, and then a final round where it's a best of three to determine who wins."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:00,540",
+				"to": "00:02:08,860"
+			},
+			"offsets": {
+				"from": 120540,
+				"to": 128860
+			},
+			"text": " Now, something really interesting about the way that the meta has been shifting, and particularly how it is shifting in the cashout meta, is something that is really interesting."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:09,260",
+				"to": "00:02:14,320"
+			},
+			"offsets": {
+				"from": 129260,
+				"to": 134320
+			},
+			"text": " Now, we did see the meta shift in the previous open qualifiers, and I talked about that in my previous video."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:14,720",
+				"to": "00:02:20,600"
+			},
+			"offsets": {
+				"from": 134720,
+				"to": 140600
+			},
+			"text": " However, in this particular format, we played a ton of cashout, and the meta was slightly different."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,960",
+				"to": "00:02:23,940"
+			},
+			"offsets": {
+				"from": 140960,
+				"to": 143940
+			},
+			"text": " But a big thing that really changed for me was the playstyle."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,300",
+				"to": "00:02:34,580"
+			},
+			"offsets": {
+				"from": 144300,
+				"to": 154580
+			},
+			"text": " Basically, how teams are playing cashout specifically versus, you know, what they're bringing in, such as weapons and gadgets, wasn't as important as the meta strategies that are now forming."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,820",
+				"to": "00:02:44,980"
+			},
+			"offsets": {
+				"from": 154820,
+				"to": 164980
+			},
+			"text": " And I have to say, it's a little bit of a shift back to what we had previously in terms of, like, how people used to play, which was revolving around third parties and griefing."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,420",
+				"to": "00:02:53,800"
+			},
+			"offsets": {
+				"from": 165420,
+				"to": 173800
+			},
+			"text": " Now, obviously, griefing is sort of, like, you know, depending on how you want to look at it, this is either, like, a reasonable strategy or something that's just sort of bullshit, depending on how you look at it."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,160",
+				"to": "00:03:00,520"
+			},
+			"offsets": {
+				"from": 174160,
+				"to": 180520
+			},
+			"text": " I understand that it is just a strategy, and especially in the competitive scene, people want every single competitive edge, so it makes sense people would go for this."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:00,580",
+				"to": "00:03:07,580"
+			},
+			"offsets": {
+				"from": 180580,
+				"to": 187580
+			},
+			"text": " But the ability to do it is much easier now, and being able to control the lobby is really, really important to understand how to do."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:07,920",
+				"to": "00:03:19,420"
+			},
+			"offsets": {
+				"from": 187920,
+				"to": 199420
+			},
+			"text": " So let's talk about what has changed in the loadouts, in the pick rates, and everything that's going on in the meta, and how we got to this new phase of cashout, where third partying is extremely powerful again."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:19,940",
+				"to": "00:03:25,440"
+			},
+			"offsets": {
+				"from": 199940,
+				"to": 205440
+			},
+			"text": " And after that, I'll talk about my team AGB's journey, and what's going to be happening after the closed qualifiers."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:26,000",
+				"to": "00:03:27,600"
+			},
+			"offsets": {
+				"from": 206000,
+				"to": 207600
+			},
+			"text": " So let's first talk about Light."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:28,000",
+				"to": "00:03:35,880"
+			},
+			"offsets": {
+				"from": 208000,
+				"to": 215880
+			},
+			"text": " Light has been a pretty powerful class for a very long time, and it revolved around Dash back in the day, but we are currently in a cloak meta."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:36,540",
+				"to": "00:03:42,440"
+			},
+			"offsets": {
+				"from": 216540,
+				"to": 222440
+			},
+			"text": " What this has done is given Light an opportunity to play a lot safer, and to scout a lot more effectively."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,040",
+				"to": "00:03:51,420"
+			},
+			"offsets": {
+				"from": 223040,
+				"to": 231420
+			},
+			"text": " Being able to scout and gather information really does help you with making better macro decisions, being able to gather information around your point, around the enemy point."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:51,920",
+				"to": "00:03:53,220"
+			},
+			"offsets": {
+				"from": 231920,
+				"to": 233220
+			},
+			"text": " Overall, it does a lot for you."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:53,380",
+				"to": "00:04:00,700"
+			},
+			"offsets": {
+				"from": 233380,
+				"to": 240700
+			},
+			"text": " And that information, I think, leads into the ability to make some better decisions around third partying, and why it is becoming a little bit more effective."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:01,120",
+				"to": "00:04:03,380"
+			},
+			"offsets": {
+				"from": 241120,
+				"to": 243380
+			},
+			"text": " But we're going to get into the bigger reason, and that is on Heavy."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:03,780",
+				"to": "00:04:08,120"
+			},
+			"offsets": {
+				"from": 243780,
+				"to": 248120
+			},
+			"text": " But first, let's quickly talk about Medium, because obviously, Medium is finally back in the meta."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:08,240",
+				"to": "00:04:13,860"
+			},
+			"offsets": {
+				"from": 248240,
+				"to": 253860
+			},
+			"text": " We're seeing HML as a standard, and throughout these pro play games, HML was definitely the most common pick."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:14,120",
+				"to": "00:04:18,740"
+			},
+			"offsets": {
+				"from": 254120,
+				"to": 258740
+			},
+			"text": " That revolving around a cloak player, a shockwave player, and a mesh player."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:19,200",
+				"to": "00:04:25,900"
+			},
+			"offsets": {
+				"from": 259200,
+				"to": 265900
+			},
+			"text": " Now, the shockwave is one of the bigger parts as to why we're kind of getting into this sort of third party meta."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:26,160",
+				"to": "00:04:37,680"
+			},
+			"offsets": {
+				"from": 266160,
+				"to": 277680
+			},
+			"text": " Now, the way that shockwave works is if you shockwave some sort of placed object, such as a C4, Pyromine, something like that, what happens is the shockwave will knock those things off of whatever it is."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:37,980",
+				"to": "00:04:43,440"
+			},
+			"offsets": {
+				"from": 277980,
+				"to": 283440
+			},
+			"text": " So, if it is on top of a cache-out and you shockwave it, then the C4 will just kind of go flying."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:43,440",
+				"to": "00:04:51,660"
+			},
+			"offsets": {
+				"from": 283440,
+				"to": 291660
+			},
+			"text": " We also have Data Reshaper that can completely remove stuff like C4, and since that's on the menu, obviously, it's another thing on top of shockwave."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:52,180",
+				"to": "00:04:55,480"
+			},
+			"offsets": {
+				"from": 292180,
+				"to": 295480
+			},
+			"text": " Meaning that going for stall setups is a lot less reliable."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:55,800",
+				"to": "00:04:58,900"
+			},
+			"offsets": {
+				"from": 295800,
+				"to": 298900
+			},
+			"text": " There are ways, like placing C4, knocking the cache-out over."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:59,240",
+				"to": "00:05:03,980"
+			},
+			"offsets": {
+				"from": 299240,
+				"to": 303980
+			},
+			"text": " That way, the C4 is a little bit hidden, but you can actually just send two shockwaves at it and get it off anyways."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:04,220",
+				"to": "00:05:10,580"
+			},
+			"offsets": {
+				"from": 304220,
+				"to": 310580
+			},
+			"text": " So, in the current moment, there's not really a reliable setup for stall using something like C4 and Pyro like we used to do back in the day."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:11,060",
+				"to": "00:05:18,660"
+			},
+			"offsets": {
+				"from": 311060,
+				"to": 318660
+			},
+			"text": " And since we're in cache-out, there's multiple teams that will be running shockwave most likely, so this becomes a big problem when you want to use stuff like C4."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:18,800",
+				"to": "00:05:21,480"
+			},
+			"offsets": {
+				"from": 318800,
+				"to": 321480
+			},
+			"text": " So, a lot of teams are opting to just drop this instead."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:22,000",
+				"to": "00:05:30,280"
+			},
+			"offsets": {
+				"from": 322000,
+				"to": 330280
+			},
+			"text": " Now, when it comes to Heavy, this shift that we're seeing is, like I said, basically just dropping that C4 and often opting for a RPG, Heel Ball, and Dome Shield."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:30,660",
+				"to": "00:05:40,680"
+			},
+			"offsets": {
+				"from": 330660,
+				"to": 340680
+			},
+			"text": " We're also seeing a lot of Boo Grenade on Heavy as well, basically stuff to just sort of bunker and stay alive a little bit longer, along with increasing your brawl potential, but not necessarily going for any stalls."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:41,160",
+				"to": "00:05:45,220"
+			},
+			"offsets": {
+				"from": 341160,
+				"to": 345220
+			},
+			"text": " This means when it comes to defending your point, your team needs to push the point and brawl out."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:45,360",
+				"to": "00:05:48,220"
+			},
+			"offsets": {
+				"from": 345360,
+				"to": 348220
+			},
+			"text": " You need to play a lot more aggressively, and you need to go for those fights."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:48,420",
+				"to": "00:05:56,680"
+			},
+			"offsets": {
+				"from": 348420,
+				"to": 356680
+			},
+			"text": " Now, where third-partying comes in is, if you are a team that is going to third-party a cache-out, you can wait for a team to fight, then you go in to go for a flip."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:57,000",
+				"to": "00:06:07,560"
+			},
+			"offsets": {
+				"from": 357000,
+				"to": 367560
+			},
+			"text": " So, we saw some teams that ran double-heavy, and what they would do is basically drop the cache-out with KS, winch it off into a corner, and then place a bunch of Goo Grenades, Dome Shields, and then just steal it."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:07,860",
+				"to": "00:06:15,360"
+			},
+			"offsets": {
+				"from": 367860,
+				"to": 375360
+			},
+			"text": " Since there's no C4, the teams don't get a stall, and, you know, teams were using C4 with Pyramind in order to delay it even longer."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:15,640",
+				"to": "00:06:21,740"
+			},
+			"offsets": {
+				"from": 375640,
+				"to": 381740
+			},
+			"text": " But, obviously, since we're not in that meta anymore, we're currently seeing teams able to just third-party and instantly flip."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:22,160",
+				"to": "00:06:28,700"
+			},
+			"offsets": {
+				"from": 382160,
+				"to": 388700
+			},
+			"text": " Because teams are distracted, they might be missing somebody, it's extremely difficult to go and push back to that cache-out and defend it."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:29,040",
+				"to": "00:06:33,420"
+			},
+			"offsets": {
+				"from": 389040,
+				"to": 393420
+			},
+			"text": " So, a lot of teams just kind of adapted and started doing this a lot more, including our team."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:33,520",
+				"to": "00:06:40,400"
+			},
+			"offsets": {
+				"from": 393520,
+				"to": 400400
+			},
+			"text": " Even throughout some of the cache-out games, we realized, well, it's probably more effective to just go for a third-party and go for a steal while the two teams are fighting."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:40,580",
+				"to": "00:06:47,140"
+			},
+			"offsets": {
+				"from": 400580,
+				"to": 407140
+			},
+			"text": " After it's flipped, you just kind of play your stall, just play close with Charging Slam, Goo Grenade, Shockwave, and Goo Gun."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:47,660",
+				"to": "00:06:50,920"
+			},
+			"offsets": {
+				"from": 407660,
+				"to": 410920
+			},
+			"text": " We had multiple stall options, but obviously we have to be close to it."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:51,000",
+				"to": "00:06:54,220"
+			},
+			"offsets": {
+				"from": 411000,
+				"to": 414220
+			},
+			"text": " So, if we end up getting distracted and start fighting, people can do the same to us."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:54,520",
+				"to": "00:06:56,660"
+			},
+			"offsets": {
+				"from": 414520,
+				"to": 416660
+			},
+			"text": " And this happened a lot throughout this tournament."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:57,020",
+				"to": "00:07:04,020"
+			},
+			"offsets": {
+				"from": 417020,
+				"to": 424020
+			},
+			"text": " There were plenty of times where we were defending a point, we end up fighting, and then another team just comes in and quickly steals it while we're distracted fighting."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:04,280",
+				"to": "00:07:10,460"
+			},
+			"offsets": {
+				"from": 424280,
+				"to": 430460
+			},
+			"text": " Now, back in the day when we had C4, if we ever had a third-party happen, we would just instantly pop the C4, delay that stall,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:10,580",
+				"to": "00:07:13,180"
+			},
+			"offsets": {
+				"from": 430580,
+				"to": 433180
+			},
+			"text": " regroup, and then go and, you know, play for our defense."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:13,660",
+				"to": "00:07:18,820"
+			},
+			"offsets": {
+				"from": 433660,
+				"to": 438820
+			},
+			"text": " What happened is, with all this third-partying happening, there were so many teams that were pushing to the other side of the map"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:18,820",
+				"to": "00:07:22,420"
+			},
+			"offsets": {
+				"from": 438820,
+				"to": 442420
+			},
+			"text": " just to go for these easy steals to try and get some sort of advantage."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:22,800",
+				"to": "00:07:26,220"
+			},
+			"offsets": {
+				"from": 442800,
+				"to": 446220
+			},
+			"text": " It ended up meaning that there was usually one team that got a free pass."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:26,220",
+				"to": "00:07:32,400"
+			},
+			"offsets": {
+				"from": 446220,
+				"to": 452400
+			},
+			"text": " That happened to us throughout some of the cache-outs, which is how we ended up going to the final round versus NTMR,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:32,480",
+				"to": "00:07:33,760"
+			},
+			"offsets": {
+				"from": 452480,
+				"to": 453760
+			},
+			"text": " which is the gameplay you guys are watching."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:34,280",
+				"to": "00:07:39,240"
+			},
+			"offsets": {
+				"from": 454280,
+				"to": 459240
+			},
+			"text": " And that was the only time we got to play in the final round because we ended up getting griefed or third-party most of the games."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:39,680",
+				"to": "00:07:42,640"
+			},
+			"offsets": {
+				"from": 459680,
+				"to": 462640
+			},
+			"text": " This happened to be the only series where we didn't have to experience that."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:43,120",
+				"to": "00:07:45,380"
+			},
+			"offsets": {
+				"from": 463120,
+				"to": 465380
+			},
+			"text": " And we ended up just kind of being ignored for most of the match."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:45,800",
+				"to": "00:07:48,740"
+			},
+			"offsets": {
+				"from": 465800,
+				"to": 468740
+			},
+			"text": " And personally, I think this is an unhealthy shift in the cash-out meta."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:49,060",
+				"to": "00:07:54,000"
+			},
+			"offsets": {
+				"from": 469060,
+				"to": 474000
+			},
+			"text": " I think before, when we had C4 and Pyro, it was really discouraged third-party."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:54,000",
+				"to": "00:07:57,660"
+			},
+			"offsets": {
+				"from": 474000,
+				"to": 477660
+			},
+			"text": " And I talked about that in one of my macro videos where third-partying was horrible."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:57,860",
+				"to": "00:07:59,380"
+			},
+			"offsets": {
+				"from": 477860,
+				"to": 479380
+			},
+			"text": " You almost always want to go for 3v3s."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:59,900",
+				"to": "00:08:02,820"
+			},
+			"offsets": {
+				"from": 479900,
+				"to": 482820
+			},
+			"text": " And simple changes like this, where C4 becomes way less effective,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:03,260",
+				"to": "00:08:06,360"
+			},
+			"offsets": {
+				"from": 483260,
+				"to": 486360
+			},
+			"text": " well, we're definitely shifting back to third-party meta."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:06,720",
+				"to": "00:08:10,220"
+			},
+			"offsets": {
+				"from": 486720,
+				"to": 490220
+			},
+			"text": " So an interesting snowball effect from Shockwave getting buffed,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:10,300",
+				"to": "00:08:16,000"
+			},
+			"offsets": {
+				"from": 490300,
+				"to": 496000
+			},
+			"text": " now being in a completely different meta, revolving around defending and attacking cash-outs."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:16,500",
+				"to": "00:08:21,680"
+			},
+			"offsets": {
+				"from": 496500,
+				"to": 501680
+			},
+			"text": " When it comes to 3v3s, though, I think this meta is much healthier and I am having a ton of fun in it."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:22,180",
+				"to": "00:08:24,020"
+			},
+			"offsets": {
+				"from": 502180,
+				"to": 504020
+			},
+			"text": " But cash-out is definitely suffering from it."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:24,600",
+				"to": "00:08:27,380"
+			},
+			"offsets": {
+				"from": 504600,
+				"to": 507380
+			},
+			"text": " And obviously, this is pertaining to pro play specifically."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:27,740",
+				"to": "00:08:29,940"
+			},
+			"offsets": {
+				"from": 507740,
+				"to": 509940
+			},
+			"text": " I'm very curious if you guys are in any lower ELO."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:30,180",
+				"to": "00:08:33,940"
+			},
+			"offsets": {
+				"from": 510180,
+				"to": 513940
+			},
+			"text": " What you guys are experiencing, is third-party extremely common in some of the lower ELOs?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:34,360",
+				"to": "00:08:35,680"
+			},
+			"offsets": {
+				"from": 514360,
+				"to": 515680
+			},
+			"text": " Is it kind of non-existent?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:36,100",
+				"to": "00:08:38,960"
+			},
+			"offsets": {
+				"from": 516100,
+				"to": 518960
+			},
+			"text": " Does griefing still happen in stuff like gold and platinum?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:39,540",
+				"to": "00:08:42,380"
+			},
+			"offsets": {
+				"from": 519540,
+				"to": 522380
+			},
+			"text": " And also, did you guys watch the closed qualifiers?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:42,840",
+				"to": "00:08:47,680"
+			},
+			"offsets": {
+				"from": 522840,
+				"to": 527680
+			},
+			"text": " It was a long battle of close to 12 hours of gameplay."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:48,200",
+				"to": "00:08:49,900"
+			},
+			"offsets": {
+				"from": 528200,
+				"to": 529900
+			},
+			"text": " So if you were there throughout all of it,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:49,960",
+				"to": "00:08:52,220"
+			},
+			"offsets": {
+				"from": 529960,
+				"to": 532220
+			},
+			"text": " let me know what your guys' favorite part was throughout the tournament."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:52,700",
+				"to": "00:08:55,560"
+			},
+			"offsets": {
+				"from": 532700,
+				"to": 535560
+			},
+			"text": " Mine was definitely the 3v3 versus NTMR,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:55,640",
+				"to": "00:09:00,120"
+			},
+			"offsets": {
+				"from": 535640,
+				"to": 540120
+			},
+			"text": " which you guys also had mentioned while I was streaming how exciting that series was."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:00,240",
+				"to": "00:09:01,020"
+			},
+			"offsets": {
+				"from": 540240,
+				"to": 541020
+			},
+			"text": " And I totally agree."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:01,580",
+				"to": "00:09:05,220"
+			},
+			"offsets": {
+				"from": 541580,
+				"to": 545220
+			},
+			"text": " Now when it comes to AGB, like I mentioned before, we did not punch our ticket."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:05,480",
+				"to": "00:09:08,940"
+			},
+			"offsets": {
+				"from": 545480,
+				"to": 548940
+			},
+			"text": " We were extremely close to qualifying when we faced NTMR in the final round."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:09,280",
+				"to": "00:09:11,560"
+			},
+			"offsets": {
+				"from": 549280,
+				"to": 551560
+			},
+			"text": " But we were just struggling throughout a lot of the cash-out games"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:11,560",
+				"to": "00:09:13,740"
+			},
+			"offsets": {
+				"from": 551560,
+				"to": 553740
+			},
+			"text": " and we were unable to punch that ticket."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:14,240",
+				"to": "00:09:17,760"
+			},
+			"offsets": {
+				"from": 554240,
+				"to": 557760
+			},
+			"text": " Now going into the open qualifiers and then the closed qualifiers,"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:18,280",
+				"to": "00:09:22,260"
+			},
+			"offsets": {
+				"from": 558280,
+				"to": 562260
+			},
+			"text": " we definitely had the misfortune of basically having the lowest amount of"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:22,260",
+				"to": "00:09:24,620"
+			},
+			"offsets": {
+				"from": 562260,
+				"to": 564620
+			},
+			"text": " playtime as a team going into these,"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:24,880",
+				"to": "00:09:28,340"
+			},
+			"offsets": {
+				"from": 564880,
+				"to": 568340
+			},
+			"text": " which I think really hindered our effectiveness and cash-out."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:28,540",
+				"to": "00:09:31,580"
+			},
+			"offsets": {
+				"from": 568540,
+				"to": 571580
+			},
+			"text": " And we really had to adapt quickly to this sort of third-party meta"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:31,580",
+				"to": "00:09:33,380"
+			},
+			"offsets": {
+				"from": 571580,
+				"to": 573380
+			},
+			"text": " and we kind of failed to do so."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:33,720",
+				"to": "00:09:37,880"
+			},
+			"offsets": {
+				"from": 573720,
+				"to": 577880
+			},
+			"text": " We spent a lot of our time going into this just playing 3v3s and scrims."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:38,240",
+				"to": "00:09:39,500"
+			},
+			"offsets": {
+				"from": 578240,
+				"to": 579500
+			},
+			"text": " And I think right under our noses,"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:39,500",
+				"to": "00:09:42,060"
+			},
+			"offsets": {
+				"from": 579500,
+				"to": 582060
+			},
+			"text": " the cash-out meta was shifting and we just didn't really notice"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:42,060",
+				"to": "00:09:44,000"
+			},
+			"offsets": {
+				"from": 582060,
+				"to": 584000
+			},
+			"text": " until we were in it a little bit too deep."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:44,340",
+				"to": "00:09:47,580"
+			},
+			"offsets": {
+				"from": 584340,
+				"to": 587580
+			},
+			"text": " Now what had happened is about a month ago, I adopted two puppies,"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:47,840",
+				"to": "00:09:50,540"
+			},
+			"offsets": {
+				"from": 587840,
+				"to": 590540
+			},
+			"text": " which meant that my schedule kind of had to shift for this"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:50,540",
+				"to": "00:09:52,740"
+			},
+			"offsets": {
+				"from": 590540,
+				"to": 592740
+			},
+			"text": " and they get on extremely late for my time."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:53,180",
+				"to": "00:09:54,700"
+			},
+			"offsets": {
+				"from": 593180,
+				"to": 594700
+			},
+			"text": " We also are in different time zones."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:55,240",
+				"to": "00:09:59,140"
+			},
+			"offsets": {
+				"from": 595240,
+				"to": 599140
+			},
+			"text": " So this meant on average, we had about two hours of time to play together."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:59,440",
+				"to": "00:10:01,300"
+			},
+			"offsets": {
+				"from": 599440,
+				"to": 601300
+			},
+			"text": " And I would sometimes push this to about three hours,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:01,400",
+				"to": "00:10:02,840"
+			},
+			"offsets": {
+				"from": 601400,
+				"to": 602840
+			},
+			"text": " but then I would end up losing sleep."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:03,040",
+				"to": "00:10:06,260"
+			},
+			"offsets": {
+				"from": 603040,
+				"to": 606260
+			},
+			"text": " I'd end up having to nap throughout the day to try and compensate for this."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:06,560",
+				"to": "00:10:08,220"
+			},
+			"offsets": {
+				"from": 606560,
+				"to": 608220
+			},
+			"text": " So it was a really unhealthy sleep schedule."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:08,700",
+				"to": "00:10:11,740"
+			},
+			"offsets": {
+				"from": 608700,
+				"to": 611740
+			},
+			"text": " Just trying to accommodate about two hours of gameplay a day."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:12,180",
+				"to": "00:10:14,080"
+			},
+			"offsets": {
+				"from": 612180,
+				"to": 614080
+			},
+			"text": " So while our 3v3s were looking very strong,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:14,160",
+				"to": "00:10:16,640"
+			},
+			"offsets": {
+				"from": 614160,
+				"to": 616640
+			},
+			"text": " as you guys can see in the matches that we had,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:17,020",
+				"to": "00:10:18,080"
+			},
+			"offsets": {
+				"from": 617020,
+				"to": 618080
+			},
+			"text": " our cash-out just wasn't."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:18,620",
+				"to": "00:10:20,100"
+			},
+			"offsets": {
+				"from": 618620,
+				"to": 620100
+			},
+			"text": " Historically, our cash-out has been pretty good,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:20,200",
+				"to": "00:10:24,800"
+			},
+			"offsets": {
+				"from": 620200,
+				"to": 624800
+			},
+			"text": " but obviously since this shift away from the C4 and Pyro that we were so good at,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:25,300",
+				"to": "00:10:28,300"
+			},
+			"offsets": {
+				"from": 625300,
+				"to": 628300
+			},
+			"text": " we just didn't really adapt quick enough to all the third parties that were happening."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:28,840",
+				"to": "00:10:31,000"
+			},
+			"offsets": {
+				"from": 628840,
+				"to": 631000
+			},
+			"text": " Then another thing is, I am now engaged."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:31,080",
+				"to": "00:10:32,940"
+			},
+			"offsets": {
+				"from": 631080,
+				"to": 632940
+			},
+			"text": " So that had happened relatively recently."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:33,620",
+				"to": "00:10:37,620"
+			},
+			"offsets": {
+				"from": 633620,
+				"to": 637620
+			},
+			"text": " And just in general, my real life just felt like it was getting busier and busier."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:37,960",
+				"to": "00:10:42,180"
+			},
+			"offsets": {
+				"from": 637960,
+				"to": 642180
+			},
+			"text": " And while I could squeeze in time to play, it just wasn't time that they had available."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:42,560",
+				"to": "00:10:45,660"
+			},
+			"offsets": {
+				"from": 642560,
+				"to": 645660
+			},
+			"text": " Now, ultimately, in the end, we just made too many mistakes to end up qualifying."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:46,120",
+				"to": "00:10:48,780"
+			},
+			"offsets": {
+				"from": 646120,
+				"to": 648780
+			},
+			"text": " We tried our best and honestly, I'm extremely proud of the boys."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:48,960",
+				"to": "00:10:52,220"
+			},
+			"offsets": {
+				"from": 648960,
+				"to": 652220
+			},
+			"text": " And going forward after this, I'm taking a bit of a competitive break."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:52,460",
+				"to": "00:10:56,180"
+			},
+			"offsets": {
+				"from": 652460,
+				"to": 656180
+			},
+			"text": " Obviously, like I said, trying to accommodate some of these hours has been really difficult for me."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:56,560",
+				"to": "00:10:58,760"
+			},
+			"offsets": {
+				"from": 656560,
+				"to": 658760
+			},
+			"text": " And I'd rather just focus on raising my puppies fully."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:59,300",
+				"to": "00:11:03,600"
+			},
+			"offsets": {
+				"from": 659300,
+				"to": 663600
+			},
+			"text": " And then obviously streaming some cash-out games, some ranked games, and just vibing,"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:03,980",
+				"to": "00:11:08,140"
+			},
+			"offsets": {
+				"from": 663980,
+				"to": 668140
+			},
+			"text": " making some content again, and playing a little bit less competitively for the next little bit."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:08,920",
+				"to": "00:11:13,460"
+			},
+			"offsets": {
+				"from": 668920,
+				"to": 673460
+			},
+			"text": " I hope that in the future, whenever things start to settle, I can get back into competitive."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:13,460",
+				"to": "00:11:17,280"
+			},
+			"offsets": {
+				"from": 673460,
+				"to": 677280
+			},
+			"text": " Whether that's with AGB or whether that's a different team, that is completely undecided."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:17,940",
+				"to": "00:11:19,680"
+			},
+			"offsets": {
+				"from": 677940,
+				"to": 679680
+			},
+			"text": " But I've obviously talked to AGB about this,"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:20,120",
+				"to": "00:11:24,740"
+			},
+			"offsets": {
+				"from": 680120,
+				"to": 684740
+			},
+			"text": " and I'm completely understanding if they want to find a different heavy or player to replace me"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:24,740",
+				"to": "00:11:29,760"
+			},
+			"offsets": {
+				"from": 684740,
+				"to": 689760
+			},
+			"text": " going forward. And whether I stick with them or we end up separating, I'm obviously hoping for the"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:29,760",
+				"to": "00:11:34,980"
+			},
+			"offsets": {
+				"from": 689760,
+				"to": 694980
+			},
+			"text": " best. Maybe 2027 will be my year to make TGM, but unfortunately this year was not the year."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:35,480",
+				"to": "00:11:39,360"
+			},
+			"offsets": {
+				"from": 695480,
+				"to": 699360
+			},
+			"text": " Now get back on the game, start third partying, and I'll see you in the finals."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:40,480",
+				"to": "00:11:41,100"
+			},
+			"offsets": {
+				"from": 700480,
+				"to": 701100
+			},
+			"text": " Push through."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:45,060",
+				"to": "00:11:49,020"
+			},
+			"offsets": {
+				"from": 705060,
+				"to": 709020
+			},
+			"text": " Back up, back up, back up, back up, back up, back up. They might push."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:49,200",
+				"to": "00:11:50,080"
+			},
+			"offsets": {
+				"from": 709200,
+				"to": 710080
+			},
+			"text": " Back up, okay."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:50,360",
+				"to": "00:11:51,340"
+			},
+			"offsets": {
+				"from": 710360,
+				"to": 711340
+			},
+			"text": " I'm looking over you, looking over you."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:51,620",
+				"to": "00:11:53,740"
+			},
+			"offsets": {
+				"from": 711620,
+				"to": 713740
+			},
+			"text": " I think one's going for a flank here. We might be able to catch him out on the flank."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:54,580",
+				"to": "00:11:55,440"
+			},
+			"offsets": {
+				"from": 714580,
+				"to": 715440
+			},
+			"text": " I'm walking with you."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:57,440",
+				"to": "00:11:58,720"
+			},
+			"offsets": {
+				"from": 717440,
+				"to": 718720
+			},
+			"text": " Right here, right here! Alone, alone!"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:59,660",
+				"to": "00:12:00,140"
+			},
+			"offsets": {
+				"from": 719660,
+				"to": 720140
+			},
+			"text": " Coming, coming, coming!"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:02,140",
+				"to": "00:12:03,100"
+			},
+			"offsets": {
+				"from": 722140,
+				"to": 723100
+			},
+			"text": " He's one bar, he's one bar!"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:04,080",
+				"to": "00:12:05,680"
+			},
+			"offsets": {
+				"from": 724080,
+				"to": 725680
+			},
+			"text": " Left, left, left! Push it, push it, push it!"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:06,040",
+				"to": "00:12:06,880"
+			},
+			"offsets": {
+				"from": 726040,
+				"to": 726880
+			},
+			"text": " Above, above, careful, above!"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:07,420",
+				"to": "00:12:08,000"
+			},
+			"offsets": {
+				"from": 727420,
+				"to": 728000
+			},
+			"text": " Get pad yet?"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:09,100",
+				"to": "00:12:10,480"
+			},
+			"offsets": {
+				"from": 729100,
+				"to": 730480
+			},
+			"text": " I do, I do, I do, I do, right here!"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:11,540",
+				"to": "00:12:12,360"
+			},
+			"offsets": {
+				"from": 731540,
+				"to": 732360
+			},
+			"text": " Lasagna attack twice!"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:18,280",
+				"to": "00:12:20,040"
+			},
+			"offsets": {
+				"from": 738280,
+				"to": 740040
+			},
+			"text": " You gotta die, they're gonna kill you."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:22,360",
+				"to": "00:12:23,360"
+			},
+			"offsets": {
+				"from": 742360,
+				"to": 743360
+			},
+			"text": " Fire here, right here, right here."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:31,360",
+				"to": "00:12:32,220"
+			},
+			"offsets": {
+				"from": 751360,
+				"to": 752220
+			},
+			"text": " They're gonna be playing for a gateway."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:32,220",
+				"to": "00:12:33,560"
+			},
+			"offsets": {
+				"from": 752220,
+				"to": 753560
+			},
+			"text": " Alright, pad over, pad over, pad over."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:35,560",
+				"to": "00:12:36,740"
+			},
+			"offsets": {
+				"from": 755560,
+				"to": 756740
+			},
+			"text": " They're probably inside, they're probably inside!"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:40,620",
+				"to": "00:12:41,520"
+			},
+			"offsets": {
+				"from": 760620,
+				"to": 761520
+			},
+			"text": " Cool, I'm dead."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:41,620",
+				"to": "00:12:42,400"
+			},
+			"offsets": {
+				"from": 761620,
+				"to": 762400
+			},
+			"text": " I gotta chuckle it up."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:42,400",
+				"to": "00:12:43,180"
+			},
+			"offsets": {
+				"from": 762400,
+				"to": 763180
+			},
+			"text": " One's on the arches."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:43,480",
+				"to": "00:12:44,120"
+			},
+			"offsets": {
+				"from": 763480,
+				"to": 764120
+			},
+			"text": " They're on me."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:47,440",
+				"to": "00:12:48,120"
+			},
+			"offsets": {
+				"from": 767440,
+				"to": 768120
+			},
+			"text": " Good try."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:48,120",
+				"to": "00:12:48,520"
+			},
+			"offsets": {
+				"from": 768120,
+				"to": 768520
+			},
+			"text": " Nice."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:48,520",
+				"to": "00:12:49,460"
+			},
+			"offsets": {
+				"from": 768520,
+				"to": 769460
+			},
+			"text": " Give him help!"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:49,460",
+				"to": "00:12:50,400"
+			},
+			"offsets": {
+				"from": 769460,
+				"to": 770400
+			},
+			"text": " Give him help!"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:50,400",
+				"to": "00:12:50,460"
+			},
+			"offsets": {
+				"from": 770400,
+				"to": 770460
+			},
+			"text": " Give him help!"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:50,460",
+				"to": "00:12:51,100"
+			},
+			"offsets": {
+				"from": 770460,
+				"to": 771100
+			},
+			"text": " Get ready!"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:51,100",
+				"to": "00:12:52,400"
+			},
+			"offsets": {
+				"from": 771100,
+				"to": 772400
+			},
+			"text": " Come on, he's..."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:52,400",
+				"to": "00:12:52,440"
+			},
+			"offsets": {
+				"from": 772400,
+				"to": 772440
+			},
+			"text": " Come on, he's..."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:52,440",
+				"to": "00:12:58,960"
+			},
+			"offsets": {
+				"from": 772440,
+				"to": 778960
+			},
+			"text": " Nice try, boys."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:58,960",
+				"to": "00:13:14,880"
+			},
+			"offsets": {
+				"from": 778960,
+				"to": 794880
+			},
+			"text": " Nice try, boys."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:14,920",
+				"to": "00:13:15,240"
+			},
+			"offsets": {
+				"from": 794920,
+				"to": 795240
+			},
+			"text": " Nice try."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:16,740",
+				"to": "00:13:17,300"
+			},
+			"offsets": {
+				"from": 796740,
+				"to": 797300
+			},
+			"text": " Guess what?"
+		},
+		{
+			"timestamps": {
+				"from": "00:13:17,560",
+				"to": "00:13:18,320"
+			},
+			"offsets": {
+				"from": 797560,
+				"to": 798320
+			},
+			"text": " Three more chances!"
+		},
+		{
+			"timestamps": {
+				"from": "00:13:19,920",
+				"to": "00:13:21,440"
+			},
+			"offsets": {
+				"from": 799920,
+				"to": 801440
+			},
+			"text": " Bully, we were looking so good, though."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:21,500",
+				"to": "00:13:22,340"
+			},
+			"offsets": {
+				"from": 801500,
+				"to": 802340
+			},
+			"text": " I'm just..."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:22,340",
+				"to": "00:13:23,040"
+			},
+			"offsets": {
+				"from": 802340,
+				"to": 803040
+			},
+			"text": " We got performance, though?"
+		},
+		{
+			"timestamps": {
+				"from": "00:13:23,040",
+				"to": "00:13:23,900"
+			},
+			"offsets": {
+				"from": 803040,
+				"to": 803900
+			},
+			"text": " I'm so happy."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:24,040",
+				"to": "00:13:26,300"
+			},
+			"offsets": {
+				"from": 804040,
+				"to": 806300
+			},
+			"text": " Yeah, dude, I can't even be upset about losing, bro."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:26,340",
+				"to": "00:13:27,500"
+			},
+			"offsets": {
+				"from": 806340,
+				"to": 807500
+			},
+			"text": " I'm just so happy we performed."
+		}
+	]
+}

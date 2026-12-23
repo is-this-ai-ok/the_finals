@@ -1,0 +1,2298 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "ggml-large-v3-turbo-q5_0.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:13,700"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 13700
+			},
+			"text": " Are you on your rank climb but just keep getting hard stuck at a certain elo? Is that elo hell? Are you simply not fixing some of your biggest mistakes? What is it that's holding you from reaching the higher rank that you want to achieve?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,700",
+				"to": "00:00:26,380"
+			},
+			"offsets": {
+				"from": 13700,
+				"to": 26380
+			},
+			"text": " So if you don't already know, I'm a top rank player consistently reaching top 500. I've been ruby every season that it's been available, even peaked at rank 1 and tend to hover around the top 100s."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,540",
+				"to": "00:00:37,880"
+			},
+			"offsets": {
+				"from": 26540,
+				"to": 37880
+			},
+			"text": " And I still have a full-time job and I do all my own content creation, all my own editing, so the excuses of only jobless players have top 500, you have to be a meta slave to get ruby."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,580",
+				"to": "00:00:47,900"
+			},
+			"offsets": {
+				"from": 38580,
+				"to": 47900
+			},
+			"text": " Well, you're just wrong. We've seen dual blades reach ruby, we've seen MGL reach ruby, I've seen solo queue off meta mediums, bow lights."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,760",
+				"to": "00:00:54,740"
+			},
+			"offsets": {
+				"from": 48760,
+				"to": 54740
+			},
+			"text": " There's an endless list of people who have reached top 500 that don't fit this criteria that a lot of people paint us as."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,960",
+				"to": "00:01:02,260"
+			},
+			"offsets": {
+				"from": 54960,
+				"to": 62260
+			},
+			"text": " And there really isn't any excuse I've heard that wasn't proven wrong by somebody out there achieving some sort of crazy top 500 compliment."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,260",
+				"to": "00:01:08,640"
+			},
+			"offsets": {
+				"from": 62260,
+				"to": 68640
+			},
+			"text": " I also do coach a lot of players privately and have done some public coaching on the channel here."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,040",
+				"to": "00:01:14,840"
+			},
+			"offsets": {
+				"from": 69040,
+				"to": 74840
+			},
+			"text": " So I'm very well aware of all ELOs and all the issues they have that really hold them back."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,240",
+				"to": "00:01:20,400"
+			},
+			"offsets": {
+				"from": 75240,
+				"to": 80400
+			},
+			"text": " There's plenty of patterns I've seen where each ELO just seems to be missing something."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,400",
+				"to": "00:01:25,320"
+			},
+			"offsets": {
+				"from": 80400,
+				"to": 85320
+			},
+			"text": " So let's go over each rank and what the biggest issue I've seen within each are."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,520",
+				"to": "00:01:33,640"
+			},
+			"offsets": {
+				"from": 85520,
+				"to": 93640
+			},
+			"text": " Now there's three things before we get into this that I'm not going to mention, as I've never seen this be a reason for someone being stuck at a certain rank."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,160",
+				"to": "00:01:35,260"
+			},
+			"offsets": {
+				"from": 94160,
+				"to": 95260
+			},
+			"text": " Number one is hardware."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,460",
+				"to": "00:01:40,540"
+			},
+			"offsets": {
+				"from": 95460,
+				"to": 100540
+			},
+			"text": " I've seen laptop gamers reach top 10, console players again reaching top 10."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,020",
+				"to": "00:01:45,280"
+			},
+			"offsets": {
+				"from": 101020,
+				"to": 105280
+			},
+			"text": " I've seen the most scuffed mouse and mouse pad combos rolling tournaments."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:45,380",
+				"to": "00:01:51,280"
+			},
+			"offsets": {
+				"from": 105380,
+				"to": 111280
+			},
+			"text": " As much as we love good specs and good quality peripherals, these won't be the reason why you're being stuck at a certain ELO."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,600",
+				"to": "00:01:54,920"
+			},
+			"offsets": {
+				"from": 111600,
+				"to": 114920
+			},
+			"text": " So don't use that as an excuse and number two is aim."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,040",
+				"to": "00:01:57,760"
+			},
+			"offsets": {
+				"from": 115040,
+				"to": 117760
+			},
+			"text": " Yes, surprisingly in a shooter aim, isn't that important."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,160",
+				"to": "00:02:06,040"
+			},
+			"offsets": {
+				"from": 118160,
+				"to": 126040
+			},
+			"text": " You don't have to sit in aim labs for 10 hours a day just to achieve the aim that somebody has good fundamentals is going to help you succeed."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,240",
+				"to": "00:02:16,000"
+			},
+			"offsets": {
+				"from": 126240,
+				"to": 136000
+			},
+			"text": " And learning some of the basics like crosshair placement and trigger discipline will help you, but you don't need to go in and start training in aim labs for a week just to climb to a higher rank."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,700",
+				"to": "00:02:20,280"
+			},
+			"offsets": {
+				"from": 136700,
+				"to": 140280
+			},
+			"text": " Having good principles and knowledge will carry you further than your aim ever will."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:20,700",
+				"to": "00:02:30,040"
+			},
+			"offsets": {
+				"from": 140700,
+				"to": 150040
+			},
+			"text": " I'd say you only need to start considering that around high ruby and in tournaments, but having very good aim isn't really going to come into play until around them."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,580",
+				"to": "00:02:33,380"
+			},
+			"offsets": {
+				"from": 150580,
+				"to": 153380
+			},
+			"text": " Lastly, our third thing is solo queue versus three stacking."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,940",
+				"to": "00:02:38,800"
+			},
+			"offsets": {
+				"from": 153940,
+				"to": 158800
+			},
+			"text": " Sure, three stacking is easy, but again, won't be the reason you can't reach high ELO."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,080",
+				"to": "00:02:42,820"
+			},
+			"offsets": {
+				"from": 159080,
+				"to": 162820
+			},
+			"text": " There are so many solo queue rubies now that this just isn't an excuse anymore."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,040",
+				"to": "00:02:45,160"
+			},
+			"offsets": {
+				"from": 163040,
+				"to": 165160
+			},
+			"text": " So let's start with unranked players."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,320",
+				"to": "00:02:50,880"
+			},
+			"offsets": {
+				"from": 165320,
+				"to": 170880
+			},
+			"text": " So let's get right into unranked and what the difference is between that and bronze."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:51,140",
+				"to": "00:02:54,960"
+			},
+			"offsets": {
+				"from": 171140,
+				"to": 174960
+			},
+			"text": " You might be a quick cash warrior who hasn't dove into ranked yet."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,220",
+				"to": "00:02:59,560"
+			},
+			"offsets": {
+				"from": 175220,
+				"to": 179560
+			},
+			"text": " So all you need to do is overcome the fear of losing and the fear of having a bad rank."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,880",
+				"to": "00:03:01,880"
+			},
+			"offsets": {
+				"from": 179880,
+				"to": 181880
+			},
+			"text": " You'll never improve if you don't push yourself."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,380",
+				"to": "00:03:08,700"
+			},
+			"offsets": {
+				"from": 182380,
+				"to": 188700
+			},
+			"text": " You could play sniper on power shift just to farm clips for some montage, but you will never truly be good at the game."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:08,700",
+				"to": "00:03:12,320"
+			},
+			"offsets": {
+				"from": 188700,
+				"to": 192320
+			},
+			"text": " If all you do is farm casuals, it's okay to be bronze."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,480",
+				"to": "00:03:13,420"
+			},
+			"offsets": {
+				"from": 192480,
+				"to": 193420
+			},
+			"text": " It's okay to be bad."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,660",
+				"to": "00:03:16,560"
+			},
+			"offsets": {
+				"from": 193660,
+				"to": 196560
+			},
+			"text": " As long as you want to improve, you will make progress."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,760",
+				"to": "00:03:25,720"
+			},
+			"offsets": {
+				"from": 196760,
+				"to": 205720
+			},
+			"text": " And again, it's okay to be a quick cash demon, but if that's all you ever wanted, I'm assuming you watch this video because you want to improve your rank."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:26,420",
+				"to": "00:03:29,640"
+			},
+			"offsets": {
+				"from": 206420,
+				"to": 209640
+			},
+			"text": " So let's start getting into our placements."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:29,800",
+				"to": "00:03:33,580"
+			},
+			"offsets": {
+				"from": 209800,
+				"to": 213580
+			},
+			"text": " And if we start up bronze, that's okay because we're going to cover bronze next."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:33,580",
+				"to": "00:03:39,080"
+			},
+			"offsets": {
+				"from": 213580,
+				"to": 219080
+			},
+			"text": " So when I've coached a bronze players in the past, the first time I saw it, it was like a whole new world."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:39,280",
+				"to": "00:03:44,120"
+			},
+			"offsets": {
+				"from": 219280,
+				"to": 224120
+			},
+			"text": " The biggest flaw I see is jumping into ranked without establishing a build or a loadout."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:44,820",
+				"to": "00:03:48,580"
+			},
+			"offsets": {
+				"from": 224820,
+				"to": 228580
+			},
+			"text": " The game requires you to play a lot of games before unlocking ranked."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:49,280",
+				"to": "00:03:56,140"
+			},
+			"offsets": {
+				"from": 229280,
+				"to": 236140
+			},
+			"text": " So use those VRs from the games that you had to unlock ranked to buy new gadgets and new weapons for the classes that you want to play."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,140",
+				"to": "00:04:01,900"
+			},
+			"offsets": {
+				"from": 236140,
+				"to": 241900
+			},
+			"text": " I recommend finding a meta loadout that you might find from your favorite streamers or your YouTubers."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:02,740",
+				"to": "00:04:03,620"
+			},
+			"offsets": {
+				"from": 242740,
+				"to": 243620
+			},
+			"text": " Start with that."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:03,880",
+				"to": "00:04:08,640"
+			},
+			"offsets": {
+				"from": 243880,
+				"to": 248640
+			},
+			"text": " Just copy that loadout and then slowly shape it into something that suits you and your playstyle."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:09,040",
+				"to": "00:04:17,120"
+			},
+			"offsets": {
+				"from": 249040,
+				"to": 257120
+			},
+			"text": " I understand the appeal of creating your own loadout, but a lot of people start with that basic loadout that the game gives you and that's just not that good."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:17,400",
+				"to": "00:04:20,940"
+			},
+			"offsets": {
+				"from": 257400,
+				"to": 260940
+			},
+			"text": " A lot of people fall into these bait picks like gas grenade and pyro."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:20,980",
+				"to": "00:04:25,060"
+			},
+			"offsets": {
+				"from": 260980,
+				"to": 265060
+			},
+			"text": " Things that can damage your teammates is always a bad pick when you are newer to the game."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:25,800",
+				"to": "00:04:30,580"
+			},
+			"offsets": {
+				"from": 265800,
+				"to": 270580
+			},
+			"text": " Minds fall into this category as well as enemies can trigger your minds hurting both you and your team."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:30,820",
+				"to": "00:04:32,760"
+			},
+			"offsets": {
+				"from": 270820,
+				"to": 272760
+			},
+			"text": " So I'm not telling you to just play the meta."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:32,920",
+				"to": "00:04:36,500"
+			},
+			"offsets": {
+				"from": 272920,
+				"to": 276500
+			},
+			"text": " What I'm telling you is that the starting loadout, until you start to figure out the game,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:37,080",
+				"to": "00:04:43,080"
+			},
+			"offsets": {
+				"from": 277080,
+				"to": 283080
+			},
+			"text": " you're best off copying somebody who is much more knowledgeable at the game and who is playing a meta loadout."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:43,500",
+				"to": "00:04:50,860"
+			},
+			"offsets": {
+				"from": 283500,
+				"to": 290860
+			},
+			"text": " And then you can shape that into what suits you rather than just mix and matching a bunch of stuff that you think the game is telling you to pick."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:50,980",
+				"to": "00:04:52,440"
+			},
+			"offsets": {
+				"from": 290980,
+				"to": 292440
+			},
+			"text": " Like pyro nades and stuff like that."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:52,900",
+				"to": "00:04:54,860"
+			},
+			"offsets": {
+				"from": 292900,
+				"to": 294860
+			},
+			"text": " Another big thing is being more cautious."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:55,360",
+				"to": "00:05:03,560"
+			},
+			"offsets": {
+				"from": 295360,
+				"to": 303560
+			},
+			"text": " We will get more specific in future ranks, but as a baseline, bronze players seem to go full force into fights or they just completely avoid them."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:03,800",
+				"to": "00:05:07,660"
+			},
+			"offsets": {
+				"from": 303800,
+				"to": 307660
+			},
+			"text": " Be cautious of wasting time and be cautious of going headfirst into fights."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:08,260",
+				"to": "00:05:10,520"
+			},
+			"offsets": {
+				"from": 308260,
+				"to": 310520
+			},
+			"text": " Playing off your team will help you so much here."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:10,820",
+				"to": "00:05:11,800"
+			},
+			"offsets": {
+				"from": 310820,
+				"to": 311800
+			},
+			"text": " Try to stick with your team."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:12,360",
+				"to": "00:05:18,240"
+			},
+			"offsets": {
+				"from": 312360,
+				"to": 318240
+			},
+			"text": " Now for silver players, you got out of bronze and your skill is slowly getting tested a bit more."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:18,600",
+				"to": "00:05:25,800"
+			},
+			"offsets": {
+				"from": 318600,
+				"to": 325800
+			},
+			"text": " You're probably seeing some more organized players and people might understand their loadouts a bit more here, if only just a little bit."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:26,220",
+				"to": "00:05:30,600"
+			},
+			"offsets": {
+				"from": 326220,
+				"to": 330600
+			},
+			"text": " You're going to want to start to learn the basics of macro and how the game mode works."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:31,100",
+				"to": "00:05:35,620"
+			},
+			"offsets": {
+				"from": 331100,
+				"to": 335620
+			},
+			"text": " Some basic math to understand would be the values of cash outs and vaults."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:35,820",
+				"to": "00:05:38,760"
+			},
+			"offsets": {
+				"from": 335820,
+				"to": 338760
+			},
+			"text": " So let me give you a list of some of the cash values here."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:39,420",
+				"to": "00:05:40,300"
+			},
+			"offsets": {
+				"from": 339420,
+				"to": 340300
+			},
+			"text": " Kills are 500."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:40,700",
+				"to": "00:05:42,200"
+			},
+			"offsets": {
+				"from": 340700,
+				"to": 342200
+			},
+			"text": " Tapping a vault is 1000."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:43,240",
+				"to": "00:05:47,340"
+			},
+			"offsets": {
+				"from": 343240,
+				"to": 347340
+			},
+			"text": " Plugging or inserting a cash box is 20% of the cash box value."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:47,880",
+				"to": "00:05:50,720"
+			},
+			"offsets": {
+				"from": 347880,
+				"to": 350720
+			},
+			"text": " Now cash boxes 1 to 2 are 10k."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:51,080",
+				"to": "00:05:53,240"
+			},
+			"offsets": {
+				"from": 351080,
+				"to": 353240
+			},
+			"text": " Cash box 3 and 4 are 15."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:53,740",
+				"to": "00:05:56,620"
+			},
+			"offsets": {
+				"from": 353740,
+				"to": 356620
+			},
+			"text": " Cash box 5 and 6 are 22k."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:56,820",
+				"to": "00:06:00,820"
+			},
+			"offsets": {
+				"from": 356820,
+				"to": 360820
+			},
+			"text": " Now whenever your team wipes, you lose 15% of your total cash."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:00,960",
+				"to": "00:06:08,180"
+			},
+			"offsets": {
+				"from": 360960,
+				"to": 368180
+			},
+			"text": " Now these are the values for ranked and these values are very important to keep in mind, especially near the end as your win condition is going to vary."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:08,560",
+				"to": "00:06:09,840"
+			},
+			"offsets": {
+				"from": 368560,
+				"to": 369840
+			},
+			"text": " You might need to split the boxes."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:10,140",
+				"to": "00:06:15,940"
+			},
+			"offsets": {
+				"from": 370140,
+				"to": 375940
+			},
+			"text": " You might need to double it up or you might need to just simply prevent one of the cash boxes from even being tapped or inserted."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:16,340",
+				"to": "00:06:18,320"
+			},
+			"offsets": {
+				"from": 376340,
+				"to": 378320
+			},
+			"text": " There's plenty of ways to succeed in the finals."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:18,360",
+				"to": "00:06:20,940"
+			},
+			"offsets": {
+				"from": 378360,
+				"to": 380940
+			},
+			"text": " So doing math is a big gap to understand."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:21,380",
+				"to": "00:06:26,700"
+			},
+			"offsets": {
+				"from": 381380,
+				"to": 386700
+			},
+			"text": " But knowing when to do this or when to do that is going to be a big thing to learn."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:27,060",
+				"to": "00:06:30,960"
+			},
+			"offsets": {
+				"from": 387060,
+				"to": 390960
+			},
+			"text": " As a general rule of thumb, you never want to double cash boxes 1 through 4."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:31,320",
+				"to": "00:06:34,800"
+			},
+			"offsets": {
+				"from": 391320,
+				"to": 394800
+			},
+			"text": " No matter if you're first, last, second, third."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:35,120",
+				"to": "00:06:40,180"
+			},
+			"offsets": {
+				"from": 395120,
+				"to": 400180
+			},
+			"text": " Your odds of winning are going to be about 25% to win that cash show if you are doubling."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:40,580",
+				"to": "00:06:43,000"
+			},
+			"offsets": {
+				"from": 400580,
+				"to": 403000
+			},
+			"text": " And whoever wins that can essentially guarantee themselves."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:43,440",
+				"to": "00:06:49,220"
+			},
+			"offsets": {
+				"from": 403440,
+				"to": 409220
+			},
+			"text": " So while that might seem good in theory, this actually means you have less of a chance of winning overall that round."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:49,260",
+				"to": "00:06:53,920"
+			},
+			"offsets": {
+				"from": 409260,
+				"to": 413920
+			},
+			"text": " And a lot of this comes down to RNG and you lose a little bit of control over the game."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:54,040",
+				"to": "00:06:56,520"
+			},
+			"offsets": {
+				"from": 414040,
+				"to": 416520
+			},
+			"text": " This is a big gamble that is never in your favor."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:56,820",
+				"to": "00:07:04,300"
+			},
+			"offsets": {
+				"from": 416820,
+				"to": 424300
+			},
+			"text": " Only rarely does it make sense, but in general, try to avoid doubling early cash boxes unless you really know what you're doing."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:04,520",
+				"to": "00:07:13,380"
+			},
+			"offsets": {
+				"from": 424520,
+				"to": 433380
+			},
+			"text": " Outside of objective and cash oriented tips, for silver players, you'll want to start getting in the habit of checking the scoreboard before every round."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:13,960",
+				"to": "00:07:20,500"
+			},
+			"offsets": {
+				"from": 433960,
+				"to": 440500
+			},
+			"text": " Seeing what teams you are facing and try to avoid bringing in gadgets or weapons that might not be ideal based on your matchup."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:20,700",
+				"to": "00:07:22,080"
+			},
+			"offsets": {
+				"from": 440700,
+				"to": 442080
+			},
+			"text": " Make sure your team is well balanced."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:22,240",
+				"to": "00:07:27,460"
+			},
+			"offsets": {
+				"from": 442240,
+				"to": 447460
+			},
+			"text": " Try to avoid team comps such as triple heavy, double heavy light, or double light heavy."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:27,820",
+				"to": "00:07:31,900"
+			},
+			"offsets": {
+				"from": 447820,
+				"to": 451900
+			},
+			"text": " While you can win with some of these, it's just not going to be very easy."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:32,440",
+				"to": "00:07:38,940"
+			},
+			"offsets": {
+				"from": 452440,
+				"to": 458940
+			},
+			"text": " It requires a little bit more nuance and understanding of the classes to run some of these more off-meta team compositions."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:39,360",
+				"to": "00:07:41,960"
+			},
+			"offsets": {
+				"from": 459360,
+				"to": 461960
+			},
+			"text": " Ideally, you want to have at least one medium on every team comp."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:42,320",
+				"to": "00:07:45,660"
+			},
+			"offsets": {
+				"from": 462320,
+				"to": 465660
+			},
+			"text": " So if you're unsure what class to learn, medium is probably the way to go."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:45,980",
+				"to": "00:07:49,820"
+			},
+			"offsets": {
+				"from": 465980,
+				"to": 469820
+			},
+			"text": " So we've reached gold and games are probably looking a little bit more normal."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:50,120",
+				"to": "00:07:52,660"
+			},
+			"offsets": {
+				"from": 470120,
+				"to": 472660
+			},
+			"text": " There's one issue that we're running into a lot."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:53,400",
+				"to": "00:07:55,860"
+			},
+			"offsets": {
+				"from": 473400,
+				"to": 475860
+			},
+			"text": " Sure, we may be a little bit more organized."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:56,220",
+				"to": "00:07:57,840"
+			},
+			"offsets": {
+				"from": 476220,
+				"to": 477840
+			},
+			"text": " Playing with our team a little bit more."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:58,760",
+				"to": "00:08:03,460"
+			},
+			"offsets": {
+				"from": 478760,
+				"to": 483460
+			},
+			"text": " Basic understanding of objective is probably there, but we fight way too long."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:03,720",
+				"to": "00:08:08,400"
+			},
+			"offsets": {
+				"from": 483720,
+				"to": 488400
+			},
+			"text": " This is a simple term called resetting, which is going to be a massive thing gold players struggle with."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:08,500",
+				"to": "00:08:13,840"
+			},
+			"offsets": {
+				"from": 488500,
+				"to": 493840
+			},
+			"text": " Basically, across the board, every gold player I've coached runs into this issue of fighting for far too long."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:14,120",
+				"to": "00:08:21,200"
+			},
+			"offsets": {
+				"from": 494120,
+				"to": 501200
+			},
+			"text": " And that's because when one player gets caught out, very often the rest of the players try to take their one fights."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:21,340",
+				"to": "00:08:25,520"
+			},
+			"offsets": {
+				"from": 501340,
+				"to": 505520
+			},
+			"text": " They might try to reset that one player, but not reset as a team."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:25,520",
+				"to": "00:08:32,200"
+			},
+			"offsets": {
+				"from": 505520,
+				"to": 512200
+			},
+			"text": " We just end up in this cycle of reviving, one person dying, and then it just kind of repeats over and over again for like three minutes."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:32,560",
+				"to": "00:08:38,280"
+			},
+			"offsets": {
+				"from": 512560,
+				"to": 518280
+			},
+			"text": " I've seen cash boxes five and six not even get inserted because fights took forever in matches."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:38,500",
+				"to": "00:08:40,460"
+			},
+			"offsets": {
+				"from": 518500,
+				"to": 520460
+			},
+			"text": " The way to fix this is to stick together."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:40,580",
+				"to": "00:08:43,120"
+			},
+			"offsets": {
+				"from": 520580,
+				"to": 523120
+			},
+			"text": " As a team, you need to fully push fights together."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:43,320",
+				"to": "00:08:49,840"
+			},
+			"offsets": {
+				"from": 523320,
+				"to": 529840
+			},
+			"text": " And when you lose a fight or an engagement, you need to either commit to fully die or you fully retreat and reset."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:50,220",
+				"to": "00:08:55,720"
+			},
+			"offsets": {
+				"from": 530220,
+				"to": 535720
+			},
+			"text": " Grab bodies, run away, revive, and wait until you're a group of three before pushing in again."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:55,720",
+				"to": "00:08:59,180"
+			},
+			"offsets": {
+				"from": 535720,
+				"to": 539180
+			},
+			"text": " Now, obviously, if you have a lot of money, you might not want to die."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:59,500",
+				"to": "00:09:03,640"
+			},
+			"offsets": {
+				"from": 539500,
+				"to": 543640
+			},
+			"text": " So it might be worth running away and just allowing your team to coin and then you reset that way."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:04,080",
+				"to": "00:09:06,940"
+			},
+			"offsets": {
+				"from": 544080,
+				"to": 546940
+			},
+			"text": " As a solo player, you will want to stick with your team and play with them."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:07,300",
+				"to": "00:09:09,420"
+			},
+			"offsets": {
+				"from": 547300,
+				"to": 549420
+			},
+			"text": " Whatever they do, you need to assist in it."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:09,760",
+				"to": "00:09:14,140"
+			},
+			"offsets": {
+				"from": 549760,
+				"to": 554140
+			},
+			"text": " Using your voice to communicate some sort of strategy might be a good way to organize it."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:14,340",
+				"to": "00:09:21,920"
+			},
+			"offsets": {
+				"from": 554340,
+				"to": 561920
+			},
+			"text": " Running off on your own to chase a separate fight or being baited chasing that dash light until you're halfway across the map is just bad."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:21,920",
+				"to": "00:09:28,880"
+			},
+			"offsets": {
+				"from": 561920,
+				"to": 568880
+			},
+			"text": " Make sure fights are ending faster because while you fight for three minutes, that one other team is just getting the objective for free."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:29,540",
+				"to": "00:09:33,480"
+			},
+			"offsets": {
+				"from": 569540,
+				"to": 573480
+			},
+			"text": " The next thing that I need a lot of gold players to start to do is to think ahead."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:33,820",
+				"to": "00:09:36,540"
+			},
+			"offsets": {
+				"from": 573820,
+				"to": 576540
+			},
+			"text": " And you can do this because you've reached a point of basic understanding."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:36,760",
+				"to": "00:09:39,060"
+			},
+			"offsets": {
+				"from": 576760,
+				"to": 579060
+			},
+			"text": " You have good understanding of the objective."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:39,620",
+				"to": "00:09:41,900"
+			},
+			"offsets": {
+				"from": 579620,
+				"to": 581900
+			},
+			"text": " Maybe you start to understand loadouts a little bit better."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:42,220",
+				"to": "00:09:43,140"
+			},
+			"offsets": {
+				"from": 582220,
+				"to": 583140
+			},
+			"text": " So you can plan ahead."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:43,260",
+				"to": "00:09:47,020"
+			},
+			"offsets": {
+				"from": 583260,
+				"to": 587020
+			},
+			"text": " Instead of standing, waiting around, start getting ahead of the plan."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:47,580",
+				"to": "00:09:51,440"
+			},
+			"offsets": {
+				"from": 587580,
+				"to": 591440
+			},
+			"text": " When you tap vault, set up gateways, set up zip lines, jump pads, goo."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:51,740",
+				"to": "00:09:53,900"
+			},
+			"offsets": {
+				"from": 591740,
+				"to": 593900
+			},
+			"text": " Start getting ready to move the cash out."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:54,220",
+				"to": "00:09:59,020"
+			},
+			"offsets": {
+				"from": 594220,
+				"to": 599020
+			},
+			"text": " Maybe after you plug, instead of just standing around, waiting for something to happen, start setting up defenses."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:59,260",
+				"to": "00:10:00,780"
+			},
+			"offsets": {
+				"from": 599260,
+				"to": 600780
+			},
+			"text": " Move gas canisters to the point."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:01,120",
+				"to": "00:10:02,580"
+			},
+			"offsets": {
+				"from": 601120,
+				"to": 602580
+			},
+			"text": " Place gateways above the point."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:02,960",
+				"to": "00:10:06,340"
+			},
+			"offsets": {
+				"from": 602960,
+				"to": 606340
+			},
+			"text": " Set up barricades so that your team can defend from a specific location."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:06,820",
+				"to": "00:10:07,880"
+			},
+			"offsets": {
+				"from": 606820,
+				"to": 607880
+			},
+			"text": " Place mines on the point."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:08,760",
+				"to": "00:10:15,680"
+			},
+			"offsets": {
+				"from": 608760,
+				"to": 615680
+			},
+			"text": " Whatever you have in your loadout to help you one step ahead of whatever you're currently doing is going to be a massive game changer for golds."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:15,920",
+				"to": "00:10:19,780"
+			},
+			"offsets": {
+				"from": 615920,
+				"to": 619780
+			},
+			"text": " Maybe you realize the cash out stations are so far from the vault."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:20,060",
+				"to": "00:10:24,360"
+			},
+			"offsets": {
+				"from": 620060,
+				"to": 624360
+			},
+			"text": " So instead of going to the vault, just go to the station and wait for your enemies to bring the box to you."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:24,560",
+				"to": "00:10:29,760"
+			},
+			"offsets": {
+				"from": 624560,
+				"to": 629760
+			},
+			"text": " Instead of just running to the vault and then you end up being behind the enemies as they run ahead and then they set up before you."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:29,760",
+				"to": "00:10:33,560"
+			},
+			"offsets": {
+				"from": 629760,
+				"to": 633560
+			},
+			"text": " So if you start to learn all those things, maybe you're going to end up reaching platinum."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:33,880",
+				"to": "00:10:41,780"
+			},
+			"offsets": {
+				"from": 633880,
+				"to": 641780
+			},
+			"text": " For the players that have finished their placement games and still pushed forward with a couple of victories and you have a good understanding of the game, you're going to end up somewhere around platinum."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:42,280",
+				"to": "00:10:51,940"
+			},
+			"offsets": {
+				"from": 642280,
+				"to": 651940
+			},
+			"text": " And now while you have some good insight on how the game is played and how other people are going to be playing, you probably lack the mentality to stay level headed at times."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:52,100",
+				"to": "00:10:56,540"
+			},
+			"offsets": {
+				"from": 652100,
+				"to": 656540
+			},
+			"text": " This doesn't mean you're raging, but you probably overlook a lot of things and you don't learn from them."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:56,820",
+				"to": "00:10:58,940"
+			},
+			"offsets": {
+				"from": 656820,
+				"to": 658940
+			},
+			"text": " Maybe you refuse to swap gadgets to counter enemies."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:59,340",
+				"to": "00:11:03,120"
+			},
+			"offsets": {
+				"from": 659340,
+				"to": 663120
+			},
+			"text": " You see there's a bunch of heavies in a lobby but refuse to bring glitch grenade."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:03,440",
+				"to": "00:11:13,100"
+			},
+			"offsets": {
+				"from": 663440,
+				"to": 673100
+			},
+			"text": " There's probably a lot of basic stuff you know that you're ignoring and you probably start to blame a lot of your losses or when fights go wrong, you're going to blame it on your teammates rather than yourself."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:13,560",
+				"to": "00:11:17,060"
+			},
+			"offsets": {
+				"from": 673560,
+				"to": 677060
+			},
+			"text": " This is the phase of ranked where you need to start focusing on where you can improve."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:17,680",
+				"to": "00:11:21,520"
+			},
+			"offsets": {
+				"from": 677680,
+				"to": 681520
+			},
+			"text": " Everyone will be different depending on the class and the loadout that you bring."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:22,000",
+				"to": "00:11:25,580"
+			},
+			"offsets": {
+				"from": 682000,
+				"to": 685580
+			},
+			"text": " But some common mistakes that I see are bad pathing for fights."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:25,640",
+				"to": "00:11:31,820"
+			},
+			"offsets": {
+				"from": 685640,
+				"to": 691820
+			},
+			"text": " So instead of taking a fight head on, even though you have pretty good aim, you should start taking fights from high ground."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:32,040",
+				"to": "00:11:39,160"
+			},
+			"offsets": {
+				"from": 692040,
+				"to": 699160
+			},
+			"text": " You're going to have a higher success rate when you're pathing to a higher ground to a building rather than just right out in the open."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:39,500",
+				"to": "00:11:42,260"
+			},
+			"offsets": {
+				"from": 699500,
+				"to": 702260
+			},
+			"text": " Start thinking about how to win your fights."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:42,340",
+				"to": "00:11:46,660"
+			},
+			"offsets": {
+				"from": 702340,
+				"to": 706660
+			},
+			"text": " And when you lose your fights, consider where your enemies killed you from and try to learn from that."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:47,140",
+				"to": "00:11:52,620"
+			},
+			"offsets": {
+				"from": 707140,
+				"to": 712620
+			},
+			"text": " Find better angles, even take red barrels to open up different areas for the fight."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:53,240",
+				"to": "00:11:58,580"
+			},
+			"offsets": {
+				"from": 713240,
+				"to": 718580
+			},
+			"text": " You need to start using the environment a little bit here as well because you could get initiation damage with certain barrels."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:58,980",
+				"to": "00:12:01,680"
+			},
+			"offsets": {
+				"from": 718980,
+				"to": 721680
+			},
+			"text": " Maybe you need to knock down cranes that the enemies are using."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:02,040",
+				"to": "00:12:06,920"
+			},
+			"offsets": {
+				"from": 722040,
+				"to": 726920
+			},
+			"text": " Just stop walking straight in a line to your death and utilize the environment as much as you can."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:07,340",
+				"to": "00:12:08,740"
+			},
+			"offsets": {
+				"from": 727340,
+				"to": 728740
+			},
+			"text": " Position a lot better."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:09,200",
+				"to": "00:12:12,120"
+			},
+			"offsets": {
+				"from": 729200,
+				"to": 732120
+			},
+			"text": " You need to start taking your game sense to the next level to reach diamond."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:12,540",
+				"to": "00:12:15,140"
+			},
+			"offsets": {
+				"from": 732540,
+				"to": 735140
+			},
+			"text": " Communication is going to be a big thing for platinum players."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:15,700",
+				"to": "00:12:18,560"
+			},
+			"offsets": {
+				"from": 735700,
+				"to": 738560
+			},
+			"text": " In lower elos, having a mic is a huge difference, don't get me wrong."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:18,840",
+				"to": "00:12:21,940"
+			},
+			"offsets": {
+				"from": 738840,
+				"to": 741940
+			},
+			"text": " But in platinum, you need to work on your communication even more."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:22,420",
+				"to": "00:12:23,660"
+			},
+			"offsets": {
+				"from": 742420,
+				"to": 743660
+			},
+			"text": " Call out low HP targets."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:24,020",
+				"to": "00:12:26,600"
+			},
+			"offsets": {
+				"from": 744020,
+				"to": 746600
+			},
+			"text": " Tell your team to reset and retreat when it's needed."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:26,900",
+				"to": "00:12:31,780"
+			},
+			"offsets": {
+				"from": 746900,
+				"to": 751780
+			},
+			"text": " Communicate your intentions, whether it be to engage, play for objectives, stall, wait for an opportunity."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:32,040",
+				"to": "00:12:34,280"
+			},
+			"offsets": {
+				"from": 752040,
+				"to": 754280
+			},
+			"text": " Third party, et cetera, et cetera."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:34,400",
+				"to": "00:12:39,480"
+			},
+			"offsets": {
+				"from": 754400,
+				"to": 759480
+			},
+			"text": " There are so many things in the finals and communication is key to help you and your team succeed more."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:40,080",
+				"to": "00:12:42,940"
+			},
+			"offsets": {
+				"from": 760080,
+				"to": 762940
+			},
+			"text": " The more coordinated your team is, the more success you're going to have."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:43,360",
+				"to": "00:12:48,040"
+			},
+			"offsets": {
+				"from": 763360,
+				"to": 768040
+			},
+			"text": " And if you don't have a mic, try using pings to the best of your abilities and type when needed."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:48,700",
+				"to": "00:12:57,460"
+			},
+			"offsets": {
+				"from": 768700,
+				"to": 777460
+			},
+			"text": " And if you're on console and you can't see the text, getting a mic is pretty cheap and it is a pretty big boost to your success."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:57,460",
+				"to": "00:13:04,920"
+			},
+			"offsets": {
+				"from": 777460,
+				"to": 784920
+			},
+			"text": " So we've reached diamond now, the stepping stone between the top 500 players and those who are pretty dang good."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:05,560",
+				"to": "00:13:09,800"
+			},
+			"offsets": {
+				"from": 785560,
+				"to": 789800
+			},
+			"text": " So how do we get ruby and how do we get that juicy red reward at the end of each season?"
+		},
+		{
+			"timestamps": {
+				"from": "00:13:10,480",
+				"to": "00:13:12,240"
+			},
+			"offsets": {
+				"from": 790480,
+				"to": 792240
+			},
+			"text": " So this is where you're going to need to lock in."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:12,840",
+				"to": "00:13:14,380"
+			},
+			"offsets": {
+				"from": 792840,
+				"to": 794380
+			},
+			"text": " Mistakes will be punished a lot."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:14,820",
+				"to": "00:13:17,020"
+			},
+			"offsets": {
+				"from": 794820,
+				"to": 797020
+			},
+			"text": " So the biggest tip is to play more calculated."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:17,740",
+				"to": "00:13:19,140"
+			},
+			"offsets": {
+				"from": 797740,
+				"to": 799140
+			},
+			"text": " Stop taking so many risks."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:19,680",
+				"to": "00:13:21,320"
+			},
+			"offsets": {
+				"from": 799680,
+				"to": 801320
+			},
+			"text": " Stop just mindlessly going in."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:21,660",
+				"to": "00:13:26,100"
+			},
+			"offsets": {
+				"from": 801660,
+				"to": 806100
+			},
+			"text": " Make sure that your team is on board with your decisions and try to eliminate all your mistakes."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:26,100",
+				"to": "00:13:32,360"
+			},
+			"offsets": {
+				"from": 806100,
+				"to": 812360
+			},
+			"text": " The more mistakes you make, the more they will be punished because diamond players will take advantage of all your mistakes."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:32,660",
+				"to": "00:13:35,160"
+			},
+			"offsets": {
+				"from": 812660,
+				"to": 815160
+			},
+			"text": " So it's going to be quite easy to notice when you mess up."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:35,340",
+				"to": "00:13:42,160"
+			},
+			"offsets": {
+				"from": 815340,
+				"to": 822160
+			},
+			"text": " With all the understandings that you've developed, reviewing your own gameplay is going to be a pretty useful tip here."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:42,400",
+				"to": "00:13:43,400"
+			},
+			"offsets": {
+				"from": 822400,
+				"to": 823400
+			},
+			"text": " And you can do this in game."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:43,500",
+				"to": "00:13:44,960"
+			},
+			"offsets": {
+				"from": 823500,
+				"to": 824960
+			},
+			"text": " You don't even have to record your gameplay."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:45,140",
+				"to": "00:13:48,060"
+			},
+			"offsets": {
+				"from": 825140,
+				"to": 828060
+			},
+			"text": " However, I do recommend recording your gameplay and watching it back."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:48,140",
+				"to": "00:13:50,380"
+			},
+			"offsets": {
+				"from": 828140,
+				"to": 830380
+			},
+			"text": " But you need to work on removing those mistakes."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:50,380",
+				"to": "00:13:56,400"
+			},
+			"offsets": {
+				"from": 830380,
+				"to": 836400
+			},
+			"text": " So after your death, consider what you could have done better while you're waiting to respawn or get revived."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:56,700",
+				"to": "00:14:00,340"
+			},
+			"offsets": {
+				"from": 836700,
+				"to": 840340
+			},
+			"text": " But you need to start working on making the best decision rather than just the first decision."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:00,980",
+				"to": "00:14:02,980"
+			},
+			"offsets": {
+				"from": 840980,
+				"to": 842980
+			},
+			"text": " It's okay to play a little bit slower in diamond."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:03,380",
+				"to": "00:14:06,560"
+			},
+			"offsets": {
+				"from": 843380,
+				"to": 846560
+			},
+			"text": " Give yourself time to weigh all the options and make the best decision."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:06,940",
+				"to": "00:14:13,500"
+			},
+			"offsets": {
+				"from": 846940,
+				"to": 853500
+			},
+			"text": " The more you get in the habit of thinking ahead of your actions, the better you will become at making the right decision faster."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:13,880",
+				"to": "00:14:16,060"
+			},
+			"offsets": {
+				"from": 853880,
+				"to": 856060
+			},
+			"text": " It's a simple tip, but a massive game changer."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:16,420",
+				"to": "00:14:19,760"
+			},
+			"offsets": {
+				"from": 856420,
+				"to": 859760
+			},
+			"text": " It's not always about being as fast as you can, but making the best decision."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:20,080",
+				"to": "00:14:24,780"
+			},
+			"offsets": {
+				"from": 860080,
+				"to": 864780
+			},
+			"text": " Once you start analyzing a lot of these situations, the right decision is going to come faster."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:24,920",
+				"to": "00:14:27,520"
+			},
+			"offsets": {
+				"from": 864920,
+				"to": 867520
+			},
+			"text": " And that is when we're going to start to reach those Ruby ranks."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:28,380",
+				"to": "00:14:34,900"
+			},
+			"offsets": {
+				"from": 868380,
+				"to": 874900
+			},
+			"text": " Start learning new tech is going to be something that is going to go for all players in general."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:34,900",
+				"to": "00:14:43,900"
+			},
+			"offsets": {
+				"from": 874900,
+				"to": 883900
+			},
+			"text": " But whether it's a basic combo of goo and jump pad or maybe gateway combo with the jump pad, start learning new tactics and apply it in game."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:44,040",
+				"to": "00:14:46,060"
+			},
+			"offsets": {
+				"from": 884040,
+				"to": 886060
+			},
+			"text": " We're constantly learning new strategies."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:46,460",
+				"to": "00:14:54,560"
+			},
+			"offsets": {
+				"from": 886460,
+				"to": 894560
+			},
+			"text": " So watch top players, ask them questions, try to implement as many new techs as you can, and this will elevate your gameplay so much."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:54,740",
+				"to": "00:15:03,300"
+			},
+			"offsets": {
+				"from": 894740,
+				"to": 903300
+			},
+			"text": " The more strategies and the more combinations of gadgets that you understand, the more that you can apply in your game and adapt to every situation."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:03,540",
+				"to": "00:15:11,220"
+			},
+			"offsets": {
+				"from": 903540,
+				"to": 911220
+			},
+			"text": " Sometimes that small little combination of a jump pad plus goo might be the difference between you winning and losing in such a high elo."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:11,220",
+				"to": "00:15:16,320"
+			},
+			"offsets": {
+				"from": 911220,
+				"to": 916320
+			},
+			"text": " Well, maybe you are in top 500 and you've gotten the Ruby, but you still want to improve."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:16,660",
+				"to": "00:15:22,780"
+			},
+			"offsets": {
+				"from": 916660,
+				"to": 922780
+			},
+			"text": " Maybe you just kind of keep edging around top 500, but you want to secure yourself in top 100 or something like that."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:23,120",
+				"to": "00:15:30,840"
+			},
+			"offsets": {
+				"from": 923120,
+				"to": 930840
+			},
+			"text": " So the best tip I have is to watch your own gameplay and watch top players that stream and post YouTube videos almost as much as you play the game."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:31,040",
+				"to": "00:15:33,600"
+			},
+			"offsets": {
+				"from": 931040,
+				"to": 933600
+			},
+			"text": " If you don't watch others, you won't learn new things."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:33,940",
+				"to": "00:15:36,640"
+			},
+			"offsets": {
+				"from": 933940,
+				"to": 936640
+			},
+			"text": " If you don't watch your own gameplay, you won't notice your own flaws."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:37,100",
+				"to": "00:15:39,340"
+			},
+			"offsets": {
+				"from": 937100,
+				"to": 939340
+			},
+			"text": " You will end up being stuck in a rut of not improving."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:39,960",
+				"to": "00:15:42,520"
+			},
+			"offsets": {
+				"from": 939960,
+				"to": 942520
+			},
+			"text": " Try your best to polish your gameplay once you're here."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:43,080",
+				"to": "00:15:48,940"
+			},
+			"offsets": {
+				"from": 943080,
+				"to": 948940
+			},
+			"text": " Trying some tournaments out, maybe even getting in some scrims or pugs, is also a really good way to push your skill."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:49,380",
+				"to": "00:15:56,320"
+			},
+			"offsets": {
+				"from": 949380,
+				"to": 956320
+			},
+			"text": " As you're going to be playing against some of the best players in the game, and they will punish you for all your mistakes, so you will not be able to make as many there."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:56,680",
+				"to": "00:15:58,380"
+			},
+			"offsets": {
+				"from": 956680,
+				"to": 958380
+			},
+			"text": " Subscribe to the channel if you haven't already."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:58,700",
+				"to": "00:16:02,180"
+			},
+			"offsets": {
+				"from": 958700,
+				"to": 962180
+			},
+			"text": " I do a mix of gameplay, educational, and general tips for the finals."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:02,560",
+				"to": "00:16:03,400"
+			},
+			"offsets": {
+				"from": 962560,
+				"to": 963400
+			},
+			"text": " Thank you to all my members."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:03,600",
+				"to": "00:16:06,600"
+			},
+			"offsets": {
+				"from": 963600,
+				"to": 966600
+			},
+			"text": " Comment below what rank you are at and what your goal rank is."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:06,840",
+				"to": "00:16:10,140"
+			},
+			"offsets": {
+				"from": 966840,
+				"to": 970140
+			},
+			"text": " Hopefully you can come back to this video after you've reached a higher rank."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:10,520",
+				"to": "00:16:16,520"
+			},
+			"offsets": {
+				"from": 970520,
+				"to": 976520
+			},
+			"text": " Remember, even if you've reached a higher rank, never forget the basics, and I will say you in the finals."
+		}
+	]
+}

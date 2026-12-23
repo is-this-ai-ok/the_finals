@@ -1,0 +1,109 @@
+# How pro teams THINK in The Finals Esports (Strategy / Macro Guide)
+# channel: ArdyIRL | uploaded 20250905 | 9:16 | https://youtu.be/bK9crXzcc5g
+
+[0:00] The finals is growing every single day, and as the esports and competitive side of the finals continues to grow larger, I've had the pleasure of watching the skill expression of the players and teams at the top of the top get better over time since the very beginning.
+[0:14] And since I've been covering the esports side of this game, I asked you guys, my community, what kind of video you wanted to see next, and the vast majority of you wanted to learn about the strategies that esports teams use at the highest level of competition in the finals.
+[0:28] At first, I pointed to guides that some of my fellow creators put out in the past, but then I realized something surprising.
+[0:34] Over time, as new gadgets and weapons were released, and as the meta changed alongside balanced tweaks and adjustments, I was surprised to see just how different pro teams play the game as it is now, compared to even just one year ago.
+[0:47] My name is Artie, and I'm a full-time caster and coach for the finals. If you love the finals and you love esports, a like and subscribe would be good for both of us.
+[0:56] If you want to stomp your ranked lobbies and grind to diamond or even ruby, or if you just want to know what it takes to win the grand major at Dreamhack Stockholm, then you need to understand the difference between micro and macro mechanics.
+[1:08] When referring to micro in a game, you're thinking about things like aim and movement.
+[1:13] In the finals, you can also think about things like knowing how to climb a building, knowing how to use gadgets effectively, and everything else that can usually be trained and practiced on your own.
+[1:22] Macro is the strategy and overall big picture of the match, with a big focus on objectives and team play.
+[1:28] Think about how strategy can change based on which team is in control of the cashout.
+[1:32] Different decisions, like how a team rotates through a map, or chooses to play above or below a cashout, or knowing when to play split or together, etc, etc.
+[1:40] It's important to remember that the finals is a sandbox game after all.
+[1:44] And while individual skill expression is weighted just as highly as team play and strategy, I have seen countless pro players fall behind because they aren't adapting new strategies as fast as the other teams around them.
+[1:56] This video will be focused on the macro of the finals as it's played at the highest level right now ahead of the DreamHack major.
+[2:04] Understanding why teams make certain decisions, what kind of timing and urgency teams operate on, and identifying the conditions that trigger specific reactions from pro teams.
+[2:13] And while I might make a video on four team cashout in the future, this video is mostly focused on the bread and butter of the finals esports, the 3v3 final round format.
+[2:23] Although it's worth noting that both cashout and 3v3 final round will be played in the grand major at DreamHack Stockholm.
+[2:29] And if you're curious about the format of the major, you can check out this video right here.
+[2:33] But for now, let's get started.
+[2:35] In final round 3v3 format, you can break it down into two repeating steps.
+[2:39] Vault fights and cashout fights.
+[2:42] Vault fights are important to understand because they set the stage for the fight over the real objective that comes right after.
+[2:47] And while it's easy enough to say that vault fights don't matter, this game is a lot easier when you control more space than your opponents.
+[2:54] Especially on open maps with punishable spawns like Skyway or Fortune Stadium.
+[2:59] Knowing what to do in the face of RNG is what makes this game so fun and interesting.
+[3:05] Depending on the spawns, it might happen that one team is naturally closer to a given vault than the other.
+[3:10] But choosing to take advantage of that is not always going to be the best option.
+[3:13] Sometimes, the spawns can divide the map in half, where one team is perfectly in between the vault and both cashouts.
+[3:19] Sometimes, one team might be able to take a height advantage really early on.
+[3:23] And while it's not possible to ever really know what to expect, it's how teams take the fight over the vault that make or break the opening minutes of each match.
+[3:31] With the first vault fight, this is the purest form of team fighting that can happen.
+[3:35] With no timer giving any one team an advantage, this is where it really does just come down to mechanical performance.
+[3:42] But even through that, there is still some strategy to look for here.
+[3:45] Some teams might just choose to steal the cashout without being noticed, or to use the lack of timer pressure to rotate and take a team fight from a better position.
+[3:53] But in the second and third vault fights, the team that won the first cashout will have the advantage of being able to hold the vault until the match timer expires.
+[4:02] And although this hasn't really ever happened in any tournaments, this possibility still forces the other team to take the fight.
+[4:08] No matter what happens, though, the most important part of any vault fight is making sure to get the team wipe and managing your time when bringing the vault to the cashout.
+[4:16] A common strategy from a team about to lose a vault fight is to try to throw the vault as far away from the cashouts as possible before getting team wiped.
+[4:24] This means that when their team respawns, they have a lot more timer to work with on the cashout for everything that comes next.
+[4:30] There have been a lot of cases where two whole team fights can happen over a vault before the first cashout has even started.
+[4:37] Before we talk about cashout fights and how teams strategize around them, we need to define one term.
+[4:43] Kiting.
+[4:43] Kiting is a strategy where players get their enemies to chase after them intentionally in order to lead them somewhere else, like a kite on a string.
+[4:50] This is going to be important later.
+[4:52] Now that we're all on the same page, let's talk about how teams defend a cashout.
+[4:56] Defending a cashout can either be the simplest or most complicated part of the finals, based on a few things.
+[5:02] The sandbox of the virtual arena gives us more than enough variables to worry about,
+[5:05] and these variables are what makes things different match to match, even on the same cashout spawn.
+[5:10] One of these factors is initial time to set up.
+[5:13] If a team finishes a vault fight right next to the cashout without anyone on their team dying,
+[5:17] they can have upwards of 30 seconds to deposit the cash, set up defenses, and take position on height or otherwise,
+[5:23] before the enemy team even gets a chance to respawn and get close.
+[5:27] But maybe a team chose to leave the vault fight without wiping the other team.
+[5:31] Or maybe after finishing the fight, they had to revive a downed teammate or two.
+[5:34] Or maybe the cashout was on the other side of the map.
+[5:36] Sometimes, teams will have zero time to set up, and this will really make a big difference in how teams are able to approach their defenses,
+[5:43] and what opportunities the other team might capitalize on.
+[5:46] If a team does have enough setup time, though, it can be really easy to set up a stalwart defensive position
+[5:52] that can make it almost impossible for teams to push, depending on what spawns are available.
+[5:56] Typically, you'll see pro teams climb to the maximum height possible in order to gain information,
+[6:01] and deal early damage if they're playing for rain, looking for that early damage in order to have an advantage in the coming fight on their terms.
+[6:09] But sometimes, that height doesn't matter.
+[6:11] Sometimes, that early damage doesn't get the chance to come through, and the attacking team will just dive onto the point without any warning.
+[6:17] This is where kiting comes into play.
+[6:19] Depending on how close to the cashout the defending team is playing, and how much pressure the attacking team is putting on the objective,
+[6:25] not to mention how much time is remaining on the cashout station itself, the defenders have two options.
+[6:31] Hiding or fighting.
+[6:32] If the attacking team is pressuring to steal the objective before taking the fight,
+[6:36] defenders will usually respond with a fight, initiated by stalling the steal by means of cashout manipulation,
+[6:42] goose stalling, or kidnapping the stealer.
+[6:44] But, if the attacking team is focusing on taking the team fight before moving to the cashout,
+[6:48] the defenders will try to make the fight last as long as possible, by kiting the team away from the point.
+[6:54] This allows the timer to tick down long enough to make it easier for the defenders to stall a steal,
+[6:59] while pressuring the attackers to chase, stuck between finishing the team fight, or sending someone to steal the objective.
+[7:05] Kiting is all about balance, and pro teams will always have a fast way back to the point,
+[7:10] usually via the gateway or dematerializer.
+[7:12] Kiting is also usually only done when a team has the opportunity to stall a cashout,
+[7:17] should one of the attackers decide to go and steal.
+[7:19] If the heavy knows that they can get somewhere to use the RPG, perfect.
+[7:23] Otherwise, this is why you usually see pro teams in the finals use C4.
+[7:28] But now, let's change perspective.
+[7:29] For the team on the attack, not only do they need to worry about how much prep time the enemy team had,
+[7:34] but they also need to consider the timer.
+[7:36] Two minutes is usually enough for two team fights on any given cashout in pro league,
+[7:40] although some teams can opt to take the fight slow in order to guarantee just one fight.
+[7:45] If the attacking team didn't get wiped during the vault fight, speed is everything in order to prevent the defenders from getting time to set up comfortably on the point or on height.
+[7:53] Sometimes, teams can get caught out moving away from the cashout they just started, allowing for an opportunistic steal,
+[7:59] like in this fight in the Grand Major Open Qualifiers between SSG and the Kansas City Pioneers.
+[8:04] But most of the time in these situations, these first team fights tend to end quickly.
+[8:09] If the defending team had time to set up on height, the attacking team needs to do their best to find an opening to break through,
+[8:15] either by getting an early kill for themselves or dealing enough damage to force the defenders to lose their angle.
+[8:20] Alternatively, brute forcing their way in by surprise attacking through a gateway.
+[8:24] After that, it's all about understanding how the defenders are playing.
+[8:27] Is it possible to finish the team fight quickly?
+[8:29] Is it possible to isolate any player that's out of position?
+[8:32] Is it better to bait the defenders back to the point by faking a steal?
+[8:36] All of these things are what makes the finals esports so exciting in the first place.
+[8:40] Was this video helpful?
+[8:41] Did this video teach you anything new?
+[8:43] Or is there something I missed?
+[8:45] Definitely let me know in the comments.
+[8:46] I love seeing the discussion around the pro scene in this game, and I do my best to respond to as many comments as I can.
+[8:52] And if you want to get coached yourself, or you just want to find teammates that care about this game as much as I do, join my Discord.
+[8:58] It's a great place to chat about the esports side of the finals, and you can also join me playing World Tour with viewers on stream every week.
+[9:04] Thank you so much for watching this video all the way to the end.
+[9:07] Don't forget to like and subscribe if you haven't already, and don't worry, you'll see me around.

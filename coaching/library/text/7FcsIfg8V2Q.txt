@@ -1,0 +1,957 @@
+# Macro and Micro Coaching - THE FINALS
+# channel: Appoh | uploaded 20260501 | 1:14:04 | https://youtu.be/7FcsIfg8V2Q
+
+[0:00] So today we have a coaching video. A lot of people have been asking for these to come back so I thought it'd be really fun to do a VOD review with somebody that I've actually done coaching with in the past.
+[0:09] I reached out to see if anyone was interested and Sleepy reached out. So we're going to be going over some of the progress that they have made, talk about some of the changes in their gameplay,
+[0:19] and then get into some of the pros and the cons of basically what they've been doing. And a lot of this VOD ended up being a discussion around macro and micro decisions here.
+[0:29] So I want to quickly briefly talk about what those are. So basically macro is a lot of the bigger decisions that you will make throughout the game.
+[0:36] Stuff like, hey, we should go to A or B, or we should focus this in order to get the win.
+[0:41] Whereas micro is stuff that is a little bit more involved in the small decisions that you make in the middle of a fight.
+[0:48] So stuff like deciding to focus a specific target, using your gadgets to their fullest potential, and some of the movement in mid-fight decisions that you might make.
+[0:58] So now that you kind of understand the difference between those two terms, let's get into the review.
+[1:02] And we're going to take a quick break from the finals content to talk about today's sponsor, FlexiSpot.
+[1:07] So you might be asking, why would you ever want to replace your chair?
+[1:11] I find it's really important for people like me who spend all day at the computer, whether it's streaming, editing YouTube videos.
+[1:17] I find it's really important to make sure that whatever chair I use is very reliable and very comfortable and isn't going to give me back pain in the future.
+[1:25] So it's really important to avoid using chairs like this.
+[1:31] So why choose the C7 Max?
+[1:34] Well, there's an adjustable headrest, being it perfect to get the ideal angle for whether you are just working or relaxing.
+[1:41] It's fully adjustable, being able to change the backrest, the lumbar support, which is really important to make sure that you are supporting your lumbar when you spend so much time at the computer.
+[1:51] You can customize the seat depth.
+[1:53] Speaking of the seat, we have a latex seat cushion with memory foam to ensure a very soft and suitable seating position for even up to 12 hours in a day.
+[2:04] Another big selling point for me is I don't have to have the armrests attached.
+[2:07] Now, the armrests do come with a lot of adjustability, so they're fantastic.
+[2:11] Check out the links below.
+[2:12] 10-year warranty, 30-day return-free policy.
+[2:16] Use the code C750 to get $50 off of your purchase.
+[2:19] Check out the C5 chair or the C7 morpher for more options within your budget.
+[2:24] On May 10th at 9pm, FlexiSpot is celebrating Mother's Day with a 65% off site-wide, so make sure you guys upgrade your mom's setup with ergonomic comfort.
+[2:34] Now back to the video.
+[2:35] I think the first time that I had coached you, I can't remember what your rank was.
+[2:39] Was it like flat or diamond or something like that?
+[2:42] It was low diamond.
+[2:44] Low diamond.
+[2:44] What are you at currently?
+[2:46] Currently, I'm like 40k-ish.
+[2:50] 40k-ish.
+[2:51] Okay.
+[2:52] Have you gotten to Ruby at all yet?
+[2:55] I've been in and out, but this season I think I peaked at like 516.
+[3:03] Oh, okay.
+[3:03] So you're like right on the cusp this season.
+[3:05] I mean, there's still plenty left, but yeah.
+[3:08] Yeah.
+[3:08] Well, that's good to see.
+[3:10] So in terms of like goals, you said that you wanted to like compete or you wanted to have some sort of engagement in the like pro scene, competitive scene.
+[3:18] Have you entered into any tournaments or have you kind of dipped your toes in that area at all?
+[3:23] Honestly, no, because I haven't had a consistent stack for any period of time.
+[3:28] I've kind of like right now I'm playing with a group of people, just kind of like a small LFG group.
+[3:35] Yeah, we just play with whoever's on pretty much.
+[3:38] Fair enough.
+[3:40] Now, hours played, you have over 1,000.
+[3:42] It was like 1,168 is what I know did on our like last session together.
+[3:47] Do you know what it's at now or?
+[3:49] I'm at 1,400 exactly in game.
+[3:51] Okay.
+[3:52] Wow.
+[3:52] So you've been grinding.
+[3:54] You've been grinding.
+[3:54] When you play heavy, what spec do you use and how like important do you find that like healing synergy with your teammates is?
+[4:04] Mostly been playing mesh with the double light and it's like super important for healing.
+[4:10] Like I'll have one light hit a flank and then another light kind of play around me and then pocket me while I pull aggro.
+[4:16] And then we just kind of like rotate out.
+[4:19] Yeah, I always find that like for me that was always one of the best ways that I learned was just like if I'm wanting to learn heavy when I play light and stuff, it's like I kind of realize what I want from the other classes.
+[4:30] And I feel like this is like a really good example of like, you know, when you're light or medium, you need to focus on healing your heavy a lot because when you're playing heavy and you get healed, you notice how like stronger your fights are.
+[4:40] So yeah, exactly.
+[4:42] And the next thing talks about when you're playing light to make sure that you're a little bit more silent and play a little bit more solo when you're defending so that you can have some sort of line of sight of your heavy and of the cash out.
+[4:54] So if one player is basically kiting, then the rest of them kind of need to have vision of them so that you can have that sort of play style.
+[5:04] So understanding light previously from our sessions, has that tied into how you play heavy when you're defending in terms of like understanding where your lights are positioning or even telling them what to do?
+[5:15] Yeah, definitely.
+[5:16] Like 100%.
+[5:17] Being on heavy now, especially without a medium, I can't really ape by myself.
+[5:24] So it's like the comms are super important.
+[5:27] And if I get a strongly strong opener, I have to make sure that my lights are around me before I ape or I'm just dead.
+[5:34] Yeah.
+[5:35] So the next thing we have is as a heavy, try to communicate how you want to engage the fight so your team can be ready to assist you whenever you need.
+[5:43] So this is kind of what you were just kind of mentioning, how communication is really important.
+[5:48] Do you feel like you've been communicating really well or like a little bit more when it comes to engaging, at least to make sure that your lights are on the same page before kind of getting too crazy?
+[5:58] Yeah, honestly, I'll like comm, like I'm looking for an RPG here or like they're here or I'm looking for a winch.
+[6:04] And I'll just have them kind of look around.
+[6:08] Honestly, I'll have them sometimes just not shoot at people so they're unknown.
+[6:12] And I'll just like, like in an open area like the courtyard in Monaco or something, I'll just jump in there and throw a good grenade.
+[6:23] It's just really helpful to to calm and bait myself.
+[6:27] Yeah, that's fair.
+[6:29] Now, I want to kind of point out this next note.
+[6:31] So basically it says as a light, you can't be the front line for your team to try to find flanks and side angles.
+[6:36] Now, I think a lot of people can relate to this of just being really annoyed with your light whenever they do this, just kind of running in and dying.
+[6:44] So as a heavy, have you kind of noticed this with your teammates or is this something that kind of like, you know, might have clicked when you're playing heavy trying to get to a fight and your light rushes in and dies right away?
+[6:55] Yeah, that's definitely happened.
+[6:57] Yeah.
+[6:59] But I think that I think last time when we talked about me frontlining as a light is kind of what pushed me into playing heavy again, because I really like frontlining.
+[7:08] I just couldn't do it on light.
+[7:09] Yeah, I feel that.
+[7:10] I feel like a lot of people that do run in and die first should definitely like pick up heavy because the play style is just catering to that.
+[7:16] And it's it is super fun once you start to understand it.
+[7:19] Yeah, for sure.
+[7:21] Alrighty.
+[7:22] Well, that's kind of the basis of some of the stuff we discussed before.
+[7:25] So let's hop into the gameplay here.
+[7:28] Okay, so for teams, we have HML, HML, and then HHM, and then currently we're HML.
+[7:36] I'm plus 50.
+[7:37] I'm minus 30, bro.
+[7:40] Okay, so for the weapons, gadgets, and reserves here, so we are on Mesh, Lewisgun, RPG, Dome Shield, C4, so a very standard meta.
+[7:51] And then in the reserves, we have Shaq and SA-12 with Healing Emitter and Goo.
+[7:54] So I feel like across the board, this is a very hard meta heavy.
+[7:59] There isn't really too much to kind of point out here.
+[8:02] I think this is a really good one.
+[8:04] Out of curiosity, what is your sort of reasoning for swapping to certain reserves here?
+[8:12] Um, if there are multiple heavies, I like to play SA because I really struggle.
+[8:18] If I get in there in front line, I feel like I can't ever drop my Mesh against two heavies.
+[8:25] Especially if like one's running a Lewis or M60 or something.
+[8:28] So if I run SA, sometimes I'll run a Goo Grenade.
+[8:30] I like to throw the Goo Grenades between the two heavies and just ISO a fight with the guy that's in front.
+[8:35] And then, you know, just pop Mesh, keep heals.
+[8:38] I think I swapped SA for the next two rounds because we get suspended structures.
+[8:43] Um, so I have a little bit more building to play inside of.
+[8:46] Okay.
+[8:46] But, um, and I, I also like Lewis against, uh, more lights because if I play Shaq, I just can't ever, like, kill more than one at a time with the really low mag.
+[9:00] That's fair.
+[9:01] I feel like for me, it really depends on, um, uh, like map, play style, everything like that.
+[9:07] So for the most part, for me, I usually use SA-12 on specifically like closer range maps.
+[9:11] But I do know that like a lot of people will rock this basically all the time.
+[9:15] Um, and then for me, I really like bringing Shaq as like a general weapon.
+[9:19] And I do actually really like playing Shaq when there is tons of lights.
+[9:23] Um, just because I feel like I can usually like kill them with one clip.
+[9:27] Um, the Lewis gun, I can still kind of do that, but, uh, the, the Shaq just kills them quicker, especially when they're like dashing in your face.
+[9:34] But I think I'm mad at like this Monaco.
+[9:36] It's like, uh, Lewis gun is a fantastic pick.
+[9:39] I usually just play, uh, Lewis gun on Monaco because it's just so many rooftop fights, but I do feel like suspended structure.
+[9:45] I would stick with Lewis gun because you can just stand on top of those instructions and just beam people as they push.
+[9:51] And after they've lost almost all, all their HP pushing up through a jump pad or a zip line or whatever,
+[9:56] you can just ape them for the rest.
+[9:58] It's not like you really need to play that SA-12.
+[10:01] Yeah.
+[10:01] I just like, I just, I would prefer to play SA-12 all the time if I could.
+[10:05] SA-12 is so fun.
+[10:07] It's just super fun.
+[10:08] Yeah.
+[10:08] Yeah.
+[10:09] They drop.
+[10:15] Both have these different rooms.
+[10:18] They took it.
+[10:39] They took it.
+[10:39] We can look, we can look you just go B.
+[10:48] Never sledge.
+[10:48] Never sledge.
+[10:49] Never sledge.
+[10:50] Never sledge.
+[10:51] We're just running through the rooms here.
+[10:54] Look out there, there.
+[10:55] They went up.
+[10:56] I mean, let's just go B.
+[10:57] I mean, let's just go B.
+[11:00] They haven't plugged.
+[11:02] You're the worst people ever, bro.
+[11:05] Yeah, but think about how, like, stalled this box is going to be.
+[11:07] I mean, the box isn't stalled.
+[11:08] We got to meet them.
+[11:09] We got to meet them.
+[11:10] Let's just go B.
+[11:10] Go B.
+[11:10] Go B.
+[11:11] Okay.
+[11:11] I want to kind of go over a couple of things here because I feel like you're actually playing
+[11:14] this really well and you made a calm that I wish had happened.
+[11:18] I think you probably know what I'm talking about.
+[11:21] I want to point out this right here.
+[11:23] So you saw where he was.
+[11:25] They dropped.
+[11:26] And you lobbed this C4.
+[11:27] I love this C4, essentially using it as a frag grenade.
+[11:31] Really good usage of it.
+[11:33] I find a lot of people don't get C4 usage out of it.
+[11:36] Or sorry, C4 usage in fights very well.
+[11:38] So this was a really good throw.
+[11:40] Even though it didn't hit anybody, I really like the idea here.
+[11:43] I really like that you're also not dropping or getting too crazy because we haven't really
+[11:47] fully understood what the team is or what they're doing.
+[11:50] And we can just assume if they're inside the building that they want to hunker.
+[11:53] They probably want to play close range.
+[11:55] And since you have, you know, Lewis gun, you probably want to play long range.
+[11:58] So I really like that you're not kind of getting too crazy here and you're being patient
+[12:01] and waiting for it.
+[12:03] But you do make a really good call.
+[12:04] Can you TP, like, reverse that out?
+[12:06] You said, can we TP, reverse that out?
+[12:08] That's exactly what should have happened here.
+[12:10] And I feel like if we wanted to commit to this, we could have actually dropped down.
+[12:14] So that way we can look in and sort of scout a little bit.
+[12:16] Obviously, this runs the risk of them having close range and melting you.
+[12:20] But if they are going to be, you know, giving you a gateway, which your teammate definitely
+[12:23] could have just placed a gateway up here, instantly threw it down.
+[12:27] You hop down, grab this, and then you're instantly back up.
+[12:31] So there is definitely a world where you guys could have done this.
+[12:35] Let's skip forward a little bit.
+[12:37] So you guys decide to go B.
+[12:38] He's actually on a gun and not to the door.
+[12:41] I heard the invislight.
+[12:44] Yeah, while it is kind of frustrating to not get the plug on A, I don't mind this call
+[12:48] of going B.
+[12:49] Even though you might be going into, like, a third party or having to deal with a lot,
+[12:53] if people are just going to hunker down forever, it's probably best to just get onto some sort
+[12:57] of objective, you know, there could be some play where you guys kind of drop down
+[13:02] and start scouting, maybe find some red barrels, but you don't want to waste an entire, like,
+[13:06] you know, objective just dancing around with a team that just wants to hunker down forever.
+[13:11] Yeah, me too.
+[13:13] I think there's a...
+[13:14] Give me that call, because they're a double-header.
+[13:16] They're going to take a long time to get there, and I didn't want to deal with a stagger.
+[13:19] Yeah, I got shot.
+[13:22] It's not a bad guy.
+[13:23] Just watch that hole, watch that hole.
+[13:25] Nice, good pick.
+[13:26] Oh, amazing, man.
+[13:27] They're coming to double it, huh?
+[13:30] Oh, yeah, I remember this.
+[13:31] This is, like, rage-inducing.
+[13:33] Oh, no.
+[13:35] So we got a team that's actually trying to double the box.
+[13:39] That would definitely tie into, like, them being a sledgehammer,
+[13:41] because a lot of melee players tend to try and go for double boxes,
+[13:45] since they can kind of, like, just camp out in all the chaos that happens at a double box,
+[13:50] but a very interesting start to the game, for sure.
+[13:54] I'm so dead.
+[13:56] I'm dead.
+[13:57] Lights.
+[13:59] Lights near pad, front door, no cloak.
+[14:04] There's another team here.
+[14:05] Bar, bar, bar, bar, bar, bar.
+[14:07] Purple's probably brought it over.
+[14:10] Pink steel.
+[14:11] Yeah, yeah, steel, steel.
+[14:12] Bring it over here.
+[14:13] That's my dome.
+[14:15] His light's, like, hiding.
+[14:18] Yeah, okay.
+[14:18] Dome shields are super important.
+[14:19] Purple's probably brought it over.
+[14:21] So I'm going to go over...
+[14:22] Pink steel.
+[14:23] Yeah, steel, steel.
+[14:24] I get that, like, your idea here is obviously just, I'm going to throw it into here.
+[14:30] It'll probably bounce, and then you get, like, some sort of dome shield coverage of the cash out.
+[14:35] I get that, but it's really important that we understand the usage of dome shield here.
+[14:39] So typically what you're looking for with all of your dome shield uses is basically you want to do it when you're playing on the full aggression or the full retreat.
+[14:52] Anything in between we typically don't do, or it's specifically for stealing.
+[14:57] But since this dome shield is only about five seconds, I think it is, you need to make sure that you're properly utilizing it.
+[15:05] A steel in a cash out round is seven seconds.
+[15:08] It's six seconds whenever we get to a final round.
+[15:12] But this is going to disappear before we fully finish the steel.
+[15:16] So throwing it here when nobody's even on it is obviously just bad timing.
+[15:21] We probably should be waiting for, like, the proper time to use it.
+[15:25] And it makes total sense as a heavy to just hop in here.
+[15:28] And then you can use your mesh, which is full HP, by the way.
+[15:32] And just, you know, hold mesh for your team as they go for a steel.
+[15:37] Since we know that a lot of the chaos that we have seen is to our left, and I think we saw one person inside the building recently that is one of the enemies.
+[15:45] And you have two teammates here, so if all three of you are on point, you have a little bit more control.
+[15:50] And a lot of people probably aren't going to be, you know, sticking their neck out to defend another team.
+[15:56] Maybe they will, but I think that would probably be the better play.
+[16:00] And then if you want to use dome shield, you use it for when the fight happens.
+[16:03] For when they actually push, then you can drop it and start fighting.
+[16:06] But other than that, you don't want to, like, waste it here.
+[16:10] Even if we were to say hypothetically that goes in, I know that it was a waste, but, like, I'll just pretend it went in.
+[16:14] It still wouldn't have been useful.
+[16:17] Especially since right here, you have your teammate that just popped a goo.
+[16:20] This cover is better than the dome shield.
+[16:23] Light's, like, hiding.
+[16:26] He's got ice on you, he's got ice on you.
+[16:32] I couldn't get in at all.
+[16:33] He's up, he's up, he's up.
+[16:36] Heels, heels, heels, heels, heels, heels, heels, heels.
+[16:40] Oh, that hurts. Heels, heels, heels, heels.
+[16:43] Runs away, doesn't heal you. Runs past the light.
+[16:48] He got juked by the invis.
+[16:52] This, I get that this covers you, but right now you can already see there's no room here.
+[17:00] You can make the jump from here, and I feel like you should be mechanically skilled enough to do this,
+[17:04] where you just jump the window and then mantle this window here, and then you get in and help him.
+[17:11] I highly doubt that somebody at your level can't make this jump.
+[17:15] It's a very simple ledge to ledge, but that's what we should have done.
+[17:24] There's a team on us. They're pushing us, pushing us.
+[17:28] Good job.
+[17:32] Okay, so one thing that I'm not a big fan of is using RPGs in buildings, especially for entry damage.
+[17:44] I think exit damage is fine, like finishing engage, but...
+[17:48] So we know that they're taking roof, so these are a couple things that we need to keep in mind.
+[17:56] Your teammate.
+[17:58] And your teammate.
+[18:00] One of them directly behind you.
+[18:02] Great.
+[18:02] So this is the more, you know, this is your medium.
+[18:05] This is a person that's on you.
+[18:07] You have another teammate that is almost 100 meters away.
+[18:11] So the way that you kite in this scenario is towards your light, because any kiting inside the building, the light can't help.
+[18:18] And, like, you just need to come and ask for them, ask for help here.
+[18:22] Instead, what we do is we peek up here, even though we've heard that they're on the roof.
+[18:25] So now you are peeking at a disadvantage.
+[18:28] You're looking up at people that are going to have high ground over you, you know, in a 1v3 essentially right now.
+[18:36] Like, your vision right now is you're looking at something that could inevitably be a 1v3, and then obviously you have your teammate next to you.
+[18:42] So if they drop down, then it's a 2v3.
+[18:44] No matter what, these odds are not in your favor.
+[18:47] You also have multiple things that are off cooldown that you are able to utilize to some degree, along with having a relatively healthy shield.
+[18:56] What we should be doing here is placing our C4.
+[18:59] If you know that they're on the roof, and you know that this hole right here is, like, a super obvious spot for them to drop in from,
+[19:05] then what we need to do is just throw our C4.
+[19:06] You can throw it on the roof, throw it on the wall, you can throw it on the ground here.
+[19:10] Personally, I like throwing it on the roof.
+[19:13] This is very, very good, because then they can't, like, instantly pop it or anything.
+[19:17] And as they hop down, you can just pop this and do some damage.
+[19:21] But we need to basically prepare for the fact that they're going to be dropping in, and then you can play around the windows off to your right here.
+[19:30] Even this one, the balcony off to the right, because we need to be able to move towards our light here.
+[19:36] They're going to be the one that can actually help you in the fight.
+[19:38] If you're going to kite and hold your mesh, if you're running out this window, holding your mesh towards the building,
+[19:46] then that means that your light is going to be able to just help you as all of the enemies just start flooding down.
+[19:52] And if they want to go for the steel, that's fine.
+[19:56] That's completely, like, okay for them to go for the steel, because you're not ready for this fight.
+[20:00] Like, this tells me you are not ready for the fight.
+[20:03] This guy is way too far to be able to fight a building fight like this.
+[20:07] So, like, reading what's going on here, this was a very silly peek.
+[20:15] And then, yeah, obviously this guy kind of funnels in here.
+[20:20] And then you use your RPG, and as you can see right here, you lost a massive chunk of your health.
+[20:28] So, it's like, you basically just RPG killed yourself.
+[20:31] And I understand maybe you just want to quickly do some damage to the people that are, you know, pushing you right now,
+[20:37] and they are low HP, which is good.
+[20:38] But you also just don't have somebody to follow up and get these kills.
+[20:42] So, it's just...
+[20:43] It would have been better to just, again, run out the window and kite towards your light
+[20:48] and have somebody that could potentially help you, and you just hold your mesh.
+[20:52] I'm dead.
+[20:53] But now that your body's in here, it makes it very difficult.
+[20:55] Light's a bar. Light's a bar.
+[20:56] Light's a bar. They're all so low. Heavy got full healed.
+[21:00] Heavy got full. That light's below.
+[21:01] I'm my dead.
+[21:03] Heavy's full.
+[21:05] Four seconds. Four seconds. I'm up.
+[21:07] Nice.
+[21:07] So, your teammates actually did do some decent damage.
+[21:16] So, I'm of the assumption that, you know, if we didn't nuke ourself and we just instantly ran out of the building here
+[21:22] and kited towards them, if we had pre-placed that C4 when we heard them on the roof
+[21:26] and then they drop in, you pop that C4, you run out the building, you hold mesh.
+[21:31] As they kite out, your light's right there to help you out.
+[21:34] If they want to chase you, then, you know, your medium can just kind of shoot them,
+[21:38] but your medium will probably just follow with you anyways.
+[21:41] But then it's like you can follow, or they can follow you, or they can like stay in the windows
+[21:45] and not be able to fully chase and engage.
+[21:48] And then by the time you're regrouped with your team, you can use your gateway,
+[21:52] you can use a jump pad, whatever, to get back to the building and retake this fight as they go for the steal.
+[21:57] Because once they go for a steal, this means that one person's out of the fight.
+[22:00] So it turns into a 3v2 in your favor, because one of them is not doing anything.
+[22:07] So kiting would have been the play here, and you had a perfect opportunity to.
+[22:12] And just understanding where your team is and what you're capable of
+[22:16] is something that you always need to be kind of figuring out mid-game.
+[22:22] We can wait.
+[22:24] I slid right into the down.
+[22:26] One, one.
+[22:30] Last one, last one, last one on purple.
+[22:36] Huge, nice one WS.
+[22:40] Everything around that fight was much cleaner.
+[22:42] I like this a lot.
+[22:42] You guys went for like a hard engage with the jump pad here.
+[22:49] You got a nice RPG entry kill.
+[22:52] The only thing that I would switch up here is throwing a dome shield first.
+[22:58] So just like after that RPG, I'd instantly swap to the dome shield.
+[23:01] Throw it around here, wherever you were going to fight.
+[23:04] And then you can fight within that dome shield.
+[23:05] Because you did take a bit of damage that your teammates had to heal up.
+[23:09] Not the end of the world.
+[23:10] Overall, it was pretty good.
+[23:12] And then here, instead of like, you know, dying, you instantly slid into a mesh, which is really good.
+[23:18] Last one, last one, last one on purple.
+[23:19] The moment that he turns away, you decide to throw your dome shield, which isn't the worst.
+[23:23] I mean, it's the last person, so you probably don't need to waste the dome shield.
+[23:26] But I think it's kind of irrelevant at this point in the stage of the fight.
+[23:33] But yeah, just an earlier dome usage would have been like a little bit cleaner.
+[23:36] But overall, this is a pretty clean engage.
+[23:39] That's me.
+[23:41] I'm coming, I'm coming.
+[23:42] This place has like a bad time.
+[23:44] RPG back.
+[23:48] We don't have to fight this.
+[23:50] We can leave.
+[23:51] Yeah.
+[23:51] Nice good pick.
+[24:00] They're going to stop the rest if we just leave.
+[24:03] Alright, good shit on good macro here.
+[24:05] I really like the fact that you guys are not just like over committing to the fight.
+[24:09] The light getting one pick is totally fine.
+[24:11] It's not like they're over committing to it.
+[24:12] They're still relatively close to you guys.
+[24:15] But I'm guessing, since this is a good macro play, that if there was a team that was closer
+[24:20] to you in money, you know, if someone had really close money, you probably would have stayed
+[24:25] for that fight in order to push the lead.
+[24:28] But I'm sure you recognize that purple is not worth your time in this case.
+[24:32] It's better to just move on to the next vault and carry on the momentum because the risk
+[24:37] here is just not worth the reward.
+[24:39] Having them lose a percentage of their money and you losing a lot of your time is not worth
+[24:42] it when you currently have the money lead.
+[24:45] Obviously, they will have the money lead if they get this, but you guys currently have
+[24:49] in the first place in terms of all of the successfully.
+[24:53] He really wants me.
+[24:54] He really wants me.
+[24:54] Do you want a good?
+[24:58] Pink light absolute.
+[24:59] I'm getting in this fight.
+[25:00] I'm getting in this fight.
+[25:02] You're a little right now.
+[25:03] Medium 4 bar.
+[25:04] Medium 4 bar.
+[25:04] Pink light's one.
+[25:05] There's another team on theme.
+[25:07] Over there?
+[25:08] It's orange.
+[25:12] There's a gate.
+[25:12] There's a gate.
+[25:13] There's a gate.
+[25:16] Pink light absolute again.
+[25:17] On me.
+[25:18] I'm getting in this fight.
+[25:21] I'm going box.
+[25:24] I'm going box.
+[25:32] Okay, so I'm going to talk about a little bit of micro here.
+[25:38] So there's a couple of good things, a couple of bad things.
+[25:40] Purple should go fine.
+[25:45] Pink light absolute.
+[25:45] I'm getting in this fight.
+[25:46] I'm getting in this fight.
+[25:47] This is a good call.
+[25:49] You know, you need to kill pink in order to steal D.
+[25:52] So I like that, you know, you're getting into the fight once you know that there's some sort
+[25:56] of advantage that you've gained.
+[25:57] So it's good.
+[25:58] Another thing that I really like is that initially you start shooting the heavy.
+[26:01] You instantly swap over to the medium because you know that the medium is a higher priority
+[26:06] target.
+[26:06] So this is really good target switching and decision making here.
+[26:10] You're low right now.
+[26:11] Medium score bar.
+[26:12] Medium score bar.
+[26:13] Pink light's one.
+[26:13] There's another team on the team.
+[26:15] Again, even you saw the heavy, but you knew, well, it's not really worth my time.
+[26:18] I'm mainly focusing on the medium and the light.
+[26:20] So again, good decision making throughout this in terms of keeping your priority straight.
+[26:30] I said I was hoping someone would go up those stairs when I hit that pad.
+[26:36] Yeah, yeah, yeah, yeah.
+[26:37] I was looking forward to something.
+[26:43] Unfortunate that we don't get the light here, but your teammate is able to trade it out.
+[26:47] So that's really good.
+[26:47] So here's where the next little micro thing happens.
+[26:51] So the RPG is not the play.
+[26:54] You have a C4 here and you have a little angle here that was probably what you would want
+[26:59] to do.
+[27:00] So you'd want to throw your C4 into this little corner piece that you can see here.
+[27:06] It will go behind the goo.
+[27:08] It will damage the target that you know is behind here.
+[27:11] It will also blow up this wall, which means that like this wall plus this goo blowing up
+[27:16] means that if they replace some sort of goo, they can't cover both angles.
+[27:20] Basically, what you did was you would actually play.
+[27:25] So what you did was you RPG'd to the left here, which just breaks
+[27:29] this wall and they can instantly replace the goo again here, which just recreates this.
+[27:35] Like you blowing up this wall is irrelevant to you finding the person that's behind their
+[27:40] goo wall, which, you know, they're likely posted up behind this wall.
+[27:44] So this wall would have been better to break if you wanted to break one, but they again could
+[27:47] have just placed goo.
+[27:48] Placing the C4 on the ceiling here is going to blow up more angles that you can play into
+[27:54] versus just the one angle that they can again prevent.
+[27:57] Another thing about this is that the RPG ends up hurting you a little bit.
+[28:01] While it's not a lot, it's just little micro things like this that can kind of tally up in
+[28:05] certain fights and just making the right decision throughout the entire one is really important.
+[28:09] C4 was a better decision.
+[28:11] And even that you could have thrown the C4, instantly popped it, swapped to your RPG and
+[28:15] instantly sent an RPG into the room.
+[28:19] Right.
+[28:19] That would have blown up.
+[28:20] Everything there would have done tons of damage to him.
+[28:22] And it would have been a much more decisive kind of versus this or instantly resets.
+[28:29] And the thing at this point is like, for me, I'm like, okay, I fucked up, but I can still
+[28:35] throw a C4 right here and do some damage to him.
+[28:38] And again, push this.
+[28:39] It's just a little bit delayed from the initial decision.
+[28:42] But another thing is you do have a jump pad that is right below you and you are running
+[28:47] a little bit out of time.
+[28:48] It's not like, you know, it's completely over.
+[28:50] You still got a decent amount of time, but we might want to just head over to our teammate
+[28:53] knowing that this person's here and just kind of like, you know, let them sit in the
+[28:57] corner, they're going to have to break themselves out at this point.
+[29:00] I think the only reason I used RPG to open that wall was because I was afraid of light
+[29:05] defender coin with the box being almost over.
+[29:08] I was just trying to pick as many as I could to stagger their revive or their coins, I guess.
+[29:14] And that's good, but it's like also, you know, that mediums are going to be throwing
+[29:17] goo grenades, especially when they already did.
+[29:19] So it's like, if you're going to break a wall, make sure that the next goo grenade they
+[29:22] throw isn't going to be something that can fully prevent your next push.
+[29:26] C4 just makes a little bit more sense.
+[29:29] It's important though.
+[29:31] Uh, help orange in.
+[29:38] Stopped by LH.
+[29:39] Actually, I do not want orange in.
+[29:41] I can take that back and pink in.
+[29:43] Actually, I don't want pink in either.
+[29:45] Keep purple in.
+[29:47] I'm fine with orange or pink.
+[29:48] I don't like the LH one.
+[29:51] I just don't want pink.
+[29:52] Yeah, I don't want pink.
+[29:55] Watch out! Down there!
+[29:57] I'm here, I'm here, I'm here.
+[30:06] Much like pushing that, he took the two body out.
+[30:21] Oh, that's good.
+[30:23] Wait, Purple also got to 0 and 4.
+[30:25] I didn't kill him.
+[30:32] It's Purple, it's Purple.
+[30:33] Double Heavy.
+[30:35] Heavy's here, he's half.
+[30:37] I'm in a good place to aggro the other side of the cave.
+[30:39] All three on me.
+[30:40] Okay, moving up.
+[30:41] I'm on the ground.
+[30:43] Looking for an RPG, if I get an RPG drop.
+[30:45] Oh, I got dropped.
+[30:47] Push that?
+[30:48] Yeah.
+[30:49] No, no, no, no, no.
+[30:51] I'm in a good place.
+[30:53] I'm in a good place.
+[30:55] I'm in a good place.
+[30:56] Very good engage.
+[30:59] I should have led with a dome.
+[31:01] I would have survived.
+[31:04] Can I say I don't even really mind that.
+[31:06] Like, I do agree, like, Dome probably would have helped, but...
+[31:08] All three on me.
+[31:09] Okay.
+[31:10] Moving up.
+[31:11] I just want to kind of, uh...
+[31:13] Looking for an RPG.
+[31:14] If I get an RPG drop.
+[31:15] Oh, I got dropped.
+[31:16] You kind of said that you're looking for an RPG, which is good because it's like you were told that they're all kind of together.
+[31:21] Yeah.
+[31:22] So an RPG entry does kind of make sense.
+[31:24] And your teammate just switched.
+[31:25] So this is a really good time.
+[31:27] Dome.
+[31:28] Dome.
+[31:29] Dome.
+[31:30] Dome.
+[31:31] with the rpg and then hopping down right away um you could dome to be completely honest the reality
+[31:37] here is like with a charge and slam and a winch and all three of them hunkered up here by the time
+[31:42] you've thrown your dome shield and pulled out your gun again that dome shield's probably just dead
+[31:48] so it's like you could entry with it but it's it's kind of like irrelevant like it wouldn't really
+[31:53] make too much of a difference in a situation if you're further away maybe you want to block some
+[31:58] bullets as your teammates are pushing but if you're the first one in like this um
+[32:05] and you were able to just absolutely melt them so uh yeah pushing in and instantly melting them
+[32:10] instead of using your dome shield honestly is is fine i feel like both could work really both could
+[32:15] work but it's like they would they would also have a little bit more time to react if you do throw your
+[32:19] shield and then have to pull out your weapon and they barely had time to react by the time you had
+[32:23] killed we could just gonna make a decision it's got to be in like 10 seconds let's go let's go let's go
+[32:32] it's gonna be tight though
+[32:46] i got me i got it i got it
+[33:15] this gate this game
+[33:26] good shape huge
+[33:30] okay i will say it's nice that you guys got this and it's nice to take that away from pink since they
+[33:34] did have a bit of a lead um i do think the macro call was bad only because this relies a lot on both
+[33:41] those teams being really bad um for the most part it's like once you roll up to that that third party
+[33:47] situation a lot of people that are decent uh improperly they'll probably just instantly retreat to
+[33:53] playing passive waiting for you to do something and then killing you um because they don't have much
+[33:58] time or maybe one of them does leave and doesn't really commit to the fight but for the most part
+[34:02] it's like you guys kind of got this because the the other teams really failed and that person ended up
+[34:08] missing their their um their goo block like other people end up missing some other stuff people died
+[34:13] early uh when they could have played a little bit cleaner um but it was a very high risk with like
+[34:18] very minimal reward because purple end up stealing b so it's not like you guys get both you still just get
+[34:23] one but the the main thing is now you have a bit of a money lead over pink but that's only early and it's
+[34:29] not like a game deciding kind of a decision uh for the most part this can put a target on your back
+[34:35] especially for pink who's probably really pissed at the third party um so they could potentially just
+[34:40] get petty and try to grief you the rest of the game
+[34:48] we're getting pretty far from our team at this point like they're 50 meters away
+[34:52] i think i'll be dead on my body
+[34:54] where should we go in
+[34:57] uh orange below you got that box sleepy yep i'm on the box second floor second floor second floor
+[35:03] i'm one i'm on
+[35:07] i'm coming i'm sorry i'm sorry my body i'm not going he's rising rising rising
+[35:13] i'm chasing that you said you're chasing the heavy which you go further and then i'm going to
+[35:18] the light so i think what you really should have done is just focused on the fight that's
+[35:22] immediate in front of you instead of going way past um and fighting somebody else luckily the enemies
+[35:30] were fighting each other killed each other and you're keeping a few of them i think i'll be dead on my body
+[35:37] where should we go i'm getting
+[35:40] uh orange below you got that box sleepy
+[35:42] yep i'm on the box second floor second floor second floor
+[35:47] i'm one i'm on
+[35:51] i'm coming i'm sorry i'm sorry we do end up getting to the sniper as well here
+[35:55] uh luckily your teammates
+[35:56] i'm not going he's rising rising rising they're the ones that just held the box forever
+[36:00] so it's interesting that you communicate one thing but so obviously we know during here that um pink is
+[36:23] dead so you know that they'll be respawning but you don't acknowledge the fact that um
+[36:29] orange here is about to respawn as well so
+[36:34] uh realistically it's like you know it could be a gamble on where they spawn but one team should
+[36:39] spawn on you one team should spawn the other it should be acknowledged that both teams have respawn so
+[36:43] that you can kind of plan accordingly um you never know like one like pink could respawn and then be
+[36:49] like well actually i want to go over to see because that team that like you know third part of me on the
+[36:55] first box and then orange gets that that respawn as well and then you have two teams like
+[37:00] so it's just important to acknowledge all the respawns that are happening
+[37:03] versus just like one
+[37:05] watch for yeah watch for pink yeah watch for pink and then you guys run into orange is that sniper
+[37:15] i mean i'm lucky just ego peeking this game that's one tapped he's on controller bro be careful
+[37:21] that's the time i realized a glitch that something used to be glitches actually on top of me here open up
+[37:27] yeah so right as the teams uh respawn you
+[37:57] so you can definitely turn away and start looking like in this direction and back at it
+[38:00] um whenever teams are respawning your focus should be on anything uh like uh else beside your box like
+[38:06] you should be looking in this direction towards the forest behind you even in the middle they could
+[38:12] potentially spawn your construction but there's plenty of different spawn locations and you need
+[38:16] to be scouting for those if you're going to be on top of this of course your light typically is the
+[38:20] scout in this situation but nobody communicated that there was two teams respawning nobody's communicating
+[38:25] what they're they're looking for um it's fine to not expect everybody to kind of communicate
+[38:30] everything but you could obviously be doing one of those things eventually you check uh this side
+[38:35] which is good but it was the the timing on it was like you know you you went to do it after they've
+[38:40] respawned and there's been a couple seconds is that your tp it is yeah and they're they've already
+[38:46] pushed this corner building here yeah i can see them now on the roof here so they never got spotted
+[38:53] until they were here and like there was plenty of time like if they had spawned in this forest if you
+[38:57] guys were actually looking over at it or somebody was this could be the calm that they spawned here
+[39:01] they're pushing up there can be some free damage and at least everyone can now prepare a little bit
+[39:05] better for this uh specific scenario that's happening right now i'm trying to get him
+[39:24] you know i was expecting him to like rpg you guys nah he's ready to rpg bro he's already
+[39:37] okay good macro again i feel like your macro is pretty like uh solid across the board from like
+[39:42] the last game to this a lot of decision making of like when to fight when not to fight uh focusing
+[39:48] objective uh rotating out a lot of the a lot of it is really good the only one was uh that i really
+[39:53] noticed was just leaving your initial box to go for the third party was a bit too much of a gamble
+[39:57] when you could have had a bit more of like a guaranteed 3v3 kind of situation like i said
+[40:02] if you roamed up to the other one and the teams just played better or were a little bit more prepared
+[40:06] for a third party um if any of them are scouting and spotted you early then they could kind of play
+[40:11] a little bit more passive and switch up their their plan uh so you could have potentially ended up
+[40:15] with no cash outs early on luckily it panned out for you um but the macro that i've seen in a lot of
+[40:21] this like decision making is actually behind this i think i chased the speedy wow that's another team
+[40:33] i got a dude behind me it's one more one more one we might get padded on i got a point light on me
+[40:37] light on me light on me i probably would have chased that too
+[40:44] that's my glitch i can go tap
+[40:45] okay so now this is where there's a couple macro decisions to make we have uh first place but
+[41:07] because of um this plug we know that pink can pass us and we also have purple that could potentially um so
+[41:18] if they plug they get the 4k um they just tap this so they got the 1k from 13 to 14 plus they have
+[41:25] like the 18k um after obviously it's a total of like 22k that they can gain from this um so yeah
+[41:37] yeah well yeah plus um but yeah we get to 36 so this this passes you right so the the concern right
+[41:44] now um for me is basically if purple uh is able to plug this then this is their math right here so um
+[41:54] they have a a total of 22k from the box um being plugged and uh getting that cash out uh plus their
+[42:01] current 14k uh they end up passing you by a very small fraction mind you um so ideally this situation
+[42:09] here is you guys already got a kill so that's really good your entire focus from this situation is
+[42:15] kill purple even if orange gets this out and plugs it they don't pass you money-wise like you're safe
+[42:22] so all you have to do is basically just prevent purple from getting this plug and then you uh guarantee a
+[42:28] win condition for yourself there's also and not too much time left and having it doubled would be
+[42:34] completely fine so um since this is tapped and this is about uh halfway you know these are 20 seconds when
+[42:40] you tap so we can roughly say that this is about 12 seconds left um so you know we're gonna be at 120
+[42:48] um whenever this opens up so what i'm looking at here is am i able to prevent five once this becomes a cash box um can i
+[42:57] prevent it for a minute 20 seconds from going into the other cash out um if we can do that then we're
+[43:03] guaranteed to win and and specifically preventing purple from getting it like that is the win
+[43:08] condition that i see right now now i'm sorry they both use both thumbs
+[43:11] beauty you guys have basically secured your way all right go wide around and there's also plenty of
+[43:28] different ways that you can approach this now like you're so safe so it could be uh completely prevent
+[43:33] this from being plugged plug it into a uh because the extra 4k that you guys get being at 40k is like just
+[43:41] massive so it's like who cares at that point even if either of them steal it they're not going to pass
+[43:47] you um and pink needs to get this to pass you so it's like if somebody gets both of them you still
+[43:53] have a win condition so a being very close having no threat from two teams right now because pink
+[44:00] isn't going to fuck with you um purple is dead so they can't do anything orange desperately needs
+[44:05] it to be doubled so they're probably not going to want it to be an a but um you know you can kind of
+[44:11] take whatever approach you want here but like a is a win condition uh preventing it from being plugged
+[44:16] is a win condition it's more just about like what's going on right now where's orange what's the threat
+[44:20] like what is my uh my safest route to winning right now purple minus purple minus
+[44:34] minoki won't be playing really mantles i was like orange is right here
+[44:47] where did you have that that's one
+[44:49] 30 rpgs heavy stuff that's it
+[44:54] heavy on me heavy on me oh i can slide yeah i saw that a little bit okay so
+[45:16] here is like a another thing for like reaction timing and stuff yeah it's like a general rule of thumb i think
+[45:22] what we need to start doing is not holding rpg when we're in buildings it's rarely ever the thing
+[45:28] that you want to enter with like in a building so when you came up here you swap to it
+[45:35] and then swap off um if you're gonna have it out like you can just shoot at that point just
+[45:40] shoot the wall and then chase them down um but you really should have just had your sa12 out and you
+[45:44] would have had the reaction a little bit quicker to start shooting
+[45:51] and then here push in with the rpg which is good
+[45:56] um this is where it's like little tiny things i think could make a really big difference for you
+[46:02] um and this is one of those moments so let's watch this back
+[46:10] that's one good uh your teammate uh took some damage you push in this is good i like the rpg
+[46:18] right here you see that there's a fire barrel here what i would have done is just pick this up and
+[46:24] yeeted it at him um and then played within your dome shield um you can even play down a little bit
+[46:29] because something important to like take note of is your team just like or sorry your light
+[46:34] specifically just ran that way he was low hp um you could give your teammates a little bit of second
+[46:39] to reset and then what you can do is basically you have your dome pop here you throw this up at him
+[46:46] if he's winched he might even just winch this into himself and then what you do is you go here and you
+[46:51] just climb up the window and go from a different approach this this place right here is the most
+[46:56] obvious place for for him to look at you and he's just going to land this winch um very easily even
+[47:01] within your dome shield um you can land that but what you do is you end up just mantling up which is
+[47:07] a very predictable like approach like it's it's not too much like longer maybe an extra second really to
+[47:15] go here and just climb up this window and he's going to be distracted looking this way
+[47:19] and then you just push right in and just start blasting with the sa
+[47:25] that you gave him this free winch gave him a ton of damage and what you had to do is
+[47:29] instantly slide away so if your approach was better just a little bit more methodical
+[47:33] then you would end up um with a with a stronger heavy heavy on me and then the kite was good heavy on me
+[47:40] you're cutting around i wouldn't even have dropped it at this point i would have just kept
+[47:44] kiting because the time it takes to like drop your mesh and pull out the sa is kind of annoying um i
+[47:50] would just keep kiting and like let him keep shooting your shield it's still relatively healthy
+[47:54] and i know he's getting close so he might get in but another thing that you should be doing with mesh
+[47:59] um i feel like you should know that we've been over this before so here crosshair placement you are
+[48:11] looking directly at a floor right now so the way that your mesh is you can even see it against the wall
+[48:16] here you see how even right here where it starts coming out and where this is going you can see the pattern
+[48:25] of like the mesh here this is angled down so your mesh currently is is tilted down which means that
+[48:33] if he walks forward even if he stands here his head is going to poke through this you can even see
+[48:38] uh it very clearly on these boxes like look at the angle at which this mesh is clipping through the boxes
+[48:43] you can very clearly tell that this this mesh is angled down so it's like you standing here and the
+[48:50] box all the way over here this would be like someone's head and that's where that's where bullets
+[48:55] come from right bullets come from the head that's that's how video games work so it's like i never even
+[49:02] thought about that at all yeah so so him pushing up like he only has to basically be at about this line
+[49:08] here and he can shoot you because of where your meshes is angled so you need to have better crosshair
+[49:14] placement with this mesh and you need to look up you should be looking directly at him so that your
+[49:19] mesh is completely flat and you would see like all this would would be behind the mesh at that point
+[49:25] even a lot of this stuff here like you would be blocking a lot of this it would probably be clipping
+[49:28] through like here um versus that entire box so that's basically why he pushes in and then by here
+[49:37] he probably would be inside of your mesh he'd be able to hit you um but if you were looking up a
+[49:41] little bit and properly cutting backwards uh he wouldn't be able to get inside and then yeah you
+[49:47] drop your mesh here and he just quickly another thing is um high ground on these on these battles
+[50:02] you don't get a head peak because you're massive uh he does get a head peak so just just left and
+[50:09] then i just i should have yeah you can swing left and push him that way or you can just like jump up on
+[50:15] the box uh if he's gonna be hiding behind it and just have that high ground over him they can literally
+[50:19] hop up on the box and crouch and just like walk towards him um just eliminate his head peak
+[50:24] because the shotgun obviously does not want to play around that that's funny right here i got padded
+[50:41] one job you have that's my damage good damage i'm okay i'm okay i'm okay i'm okay
+[50:47] men's on box i guessed it you didn't bet i'm on you
+[50:52] i'm getting i'm getting i'm guys on my body he's two bars he's hiding but he's christ
+[50:57] well played did not go into fights make sure that you were able to uh get the t4 on it again
+[51:17] overall that was a good defense one thing that sucks is that i think that you got picked early but
+[51:24] yeah that's why i immediately padded oh what happened there i was holding space when i had
+[51:30] the pad and it mantles me when i hit the jump oh that's painful this would have been a pretty decent uh
+[51:42] oh did you get winch no i when i padded i was holding space bar it mounted me and it's like oh you
+[51:48] man told me yeah i have to beat him on roof just heavy's zipping up that is painful you can play stall we
+[51:54] both make plays just go run away i can't catch you that's gonna chase you though i killed life i would
+[52:02] have been really curious to see how that fight pans out if you actually hit that just chill chill chill chill
+[52:06] let's put it in a decent after you just go like hide in my corner no it's fine just go ahead we're up in
+[52:10] like a second i want us to be able to fight with you okay okay i'm hitting big bad all right i'm
+[52:18] hiding three two one
+[52:22] next half inside me man half inside me have these two bars on me two bar two bar two bar
+[52:30] okay i like this fight i like the call i'm asking for the the pad on the edge is really good
+[52:50] and then you call the target medium half inside he was a bit above half but i still like that you're
+[53:02] calling what target you guys want to focus this is really important as i have you to do when you're
+[53:06] engaging me me you're still kind of like trying to get them on on it uh they are not focusing your
+[53:13] target which is unfortunate um if the medium followed you i feel like this would have been a
+[53:17] little bit of a clean at least two bars on me two bar two bar two bar and then yeah instantly swapping
+[53:26] uh towards the direction you're getting shot light up a little more light light absolute on my body
+[53:35] on my body my body in the bush in the bush nice nice yeah that part was clean can you give me escape tp
+[53:43] i'm gonna full send this there's a pad behind you okay there's a pad right here
+[54:02] just like just like
+[54:05] absolutely absolutely absolutely literally absolute on the edge of the on the very end of the ramp
+[54:12] nice nice do we get that i got it yeah yeah you do it six seconds oh that's really close though
+[54:23] now we did oh no i think we discussed that uh i should have uh held mesh and got back in the
+[54:30] cave we forgot that they yeah there's a couple things here okay there's a spot right here okay so
+[54:40] bent half
+[54:46] okay so your your light got a kill which is really good you didn't have to full aggro here what i would
+[54:52] have done since there isn't too much time on the uh the cash out here is i would use your c4 so i'd
+[55:00] place the c4 right here ask your medium to just hop on and start stealing right away force them towards
+[55:05] you don't let them kite you
+[55:10] try to get this kill which is good so again one person left two of us alive you can grab this body here
+[55:22] your medium is alive with a with a defib grab this body hop down be like defib the body go to the steel
+[55:29] place the c4 right here as he's going to have to funnel in and you guys just win this like
+[55:36] this push was like kind of crazy maybe if there was more time than i could understand maybe you just
+[55:40] want to quickly finish just like just like whatever but like that's that's absurd to push like this
+[55:46] far up um against a light with this little time on the edge of the on the very end of the ramp you
+[55:52] guys had already won and then him going for the defib again it's like he could have just grabbed the
+[55:58] body brought it towards point then defib and then just instantly started stealing instead of like
+[56:03] going this far he also should have not gone around he should have stayed up and dropped uh behind this
+[56:13] goo uh him rear like going around the goo uh actually up the time timing a little bit he probably could have
+[56:21] saved a half second do we get that i got it yeah yeah you do it's six seconds oh that's really close
+[56:28] though now we didn't no apparently eight chill chill chill chill chill i'm good i'm good
+[56:40] i didn't make that jump i'm gonna get behind him get it they full deal the heavy chill chill chill
+[56:45] yep micro just chill chill chill you have a good fight the lights one hp we don't have any of the aggro
+[56:52] we don't have a pass
+[56:57] i'm flipping i'm flipping
+[57:01] they flipped to the lights with the heavy
+[57:05] you pad yet oh yeah i do i'm here right
+[57:15] right there nice good job on me medium i got picked oh my gosh he's on my trophy on my trophy
+[57:22] heavy coin i'm not calling
+[57:34] he's like you got this he's uh below the truck
+[57:39] evil
+[57:47] yeah you were just actually there's no way for me to get in there dude anything but killing the media
+[57:54] that's a bit of a messy fight for sure i feel like you could have went for the revive as well
+[57:58] instead of going for the rest of the fight
+[58:09] you're going to be dead can we flip can we flip thinking light fighting life the lights far light is far
+[58:15] i'm watching everybody just screw yourself for yourself mediums above you
+[58:21] i think you can't i think i think he was on this building i think he was in there i don't know where
+[58:34] he's gonna wait for coins just yeah stick together not give him ones
+[58:42] oh but i want to
+[58:46] oh but you shouldn't where do you want to play for this i know
+[58:49] play in you have the essay playing on you better at it than
+[58:54] i'm better at dash fighting against this light like we can play one one below
+[58:58] they both don't look like yeah let's cut sound they also might try to drop it in and winch it
+[59:03] we are are we bottom floor
+[59:05] tight in the corner we got ready to if we have to exit just jump out this window
+[59:09] i'm gonna put on some double drop
+[59:12] we got winch
+[59:17] heavy glitched
+[59:17] i said i'm in the middle of the heels heels heels heels heels heels heels
+[59:21] medium dead
+[59:25] dead dead dead dead
+[59:28] slight
+[59:31] one more one more
+[59:32] uh nice good job there's a little scuffed fight but uh there's a couple things for you this
+[59:38] this entire sequence is like it's just like riddles like uh unsure let's cut sound
+[59:45] they also might try to drop it in and watch watch everybody's moving here
+[59:50] if we have to exit just jump out this window
+[59:53] i'm gonna put on some double drop
+[59:55] we have to exit jump out this window no one's posted up near the window
+[59:59] he gets winched instantly you guys just go for the fight the call initially was like
+[1:00:05] hey if anything happens we go through this window kind of thing he's dashing towards it you can
+[1:00:09] throw this dome shield and help him back up with a mesh but it's like pushing into this fight is
+[1:00:14] really silly to me you can just place the dome shield here and then mesh for your teammate so that
+[1:00:19] your other teammate can heal them reset the fight like you guys have a uh like
+[1:00:25] like you you're you're kind of like currently losing the fight i guess so this would not be the time
+[1:00:31] and then you kind of swap to an rpg swap back like you feel very indecisive with like your rpgs
+[1:00:35] like i said for the most part you don't really like start with it you could have though
+[1:00:39] like as that guy was pushing uh in like your light you could instantly just rpg then throw dome shield or
+[1:00:44] throw dome shield closer to your light and then rpg the the doorway and stay further back towards the
+[1:00:49] door that was the original you lost a lot of hp here you're very lucky that someone didn't just
+[1:00:58] like push and kill you especially this when he just shoots the wall i think here i think
+[1:01:07] he also whiffed like almost all those shots like if he had better mechanics like you'd probably die here
+[1:01:17] slide
+[1:01:20] one more one more nice good job guys yeah well it was a good place there was a lot of little like
+[1:01:25] my perfect dashed out of that thing yeah yeah i'm assuming you guys win this yeah tournament winners
+[1:01:33] yeah yeah i think uh overall the um the macro from you is actually like very impressive i feel like
+[1:01:44] you're you're doing really really well with decision making i think some stuff you should really balance
+[1:01:48] uh risk versus reward like the first cash out but for the most part um a lot of your calls make a lot
+[1:01:54] of sense there seems to be a lot of information that you're actually utilizing in your decisions whether
+[1:01:59] it be people's uh like how much money people have who's up uh you have a general sense of like respawn
+[1:02:05] timers however it's not as clean as it could be or at least the timing and reaction time to it uh it
+[1:02:10] could be tightened up but at least you're aware of it so that's really good so overall macro is actually
+[1:02:15] very good um i'm very impressed uh there's a lot of little micro things that you might need to fix
+[1:02:20] and i think maybe this ties into the fact that you've kind of swapped uh classes and loadouts a lot like
+[1:02:25] you went from like heavy then you were light and heavy then you're like light now you're heavy again
+[1:02:29] so um i think there's like some medium in there as well i don't know either way you've kind of swapped
+[1:02:35] a lot so maybe that's kind of where some of the the micro mechanics might need to be tightened up for
+[1:02:40] the most part you kind of understand you know to entry with um your dome shield you're throwing it
+[1:02:46] towards the fights you're not wasting it too often there's been a few times where you had wasted it
+[1:02:50] like i pointed out um your your rpgs inside of buildings it's like it's it's confusing because
+[1:02:57] you keep swapping to it then swapping off of it so it's like you you kind of know that you're not
+[1:03:01] supposed to use it in a building but it still seems like you're gonna be using it and then when you do
+[1:03:04] it doesn't pan out so um we just need to kind of like think ahead or at least remind yourself when
+[1:03:11] you're in a building like hey we probably shouldn't entry with an rpg or if we are let's make sure we
+[1:03:15] got some good distance and we're ready for it um the next thing is to make sure that you're a little
+[1:03:20] bit more decisive in some of your calls for your teammates i think for the most part you actually
+[1:03:24] are a very intelligent player and i think you know what to do i would be trying to igl a little bit
+[1:03:29] more and try to like uh you know control the tempo of the game uh telling your your teammates what to
+[1:03:36] do a little bit earlier and try to like uh make sure you're not necessarily like micromanaging them
+[1:03:40] but i think for the most part you know like hey when to reverse gateway when to do this when to do
+[1:03:45] that and i think maybe the fact that you have flex picked quite a bit has definitely led you to
+[1:03:49] understanding a lot of these things um more so than most people that have coached like i think a lot
+[1:03:54] of people that would be uh high plat uh diamond level kind of uh heavy players typically don't have the
+[1:04:00] experience on the other classes so they don't always fully understand the synergy with the rest of the
+[1:04:05] team i think you do and i think that's like a very valuable thing that you should try and push even
+[1:04:10] further by um you know trying to be a little bit more of a leader within the voice comms and for
+[1:04:15] the most part a lot of the macro calls are good so um i would just trust yourself to kind of make even
+[1:04:19] more calls like that especially with like the the reverse gateway maybe you should try and call that a
+[1:04:24] little bit earlier like if you notice that they're hunkering down in that building you know you had the
+[1:04:28] right mentality maybe try and call it a little bit earlier and be like hey let's try and go for a
+[1:04:32] reverse gateway they're just going to be posted up in this building forever uh they're not pushing um another
+[1:04:38] thing is to try and get your teammates to try and look towards respawns and try to remind yourself to
+[1:04:44] also do the same if you know that teams are going to be respawning sue call that out say hey orange
+[1:04:48] you're going to respawn in like five seconds can you go and check forest i'll check park whatever it
+[1:04:52] may be as long as everybody's sort of on the same page and is prepared for those things and you guys
+[1:04:58] are all anticipating those things i feel like you're going to have a much cleaner experience
+[1:05:03] um another thing is when it comes to your sa12 i feel like some of the uh some of the mechanics
+[1:05:11] could probably be tightened up if you wanted to go into like some 1v1s with your friends i feel like
+[1:05:14] you could start to understand some better like sa12 mechanics because once it gets to a little bit of
+[1:05:19] like a you know close range buildings with like the lights and stuff you start to struggle a little bit
+[1:05:24] your aim gets a little bit shaky you tend to be better um versus a lot of the heavies but i feel
+[1:05:29] like the maybe it's just their slower movement or whatever but i would definitely try to like
+[1:05:33] push yourself to kind of master the mechanics and uh aiming of the sa12 if that's something that you
+[1:05:39] really want to push for because it is pretty good but i think it can be pushed even further
+[1:05:47] uh the next thing right oh sorry i was saying i think most of my time spent on sa has been winch
+[1:05:53] sa playing with an hml comp and i think only recently i've really been playing mesh with sa
+[1:05:57] i've kind of relied on the winch to kill lights and stuff you know but now it's just like i gotta get
+[1:06:03] some some reps on the the mesh just not being able to close distance yeah and uh another thing is when
+[1:06:12] you are pushing um for like offensive pushes inside buildings or whatever i feel like one thing you
+[1:06:18] didn't utilize enough was opening up walls or uh you and your team with c4 there was a few times i mean
+[1:06:25] like there is also like pushing the enemies it seemed like you opted for the rpg a lot more while it is
+[1:06:30] technically a little bit quicker i feel like the c4 is a little bit stronger because it opens up
+[1:06:35] um the hole and then you can instantly rpg after so you can get some really strong combos like that
+[1:06:41] but we should probably be using c4 to open up walls a little bit more and when people are you know
+[1:06:46] hiding in a spot if you just throw in a c4 and then an rpg into it it could kind of do some insane
+[1:06:51] damage um so trying to micro that a little bit more the next thing is whenever you are in um you
+[1:06:57] know 1v1 scenarios or whenever you see something ahead i feel like we need to start predicting a
+[1:07:02] little bit more because i know that you have the the brain to do it so let's look at the one monaco
+[1:07:08] fight so this fight right here um is one that i i think is one of those moments where it's like
+[1:07:13] i know that you are smart enough to make these better decisions but it's like there were so many
+[1:07:18] little things here that could have went better and all these windows are really really close like it
+[1:07:23] makes so much more sense to just push forward to the second window here right here and just mantle
+[1:07:29] up um this is just way less predictable and you're probably going to have a much better um fight here
+[1:07:34] so like pushing up into a winch when they have a bubble there was just i don't really know what
+[1:07:40] the thought process was or if it's just like no oh they already hit an rpg i need to push push push
+[1:07:46] yeah it's kind of a having like mostly played light and i'm swapping heavy like i know what i'm supposed
+[1:07:53] to do is pull aggro so i feel like when i i like swap places with my light there after i hit the rpg
+[1:08:00] and i was like in my head i'm like okay i need to get up in this heavy uh but i end up wasting my dome
+[1:08:08] by not even playing near it yeah you also could have thrown the dome shield up like you can try and
+[1:08:13] do that for your teammates but um yeah for the most part you didn't really need to push up the way that
+[1:08:18] you did there i feel like there is definitely a better approach that you could have taken and if
+[1:08:22] your teammates just retreated in or sorry if your one teammate retreated into the other building
+[1:08:26] it's totally okay to just like wait a little bit like they're not directly in the fight and they're
+[1:08:30] not going to be so you don't really have to pull aggro at that point you're more in an isolated 1v1
+[1:08:34] scenario um your medium obviously follows up which is great but you need to kind of like again take
+[1:08:41] into consideration what's going on uh completely with your team and that also ties into that other
+[1:08:45] fight that we had yes right here so this was the the fight we push down we know where they're
+[1:08:53] pushing from we know that your teammate is very far away they just plugged a box and they are kind of
+[1:08:58] behind you and you decide to peek here when you knew that they're on the roof knew that they're pushing
+[1:09:02] and you end up in a really bad scenario so this is one of those moments where you're unaware of where
+[1:09:06] your teammates are or if you are aware of them you're very like overconfident in what you and your
+[1:09:11] teammate are capable of doing um you know fighting a 2v3 when you are below them when they have height
+[1:09:17] advantage is like you know crazy odds to win so yeah but little things like that can clean up the micro
+[1:09:24] and i feel like you would have a much better success
+[1:09:32] yeah i think uh that kind of like sums up most of what i wanted to kind of cover here um did you have
+[1:09:38] any questions before i let you go there um mostly um i mean we didn't watch a heavy double light vod but
+[1:09:46] uh as far as playing heavy in a double light i really struggle against other double lights
+[1:09:54] you probably will yeah it's difficult because i feel like i if my lights are focusing on fighting the
+[1:10:01] other lights i kind of get victimized and the glitch is really like screw with a heavy i feel like a lot
+[1:10:07] of it um what i found was using barricade really helped a lot um especially if you're facing a lot
+[1:10:12] of double lights because the barricade can't get glitched so if you're throwing dome shield and
+[1:10:16] instantly getting glitched it's just like okay i'm dead they're just going to dance around me and i'm
+[1:10:21] eventually going to get whittled down yeah i find barricade barricade provides like um tighter angles
+[1:10:26] for you something that can't get glitched and eventually when they try to like push over it they're
+[1:10:30] going to be so close that you're in a pretty nice spot and it also can help like isolate uh angles
+[1:10:35] on like the 1v1s versus the light versus being really open to having multiple lights so um yeah
+[1:10:41] barricade seems like a really solid one goo grenade is also not too bad i know you use that from time to
+[1:10:47] time i just find barricade is a little bit more uh not necessarily permanent but it feels like it takes
+[1:10:53] way longer for it to break versus something like the yeah the goo which can get broken pretty quickly if
+[1:10:59] people know where to shoot so okay yeah honestly with with playing heavy and double light i really
+[1:11:08] really want to play sa but i feel like it it makes it really difficult to fight other lights you know
+[1:11:14] so at that point am i do i swap to lewis here that's like this is my thought process like do i swap to
+[1:11:20] lewis here so i can pick lights or do i just focus on my heavy 1v1 and just like wait for my team it's just like
+[1:11:31] i don't know it's kind of a map dependent thing i think i think it's like it's so situational because
+[1:11:35] it's like you can't really just say focus on 1v1 because how do you know you're gonna get one exactly
+[1:11:41] so i think it's mainly just about like understanding that you're the bait like that really is like it
+[1:11:45] like double light heavy it's like you are just the bait so it's just about surviving that's why a lot
+[1:11:50] of people are kind of picking up like barricades uh healing emitter um it's kind of like almost like
+[1:11:57] doubling down on certain defensive type of uh things so i i see a lot of dome shield um barricade and
+[1:12:04] winch is a very common one with a double light um because you do you basically just winch the cache
+[1:12:09] out into the open so you don't have to play c4 anymore then you don't really need to bring the c4
+[1:12:13] bring the c4 because it's in the open your stall should just be two lights just beaming at people
+[1:12:17] and throwing glitches and um that's like insanely hard to to steal in the open and the winch um
+[1:12:23] it just means that if you do get pushed as well then you can potentially get a free pick
+[1:12:27] uh barricade obviously can't get glitched so it's a really good uh form of defense and then you just
+[1:12:31] need to hunker down and play really really passively and anytime you do want to ape or play really
+[1:12:36] aggressive or run away um you know and play super defensively then the the uh dome shield just kind
+[1:12:42] of is is a nice sort of tie into that and then the third gadget can be kind of anything you could go
+[1:12:47] see for if you want or you can go like lock bolt to try and run away or to try and um capture those
+[1:12:53] lights or you can use rpg sometimes it also depends on what weapon you're using if you're running like
+[1:12:58] lewis or shack or whatever it may be sometimes certain uh gadgets will will synergize better so
+[1:13:05] um there's a lot of variation and since it is a new meta there's mainly just experimentation going on but
+[1:13:10] it really depends on what the enemies are bringing if they're not bringing glitch then you probably don't
+[1:13:13] need barricade if you feel like you're getting glitch spam then maybe barricade's the best but
+[1:13:18] um feel a meta that's forming and we're still trying to figure out what's best
+[1:13:24] helpful yes definitely gonna try definitely gonna try barricades yeah i've been using barricade quite a
+[1:13:29] bit and i i definitely enjoy it but it's uh it's just not fun like playing the heavy in a double light
+[1:13:35] heavy comp just it feels not fun because you just turn into a victim like the medium experience like
+[1:13:41] two really really good lights so you're just like getting touched yeah you just get bullied the entire
+[1:13:45] game yeah anyways that's helpful i'll definitely try and see if i can find a double light heavy
+[1:13:49] vod uh sometime soon all right sounds good man yeah i appreciate the vod review yeah appreciate you uh
+[1:13:56] giving me a vod to review all right man i will uh catch you later i got some scrims to attend sounds good
+[1:14:03] i'll catch you man

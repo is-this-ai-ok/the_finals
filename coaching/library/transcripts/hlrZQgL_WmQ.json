@@ -1,0 +1,2210 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "ggml-large-v3-turbo-q5_0.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:08,600"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 8600
+			},
+			"text": " Learning how to use gateways better can drastically change the outcome of your cashout matches, and there's some extremely common mistakes I see often that can easily be fixed."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,600",
+				"to": "00:00:16,280"
+			},
+			"offsets": {
+				"from": 8600,
+				"to": 16280
+			},
+			"text": " So if you're new to the gadget or want to learn how to use it better, this guide is for you. Also stick around to the end of the video if you want to learn more on how to improve."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,980",
+				"to": "00:00:24,280"
+			},
+			"offsets": {
+				"from": 16980,
+				"to": 24280
+			},
+			"text": " The skill ceiling of gateways is kind of endless. Even if you're using gates in what you think is the best way possible, there's probably still a better way to use it."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,400",
+				"to": "00:00:35,960"
+			},
+			"offsets": {
+				"from": 24400,
+				"to": 35960
+			},
+			"text": " Even the most basic gateway use cases can have an extra layer of depth to them, and I promise that learning to use this gadget with those extra layers of depth will win you more games than most other gadgets you can currently choose on the light class."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,960",
+				"to": "00:00:39,380"
+			},
+			"offsets": {
+				"from": 35960,
+				"to": 39380
+			},
+			"text": " I mean, there's a reason it's a staple in nearly every good light player's loadout."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,460",
+				"to": "00:00:44,360"
+			},
+			"offsets": {
+				"from": 39460,
+				"to": 44360
+			},
+			"text": " Overall, the main purpose of gateways are to reposition yourself, your team, or the cash box."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,620",
+				"to": "00:00:51,360"
+			},
+			"offsets": {
+				"from": 44620,
+				"to": 51360
+			},
+			"text": " Sure, it can also be used to reposition your opponents and do something like send them off the map, for example, but if you're using it for the purpose of winning,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,620",
+				"to": "00:00:55,400"
+			},
+			"offsets": {
+				"from": 51620,
+				"to": 55400
+			},
+			"text": " using it for the three reasons I mentioned will be far more consistently valuable."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,040",
+				"to": "00:01:02,500"
+			},
+			"offsets": {
+				"from": 56040,
+				"to": 62500
+			},
+			"text": " If you've been running gateways, you've undoubtedly been using them for these three purposes, and if you're new to them, it wouldn't take that long to figure out."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,560",
+				"to": "00:01:09,180"
+			},
+			"offsets": {
+				"from": 62560,
+				"to": 69180
+			},
+			"text": " But from what I've witnessed, while everyone is using them for these three purposes, most players are still not using them to their full potential."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,600",
+				"to": "00:01:15,700"
+			},
+			"offsets": {
+				"from": 69600,
+				"to": 75700
+			},
+			"text": " What I see most often with gateway placements is that they're being placed with the priority of convenience over solid positioning,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:15,700",
+				"to": "00:01:24,160"
+			},
+			"offsets": {
+				"from": 75700,
+				"to": 84160
+			},
+			"text": " and while placing for convenience can sometimes be completely fine, a well positioned gateway is less likely to be countered and therefore will lead to more wins."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:24,560",
+				"to": "00:01:29,800"
+			},
+			"offsets": {
+				"from": 84560,
+				"to": 89800
+			},
+			"text": " A common example of prioritizing convenience over positioning is every time I see a team tap a vault,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:30,060",
+				"to": "00:01:37,740"
+			},
+			"offsets": {
+				"from": 90060,
+				"to": 97740
+			},
+			"text": " the light will place their gateway directly on top of the vault for the convenience of the cash box being transported without having to pick it up and teleport it yourself."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,940",
+				"to": "00:01:43,220"
+			},
+			"offsets": {
+				"from": 97940,
+				"to": 103220
+			},
+			"text": " It seems like a solid use for your gateways until you start to see the commonly reoccurring problems with doing that."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:43,300",
+				"to": "00:01:47,040"
+			},
+			"offsets": {
+				"from": 103300,
+				"to": 107040
+			},
+			"text": " It leaves your team and your gate to be easily countered for two reasons."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,240",
+				"to": "00:01:50,400"
+			},
+			"offsets": {
+				"from": 107240,
+				"to": 110400
+			},
+			"text": " The first reason is that if you're placing your starting gate directly on the vault,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:50,520",
+				"to": "00:01:56,260"
+			},
+			"offsets": {
+				"from": 110520,
+				"to": 116260
+			},
+			"text": " everyone will know exactly where your starting gate is positioned since every light player does the same thing."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,260",
+				"to": "00:02:04,000"
+			},
+			"offsets": {
+				"from": 116260,
+				"to": 124000
+			},
+			"text": " This means the odds of your gate get encountered by a glitch grenade or glitch barrel or the vault being repositioned in some way to stop it from being teleported is a lot higher."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,120",
+				"to": "00:02:10,620"
+			},
+			"offsets": {
+				"from": 124120,
+				"to": 130620
+			},
+			"text": " The second reason is that directly placing your starting gate on the vault spawn limits how far away you can place your end gate"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,620",
+				"to": "00:02:15,480"
+			},
+			"offsets": {
+				"from": 130620,
+				"to": 135480
+			},
+			"text": " and can force you and your team to be positioned awkwardly waiting for the cash box to pop through."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,660",
+				"to": "00:02:22,160"
+			},
+			"offsets": {
+				"from": 135660,
+				"to": 142160
+			},
+			"text": " And depending on how poorly placed it is, it can leave your team in a spot to get easily third-partied or the cash box stolen from you."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:22,160",
+				"to": "00:02:27,580"
+			},
+			"offsets": {
+				"from": 142160,
+				"to": 147580
+			},
+			"text": " If your gate doesn't get glitched, but the vault still gets repositioned, you now must go back through to get it,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,640",
+				"to": "00:02:30,640"
+			},
+			"offsets": {
+				"from": 147640,
+				"to": 150640
+			},
+			"text": " but now you'll have an entire team waiting for you on the other side."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,760",
+				"to": "00:02:34,160"
+			},
+			"offsets": {
+				"from": 150760,
+				"to": 154160
+			},
+			"text": " And we all know how disorienting it can be when you first teleport through a gateway."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,480",
+				"to": "00:02:38,880"
+			},
+			"offsets": {
+				"from": 154480,
+				"to": 158880
+			},
+			"text": " In that short moment of confusion, your entire team can get wiped and lose the cash box."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,040",
+				"to": "00:02:43,820"
+			},
+			"offsets": {
+				"from": 159040,
+				"to": 163820
+			},
+			"text": " Like I said, placing your gateways for convenience isn't always a problem, and I still do it at times,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,980",
+				"to": "00:02:46,260"
+			},
+			"offsets": {
+				"from": 163980,
+				"to": 166260
+			},
+			"text": " but if there's a way to do it better, then why wouldn't you?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:46,260",
+				"to": "00:02:52,400"
+			},
+			"offsets": {
+				"from": 166260,
+				"to": 172400
+			},
+			"text": " So I have two ways you can place your gates better in this situation, with one being the most ideal, but harder to pull off consistently,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,700",
+				"to": "00:02:55,620"
+			},
+			"offsets": {
+				"from": 172700,
+				"to": 175620
+			},
+			"text": " and the other one is still good, but only solves half of the problem."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,880",
+				"to": "00:03:01,540"
+			},
+			"offsets": {
+				"from": 175880,
+				"to": 181540
+			},
+			"text": " The ideal gateway for transporting cash boxes isn't all that complicated, and it honestly is just more efficient anyway."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,780",
+				"to": "00:03:05,020"
+			},
+			"offsets": {
+				"from": 181780,
+				"to": 185020
+			},
+			"text": " The trick to doing this is simple, but for some reason it's not commonly done."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,140",
+				"to": "00:03:09,780"
+			},
+			"offsets": {
+				"from": 185140,
+				"to": 189780
+			},
+			"text": " First off, a lot of the times, to get to a vault, you end up running past a cashout station,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,060",
+				"to": "00:03:15,580"
+			},
+			"offsets": {
+				"from": 190060,
+				"to": 195580
+			},
+			"text": " and then you run towards the vault, tap it, and then backtrack to the cashout station that you're already near to begin with."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,260",
+				"to": "00:03:20,740"
+			},
+			"offsets": {
+				"from": 196260,
+				"to": 200740
+			},
+			"text": " Start your gateway at the cashout, in a solid position, that makes it easy to plug the cashbox,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:20,980",
+				"to": "00:03:27,140"
+			},
+			"offsets": {
+				"from": 200980,
+				"to": 207140
+			},
+			"text": " while also doubling up as a solid position for stealing the cashbox, if another team ends up getting the vault tapped first."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:27,320",
+				"to": "00:03:32,260"
+			},
+			"offsets": {
+				"from": 207320,
+				"to": 212260
+			},
+			"text": " Starting your gate at the cashout means you can cut off an enemy light's gate if they started theirs at the vault,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:32,480",
+				"to": "00:03:37,760"
+			},
+			"offsets": {
+				"from": 212480,
+				"to": 217760
+			},
+			"text": " without needing to glitch their gate, and place your own or reposition the vault in some way to stop it from teleporting."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:37,760",
+				"to": "00:03:42,020"
+			},
+			"offsets": {
+				"from": 217760,
+				"to": 222020
+			},
+			"text": " And, you have the option of either eliminating them as they go to place their end gate,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:42,160",
+				"to": "00:03:45,980"
+			},
+			"offsets": {
+				"from": 222160,
+				"to": 225980
+			},
+			"text": " or camp their end gate after it's placed with your own gate at the ready."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:46,260",
+				"to": "00:03:51,060"
+			},
+			"offsets": {
+				"from": 226260,
+				"to": 231060
+			},
+			"text": " This puts your opponent at the disadvantage of having to push into you, if they want to plug at your cashout station,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:51,260",
+				"to": "00:03:53,400"
+			},
+			"offsets": {
+				"from": 231260,
+				"to": 233400
+			},
+			"text": " and puts you at every advantage there is."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:53,640",
+				"to": "00:03:58,120"
+			},
+			"offsets": {
+				"from": 233640,
+				"to": 238120
+			},
+			"text": " This strategy beats fighting at the vault spawn, because it keeps the vault tap from being delayed,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,300",
+				"to": "00:04:01,780"
+			},
+			"offsets": {
+				"from": 238300,
+				"to": 241780
+			},
+			"text": " if both teams end up showing up for it and fighting before a gateway is ready."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:01,860",
+				"to": "00:04:03,780"
+			},
+			"offsets": {
+				"from": 241860,
+				"to": 243780
+			},
+			"text": " Which may not seem like a big deal on the surface,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:03,780",
+				"to": "00:04:12,760"
+			},
+			"offsets": {
+				"from": 243780,
+				"to": 252760
+			},
+			"text": " but delaying a vault tap or the plugging of a cashbox causes a domino effect of problems for you and your team that I'd have to make a whole separate video just to explain."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:13,020",
+				"to": "00:04:15,240"
+			},
+			"offsets": {
+				"from": 253020,
+				"to": 255240
+			},
+			"text": " So not only is this ideal for plugging a cashbox,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:15,400",
+				"to": "00:04:19,040"
+			},
+			"offsets": {
+				"from": 255400,
+				"to": 259040
+			},
+			"text": " but this also means if another team does show up at the vault as your team goes to tap,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:19,160",
+				"to": "00:04:22,840"
+			},
+			"offsets": {
+				"from": 259160,
+				"to": 262840
+			},
+			"text": " your gateway can't be glitched until you choose to throw the second half."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:23,000",
+				"to": "00:04:25,960"
+			},
+			"offsets": {
+				"from": 263000,
+				"to": 265960
+			},
+			"text": " On top of that, as long as that gate stays in your gadget slot,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:26,060",
+				"to": "00:04:29,960"
+			},
+			"offsets": {
+				"from": 266060,
+				"to": 269960
+			},
+			"text": " you now not only have a gateway ready to transport or steal a cashbox,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:30,120",
+				"to": "00:04:37,000"
+			},
+			"offsets": {
+				"from": 270120,
+				"to": 277000
+			},
+			"text": " but you also have a gateway ready as an escape in case you can't get to the cashbox and end up needing to reposition yourself and your team."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:37,000",
+				"to": "00:04:40,540"
+			},
+			"offsets": {
+				"from": 277000,
+				"to": 280540
+			},
+			"text": " And since you should have already chosen a solid position to teleport back to,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:40,680",
+				"to": "00:04:44,940"
+			},
+			"offsets": {
+				"from": 280680,
+				"to": 284940
+			},
+			"text": " you'll be in less danger than if you placed your gate directly on the vault as you tapped."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:45,360",
+				"to": "00:04:47,800"
+			},
+			"offsets": {
+				"from": 285360,
+				"to": 287800
+			},
+			"text": " This is what I mean by using gateways to their full potential."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:48,300",
+				"to": "00:04:55,380"
+			},
+			"offsets": {
+				"from": 288300,
+				"to": 295380
+			},
+			"text": " As you can see, this type of gate that some people call a reverse gate solves both problems that placing your gate directly on the vault can cause."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:55,580",
+				"to": "00:04:58,200"
+			},
+			"offsets": {
+				"from": 295580,
+				"to": 298200
+			},
+			"text": " But in cases where you can't place a gate in this ideal way,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:58,400",
+				"to": "00:05:01,220"
+			},
+			"offsets": {
+				"from": 298400,
+				"to": 301220
+			},
+			"text": " there is another method that at least partially solves the problem."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:01,560",
+				"to": "00:05:03,140"
+			},
+			"offsets": {
+				"from": 301560,
+				"to": 303140
+			},
+			"text": " This method isn't as extravagant,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:03,140",
+				"to": "00:05:07,000"
+			},
+			"offsets": {
+				"from": 303140,
+				"to": 307000
+			},
+			"text": " but I find it helps with placing my end gates better for my team at the very least."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:07,460",
+				"to": "00:05:10,760"
+			},
+			"offsets": {
+				"from": 307460,
+				"to": 310760
+			},
+			"text": " All this involves is instead of placing your starting gate directly on the vault,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:11,060",
+				"to": "00:05:14,960"
+			},
+			"offsets": {
+				"from": 311060,
+				"to": 314960
+			},
+			"text": " I place it 10 to 30 meters away from the vault in the direction of the nearest cashout."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:15,220",
+				"to": "00:05:20,900"
+			},
+			"offsets": {
+				"from": 315220,
+				"to": 320900
+			},
+			"text": " A lot of the times I'll place it around a corner or down one floor so that it isn't as obvious where my gateway is,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:21,040",
+				"to": "00:05:25,180"
+			},
+			"offsets": {
+				"from": 321040,
+				"to": 325180
+			},
+			"text": " and I'll ping where I placed it for my team so they know where to go after picking up the box."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:25,440",
+				"to": "00:05:31,800"
+			},
+			"offsets": {
+				"from": 325440,
+				"to": 331800
+			},
+			"text": " I'll try to place it in a spot that isn't overly inconvenient to run to so that it's still possible to make it to the gate without dying."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:32,100",
+				"to": "00:05:34,720"
+			},
+			"offsets": {
+				"from": 332100,
+				"to": 334720
+			},
+			"text": " This type of gateway is mostly to prevent it from being glitched,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:34,760",
+				"to": "00:05:39,420"
+			},
+			"offsets": {
+				"from": 334760,
+				"to": 339420
+			},
+			"text": " while also giving me some wiggle room on how far I can go away from the vault without my gateway resetting."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:39,420",
+				"to": "00:05:45,280"
+			},
+			"offsets": {
+				"from": 339420,
+				"to": 345280
+			},
+			"text": " Because in my opinion, having a better positioned end gate is far more important than having a fully convenient starting gate."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:45,460",
+				"to": "00:05:48,180"
+			},
+			"offsets": {
+				"from": 345460,
+				"to": 348180
+			},
+			"text": " This method doesn't help prevent the vault repositioning issue,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:48,340",
+				"to": "00:05:51,820"
+			},
+			"offsets": {
+				"from": 348340,
+				"to": 351820
+			},
+			"text": " since you'll have to run the cashbox to the gateway whether it's repositioned or not,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:51,960",
+				"to": "00:05:54,720"
+			},
+			"offsets": {
+				"from": 351960,
+				"to": 354720
+			},
+			"text": " but it at least stops your gateway from being glitched as often,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:54,980",
+				"to": "00:05:56,820"
+			},
+			"offsets": {
+				"from": 354980,
+				"to": 356820
+			},
+			"text": " since it's not as obvious where you've placed it."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:57,080",
+				"to": "00:06:00,640"
+			},
+			"offsets": {
+				"from": 357080,
+				"to": 360640
+			},
+			"text": " If you can use the ideal gateway placement that starts with the cashout station,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:00,800",
+				"to": "00:06:01,940"
+			},
+			"offsets": {
+				"from": 360800,
+				"to": 361940
+			},
+			"text": " it will always be better,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:01,940",
+				"to": "00:06:06,760"
+			},
+			"offsets": {
+				"from": 361940,
+				"to": 366760
+			},
+			"text": " but sometimes it's not possible due to where the three opposing teams may be positioned at the time."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:07,180",
+				"to": "00:06:11,700"
+			},
+			"offsets": {
+				"from": 367180,
+				"to": 371700
+			},
+			"text": " Now let's take that same concept of not letting your gateways get countered by glitches or being camped,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:11,780",
+				"to": "00:06:15,320"
+			},
+			"offsets": {
+				"from": 371780,
+				"to": 375320
+			},
+			"text": " and let's apply that to gateways used to defend or push a cashout,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:15,420",
+				"to": "00:06:16,780"
+			},
+			"offsets": {
+				"from": 375420,
+				"to": 376780
+			},
+			"text": " along with some other great uses."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:17,340",
+				"to": "00:06:20,820"
+			},
+			"offsets": {
+				"from": 377340,
+				"to": 380820
+			},
+			"text": " Many of you watching probably already placed gateways to defend your cashouts,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:21,000",
+				"to": "00:06:22,620"
+			},
+			"offsets": {
+				"from": 381000,
+				"to": 382620
+			},
+			"text": " and if you don't, you should start."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:23,000",
+				"to": "00:06:26,360"
+			},
+			"offsets": {
+				"from": 383000,
+				"to": 386360
+			},
+			"text": " Unfortunately, the gateway positions I see most often for defending"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:26,360",
+				"to": "00:06:30,240"
+			},
+			"offsets": {
+				"from": 386360,
+				"to": 390240
+			},
+			"text": " suffer from the same problems as the gateways that are used at the vault spawns."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:30,240",
+				"to": "00:06:32,820"
+			},
+			"offsets": {
+				"from": 390240,
+				"to": 392820
+			},
+			"text": " They're being placed in too predictable of locations,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:33,160",
+				"to": "00:06:35,160"
+			},
+			"offsets": {
+				"from": 393160,
+				"to": 395160
+			},
+			"text": " causing them to lose a lot of their value."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:35,560",
+				"to": "00:06:37,900"
+			},
+			"offsets": {
+				"from": 395560,
+				"to": 397900
+			},
+			"text": " One of the more common positions I see for defensive gateways"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:37,900",
+				"to": "00:06:40,740"
+			},
+			"offsets": {
+				"from": 397900,
+				"to": 400740
+			},
+			"text": " is throwing it directly up in the air as far as you can throw it,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:40,840",
+				"to": "00:06:44,140"
+			},
+			"offsets": {
+				"from": 400840,
+				"to": 404140
+			},
+			"text": " and while this can work sometimes, I would never call it the most ideal."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:44,360",
+				"to": "00:06:47,340"
+			},
+			"offsets": {
+				"from": 404360,
+				"to": 407340
+			},
+			"text": " This type of gateway leaves you to be countered in so many ways."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:47,840",
+				"to": "00:06:49,880"
+			},
+			"offsets": {
+				"from": 407840,
+				"to": 409880
+			},
+			"text": " First of all, when you place it in the air like that,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:49,960",
+				"to": "00:06:53,060"
+			},
+			"offsets": {
+				"from": 409960,
+				"to": 413060
+			},
+			"text": " it's immediately noticeable to everyone that tries to push your cashout."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:53,260",
+				"to": "00:06:56,480"
+			},
+			"offsets": {
+				"from": 413260,
+				"to": 416480
+			},
+			"text": " This means if there's a light running glitch grenades, it will be gone in an instant."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:56,940",
+				"to": "00:06:59,500"
+			},
+			"offsets": {
+				"from": 416940,
+				"to": 419500
+			},
+			"text": " If it doesn't get glitched, and you try to take your gateway,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:00,240",
+				"to": "00:07:04,840"
+			},
+			"offsets": {
+				"from": 420240,
+				"to": 424840
+			},
+			"text": " you're stuck in the air, potentially falling down into a barrage of bullets with no cover in sight."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:05,020",
+				"to": "00:07:07,100"
+			},
+			"offsets": {
+				"from": 425020,
+				"to": 427100
+			},
+			"text": " And if there's multiple teams pushing your cashout,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:07,220",
+				"to": "00:07:10,540"
+			},
+			"offsets": {
+				"from": 427220,
+				"to": 430540
+			},
+			"text": " it is the worst possible place to ever reposition yourself."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:11,000",
+				"to": "00:07:14,960"
+			},
+			"offsets": {
+				"from": 431000,
+				"to": 434960
+			},
+			"text": " The next worst spot to place your gateway is directly in the room your cashout is in."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:15,080",
+				"to": "00:07:17,080"
+			},
+			"offsets": {
+				"from": 435080,
+				"to": 437080
+			},
+			"text": " This is bad for essentially the same reasons."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:17,280",
+				"to": "00:07:21,180"
+			},
+			"offsets": {
+				"from": 437280,
+				"to": 441180
+			},
+			"text": " Your gateway is easy to find, since your opponents will obviously be looking around there."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:21,280",
+				"to": "00:07:23,320"
+			},
+			"offsets": {
+				"from": 441280,
+				"to": 443320
+			},
+			"text": " It can be camped or trapped with the mines,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:23,320",
+				"to": "00:07:25,840"
+			},
+			"offsets": {
+				"from": 443320,
+				"to": 445840
+			},
+			"text": " and it can be blocked off by goo or barricades,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:26,080",
+				"to": "00:07:28,220"
+			},
+			"offsets": {
+				"from": 446080,
+				"to": 448220
+			},
+			"text": " effectively making it become useless for stalling."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:28,520",
+				"to": "00:07:30,340"
+			},
+			"offsets": {
+				"from": 448520,
+				"to": 450340
+			},
+			"text": " Just like with gateways used at vaults,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:30,540",
+				"to": "00:07:32,460"
+			},
+			"offsets": {
+				"from": 450540,
+				"to": 452460
+			},
+			"text": " sometimes I still use my gateways like this,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:32,620",
+				"to": "00:07:35,540"
+			},
+			"offsets": {
+				"from": 452620,
+				"to": 455540
+			},
+			"text": " but if there's time to set up a better gate, it's definitely worth it."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:35,720",
+				"to": "00:07:38,700"
+			},
+			"offsets": {
+				"from": 455720,
+				"to": 458700
+			},
+			"text": " For these gateways, it really just comes down to placing it in a spot"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:38,700",
+				"to": "00:07:41,420"
+			},
+			"offsets": {
+				"from": 458700,
+				"to": 461420
+			},
+			"text": " where you can still use it for defending or stalling a cashout steal."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:41,520",
+				"to": "00:07:44,400"
+			},
+			"offsets": {
+				"from": 461520,
+				"to": 464400
+			},
+			"text": " What I usually end up doing is placing my gate on a floor above,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:44,560",
+				"to": "00:07:46,840"
+			},
+			"offsets": {
+				"from": 464560,
+				"to": 466840
+			},
+			"text": " below, or to the side of the cashout room"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:46,840",
+				"to": "00:07:48,200"
+			},
+			"offsets": {
+				"from": 466840,
+				"to": 468200
+			},
+			"text": " with some type of barrel,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:48,420",
+				"to": "00:07:50,660"
+			},
+			"offsets": {
+				"from": 468420,
+				"to": 470660
+			},
+			"text": " whether that be an explosive barrel, goo barrel,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:50,840",
+				"to": "00:07:52,880"
+			},
+			"offsets": {
+				"from": 470840,
+				"to": 472880
+			},
+			"text": " or something else ready for stalling."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:53,060",
+				"to": "00:07:55,500"
+			},
+			"offsets": {
+				"from": 473060,
+				"to": 475500
+			},
+			"text": " Lights are fast enough that you'll still be capable of stalling"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:55,500",
+				"to": "00:07:57,640"
+			},
+			"offsets": {
+				"from": 475500,
+				"to": 477640
+			},
+			"text": " if your gateway isn't directly in the cashout room."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:57,920",
+				"to": "00:08:02,500"
+			},
+			"offsets": {
+				"from": 477920,
+				"to": 482500
+			},
+			"text": " This doubles is a great gateway to help your team reposition and stall for time"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:02,500",
+				"to": "00:08:05,020"
+			},
+			"offsets": {
+				"from": 482500,
+				"to": 485020
+			},
+			"text": " in order to play their life if they're getting chased,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:05,200",
+				"to": "00:08:08,280"
+			},
+			"offsets": {
+				"from": 485200,
+				"to": 488280
+			},
+			"text": " and it's a lot safer than teleporting directly into the cashout room"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:08,280",
+				"to": "00:08:09,740"
+			},
+			"offsets": {
+				"from": 488280,
+				"to": 489740
+			},
+			"text": " or in the middle of the open sky."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:10,160",
+				"to": "00:08:13,580"
+			},
+			"offsets": {
+				"from": 490160,
+				"to": 493580
+			},
+			"text": " If you end up coining because you died and therefore lose your gateway placement,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:13,820",
+				"to": "00:08:15,460"
+			},
+			"offsets": {
+				"from": 493820,
+				"to": 495460
+			},
+			"text": " there is still a great gateway use."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:15,880",
+				"to": "00:08:17,380"
+			},
+			"offsets": {
+				"from": 495880,
+				"to": 497380
+			},
+			"text": " If you weren't the only one that died,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:17,540",
+				"to": "00:08:20,420"
+			},
+			"offsets": {
+				"from": 497540,
+				"to": 500420
+			},
+			"text": " or it looks like one of your teammates is about to die and coin as well,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:20,540",
+				"to": "00:08:23,100"
+			},
+			"offsets": {
+				"from": 500540,
+				"to": 503100
+			},
+			"text": " you can place a gate near where you respawned"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:23,100",
+				"to": "00:08:26,260"
+			},
+			"offsets": {
+				"from": 503100,
+				"to": 506260
+			},
+			"text": " so that your team can get back into the fight a lot faster"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:26,260",
+				"to": "00:08:29,460"
+			},
+			"offsets": {
+				"from": 506260,
+				"to": 509460
+			},
+			"text": " and also be grouped up with you for a potential extra stall."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:29,700",
+				"to": "00:08:31,720"
+			},
+			"offsets": {
+				"from": 509700,
+				"to": 511720
+			},
+			"text": " This works because most of the time when your teammates coin,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:31,880",
+				"to": "00:08:33,240"
+			},
+			"offsets": {
+				"from": 511880,
+				"to": 513240
+			},
+			"text": " they'll respawn where you did,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:33,240",
+				"to": "00:08:34,700"
+			},
+			"offsets": {
+				"from": 513240,
+				"to": 514700
+			},
+			"text": " and if they don't spawn by you,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:34,840",
+				"to": "00:08:36,800"
+			},
+			"offsets": {
+				"from": 514840,
+				"to": 516800
+			},
+			"text": " it's not that big of a loss of your gateway."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:37,240",
+				"to": "00:08:40,140"
+			},
+			"offsets": {
+				"from": 517240,
+				"to": 520140
+			},
+			"text": " Now, for gateways used to push a cashout, my advice is similar."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:40,380",
+				"to": "00:08:42,740"
+			},
+			"offsets": {
+				"from": 520380,
+				"to": 522740
+			},
+			"text": " You do not want to place your gateways too high in the air"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:42,740",
+				"to": "00:08:45,740"
+			},
+			"offsets": {
+				"from": 522740,
+				"to": 525740
+			},
+			"text": " because any good team will wipe you before you can even touch the ground."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:45,880",
+				"to": "00:08:48,940"
+			},
+			"offsets": {
+				"from": 525880,
+				"to": 528940
+			},
+			"text": " This is a very common issue I see when people pad gate,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:49,140",
+				"to": "00:08:50,420"
+			},
+			"offsets": {
+				"from": 529140,
+				"to": 530420
+			},
+			"text": " which for those of you that don't know"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:50,420",
+				"to": "00:08:53,100"
+			},
+			"offsets": {
+				"from": 530420,
+				"to": 533100
+			},
+			"text": " is when your team's medium places a jump pad for you"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:53,100",
+				"to": "00:08:56,260"
+			},
+			"offsets": {
+				"from": 533100,
+				"to": 536260
+			},
+			"text": " so that you as the light player can use it for extra speed"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:56,260",
+				"to": "00:08:57,460"
+			},
+			"offsets": {
+				"from": 536260,
+				"to": 537460
+			},
+			"text": " to place your gate quicker."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:57,800",
+				"to": "00:09:00,120"
+			},
+			"offsets": {
+				"from": 537800,
+				"to": 540120
+			},
+			"text": " If you're using your gate to help your team cross a big opening,"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:00,320",
+				"to": "00:09:02,620"
+			},
+			"offsets": {
+				"from": 540320,
+				"to": 542620
+			},
+			"text": " always make sure the end gate is in a spot"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:02,620",
+				"to": "00:09:05,360"
+			},
+			"offsets": {
+				"from": 542620,
+				"to": 545360
+			},
+			"text": " where your team can potentially take cover and heal up."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:05,600",
+				"to": "00:09:07,140"
+			},
+			"offsets": {
+				"from": 545600,
+				"to": 547140
+			},
+			"text": " This is a lot easier said than done,"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:07,340",
+				"to": "00:09:08,700"
+			},
+			"offsets": {
+				"from": 547340,
+				"to": 548700
+			},
+			"text": " and the better a team you're facing,"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:08,920",
+				"to": "00:09:10,160"
+			},
+			"offsets": {
+				"from": 548920,
+				"to": 550160
+			},
+			"text": " the more difficult this gets."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:10,600",
+				"to": "00:09:13,140"
+			},
+			"offsets": {
+				"from": 550600,
+				"to": 553140
+			},
+			"text": " If your gate isn't needed for pushing towards the cashout,"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:13,260",
+				"to": "00:09:16,060"
+			},
+			"offsets": {
+				"from": 553260,
+				"to": 556060
+			},
+			"text": " you can use the same advice I gave for positioning your gateway"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:16,060",
+				"to": "00:09:18,600"
+			},
+			"offsets": {
+				"from": 556060,
+				"to": 558600
+			},
+			"text": " for defending with an additional use case."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:18,920",
+				"to": "00:09:21,660"
+			},
+			"offsets": {
+				"from": 558920,
+				"to": 561660
+			},
+			"text": " Place it in a room near the cashout just as I said for defending"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:21,660",
+				"to": "00:09:25,000"
+			},
+			"offsets": {
+				"from": 561660,
+				"to": 565000
+			},
+			"text": " so you and your team have a place to reposition if the fight is going south."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:25,160",
+				"to": "00:09:27,440"
+			},
+			"offsets": {
+				"from": 565160,
+				"to": 567440
+			},
+			"text": " It can additionally be used as an escape gateway"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:27,440",
+				"to": "00:09:30,640"
+			},
+			"offsets": {
+				"from": 567440,
+				"to": 570640
+			},
+			"text": " for if your team decides to try and steal and needs to get out after."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:30,980",
+				"to": "00:09:33,440"
+			},
+			"offsets": {
+				"from": 570980,
+				"to": 573440
+			},
+			"text": " It's wise to not throw your gateway at the cashout right away"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:33,440",
+				"to": "00:09:34,480"
+			},
+			"offsets": {
+				"from": 573440,
+				"to": 574480
+			},
+			"text": " while someone is stealing"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:34,480",
+				"to": "00:09:38,280"
+			},
+			"offsets": {
+				"from": 574480,
+				"to": 578280
+			},
+			"text": " because that's usually exactly when the enemy lights glitch grenades come out."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:38,400",
+				"to": "00:09:41,080"
+			},
+			"offsets": {
+				"from": 578400,
+				"to": 581080
+			},
+			"text": " So if it's possible to hold onto your gate for a few moments,"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:41,220",
+				"to": "00:09:42,500"
+			},
+			"offsets": {
+				"from": 581220,
+				"to": 582500
+			},
+			"text": " that will be better for your team."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:42,620",
+				"to": "00:09:43,840"
+			},
+			"offsets": {
+				"from": 582620,
+				"to": 583840
+			},
+			"text": " One thing that is important to note"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:43,840",
+				"to": "00:09:47,160"
+			},
+			"offsets": {
+				"from": 583840,
+				"to": 587160
+			},
+			"text": " is that if you can put your gateway directly on top of the person that's stealing,"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:47,160",
+				"to": "00:09:49,480"
+			},
+			"offsets": {
+				"from": 587160,
+				"to": 589480
+			},
+			"text": " it will prevent them from getting their steal cancelled"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:49,480",
+				"to": "00:09:51,760"
+			},
+			"offsets": {
+				"from": 589480,
+				"to": 591760
+			},
+			"text": " by both the goo gun and goo grenades."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:52,080",
+				"to": "00:09:53,240"
+			},
+			"offsets": {
+				"from": 592080,
+				"to": 593240
+			},
+			"text": " This is extremely helpful"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:53,240",
+				"to": "00:09:56,020"
+			},
+			"offsets": {
+				"from": 593240,
+				"to": 596020
+			},
+			"text": " since a lot of good medium players do run goo grenades"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:56,020",
+				"to": "00:09:57,820"
+			},
+			"offsets": {
+				"from": 596020,
+				"to": 597820
+			},
+			"text": " and use them for the purpose of stalling."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:58,240",
+				"to": "00:10:00,820"
+			},
+			"offsets": {
+				"from": 598240,
+				"to": 600820
+			},
+			"text": " And with that, I have shared my current knowledge of gateways."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:01,300",
+				"to": "00:10:03,320"
+			},
+			"offsets": {
+				"from": 601300,
+				"to": 603320
+			},
+			"text": " Overall, what I wanted to get across with this guide"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:03,320",
+				"to": "00:10:06,160"
+			},
+			"offsets": {
+				"from": 603320,
+				"to": 606160
+			},
+			"text": " is that thinking more before placing your gateways"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:06,160",
+				"to": "00:10:08,540"
+			},
+			"offsets": {
+				"from": 606160,
+				"to": 608540
+			},
+			"text": " will win you more games than you can imagine"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:08,540",
+				"to": "00:10:09,980"
+			},
+			"offsets": {
+				"from": 608540,
+				"to": 609980
+			},
+			"text": " and I have the rank to prove it."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:10,340",
+				"to": "00:10:12,320"
+			},
+			"offsets": {
+				"from": 610340,
+				"to": 612320
+			},
+			"text": " I plan on making more ruby guides for the finals,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:12,540",
+				"to": "00:10:13,740"
+			},
+			"offsets": {
+				"from": 612540,
+				"to": 613740
+			},
+			"text": " so if you're interested in that,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:13,840",
+				"to": "00:10:15,760"
+			},
+			"offsets": {
+				"from": 613840,
+				"to": 615760
+			},
+			"text": " check out my channel as I upload more."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:15,760",
+				"to": "00:10:17,880"
+			},
+			"offsets": {
+				"from": 615760,
+				"to": 617880
+			},
+			"text": " Right now, I have a Sledgehammer team comp guide"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:17,880",
+				"to": "00:10:18,860"
+			},
+			"offsets": {
+				"from": 617880,
+				"to": 618860
+			},
+			"text": " that's ready to watch"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:18,860",
+				"to": "00:10:20,120"
+			},
+			"offsets": {
+				"from": 618860,
+				"to": 620120
+			},
+			"text": " and the next one I have planned"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:20,120",
+				"to": "00:10:22,060"
+			},
+			"offsets": {
+				"from": 620120,
+				"to": 622060
+			},
+			"text": " is an overall ranked cashout guide"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:22,060",
+				"to": "00:10:24,480"
+			},
+			"offsets": {
+				"from": 622060,
+				"to": 624480
+			},
+			"text": " since the one I made before has become outdated"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:24,480",
+				"to": "00:10:26,220"
+			},
+			"offsets": {
+				"from": 624480,
+				"to": 626220
+			},
+			"text": " and I'm just a better player now"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:26,220",
+				"to": "00:10:28,020"
+			},
+			"offsets": {
+				"from": 626220,
+				"to": 628020
+			},
+			"text": " than I was when I made that guide originally."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:28,480",
+				"to": "00:10:30,280"
+			},
+			"offsets": {
+				"from": 628480,
+				"to": 630280
+			},
+			"text": " For those of you that want to improve your gameplay more,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:30,500",
+				"to": "00:10:32,340"
+			},
+			"offsets": {
+				"from": 630500,
+				"to": 632340
+			},
+			"text": " I plan on starting a VOD review series"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:32,340",
+				"to": "00:10:34,700"
+			},
+			"offsets": {
+				"from": 632340,
+				"to": 634700
+			},
+			"text": " and hopefully get to the point where I can post a new one"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:34,700",
+				"to": "00:10:35,780"
+			},
+			"offsets": {
+				"from": 634700,
+				"to": 635780
+			},
+			"text": " at least once a week,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:35,840",
+				"to": "00:10:37,340"
+			},
+			"offsets": {
+				"from": 635840,
+				"to": 637340
+			},
+			"text": " but this obviously depends on the demand."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:37,680",
+				"to": "00:10:39,480"
+			},
+			"offsets": {
+				"from": 637680,
+				"to": 639480
+			},
+			"text": " If you're interested in me reviewing your gameplay,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:39,780",
+				"to": "00:10:41,300"
+			},
+			"offsets": {
+				"from": 639780,
+				"to": 641300
+			},
+			"text": " I'm not charging anything for it."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:41,340",
+				"to": "00:10:42,400"
+			},
+			"offsets": {
+				"from": 641340,
+				"to": 642400
+			},
+			"text": " It will be completely free."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:42,520",
+				"to": "00:10:44,500"
+			},
+			"offsets": {
+				"from": 642520,
+				"to": 644500
+			},
+			"text": " All you have to do is send me your gameplay footage"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:44,500",
+				"to": "00:10:46,300"
+			},
+			"offsets": {
+				"from": 644500,
+				"to": 646300
+			},
+			"text": " in some form to my email"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:46,300",
+				"to": "00:10:48,100"
+			},
+			"offsets": {
+				"from": 646300,
+				"to": 648100
+			},
+			"text": " and I'll get to reviewing it when I can,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:48,280",
+				"to": "00:10:50,020"
+			},
+			"offsets": {
+				"from": 648280,
+				"to": 650020
+			},
+			"text": " which again, depends on the demand."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:50,220",
+				"to": "00:10:52,180"
+			},
+			"offsets": {
+				"from": 650220,
+				"to": 652180
+			},
+			"text": " Make sure your gameplay footage has audio"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:52,180",
+				"to": "00:10:54,260"
+			},
+			"offsets": {
+				"from": 652180,
+				"to": 654260
+			},
+			"text": " and at least decent video quality."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:54,540",
+				"to": "00:10:55,640"
+			},
+			"offsets": {
+				"from": 654540,
+				"to": 655640
+			},
+			"text": " If your VOD is chosen,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:55,920",
+				"to": "00:10:58,320"
+			},
+			"offsets": {
+				"from": 655920,
+				"to": 658320
+			},
+			"text": " I will upload your gameplay review to my channel"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:58,320",
+				"to": "00:10:59,280"
+			},
+			"offsets": {
+				"from": 658320,
+				"to": 659280
+			},
+			"text": " so that anyone else"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:59,280",
+				"to": "00:11:00,840"
+			},
+			"offsets": {
+				"from": 659280,
+				"to": 660840
+			},
+			"text": " that may have similar gameplay issues"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:00,840",
+				"to": "00:11:01,680"
+			},
+			"offsets": {
+				"from": 660840,
+				"to": 661680
+			},
+			"text": " can also learn."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:02,000",
+				"to": "00:11:03,520"
+			},
+			"offsets": {
+				"from": 662000,
+				"to": 663520
+			},
+			"text": " I'll leave my email in the video description"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:03,520",
+				"to": "00:11:04,240"
+			},
+			"offsets": {
+				"from": 663520,
+				"to": 664240
+			},
+			"text": " for convenience"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:04,240",
+				"to": "00:11:05,380"
+			},
+			"offsets": {
+				"from": 664240,
+				"to": 665380
+			},
+			"text": " and thank you for watching."
+		}
+	]
+}

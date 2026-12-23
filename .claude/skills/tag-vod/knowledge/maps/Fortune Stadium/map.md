@@ -130,7 +130,40 @@ with zones). Linked before predictions began: EkaZo 1:50:41 at sp1, 1:53:16 at s
   of it (Sector 1). [you: Perzzon 0:43:41 (respawn, sp21; photo `photos/spawns/mxp8298w9d2nt.jpg`,
   the first frame on the ground); the description mine; predicted right, ✕ 3 m off]
 
-Spawn predictions here: 2 right of 2 (Perzzon R1 0:42:12, both likely) [data].
+Confirmed in the b1 review (2026-12-22; looks from the predictors' frames, photos the user's):
+- **sp9 (3229, 3414), Sector 2's east edge**: an outdoor teal running track with white lane lines,
+  louvred walls, a stair up, a big orange vertical SECTOR sign on the white wall beside us. [you:
+  Appoh 3:00:46, impieux 6:41:31; photo `photos/spawns/mxzl6g9osrufy.jpg`; predicted right, ✕ 2–7 m]
+- **sp3 (3212, 1989)**: the same teal-track look along a white wall with louvred glass (Sector 2's
+  east edge further N), facing ~N. [you: Appoh 3:04:45 coin-in; predicted right, ✕ ~11 m] **sp3 vs
+  sp9** look alike: only the marker tells them apart (~87 m apart).
+- **sp13 (2348, 1327), Sector 3**: bare concrete and orange walls, orange "3" signs through the
+  doorway, a THE FINALS crate. [you: impieux 6:27:58; photo `mxzl1jb097gol.jpg`; right, ✕ ~4 m]
+- **sp14 (2062, 2227)**: an orange-and-white Holtow interior, an orange floor with big white HOLTOW
+  lettering, concrete walls with pipes. [you: Appoh 3:03:32 coin-in; photo `mxzliu80myt8r.jpg`;
+  right, ✕ ~1 m]
+- **sp15 (1984, 3504)**: a blue ISEUL-T room, a big iseul-t wall logo, three character posters, a
+  pink floor runner, agave planters; then an EXIT to a terrace. [you: Perzzon 1:09:17, impieux
+  6:36:46; photo `mxzl411ja9q4z.jpg`; right twice, ✕ ~2 m]
+- **sp18 (1499, 1854), Sector 3**: a white concrete corridor with orange trim and an orange door,
+  a black floor with a white line, a big orange vertical SECTOR 3 sign beside us. [you: impieux
+  6:35:10; photo `mxzl3mflrmtzr.jpg`; right, ✕ ~4 m]
+- **sp26 (745, 3436)**: ISEUL-T blue, a huge iseul-t wall logo, white louvred screens, FORTUNE
+  STADIUM glass. [you: impieux 6:40:26; photo `mxzl5iz627vx3.jpg`; right, ✕ ~10 m] **sp26 vs
+  sp15**: the same ISEUL-T look; the marker decides.
+- **sp5 (1442, 2441)**: a coin-in on an indoor orange basketball court with curved white lines,
+  white louvred walls, then white concrete with pipes and an EXIT door. [you: impieux 6:26:28;
+  predicted sp17 (1643, 2452), ~12 m E, runner-up sp5 right: one marker can't split them]
+
+Spawn predictions here: 12 right of 13 (Perzzon R1 0:42:12 ×2; b1 10 of 11, the miss the runner-up)
+[data].
+
+## Attack round b1 (2026-12-22: Perzzon 1:04, Appoh 0:21 and 3:00, impieux 6:25–6:41)
+
+- **Stations 16 of 16, not-attack flags 2 of 2, spawns 10 of 11** (the miss: the runner-up, sp5
+  vs sp17, 12 m apart). Spawn ✕ 1–11 m at 16.4 u/m: the scale held. Not attacks: Appoh 0:22:17
+  (our stolen box cashed out 1 s in; a vault-box carry to our own S12) and impieux 6:35:10 (6 s
+  after the respawn, never within 87 m, the box cashed out 4 s after we landed). [you; data]
 
 ## Mistakes made here
 

@@ -1,0 +1,1275 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "ggml-large-v3-turbo-q5_0.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:13,520"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 13520
+			},
+			"text": " If you are having trouble with high level players absolutely destroying you, I'm here to help. In this video I'll be going over 5 concepts that are super important to understand if you even want to challenge a high level player in a good team."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,860",
+				"to": "00:00:25,100"
+			},
+			"offsets": {
+				"from": 13860,
+				"to": 25100
+			},
+			"text": " So the first thing that I'll mention is really important. If you are fighting good players, assume that they will hit every shot on you or use their melee weapon in the most optimal way possible."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,280",
+				"to": "00:00:36,980"
+			},
+			"offsets": {
+				"from": 25280,
+				"to": 36980
+			},
+			"text": " Even if that's not the case, just assume that it is. If you play a lot of casual modes, you are probably used to people missing or being suboptimal with their weapons, which can reinforce bad habits for you."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,420",
+				"to": "00:00:47,880"
+			},
+			"offsets": {
+				"from": 37420,
+				"to": 47880
+			},
+			"text": " But this becomes increasingly less common when you go up against good players. When you get into an engagement, imagine that the enemy is able to hit basically every shot, and then ask yourself,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,880",
+				"to": "00:00:56,140"
+			},
+			"offsets": {
+				"from": 47880,
+				"to": 56140
+			},
+			"text": " Is this a good fight for me to take? Asking this question usually helps you analyze your own gameplay and leads to further questions."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,580",
+				"to": "00:01:03,080"
+			},
+			"offsets": {
+				"from": 56580,
+				"to": 63080
+			},
+			"text": " Are my teammates with me to trade me or res me if I die? Do I have positional advantage? Do I have a backup plan?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,620",
+				"to": "00:01:09,680"
+			},
+			"offsets": {
+				"from": 63620,
+				"to": 69680
+			},
+			"text": " These questions are especially important if you play light because it's way easier to get themed by a good player as this class,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:10,220",
+				"to": "00:01:18,040"
+			},
+			"offsets": {
+				"from": 70220,
+				"to": 78040
+			},
+			"text": " but it's even a good habit to have if you play medium or heavy. So if you are up against a good player, just start assuming that they will hit every shot."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,400",
+				"to": "00:01:25,240"
+			},
+			"offsets": {
+				"from": 78400,
+				"to": 85240
+			},
+			"text": " Now to build off this concept, if the enemy player will hit every shot against me, is there anything at all that I can even do at this point?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:25,760",
+				"to": "00:01:31,960"
+			},
+			"offsets": {
+				"from": 85760,
+				"to": 91960
+			},
+			"text": " And the answer is yes. Obviously you could try to work on your aim, but besides this, making use of my second tip,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:31,960",
+				"to": "00:01:38,600"
+			},
+			"offsets": {
+				"from": 91960,
+				"to": 98600
+			},
+			"text": " playing around height and cover whenever you can, is very important. I know this is pretty basic info,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:38,740",
+				"to": "00:01:46,460"
+			},
+			"offsets": {
+				"from": 98740,
+				"to": 106460
+			},
+			"text": " but the sheer amount of players I see just ignore cover and then promptly die made it clear to me that even though this is obvious information,"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,900",
+				"to": "00:01:51,540"
+			},
+			"offsets": {
+				"from": 106900,
+				"to": 111540
+			},
+			"text": " it's a fundamental that clearly needs to get worked on by a larger percentage of the playerbase."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:51,780",
+				"to": "00:01:58,140"
+			},
+			"offsets": {
+				"from": 111780,
+				"to": 118140
+			},
+			"text": " Let me break down the different types of cover here for you and how they specifically help to make this a little bit easier to understand."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,600",
+				"to": "00:02:06,060"
+			},
+			"offsets": {
+				"from": 118600,
+				"to": 126060
+			},
+			"text": " So in the finals, there is full cover, half cover, high ground, covered low ground, and obscured vision."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:06,800",
+				"to": "00:02:13,500"
+			},
+			"offsets": {
+				"from": 126800,
+				"to": 133500
+			},
+			"text": " Full cover is when you have a full wall that covers your entire character model, which requires you to move around to engage an enemy."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,980",
+				"to": "00:02:19,360"
+			},
+			"offsets": {
+				"from": 133980,
+				"to": 139360
+			},
+			"text": " This is best used for breaking line of sight from an enemy to heal or to avoid taking damage in the first place,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:19,360",
+				"to": "00:02:26,800"
+			},
+			"offsets": {
+				"from": 139360,
+				"to": 146800
+			},
+			"text": " which is just as important, and is more useful in close ranges where avoiding shotguns and kiting heavies can be more valuable."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:27,360",
+				"to": "00:02:31,640"
+			},
+			"offsets": {
+				"from": 147360,
+				"to": 151640
+			},
+			"text": " If you run a shotgun, you can sometimes get jump shots over some pieces of full cover,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,980",
+				"to": "00:02:36,320"
+			},
+			"offsets": {
+				"from": 151980,
+				"to": 156320
+			},
+			"text": " and as a melee user, this is the most important piece of cover for you to play around."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,560",
+				"to": "00:02:41,440"
+			},
+			"offsets": {
+				"from": 156560,
+				"to": 161440
+			},
+			"text": " Next up is half cover, which comprises of anything that covers part of your character model."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,960",
+				"to": "00:02:47,280"
+			},
+			"offsets": {
+				"from": 161960,
+				"to": 167280
+			},
+			"text": " Half cover could vary as much as simply being a small log that you have to crouch behind to get value,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,440",
+				"to": "00:02:51,360"
+			},
+			"offsets": {
+				"from": 167440,
+				"to": 171360
+			},
+			"text": " or a large box that covers most but not all of your player model."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:51,360",
+				"to": "00:02:57,660"
+			},
+			"offsets": {
+				"from": 171360,
+				"to": 177660
+			},
+			"text": " But just to emphasize, the most important thing with this piece of cover is that it covers some but not all of your model."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:57,880",
+				"to": "00:03:00,740"
+			},
+			"offsets": {
+				"from": 177880,
+				"to": 180740
+			},
+			"text": " This is most valuable in mid to long range engagements."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,280",
+				"to": "00:03:02,100"
+			},
+			"offsets": {
+				"from": 181280,
+				"to": 182100
+			},
+			"text": " Take a look at this."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,460",
+				"to": "00:03:06,640"
+			},
+			"offsets": {
+				"from": 182460,
+				"to": 186640
+			},
+			"text": " When I'm at a long engagement range, this is what an enemy player model will look like."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:06,920",
+				"to": "00:03:10,440"
+			},
+			"offsets": {
+				"from": 186920,
+				"to": 190440
+			},
+			"text": " When I fire at them, because their model is so much smaller on my screen,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,880",
+				"to": "00:03:16,960"
+			},
+			"offsets": {
+				"from": 190880,
+				"to": 196960
+			},
+			"text": " I'm going to get a lot more center mass and leg shots, which means if we use cover to obscure those areas of the model,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:17,460",
+				"to": "00:03:23,600"
+			},
+			"offsets": {
+				"from": 197460,
+				"to": 203600
+			},
+			"text": " it becomes really hard to hit those shots, whereas over from this side of the cover, it's really easy to hit this enemy."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,300",
+				"to": "00:03:29,740"
+			},
+			"offsets": {
+				"from": 204300,
+				"to": 209740
+			},
+			"text": " Now, high ground is basically a mix of full cover and half cover, depending on your perspective."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:30,340",
+				"to": "00:03:32,560"
+			},
+			"offsets": {
+				"from": 210340,
+				"to": 212560
+			},
+			"text": " And this is why high ground is so valuable."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:33,040",
+				"to": "00:03:36,900"
+			},
+			"offsets": {
+				"from": 213040,
+				"to": 216900
+			},
+			"text": " The only weakness of high ground is that sometimes it's hard to hear people,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:37,300",
+				"to": "00:03:42,940"
+			},
+			"offsets": {
+				"from": 217300,
+				"to": 222940
+			},
+			"text": " so if a team surprises you with a jump pad RPG combo, it can really make this strategy fall apart,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,100",
+				"to": "00:03:47,780"
+			},
+			"offsets": {
+				"from": 223100,
+				"to": 227780
+			},
+			"text": " so if you are holding high ground, make sure that you are very aware of your surroundings."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:47,920",
+				"to": "00:03:54,700"
+			},
+			"offsets": {
+				"from": 227920,
+				"to": 234700
+			},
+			"text": " Low ground cover isn't optimal, but in certain scenarios, you can make a pseudo half cover angle like this."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:55,340",
+				"to": "00:04:00,400"
+			},
+			"offsets": {
+				"from": 235340,
+				"to": 240400
+			},
+			"text": " Now, you are still at a disadvantage fighting anyone on height like this, but it's better than nothing."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:01,000",
+				"to": "00:04:04,860"
+			},
+			"offsets": {
+				"from": 241000,
+				"to": 244860
+			},
+			"text": " And finally, obscured vision can be anything from trees to smoke."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:05,360",
+				"to": "00:04:08,160"
+			},
+			"offsets": {
+				"from": 245360,
+				"to": 248160
+			},
+			"text": " Basically, anything you can shoot through but blocks vision."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:08,640",
+				"to": "00:04:12,740"
+			},
+			"offsets": {
+				"from": 248640,
+				"to": 252740
+			},
+			"text": " If you didn't know, you can track some people through trees by following their health bar,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:13,140",
+				"to": "00:04:16,140"
+			},
+			"offsets": {
+				"from": 253140,
+				"to": 256140
+			},
+			"text": " or if you ping them, sometimes the ping also tracks through trees."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:16,400",
+				"to": "00:04:21,740"
+			},
+			"offsets": {
+				"from": 256400,
+				"to": 261740
+			},
+			"text": " Play this right, and you should be able to get good damage on enemies without them even being able to see you."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:22,340",
+				"to": "00:04:26,080"
+			},
+			"offsets": {
+				"from": 262340,
+				"to": 266080
+			},
+			"text": " And you can use smokes and thermal vision to get a similar effect if you're on light."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:26,540",
+				"to": "00:04:30,620"
+			},
+			"offsets": {
+				"from": 266540,
+				"to": 270620
+			},
+			"text": " Something else that is super important that any good player will use to their advantage"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:30,620",
+				"to": "00:04:33,920"
+			},
+			"offsets": {
+				"from": 270620,
+				"to": 273920
+			},
+			"text": " is to beat you with rotates and good macro strategy."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:34,160",
+				"to": "00:04:37,500"
+			},
+			"offsets": {
+				"from": 274160,
+				"to": 277500
+			},
+			"text": " Because good players hold good cover and good possessions around the map,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:37,880",
+				"to": "00:04:41,760"
+			},
+			"offsets": {
+				"from": 277880,
+				"to": 281760
+			},
+			"text": " getting good at this third tip, which is learning good places to rotate from,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:42,160",
+				"to": "00:04:43,960"
+			},
+			"offsets": {
+				"from": 282160,
+				"to": 283960
+			},
+			"text": " is really important in this game."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:44,280",
+				"to": "00:04:49,260"
+			},
+			"offsets": {
+				"from": 284280,
+				"to": 289260
+			},
+			"text": " Now, instead of just listing off a bunch of places that may or may not be good to rotate from,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:49,700",
+				"to": "00:04:52,680"
+			},
+			"offsets": {
+				"from": 289700,
+				"to": 292680
+			},
+			"text": " I'm going to teach you how to figure this out for yourself,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:52,800",
+				"to": "00:04:55,620"
+			},
+			"offsets": {
+				"from": 292800,
+				"to": 295620
+			},
+			"text": " and you only need to ask these four questions."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:56,160",
+				"to": "00:04:58,160"
+			},
+			"offsets": {
+				"from": 296160,
+				"to": 298160
+			},
+			"text": " Does it give me places to take cover?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:58,620",
+				"to": "00:05:01,080"
+			},
+			"offsets": {
+				"from": 298620,
+				"to": 301080
+			},
+			"text": " Does it overexpose me to many sight lines?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:01,500",
+				"to": "00:05:04,360"
+			},
+			"offsets": {
+				"from": 301500,
+				"to": 304360
+			},
+			"text": " Is it good with my specific weapon and gadgets?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:04,900",
+				"to": "00:05:06,720"
+			},
+			"offsets": {
+				"from": 304900,
+				"to": 306720
+			},
+			"text": " And how fast is the rotate?"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:07,560",
+				"to": "00:05:10,760"
+			},
+			"offsets": {
+				"from": 307560,
+				"to": 310760
+			},
+			"text": " Most good players will either take pathways that are very safe,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:11,080",
+				"to": "00:05:14,140"
+			},
+			"offsets": {
+				"from": 311080,
+				"to": 314140
+			},
+			"text": " or ones that allow you to push up very quickly on the enemy."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:14,280",
+				"to": "00:05:17,160"
+			},
+			"offsets": {
+				"from": 314280,
+				"to": 317160
+			},
+			"text": " So keep this in mind if you're having trouble pushing an objective."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:17,700",
+				"to": "00:05:21,880"
+			},
+			"offsets": {
+				"from": 317700,
+				"to": 321880
+			},
+			"text": " Now for the fourth tip, I'm going to explain what good macro strategy is."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:21,880",
+				"to": "00:05:27,140"
+			},
+			"offsets": {
+				"from": 321880,
+				"to": 327140
+			},
+			"text": " But I'm going to try and keep this brief as I'm going to be making another video with advanced topics"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:27,140",
+				"to": "00:05:29,320"
+			},
+			"offsets": {
+				"from": 327140,
+				"to": 329320
+			},
+			"text": " that will dive into this stuff a bit more."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:29,720",
+				"to": "00:05:33,080"
+			},
+			"offsets": {
+				"from": 329720,
+				"to": 333080
+			},
+			"text": " But in general, there is something that is really important for you to understand,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:33,420",
+				"to": "00:05:34,340"
+			},
+			"offsets": {
+				"from": 333420,
+				"to": 334340
+			},
+			"text": " and that is pacing."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:34,740",
+				"to": "00:05:38,900"
+			},
+			"offsets": {
+				"from": 334740,
+				"to": 338900
+			},
+			"text": " Pacing is basically the general rate the cash outs are being started at during the game."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:39,300",
+				"to": "00:05:43,520"
+			},
+			"offsets": {
+				"from": 339300,
+				"to": 343520
+			},
+			"text": " If you have good pacing, that means that your cash out will finish before the other one,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:43,680",
+				"to": "00:05:47,720"
+			},
+			"offsets": {
+				"from": 343680,
+				"to": 347720
+			},
+			"text": " usually by a significant margin, while bad pacing is the opposite."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:48,320",
+				"to": "00:05:52,520"
+			},
+			"offsets": {
+				"from": 348320,
+				"to": 352520
+			},
+			"text": " You want to try and aim for good pacing or equal pacing as often as possible,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:53,000",
+				"to": "00:05:56,180"
+			},
+			"offsets": {
+				"from": 353000,
+				"to": 356180
+			},
+			"text": " and things like jump pads, zip lines, and gateways all help with this."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:56,340",
+				"to": "00:06:02,100"
+			},
+			"offsets": {
+				"from": 356340,
+				"to": 362100
+			},
+			"text": " If you have good pacing, this usually means that you have time to go and third party the second cash out"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:02,100",
+				"to": "00:06:04,400"
+			},
+			"offsets": {
+				"from": 362100,
+				"to": 364400
+			},
+			"text": " and possibly get a bunch of easy money."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:04,960",
+				"to": "00:06:09,280"
+			},
+			"offsets": {
+				"from": 364960,
+				"to": 369280
+			},
+			"text": " Now if you have bad pacing, you should fully expect to be third partied by another team."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:09,760",
+				"to": "00:06:13,040"
+			},
+			"offsets": {
+				"from": 369760,
+				"to": 373040
+			},
+			"text": " So at this point, you should try and pull back from fighting as much as possible"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:13,040",
+				"to": "00:06:14,800"
+			},
+			"offsets": {
+				"from": 373040,
+				"to": 374800
+			},
+			"text": " and play for stall instead."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:15,300",
+				"to": "00:06:20,000"
+			},
+			"offsets": {
+				"from": 375300,
+				"to": 380000
+			},
+			"text": " During a third party, your sole goal should be to play for time and secure your cash outs."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:20,160",
+				"to": "00:06:25,120"
+			},
+			"offsets": {
+				"from": 380160,
+				"to": 385120
+			},
+			"text": " So using stall utility like DMAT or C4 is super important in these situations."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:25,480",
+				"to": "00:06:31,020"
+			},
+			"offsets": {
+				"from": 385480,
+				"to": 391020
+			},
+			"text": " As a general rule, while being third party, you want the other two teams to fight while you simply defend."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:31,480",
+				"to": "00:06:34,540"
+			},
+			"offsets": {
+				"from": 391480,
+				"to": 394540
+			},
+			"text": " Now the final thing that I want to talk about, for this video at least,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:34,760",
+				"to": "00:06:39,240"
+			},
+			"offsets": {
+				"from": 394760,
+				"to": 399240
+			},
+			"text": " is optimal utility usage and breaking bad gadget habit."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:39,300",
+				"to": "00:06:45,040"
+			},
+			"offsets": {
+				"from": 399300,
+				"to": 405040
+			},
+			"text": " Having good gadget usage is super important, but it's easily most important on the heavy class,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:45,260",
+				"to": "00:06:47,800"
+			},
+			"offsets": {
+				"from": 405260,
+				"to": 407800
+			},
+			"text": " so I'm going to be using a lot of examples from here."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:48,340",
+				"to": "00:06:50,600"
+			},
+			"offsets": {
+				"from": 408340,
+				"to": 410600
+			},
+			"text": " But these concepts are applicable to everyone."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:51,200",
+				"to": "00:06:57,020"
+			},
+			"offsets": {
+				"from": 411200,
+				"to": 417020
+			},
+			"text": " So I usually see players do these two things really often, even high level players at times,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:57,220",
+				"to": "00:06:59,820"
+			},
+			"offsets": {
+				"from": 417220,
+				"to": 419820
+			},
+			"text": " and that is either waste utility or hoard it."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:00,280",
+				"to": "00:07:03,120"
+			},
+			"offsets": {
+				"from": 420280,
+				"to": 423120
+			},
+			"text": " I'm going to use Dome Shield as my first example here."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:03,620",
+				"to": "00:07:07,340"
+			},
+			"offsets": {
+				"from": 423620,
+				"to": 427340
+			},
+			"text": " Dome Shield is one of the most important gadgets in the game at high level play,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:07,720",
+				"to": "00:07:10,900"
+			},
+			"offsets": {
+				"from": 427720,
+				"to": 430900
+			},
+			"text": " and good dome usage can make or break a fight for your team."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:11,280",
+				"to": "00:07:15,660"
+			},
+			"offsets": {
+				"from": 431280,
+				"to": 435660
+			},
+			"text": " But so often, I see heavies throw their dome either at the first sight of an enemy,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:16,020",
+				"to": "00:07:18,320"
+			},
+			"offsets": {
+				"from": 436020,
+				"to": 438320
+			},
+			"text": " or the second they take the tiniest bit of damage."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:18,560",
+				"to": "00:07:20,320"
+			},
+			"offsets": {
+				"from": 438560,
+				"to": 440320
+			},
+			"text": " And this can be a bit of a waste at times."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:20,320",
+				"to": "00:07:24,500"
+			},
+			"offsets": {
+				"from": 440320,
+				"to": 444500
+			},
+			"text": " And on the flip side, I see some other heavies pop a dome just to res someone,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:24,900",
+				"to": "00:07:30,160"
+			},
+			"offsets": {
+				"from": 444900,
+				"to": 450160
+			},
+			"text": " which is also often a waste when they could have used the dome to keep that teammate from dying in the first place."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:30,420",
+				"to": "00:07:32,600"
+			},
+			"offsets": {
+				"from": 450420,
+				"to": 452600
+			},
+			"text": " This is an example of hoarding utility."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:33,300",
+				"to": "00:07:37,560"
+			},
+			"offsets": {
+				"from": 453300,
+				"to": 457560
+			},
+			"text": " Dome is a gadget that is used to take space and give your team effectively extra health."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:37,980",
+				"to": "00:07:41,140"
+			},
+			"offsets": {
+				"from": 457980,
+				"to": 461140
+			},
+			"text": " So good dome usage could be to save a teammate from dying,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:41,520",
+				"to": "00:07:43,360"
+			},
+			"offsets": {
+				"from": 461520,
+				"to": 463360
+			},
+			"text": " to help your team explode onto a site,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:43,660",
+				"to": "00:07:47,880"
+			},
+			"offsets": {
+				"from": 463660,
+				"to": 467880
+			},
+			"text": " or dropping one at low health to ego challenge a light chasing you and get a kill."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:48,380",
+				"to": "00:07:50,560"
+			},
+			"offsets": {
+				"from": 468380,
+				"to": 470560
+			},
+			"text": " These are examples of good gadget usage."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:51,140",
+				"to": "00:07:55,160"
+			},
+			"offsets": {
+				"from": 471140,
+				"to": 475160
+			},
+			"text": " Two other gadgets I see being wasted a lot are RPG and defib."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:55,640",
+				"to": "00:07:58,280"
+			},
+			"offsets": {
+				"from": 475640,
+				"to": 478280
+			},
+			"text": " Many heavies RPG at the first sight of an enemy,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:58,280",
+				"to": "00:08:02,480"
+			},
+			"offsets": {
+				"from": 478280,
+				"to": 482480
+			},
+			"text": " when it should be used to damage groups of players or hit people behind cover."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:02,960",
+				"to": "00:08:06,640"
+			},
+			"offsets": {
+				"from": 482960,
+				"to": 486640
+			},
+			"text": " And don't even get me started on the amount of ways people waste defib."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:06,980",
+				"to": "00:08:10,420"
+			},
+			"offsets": {
+				"from": 486980,
+				"to": 490420
+			},
+			"text": " I have a whole section in my medium guide discussing just that."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:11,020",
+				"to": "00:08:13,900"
+			},
+			"offsets": {
+				"from": 491020,
+				"to": 493900
+			},
+			"text": " But the point of all of this is to make you ask yourself,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:14,340",
+				"to": "00:08:17,800"
+			},
+			"offsets": {
+				"from": 494340,
+				"to": 497800
+			},
+			"text": " am I a utility waster or a utility hoarder?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:18,200",
+				"to": "00:08:22,140"
+			},
+			"offsets": {
+				"from": 498200,
+				"to": 502140
+			},
+			"text": " And could better utility usage help me win my games more often?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:22,660",
+				"to": "00:08:27,120"
+			},
+			"offsets": {
+				"from": 502660,
+				"to": 507120
+			},
+			"text": " Seriously, record a full game of yourself and then watch your gadget usage and ask,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:27,300",
+				"to": "00:08:28,900"
+			},
+			"offsets": {
+				"from": 507300,
+				"to": 508900
+			},
+			"text": " did that help me win the fight?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:29,160",
+				"to": "00:08:31,420"
+			},
+			"offsets": {
+				"from": 509160,
+				"to": 511420
+			},
+			"text": " Was there a better time that I could have used this?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:31,800",
+				"to": "00:08:34,160"
+			},
+			"offsets": {
+				"from": 511800,
+				"to": 514160
+			},
+			"text": " And you will usually find something that you can improve."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:34,640",
+				"to": "00:08:36,460"
+			},
+			"offsets": {
+				"from": 514640,
+				"to": 516460
+			},
+			"text": " Even I do this and it helps immensely."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:36,920",
+				"to": "00:08:39,460"
+			},
+			"offsets": {
+				"from": 516920,
+				"to": 519460
+			},
+			"text": " If these tips help you at all, leaving a like is appreciated."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:40,000",
+				"to": "00:08:44,900"
+			},
+			"offsets": {
+				"from": 520000,
+				"to": 524900
+			},
+			"text": " And subscribe to the channel as I'll be doing more of these sorts of breakdowns to help you improve at the game."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:45,440",
+				"to": "00:08:47,560"
+			},
+			"offsets": {
+				"from": 525440,
+				"to": 527560
+			},
+			"text": " Thanks for watching, and I'll see you in the next one."
+		}
+	]
+}

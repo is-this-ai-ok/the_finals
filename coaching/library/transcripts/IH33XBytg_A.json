@@ -1,0 +1,857 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "ggml-large-v3-turbo-q5_0.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:09,360"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 9360
+			},
+			"text": " In my recent video discussing Autotelic personalities, which was titled, Why Are You Hard Stuck at Your Rank? I saw a very common trend come from it."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,500",
+				"to": "00:00:25,440"
+			},
+			"offsets": {
+				"from": 9500,
+				"to": 25440
+			},
+			"text": " A lot of people commenting on how much they enjoyed the video, how it gave them a new perspective, and despite how the views on it were less than some of the other videos, it was definitely something that people brought up in my Twitch chat and in my comment sections, and even the Discord a lot more often than other videos."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,840",
+				"to": "00:00:29,760"
+			},
+			"offsets": {
+				"from": 25840,
+				"to": 29760
+			},
+			"text": " And I felt like it was worth making another video with a similar theme."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:44,840"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 44840
+			},
+			"text": " It was also really interesting seeing how there was a lot of people who completely missed the point of the video, which only kind of proved my point even more with people complaining about smurfs, rubies, balancing, and matchmaking, which is exactly what I explained comes from those people that are exotelic."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,400",
+				"to": "00:00:59,840"
+			},
+			"offsets": {
+				"from": 45400,
+				"to": 59840
+			},
+			"text": " I felt really interesting seeing the very clear contrast in the two personalities in the comments, some people saying, yeah, you know what, when I just started having fun, I started to climb a lot more, and those people that are exotelic basically saying that the reason they're hard stuck is for every reason besides themselves."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,000",
+				"to": "00:01:17,880"
+			},
+			"offsets": {
+				"from": 60000,
+				"to": 77880
+			},
+			"text": " Now, of course, stuff like smurfs, matchmaking, and balancing is going to have an impact on your experience in the game, and it's valid to not enjoy those things, but allowing those things to affect your learning is basically what separates someone who gets hard stuck and someone who actually is able to climb."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:18,280",
+				"to": "00:01:37,760"
+			},
+			"offsets": {
+				"from": 78280,
+				"to": 97760
+			},
+			"text": " So in today's video, I want to discuss another concept that I've been usually educating people that I coach, but I've never really expanded on it in a video, and it's something that I've used personally to rank up in almost every single game I've played, and it's about patience and proper focus, as this is how you develop good habits and avoid developing bad habits."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,760",
+				"to": "00:01:41,440"
+			},
+			"offsets": {
+				"from": 97760,
+				"to": 101440
+			},
+			"text": " So I want to focus first on discussing some concepts."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:41,840",
+				"to": "00:01:56,480"
+			},
+			"offsets": {
+				"from": 101840,
+				"to": 116480
+			},
+			"text": " One is your cognitive load and understanding your system one and system two thinking, and how some mindsets are holding you back, and I want to explain how to retain information a lot better, and essentially train your brain to actually improve at something."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,680",
+				"to": "00:01:59,080"
+			},
+			"offsets": {
+				"from": 116680,
+				"to": 119080
+			},
+			"text": " This can apply to the finals or really anything in life."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:59,960",
+				"to": "00:02:09,640"
+			},
+			"offsets": {
+				"from": 119960,
+				"to": 129640
+			},
+			"text": " Now a cognitive load is essentially how many things you can focus on at a single time, and your system one thinking is something that we would refer to as natural."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,080",
+				"to": "00:02:15,160"
+			},
+			"offsets": {
+				"from": 130080,
+				"to": 135160
+			},
+			"text": " Something like breathing is an example of a system one thinking, except now you are manually breathing."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:15,760",
+				"to": "00:02:16,200"
+			},
+			"offsets": {
+				"from": 135760,
+				"to": 136200
+			},
+			"text": " Okay, I'm sorry."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,280",
+				"to": "00:02:26,280"
+			},
+			"offsets": {
+				"from": 137280,
+				"to": 146280
+			},
+			"text": " Something that is system two is typically something that you are actively learning, so it's usually something that your brain has to actively think about in order to apply that information."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:26,880",
+				"to": "00:02:28,880"
+			},
+			"offsets": {
+				"from": 146880,
+				"to": 148880
+			},
+			"text": " Let's take a quick example of whistling."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,080",
+				"to": "00:02:33,280"
+			},
+			"offsets": {
+				"from": 149080,
+				"to": 153280
+			},
+			"text": " Now, not everyone can whistle, but while you are learning it, you really do have to focus on it."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,340",
+				"to": "00:02:34,700"
+			},
+			"offsets": {
+				"from": 153340,
+				"to": 154700
+			},
+			"text": " Where is my tongue being placed?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:34,800",
+				"to": "00:02:35,840"
+			},
+			"offsets": {
+				"from": 154800,
+				"to": 155840
+			},
+			"text": " How do I move my lips?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,320",
+				"to": "00:02:37,580"
+			},
+			"offsets": {
+				"from": 156320,
+				"to": 157580
+			},
+			"text": " How much air do I have to let through?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,320",
+				"to": "00:02:45,480"
+			},
+			"offsets": {
+				"from": 158320,
+				"to": 165480
+			},
+			"text": " But eventually you get to a point where you can just whistle, and it's not difficult to do, but it is difficult to explain."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:45,900",
+				"to": "00:02:48,640"
+			},
+			"offsets": {
+				"from": 165900,
+				"to": 168640
+			},
+			"text": " And the reason why it's difficult is because it's so natural."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,840",
+				"to": "00:02:51,900"
+			},
+			"offsets": {
+				"from": 168840,
+				"to": 171900
+			},
+			"text": " You don't have to actively think of what you're doing anymore, you're just doing it."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:52,520",
+				"to": "00:02:58,940"
+			},
+			"offsets": {
+				"from": 172520,
+				"to": 178940
+			},
+			"text": " And when you're learning a new skill in a game, such as the finals, learning when to throw a dome shield is a really good example."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,080",
+				"to": "00:03:01,260"
+			},
+			"offsets": {
+				"from": 179080,
+				"to": 181260
+			},
+			"text": " It's something I've covered with a lot of heavies that I coach."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,700",
+				"to": "00:03:16,120"
+			},
+			"offsets": {
+				"from": 181700,
+				"to": 196120
+			},
+			"text": " Now, it's really important to actively focus on that new skill that you are learning because getting distracted and not focusing on it can make that skill go from your system two thinking to your system one thinking without fully understanding or mastering it."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,640",
+				"to": "00:03:18,920"
+			},
+			"offsets": {
+				"from": 196640,
+				"to": 198920
+			},
+			"text": " And this is what we would call a bad habit."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:19,620",
+				"to": "00:03:25,200"
+			},
+			"offsets": {
+				"from": 199620,
+				"to": 205200
+			},
+			"text": " For example, when I've coached players before, I might teach them as a light player that you should avoid engaging first."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:25,440",
+				"to": "00:03:30,920"
+			},
+			"offsets": {
+				"from": 205440,
+				"to": 210920
+			},
+			"text": " Wait for your heavy to get all the aggro and then go in, start to follow up, get some damage, get some healing."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:31,600",
+				"to": "00:03:37,160"
+			},
+			"offsets": {
+				"from": 211600,
+				"to": 217160
+			},
+			"text": " And there are times where right after I say that the first thing that they do is go in alone."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:37,160",
+				"to": "00:03:41,820"
+			},
+			"offsets": {
+				"from": 217160,
+				"to": 221820
+			},
+			"text": " They ignore their heavy and now they're not doing that as a way to like troll me."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:41,960",
+				"to": "00:03:51,600"
+			},
+			"offsets": {
+				"from": 221960,
+				"to": 231600
+			},
+			"text": " They genuinely want to improve, but once they start to focus on the game, their system one thinking is going to take over, which means that they're basically just working off of instincts."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:52,160",
+				"to": "00:03:54,460"
+			},
+			"offsets": {
+				"from": 232160,
+				"to": 234460
+			},
+			"text": " And those bad habits definitely start to show up."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:54,920",
+				"to": "00:04:00,660"
+			},
+			"offsets": {
+				"from": 234920,
+				"to": 240660
+			},
+			"text": " Retraining a bad habit is much harder than developing a new habit, at least in my experience of coaching."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:01,220",
+				"to": "00:04:05,620"
+			},
+			"offsets": {
+				"from": 241220,
+				"to": 245620
+			},
+			"text": " So this brings me back quickly to my video before about autotelic personalities."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:06,100",
+				"to": "00:04:08,780"
+			},
+			"offsets": {
+				"from": 246100,
+				"to": 248780
+			},
+			"text": " So to simplify the differences, we have autotelic gamers."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:08,780",
+				"to": "00:04:11,220"
+			},
+			"offsets": {
+				"from": 248780,
+				"to": 251220
+			},
+			"text": " These people often enjoy the process of learning."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:11,500",
+				"to": "00:04:15,700"
+			},
+			"offsets": {
+				"from": 251500,
+				"to": 255700
+			},
+			"text": " Whether they win or lose, they are excited to learn and improve and have fun while doing it."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:16,340",
+				"to": "00:04:18,580"
+			},
+			"offsets": {
+				"from": 256340,
+				"to": 258580
+			},
+			"text": " They derive satisfaction from the journey."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:18,980",
+				"to": "00:04:25,500"
+			},
+			"offsets": {
+				"from": 258980,
+				"to": 265500
+			},
+			"text": " Whereas exotelic gamers want to achieve something such as a high rank, but the journey of getting there is not the enjoyable part."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:25,780",
+				"to": "00:04:29,600"
+			},
+			"offsets": {
+				"from": 265780,
+				"to": 269600
+			},
+			"text": " It's just having that goal, such as reaching diamond or ruby."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:30,840",
+				"to": "00:04:38,980"
+			},
+			"offsets": {
+				"from": 270840,
+				"to": 278980
+			},
+			"text": " Exotelic personalities will often see challenges and enjoy them much more, meaning they can focus on learning and developing those new skills."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:38,980",
+				"to": "00:04:50,460"
+			},
+			"offsets": {
+				"from": 278980,
+				"to": 290460
+			},
+			"text": " Whereas exotelic personalities will often look for exterior reasons as to why they are being held back from their goal, which often leads them to completely losing focus on their journey and their improvement."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:50,980",
+				"to": "00:04:57,460"
+			},
+			"offsets": {
+				"from": 290980,
+				"to": 297460
+			},
+			"text": " When it comes to climbing a rank ladder, you can control only yourself, but there are some things that you have no control over."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:58,120",
+				"to": "00:05:08,260"
+			},
+			"offsets": {
+				"from": 298120,
+				"to": 308260
+			},
+			"text": " So when you are purely focused on what you can improve on, what you can do better, what you are actively trying to improve as a skill, you're going to see better results, especially"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:08,260",
+				"to": "00:05:11,980"
+			},
+			"offsets": {
+				"from": 308260,
+				"to": 311980
+			},
+			"text": " with a little bit of patience and focus on specific things one at a time."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:11,980",
+				"to": "00:05:24,400"
+			},
+			"offsets": {
+				"from": 311980,
+				"to": 324400
+			},
+			"text": " We are limited to how many things we can actively focus on, so it's almost always best when you are learning to focus on one specific thing at a time, whether that just be positioning or the amount of time that you heal versus shooting."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:24,400",
+				"to": "00:05:34,280"
+			},
+			"offsets": {
+				"from": 324400,
+				"to": 334280
+			},
+			"text": " But by pinpointing key problems and focusing on them, we can slowly turn a skill from a system two to a system one form of thinking."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:34,280",
+				"to": "00:05:40,700"
+			},
+			"offsets": {
+				"from": 334280,
+				"to": 340700
+			},
+			"text": " Like if you're watching pro play, there's so many times you will watch a pro just do something out without a second thought."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:41,100",
+				"to": "00:05:42,980"
+			},
+			"offsets": {
+				"from": 341100,
+				"to": 342980
+			},
+			"text": " They just know exactly what to do in a fight."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:43,500",
+				"to": "00:05:47,120"
+			},
+			"offsets": {
+				"from": 343500,
+				"to": 347120
+			},
+			"text": " They're shooting their weapons and using their gadgets as if they are just breathing."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:47,300",
+				"to": "00:05:51,420"
+			},
+			"offsets": {
+				"from": 347300,
+				"to": 351420
+			},
+			"text": " It's effortless because they've spent the time developing those skills."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:51,780",
+				"to": "00:06:01,840"
+			},
+			"offsets": {
+				"from": 351780,
+				"to": 361840
+			},
+			"text": " If you are trying to climb a ladder and reach that new rank goal and you often just sit there blaming smurfs, your teammates, high rank players, matchmaking, balancing, etc."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:02,100",
+				"to": "00:06:05,620"
+			},
+			"offsets": {
+				"from": 362100,
+				"to": 365620
+			},
+			"text": " You are flooding your cognitive load with useless topics."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:05,900",
+				"to": "00:06:08,460"
+			},
+			"offsets": {
+				"from": 365900,
+				"to": 368460
+			},
+			"text": " You are clouding your brain from actually improving."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:09,100",
+				"to": "00:06:13,540"
+			},
+			"offsets": {
+				"from": 369100,
+				"to": 373540
+			},
+			"text": " Not only are you slowing your progress, but often you are developing bad habits while doing so."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:13,660",
+				"to": "00:06:22,560"
+			},
+			"offsets": {
+				"from": 373660,
+				"to": 382560
+			},
+			"text": " Like we mentioned before, we could potentially move a skill from the active learning stage to the mastered and natural stage, but you've done it with bad habits."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:22,840",
+				"to": "00:06:24,260"
+			},
+			"offsets": {
+				"from": 382840,
+				"to": 384260
+			},
+			"text": " You're also creating patterns."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:24,460",
+				"to": "00:06:30,560"
+			},
+			"offsets": {
+				"from": 384460,
+				"to": 390560
+			},
+			"text": " So instead of dying and looking for reasons why you died, maybe you had bad positioning, maybe you missed your shots,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:31,000",
+				"to": "00:06:33,520"
+			},
+			"offsets": {
+				"from": 391000,
+				"to": 393520
+			},
+			"text": " maybe you weren't playing close enough to your teammates."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:33,880",
+				"to": "00:06:36,680"
+			},
+			"offsets": {
+				"from": 393880,
+				"to": 396680
+			},
+			"text": " Now you're actually just looking for what rank are they?"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:36,680",
+				"to": "00:06:37,640"
+			},
+			"offsets": {
+				"from": 396680,
+				"to": 397640
+			},
+			"text": " Are they a smurf?"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:37,840",
+				"to": "00:06:38,880"
+			},
+			"offsets": {
+				"from": 397840,
+				"to": 398880
+			},
+			"text": " Are they high elo?"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:39,360",
+				"to": "00:06:45,600"
+			},
+			"offsets": {
+				"from": 399360,
+				"to": 405600
+			},
+			"text": " You're looking for things that you don't have control over, which is completely blocking you from being able to actually improve in the game."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:46,240",
+				"to": "00:06:49,360"
+			},
+			"offsets": {
+				"from": 406240,
+				"to": 409360
+			},
+			"text": " You're basically flooding your cognitive load with useless information."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:49,960",
+				"to": "00:06:56,800"
+			},
+			"offsets": {
+				"from": 409960,
+				"to": 416800
+			},
+			"text": " Now focusing on these exterior things that are out of your control serves no purpose in improving as a player."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:56,800",
+				"to": "00:07:03,760"
+			},
+			"offsets": {
+				"from": 416800,
+				"to": 423760
+			},
+			"text": " So if you're looking to improve, be capable of self reflecting, be patient with your learning, and focus on your goals."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:04,360",
+				"to": "00:07:12,120"
+			},
+			"offsets": {
+				"from": 424360,
+				"to": 432120
+			},
+			"text": " And for those who haven't seen my video discussing smurfs, since this seems to be getting brought up a lot in the previous one, I've covered this before, but in my opinion, they should be banned."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:12,440",
+				"to": "00:07:15,900"
+			},
+			"offsets": {
+				"from": 432440,
+				"to": 435900
+			},
+			"text": " I don't smurf, I don't have an alt account, and I don't really support the idea of it."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:16,220",
+				"to": "00:07:23,920"
+			},
+			"offsets": {
+				"from": 436220,
+				"to": 443920
+			},
+			"text": " Matchmaking could be solved with a bigger player base, but another approach that I've brought up is making ranked one round of cashout into a final round."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:24,320",
+				"to": "00:07:28,400"
+			},
+			"offsets": {
+				"from": 444320,
+				"to": 448400
+			},
+			"text": " This should allow for a tighter pool of skilled players, but I digress."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:28,800",
+				"to": "00:07:34,540"
+			},
+			"offsets": {
+				"from": 448800,
+				"to": 454540
+			},
+			"text": " If you would like to learn more about the finals, or watch some pro level gameplay, feel free to subscribe."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:35,280",
+				"to": "00:07:39,080"
+			},
+			"offsets": {
+				"from": 455280,
+				"to": 459080
+			},
+			"text": " Also come check me out live on Twitch, especially if you want to watch any of the tournaments."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:39,760",
+				"to": "00:07:42,820"
+			},
+			"offsets": {
+				"from": 459760,
+				"to": 462820
+			},
+			"text": " If you want to get coaching from me, feel free to check out the finals university."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:43,140",
+				"to": "00:07:44,480"
+			},
+			"offsets": {
+				"from": 463140,
+				"to": 464480
+			},
+			"text": " There should be a link in the description below."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:44,780",
+				"to": "00:07:49,280"
+			},
+			"offsets": {
+				"from": 464780,
+				"to": 469280
+			},
+			"text": " Don't let things that are out of your control hold you back, and I will see you in the finals."
+		}
+	]
+}

@@ -1,0 +1,2375 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "ggml-large-v3-turbo-q5_0.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:28,800"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 28800
+			},
+			"text": " So recently I watched a video about the best macro strategies and tips in the finals. And if I'm gonna be honest, it sucked. And no offense to Let's Do It or Dixie who made the video. They're both good at what they do in their own respective fields. But there wasn't much macro strategies to be talked about in their video. Even in this one specific part of the video, they explicitly state the word yourself."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,460",
+				"to": "00:00:47,600"
+			},
+			"offsets": {
+				"from": 29460,
+				"to": 47600
+			},
+			"text": " And if you ask me, that doesn't really scream macro. It screams more like micro strategies. And while that's fine and good and good for like the beginner players, I don't think that really fits what we're looking for in macro strategies and for advanced players that are looking to get better at the game as a team."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,260",
+				"to": "00:00:59,060"
+			},
+			"offsets": {
+				"from": 48260,
+				"to": 59060
+			},
+			"text": " And so in this video, I kind of want to touch on real macro strategies that you could be looking at. So basically things like what to do when you're first place, what to do when you're second place, and stuff like that."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:59,060",
+				"to": "00:01:11,760"
+			},
+			"offsets": {
+				"from": 59060,
+				"to": 71760
+			},
+			"text": " And before we get started with the video, you might be wondering, who am I? Well, I was the in-game strategist for Global Breakout in the game due process, which is a tactical shooter. And I helped my team win multiple championships in DPL."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,160",
+				"to": "00:01:22,860"
+			},
+			"offsets": {
+				"from": 73160,
+				"to": 82860
+			},
+			"text": " But if we're talking about the finals, I was top 300 in both the open beta and the closed beta too. But ranks don't really matter. And I'm going to show you why right now."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,300",
+				"to": "00:01:37,000"
+			},
+			"offsets": {
+				"from": 83300,
+				"to": 97000
+			},
+			"text": " So we have a clip here by StrictlyFD titled, What the Top 50 Players in the Finals Sound Like. And basically, we can already see right here in this situation, Cashout D is already 25% taken and Vault 5 is already ready to be open."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:37,260",
+				"to": "00:01:46,400"
+			},
+			"offsets": {
+				"from": 97260,
+				"to": 106400
+			},
+			"text": " And right now this team is first place with the most money. There's two minutes left on the clock. So if you look at this strategically, what should the first place team do?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:46,860",
+				"to": "00:01:47,840"
+			},
+			"offsets": {
+				"from": 106860,
+				"to": 107840
+			},
+			"text": " Here's what they did."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,860",
+				"to": "00:02:31,440"
+			},
+			"offsets": {
+				"from": 136860,
+				"to": 151440
+			},
+			"text": " So here's the correct answer. The first place team should go and defend Vault 5. And the reason is because even if any other team got Cashout D, they still wouldn't be able to knock out the first place team."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:31,620",
+				"to": "00:02:40,940"
+			},
+			"offsets": {
+				"from": 151620,
+				"to": 160940
+			},
+			"text": " And you might be wondering, like, now you're second place. You're going to be third place soon. But the idea is that there's two minutes left. When Cashout D ends, there will be one minute left."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:41,040",
+				"to": "00:02:53,180"
+			},
+			"offsets": {
+				"from": 161040,
+				"to": 173180
+			},
+			"text": " And there wouldn't even be time to start another Cashout. So as long as you defend Vault 5 for at least one minute or 30 seconds, you should be fine to qualify even as a second place qualification."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:53,180",
+				"to": "00:03:03,160"
+			},
+			"offsets": {
+				"from": 173180,
+				"to": 183160
+			},
+			"text": " But instead, the people in the video, what they did was they put themselves at risk fighting for Cashout D. And you can tell they're actually fighting for Cashout D because one of them says,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:03,340",
+				"to": "00:03:05,440"
+			},
+			"offsets": {
+				"from": 183340,
+				"to": 185440
+			},
+			"text": " Don't let them take it. Don't let them take it."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,640",
+				"to": "00:03:15,160"
+			},
+			"offsets": {
+				"from": 185640,
+				"to": 195160
+			},
+			"text": " And this is a problem because if you're at 17k and second place is at 15k and third place is at 10k, you guys are all very close to each other money-wise."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:15,520",
+				"to": "00:03:28,100"
+			},
+			"offsets": {
+				"from": 195520,
+				"to": 208100
+			},
+			"text": " And if your team gets wiped, you lose 30% of that. So 17k, you're already down. I don't know how to do math, but you're down at least 5k, right?"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:28,360",
+				"to": "00:03:35,960"
+			},
+			"offsets": {
+				"from": 208360,
+				"to": 215960
+			},
+			"text": " That automatically puts you down below or to third place at least. And that's not good. That's not good."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:36,220",
+				"to": "00:03:44,220"
+			},
+			"offsets": {
+				"from": 216220,
+				"to": 224220
+			},
+			"text": " So when you're first place, you really want to play super passive and try to avoid as much risk as possible, especially when the timer is very low."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:44,220",
+				"to": "00:03:56,460"
+			},
+			"offsets": {
+				"from": 224220,
+				"to": 236460
+			},
+			"text": " Not to mention, if you hit 5 and defend it, you will get an extra $1,000, which is always a good cushion in case another team goes off and starts killing a whole bunch of people and getting a lot of money."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:57,000",
+				"to": "00:04:07,280"
+			},
+			"offsets": {
+				"from": 237000,
+				"to": 247280
+			},
+			"text": " And when I'm saying hit 5, I'm not saying put 5 in a Cashout. I'm saying you open 5, you run with 5 and just run away from the Cashout as far as possible."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:07,280",
+				"to": "00:04:13,780"
+			},
+			"offsets": {
+				"from": 247280,
+				"to": 253780
+			},
+			"text": " That way, you're guaranteeing that another Cashout will not happen and you will solidify your place in top 2."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:14,220",
+				"to": "00:04:16,720"
+			},
+			"offsets": {
+				"from": 254220,
+				"to": 256720
+			},
+			"text": " So you might be wondering, what should you do in second place?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:17,040",
+				"to": "00:04:26,620"
+			},
+			"offsets": {
+				"from": 257040,
+				"to": 266620
+			},
+			"text": " And I mean, there's a lot of different scenarios that could happen, but basically the biggest thing you want to do when you're trying to figure out these big macro questions is think."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:26,840",
+				"to": "00:04:27,980"
+			},
+			"offsets": {
+				"from": 266840,
+				"to": 267980
+			},
+			"text": " You have to think, right?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:28,700",
+				"to": "00:04:37,740"
+			},
+			"offsets": {
+				"from": 268700,
+				"to": 277740
+			},
+			"text": " So you have to think about the situation you're in and what actions can you do that will allow you to keep you in the top 2 spot to qualify."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:38,600",
+				"to": "00:04:46,500"
+			},
+			"offsets": {
+				"from": 278600,
+				"to": 286500
+			},
+			"text": " So in this situation, this is one of my clips and basically we're in second place and there's 1 minute and 25 seconds left."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:46,980",
+				"to": "00:04:48,820"
+			},
+			"offsets": {
+				"from": 286980,
+				"to": 288820
+			},
+			"text": " We are very much in second place."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:48,980",
+				"to": "00:04:54,580"
+			},
+			"offsets": {
+				"from": 288980,
+				"to": 294580
+			},
+			"text": " There's a 15k difference between us in first place or 20k?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:55,280",
+				"to": "00:04:56,140"
+			},
+			"offsets": {
+				"from": 295280,
+				"to": 296140
+			},
+			"text": " I cannot do math."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:56,540",
+				"to": "00:04:59,040"
+			},
+			"offsets": {
+				"from": 296540,
+				"to": 299040
+			},
+			"text": " But anyways, third place is really close to us."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:59,100",
+				"to": "00:05:03,360"
+			},
+			"offsets": {
+				"from": 299100,
+				"to": 303360
+			},
+			"text": " They have a 1k difference between us in third place and this is really bad."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:03,920",
+				"to": "00:05:10,440"
+			},
+			"offsets": {
+				"from": 303920,
+				"to": 310440
+			},
+			"text": " Basically what we did is since we're so close to third place, we want to increase our lead by however much we can."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:10,440",
+				"to": "00:05:21,720"
+			},
+			"offsets": {
+				"from": 310440,
+				"to": 321720
+			},
+			"text": " The safest way possible and that is by hitting both vaults so we get 2k and then defending the Cashouts so the game does not go into overtime."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:21,980",
+				"to": "00:05:30,380"
+			},
+			"offsets": {
+				"from": 321980,
+				"to": 330380
+			},
+			"text": " This way we're minimizing the risk of getting team wiped and we're also defending the Cashouts so the game does not get prolonged any longer."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:30,700",
+				"to": "00:05:33,020"
+			},
+			"offsets": {
+				"from": 330700,
+				"to": 333020
+			},
+			"text": " This clip is very sloppy if I'm going to be honest."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:33,340",
+				"to": "00:05:38,660"
+			},
+			"offsets": {
+				"from": 333340,
+				"to": 338660
+			},
+			"text": " What we should have done was basically stall the vault press as long as possible."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:38,820",
+				"to": "00:05:43,240"
+			},
+			"offsets": {
+				"from": 338820,
+				"to": 343240
+			},
+			"text": " So like when I got to vault 6, I stand there for a bit until I hear like any type of movement."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:43,360",
+				"to": "00:05:44,280"
+			},
+			"offsets": {
+				"from": 343360,
+				"to": 344280
+			},
+			"text": " I hit it and run."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:44,900",
+				"to": "00:05:53,120"
+			},
+			"offsets": {
+				"from": 344900,
+				"to": 353120
+			},
+			"text": " That way we can stall as much time as possible because here they almost turned in the vault into the Cashout which was very not ideal for us."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:54,040",
+				"to": "00:05:55,520"
+			},
+			"offsets": {
+				"from": 354040,
+				"to": 355520
+			},
+			"text": " But in the end we still qualified."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:56,160",
+				"to": "00:05:56,560"
+			},
+			"offsets": {
+				"from": 356160,
+				"to": 356560
+			},
+			"text": " Okay."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:00,700",
+				"to": "00:06:08,060"
+			},
+			"offsets": {
+				"from": 360700,
+				"to": 368060
+			},
+			"text": " We've already looked at two different scenarios at the end of the game but what do we do at the beginning and mid-game macro wise?"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:08,340",
+				"to": "00:06:18,020"
+			},
+			"offsets": {
+				"from": 368340,
+				"to": 378020
+			},
+			"text": " If we assume that each team is equal in skill and only our macro decisions alone can change the outcome of the game, this is what I propose."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:18,020",
+				"to": "00:06:22,000"
+			},
+			"offsets": {
+				"from": 378020,
+				"to": 382000
+			},
+			"text": " The idea here is that you want to get as much money as possible, right?"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:22,100",
+				"to": "00:06:23,760"
+			},
+			"offsets": {
+				"from": 382100,
+				"to": 383760
+			},
+			"text": " And you want to get top 2."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:23,900",
+				"to": "00:06:26,280"
+			},
+			"offsets": {
+				"from": 383900,
+				"to": 386280
+			},
+			"text": " But you also don't want to get team wiped because that's losing money."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:26,580",
+				"to": "00:06:29,140"
+			},
+			"offsets": {
+				"from": 386580,
+				"to": 389140
+			},
+			"text": " And you also want to start team wiping other teams."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:29,500",
+				"to": "00:06:32,920"
+			},
+			"offsets": {
+				"from": 389500,
+				"to": 392920
+			},
+			"text": " So here's what I think is the best macro play at the beginning of the game."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:32,920",
+				"to": "00:06:41,220"
+			},
+			"offsets": {
+				"from": 392920,
+				"to": 401220
+			},
+			"text": " So depending on where you spawn, vaults 1 and 2 could be far away or very close so the strategy can change a little bit."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:42,000",
+				"to": "00:06:52,640"
+			},
+			"offsets": {
+				"from": 402000,
+				"to": 412640
+			},
+			"text": " But anyways, the ideal start would be having two of your players, one of them go touch 2 and one of them go touch vault 1 and you get 2k right off the bat."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:52,760",
+				"to": "00:06:56,780"
+			},
+			"offsets": {
+				"from": 412760,
+				"to": 416780
+			},
+			"text": " And usually you would just go for one vault because that's the most convenient because it's the closest."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:57,420",
+				"to": "00:07:01,400"
+			},
+			"offsets": {
+				"from": 417420,
+				"to": 421400
+			},
+			"text": " But basically you just touch that vault and then run to a site."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:01,540",
+				"to": "00:07:02,540"
+			},
+			"offsets": {
+				"from": 421540,
+				"to": 422540
+			},
+			"text": " Do not take the vault with you."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:02,720",
+				"to": "00:07:06,600"
+			},
+			"offsets": {
+				"from": 422720,
+				"to": 426600
+			},
+			"text": " You don't want the enemy team to know exactly where you are and what site you're going to."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:07,040",
+				"to": "00:07:12,580"
+			},
+			"offsets": {
+				"from": 427040,
+				"to": 432580
+			},
+			"text": " So the idea is that you go defend a cash out spot and let them come to you."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:12,820",
+				"to": "00:07:21,600"
+			},
+			"offsets": {
+				"from": 432820,
+				"to": 441600
+			},
+			"text": " Because if we assume that every team is equal and that we assume that defending a place is easier than attacking a place, you should have the advantage when they come to you."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:21,780",
+				"to": "00:07:25,200"
+			},
+			"offsets": {
+				"from": 441780,
+				"to": 445200
+			},
+			"text": " And ideally you will team wipe the team that is holding the vault."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:25,760",
+				"to": "00:07:28,900"
+			},
+			"offsets": {
+				"from": 445760,
+				"to": 448900
+			},
+			"text": " And you take their vault and then you instantly put it into a cash out."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:29,100",
+				"to": "00:07:32,640"
+			},
+			"offsets": {
+				"from": 449100,
+				"to": 452640
+			},
+			"text": " That way you put them on a death timer and you already started the cash out."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:32,820",
+				"to": "00:07:35,240"
+			},
+			"offsets": {
+				"from": 452820,
+				"to": 455240
+			},
+			"text": " So you're maximizing the efficiency."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:35,780",
+				"to": "00:07:37,740"
+			},
+			"offsets": {
+				"from": 455780,
+				"to": 457740
+			},
+			"text": " You're minimizing the time you are fighting of other teams."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:37,880",
+				"to": "00:07:40,320"
+			},
+			"offsets": {
+				"from": 457880,
+				"to": 460320
+			},
+			"text": " These paint theories are just going to get a lot worse."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:42,200",
+				"to": "00:07:43,900"
+			},
+			"offsets": {
+				"from": 462200,
+				"to": 463900
+			},
+			"text": " I'm not putting any more effort."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:44,260",
+				"to": "00:07:46,200"
+			},
+			"offsets": {
+				"from": 464260,
+				"to": 466200
+			},
+			"text": " I'm not putting any more effort than this, guys."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:46,460",
+				"to": "00:07:51,840"
+			},
+			"offsets": {
+				"from": 466460,
+				"to": 471840
+			},
+			"text": " So if we keep that strategy in mind, when we get into mid game, there's going to be some things that are different."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:51,840",
+				"to": "00:07:56,540"
+			},
+			"offsets": {
+				"from": 471840,
+				"to": 476540
+			},
+			"text": " And in this clip of Dixie's video, we have Let's Do It, the rank one player."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:56,900",
+				"to": "00:07:58,400"
+			},
+			"offsets": {
+				"from": 476900,
+				"to": 478400
+			},
+			"text": " ...to actually get this vault."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:58,840",
+				"to": "00:08:04,560"
+			},
+			"offsets": {
+				"from": 478840,
+				"to": 484560
+			},
+			"text": " And as you can see on the bottom left of the screen, A is already almost half cashed out."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:05,100",
+				"to": "00:08:09,800"
+			},
+			"offsets": {
+				"from": 485100,
+				"to": 489800
+			},
+			"text": " So I decided to throw this cash away and contest A."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:09,920",
+				"to": "00:08:14,160"
+			},
+			"offsets": {
+				"from": 489920,
+				"to": 494160
+			},
+			"text": " Because by doing this, now I will have a chance to steal A."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:14,440",
+				"to": "00:08:17,640"
+			},
+			"offsets": {
+				"from": 494440,
+				"to": 497640
+			},
+			"text": " And if I do it successfully, then I'm good."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:17,760",
+				"to": "00:08:22,060"
+			},
+			"offsets": {
+				"from": 497760,
+				"to": 502060
+			},
+			"text": " If I don't do it successfully though, then I will have another chance of stealing B."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:22,200",
+				"to": "00:08:27,460"
+			},
+			"offsets": {
+				"from": 502200,
+				"to": 507460
+			},
+			"text": " And if I'm being honest, I think this strategy is a little bit more on the risky side."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:27,680",
+				"to": "00:08:31,120"
+			},
+			"offsets": {
+				"from": 507680,
+				"to": 511120
+			},
+			"text": " This is assuming that you are better than every other team in the game."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:31,480",
+				"to": "00:08:34,060"
+			},
+			"offsets": {
+				"from": 511480,
+				"to": 514060
+			},
+			"text": " That you are confident that you're going to win the cash out."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:34,320",
+				"to": "00:08:41,820"
+			},
+			"offsets": {
+				"from": 514320,
+				"to": 521820
+			},
+			"text": " There are two different strategies that I think would be better to do if you are not better than the other teams."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:41,820",
+				"to": "00:08:48,200"
+			},
+			"offsets": {
+				"from": 521820,
+				"to": 528200
+			},
+			"text": " So the first one is to grab the vault that you had and double it up on cash out A."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:48,300",
+				"to": "00:08:56,040"
+			},
+			"offsets": {
+				"from": 528300,
+				"to": 536040
+			},
+			"text": " This way, you guarantee that no other team other than the team that's already winning the cash out is going to be very much ahead of you."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:56,260",
+				"to": "00:09:02,520"
+			},
+			"offsets": {
+				"from": 536260,
+				"to": 542520
+			},
+			"text": " So theoretically, the idea is that in this situation, the orange team has 3k, but they are about to win this cash out."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:02,640",
+				"to": "00:09:04,820"
+			},
+			"offsets": {
+				"from": 542640,
+				"to": 544820
+			},
+			"text": " But if you double it up, orange will get 20k."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:04,960",
+				"to": "00:09:10,180"
+			},
+			"offsets": {
+				"from": 544960,
+				"to": 550180
+			},
+			"text": " And that's good because you're not giving the 10k to pink team or the other red team."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:10,320",
+				"to": "00:09:12,820"
+			},
+			"offsets": {
+				"from": 550320,
+				"to": 552820
+			},
+			"text": " And the reason why that's good is because you only have to fight."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:13,020",
+				"to": "00:09:15,620"
+			},
+			"offsets": {
+				"from": 553020,
+				"to": 555620
+			},
+			"text": " You're only competing against one other team, really."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:16,080",
+				"to": "00:09:18,620"
+			},
+			"offsets": {
+				"from": 556080,
+				"to": 558620
+			},
+			"text": " Because you're in top 2, you want to keep that top 2 position."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:18,620",
+				"to": "00:09:23,860"
+			},
+			"offsets": {
+				"from": 558620,
+				"to": 563860
+			},
+			"text": " If another team had gotten it pink or red and orange successfully cashes out on A,"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:24,340",
+				"to": "00:09:29,700"
+			},
+			"offsets": {
+				"from": 564340,
+				"to": 569700
+			},
+			"text": " but pink and red get the vault that you were holding and A cash out also, you are now in 3rd place."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:30,400",
+				"to": "00:09:36,280"
+			},
+			"offsets": {
+				"from": 570400,
+				"to": 576280
+			},
+			"text": " So if you double it up, you're making sure that you're only having to compete with one team for the top spot."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:36,460",
+				"to": "00:09:39,680"
+			},
+			"offsets": {
+				"from": 576460,
+				"to": 579680
+			},
+			"text": " But this is mid-game, so a lot of things can happen after the fact."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:39,960",
+				"to": "00:09:43,300"
+			},
+			"offsets": {
+				"from": 579960,
+				"to": 583300
+			},
+			"text": " But this is still a way to make sure other teams aren't getting money"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:43,300",
+				"to": "00:09:46,520"
+			},
+			"offsets": {
+				"from": 583300,
+				"to": 586520
+			},
+			"text": " and to make sure you're still holding that 2nd place,"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:46,520",
+				"to": "00:09:49,600"
+			},
+			"offsets": {
+				"from": 586520,
+				"to": 589600
+			},
+			"text": " which is very advantageous later in the round."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:49,820",
+				"to": "00:09:52,700"
+			},
+			"offsets": {
+				"from": 589820,
+				"to": 592700
+			},
+			"text": " And to top it off, once you give orange the double up,"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:53,260",
+				"to": "00:09:57,360"
+			},
+			"offsets": {
+				"from": 593260,
+				"to": 597360
+			},
+			"text": " you can also help orange defend so no other team can get it."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:57,560",
+				"to": "00:09:59,660"
+			},
+			"offsets": {
+				"from": 597560,
+				"to": 599660
+			},
+			"text": " If another team gets that doubled up cash out,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:00,000",
+				"to": "00:10:03,980"
+			},
+			"offsets": {
+				"from": 600000,
+				"to": 603980
+			},
+			"text": " that could be very problematic for you because orange still has more money than you,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:04,140",
+				"to": "00:10:05,560"
+			},
+			"offsets": {
+				"from": 604140,
+				"to": 605560
+			},
+			"text": " even without getting the cash out."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:05,920",
+				"to": "00:10:08,480"
+			},
+			"offsets": {
+				"from": 605920,
+				"to": 608480
+			},
+			"text": " They have 3k and you have 1.8k,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:09,480",
+				"to": "00:10:11,960"
+			},
+			"offsets": {
+				"from": 609480,
+				"to": 611960
+			},
+			"text": " which is not good because that will put you in 3rd place."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:12,540",
+				"to": "00:10:17,020"
+			},
+			"offsets": {
+				"from": 612540,
+				"to": 617020
+			},
+			"text": " So helping orange makes it a 2v2, or actually a 2v1v1."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:17,020",
+				"to": "00:10:20,740"
+			},
+			"offsets": {
+				"from": 617020,
+				"to": 620740
+			},
+			"text": " So you have the advantage to help orange defend that cash out."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:20,880",
+				"to": "00:10:23,800"
+			},
+			"offsets": {
+				"from": 620880,
+				"to": 623800
+			},
+			"text": " So it's a lot easier to play and you're risking a lot less."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:23,940",
+				"to": "00:10:25,440"
+			},
+			"offsets": {
+				"from": 623940,
+				"to": 625440
+			},
+			"text": " Even though orange still might shoot at you,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:25,500",
+				"to": "00:10:29,400"
+			},
+			"offsets": {
+				"from": 625500,
+				"to": 629400
+			},
+			"text": " you can just play your distance and make sure you're giving them cover fire from a distance"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:29,400",
+				"to": "00:10:31,320"
+			},
+			"offsets": {
+				"from": 629400,
+				"to": 631320
+			},
+			"text": " and let them cash that out."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:31,880",
+				"to": "00:10:34,920"
+			},
+			"offsets": {
+				"from": 631880,
+				"to": 634920
+			},
+			"text": " Also, if you let orange get that 20k,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:35,240",
+				"to": "00:10:39,320"
+			},
+			"offsets": {
+				"from": 635240,
+				"to": 639320
+			},
+			"text": " you now know who to avoid in the next cash outs."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:39,880",
+				"to": "00:10:43,540"
+			},
+			"offsets": {
+				"from": 639880,
+				"to": 643540
+			},
+			"text": " So if orange has 20k and the next vaults start opening"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:43,540",
+				"to": "00:10:45,900"
+			},
+			"offsets": {
+				"from": 643540,
+				"to": 645900
+			},
+			"text": " and you see orange at one vault,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:46,140",
+				"to": "00:10:47,220"
+			},
+			"offsets": {
+				"from": 646140,
+				"to": 647220
+			},
+			"text": " you go for the other vault"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:47,220",
+				"to": "00:10:50,640"
+			},
+			"offsets": {
+				"from": 647220,
+				"to": 650640
+			},
+			"text": " because you don't care if orange keeps getting more money or not."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:50,880",
+				"to": "00:10:52,180"
+			},
+			"offsets": {
+				"from": 650880,
+				"to": 652180
+			},
+			"text": " So by going for the other vault,"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:52,260",
+				"to": "00:10:54,600"
+			},
+			"offsets": {
+				"from": 652260,
+				"to": 654600
+			},
+			"text": " you're making sure 3rd and 4th place don't go up"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:54,600",
+				"to": "00:10:57,640"
+			},
+			"offsets": {
+				"from": 654600,
+				"to": 657640
+			},
+			"text": " and that's the best way to keep the 2v1v1 going"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:57,640",
+				"to": "00:10:59,920"
+			},
+			"offsets": {
+				"from": 657640,
+				"to": 659920
+			},
+			"text": " and make sure you have the best odds of getting top 2."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:00,800",
+				"to": "00:11:02,460"
+			},
+			"offsets": {
+				"from": 660800,
+				"to": 662460
+			},
+			"text": " The other way that you could play this"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:02,460",
+				"to": "00:11:04,640"
+			},
+			"offsets": {
+				"from": 662460,
+				"to": 664640
+			},
+			"text": " is by letting A go"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:04,640",
+				"to": "00:11:06,600"
+			},
+			"offsets": {
+				"from": 664640,
+				"to": 666600
+			},
+			"text": " and then just throwing away the vault"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:06,600",
+				"to": "00:11:08,320"
+			},
+			"offsets": {
+				"from": 666600,
+				"to": 668320
+			},
+			"text": " and then just playing for the next vault."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:08,500",
+				"to": "00:11:09,440"
+			},
+			"offsets": {
+				"from": 668500,
+				"to": 669440
+			},
+			"text": " As you might know,"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:09,680",
+				"to": "00:11:13,020"
+			},
+			"offsets": {
+				"from": 669680,
+				"to": 673020
+			},
+			"text": " the two vaults that are currently in play are 10k vaults."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:13,400",
+				"to": "00:11:14,880"
+			},
+			"offsets": {
+				"from": 673400,
+				"to": 674880
+			},
+			"text": " So they aren't worth that much."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:15,440",
+				"to": "00:11:17,960"
+			},
+			"offsets": {
+				"from": 675440,
+				"to": 677960
+			},
+			"text": " So it might not even be worth putting in that vault"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:17,960",
+				"to": "00:11:19,760"
+			},
+			"offsets": {
+				"from": 677960,
+				"to": 679760
+			},
+			"text": " that Let's Do It had initially."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:20,000",
+				"to": "00:11:22,740"
+			},
+			"offsets": {
+				"from": 680000,
+				"to": 682740
+			},
+			"text": " So it might be better just to wait out the cash out A"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:22,740",
+				"to": "00:11:24,880"
+			},
+			"offsets": {
+				"from": 682740,
+				"to": 684880
+			},
+			"text": " and just go for the 15k vault"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:24,880",
+				"to": "00:11:27,740"
+			},
+			"offsets": {
+				"from": 684880,
+				"to": 687740
+			},
+			"text": " rather than even play for the 10k vault at all."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:28,000",
+				"to": "00:11:31,280"
+			},
+			"offsets": {
+				"from": 688000,
+				"to": 691280
+			},
+			"text": " Let's Do It likes to promote the idea of speed running."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:32,340",
+				"to": "00:11:33,580"
+			},
+			"offsets": {
+				"from": 692340,
+				"to": 693580
+			},
+			"text": " And basically that's the strategy"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:33,580",
+				"to": "00:11:35,860"
+			},
+			"offsets": {
+				"from": 693580,
+				"to": 695860
+			},
+			"text": " of just going for every vault every time."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:36,580",
+				"to": "00:11:38,840"
+			},
+			"offsets": {
+				"from": 696580,
+				"to": 698840
+			},
+			"text": " And while, I mean, it's good, I guess,"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:39,020",
+				"to": "00:11:40,000"
+			},
+			"offsets": {
+				"from": 699020,
+				"to": 700000
+			},
+			"text": " if you win it all,"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:40,140",
+				"to": "00:11:42,540"
+			},
+			"offsets": {
+				"from": 700140,
+				"to": 702540
+			},
+			"text": " but like it puts your team at the most risk"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:42,540",
+				"to": "00:11:43,340"
+			},
+			"offsets": {
+				"from": 702540,
+				"to": 703340
+			},
+			"text": " of getting team white."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:43,620",
+				"to": "00:11:47,020"
+			},
+			"offsets": {
+				"from": 703620,
+				"to": 707020
+			},
+			"text": " So even if you make it big by getting every vault,"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:47,340",
+				"to": "00:11:51,100"
+			},
+			"offsets": {
+				"from": 707340,
+				"to": 711100
+			},
+			"text": " if you die, you lose a lot more than you think you will."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:51,380",
+				"to": "00:11:54,180"
+			},
+			"offsets": {
+				"from": 711380,
+				"to": 714180
+			},
+			"text": " If you have 20k from getting every cash out and whatever,"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:54,480",
+				"to": "00:11:55,220"
+			},
+			"offsets": {
+				"from": 714480,
+				"to": 715220
+			},
+			"text": " when you team white,"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:55,340",
+				"to": "00:11:56,760"
+			},
+			"offsets": {
+				"from": 715340,
+				"to": 716760
+			},
+			"text": " the effects are a lot more drastic"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:56,760",
+				"to": "00:11:57,940"
+			},
+			"offsets": {
+				"from": 716760,
+				"to": 717940
+			},
+			"text": " than when you have zero money."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:58,600",
+				"to": "00:12:00,540"
+			},
+			"offsets": {
+				"from": 718600,
+				"to": 720540
+			},
+			"text": " So the best strat, I think,"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:01,260",
+				"to": "00:12:03,580"
+			},
+			"offsets": {
+				"from": 721260,
+				"to": 723580
+			},
+			"text": " is to always play with low amount of cash,"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:03,720",
+				"to": "00:12:05,960"
+			},
+			"offsets": {
+				"from": 723720,
+				"to": 725960
+			},
+			"text": " but also play for the bigger vaults"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:05,960",
+				"to": "00:12:07,600"
+			},
+			"offsets": {
+				"from": 725960,
+				"to": 727600
+			},
+			"text": " rather than the smaller vaults."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:07,600",
+				"to": "00:12:09,580"
+			},
+			"offsets": {
+				"from": 727600,
+				"to": 729580
+			},
+			"text": " So that means going for the higher cash outs"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:09,580",
+				"to": "00:12:13,100"
+			},
+			"offsets": {
+				"from": 729580,
+				"to": 733100
+			},
+			"text": " and risking a lot less on the lower cash outs."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:13,500",
+				"to": "00:12:17,040"
+			},
+			"offsets": {
+				"from": 733500,
+				"to": 737040
+			},
+			"text": " So I've been mainly focusing on the tournament qualifier rounds,"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:17,220",
+				"to": "00:12:20,880"
+			},
+			"offsets": {
+				"from": 737220,
+				"to": 740880
+			},
+			"text": " but I haven't really said anything about like the final, final round."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:20,980",
+				"to": "00:12:23,900"
+			},
+			"offsets": {
+				"from": 740980,
+				"to": 743900
+			},
+			"text": " There isn't really much macro strategies to do for that"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:23,900",
+				"to": "00:12:26,940"
+			},
+			"offsets": {
+				"from": 743900,
+				"to": 746940
+			},
+			"text": " because basically it's just one team versus another team."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:27,620",
+				"to": "00:12:30,680"
+			},
+			"offsets": {
+				"from": 747620,
+				"to": 750680
+			},
+			"text": " And it's a lot of it relies on what the other team has."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:30,800",
+				"to": "00:12:31,980"
+			},
+			"offsets": {
+				"from": 750800,
+				"to": 751980
+			},
+			"text": " So basically this means like,"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:32,100",
+				"to": "00:12:34,380"
+			},
+			"offsets": {
+				"from": 752100,
+				"to": 754380
+			},
+			"text": " if the other team is running like double heavy"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:34,380",
+				"to": "00:12:35,800"
+			},
+			"offsets": {
+				"from": 754380,
+				"to": 755800
+			},
+			"text": " with short range weapons,"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:35,940",
+				"to": "00:12:37,920"
+			},
+			"offsets": {
+				"from": 755940,
+				"to": 757920
+			},
+			"text": " you might want to play very far back"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:37,920",
+				"to": "00:12:39,160"
+			},
+			"offsets": {
+				"from": 757920,
+				"to": 759160
+			},
+			"text": " and stuff like that."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:39,340",
+				"to": "00:12:40,680"
+			},
+			"offsets": {
+				"from": 759340,
+				"to": 760680
+			},
+			"text": " Like very general ideas."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:41,020",
+				"to": "00:12:41,860"
+			},
+			"offsets": {
+				"from": 761020,
+				"to": 761860
+			},
+			"text": " The only big difference,"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:41,960",
+				"to": "00:12:42,980"
+			},
+			"offsets": {
+				"from": 761960,
+				"to": 762980
+			},
+			"text": " the macro really changes"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:42,980",
+				"to": "00:12:44,500"
+			},
+			"offsets": {
+				"from": 762980,
+				"to": 764500
+			},
+			"text": " is the way,"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:44,600",
+				"to": "00:12:46,240"
+			},
+			"offsets": {
+				"from": 764600,
+				"to": 766240
+			},
+			"text": " how fast you play really"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:46,240",
+				"to": "00:12:48,900"
+			},
+			"offsets": {
+				"from": 766240,
+				"to": 768900
+			},
+			"text": " because there's not multiple teams competing"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:48,900",
+				"to": "00:12:49,900"
+			},
+			"offsets": {
+				"from": 768900,
+				"to": 769900
+			},
+			"text": " for multiple cash outs."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:50,140",
+				"to": "00:12:51,680"
+			},
+			"offsets": {
+				"from": 770140,
+				"to": 771680
+			},
+			"text": " This is just one cash out in one team."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:51,760",
+				"to": "00:12:54,720"
+			},
+			"offsets": {
+				"from": 771760,
+				"to": 774720
+			},
+			"text": " So a lot of this will depend on which team wins fights."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:55,220",
+				"to": "00:12:57,400"
+			},
+			"offsets": {
+				"from": 775220,
+				"to": 777400
+			},
+			"text": " So a lot of this relies on your micro skills"
+		},
+		{
+			"timestamps": {
+				"from": "00:12:57,400",
+				"to": "00:12:59,160"
+			},
+			"offsets": {
+				"from": 777400,
+				"to": 779160
+			},
+			"text": " as well as positioning."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:59,800",
+				"to": "00:13:02,840"
+			},
+			"offsets": {
+				"from": 779800,
+				"to": 782840
+			},
+			"text": " So here's a clip of that sort of idea."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:03,340",
+				"to": "00:13:04,500"
+			},
+			"offsets": {
+				"from": 783340,
+				"to": 784500
+			},
+			"text": " I'm going to stay up here with a stun."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:04,600",
+				"to": "00:13:04,880"
+			},
+			"offsets": {
+				"from": 784600,
+				"to": 784880
+			},
+			"text": " They're here."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:07,060",
+				"to": "00:13:08,060"
+			},
+			"offsets": {
+				"from": 787060,
+				"to": 788060
+			},
+			"text": " Oh, it's probably too late to..."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:08,060",
+				"to": "00:13:09,100"
+			},
+			"offsets": {
+				"from": 788060,
+				"to": 789100
+			},
+			"text": " We're going to..."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:09,100",
+				"to": "00:13:11,060"
+			},
+			"offsets": {
+				"from": 789100,
+				"to": 791060
+			},
+			"text": " If they get close to us, we lose, so..."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:14,400",
+				"to": "00:13:15,000"
+			},
+			"offsets": {
+				"from": 794400,
+				"to": 795000
+			},
+			"text": " Don't..."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:15,000",
+				"to": "00:13:15,500"
+			},
+			"offsets": {
+				"from": 795000,
+				"to": 795500
+			},
+			"text": " We got to back up."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:15,500",
+				"to": "00:13:16,160"
+			},
+			"offsets": {
+				"from": 795500,
+				"to": 796160
+			},
+			"text": " We got to back up somewhere."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:17,260",
+				"to": "00:13:18,060"
+			},
+			"offsets": {
+				"from": 797260,
+				"to": 798060
+			},
+			"text": " I'm going to..."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:18,060",
+				"to": "00:13:18,900"
+			},
+			"offsets": {
+				"from": 798060,
+				"to": 798900
+			},
+			"text": " I'm going to..."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:18,900",
+				"to": "00:13:24,580"
+			},
+			"offsets": {
+				"from": 798900,
+				"to": 804580
+			},
+			"text": " You got to move to..."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:24,580",
+				"to": "00:13:26,380"
+			},
+			"offsets": {
+				"from": 804580,
+				"to": 806380
+			},
+			"text": " Oh, here's..."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:26,380",
+				"to": "00:13:26,740"
+			},
+			"offsets": {
+				"from": 806380,
+				"to": 806740
+			},
+			"text": " It's on."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:27,940",
+				"to": "00:13:28,340"
+			},
+			"offsets": {
+				"from": 807940,
+				"to": 808340
+			},
+			"text": " Yeah, we're done."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:29,460",
+				"to": "00:13:30,020"
+			},
+			"offsets": {
+				"from": 809460,
+				"to": 810020
+			},
+			"text": " It's another one."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:30,440",
+				"to": "00:13:31,420"
+			},
+			"offsets": {
+				"from": 810440,
+				"to": 811420
+			},
+			"text": " One dropped, one dropped."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:32,720",
+				"to": "00:13:33,860"
+			},
+			"offsets": {
+				"from": 812720,
+				"to": 813860
+			},
+			"text": " I still have C4 on that point."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:34,580",
+				"to": "00:13:35,560"
+			},
+			"offsets": {
+				"from": 814580,
+				"to": 815560
+			},
+			"text": " One heavy, one HP."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:36,020",
+				"to": "00:13:37,260"
+			},
+			"offsets": {
+				"from": 816020,
+				"to": 817260
+			},
+			"text": " Heavy is heavy, one HP can be killed."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:38,200",
+				"to": "00:13:38,360"
+			},
+			"offsets": {
+				"from": 818200,
+				"to": 818360
+			},
+			"text": " Oh."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:38,660",
+				"to": "00:13:39,140"
+			},
+			"offsets": {
+				"from": 818660,
+				"to": 819140
+			},
+			"text": " Yeah, they don't get it."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:39,240",
+				"to": "00:13:39,420"
+			},
+			"offsets": {
+				"from": 819240,
+				"to": 819420
+			},
+			"text": " Good job."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:41,080",
+				"to": "00:13:41,320"
+			},
+			"offsets": {
+				"from": 821080,
+				"to": 821320
+			},
+			"text": " Alright."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:41,940",
+				"to": "00:13:42,540"
+			},
+			"offsets": {
+				"from": 821940,
+				"to": 822540
+			},
+			"text": " Uh..."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:42,540",
+				"to": "00:13:47,940"
+			},
+			"offsets": {
+				"from": 822540,
+				"to": 827940
+			},
+			"text": " Half HP on one."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:52,520",
+				"to": "00:13:52,960"
+			},
+			"offsets": {
+				"from": 832520,
+				"to": 832960
+			},
+			"text": " Nice."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:53,680",
+				"to": "00:13:54,580"
+			},
+			"offsets": {
+				"from": 833680,
+				"to": 834580
+			},
+			"text": " One guy rezzed."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:55,340",
+				"to": "00:13:55,760"
+			},
+			"offsets": {
+				"from": 835340,
+				"to": 835760
+			},
+			"text": " Can't push."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:01,620",
+				"to": "00:14:02,300"
+			},
+			"offsets": {
+				"from": 841620,
+				"to": 842300
+			},
+			"text": " Both half."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:02,720",
+				"to": "00:14:03,020"
+			},
+			"offsets": {
+				"from": 842720,
+				"to": 843020
+			},
+			"text": " I'm coming."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:03,020",
+				"to": "00:14:03,020"
+			},
+			"offsets": {
+				"from": 843020,
+				"to": 843020
+			},
+			"text": " I'm coming."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:03,520",
+				"to": "00:14:04,160"
+			},
+			"offsets": {
+				"from": 843520,
+				"to": 844160
+			},
+			"text": " So, yeah."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:04,220",
+				"to": "00:14:05,940"
+			},
+			"offsets": {
+				"from": 844220,
+				"to": 845940
+			},
+			"text": " That basically concludes my video."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:06,860",
+				"to": "00:14:10,120"
+			},
+			"offsets": {
+				"from": 846860,
+				"to": 850120
+			},
+			"text": " There are some more nuances that I didn't really get to touch on."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:10,340",
+				"to": "00:14:11,980"
+			},
+			"offsets": {
+				"from": 850340,
+				"to": 851980
+			},
+			"text": " I didn't want to make this video too long."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:13,420",
+				"to": "00:14:14,360"
+			},
+			"offsets": {
+				"from": 853420,
+				"to": 854360
+			},
+			"text": " And, yeah."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:14,440",
+				"to": "00:14:20,440"
+			},
+			"offsets": {
+				"from": 854440,
+				"to": 860440
+			},
+			"text": " If you guys want to see more, if I get 100 likes, we drop another strategy video."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:20,820",
+				"to": "00:14:21,740"
+			},
+			"offsets": {
+				"from": 860820,
+				"to": 861740
+			},
+			"text": " For realies."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:21,820",
+				"to": "00:14:22,280"
+			},
+			"offsets": {
+				"from": 861820,
+				"to": 862280
+			},
+			"text": " For realies."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:24,060",
+				"to": "00:14:24,680"
+			},
+			"offsets": {
+				"from": 864060,
+				"to": 864680
+			},
+			"text": " But, yeah."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:24,680",
+				"to": "00:14:29,520"
+			},
+			"offsets": {
+				"from": 864680,
+				"to": 869520
+			},
+			"text": " If you want to know, like, a specific thing or something, leave a comment down below."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:30,360",
+				"to": "00:14:30,920"
+			},
+			"offsets": {
+				"from": 870360,
+				"to": 870920
+			},
+			"text": " Um..."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:30,920",
+				"to": "00:14:31,280"
+			},
+			"offsets": {
+				"from": 870920,
+				"to": 871280
+			},
+			"text": " Subscribe."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:32,400",
+				"to": "00:14:33,240"
+			},
+			"offsets": {
+				"from": 872400,
+				"to": 873240
+			},
+			"text": " Um..."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:33,240",
+				"to": "00:14:33,560"
+			},
+			"offsets": {
+				"from": 873240,
+				"to": 873560
+			},
+			"text": " Yeah."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:35,620",
+				"to": "00:14:36,480"
+			},
+			"offsets": {
+				"from": 875620,
+				"to": 876480
+			},
+			"text": " Oh, VINALS!"
+		},
+		{
+			"timestamps": {
+				"from": "00:14:36,540",
+				"to": "00:14:37,120"
+			},
+			"offsets": {
+				"from": 876540,
+				"to": 877120
+			},
+			"text": " The VINALS!"
+		}
+	]
+}

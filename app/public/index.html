@@ -26,6 +26,7 @@
       <!-- Which view is showing: the drill list, the map, or the map + VOD player. -->
       <nav id="view-nav">
         <button data-view="drills" title="Drills you're practicing">Drills</button>
+        <button data-view="coaches" id="coaches-nav" title="What top coaches teach: what to look out for in a VOD, with the video at the moment they say it">Coaches</button>
         <button data-view="maps" title="Map markers">Maps</button>
         <button data-view="matches" title="Pick a creator's match to review, by map and loadout">Matches</button>
         <button data-view="stations" title="Cashout Defends at the station you click on the map">Stations</button>
@@ -187,6 +188,17 @@
         <div id="drill-rows"></div>
       </div>
       <p class="fx-hint" id="drill-hint"></p>
+    </div>
+  </main>
+
+  <!-- Coaches: lessons from top coaches' videos by topic (app/data/coach-guide.json), each with
+       what to look out for in a VOD and the video moments it comes from, played in place. -->
+  <main id="coaches-view" hidden>
+    <div class="fx-board">
+      <h1 class="fx-title"><span>Coaches</span></h1>
+      <div class="fx-tabs cg-tabs" id="cg-tabs"></div>
+      <p class="cg-intro" id="cg-intro"></p>
+      <div id="cg-rows"></div>
     </div>
   </main>
 

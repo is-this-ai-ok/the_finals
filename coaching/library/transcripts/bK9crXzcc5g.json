@@ -1,0 +1,1198 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "ggml-large-v3-turbo-q5_0.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:14,140"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 14140
+			},
+			"text": " The finals is growing every single day, and as the esports and competitive side of the finals continues to grow larger, I've had the pleasure of watching the skill expression of the players and teams at the top of the top get better over time since the very beginning."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,140",
+				"to": "00:00:28,360"
+			},
+			"offsets": {
+				"from": 14140,
+				"to": 28360
+			},
+			"text": " And since I've been covering the esports side of this game, I asked you guys, my community, what kind of video you wanted to see next, and the vast majority of you wanted to learn about the strategies that esports teams use at the highest level of competition in the finals."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,640",
+				"to": "00:00:34,520"
+			},
+			"offsets": {
+				"from": 28640,
+				"to": 34520
+			},
+			"text": " At first, I pointed to guides that some of my fellow creators put out in the past, but then I realized something surprising."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,640",
+				"to": "00:00:47,420"
+			},
+			"offsets": {
+				"from": 34640,
+				"to": 47420
+			},
+			"text": " Over time, as new gadgets and weapons were released, and as the meta changed alongside balanced tweaks and adjustments, I was surprised to see just how different pro teams play the game as it is now, compared to even just one year ago."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,660",
+				"to": "00:00:56,160"
+			},
+			"offsets": {
+				"from": 47660,
+				"to": 56160
+			},
+			"text": " My name is Artie, and I'm a full-time caster and coach for the finals. If you love the finals and you love esports, a like and subscribe would be good for both of us."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,160",
+				"to": "00:01:08,740"
+			},
+			"offsets": {
+				"from": 56160,
+				"to": 68740
+			},
+			"text": " If you want to stomp your ranked lobbies and grind to diamond or even ruby, or if you just want to know what it takes to win the grand major at Dreamhack Stockholm, then you need to understand the difference between micro and macro mechanics."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:08,980",
+				"to": "00:01:12,980"
+			},
+			"offsets": {
+				"from": 68980,
+				"to": 72980
+			},
+			"text": " When referring to micro in a game, you're thinking about things like aim and movement."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,320",
+				"to": "00:01:22,300"
+			},
+			"offsets": {
+				"from": 73320,
+				"to": 82300
+			},
+			"text": " In the finals, you can also think about things like knowing how to climb a building, knowing how to use gadgets effectively, and everything else that can usually be trained and practiced on your own."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,500",
+				"to": "00:01:28,440"
+			},
+			"offsets": {
+				"from": 82500,
+				"to": 88440
+			},
+			"text": " Macro is the strategy and overall big picture of the match, with a big focus on objectives and team play."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,540",
+				"to": "00:01:32,520"
+			},
+			"offsets": {
+				"from": 88540,
+				"to": 92520
+			},
+			"text": " Think about how strategy can change based on which team is in control of the cashout."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:32,800",
+				"to": "00:01:40,620"
+			},
+			"offsets": {
+				"from": 92800,
+				"to": 100620
+			},
+			"text": " Different decisions, like how a team rotates through a map, or chooses to play above or below a cashout, or knowing when to play split or together, etc, etc."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:40,820",
+				"to": "00:01:44,580"
+			},
+			"offsets": {
+				"from": 100820,
+				"to": 104580
+			},
+			"text": " It's important to remember that the finals is a sandbox game after all."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,700",
+				"to": "00:01:56,780"
+			},
+			"offsets": {
+				"from": 104700,
+				"to": 116780
+			},
+			"text": " And while individual skill expression is weighted just as highly as team play and strategy, I have seen countless pro players fall behind because they aren't adapting new strategies as fast as the other teams around them."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,780",
+				"to": "00:02:04,020"
+			},
+			"offsets": {
+				"from": 116780,
+				"to": 124020
+			},
+			"text": " This video will be focused on the macro of the finals as it's played at the highest level right now ahead of the DreamHack major."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:04,460",
+				"to": "00:02:13,540"
+			},
+			"offsets": {
+				"from": 124460,
+				"to": 133540
+			},
+			"text": " Understanding why teams make certain decisions, what kind of timing and urgency teams operate on, and identifying the conditions that trigger specific reactions from pro teams."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,860",
+				"to": "00:02:23,420"
+			},
+			"offsets": {
+				"from": 133860,
+				"to": 143420
+			},
+			"text": " And while I might make a video on four team cashout in the future, this video is mostly focused on the bread and butter of the finals esports, the 3v3 final round format."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,740",
+				"to": "00:02:29,760"
+			},
+			"offsets": {
+				"from": 143740,
+				"to": 149760
+			},
+			"text": " Although it's worth noting that both cashout and 3v3 final round will be played in the grand major at DreamHack Stockholm."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:29,760",
+				"to": "00:02:33,620"
+			},
+			"offsets": {
+				"from": 149760,
+				"to": 153620
+			},
+			"text": " And if you're curious about the format of the major, you can check out this video right here."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:33,720",
+				"to": "00:02:35,260"
+			},
+			"offsets": {
+				"from": 153720,
+				"to": 155260
+			},
+			"text": " But for now, let's get started."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:35,600",
+				"to": "00:02:39,460"
+			},
+			"offsets": {
+				"from": 155600,
+				"to": 159460
+			},
+			"text": " In final round 3v3 format, you can break it down into two repeating steps."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:39,940",
+				"to": "00:02:41,720"
+			},
+			"offsets": {
+				"from": 159940,
+				"to": 161720
+			},
+			"text": " Vault fights and cashout fights."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,280",
+				"to": "00:02:47,360"
+			},
+			"offsets": {
+				"from": 162280,
+				"to": 167360
+			},
+			"text": " Vault fights are important to understand because they set the stage for the fight over the real objective that comes right after."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,520",
+				"to": "00:02:54,420"
+			},
+			"offsets": {
+				"from": 167520,
+				"to": 174420
+			},
+			"text": " And while it's easy enough to say that vault fights don't matter, this game is a lot easier when you control more space than your opponents."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,720",
+				"to": "00:02:59,580"
+			},
+			"offsets": {
+				"from": 174720,
+				"to": 179580
+			},
+			"text": " Especially on open maps with punishable spawns like Skyway or Fortune Stadium."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,980",
+				"to": "00:03:04,620"
+			},
+			"offsets": {
+				"from": 179980,
+				"to": 184620
+			},
+			"text": " Knowing what to do in the face of RNG is what makes this game so fun and interesting."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,120",
+				"to": "00:03:09,840"
+			},
+			"offsets": {
+				"from": 185120,
+				"to": 189840
+			},
+			"text": " Depending on the spawns, it might happen that one team is naturally closer to a given vault than the other."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,020",
+				"to": "00:03:13,380"
+			},
+			"offsets": {
+				"from": 190020,
+				"to": 193380
+			},
+			"text": " But choosing to take advantage of that is not always going to be the best option."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,600",
+				"to": "00:03:19,220"
+			},
+			"offsets": {
+				"from": 193600,
+				"to": 199220
+			},
+			"text": " Sometimes, the spawns can divide the map in half, where one team is perfectly in between the vault and both cashouts."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:19,560",
+				"to": "00:03:23,020"
+			},
+			"offsets": {
+				"from": 199560,
+				"to": 203020
+			},
+			"text": " Sometimes, one team might be able to take a height advantage really early on."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:23,020",
+				"to": "00:03:31,540"
+			},
+			"offsets": {
+				"from": 203020,
+				"to": 211540
+			},
+			"text": " And while it's not possible to ever really know what to expect, it's how teams take the fight over the vault that make or break the opening minutes of each match."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:31,660",
+				"to": "00:03:35,480"
+			},
+			"offsets": {
+				"from": 211660,
+				"to": 215480
+			},
+			"text": " With the first vault fight, this is the purest form of team fighting that can happen."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:35,480",
+				"to": "00:03:41,780"
+			},
+			"offsets": {
+				"from": 215480,
+				"to": 221780
+			},
+			"text": " With no timer giving any one team an advantage, this is where it really does just come down to mechanical performance."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:42,160",
+				"to": "00:03:45,580"
+			},
+			"offsets": {
+				"from": 222160,
+				"to": 225580
+			},
+			"text": " But even through that, there is still some strategy to look for here."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:45,800",
+				"to": "00:03:53,820"
+			},
+			"offsets": {
+				"from": 225800,
+				"to": 233820
+			},
+			"text": " Some teams might just choose to steal the cashout without being noticed, or to use the lack of timer pressure to rotate and take a team fight from a better position."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:53,920",
+				"to": "00:04:01,860"
+			},
+			"offsets": {
+				"from": 233920,
+				"to": 241860
+			},
+			"text": " But in the second and third vault fights, the team that won the first cashout will have the advantage of being able to hold the vault until the match timer expires."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:02,040",
+				"to": "00:04:08,400"
+			},
+			"offsets": {
+				"from": 242040,
+				"to": 248400
+			},
+			"text": " And although this hasn't really ever happened in any tournaments, this possibility still forces the other team to take the fight."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:08,400",
+				"to": "00:04:16,640"
+			},
+			"offsets": {
+				"from": 248400,
+				"to": 256640
+			},
+			"text": " No matter what happens, though, the most important part of any vault fight is making sure to get the team wipe and managing your time when bringing the vault to the cashout."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:16,960",
+				"to": "00:04:24,360"
+			},
+			"offsets": {
+				"from": 256960,
+				"to": 264360
+			},
+			"text": " A common strategy from a team about to lose a vault fight is to try to throw the vault as far away from the cashouts as possible before getting team wiped."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:24,360",
+				"to": "00:04:30,720"
+			},
+			"offsets": {
+				"from": 264360,
+				"to": 270720
+			},
+			"text": " This means that when their team respawns, they have a lot more timer to work with on the cashout for everything that comes next."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:30,880",
+				"to": "00:04:36,980"
+			},
+			"offsets": {
+				"from": 270880,
+				"to": 276980
+			},
+			"text": " There have been a lot of cases where two whole team fights can happen over a vault before the first cashout has even started."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:37,100",
+				"to": "00:04:42,560"
+			},
+			"offsets": {
+				"from": 277100,
+				"to": 282560
+			},
+			"text": " Before we talk about cashout fights and how teams strategize around them, we need to define one term."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:43,020",
+				"to": "00:04:43,340"
+			},
+			"offsets": {
+				"from": 283020,
+				"to": 283340
+			},
+			"text": " Kiting."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:43,860",
+				"to": "00:04:50,860"
+			},
+			"offsets": {
+				"from": 283860,
+				"to": 290860
+			},
+			"text": " Kiting is a strategy where players get their enemies to chase after them intentionally in order to lead them somewhere else, like a kite on a string."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:50,960",
+				"to": "00:04:52,120"
+			},
+			"offsets": {
+				"from": 290960,
+				"to": 292120
+			},
+			"text": " This is going to be important later."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:52,120",
+				"to": "00:04:56,160"
+			},
+			"offsets": {
+				"from": 292120,
+				"to": 296160
+			},
+			"text": " Now that we're all on the same page, let's talk about how teams defend a cashout."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:56,320",
+				"to": "00:05:01,880"
+			},
+			"offsets": {
+				"from": 296320,
+				"to": 301880
+			},
+			"text": " Defending a cashout can either be the simplest or most complicated part of the finals, based on a few things."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:02,080",
+				"to": "00:05:05,820"
+			},
+			"offsets": {
+				"from": 302080,
+				"to": 305820
+			},
+			"text": " The sandbox of the virtual arena gives us more than enough variables to worry about,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:05,960",
+				"to": "00:05:10,700"
+			},
+			"offsets": {
+				"from": 305960,
+				"to": 310700
+			},
+			"text": " and these variables are what makes things different match to match, even on the same cashout spawn."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:10,940",
+				"to": "00:05:13,280"
+			},
+			"offsets": {
+				"from": 310940,
+				"to": 313280
+			},
+			"text": " One of these factors is initial time to set up."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:13,420",
+				"to": "00:05:17,400"
+			},
+			"offsets": {
+				"from": 313420,
+				"to": 317400
+			},
+			"text": " If a team finishes a vault fight right next to the cashout without anyone on their team dying,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:17,400",
+				"to": "00:05:23,700"
+			},
+			"offsets": {
+				"from": 317400,
+				"to": 323700
+			},
+			"text": " they can have upwards of 30 seconds to deposit the cash, set up defenses, and take position on height or otherwise,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:23,700",
+				"to": "00:05:27,440"
+			},
+			"offsets": {
+				"from": 323700,
+				"to": 327440
+			},
+			"text": " before the enemy team even gets a chance to respawn and get close."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:27,440",
+				"to": "00:05:31,320"
+			},
+			"offsets": {
+				"from": 327440,
+				"to": 331320
+			},
+			"text": " But maybe a team chose to leave the vault fight without wiping the other team."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:31,320",
+				"to": "00:05:34,800"
+			},
+			"offsets": {
+				"from": 331320,
+				"to": 334800
+			},
+			"text": " Or maybe after finishing the fight, they had to revive a downed teammate or two."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:34,800",
+				"to": "00:05:36,900"
+			},
+			"offsets": {
+				"from": 334800,
+				"to": 336900
+			},
+			"text": " Or maybe the cashout was on the other side of the map."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:36,900",
+				"to": "00:05:43,380"
+			},
+			"offsets": {
+				"from": 336900,
+				"to": 343380
+			},
+			"text": " Sometimes, teams will have zero time to set up, and this will really make a big difference in how teams are able to approach their defenses,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:43,680",
+				"to": "00:05:46,480"
+			},
+			"offsets": {
+				"from": 343680,
+				"to": 346480
+			},
+			"text": " and what opportunities the other team might capitalize on."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:46,640",
+				"to": "00:05:52,060"
+			},
+			"offsets": {
+				"from": 346640,
+				"to": 352060
+			},
+			"text": " If a team does have enough setup time, though, it can be really easy to set up a stalwart defensive position"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:52,060",
+				"to": "00:05:56,700"
+			},
+			"offsets": {
+				"from": 352060,
+				"to": 356700
+			},
+			"text": " that can make it almost impossible for teams to push, depending on what spawns are available."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:56,920",
+				"to": "00:06:01,700"
+			},
+			"offsets": {
+				"from": 356920,
+				"to": 361700
+			},
+			"text": " Typically, you'll see pro teams climb to the maximum height possible in order to gain information,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:01,960",
+				"to": "00:06:09,220"
+			},
+			"offsets": {
+				"from": 361960,
+				"to": 369220
+			},
+			"text": " and deal early damage if they're playing for rain, looking for that early damage in order to have an advantage in the coming fight on their terms."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:09,220",
+				"to": "00:06:11,300"
+			},
+			"offsets": {
+				"from": 369220,
+				"to": 371300
+			},
+			"text": " But sometimes, that height doesn't matter."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:11,640",
+				"to": "00:06:17,780"
+			},
+			"offsets": {
+				"from": 371640,
+				"to": 377780
+			},
+			"text": " Sometimes, that early damage doesn't get the chance to come through, and the attacking team will just dive onto the point without any warning."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:17,920",
+				"to": "00:06:19,780"
+			},
+			"offsets": {
+				"from": 377920,
+				"to": 379780
+			},
+			"text": " This is where kiting comes into play."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:19,920",
+				"to": "00:06:25,600"
+			},
+			"offsets": {
+				"from": 379920,
+				"to": 385600
+			},
+			"text": " Depending on how close to the cashout the defending team is playing, and how much pressure the attacking team is putting on the objective,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:25,820",
+				"to": "00:06:30,860"
+			},
+			"offsets": {
+				"from": 385820,
+				"to": 390860
+			},
+			"text": " not to mention how much time is remaining on the cashout station itself, the defenders have two options."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:31,300",
+				"to": "00:06:32,380"
+			},
+			"offsets": {
+				"from": 391300,
+				"to": 392380
+			},
+			"text": " Hiding or fighting."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:32,680",
+				"to": "00:06:36,200"
+			},
+			"offsets": {
+				"from": 392680,
+				"to": 396200
+			},
+			"text": " If the attacking team is pressuring to steal the objective before taking the fight,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:36,380",
+				"to": "00:06:41,680"
+			},
+			"offsets": {
+				"from": 396380,
+				"to": 401680
+			},
+			"text": " defenders will usually respond with a fight, initiated by stalling the steal by means of cashout manipulation,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:42,180",
+				"to": "00:06:44,140"
+			},
+			"offsets": {
+				"from": 402180,
+				"to": 404140
+			},
+			"text": " goose stalling, or kidnapping the stealer."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:44,380",
+				"to": "00:06:48,820"
+			},
+			"offsets": {
+				"from": 404380,
+				"to": 408820
+			},
+			"text": " But, if the attacking team is focusing on taking the team fight before moving to the cashout,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:48,820",
+				"to": "00:06:53,820"
+			},
+			"offsets": {
+				"from": 408820,
+				"to": 413820
+			},
+			"text": " the defenders will try to make the fight last as long as possible, by kiting the team away from the point."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:54,160",
+				"to": "00:06:58,760"
+			},
+			"offsets": {
+				"from": 414160,
+				"to": 418760
+			},
+			"text": " This allows the timer to tick down long enough to make it easier for the defenders to stall a steal,"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:59,080",
+				"to": "00:07:04,880"
+			},
+			"offsets": {
+				"from": 419080,
+				"to": 424880
+			},
+			"text": " while pressuring the attackers to chase, stuck between finishing the team fight, or sending someone to steal the objective."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:05,180",
+				"to": "00:07:10,260"
+			},
+			"offsets": {
+				"from": 425180,
+				"to": 430260
+			},
+			"text": " Kiting is all about balance, and pro teams will always have a fast way back to the point,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:10,440",
+				"to": "00:07:12,920"
+			},
+			"offsets": {
+				"from": 430440,
+				"to": 432920
+			},
+			"text": " usually via the gateway or dematerializer."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:12,920",
+				"to": "00:07:17,620"
+			},
+			"offsets": {
+				"from": 432920,
+				"to": 437620
+			},
+			"text": " Kiting is also usually only done when a team has the opportunity to stall a cashout,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:17,720",
+				"to": "00:07:19,780"
+			},
+			"offsets": {
+				"from": 437720,
+				"to": 439780
+			},
+			"text": " should one of the attackers decide to go and steal."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:19,920",
+				"to": "00:07:23,100"
+			},
+			"offsets": {
+				"from": 439920,
+				"to": 443100
+			},
+			"text": " If the heavy knows that they can get somewhere to use the RPG, perfect."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:23,440",
+				"to": "00:07:27,880"
+			},
+			"offsets": {
+				"from": 443440,
+				"to": 447880
+			},
+			"text": " Otherwise, this is why you usually see pro teams in the finals use C4."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:28,060",
+				"to": "00:07:29,520"
+			},
+			"offsets": {
+				"from": 448060,
+				"to": 449520
+			},
+			"text": " But now, let's change perspective."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:29,740",
+				"to": "00:07:34,180"
+			},
+			"offsets": {
+				"from": 449740,
+				"to": 454180
+			},
+			"text": " For the team on the attack, not only do they need to worry about how much prep time the enemy team had,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:34,300",
+				"to": "00:07:36,020"
+			},
+			"offsets": {
+				"from": 454300,
+				"to": 456020
+			},
+			"text": " but they also need to consider the timer."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:36,200",
+				"to": "00:07:40,660"
+			},
+			"offsets": {
+				"from": 456200,
+				"to": 460660
+			},
+			"text": " Two minutes is usually enough for two team fights on any given cashout in pro league,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:40,660",
+				"to": "00:07:45,260"
+			},
+			"offsets": {
+				"from": 460660,
+				"to": 465260
+			},
+			"text": " although some teams can opt to take the fight slow in order to guarantee just one fight."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:45,260",
+				"to": "00:07:53,360"
+			},
+			"offsets": {
+				"from": 465260,
+				"to": 473360
+			},
+			"text": " If the attacking team didn't get wiped during the vault fight, speed is everything in order to prevent the defenders from getting time to set up comfortably on the point or on height."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:53,360",
+				"to": "00:07:58,940"
+			},
+			"offsets": {
+				"from": 473360,
+				"to": 478940
+			},
+			"text": " Sometimes, teams can get caught out moving away from the cashout they just started, allowing for an opportunistic steal,"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:59,120",
+				"to": "00:08:04,140"
+			},
+			"offsets": {
+				"from": 479120,
+				"to": 484140
+			},
+			"text": " like in this fight in the Grand Major Open Qualifiers between SSG and the Kansas City Pioneers."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:04,380",
+				"to": "00:08:08,840"
+			},
+			"offsets": {
+				"from": 484380,
+				"to": 488840
+			},
+			"text": " But most of the time in these situations, these first team fights tend to end quickly."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:09,020",
+				"to": "00:08:15,000"
+			},
+			"offsets": {
+				"from": 489020,
+				"to": 495000
+			},
+			"text": " If the defending team had time to set up on height, the attacking team needs to do their best to find an opening to break through,"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:15,120",
+				"to": "00:08:20,020"
+			},
+			"offsets": {
+				"from": 495120,
+				"to": 500020
+			},
+			"text": " either by getting an early kill for themselves or dealing enough damage to force the defenders to lose their angle."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:20,220",
+				"to": "00:08:24,000"
+			},
+			"offsets": {
+				"from": 500220,
+				"to": 504000
+			},
+			"text": " Alternatively, brute forcing their way in by surprise attacking through a gateway."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:24,340",
+				"to": "00:08:27,340"
+			},
+			"offsets": {
+				"from": 504340,
+				"to": 507340
+			},
+			"text": " After that, it's all about understanding how the defenders are playing."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:27,540",
+				"to": "00:08:29,380"
+			},
+			"offsets": {
+				"from": 507540,
+				"to": 509380
+			},
+			"text": " Is it possible to finish the team fight quickly?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:29,700",
+				"to": "00:08:32,520"
+			},
+			"offsets": {
+				"from": 509700,
+				"to": 512520
+			},
+			"text": " Is it possible to isolate any player that's out of position?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:32,860",
+				"to": "00:08:36,280"
+			},
+			"offsets": {
+				"from": 512860,
+				"to": 516280
+			},
+			"text": " Is it better to bait the defenders back to the point by faking a steal?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:36,440",
+				"to": "00:08:40,500"
+			},
+			"offsets": {
+				"from": 516440,
+				"to": 520500
+			},
+			"text": " All of these things are what makes the finals esports so exciting in the first place."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:40,760",
+				"to": "00:08:41,600"
+			},
+			"offsets": {
+				"from": 520760,
+				"to": 521600
+			},
+			"text": " Was this video helpful?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:41,840",
+				"to": "00:08:43,300"
+			},
+			"offsets": {
+				"from": 521840,
+				"to": 523300
+			},
+			"text": " Did this video teach you anything new?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:43,500",
+				"to": "00:08:44,900"
+			},
+			"offsets": {
+				"from": 523500,
+				"to": 524900
+			},
+			"text": " Or is there something I missed?"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:45,120",
+				"to": "00:08:46,420"
+			},
+			"offsets": {
+				"from": 525120,
+				"to": 526420
+			},
+			"text": " Definitely let me know in the comments."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:46,680",
+				"to": "00:08:52,180"
+			},
+			"offsets": {
+				"from": 526680,
+				"to": 532180
+			},
+			"text": " I love seeing the discussion around the pro scene in this game, and I do my best to respond to as many comments as I can."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:52,360",
+				"to": "00:08:58,100"
+			},
+			"offsets": {
+				"from": 532360,
+				"to": 538100
+			},
+			"text": " And if you want to get coached yourself, or you just want to find teammates that care about this game as much as I do, join my Discord."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:58,100",
+				"to": "00:09:04,460"
+			},
+			"offsets": {
+				"from": 538100,
+				"to": 544460
+			},
+			"text": " It's a great place to chat about the esports side of the finals, and you can also join me playing World Tour with viewers on stream every week."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:04,680",
+				"to": "00:09:06,980"
+			},
+			"offsets": {
+				"from": 544680,
+				"to": 546980
+			},
+			"text": " Thank you so much for watching this video all the way to the end."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:07,160",
+				"to": "00:09:11,360"
+			},
+			"offsets": {
+				"from": 547160,
+				"to": 551360
+			},
+			"text": " Don't forget to like and subscribe if you haven't already, and don't worry, you'll see me around."
+		}
+	]
+}

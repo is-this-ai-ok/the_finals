@@ -1,0 +1,725 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "ggml-large-v3-turbo-q5_0.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:11,180"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 11180
+			},
+			"text": " Today we're going to talk about positioning, but not just positioning and where to be, but also how it's dynamic and your positioning strategy needs to change almost moment to moment in certain situations."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,340",
+				"to": "00:00:19,260"
+			},
+			"offsets": {
+				"from": 11340,
+				"to": 19260
+			},
+			"text": " We'll go ahead and walk through a few different examples of what to be paying attention to and how to modify your positioning strategy according to what's going on in the arena."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,420",
+				"to": "00:00:24,700"
+			},
+			"offsets": {
+				"from": 19420,
+				"to": 24700
+			},
+			"text": " It's important to know that good positioning, the best positioning can drive players insane."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,700",
+				"to": "00:00:35,200"
+			},
+			"offsets": {
+				"from": 24700,
+				"to": 35200
+			},
+			"text": " This turret that eliminates me has the world's best positioning ever. I still can't figure out where it gets me from. I've watched this clip 150 times."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,380",
+				"to": "00:00:41,960"
+			},
+			"offsets": {
+				"from": 35380,
+				"to": 41960
+			},
+			"text": " I've reversed it. I've slowed it down. I've looked from every angle. It does not exist. It has the world's best positioning."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,240",
+				"to": "00:00:53,340"
+			},
+			"offsets": {
+				"from": 42240,
+				"to": 53340
+			},
+			"text": " You can see here the red laser of where it was right as I get eliminated, but if you actually scroll back and you look from those angles, it is nowhere to be found anywhere in the area."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,420",
+				"to": "00:01:00,000"
+			},
+			"offsets": {
+				"from": 53420,
+				"to": 60000
+			},
+			"text": " Let us all try and learn from Terry the turret on what good positioning is so we can be the most effective possible in combat."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,380",
+				"to": "00:01:03,740"
+			},
+			"offsets": {
+				"from": 60380,
+				"to": 63740
+			},
+			"text": " Okay, on to the real tips and tricks now. But seriously, where was the turret?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,620",
+				"to": "00:01:13,300"
+			},
+			"offsets": {
+				"from": 64620,
+				"to": 73300
+			},
+			"text": " Some of the biggest drivers for where you need to position yourself are the cashout that you're defending and or attacking and whether or not your team is up."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,520",
+				"to": "00:01:20,060"
+			},
+			"offsets": {
+				"from": 73520,
+				"to": 80060
+			},
+			"text": " When you're the last player alive on a team defending your cashout, your positioning strategy has to be super cautious and very passive."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,060",
+				"to": "00:01:28,360"
+			},
+			"offsets": {
+				"from": 80060,
+				"to": 88360
+			},
+			"text": " Your goal is not to get eliminations at that point. Your goal is to hide from sight and only peek the cashout when it's actively being stolen."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:28,600",
+				"to": "00:01:34,640"
+			},
+			"offsets": {
+				"from": 88600,
+				"to": 94640
+			},
+			"text": " Until then, you need to play safe and ensure that your teammates have a chance to coin and get back to help you."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,840",
+				"to": "00:01:42,160"
+			},
+			"offsets": {
+				"from": 94840,
+				"to": 102160
+			},
+			"text": " With a game as dynamic as this one, you really have to keep an eye out for every possible detail that will help you to understand to reposition."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:42,400",
+				"to": "00:01:48,160"
+			},
+			"offsets": {
+				"from": 102400,
+				"to": 108160
+			},
+			"text": " In this case, you might not catch it right away, but you'll notice that I suddenly find a reason to need to reposition."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:48,420",
+				"to": "00:01:55,220"
+			},
+			"offsets": {
+				"from": 108420,
+				"to": 115220
+			},
+			"text": " When you watch this back, you'll notice there's a shadow that pops out on the left hand side that starts to move through the empty space."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:55,380",
+				"to": "00:02:01,380"
+			},
+			"offsets": {
+				"from": 115380,
+				"to": 121380
+			},
+			"text": " And that tells me that something is falling nearby, and that's what causes me to have to look and change my positioning strategy here."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,520",
+				"to": "00:02:08,480"
+			},
+			"offsets": {
+				"from": 121520,
+				"to": 128480
+			},
+			"text": " Another big driver of when you need to reposition is when you're under a lot of constant fire and you don't have a safe place to be."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:08,720",
+				"to": "00:02:12,020"
+			},
+			"offsets": {
+				"from": 128720,
+				"to": 132020
+			},
+			"text": " In this situation, your goal is to get yourself to safety."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:12,440",
+				"to": "00:02:16,820"
+			},
+			"offsets": {
+				"from": 132440,
+				"to": 136820
+			},
+			"text": " And doing that means eliminating the minimum amount of players required until you can do that."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:16,900",
+				"to": "00:02:24,060"
+			},
+			"offsets": {
+				"from": 136900,
+				"to": 144060
+			},
+			"text": " In this case, it's getting the light picked and then getting myself behind this concrete wall, and that's what's driving my need to be in this position."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,300",
+				"to": "00:02:32,040"
+			},
+			"offsets": {
+				"from": 144300,
+				"to": 152040
+			},
+			"text": " I can tell my teammate he's about to get himself into trouble, and so as I see my health regenning, I can pop back up and start to support him."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,040",
+				"to": "00:02:41,980"
+			},
+			"offsets": {
+				"from": 152040,
+				"to": 161980
+			},
+			"text": " When you're engaged in combat, you need to angle yourself and position yourself in the safest place possible for the enemy that is closest to you, which is usually the biggest threat."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:42,220",
+				"to": "00:02:50,560"
+			},
+			"offsets": {
+				"from": 162220,
+				"to": 170560
+			},
+			"text": " But don't forget about enemies in the distance either, because the second you take your eye off of them, they're going to take free shots on you and get an elimination from super far away."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,660",
+				"to": "00:02:55,500"
+			},
+			"offsets": {
+				"from": 170660,
+				"to": 175500
+			},
+			"text": " In this case, we're getting pushed from so many different angles that we're having to rotate our position constantly."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:55,820",
+				"to": "00:03:01,840"
+			},
+			"offsets": {
+				"from": 175820,
+				"to": 181840
+			},
+			"text": " If you're not willing to rotate and change your positioning in active combat, you are likely going to lose most of your fights."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,840",
+				"to": "00:03:07,700"
+			},
+			"offsets": {
+				"from": 181840,
+				"to": 187700
+			},
+			"text": " You have to be willing to do the rotation, and you have to be willing to find new positions as the need arises."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:08,160",
+				"to": "00:03:12,380"
+			},
+			"offsets": {
+				"from": 188160,
+				"to": 192380
+			},
+			"text": " Sometimes, your teammates will get themselves into a less than optimal position."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:12,800",
+				"to": "00:03:21,740"
+			},
+			"offsets": {
+				"from": 192800,
+				"to": 201740
+			},
+			"text": " In those cases, if you have yourself in a safe place already, continue to provide cover, and don't put yourself into an unsafe place just to try and get the res."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:21,800",
+				"to": "00:03:24,120"
+			},
+			"offsets": {
+				"from": 201800,
+				"to": 204120
+			},
+			"text": " Get the wipe first, and then go pick up your teammate."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,300",
+				"to": "00:03:30,740"
+			},
+			"offsets": {
+				"from": 204300,
+				"to": 210740
+			},
+			"text": " Other things to consider when thinking about your positioning strategy is you also need to listen to sound cues."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:35,740",
+				"to": "00:03:41,260"
+			},
+			"offsets": {
+				"from": 215740,
+				"to": 221260
+			},
+			"text": " And you'd be surprised at how many times my positioning strategy will change simply from me hearing something."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:41,840",
+				"to": "00:03:45,780"
+			},
+			"offsets": {
+				"from": 221840,
+				"to": 225780
+			},
+			"text": " And hearing them made me know I needed to use my dome shield immediately."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:46,060",
+				"to": "00:03:51,400"
+			},
+			"offsets": {
+				"from": 226060,
+				"to": 231400
+			},
+			"text": " That gave us an additional layer of protection, and we were able to push back the team that thought they had the drop on us."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:51,740",
+				"to": "00:04:01,500"
+			},
+			"offsets": {
+				"from": 231740,
+				"to": 241500
+			},
+			"text": " Remember that every part of the map, every piece of geometry, every column, every box, every little thing placed on the map can be a source of your positioning strategy."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:01,500",
+				"to": "00:04:10,520"
+			},
+			"offsets": {
+				"from": 241500,
+				"to": 250520
+			},
+			"text": " It can be a great place to get yourself kept out of danger and allow you to be able to rotate, reach on your health, do anything that you need to do to turn that fight in your favor."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:10,880",
+				"to": "00:04:14,280"
+			},
+			"offsets": {
+				"from": 250880,
+				"to": 254280
+			},
+			"text": " Additionally, keep an eye out for cues like smoke going off in the area."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:14,440",
+				"to": "00:04:18,580"
+			},
+			"offsets": {
+				"from": 254440,
+				"to": 258580
+			},
+			"text": " While super obvious, it gave us a great chance to get the full squad wipe here."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:18,800",
+				"to": "00:04:23,020"
+			},
+			"offsets": {
+				"from": 258800,
+				"to": 263020
+			},
+			"text": " In some cases, your teammates are going to be in a fight, and they're going to get themselves low."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:23,020",
+				"to": "00:04:30,880"
+			},
+			"offsets": {
+				"from": 263020,
+				"to": 270880
+			},
+			"text": " In this case, if you're full on health, like I am here, your positioning strategy needs to be to get the enemy's attention pulled onto you."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:31,060",
+				"to": "00:04:33,760"
+			},
+			"offsets": {
+				"from": 271060,
+				"to": 273760
+			},
+			"text": " So your teammate can do whatever they need to do to get their health regen."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:34,060",
+				"to": "00:04:38,260"
+			},
+			"offsets": {
+				"from": 274060,
+				"to": 278260
+			},
+			"text": " And in this case, you see I pull this enemy's attention away from my teammate who was low on health."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:39,400",
+				"to": "00:04:42,940"
+			},
+			"offsets": {
+				"from": 279400,
+				"to": 282940
+			},
+			"text": " Another driver of positioning is the score in the game."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:43,180",
+				"to": "00:04:47,300"
+			},
+			"offsets": {
+				"from": 283180,
+				"to": 287300
+			},
+			"text": " In this case, the pink team is in second, and orange has the cash out."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:47,300",
+				"to": "00:04:50,840"
+			},
+			"offsets": {
+				"from": 287300,
+				"to": 290840
+			},
+			"text": " And so I go for a steal here, and I didn't expect this to happen."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:51,040",
+				"to": "00:04:53,000"
+			},
+			"offsets": {
+				"from": 291040,
+				"to": 293000
+			},
+			"text": " I give this heavy a ton of credit."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:53,260",
+				"to": "00:04:55,760"
+			},
+			"offsets": {
+				"from": 293260,
+				"to": 295760
+			},
+			"text": " The pink heavy recognizes that I'm stealing."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:56,060",
+				"to": "00:04:57,500"
+			},
+			"offsets": {
+				"from": 296060,
+				"to": 297500
+			},
+			"text": " My team is the one that's in first."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:57,700",
+				"to": "00:05:01,980"
+			},
+			"offsets": {
+				"from": 297700,
+				"to": 301980
+			},
+			"text": " If I steal this cash out, that means they are safe from getting knocked out."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:02,100",
+				"to": "00:05:07,140"
+			},
+			"offsets": {
+				"from": 302100,
+				"to": 307140
+			},
+			"text": " So this pink heavy actually full protects me, allowing me to steal the cash out so that they go through."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:07,300",
+				"to": "00:05:12,180"
+			},
+			"offsets": {
+				"from": 307300,
+				"to": 312180
+			},
+			"text": " And it's a great example of what good positioning means by paying attention to where you are in the scoreboard."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:12,300",
+				"to": "00:05:15,480"
+			},
+			"offsets": {
+				"from": 312300,
+				"to": 315480
+			},
+			"text": " And also, map events can also be drivers of positioning."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:15,480",
+				"to": "00:05:21,940"
+			},
+			"offsets": {
+				"from": 315480,
+				"to": 321940
+			},
+			"text": " In this case, I was really just experimenting, but I used the orbital laser strike to disperse the smoke from this fight."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:22,060",
+				"to": "00:05:24,120"
+			},
+			"offsets": {
+				"from": 322060,
+				"to": 324120
+			},
+			"text": " Which was something I didn't know until that time."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:24,320",
+				"to": "00:05:29,260"
+			},
+			"offsets": {
+				"from": 324320,
+				"to": 329260
+			},
+			"text": " So using positioning, I was able to confirm that you can use orbital lasers to disperse smoke."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:29,620",
+				"to": "00:05:30,040"
+			},
+			"offsets": {
+				"from": 329620,
+				"to": 330040
+			},
+			"text": " Pretty cool."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:30,320",
+				"to": "00:05:35,620"
+			},
+			"offsets": {
+				"from": 330320,
+				"to": 335620
+			},
+			"text": " And then lastly, beyond just paying attention to your own positioning, you have to focus on where your teammates are."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:35,740",
+				"to": "00:05:39,220"
+			},
+			"offsets": {
+				"from": 335740,
+				"to": 339220
+			},
+			"text": " And you need to learn to try and rotate towards them when you get yourself in danger."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:39,400",
+				"to": "00:05:44,360"
+			},
+			"offsets": {
+				"from": 339400,
+				"to": 344360
+			},
+			"text": " In this case, I get myself in a ton of danger, and I'm being absolutely sent by this team."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:44,360",
+				"to": "00:05:55,740"
+			},
+			"offsets": {
+				"from": 344360,
+				"to": 355740
+			},
+			"text": " But I continue to rotate into the safety of the dome shield from lock phase, hold up my mesh shield to protect myself, and continue rotating around my teammate, allowing them to protect me and get the elimination so that I'm safe."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:56,060",
+				"to": "00:06:01,380"
+			},
+			"offsets": {
+				"from": 356060,
+				"to": 361380
+			},
+			"text": " This is only just a few examples of the many different dynamics in this game that cause you to need to reposition."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:01,620",
+				"to": "00:06:07,720"
+			},
+			"offsets": {
+				"from": 361620,
+				"to": 367720
+			},
+			"text": " But hopefully this will help you get a baseline understanding of what to look for and what you should try and do in those situations."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:08,780",
+				"to": "00:06:09,960"
+			},
+			"offsets": {
+				"from": 368780,
+				"to": 369960
+			},
+			"text": " That's it for me today, y'all."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:10,120",
+				"to": "00:06:10,740"
+			},
+			"offsets": {
+				"from": 370120,
+				"to": 370740
+			},
+			"text": " Thanks for watching."
+		}
+	]
+}

@@ -1,0 +1,1704 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "ggml-large-v3-turbo-q5_0.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,200",
+				"to": "00:00:04,900"
+			},
+			"offsets": {
+				"from": 200,
+				"to": 4900
+			},
+			"text": " Fundamentals are some of the most important things to know if you want to improve on the finals."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,160",
+				"to": "00:00:12,560"
+			},
+			"offsets": {
+				"from": 5160,
+				"to": 12560
+			},
+			"text": " Knowing where to position yourself, how to actually engage in fights, and how to stall cashouts are all extremely necessary if you want to do well in this game."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,660",
+				"to": "00:00:21,460"
+			},
+			"offsets": {
+				"from": 12660,
+				"to": 21460
+			},
+			"text": " But I don't really hear people discuss fundamentals in a way that is accessible for casual players, arguably the people who need to understand these things the most."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,820",
+				"to": "00:00:23,560"
+			},
+			"offsets": {
+				"from": 21820,
+				"to": 23560
+			},
+			"text": " So that will be the goal of this video."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,560",
+				"to": "00:00:32,960"
+			},
+			"offsets": {
+				"from": 23560,
+				"to": 32960
+			},
+			"text": " I should mention quickly that this is by no means meant to be a video that thoroughly covers every aspect of fundamentals, as this would easily be a ridiculously long video if that was the case,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,300",
+				"to": "00:00:40,400"
+			},
+			"offsets": {
+				"from": 33300,
+				"to": 40400
+			},
+			"text": " but is instead meant to introduce you to the concepts themselves and give you a base understanding so that you can start to practice these yourself."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,520",
+				"to": "00:00:45,420"
+			},
+			"offsets": {
+				"from": 40520,
+				"to": 45420
+			},
+			"text": " If you'd like to see one of these topics be discussed in much greater detail in a dedicated video, let me know in the comments down below."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,540",
+				"to": "00:00:48,260"
+			},
+			"offsets": {
+				"from": 45540,
+				"to": 48260
+			},
+			"text": " But I've been doing this intro for long enough. Let's get started."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,260",
+				"to": "00:00:55,880"
+			},
+			"offsets": {
+				"from": 48260,
+				"to": 55880
+			},
+			"text": " Now, because I am the heavy player for my team, I'm going to be doing heavy player things, but I'm mainly focused on teaching fundamentals for this game."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,180",
+				"to": "00:01:04,780"
+			},
+			"offsets": {
+				"from": 56180,
+				"to": 64780
+			},
+			"text": " But because I am the heavy, my main job right now is to get all the attention on myself and maybe get a kill and then survive until my light teammates can get their kills."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,120",
+				"to": "00:01:12,100"
+			},
+			"offsets": {
+				"from": 65120,
+				"to": 72100
+			},
+			"text": " Knowing weapons is also very important in this game, such as knowing that the CL40 user is guaranteed to lose this fight if I simply W key into him."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:12,220",
+				"to": "00:01:21,520"
+			},
+			"offsets": {
+				"from": 72220,
+				"to": 81520
+			},
+			"text": " Now, understanding class rules is a big part of this game as well, and as the heavy, I should for the most part never be taking the box if I have a light teammate available to do so instead."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:22,060",
+				"to": "00:01:32,760"
+			},
+			"offsets": {
+				"from": 82060,
+				"to": 92760
+			},
+			"text": " This makes our pacing defined as our general timing and therefore cash advantage better than the other teams, simply because I'm not greedy to see that little plus 1000 points appear on my screen."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:33,200",
+				"to": "00:01:36,300"
+			},
+			"offsets": {
+				"from": 93200,
+				"to": 96300
+			},
+			"text": " Setting up for a stall is the next part of this game."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:36,300",
+				"to": "00:01:43,860"
+			},
+			"offsets": {
+				"from": 96300,
+				"to": 103860
+			},
+			"text": " I place a C4, which lets me stall remotely, because as a general rule, you usually don't want to be in the same room as the cash out station."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:44,180",
+				"to": "00:01:48,840"
+			},
+			"offsets": {
+				"from": 104180,
+				"to": 108840
+			},
+			"text": " That just makes it easy for the enemy teams to come and find you because that's where they're going to be heading anyways."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:49,280",
+				"to": "00:01:53,600"
+			},
+			"offsets": {
+				"from": 109280,
+				"to": 113600
+			},
+			"text": " And because I'm using a shotgun, I'm only going to engage in spaces that favor me."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:53,940",
+				"to": "00:01:57,980"
+			},
+			"offsets": {
+				"from": 113940,
+				"to": 117980
+			},
+			"text": " And by waiting for audio cues and prepping a dome winch combo, I get a nice kill."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:58,360",
+				"to": "00:02:01,540"
+			},
+			"offsets": {
+				"from": 118360,
+				"to": 121540
+			},
+			"text": " Now, notice again, I got my kill and then disengaged."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:01,640",
+				"to": "00:02:02,860"
+			},
+			"offsets": {
+				"from": 121640,
+				"to": 122860
+			},
+			"text": " You have to know your limits."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:02,860",
+				"to": "00:02:10,440"
+			},
+			"offsets": {
+				"from": 122860,
+				"to": 130440
+			},
+			"text": " That way, the enemy team is also focused on shooting me as I run away, and my teammates get free flank damage for an easy squad wipe."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:10,700",
+				"to": "00:02:12,900"
+			},
+			"offsets": {
+				"from": 130700,
+				"to": 132900
+			},
+			"text": " Now, here's the part where I unfortunately made a mistake."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:13,100",
+				"to": "00:02:16,540"
+			},
+			"offsets": {
+				"from": 133100,
+				"to": 136540
+			},
+			"text": " I wasted my RPG when trying to delay this team to push up."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:17,000",
+				"to": "00:02:23,740"
+			},
+			"offsets": {
+				"from": 137000,
+				"to": 143740
+			},
+			"text": " When you are using your utility in this game specifically, especially if you are using utility that only has one charge,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:24,140",
+				"to": "00:02:28,100"
+			},
+			"offsets": {
+				"from": 144140,
+				"to": 148100
+			},
+			"text": " you have to ask yourself every time, am I getting actual value from this?"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:28,540",
+				"to": "00:02:30,280"
+			},
+			"offsets": {
+				"from": 148540,
+				"to": 150280
+			},
+			"text": " And the answer with this RPG is no."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:30,420",
+				"to": "00:02:36,240"
+			},
+			"offsets": {
+				"from": 150420,
+				"to": 156240
+			},
+			"text": " I didn't get any actual value from this, and it would have been much better suited if I had just waited a little bit and used it during stall."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:36,360",
+				"to": "00:02:40,140"
+			},
+			"offsets": {
+				"from": 156360,
+				"to": 160140
+			},
+			"text": " So this was a horrible play on my part, but I hope it's a teaching moment for you."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:40,140",
+				"to": "00:02:43,820"
+			},
+			"offsets": {
+				"from": 160140,
+				"to": 163820
+			},
+			"text": " Now, my focus really should have been to be delaying this team during the last minute of a cash out,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:43,880",
+				"to": "00:02:47,460"
+			},
+			"offsets": {
+				"from": 163880,
+				"to": 167460
+			},
+			"text": " but I wasted the valuable tool, which could have been used to greater effect here."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,680",
+				"to": "00:02:50,740"
+			},
+			"offsets": {
+				"from": 167680,
+				"to": 170740
+			},
+			"text": " Realizing the time left on the box, I know they're going to have to do something fast,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:50,800",
+				"to": "00:02:53,940"
+			},
+			"offsets": {
+				"from": 170800,
+				"to": 173940
+			},
+			"text": " so I get ready to stall the box, even if it ends up getting me killed."
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,140",
+				"to": "00:02:57,980"
+			},
+			"offsets": {
+				"from": 174140,
+				"to": 177980
+			},
+			"text": " I dropped down here because the goo hitbox is really, really weird with winch specifically,"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:58,120",
+				"to": "00:03:02,360"
+			},
+			"offsets": {
+				"from": 178120,
+				"to": 182360
+			},
+			"text": " but if there wasn't any goo staying above and winching it from height, would have been a better decision."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:02,540",
+				"to": "00:03:05,860"
+			},
+			"offsets": {
+				"from": 182540,
+				"to": 185860
+			},
+			"text": " But because I wasted my RPG earlier, I couldn't get rid of the goo."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:05,900",
+				"to": "00:03:09,440"
+			},
+			"offsets": {
+				"from": 185900,
+				"to": 189440
+			},
+			"text": " Forced to make a tough decision, I try to deal as much damage to the enemy team,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:09,540",
+				"to": "00:03:12,920"
+			},
+			"offsets": {
+				"from": 189540,
+				"to": 192920
+			},
+			"text": " so my teammates can hopefully have an easier time stalling them when I die."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:13,480",
+				"to": "00:03:16,480"
+			},
+			"offsets": {
+				"from": 193480,
+				"to": 196480
+			},
+			"text": " And thankfully, we did get that cash out, but it was close,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,620",
+				"to": "00:03:21,820"
+			},
+			"offsets": {
+				"from": 196620,
+				"to": 201820
+			},
+			"text": " and that one decision of me wasting that rocket earlier could have really turned this battle around."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,020",
+				"to": "00:03:24,180"
+			},
+			"offsets": {
+				"from": 202020,
+				"to": 204180
+			},
+			"text": " Now, before I go on to the rest of the video,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,260",
+				"to": "00:03:28,580"
+			},
+			"offsets": {
+				"from": 204260,
+				"to": 208580
+			},
+			"text": " I just wanted to mention that we are really close to a massive channel goal,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:28,840",
+				"to": "00:03:31,620"
+			},
+			"offsets": {
+				"from": 208840,
+				"to": 211620
+			},
+			"text": " that being 50,000 subscribers."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:31,800",
+				"to": "00:03:35,300"
+			},
+			"offsets": {
+				"from": 211800,
+				"to": 215300
+			},
+			"text": " So if you find this sort of content helpful and you want to help support the channel,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:35,680",
+				"to": "00:03:37,560"
+			},
+			"offsets": {
+				"from": 215680,
+				"to": 217560
+			},
+			"text": " subscribing would be amazing."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:38,100",
+				"to": "00:03:41,780"
+			},
+			"offsets": {
+				"from": 218100,
+				"to": 221780
+			},
+			"text": " I'll also be doing many multi-bucks giveaways on my Twitch today,"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:42,140",
+				"to": "00:03:44,140"
+			},
+			"offsets": {
+				"from": 222140,
+				"to": 224140
+			},
+			"text": " along with having some great Twitch drops available."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:44,320",
+				"to": "00:03:46,500"
+			},
+			"offsets": {
+				"from": 224320,
+				"to": 226500
+			},
+			"text": " So if that sounds fun to you, come stop by."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:46,600",
+				"to": "00:03:48,860"
+			},
+			"offsets": {
+				"from": 226600,
+				"to": 228860
+			},
+			"text": " You only have to be there to be entered in."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:49,000",
+				"to": "00:03:50,080"
+			},
+			"offsets": {
+				"from": 229000,
+				"to": 230080
+			},
+			"text": " Alright, back to the video."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:50,280",
+				"to": "00:03:54,960"
+			},
+			"offsets": {
+				"from": 230280,
+				"to": 234960
+			},
+			"text": " An extremely underrated part of this game that I only really see high-level players take advantage of"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:54,960",
+				"to": "00:03:56,180"
+			},
+			"offsets": {
+				"from": 234960,
+				"to": 236180
+			},
+			"text": " is Spectator Camera."
+		},
+		{
+			"timestamps": {
+				"from": "00:03:56,620",
+				"to": "00:04:00,220"
+			},
+			"offsets": {
+				"from": 236620,
+				"to": 240220
+			},
+			"text": " This lets you take a look at what's happening around the map and where teams are moving,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:00,340",
+				"to": "00:04:04,460"
+			},
+			"offsets": {
+				"from": 240340,
+				"to": 244460
+			},
+			"text": " so when you respawn, you can make an educated decision on what to do next."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:04,800",
+				"to": "00:04:08,960"
+			},
+			"offsets": {
+				"from": 244800,
+				"to": 248960
+			},
+			"text": " Because of this, we deduce that trying to rat towards C would be the best option,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:09,200",
+				"to": "00:04:13,380"
+			},
+			"offsets": {
+				"from": 249200,
+				"to": 253380
+			},
+			"text": " and punishing a team that didn't check corners or stay together properly would be most beneficial."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:18,380",
+				"to": "00:04:21,620"
+			},
+			"offsets": {
+				"from": 258380,
+				"to": 261620
+			},
+			"text": " From here, we're just looking for this player's teammates so we can get the squad wipe,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:21,740",
+				"to": "00:04:24,180"
+			},
+			"offsets": {
+				"from": 261740,
+				"to": 264180
+			},
+			"text": " but then I see that there's a third party,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:24,600",
+				"to": "00:04:28,820"
+			},
+			"offsets": {
+				"from": 264600,
+				"to": 268820
+			},
+			"text": " and the goal ships from wipe the enemy team to stay alive and stall the box."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:29,140",
+				"to": "00:04:31,520"
+			},
+			"offsets": {
+				"from": 269140,
+				"to": 271520
+			},
+			"text": " A 3v3 is a fair fight, but a 3v6?"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:31,900",
+				"to": "00:04:32,760"
+			},
+			"offsets": {
+				"from": 271900,
+				"to": 272760
+			},
+			"text": " Don't even try it."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:32,760",
+				"to": "00:04:34,700"
+			},
+			"offsets": {
+				"from": 272760,
+				"to": 274700
+			},
+			"text": " Take off angles and play for stall."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:34,880",
+				"to": "00:04:36,940"
+			},
+			"offsets": {
+				"from": 274880,
+				"to": 276940
+			},
+			"text": " The goal here is to make sure the box doesn't get stolen."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:37,180",
+				"to": "00:04:42,160"
+			},
+			"offsets": {
+				"from": 277180,
+				"to": 282160
+			},
+			"text": " Send in one person at a time to delay and respawn if necessary because we have the defender coin."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:42,480",
+				"to": "00:04:45,820"
+			},
+			"offsets": {
+				"from": 282480,
+				"to": 285820
+			},
+			"text": " Hopefully, the other two teams fight each other more than us if we play right."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:46,140",
+				"to": "00:04:50,320"
+			},
+			"offsets": {
+				"from": 286140,
+				"to": 290320
+			},
+			"text": " I will say that I often see a lot of people really, really scared to use coins in this game,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:50,420",
+				"to": "00:04:53,980"
+			},
+			"offsets": {
+				"from": 290420,
+				"to": 293980
+			},
+			"text": " and a lot of times they end matches with, like, all their coins when you really don't need that,"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:54,040",
+				"to": "00:04:55,740"
+			},
+			"offsets": {
+				"from": 294040,
+				"to": 295740
+			},
+			"text": " so don't be scared to use your coins."
+		},
+		{
+			"timestamps": {
+				"from": "00:04:56,040",
+				"to": "00:05:00,540"
+			},
+			"offsets": {
+				"from": 296040,
+				"to": 300540
+			},
+			"text": " I managed to stall this guy for a second, but Pink didn't fight them enough to keep them from getting a steal,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:00,640",
+				"to": "00:05:06,100"
+			},
+			"offsets": {
+				"from": 300640,
+				"to": 306100
+			},
+			"text": " so we are forced to regroup and instead bait the cash out and force the enemy teams to engage with us."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:06,460",
+				"to": "00:05:08,660"
+			},
+			"offsets": {
+				"from": 306460,
+				"to": 308660
+			},
+			"text": " Now, here's where a lot of other players would have messed up."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:08,780",
+				"to": "00:05:12,980"
+			},
+			"offsets": {
+				"from": 308780,
+				"to": 312980
+			},
+			"text": " They would have all just tried to go for a Hail Mary steal and hope that they get it,"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:12,980",
+				"to": "00:05:19,680"
+			},
+			"offsets": {
+				"from": 312980,
+				"to": 319680
+			},
+			"text": " but instead, we bait some people in, and then we make a very, very good second steal when all of us are here"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:19,680",
+				"to": "00:05:21,300"
+			},
+			"offsets": {
+				"from": 319680,
+				"to": 321300
+			},
+			"text": " and we actually successfully get it."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:21,460",
+				"to": "00:05:27,880"
+			},
+			"offsets": {
+				"from": 321460,
+				"to": 327880
+			},
+			"text": " So making one good push as a coordinated unit is way better than making three individual pushes as a single person."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:28,020",
+				"to": "00:05:29,940"
+			},
+			"offsets": {
+				"from": 328020,
+				"to": 329940
+			},
+			"text": " It's just not really going to work quite as well."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:32,060",
+				"to": "00:05:38,960"
+			},
+			"offsets": {
+				"from": 332060,
+				"to": 338960
+			},
+			"text": " Now, with our lead, the last thing we want is for Orange to get a plug themselves."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:39,420",
+				"to": "00:05:43,000"
+			},
+			"offsets": {
+				"from": 339420,
+				"to": 343000
+			},
+			"text": " Either we could plug or we just hold the box hostage until time."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:43,540",
+				"to": "00:05:48,680"
+			},
+			"offsets": {
+				"from": 343540,
+				"to": 348680
+			},
+			"text": " And so right now, the main order of business is number one, stop the plug, and number two, kill Orange."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:49,020",
+				"to": "00:05:53,140"
+			},
+			"offsets": {
+				"from": 349020,
+				"to": 353140
+			},
+			"text": " And just like that, we win our match by just playing smart and fulfilling our class roles."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:53,540",
+				"to": "00:05:57,160"
+			},
+			"offsets": {
+				"from": 353540,
+				"to": 357160
+			},
+			"text": " But now it's time to show the final match, because things will play a bit differently."
+		},
+		{
+			"timestamps": {
+				"from": "00:05:57,480",
+				"to": "00:06:01,540"
+			},
+			"offsets": {
+				"from": 357480,
+				"to": 361540
+			},
+			"text": " My light gets a kill, and from here on out, the enemy team has to try and trade."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:01,840",
+				"to": "00:06:05,840"
+			},
+			"offsets": {
+				"from": 361840,
+				"to": 365840
+			},
+			"text": " So it's my job to make sure that they once again tunnel vision on me."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:06,220",
+				"to": "00:06:09,860"
+			},
+			"offsets": {
+				"from": 366220,
+				"to": 369860
+			},
+			"text": " From here, we're looking to play for kills again, because it's the first minute of the cash box."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:10,300",
+				"to": "00:06:14,320"
+			},
+			"offsets": {
+				"from": 370300,
+				"to": 374320
+			},
+			"text": " But this team actually makes a really good push on me, so I do end up getting killed."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:14,780",
+				"to": "00:06:19,200"
+			},
+			"offsets": {
+				"from": 374780,
+				"to": 379200
+			},
+			"text": " And even though the enemy team goes to steal our box, my team revives me, and we reset."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:19,820",
+				"to": "00:06:22,640"
+			},
+			"offsets": {
+				"from": 379820,
+				"to": 382640
+			},
+			"text": " This is once again where a lot of other players would slip up."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:22,740",
+				"to": "00:06:27,700"
+			},
+			"offsets": {
+				"from": 382740,
+				"to": 387700
+			},
+			"text": " They'd get too tunnel visioned on playing for stall way too early and ignore the bigger picture."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:27,700",
+				"to": "00:06:31,620"
+			},
+			"offsets": {
+				"from": 387700,
+				"to": 391620
+			},
+			"text": " Now that I'm up, I take space for my team, acting as an anchor to do initial"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:31,620",
+				"to": "00:06:33,780"
+			},
+			"offsets": {
+				"from": 391620,
+				"to": 393780
+			},
+			"text": " damage while my lights chase down the kills."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:34,240",
+				"to": "00:06:36,400"
+			},
+			"offsets": {
+				"from": 394240,
+				"to": 396400
+			},
+			"text": " I shouldn't be chasing down the kills as I'm a heavy player."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:36,560",
+				"to": "00:06:38,060"
+			},
+			"offsets": {
+				"from": 396560,
+				"to": 398060
+			},
+			"text": " Leave that to the lights and the mediums."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:38,140",
+				"to": "00:06:42,660"
+			},
+			"offsets": {
+				"from": 398140,
+				"to": 402660
+			},
+			"text": " To force the enemy team to play for a kill instead of stall, I do what's called forcing"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:42,660",
+				"to": "00:06:47,880"
+			},
+			"offsets": {
+				"from": 402660,
+				"to": 407880
+			},
+			"text": " the box, which basically means the main goal is to try and get the enemy team to push me."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:48,320",
+				"to": "00:06:50,740"
+			},
+			"offsets": {
+				"from": 408320,
+				"to": 410740
+			},
+			"text": " But if they don't, I'll get the steal off anyways."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:51,000",
+				"to": "00:06:55,120"
+			},
+			"offsets": {
+				"from": 411000,
+				"to": 415120
+			},
+			"text": " And push me they do, which lets us win a 3v2 and get that first cash out."
+		},
+		{
+			"timestamps": {
+				"from": "00:06:55,120",
+				"to": "00:06:58,580"
+			},
+			"offsets": {
+				"from": 415120,
+				"to": 418580
+			},
+			"text": " Making sure that you're proactive on forcing the box is really, really important to make"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:58,580",
+				"to": "00:07:02,640"
+			},
+			"offsets": {
+				"from": 418580,
+				"to": 422640
+			},
+			"text": " sure that the enemy team doesn't have time to fully reset, and therefore we were actually"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:02,640",
+				"to": "00:07:04,280"
+			},
+			"offsets": {
+				"from": 422640,
+				"to": 424280
+			},
+			"text": " able to get that 3v2."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:04,480",
+				"to": "00:07:07,860"
+			},
+			"offsets": {
+				"from": 424480,
+				"to": 427860
+			},
+			"text": " Now next up, we get in a fight where we just really outplay them for the most part."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:07,980",
+				"to": "00:07:09,640"
+			},
+			"offsets": {
+				"from": 427980,
+				"to": 429640
+			},
+			"text": " I really don't have a whole ton of analysis here."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:09,740",
+				"to": "00:07:12,480"
+			},
+			"offsets": {
+				"from": 429740,
+				"to": 432480
+			},
+			"text": " It's just good movement and good aim and just coordinated teamwork."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:14,540",
+				"to": "00:07:26,620"
+			},
+			"offsets": {
+				"from": 434540,
+				"to": 446620
+			},
+			"text": " Now next up is a box that goes in a bit of an unfortunate direction."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:27,020",
+				"to": "00:07:32,640"
+			},
+			"offsets": {
+				"from": 447020,
+				"to": 452640
+			},
+			"text": " I get tons of initial damage on both the light and the medium, but my teammates kind of choked"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:32,640",
+				"to": "00:07:34,160"
+			},
+			"offsets": {
+				"from": 452640,
+				"to": 454160
+			},
+			"text": " here and we didn't end up winning that fight."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:34,300",
+				"to": "00:07:35,000"
+			},
+			"offsets": {
+				"from": 454300,
+				"to": 455000
+			},
+			"text": " But it's okay."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:35,340",
+				"to": "00:07:38,620"
+			},
+			"offsets": {
+				"from": 455340,
+				"to": 458620
+			},
+			"text": " I'm not going to overly focus on this because people are bound to make mistakes."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:38,620",
+				"to": "00:07:40,440"
+			},
+			"offsets": {
+				"from": 458620,
+				"to": 460440
+			},
+			"text": " It's going to happen when you're playing video games."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:41,360",
+				"to": "00:07:45,880"
+			},
+			"offsets": {
+				"from": 461360,
+				"to": 465880
+			},
+			"text": " The next best thing to do is just to focus up and get ready and plan for your next push"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:45,880",
+				"to": "00:07:47,260"
+			},
+			"offsets": {
+				"from": 465880,
+				"to": 467260
+			},
+			"text": " instead of dwelling on this."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:47,540",
+				"to": "00:07:50,980"
+			},
+			"offsets": {
+				"from": 467540,
+				"to": 470980
+			},
+			"text": " Now, our only choice here is to try and get a kill before we go for the steal."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:51,100",
+				"to": "00:07:54,180"
+			},
+			"offsets": {
+				"from": 471100,
+				"to": 474180
+			},
+			"text": " So we managed to isolate this medium to get some form of advantage."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:54,640",
+				"to": "00:07:59,720"
+			},
+			"offsets": {
+				"from": 474640,
+				"to": 479720
+			},
+			"text": " But while I'm stealing, the light uses the nullifier for the first time ever."
+		},
+		{
+			"timestamps": {
+				"from": "00:07:59,720",
+				"to": "00:08:03,400"
+			},
+			"offsets": {
+				"from": 479720,
+				"to": 483400
+			},
+			"text": " So that really caught us off guard because we hadn't seen him use that yet."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:03,800",
+				"to": "00:08:08,140"
+			},
+			"offsets": {
+				"from": 483800,
+				"to": 488140
+			},
+			"text": " Because of that, my light teammate had to go for the steal instead of me, which was really"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:08,140",
+				"to": "00:08:10,760"
+			},
+			"offsets": {
+				"from": 488140,
+				"to": 490760
+			},
+			"text": " not optimal and we ended up not getting that box."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:10,960",
+				"to": "00:08:13,920"
+			},
+			"offsets": {
+				"from": 490960,
+				"to": 493920
+			},
+			"text": " Now we're in the last part of the match and we know everybody's utility."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:14,160",
+				"to": "00:08:16,200"
+			},
+			"offsets": {
+				"from": 494160,
+				"to": 496200
+			},
+			"text": " And this team seems to at least know what they're doing."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:16,360",
+				"to": "00:08:20,340"
+			},
+			"offsets": {
+				"from": 496360,
+				"to": 500340
+			},
+			"text": " And so while we have the high ground, I know their next order of business will be to do"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:20,340",
+				"to": "00:08:21,520"
+			},
+			"offsets": {
+				"from": 500340,
+				"to": 501520
+			},
+			"text": " a jump pad push."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:21,740",
+				"to": "00:08:25,880"
+			},
+			"offsets": {
+				"from": 501740,
+				"to": 505880
+			},
+			"text": " I make sure I don't make myself an easy target and then go for the kill when they're no longer"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:25,880",
+				"to": "00:08:26,620"
+			},
+			"offsets": {
+				"from": 505880,
+				"to": 506620
+			},
+			"text": " in the air."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:34,360",
+				"to": "00:08:38,540"
+			},
+			"offsets": {
+				"from": 514360,
+				"to": 518540
+			},
+			"text": " Now I do end up getting nullified by this light, but it's not my job to chase."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:38,540",
+				"to": "00:08:43,600"
+			},
+			"offsets": {
+				"from": 518540,
+				"to": 523600
+			},
+			"text": " Remember that this team is already going to take around a minute to respawn, travel over"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:43,600",
+				"to": "00:08:44,620"
+			},
+			"offsets": {
+				"from": 523600,
+				"to": 524620
+			},
+			"text": " and fully regroup."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:44,840",
+				"to": "00:08:46,700"
+			},
+			"offsets": {
+				"from": 524840,
+				"to": 526700
+			},
+			"text": " So we've effectively won this fight."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:46,880",
+				"to": "00:08:50,500"
+			},
+			"offsets": {
+				"from": 526880,
+				"to": 530500
+			},
+			"text": " Plus, any decent light player is not going to let a heavy player simply catch up to them"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:50,500",
+				"to": "00:08:53,440"
+			},
+			"offsets": {
+				"from": 530500,
+				"to": 533440
+			},
+			"text": " in this map in particular, especially when they have a nullifier."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:53,640",
+				"to": "00:08:57,100"
+			},
+			"offsets": {
+				"from": 533640,
+				"to": 537100
+			},
+			"text": " So instead, we reset, we guard bodies and force a respawn."
+		},
+		{
+			"timestamps": {
+				"from": "00:08:57,100",
+				"to": "00:09:01,040"
+			},
+			"offsets": {
+				"from": 537100,
+				"to": 541040
+			},
+			"text": " And now it's time to play stall because there's only a minute left on the box."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:01,160",
+				"to": "00:09:05,200"
+			},
+			"offsets": {
+				"from": 541160,
+				"to": 545200
+			},
+			"text": " So we head underneath it and prepare to drop this thing down two floors if necessary."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:05,420",
+				"to": "00:09:07,720"
+			},
+			"offsets": {
+				"from": 545420,
+				"to": 547720
+			},
+			"text": " It's a game of time and we have the advantages."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:07,960",
+				"to": "00:09:12,160"
+			},
+			"offsets": {
+				"from": 547960,
+				"to": 552160
+			},
+			"text": " I have one C4 on the box and another one ready to go for a second stall."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:12,580",
+				"to": "00:09:16,520"
+			},
+			"offsets": {
+				"from": 552580,
+				"to": 556520
+			},
+			"text": " And even if that second C4 doesn't stop the steal, my winch will."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:16,920",
+				"to": "00:09:20,540"
+			},
+			"offsets": {
+				"from": 556920,
+				"to": 560540
+			},
+			"text": " And so just by playing the fundamentals and time, we win this cash out."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:20,780",
+				"to": "00:09:24,340"
+			},
+			"offsets": {
+				"from": 560780,
+				"to": 564340
+			},
+			"text": " It's also good to note that I'm making sure that I respect the light's utility because"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:24,340",
+				"to": "00:09:25,620"
+			},
+			"offsets": {
+				"from": 564340,
+				"to": 565620
+			},
+			"text": " now I know they have a nullifier."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:25,760",
+				"to": "00:09:29,980"
+			},
+			"offsets": {
+				"from": 565760,
+				"to": 569980
+			},
+			"text": " So I'm making sure that I never really engage with the light because then my stall is useless."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:29,980",
+				"to": "00:09:32,160"
+			},
+			"offsets": {
+				"from": 569980,
+				"to": 572160
+			},
+			"text": " Just get one more stall, one more stall."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:32,340",
+				"to": "00:09:32,500"
+			},
+			"offsets": {
+				"from": 572340,
+				"to": 572500
+			},
+			"text": " Okay."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:34,980",
+				"to": "00:09:36,620"
+			},
+			"offsets": {
+				"from": 574980,
+				"to": 576620
+			},
+			"text": " He's probably going to ride it."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:38,640",
+				"to": "00:09:39,520"
+			},
+			"offsets": {
+				"from": 578640,
+				"to": 579520
+			},
+			"text": " You need a winch up?"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:39,920",
+				"to": "00:09:40,360"
+			},
+			"offsets": {
+				"from": 579920,
+				"to": 580360
+			},
+			"text": " Nice."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:40,640",
+				"to": "00:09:40,920"
+			},
+			"offsets": {
+				"from": 580640,
+				"to": 580920
+			},
+			"text": " GG."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:42,580",
+				"to": "00:09:49,960"
+			},
+			"offsets": {
+				"from": 582580,
+				"to": 589960
+			},
+			"text": " So hopefully that gives you all a decent idea of what fundamentals look like and how to"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:49,960",
+				"to": "00:09:51,640"
+			},
+			"offsets": {
+				"from": 589960,
+				"to": 591640
+			},
+			"text": " implement them into your games."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:51,780",
+				"to": "00:09:55,840"
+			},
+			"offsets": {
+				"from": 591780,
+				"to": 595840
+			},
+			"text": " Of course, I am really simplifying everything in this video down as I could talk about each"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:55,840",
+				"to": "00:09:58,160"
+			},
+			"offsets": {
+				"from": 595840,
+				"to": 598160
+			},
+			"text": " of these things individually in their own separate videos."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:58,160",
+				"to": "00:10:00,320"
+			},
+			"offsets": {
+				"from": 598160,
+				"to": 600320
+			},
+			"text": " So let me know if you'd like to see that."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:00,520",
+				"to": "00:10:03,100"
+			},
+			"offsets": {
+				"from": 600520,
+				"to": 603100
+			},
+			"text": " Remember, if you'd like to help out, subscribing would be super helpful."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:03,340",
+				"to": "00:10:05,860"
+			},
+			"offsets": {
+				"from": 603340,
+				"to": 605860
+			},
+			"text": " I'll be giving away lots of multibucks on stream today."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:06,180",
+				"to": "00:10:09,100"
+			},
+			"offsets": {
+				"from": 606180,
+				"to": 609100
+			},
+			"text": " Thank you all for watching and I'll see you in the next one."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:12,580",
+				"to": "00:10:14,020"
+			},
+			"offsets": {
+				"from": 612580,
+				"to": 614020
+			},
+			"text": " We'll see you next time."
+		}
+	]
+}

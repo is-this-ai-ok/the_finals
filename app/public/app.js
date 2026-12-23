@@ -2657,6 +2657,110 @@ function addToDrill(d) {
   drillsChanged(merged > 0);
 }
 
+// Coaches tab: lessons from top coaches' videos (app/data/coach-guide.json), by topic. A lesson
+// opens into why it matters, what to look out for in a VOD and its sources; a source plays the
+// coach's video in place from the moment they say it.
+const coachUi = { tab: null, open: null, playing: null };
+
+const ytClock = (s) => {
+  s = Math.floor(s);
+  const mmss = String(Math.floor((s % 3600) / 60)).padStart(s >= 3600 ? 2 : 1, '0') + ':' + String(s % 60).padStart(2, '0');
+  return s >= 3600 ? Math.floor(s / 3600) + ':' + mmss : mmss;
+};
+
+function renderCoaches() {
+  if ($('coaches-view').hidden) return;
+  const g = state.coachGuide || { topics: [] };
+  const tabs = [...g.topics.map((t) => ({ id: t.id, title: t.title, n: t.lessons.length })), { id: 'coaches', title: 'Who', n: g.coaches?.length || 0 }];
+  if (!tabs.some((t) => t.id === coachUi.tab)) coachUi.tab = tabs[0].id;
+  const bar = $('cg-tabs');
+  bar.innerHTML = '';
+  for (const t of tabs) {
+    const b = document.createElement('button');
+    b.innerHTML = '<span></span> <span class="fx-count"></span>';
+    b.firstChild.textContent = t.title;
+    b.lastChild.textContent = t.n;
+    b.classList.toggle('active', t.id === coachUi.tab);
+    b.onclick = () => { coachUi.tab = t.id; coachUi.open = coachUi.playing = null; renderCoaches(); };
+    bar.appendChild(b);
+  }
+  const rows = $('cg-rows');
+  rows.innerHTML = '';
+  if (coachUi.tab === 'coaches') {
+    $('cg-intro').textContent = 'The coaches and players these lessons come from. Open a channel to see more of their videos.';
+    for (const c of g.coaches || []) {
+      const card = document.createElement('div');
+      card.className = 'cg-coach';
+      card.innerHTML = '<a target="_blank" rel="noopener"></a><p></p><span class="cg-count"></span>';
+      card.firstChild.href = c.url;
+      card.firstChild.textContent = c.name;
+      card.children[1].textContent = c.who;
+      const n = g.topics.flatMap((t) => t.lessons).filter((l) => l.sources.some((s) => g.videos[s.video]?.channel === c.channel)).length;
+      card.lastChild.textContent = n + (n === 1 ? ' lesson' : ' lessons');
+      rows.appendChild(card);
+    }
+    return;
+  }
+  const topic = g.topics.find((t) => t.id === coachUi.tab);
+  $('cg-intro').textContent = topic.intro || '';
+  topic.lessons.forEach((l, i) => {
+    const open = coachUi.open === l.id;
+    rows.appendChild(fxRow('cg-lesson', i + 1, l.title, l.sources.length, open, () => {
+      coachUi.open = open ? null : l.id;
+      coachUi.playing = null;
+      renderCoaches();
+    }, () => coachLesson(g, l)));
+  });
+}
+
+function coachLesson(g, l) {
+  const box = document.createElement('div');
+  box.className = 'cg-detail';
+  const para = (cls, text) => {
+    const p = document.createElement('p');
+    p.className = cls;
+    p.textContent = text;
+    box.appendChild(p);
+  };
+  para('cg-why', l.why);
+  if (l.lookFor?.length) {
+    const h = document.createElement('h3');
+    h.textContent = 'Look out for';
+    box.appendChild(h);
+    const ul = document.createElement('ul');
+    for (const x of l.lookFor) ul.appendChild(Object.assign(document.createElement('li'), { textContent: x }));
+    box.appendChild(ul);
+  }
+  if (l.short) para('cg-short', 'For a Short: ' + l.short);
+  const h = document.createElement('h3');
+  h.textContent = 'Watch the coach say it';
+  box.appendChild(h);
+  l.sources.forEach((s, i) => {
+    const v = g.videos[s.video] || {};
+    const key = l.id + ':' + i;
+    const src = document.createElement('div');
+    src.className = 'cg-src';
+    src.classList.toggle('playing', coachUi.playing === key);
+    src.innerHTML = '<button class="cg-play"></button><div><div class="cg-src-head"><b></b> <span></span> <a target="_blank" rel="noopener" title="Open on YouTube">YouTube</a></div><q></q><div class="cg-note"></div></div>';
+    src.querySelector('.cg-play').textContent = (coachUi.playing === key ? '■ ' : '▶ ') + ytClock(s.start);
+    src.querySelector('.cg-play').onclick = () => { coachUi.playing = coachUi.playing === key ? null : key; renderCoaches(); };
+    src.querySelector('b').textContent = v.channel || '';
+    src.querySelector('span').textContent = v.title || s.video;
+    src.querySelector('a').href = `https://youtu.be/${s.video}?t=${Math.floor(s.start)}`;
+    src.querySelector('q').textContent = s.quote || '';
+    src.querySelector('.cg-note').textContent = s.note || '';
+    if (coachUi.playing === key) {
+      const f = document.createElement('iframe');
+      f.src = `https://www.youtube-nocookie.com/embed/${s.video}?start=${Math.floor(s.start)}${s.end ? '&end=' + Math.ceil(s.end) : ''}&autoplay=1&rel=0`;
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      src.appendChild(f);
+    }
+    box.appendChild(src);
+  });
+  return box;
+}
+
 function renderDrills() {
   if ($('drills-view').hidden) return;
   const sub = drillUi.tab === 'subconscious';
@@ -7426,9 +7530,9 @@ function addMapDrawing(idea, at = idea.items.length) {
 const vodNavButton = () => document.querySelector('#view-nav [data-view="vod"]');
 
 async function setView(view) {
-  if (!['drills', 'maps', 'matches', 'shorts', 'questions', 'predictions', 'stations', 'vod'].includes(view)
+  if (!['drills', 'coaches', 'maps', 'matches', 'shorts', 'questions', 'predictions', 'stations', 'vod'].includes(view)
     || (['vod', 'stations', 'questions', 'predictions'].includes(view) && vodNavButton().hidden)
-    || (['questions', 'predictions'].includes(view) && hosted())) view = 'maps';
+    || (['questions', 'predictions', 'coaches'].includes(view) && hosted())) view = 'maps';
   state.page = view;
   if (view !== 'shorts') {
     spStop();
@@ -7437,11 +7541,13 @@ async function setView(view) {
   localStorage.setItem('view', view);
   for (const b of document.querySelectorAll('#view-nav [data-view]')) b.classList.toggle('active', b.dataset.view === view);
   document.body.dataset.view = view;
-  $('stage').hidden = ['drills', 'matches', 'shorts'].includes(view);
+  $('stage').hidden = ['drills', 'coaches', 'matches', 'shorts'].includes(view);
   $('drills-view').hidden = view !== 'drills';
+  $('coaches-view').hidden = view !== 'coaches';
   $('matches-view').hidden = view !== 'matches';
   $('shorts-view').hidden = view !== 'shorts';
   if (view === 'drills') renderDrills();
+  if (view === 'coaches') renderCoaches();
   if (view === 'matches') renderMatches();
   if (view === 'shorts') renderShorts();
   // Stations: the same player, with the selected station's Defends in place of the VOD's timestamps;
@@ -8519,6 +8625,8 @@ async function init() {
   state.drills = drills;
   if (!hosted()) state.questions = await getJson('api/questions').catch(() => ({ version: 1, questions: [] }));
   if (!hosted()) state.shortNotes = await getJson('api/short-notes').catch(() => ({ version: 1, notes: [] }));
+  if (!hosted()) state.coachGuide = await getJson('api/coach-guide').catch(() => null);
+  $('coaches-nav').hidden = hosted() || !state.coachGuide?.topics?.length;
   $('questions-nav').hidden = hosted();
   $('predictions-nav').hidden = hosted();
   if (!hosted()) startServerSync();

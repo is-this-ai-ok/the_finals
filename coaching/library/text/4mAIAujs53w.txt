@@ -1,0 +1,1150 @@
+# How to Macro Like a Pro - TGM Cycle 1 Top 16 - THE FINALS
+# channel: Appoh | uploaded 20260604 | 29:42 | https://youtu.be/4mAIAujs53w
+
+[0:00] The cycle one top 16 just concluded for the NA, you know, AMER region, and I felt it would be a very good time to discuss macro and specifically looking at cashout macro and in pro play, I feel like this is a little bit more relevant, along with kind of explaining our journey through the top 16 here.
+[0:20] So one of the things that I noticed a lot throughout this, since this was a very long tournament for some people, either you got to go through relatively quickly, and after each sort of round within this tournament, one team would qualify.
+[0:34] So there is eight spots out of the 16 teams, and basically you would play essentially a round of ranked cashout, and then if you won that, you know, quote unquote ranked cashout, then you would qualify, and it kind of kept going round by round by round,
+[0:48] and there was a losers bracket, and there were also some other 3v3 games and other sort of elimination rounds and stuff like that to determine people who would sort of end up in or out of the ranked sort of like winners bracket.
+[1:01] And going into this, your seeding kind of mattered a lot. So if you were top eight, you were the winners bracket, and then if you were bottom eight, then you were losers bracket.
+[1:10] And one thing I noticed in the chat, and in the discussion around this formatting was a lot of people were complaining about griefing, and how, you know, they continuously got griefed, or certain teams were continuously getting griefed.
+[1:23] And watching it back, I realized, yeah, there was not really a lot of griefing.
+[1:29] In fact, a lot of teams that were quote unquote getting griefed often just lost their 3v3s, or they just weren't winning enough cashouts, and that was kind of it.
+[1:38] And typically by the end, if you're not in that, you know, number one spot or a really high secured spot, then you're probably going to get quote unquote griefed because the people that are winning are obviously going to want an easier matchup the next game.
+[1:53] So I guess, yeah, you can call it griefing, but realistically, you can only really get griefed if you are losing a lot throughout the match, and that just happens to be what happened.
+[2:04] Ultimately, every team wants to be in the top two, so there's not going to be a lot of people that are just full on inting and trying to grief your game, because, you know, they could potentially grief their own.
+[2:16] And I feel like looking at my team, AGB, and looking at what we did, and the decisions that we made, I feel like could be very informative to a lot of people here, since obviously this followed a more ranked format, then you guys probably are going to learn a lot about, you know, how to play this game and the macro of it.
+[2:32] And I know a lot of pros typically spend a lot of their time in 3v3 scrims, and not really too much time in either ranked or in 12-man scrims, which means that maybe they don't fully understand the macro as well.
+[2:43] So there's going to be a lot of information here for everybody.
+[2:46] Now, this doesn't mean by any stretch of the imagination that, you know, we're the best team, or we know exactly what we're doing in every single situation, but I do think we had a pretty good run, and I think for the most part we have a pretty strong understanding of how the game goes and how the macro goes.
+[3:02] And I feel like I can kind of highlight some of the decisions that we made that really led to some of the victories or some of the strong showings that we had in some of these games.
+[3:10] And the first concept I want to kind of talk about is going for 3v3s versus third parties.
+[3:16] Our team basically highly, highly values just going for 3v3s over third parties.
+[3:23] We often will never go for a third party.
+[3:26] We will almost always just simply leave if there is a third party showing up.
+[3:31] We refuse to kind of like take those fights unless there is no other chance.
+[3:34] If we are completely locked in or there's just no other way around it, like we have to go for a third party or we have to deal with that situation, we will.
+[3:43] But you're going to see throughout some of these games that when we notice that there is a third party, when there's multiple teams, we simply leave.
+[3:49] Because the way that I see it is that it is a statistical disadvantage to ever go for a third party.
+[3:55] And oftentimes you're screwing yourself and other people over by doing it.
+[3:59] And it kind of does depend on the situation.
+[4:02] Obviously, there's going to be some times like at the end when you have no points at all and you need to have it doubled.
+[4:07] You're going to have to deal with like a third party or a fourth party.
+[4:10] That's kind of the gamble that you go into.
+[4:12] But throughout the entire game for first box, second box, these are really important moments for us to know that, you know, statistically, if we take a 50-50 versus another team.
+[4:23] So, you know, just three V3s, then, you know, a 50-50 is a much better odd than having three teams, which at face value seems like a 33% chance.
+[4:35] But realistically, it's lower than that because, one, the person who owns the cashout has Defender coin, so they get a little bit more of an advantage.
+[4:44] And not only that, but if you are the one team that is alone on the other side of the map, so if three teams are fighting over one cashout and you are alone on one side of the map on your own cashout,
+[4:54] it's actually the right decision to send somebody over to the other cashout.
+[5:00] Now, the reasons we do this is, one, we have Defender coin, so if we do die on the other side of the map,
+[5:04] we can coin back to our teammates pretty quickly, and two, we need points.
+[5:09] You get points for killing, and sometimes you have a little bit of control.
+[5:13] So if you go over there and you see that the first seed is in a third-party situation,
+[5:17] maybe you just go over there and just start shooting at the first-place team in order to have them die,
+[5:22] so that after that cashout, somebody else steals it, the money is a little bit more even, or it can push your lead a little bit further.
+[5:29] This is what me and my team refer to as leeching.
+[5:32] So if we're going to get ignored, we're going to go and leech off the other side of the map.
+[5:35] So this means that if you are the person to initiate a third-party, you're basically giving one team on the other side of the map a completely free run,
+[5:43] and you are giving yourself an extremely low statistical advantage.
+[5:47] And like I said, there's a very good chance that the team on the opposite side of the map is going to come over,
+[5:51] so it really isn't a one-in-three chance.
+[5:54] The defender typically has a little bit more points, and the other team coming over also lowers your chances,
+[5:59] so this is more like a 25% chance, which is why people tend to really hate third parties.
+[6:05] So I often always just completely ignore them, and my team does the same.
+[6:09] Even if we own a cashout, if we get third parties, there is sometimes a world where we'll just simply leave and go to the other point,
+[6:17] even if we have a little bit of control, because we know the odds are just not really in our favor.
+[6:22] Even if we have the defender coin and own the cashout, you're still kind of like screwing yourself over a little bit,
+[6:28] especially if you're in first or second place, and the other first or second place is on the other side of the map.
+[6:33] They're definitely going to want to come and leech off of you and come and kill you to try and, you know,
+[6:37] lower your odds of winning that cashout.
+[6:40] So this is what a lot of the macro is around cashout, and I feel like a lot of teams,
+[6:45] they either will go for third parties because they think they have a bit of an advantage,
+[6:49] you know, especially if you're pushing two teams that are fighting, maybe you can clean them up.
+[6:53] But the times when that happens is really rare, especially in pro play or the higher elo that you go,
+[6:58] because people are going to be much more cautious of third parties,
+[7:01] they're going to be a lot more aware of them,
+[7:03] which means that they're probably just going to back out, and you're not going to get that very easy sweep.
+[7:07] Another thing is a lot of people will fully commit to a third party situation.
+[7:11] So if another team rolls up and you're fighting a cashout, they'll just stay fighting,
+[7:15] and then you get into this long stalemate where the person defending
+[7:18] gets a very easy cashout.
+[7:20] For us, we'll just simply leave.
+[7:22] And even though we are a slow team, you know, across the board,
+[7:25] since we don't have like dash or zip lines or jump pads,
+[7:28] we don't care.
+[7:29] We'll take the walk and we'll go to the other side of the map
+[7:31] in order to get a better statistical advantage.
+[7:34] And you're going to see that happen a couple times throughout these games,
+[7:38] especially the Fang Y map.
+[7:39] And it kind of leads to some of the confusion that I've seen
+[7:41] where people will just claim that, you know,
+[7:44] they're getting griefed or teams are getting griefed
+[7:46] when realistically they're just playing the macro poorly.
+[7:49] But I get it.
+[7:49] We've all had those instances.
+[7:51] I know our team has not really always had the best showing in cashout games.
+[7:54] We've had some pretty rough days,
+[7:56] but I'd say this was one of the days we did quite good.
+[7:58] And I also want to let you guys listen in
+[8:00] to some of the moments where we do make some of those calls.
+[8:02] But let's finish our first map here on Fortune Stadium.
+[8:06] I'll let you watch this moment.
+[8:07] Let's look at 500.
+[8:12] On the, on the...
+[8:13] Light dead, light dead!
+[8:17] Medium, medium two bars, medium two bars!
+[8:20] He dropped down, he dropped down all the way.
+[8:22] That's okay, just go back to setup.
+[8:23] Just go back to setup.
+[8:25] Relax, relax.
+[8:26] There's not a lot of time left.
+[8:27] They got a plane.
+[8:28] So you can see, another thing that I want to point out
+[8:32] is that we don't have much downtime as a team.
+[8:35] Once we get our cashout secured,
+[8:38] we just instantly start going for defensive setups.
+[8:40] I even asked Akazo to build me a little goo wall,
+[8:44] little platform here on the side of the wall
+[8:46] so that I could defend from an unexpected spot.
+[8:49] I even opened up the wall so that it could peek through
+[8:51] and find different angles.
+[8:53] And we ended up catching them off guard.
+[8:55] They pushed.
+[8:56] They didn't really know where we were at first.
+[8:58] We got a few free picks
+[8:59] and then they had to run away.
+[9:01] So a lot of this is just understanding,
+[9:03] you know, not to waste a lot of time.
+[9:05] We just instantly are on the macro.
+[9:07] We're instantly on the defensive setups
+[9:10] and we're constantly making the best decisions
+[9:13] that we can can at the moment.
+[9:14] And we end up securing our top two spot by doing so.
+[9:19] So as you can see,
+[9:19] we are currently at the most cash out at the moment
+[9:24] and there's only one cash out left.
+[9:25] So as long as we don't wipe,
+[9:27] we're pretty much just fully secured
+[9:28] to go into the next round.
+[9:30] And a lot of this is purely just us winning our 3v3s
+[9:34] or winning our cash outs.
+[9:36] We didn't really rely on any third parties
+[9:38] or any doubling boxes throughout it.
+[9:39] We just secured our top spot.
+[9:41] And then from there,
+[9:42] we can securely win the rest of the game.
+[9:44] And we had a really good tempo
+[9:46] kind of going throughout this whole game.
+[9:47] Keep in mind,
+[9:48] this lobby is in the winner's bracket.
+[9:50] So there is Nightmare,
+[9:51] No Hours,
+[9:52] and Pulsar.
+[9:53] Some of the hardest teams to go up against.
+[9:55] It is an extremely stacked lobby.
+[9:58] And this is just one round of the winner's bracket.
+[10:00] The next game is going to be
+[10:02] the winners of the winner's bracket.
+[10:05] You know,
+[10:05] like a ranked tournament would be.
+[10:07] It's the same as us.
+[10:08] So there's,
+[10:09] you know,
+[10:09] top eight teams
+[10:10] and the top two
+[10:11] from both of these cash out games
+[10:14] are now going to be going
+[10:15] into another cash out,
+[10:16] which is going to be Fang Wai.
+[10:17] And you're going to get to see that
+[10:18] right now.
+[10:21] And here is a good example
+[10:22] on this map
+[10:23] of how we control
+[10:25] the tempo of the game,
+[10:27] how we avoid third parties,
+[10:29] how we always try to look
+[10:31] for statistical advantages.
+[10:33] Even right off the bat,
+[10:34] our first call is to go for two.
+[10:36] We're going to look for
+[10:37] our 50-50 fight,
+[10:38] you know,
+[10:38] facing one other team
+[10:40] versus a lot of other ones.
+[10:41] And we often look for
+[10:42] high ground early on,
+[10:43] but we usually will kind of
+[10:45] dip into the buildings,
+[10:46] especially when we see
+[10:47] that the jump pad hits,
+[10:48] we instantly try and drop
+[10:50] to lower ground
+[10:50] and start setting up some mines,
+[10:52] some defensive locations
+[10:53] so that we can kind of
+[10:54] work the building
+[10:55] to our own.
+[10:57] Unfortunately,
+[10:57] I accidentally grab a plant
+[10:59] instead of my heal ball
+[11:00] and that leads to me
+[11:02] kind of trying to double back
+[11:03] and I get caught out.
+[11:05] But luckily,
+[11:06] my team is still alive,
+[11:08] so you get to see
+[11:08] the rest of this fight.
+[11:10] Get one, get one.
+[11:11] Nice, nice, nice, nice.
+[11:13] We can leave,
+[11:13] we can leave.
+[11:13] It's just light,
+[11:14] it's light,
+[11:14] it's left, it's left.
+[11:15] Light tag with the...
+[11:16] He's one bar,
+[11:17] like a sliver, bro.
+[11:18] I'm going to go tap,
+[11:18] I'm going to go tap.
+[11:19] Sorry, I'm going to plug.
+[11:20] Okay, yeah, good blow.
+[11:21] Because it's going to...
+[11:22] I don't want it to be staggered.
+[11:22] Let's go B, let's go B.
+[11:24] Alright, he gave me
+[11:25] to the roof, by the way.
+[11:27] Did he know?
+[11:28] And here's an example
+[11:29] of us trying to get
+[11:30] some good tempo.
+[11:31] So instead of fully
+[11:32] committing to this fight
+[11:33] or keeping one person
+[11:34] back to hold bodies,
+[11:35] we just completely leave
+[11:36] and we go and set up
+[11:38] our defenses on the objective.
+[11:40] We're very objective-oriented
+[11:41] and obviously objective is king.
+[11:43] We really don't want this
+[11:44] to be staggered out
+[11:45] for a very long time.
+[11:46] If we waited
+[11:47] a massive amount of time
+[11:50] trying to hunt this light,
+[11:51] not going for the plug,
+[11:52] waiting forever,
+[11:53] there's a good chance
+[11:53] there's the other team
+[11:55] on the other side of the map.
+[11:56] If they die,
+[11:57] they can respawn near us
+[11:58] and then we'd end up
+[11:59] in a third-party situation.
+[12:01] Or if we drag it on long enough,
+[12:02] then they can respawn themselves
+[12:04] and then end up
+[12:05] fighting us again.
+[12:06] And on the other side of the map,
+[12:08] you're going to see
+[12:08] that they've already
+[12:09] plugged the cash out.
+[12:10] So if we wait,
+[12:11] you know,
+[12:11] where it's almost halfway finished
+[12:13] by the time we plug it,
+[12:14] then there's a good chance
+[12:15] that after that cash out finishes
+[12:17] or once they've realized
+[12:18] that there's not enough time,
+[12:19] they're going to come over
+[12:20] to our objective
+[12:21] and again,
+[12:22] we're going to end up
+[12:22] in a third-party
+[12:23] or even a fourth-party situation,
+[12:26] which is obviously
+[12:26] bad statistics.
+[12:28] So that's why we try
+[12:29] to make sure our tempo
+[12:30] is on pace
+[12:31] with the other side of the map
+[12:32] and we try to keep everything
+[12:33] to a 50-50.
+[12:35] Again,
+[12:35] just always pointing the odds.
+[12:37] So I'll let you guys
+[12:37] watch the rest of this fight as well.
+[12:39] I've seen in this building,
+[12:39] but I think he moved over
+[12:40] to the B building.
+[12:41] I'm soldering me,
+[12:42] soldering me,
+[12:42] soldering me.
+[12:44] All three, all three,
+[12:44] all three.
+[12:45] Pops it.
+[12:47] Get me to the bridge,
+[12:49] get me to the bridge.
+[12:51] And another little bonus note there
+[12:53] with the healing ball.
+[12:54] I actually picked up
+[12:54] my healing ball
+[12:55] and made sure
+[12:56] to not place it down again
+[12:57] because I knew
+[12:58] they were pushing that building.
+[12:59] I had the goo for cover.
+[13:00] So basically,
+[13:01] I just didn't want
+[13:02] the healing emitter
+[13:02] to make any noise
+[13:03] or any, you know,
+[13:05] visual light up
+[13:06] so that he didn't know
+[13:07] where I was hiding.
+[13:08] And that way,
+[13:09] we were able to kind of,
+[13:10] you know,
+[13:10] trick him into coming over
+[13:12] towards that direction
+[13:13] and we got the kill.
+[13:14] Bottom floor,
+[13:15] bottom floor.
+[13:15] He's outside on north.
+[13:19] Now, here is the moment
+[13:20] where we realize
+[13:20] we're getting third party.
+[13:22] If we get defense,
+[13:23] it is.
+[13:24] Yeah, I'm not,
+[13:25] I don't,
+[13:25] I think they're here.
+[13:27] NV's here, NV's here.
+[13:28] Back up, back up, back up.
+[13:30] Behind us, behind us.
+[13:32] People spawned on sea.
+[13:33] Wait, we have two teams here then.
+[13:34] Can we just get out of here?
+[13:37] I think we get out of here.
+[13:38] Okay, yeah,
+[13:38] they're right.
+[13:39] Is NV staying?
+[13:40] Yeah, yeah, NV's staying.
+[13:41] I'm, I'm dead.
+[13:42] They jumped,
+[13:43] they jumped at it on me.
+[13:44] Just, just,
+[13:44] I can coin, I can coin.
+[13:46] So you can see,
+[13:47] even in my kill feed,
+[13:48] I have both red and pink in there.
+[13:50] So you can see my team instantly,
+[13:52] without a moment's notice,
+[13:54] we are already flipping over
+[13:55] to the other side of the map
+[13:56] so that we can take our 3v3s.
+[14:00] Again,
+[14:00] both these teams had a decision to make.
+[14:02] They could have went for the third party.
+[14:04] They could avoid the third party.
+[14:05] They went for a third party situation
+[14:07] and they committed to it.
+[14:09] Whereas we just instantly dipped
+[14:11] so that we could play
+[14:12] our statistical odds
+[14:13] a little bit better.
+[14:15] And you can see here,
+[14:16] NV ends up dying
+[14:17] on the other side of the map,
+[14:19] which puts us
+[14:20] at a pretty good spot here.
+[14:22] If we had stayed
+[14:22] and we had died
+[14:23] or, you know,
+[14:24] we had a really long stalemate,
+[14:26] this might not have been
+[14:27] too good for us.
+[14:29] But we knew that
+[14:29] we could just kind of work
+[14:31] our 50-50s
+[14:31] and now we have to be
+[14:32] a little bit cautious
+[14:33] of NV respawning
+[14:34] and potentially going
+[14:36] for a third party here.
+[14:37] but odds are
+[14:38] they're going to spawn
+[14:38] on the other side of the map
+[14:39] since we already
+[14:40] occupy this side of the map.
+[14:42] So we're not too concerned
+[14:43] about it.
+[14:44] And we get the two picks
+[14:45] and we instantly
+[14:45] start going for a flip.
+[14:49] All right,
+[14:49] we need to go back in.
+[14:50] He's in the window.
+[14:51] He's in the window.
+[14:52] I'm going for steel.
+[14:57] He was like third floor.
+[15:00] He can see it through
+[15:00] to the left.
+[15:01] He went to heavy body.
+[15:02] He went to heavy body.
+[15:04] I think we need to
+[15:06] potentially get aggro
+[15:07] on them.
+[15:09] No?
+[15:09] Okay.
+[15:09] Okay.
+[15:10] You're reaching.
+[15:11] You're reaching.
+[15:11] They're all up.
+[15:12] I like one.
+[15:12] I like one.
+[15:12] Hold up.
+[15:13] You probably respond
+[15:14] on the construction side.
+[15:19] I'm the street here, guys.
+[15:21] I can't see you.
+[15:22] I don't have an angle inside.
+[15:24] I made a hole in here
+[15:25] so you can go
+[15:26] floor over.
+[15:28] Don't make any noise.
+[15:30] He just broke floor above it.
+[15:31] He just broke floor above it.
+[15:32] I'm going to stunner you guys.
+[15:34] He's in the room.
+[15:35] He's in the room.
+[15:35] Medium.
+[15:39] Back up.
+[15:39] Back up.
+[15:40] Back up.
+[15:40] Back up.
+[15:40] Back up.
+[15:40] Back up.
+[15:41] Back up.
+[15:41] Back up.
+[15:42] I got him in here.
+[15:42] I got him in here.
+[15:42] I got him in here.
+[15:43] Heavy Sam.
+[15:44] Heavy Sam.
+[15:44] First floor.
+[15:45] Medium one.
+[15:45] Dreambed.
+[15:45] One more.
+[15:46] Nice.
+[15:46] Nice.
+[15:46] Nice.
+[15:46] Heavy.
+[15:47] You can get the 3k.
+[15:48] 3k.
+[15:49] Where is he?
+[15:50] He's first floor.
+[15:52] He's wanted me.
+[15:53] He's wanted me.
+[15:53] Nice.
+[15:54] You got res.
+[15:54] I don't know if the plug fully is.
+[15:56] I mean just go 6 here maybe?
+[15:57] Yeah.
+[15:57] I think we go 6.
+[15:59] So here's another macro decision
+[16:00] that we make is
+[16:01] instead of going for 5
+[16:02] which opened up first
+[16:03] we decide to go for 6.
+[16:04] This is usually a decision
+[16:05] we make near the end
+[16:07] because obviously
+[16:07] there's a little bit
+[16:08] less time to plug 6
+[16:10] than 5
+[16:11] since 5 responds quickly.
+[16:12] And if we're first place
+[16:13] that means that we have
+[16:14] a little bit more control
+[16:15] over what we do
+[16:16] whether it be
+[16:17] you know
+[16:17] not tapping it
+[16:19] or plugging it
+[16:20] or whatever
+[16:20] we find it makes it
+[16:22] a little bit easier
+[16:23] and often times
+[16:24] most teams just
+[16:25] instantly hop over
+[16:26] to 5
+[16:26] like right as they see it
+[16:28] they go for it.
+[16:29] In this instance
+[16:29] we thought
+[16:30] hey it might be a lot easier
+[16:32] to just go for 6
+[16:33] instead of 5
+[16:34] because we assumed
+[16:35] that there would be
+[16:36] two teams over
+[16:37] on the other side
+[16:38] of the map
+[16:38] and we would just
+[16:39] get our 3v3 here
+[16:40] but that doesn't
+[16:41] really happen
+[16:41] and you'll get to see
+[16:42] our call
+[16:43] soon after.
+[16:45] Killed Gremlin!
+[16:47] Bubba's on me reviving!
+[16:48] Unie's on me reviving!
+[16:49] In the corner!
+[16:49] Both of them are there!
+[16:50] Both of them are there!
+[16:51] I don't think we can stop the...
+[16:53] All three!
+[16:53] All three!
+[16:53] All three!
+[16:53] Just run away!
+[16:54] Just run away!
+[16:54] Just run away!
+[16:55] I got one more coin!
+[16:58] Just keep our money!
+[17:00] We can defend it for orange!
+[17:01] We can defend it for orange!
+[17:04] Okay!
+[17:04] Go orange!
+[17:04] Go orange!
+[17:04] Yeah!
+[17:05] Go away!
+[17:05] Go away!
+[17:07] Alright!
+[17:07] Defend it for orange!
+[17:10] And here's another macro
+[17:11] call that I think a lot
+[17:12] of people either
+[17:13] completely overlook
+[17:14] even is an option
+[17:15] or you know
+[17:16] they might think
+[17:17] that we're teaming
+[17:18] or griefing
+[17:19] or whatever here
+[17:20] but realistically
+[17:21] when we look
+[17:21] at the currency values
+[17:23] at the moment
+[17:23] if orange
+[17:24] secures this box
+[17:26] then we are guaranteed
+[17:27] to qualify through.
+[17:29] The only lose condition
+[17:30] that we have here
+[17:31] is if pink
+[17:33] and red
+[17:33] both get a box
+[17:35] so if orange
+[17:36] gets one
+[17:36] or if we get one
+[17:37] we're completely secure
+[17:39] so that is the call
+[17:40] is to basically
+[17:41] just secure orange
+[17:42] because if they're here
+[17:43] as well
+[17:44] then it would be
+[17:44] six people defending
+[17:45] and then that means
+[17:46] that the other two teams
+[17:47] can fight their 3v3
+[17:48] on the other side
+[17:49] of the map.
+[17:49] Unfortunately
+[17:50] Envy makes the wrong call
+[17:51] to come over here
+[17:52] to try and steal that
+[17:53] when initially
+[17:54] they actually did plug
+[17:56] on the other side
+[17:56] of the map
+[17:56] they had control of it
+[17:58] but they decided
+[17:59] to leave their 50-50
+[18:00] and come over here
+[18:02] to try and get
+[18:03] the cash out here
+[18:04] assuming that
+[18:05] you know
+[18:05] orange
+[18:06] on paper
+[18:07] needed both
+[18:08] so they would
+[18:08] probably be leaving
+[18:09] to go to the other box
+[18:10] so maybe they're
+[18:10] trying to avoid
+[18:11] the third party
+[18:12] but you know
+[18:13] we're also here
+[18:14] trying to defend it
+[18:14] because we just
+[18:15] want to qualify.
+[18:17] So yeah
+[18:17] this wasn't really
+[18:18] a grief situation
+[18:19] which some people
+[18:19] called it as that
+[18:20] this was just us
+[18:21] securing our victory
+[18:23] and that is exactly
+[18:24] what we did.
+[18:24] And here we are
+[18:46] in the final round
+[18:46] and a lot of things
+[18:48] around macro
+[18:48] in final round
+[18:49] is definitely
+[18:50] around tempo control
+[18:51] and basically
+[18:53] just trying
+[18:53] to always be
+[18:54] at an advantage
+[18:55] which often means
+[18:57] being on the defensive.
+[18:58] Even if you are
+[18:59] an aggressive team
+[19:00] it's often better
+[19:00] to just be on
+[19:01] some sort of
+[19:02] defensive position
+[19:03] where you can be
+[19:04] on high ground
+[19:05] where you can be
+[19:05] near your c4s
+[19:07] you can be
+[19:08] near your cash out
+[19:09] whatever it may be
+[19:10] that's kind of
+[19:11] what you want to
+[19:11] look for
+[19:12] since you don't
+[19:12] have to worry
+[19:13] about third parties
+[19:13] the macro
+[19:14] isn't as important
+[19:15] around you know
+[19:16] avoiding certain fights
+[19:19] you're always going
+[19:19] to have to take
+[19:20] your 3v3s here
+[19:20] so for us
+[19:22] we just try to
+[19:22] wait for those
+[19:23] moments that are
+[19:23] really really
+[19:24] advantageous for us
+[19:25] and we'll kite
+[19:26] until we get
+[19:26] to a situation
+[19:28] that's advantageous
+[19:29] to us
+[19:29] and sometimes
+[19:30] we'll just brawl out
+[19:31] whether we win
+[19:31] or lose
+[19:32] you know
+[19:32] sometimes that happens
+[19:33] but that's kind
+[19:34] of the goal here
+[19:35] is to just try
+[19:36] and wait for those
+[19:36] good opportunities
+[19:37] where we can
+[19:37] actually take
+[19:38] a good fight
+[19:39] so obviously
+[19:40] if we are to
+[19:40] push down towards
+[19:41] one at the moment
+[19:42] we will put
+[19:43] whoever goes
+[19:44] to tap it
+[19:45] at a pretty bad
+[19:46] spot
+[19:46] unless they push up
+[19:48] and give us that
+[19:48] space
+[19:49] we typically are just
+[19:50] going to wait
+[19:50] until we get
+[19:51] one of them
+[19:51] low enough
+[19:52] that we can
+[19:53] kind of go
+[19:53] for the tap
+[19:54] and then get
+[19:54] back to our
+[19:55] safety
+[19:56] because yeah
+[19:56] you don't want
+[19:57] to jump down
+[19:57] and instantly
+[19:58] get picked off
+[19:59] so yeah
+[19:59] after we did
+[20:00] some damage
+[20:00] they backed
+[20:01] off a little bit
+[20:01] that's when
+[20:02] KD went for the tap
+[20:03] right here
+[20:04] they're posturing
+[20:10] towards that
+[20:11] we need to
+[20:11] move towards us
+[20:13] move one
+[20:14] one one one
+[20:14] they walked
+[20:16] into mine
+[20:16] they walked
+[20:17] into mine
+[20:17] let's just go
+[20:18] let's just go
+[20:19] I got you
+[20:22] covered
+[20:22] go go
+[20:22] I'm running
+[20:23] so as a team
+[20:25] we waste
+[20:25] no time
+[20:26] after we get
+[20:26] a pick
+[20:27] to just simply
+[20:28] go and get
+[20:29] some defenses
+[20:30] set up
+[20:30] so we instantly
+[20:31] leave
+[20:32] we start running
+[20:33] towards the objective
+[20:34] so that we can
+[20:34] plug it
+[20:35] and defend it
+[20:36] this is obviously
+[20:37] a very important
+[20:38] aspect of tempo
+[20:40] control
+[20:41] I think a lot
+[20:42] of people
+[20:42] overlook this
+[20:43] and they'll just
+[20:43] kind of
+[20:44] continuously fight
+[20:45] until that fight
+[20:46] is over
+[20:46] and then you know
+[20:47] whoever wins that
+[20:48] will go for it
+[20:49] but we don't really
+[20:50] care too much
+[20:51] about that
+[20:51] realistically
+[20:53] if we were to
+[20:53] turn around
+[20:54] and push back
+[20:54] by the time
+[20:55] we get there
+[20:56] they'd be all up
+[20:56] so we'd be in
+[20:57] another stalemate
+[20:58] but we had the
+[20:59] advantage
+[20:59] where we can
+[21:00] you know
+[21:01] instantly push
+[21:02] towards the
+[21:03] objective
+[21:03] get it plugged
+[21:04] and then start
+[21:04] setting up our
+[21:05] defenses
+[21:05] and now we have
+[21:07] a really good
+[21:08] advantage
+[21:08] for our next
+[21:09] 3v3
+[21:09] and here we're
+[21:10] going to be
+[21:11] talking about
+[21:11] kiting
+[21:12] so I'm going
+[21:13] to let you guys
+[21:13] listen in to
+[21:14] what I'm saying
+[21:15] so that you guys
+[21:15] can see how
+[21:16] kiting works
+[21:17] on a defensive
+[21:18] position
+[21:19] there's a light
+[21:22] right here
+[21:22] he's on the right
+[21:24] top right
+[21:25] top right
+[21:25] maybe we walk
+[21:26] to the other
+[21:26] side
+[21:26] walk to west
+[21:27] side
+[21:27] walk to west
+[21:27] side
+[21:28] okay
+[21:28] light's right
+[21:29] here
+[21:29] he's on the
+[21:30] right side
+[21:30] I'm going to
+[21:30] run out of cloak
+[21:31] see if I can
+[21:31] get a pick
+[21:32] on this guy
+[21:32] I can though
+[21:34] no
+[21:34] yeah
+[21:38] breaking holes
+[21:39] just breaking
+[21:39] I'm slandering
+[21:48] light dead
+[21:50] light dead
+[21:50] nice
+[21:51] coming coming
+[21:52] Joe hit once
+[21:53] he's going over here
+[21:55] you grab body
+[21:56] you grab body
+[22:10] you grab body
+[22:10] yeah
+[22:11] I don't think
+[22:13] I can stop it
+[22:14] I got it
+[22:18] good job
+[22:19] that's our box
+[22:20] so you can see
+[22:22] by making minimal noise
+[22:23] constantly being on the move
+[22:24] and moving around
+[22:25] and then you know
+[22:26] for me that I use mines
+[22:27] I set up mines in doorways
+[22:29] where I either expect them to run to
+[22:31] or I intend to kite to
+[22:33] and if they chase me
+[22:34] they will walk into it
+[22:35] and I'll get an advantage
+[22:36] you know
+[22:38] Udracone walk through the one doorway
+[22:40] I got a mine hit on him
+[22:42] so I instantly followed up
+[22:43] with a chaos shot
+[22:44] and that was the first one down
+[22:45] and then after that
+[22:46] I got Joe very low
+[22:48] but I postured myself
+[22:49] towards the right
+[22:50] so that way
+[22:51] whenever he ran away
+[22:52] he went into the left door
+[22:53] which had a mine
+[22:55] and then he took the damage
+[22:56] and died
+[22:57] and that's kind of
+[22:58] kiting in a nutshell
+[22:59] is basically just
+[22:59] you're constantly moving around
+[23:01] trying not to get spotted
+[23:02] sometimes you're gonna have to run
+[23:04] if they know where you are
+[23:05] but basically
+[23:06] you're just waiting
+[23:07] for the opportunities
+[23:07] for yourself to fight
+[23:09] versus standing still
+[23:10] and just getting caught out
+[23:11] and you know
+[23:12] dying whenever people push
+[23:14] this doesn't mean
+[23:14] that you always have to be on the move
+[23:16] this could be a reaction
+[23:17] where you know
+[23:18] once you know where they are
+[23:19] then you start moving
+[23:20] or once they've revealed
+[23:22] too many locations
+[23:23] that you were originally holding
+[23:24] you basically just move
+[23:26] to a position
+[23:26] that's a little bit easier
+[23:27] to go to
+[23:28] or you basically
+[23:29] just keep walking around slowly
+[23:30] as you know where they are
+[23:32] so if they're right above you
+[23:33] you just walk slowly
+[23:34] to the other side
+[23:35] you basically just make it
+[23:36] really unpredictable
+[23:37] for them to catch you out
+[23:38] and then once you have a moment
+[23:39] that you can flip
+[23:40] then you go for it
+[23:41] and here is where we got
+[23:42] a little bit de-synced
+[23:43] on our next cash out
+[23:44] so I'll let you guys listen
+[23:45] you walked into mine
+[23:46] spooze his half
+[23:46] right here
+[23:47] I'm on ulti height
+[23:49] I'm on ulti height
+[23:50] I got dropped
+[23:50] I'm on floor below you
+[23:52] he's on point
+[23:54] he's on point
+[23:55] oh my god
+[23:57] I stopped it
+[23:59] all three of them
+[24:03] so unfortunately
+[24:05] what happened there
+[24:05] was we ended up
+[24:06] getting a little bit
+[24:07] disconnected
+[24:07] and we were on
+[24:08] different locations
+[24:09] from each other
+[24:09] what I did wrong
+[24:10] was not called
+[24:11] that I was going to
+[24:12] go for the stall
+[24:12] if I said that
+[24:13] hey I can go for
+[24:14] the first stall
+[24:15] then they probably
+[24:15] could have played
+[24:16] their life a little bit
+[24:16] better and played
+[24:17] a little bit more
+[24:18] passive
+[24:18] but we kind of
+[24:19] all panicked
+[24:20] and we all tried
+[24:21] to go for the stall
+[24:21] basically at the same
+[24:22] time and we all
+[24:24] ended up dying for it
+[24:25] so just a little bit
+[24:26] of desync
+[24:26] and a little bit of nerves
+[24:28] obviously because
+[24:29] the winner of this game
+[24:31] is going to qualify
+[24:32] to the top 8
+[24:34] in the cycle 1
+[24:36] of the Grand Majors
+[24:37] which not only is it
+[24:39] that you qualify
+[24:40] but you actually qualify
+[24:41] as the number 1 seed
+[24:42] so this was a pretty
+[24:43] important game for us
+[24:45] another thing I want to
+[24:46] mention is when it
+[24:47] comes to defending
+[24:48] a cashout
+[24:49] often times depending
+[24:51] on how much time
+[24:52] that you have
+[24:52] you're going to
+[24:53] defend a little bit
+[24:54] differently
+[24:54] and you're going to
+[24:55] set up a little bit
+[24:56] differently
+[24:56] so if you don't
+[24:57] have a lot of time
+[24:57] then your defensive
+[24:58] setup should be
+[24:59] very quick and easy
+[25:00] and vice versa
+[25:01] if you have a lot
+[25:02] of time feel free
+[25:03] to get as complex
+[25:03] as you can
+[25:04] and make sure
+[25:05] that at least
+[25:05] one player is still
+[25:06] scouting and looking
+[25:07] around making sure
+[25:08] that they know
+[25:09] of their surroundings
+[25:10] and what's going on
+[25:11] and you guys are
+[25:13] going to get to see
+[25:14] the final cashout
+[25:16] here so I want to
+[25:18] let you guys listen
+[25:18] in because obviously
+[25:19] this was one of the
+[25:20] more important games
+[25:21] that we've ever
+[25:22] really had
+[25:22] in our career
+[25:23] since we are
+[25:24] definitely a newer
+[25:25] team to the pro
+[25:26] team versus some
+[25:26] of these other teams
+[25:27] so that way you guys
+[25:28] can see our genuine
+[25:29] reaction and the way
+[25:30] that we are
+[25:31] communicating in a
+[25:33] high intense
+[25:34] situation like this
+[25:35] am I right
+[25:36] am I right here
+[25:37] back up back up
+[25:38] they know where we
+[25:38] are they know
+[25:39] where we are
+[25:39] back up back up
+[25:40] back up
+[25:41] uh mediums on
+[25:42] rooftop
+[25:42] oh no
+[25:44] I can't get way up
+[25:45] top
+[25:45] we go up together
+[25:48] if we do but
+[25:49] look at that
+[25:51] look at that
+[25:51] spooz is low
+[25:54] oh kawz is low
+[25:56] as well
+[25:56] go to rpg
+[25:57] go to rpg
+[25:57] joe's two bars
+[26:02] joe's two bars
+[26:02] three bars
+[26:03] let's try and get up
+[26:05] let's try and get up
+[26:06] it's rpg
+[26:07] joe's one bar
+[26:09] joe's one bar
+[26:09] go to rpg
+[26:21] let's grab it
+[26:25] move it
+[26:25] let's grab it
+[26:26] move it
+[26:26] we go d
+[26:28] we go d
+[26:28] we go d
+[26:28] okay
+[26:29] i'm gonna
+[26:31] i'm gonna
+[26:31] quickly throw it
+[26:32] we call your phone
+[26:33] we call your phone
+[26:33] yay yay
+[26:34] calling it
+[26:36] oh but stop to the middle
+[26:39] no way
+[26:41] i got it
+[26:41] go
+[26:43] one of them coined
+[26:45] great
+[26:47] okay this is in the middle by the way
+[26:55] it's behind the box
+[26:57] i can move it
+[27:00] oh one to the right here
+[27:01] oh shit
+[27:02] we need to get set up
+[27:05] he hit a mine
+[27:06] he hit a mine
+[27:06] that means we're close
+[27:07] that means we're close
+[27:08] on the stairs here
+[27:10] light tagged once
+[27:12] light tagged once
+[27:13] yeah he's in the back
+[27:14] let's see if i can hold him
+[27:15] oh he's super lit
+[27:18] he's super lit
+[27:19] i'm stuck in my box
+[27:21] i'm stuck in my box
+[27:22] oh they're healing
+[27:22] my ball's not with me
+[27:23] i killed him on side
+[27:25] killed him on side of you
+[27:26] heavy above
+[27:27] heavy above
+[27:27] i'm playing pressure
+[27:28] heavy heavy low
+[27:30] he's going to try and drop you down
+[27:43] do you move towards me Akaza
+[27:44] if you need
+[27:45] light's on me somewhere
+[27:49] he's getting close to me
+[27:50] we gotta get close
+[27:51] we gotta get close
+[27:51] soonish
+[27:52] all right
+[27:54] i'm moving towards it
+[27:55] i'm dead
+[27:57] oh the light was clamping me
+[27:58] the light came to me
+[27:59] play first off
+[28:00] play first off
+[28:01] light's alive
+[28:02] i'm trying to kite them
+[28:06] i'm trying to kite them
+[28:07] he used dome on me
+[28:08] he used dome over here
+[28:09] thank you
+[28:10] one more stop
+[28:11] let's go
+[28:20] let's go baby
+[28:21] let's go baby
+[28:22] oh my god
+[28:28] oh my god
+[28:30] we did it
+[28:31] aggressive here
+[28:34] trying to find a pick
+[28:35] before they hop on this box
+[28:37] because it's going to take a lot of time to break through that goo
+[28:39] it looks like they did spot Akaza up there hanging out on the goo
+[28:42] traversing as high up as he possibly can
+[28:44] and he does have those deagles who do hit pretty hard from range especially if you get those headshots and he's got a really nice angle with that height there Joe Wilson throwing that I believe that was his RPG not a red barrel at him trying to break him down off of that goo it did almost drop him but not quite
+[29:02] he did uh hop right back up there but they did drop up there but they did drop that box now
+[29:06] Udrakoni finds a huge pick on a KD this might be the opening that or LLC need they don't have the defense on the side of auntie goo boys
+[29:13] did you like that the crowd is beginning to count down now
+[29:16] they need to hop on it
+[29:17] Fooz is going to go through
+[29:18] the balloon was crazy
+[29:18] they do have an explosive barrel
+[29:19] the balloon from the top
+[29:21] dropping all the red barrels on the head of Fooz
+[29:24] and that's going to be it auntie's goo boys
+[29:27] taking the map
+[29:28] they're so fucking spied
+[29:29] my goodness
+[29:30] they're just the smartest team ever
+[29:32] balloon is just not how you want to go out there
+[29:36] I mean it wasn't a difficult push anyway
+[29:38] for RLLC
+[29:39] wait what is that copy class I just read
+[29:40] I was always on the line
+[29:41] Thank you.

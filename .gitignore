@@ -46,3 +46,6 @@ app/data/*.lock
 
 # tag-vod scratch: frames, contact sheets and part JSONs (tag-vod skill)
 vod_review/tag-vod-work/
+
+# Whisper models (too big for GitHub)
+coaching/library/*.bin

@@ -1,0 +1,4036 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 8
+	},
+	"params": {
+		"model": "ggml-large-v3-turbo-q5_0.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:29,440"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 29440
+			},
+			"text": " So recently with season 12 I've been playing a lot more bow because I had kind of talked about how I think it's a secret pick I do think that this is a meta pick I think it's a viable very strong pick and a new combination that I've been trying is to use the frag grenade gateway the reach charge with the bow and dash now bow and dash is obviously a pretty normal combination however the frag grenade is something that I used to use back in the day when I made bow because I love the combination of it and with the damage increase there's actually some new combos"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,440",
+				"to": "00:00:58,880"
+			},
+			"offsets": {
+				"from": 29440,
+				"to": 58880
+			},
+			"text": " and it basically allows you to get a lot of very significant combos if you get a really good damage frag grenade on any of the enemies and with the short cooldown and the fact that it's a little bit harder to kind of see I've been having a lot of success now another reason I use the bow here is because the time to kill with it is pretty dang fast especially with the new HP values there's a little bit more combos that kind of work with it now so because of that because of the fact that bow got buffed this combination"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,880",
+				"to": "00:01:19,440"
+			},
+			"offsets": {
+				"from": 58880,
+				"to": 79440
+			},
+			"text": " has been feeling very very strong to me now the breach charge allows me to play from a million different angles along with playing stall so this entire loadout is very specifically made for solo play you can use it in a three stack no problem but a lot of it is emphasized around playing solo and this season I've been playing tons of ranked solo and so I thought why not showcase this loadout"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,440",
+				"to": "00:01:34,440"
+			},
+			"offsets": {
+				"from": 79440,
+				"to": 94440
+			},
+			"text": " and how I used frag bow in order to play solo and how I use frag bow in order to play solo if you ranked now this isn't going to be as much of a guide but I'm probably just going to chime in at certain points throughout the game in order to give you a little bit of insight as to what I'm thinking and some of the logic that goes into the loadout"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:34,440",
+				"to": "00:01:35,900"
+			},
+			"offsets": {
+				"from": 94440,
+				"to": 95900
+			},
+			"text": " so sit back and enjoy"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:35,900",
+				"to": "00:01:47,440"
+			},
+			"offsets": {
+				"from": 95900,
+				"to": 107440
+			},
+			"text": " you got that RPG in charge bro you got that"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:47,440",
+				"to": "00:01:56,920"
+			},
+			"offsets": {
+				"from": 107440,
+				"to": 116920
+			},
+			"text": " I'll run it I'll run it"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:56,920",
+				"to": "00:02:11,040"
+			},
+			"offsets": {
+				"from": 116920,
+				"to": 131040
+			},
+			"text": " so here I am basically placing three of my breach charges now normally I would just place two on it and then I would place one on like an orange barrel or a green barrel and place that barrel under the point so that I'm dropping them into fire or gas"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:11,040",
+				"to": "00:02:23,580"
+			},
+			"offsets": {
+				"from": 131040,
+				"to": 143580
+			},
+			"text": " however here I'm just being very quick because the one team had already respawned and pink was about to be up already so I wanted to prioritize getting to a scouting position and make sure that I can look over and watch as people approach"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:23,580",
+				"to": "00:02:32,040"
+			},
+			"offsets": {
+				"from": 143580,
+				"to": 152040
+			},
+			"text": " as you can see here orange is approaching so if I was spending too much time inside the building I wouldn't have that early information and I wouldn't be able to feed that back to my team and be able to help out"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:32,040",
+				"to": "00:02:38,840"
+			},
+			"offsets": {
+				"from": 152040,
+				"to": 158840
+			},
+			"text": " so it's about balancing how long you have and how complex of a setup you're going to get out of that time"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:38,840",
+				"to": "00:02:47,200"
+			},
+			"offsets": {
+				"from": 158840,
+				"to": 167200
+			},
+			"text": " I have a gateway to the roof"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,200",
+				"to": "00:02:47,840"
+			},
+			"offsets": {
+				"from": 167200,
+				"to": 167840
+			},
+			"text": " I have a gateway to the roof"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:47,840",
+				"to": "00:02:48,840"
+			},
+			"offsets": {
+				"from": 167840,
+				"to": 168840
+			},
+			"text": " alright alright"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:48,840",
+				"to": "00:02:54,360"
+			},
+			"offsets": {
+				"from": 168840,
+				"to": 174360
+			},
+			"text": " hey babe pat out back"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:54,360",
+				"to": "00:02:59,420"
+			},
+			"offsets": {
+				"from": 174360,
+				"to": 179420
+			},
+			"text": " right below me right below me right below me"
+		},
+		{
+			"timestamps": {
+				"from": "00:02:59,420",
+				"to": "00:03:01,560"
+			},
+			"offsets": {
+				"from": 179420,
+				"to": 181560
+			},
+			"text": " we're up we're up"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:01,560",
+				"to": "00:03:10,560"
+			},
+			"offsets": {
+				"from": 181560,
+				"to": 190560
+			},
+			"text": " I have you dead heavy dead"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:10,560",
+				"to": "00:03:11,920"
+			},
+			"offsets": {
+				"from": 190560,
+				"to": 191920
+			},
+			"text": " light on me light on me"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:11,920",
+				"to": "00:03:14,680"
+			},
+			"offsets": {
+				"from": 191920,
+				"to": 194680
+			},
+			"text": " even out window he's back dead"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:14,680",
+				"to": "00:03:16,560"
+			},
+			"offsets": {
+				"from": 194680,
+				"to": 196560
+			},
+			"text": " good shit good shit"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:16,560",
+				"to": "00:03:21,660"
+			},
+			"offsets": {
+				"from": 196560,
+				"to": 201660
+			},
+			"text": " here we go C or do we go 4 to D"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:21,660",
+				"to": "00:03:22,720"
+			},
+			"offsets": {
+				"from": 201660,
+				"to": 202720
+			},
+			"text": " we just go D D"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:22,720",
+				"to": "00:03:24,720"
+			},
+			"offsets": {
+				"from": 202720,
+				"to": 204720
+			},
+			"text": " the plug money is good"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:24,720",
+				"to": "00:03:30,880"
+			},
+			"offsets": {
+				"from": 204720,
+				"to": 210880
+			},
+			"text": " so the macro decision here is that I want to bring the cash all the way to D"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:30,880",
+				"to": "00:03:33,540"
+			},
+			"offsets": {
+				"from": 210880,
+				"to": 213540
+			},
+			"text": " simply because pink had already plugged the other one"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:33,540",
+				"to": "00:03:37,640"
+			},
+			"offsets": {
+				"from": 213540,
+				"to": 217640
+			},
+			"text": " and if we plug this we get enough money to put ourselves above purple"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:37,640",
+				"to": "00:03:40,380"
+			},
+			"offsets": {
+				"from": 217640,
+				"to": 220380
+			},
+			"text": " now this might not seem too important at the moment"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:40,380",
+				"to": "00:03:43,720"
+			},
+			"offsets": {
+				"from": 220380,
+				"to": 223720
+			},
+			"text": " but it is an extremely important part of having a really good macro"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:43,720",
+				"to": "00:03:47,660"
+			},
+			"offsets": {
+				"from": 223720,
+				"to": 227660
+			},
+			"text": " you always want to try and aim for being first place throughout the entire game"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:47,660",
+				"to": "00:03:50,580"
+			},
+			"offsets": {
+				"from": 227660,
+				"to": 230580
+			},
+			"text": " it's not just like a you know split it and we'll get it"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:50,580",
+				"to": "00:03:53,380"
+			},
+			"offsets": {
+				"from": 230580,
+				"to": 233380
+			},
+			"text": " if you end up in second place by the end of the game"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:53,380",
+				"to": "00:03:58,480"
+			},
+			"offsets": {
+				"from": 233380,
+				"to": 238480
+			},
+			"text": " which typically you know second place after the second round of cash outs is nearing the end of the game"
+		},
+		{
+			"timestamps": {
+				"from": "00:03:58,480",
+				"to": "00:04:01,100"
+			},
+			"offsets": {
+				"from": 238480,
+				"to": 241100
+			},
+			"text": " it's in a really bad place to be second place"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:01,100",
+				"to": "00:04:05,080"
+			},
+			"offsets": {
+				"from": 241100,
+				"to": 245080
+			},
+			"text": " simply because first place has such a lead that they can go for a double"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:05,080",
+				"to": "00:04:08,900"
+			},
+			"offsets": {
+				"from": 245080,
+				"to": 248900
+			},
+			"text": " last place and third place are so far behind"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:08,900",
+				"to": "00:04:10,580"
+			},
+			"offsets": {
+				"from": 248900,
+				"to": 250580
+			},
+			"text": " that typically they need to double"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:10,580",
+				"to": "00:04:12,740"
+			},
+			"offsets": {
+				"from": 250580,
+				"to": 252740
+			},
+			"text": " so as second place you are the only team"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:12,740",
+				"to": "00:04:14,280"
+			},
+			"offsets": {
+				"from": 252740,
+				"to": 254280
+			},
+			"text": " that wants to split the cash"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:14,280",
+				"to": "00:04:16,380"
+			},
+			"offsets": {
+				"from": 254280,
+				"to": 256380
+			},
+			"text": " and that is simply not a good place to be"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:16,380",
+				"to": "00:04:18,080"
+			},
+			"offsets": {
+				"from": 256380,
+				"to": 258080
+			},
+			"text": " because you are most likely going to get griefed"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:18,080",
+				"to": "00:04:21,040"
+			},
+			"offsets": {
+				"from": 258080,
+				"to": 261040
+			},
+			"text": " so I always aim to be first so I can avoid being griefed"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:21,040",
+				"to": "00:04:22,620"
+			},
+			"offsets": {
+				"from": 261040,
+				"to": 262620
+			},
+			"text": " even in the times that you fail"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:22,620",
+				"to": "00:04:24,700"
+			},
+			"offsets": {
+				"from": 262620,
+				"to": 264700
+			},
+			"text": " and you end up in third or fourth place"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:24,700",
+				"to": "00:04:26,600"
+			},
+			"offsets": {
+				"from": 264700,
+				"to": 266600
+			},
+			"text": " usually your money is even enough"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:26,600",
+				"to": "00:04:28,660"
+			},
+			"offsets": {
+				"from": 266600,
+				"to": 268660
+			},
+			"text": " that you can still play for a split by the end game"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:28,660",
+				"to": "00:04:30,780"
+			},
+			"offsets": {
+				"from": 268660,
+				"to": 270780
+			},
+			"text": " so when you look at the breakdown"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:30,780",
+				"to": "00:04:32,800"
+			},
+			"offsets": {
+				"from": 270780,
+				"to": 272800
+			},
+			"text": " of the percentage of success rate"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:32,800",
+				"to": "00:04:35,600"
+			},
+			"offsets": {
+				"from": 272800,
+				"to": 275600
+			},
+			"text": " basically I always aim to be first place"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:35,600",
+				"to": "00:04:37,580"
+			},
+			"offsets": {
+				"from": 275600,
+				"to": 277580
+			},
+			"text": " no matter what that decision ends up being"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:37,580",
+				"to": "00:04:49,780"
+			},
+			"offsets": {
+				"from": 277580,
+				"to": 289780
+			},
+			"text": " I have drops set up"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:49,780",
+				"to": "00:04:51,060"
+			},
+			"offsets": {
+				"from": 289780,
+				"to": 291060
+			},
+			"text": " if you want to grab like an orange barrel"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:51,060",
+				"to": "00:04:53,900"
+			},
+			"offsets": {
+				"from": 291060,
+				"to": 293900
+			},
+			"text": " with the mine and place it directly under the cash out"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:53,900",
+				"to": "00:04:55,620"
+			},
+			"offsets": {
+				"from": 293900,
+				"to": 295620
+			},
+			"text": " orange is probably going to come back"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:55,620",
+				"to": "00:04:57,960"
+			},
+			"offsets": {
+				"from": 295620,
+				"to": 297960
+			},
+			"text": " and they're going to have to go for an aggressive play"
+		},
+		{
+			"timestamps": {
+				"from": "00:04:57,960",
+				"to": "00:05:02,020"
+			},
+			"offsets": {
+				"from": 297960,
+				"to": 302020
+			},
+			"text": " so initially I took note of what my team is using"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:02,020",
+				"to": "00:05:03,540"
+			},
+			"offsets": {
+				"from": 302020,
+				"to": 303540
+			},
+			"text": " I saw that he had explosive mine"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:03,540",
+				"to": "00:05:04,520"
+			},
+			"offsets": {
+				"from": 303540,
+				"to": 304520
+			},
+			"text": " I know how those work"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:04,520",
+				"to": "00:05:06,740"
+			},
+			"offsets": {
+				"from": 304520,
+				"to": 306740
+			},
+			"text": " so I'm basically making a form of synergy"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:06,740",
+				"to": "00:05:07,600"
+			},
+			"offsets": {
+				"from": 306740,
+				"to": 307600
+			},
+			"text": " that when we drop"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:07,600",
+				"to": "00:05:08,880"
+			},
+			"offsets": {
+				"from": 307600,
+				"to": 308880
+			},
+			"text": " drops into an explosive mine"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:08,880",
+				"to": "00:05:09,560"
+			},
+			"offsets": {
+				"from": 308880,
+				"to": 309560
+			},
+			"text": " and an orange barrel"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:09,560",
+				"to": "00:05:11,980"
+			},
+			"offsets": {
+				"from": 309560,
+				"to": 311980
+			},
+			"text": " to be basically be like a giga stall"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:11,980",
+				"to": "00:05:13,700"
+			},
+			"offsets": {
+				"from": 311980,
+				"to": 313700
+			},
+			"text": " but we end up getting a kill with it anyway"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:13,700",
+				"to": "00:05:15,260"
+			},
+			"offsets": {
+				"from": 313700,
+				"to": 315260
+			},
+			"text": " so it's a good thing I made this call"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:15,260",
+				"to": "00:05:16,320"
+			},
+			"offsets": {
+				"from": 315260,
+				"to": 316320
+			},
+			"text": " it's warm bro"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:16,320",
+				"to": "00:05:18,300"
+			},
+			"offsets": {
+				"from": 316320,
+				"to": 318300
+			},
+			"text": " okay wait goes closer to the player"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:18,300",
+				"to": "00:05:27,520"
+			},
+			"offsets": {
+				"from": 318300,
+				"to": 327520
+			},
+			"text": " and now that we're at the final vault"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:27,520",
+				"to": "00:05:29,280"
+			},
+			"offsets": {
+				"from": 327520,
+				"to": 329280
+			},
+			"text": " here is some more macro decisions"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:29,280",
+				"to": "00:05:31,840"
+			},
+			"offsets": {
+				"from": 329280,
+				"to": 331840
+			},
+			"text": " so as you can see we have $33,000"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:31,840",
+				"to": "00:05:34,420"
+			},
+			"offsets": {
+				"from": 331840,
+				"to": 334420
+			},
+			"text": " and the next one below us"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:34,420",
+				"to": "00:05:36,060"
+			},
+			"offsets": {
+				"from": 334420,
+				"to": 336060
+			},
+			"text": " the pink team is at 15k"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:36,060",
+				"to": "00:05:37,400"
+			},
+			"offsets": {
+				"from": 336060,
+				"to": 337400
+			},
+			"text": " now this is where I'm doing the math"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:37,400",
+				"to": "00:05:39,580"
+			},
+			"offsets": {
+				"from": 337400,
+				"to": 339580
+			},
+			"text": " basically 15 plus 18"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:39,580",
+				"to": "00:05:41,280"
+			},
+			"offsets": {
+				"from": 339580,
+				"to": 341280
+			},
+			"text": " which 18 would be how much you get"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:41,280",
+				"to": "00:05:43,340"
+			},
+			"offsets": {
+				"from": 341280,
+				"to": 343340
+			},
+			"text": " if you actually win the cash out"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:43,340",
+				"to": "00:05:44,640"
+			},
+			"offsets": {
+				"from": 343340,
+				"to": 344640
+			},
+			"text": " will put you at 33"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:44,640",
+				"to": "00:05:47,460"
+			},
+			"offsets": {
+				"from": 344640,
+				"to": 347460
+			},
+			"text": " so we kind of just need to get this plug"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:47,460",
+				"to": "00:05:48,960"
+			},
+			"offsets": {
+				"from": 347460,
+				"to": 348960
+			},
+			"text": " if we get the plug and we get the 4k"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:48,960",
+				"to": "00:05:51,600"
+			},
+			"offsets": {
+				"from": 348960,
+				"to": 351600
+			},
+			"text": " then we'll be ahead of where pink would be"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:51,600",
+				"to": "00:05:53,580"
+			},
+			"offsets": {
+				"from": 351600,
+				"to": 353580
+			},
+			"text": " which means that we can kind of guarantee it"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:53,580",
+				"to": "00:05:55,940"
+			},
+			"offsets": {
+				"from": 353580,
+				"to": 355940
+			},
+			"text": " so my biggest concern is having pink plug it"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:55,940",
+				"to": "00:05:57,700"
+			},
+			"offsets": {
+				"from": 355940,
+				"to": 357700
+			},
+			"text": " which is exactly what they do"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:57,700",
+				"to": "00:05:59,360"
+			},
+			"offsets": {
+				"from": 357700,
+				"to": 359360
+			},
+			"text": " and as you can see now"
+		},
+		{
+			"timestamps": {
+				"from": "00:05:59,360",
+				"to": "00:06:01,360"
+			},
+			"offsets": {
+				"from": 359360,
+				"to": 361360
+			},
+			"text": " we are in a pretty tight race"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:01,360",
+				"to": "00:06:04,080"
+			},
+			"offsets": {
+				"from": 361360,
+				"to": 364080
+			},
+			"text": " for the top two spots here"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:04,080",
+				"to": "00:06:06,740"
+			},
+			"offsets": {
+				"from": 364080,
+				"to": 366740
+			},
+			"text": " I coin it though"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:06,740",
+				"to": "00:06:09,140"
+			},
+			"offsets": {
+				"from": 366740,
+				"to": 369140
+			},
+			"text": " yeah coin it will go quickly to B"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:09,140",
+				"to": "00:06:12,120"
+			},
+			"offsets": {
+				"from": 369140,
+				"to": 372120
+			},
+			"text": " uh coin it"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:12,120",
+				"to": "00:06:25,320"
+			},
+			"offsets": {
+				"from": 372120,
+				"to": 385320
+			},
+			"text": " I dropped it"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:25,320",
+				"to": "00:06:50,900"
+			},
+			"offsets": {
+				"from": 385320,
+				"to": 410900
+			},
+			"text": " now the money values are actually pretty close at this point"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:50,900",
+				"to": "00:06:52,960"
+			},
+			"offsets": {
+				"from": 410900,
+				"to": 412960
+			},
+			"text": " so a win condition that we could aim for"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:52,960",
+				"to": "00:06:54,300"
+			},
+			"offsets": {
+				"from": 412960,
+				"to": 414300
+			},
+			"text": " is simply just getting some kills"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:54,300",
+				"to": "00:06:56,040"
+			},
+			"offsets": {
+				"from": 414300,
+				"to": 416040
+			},
+			"text": " and winning the kill race versus pink"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:56,040",
+				"to": "00:06:58,660"
+			},
+			"offsets": {
+				"from": 416040,
+				"to": 418660
+			},
+			"text": " dead"
+		},
+		{
+			"timestamps": {
+				"from": "00:06:58,660",
+				"to": "00:07:07,920"
+			},
+			"offsets": {
+				"from": 418660,
+				"to": 427920
+			},
+			"text": " dead from above"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:07,920",
+				"to": "00:07:13,520"
+			},
+			"offsets": {
+				"from": 427920,
+				"to": 433520
+			},
+			"text": " wiping was probably the worst thing we could have done here"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:13,520",
+				"to": "00:07:15,540"
+			},
+			"offsets": {
+				"from": 433520,
+				"to": 435540
+			},
+			"text": " if orange gets us"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:15,540",
+				"to": "00:07:17,540"
+			},
+			"offsets": {
+				"from": 435540,
+				"to": 437540
+			},
+			"text": " yeah everyone gets us"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:17,540",
+				"to": "00:07:22,960"
+			},
+			"offsets": {
+				"from": 437540,
+				"to": 442960
+			},
+			"text": " oh my god"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:22,960",
+				"to": "00:07:24,380"
+			},
+			"offsets": {
+				"from": 442960,
+				"to": 444380
+			},
+			"text": " oh my god hello"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:24,380",
+				"to": "00:07:26,580"
+			},
+			"offsets": {
+				"from": 444380,
+				"to": 446580
+			},
+			"text": " wait wait i'll go get you get you"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:26,580",
+				"to": "00:07:29,580"
+			},
+			"offsets": {
+				"from": 446580,
+				"to": 449580
+			},
+			"text": " oh my god"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:29,580",
+				"to": "00:07:32,700"
+			},
+			"offsets": {
+				"from": 449580,
+				"to": 452700
+			},
+			"text": " just defend it quick quick"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:32,700",
+				"to": "00:07:44,500"
+			},
+			"offsets": {
+				"from": 452700,
+				"to": 464500
+			},
+			"text": " oh my god"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:44,500",
+				"to": "00:07:56,600"
+			},
+			"offsets": {
+				"from": 464500,
+				"to": 476600
+			},
+			"text": " wow"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:56,600",
+				"to": "00:07:56,840"
+			},
+			"offsets": {
+				"from": 476600,
+				"to": 476840
+			},
+			"text": " wow"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:56,840",
+				"to": "00:07:57,660"
+			},
+			"offsets": {
+				"from": 476840,
+				"to": 477660
+			},
+			"text": " wow"
+		},
+		{
+			"timestamps": {
+				"from": "00:07:57,660",
+				"to": "00:08:03,200"
+			},
+			"offsets": {
+				"from": 477660,
+				"to": 483200
+			},
+			"text": " and sometimes you actually just get that lucky"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:03,200",
+				"to": "00:08:03,780"
+			},
+			"offsets": {
+				"from": 483200,
+				"to": 483780
+			},
+			"text": " so"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:03,780",
+				"to": "00:08:06,260"
+			},
+			"offsets": {
+				"from": 483780,
+				"to": 486260
+			},
+			"text": " we are pretty grateful that orange was able to get it"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:06,260",
+				"to": "00:08:07,800"
+			},
+			"offsets": {
+				"from": 486260,
+				"to": 487800
+			},
+			"text": " and then we decided to try and hold it for them"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:07,800",
+				"to": "00:08:09,060"
+			},
+			"offsets": {
+				"from": 487800,
+				"to": 489060
+			},
+			"text": " to make sure that we can guarantee"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:09,060",
+				"to": "00:08:11,340"
+			},
+			"offsets": {
+				"from": 489060,
+				"to": 491340
+			},
+			"text": " at least seeing that we had another win condition"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:11,340",
+				"to": "00:08:12,640"
+			},
+			"offsets": {
+				"from": 491340,
+				"to": 492640
+			},
+			"text": " that was you know"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:12,640",
+				"to": "00:08:13,820"
+			},
+			"offsets": {
+				"from": 492640,
+				"to": 493820
+			},
+			"text": " luckily given to us"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:13,820",
+				"to": "00:08:15,140"
+			},
+			"offsets": {
+				"from": 493820,
+				"to": 495140
+			},
+			"text": " we decided to take it"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:15,140",
+				"to": "00:08:24,440"
+			},
+			"offsets": {
+				"from": 495140,
+				"to": 504440
+			},
+			"text": " no"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:24,440",
+				"to": "00:08:29,560"
+			},
+			"offsets": {
+				"from": 504440,
+				"to": 509560
+			},
+			"text": " how's it going um yo"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:29,560",
+				"to": "00:08:32,120"
+			},
+			"offsets": {
+				"from": 509560,
+				"to": 512120
+			},
+			"text": " bro i'm so jealous"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:32,120",
+				"to": "00:08:36,500"
+			},
+			"offsets": {
+				"from": 512120,
+				"to": 516500
+			},
+			"text": " seeing all the reviewers going out to korea to see the"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:36,500",
+				"to": "00:08:38,000"
+			},
+			"offsets": {
+				"from": 516500,
+				"to": 518000
+			},
+			"text": " the name of pulsar mouse"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:38,000",
+				"to": "00:08:40,200"
+			},
+			"offsets": {
+				"from": 518000,
+				"to": 520200
+			},
+			"text": " i'm so jealous bro"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:40,200",
+				"to": "00:08:42,940"
+			},
+			"offsets": {
+				"from": 520200,
+				"to": 522940
+			},
+			"text": " wish that were me bro"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:42,940",
+				"to": "00:08:48,360"
+			},
+			"offsets": {
+				"from": 522940,
+				"to": 528360
+			},
+			"text": " in solo queue being able to open up walls like you can with breach charge"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:48,360",
+				"to": "00:08:49,900"
+			},
+			"offsets": {
+				"from": 528360,
+				"to": 529900
+			},
+			"text": " i think is very significant"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:49,900",
+				"to": "00:08:53,200"
+			},
+			"offsets": {
+				"from": 529900,
+				"to": 533200
+			},
+			"text": " because this means that since your team is not going to be quite as coordinated"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:53,200",
+				"to": "00:08:55,300"
+			},
+			"offsets": {
+				"from": 533200,
+				"to": 535300
+			},
+			"text": " you can force things to happen a little bit more"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:55,300",
+				"to": "00:08:58,700"
+			},
+			"offsets": {
+				"from": 535300,
+				"to": 538700
+			},
+			"text": " being able to open up any wall can give you and your team a different option"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:58,700",
+				"to": "00:08:59,960"
+			},
+			"offsets": {
+				"from": 538700,
+				"to": 539960
+			},
+			"text": " and even if they don't follow you"
+		},
+		{
+			"timestamps": {
+				"from": "00:08:59,960",
+				"to": "00:09:02,820"
+			},
+			"offsets": {
+				"from": 539960,
+				"to": 542820
+			},
+			"text": " at least you get another angle to approach the fight from"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:02,820",
+				"to": "00:09:06,680"
+			},
+			"offsets": {
+				"from": 542820,
+				"to": 546680
+			},
+			"text": " another thing why i really like this is being able to drop the cash out like i did"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:06,680",
+				"to": "00:09:08,320"
+			},
+			"offsets": {
+				"from": 546680,
+				"to": 548320
+			},
+			"text": " it forces the enemies down"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:08,320",
+				"to": "00:09:10,600"
+			},
+			"offsets": {
+				"from": 548320,
+				"to": 550600
+			},
+			"text": " which means that you can have a more predictable fight"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:10,600",
+				"to": "00:09:12,120"
+			},
+			"offsets": {
+				"from": 550600,
+				"to": 552120
+			},
+			"text": " you can kind of bait them towards you"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:12,120",
+				"to": "00:09:14,840"
+			},
+			"offsets": {
+				"from": 552120,
+				"to": 554840
+			},
+			"text": " and you and your team can sort of slowly pick them off"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:14,840",
+				"to": "00:09:18,740"
+			},
+			"offsets": {
+				"from": 554840,
+				"to": 558740
+			},
+			"text": " but all in all like i think there's tons of opportunities for breach charge to be used"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:18,740",
+				"to": "00:09:20,440"
+			},
+			"offsets": {
+				"from": 558740,
+				"to": 560440
+			},
+			"text": " offensively and defensively"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:20,440",
+				"to": "00:09:24,660"
+			},
+			"offsets": {
+				"from": 560440,
+				"to": 564660
+			},
+			"text": " and i think it is phenomenal for solo queue as you can do a lot on your own with it"
+		},
+		{
+			"timestamps": {
+				"from": "00:09:24,660",
+				"to": "00:09:28,660"
+			},
+			"offsets": {
+				"from": 564660,
+				"to": 568660
+			},
+			"text": " 5-0."
+		},
+		{
+			"timestamps": {
+				"from": "00:09:54,660",
+				"to": "00:10:01,660"
+			},
+			"offsets": {
+				"from": 594660,
+				"to": 601660
+			},
+			"text": " I have HP on the mesh player."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:01,660",
+				"to": "00:10:15,660"
+			},
+			"offsets": {
+				"from": 601660,
+				"to": 615660
+			},
+			"text": " Just go quickly to see."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:15,660",
+				"to": "00:10:25,660"
+			},
+			"offsets": {
+				"from": 615660,
+				"to": 625660
+			},
+			"text": " One heavy staff."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:25,660",
+				"to": "00:10:40,660"
+			},
+			"offsets": {
+				"from": 625660,
+				"to": 640660
+			},
+			"text": " Last one is spear heavy."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:40,660",
+				"to": "00:10:44,660"
+			},
+			"offsets": {
+				"from": 640660,
+				"to": 644660
+			},
+			"text": " He's right here."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:44,660",
+				"to": "00:10:47,660"
+			},
+			"offsets": {
+				"from": 644660,
+				"to": 647660
+			},
+			"text": " Just 3-bar."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:47,660",
+				"to": "00:10:51,660"
+			},
+			"offsets": {
+				"from": 647660,
+				"to": 651660
+			},
+			"text": " Nice."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:51,660",
+				"to": "00:10:53,660"
+			},
+			"offsets": {
+				"from": 651660,
+				"to": 653660
+			},
+			"text": " They teleported on main roof."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:53,660",
+				"to": "00:10:57,660"
+			},
+			"offsets": {
+				"from": 653660,
+				"to": 657660
+			},
+			"text": " I'm dropping down."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:57,660",
+				"to": "00:10:58,660"
+			},
+			"offsets": {
+				"from": 657660,
+				"to": 658660
+			},
+			"text": " They're on the Buccane."
+		},
+		{
+			"timestamps": {
+				"from": "00:10:58,660",
+				"to": "00:10:59,660"
+			},
+			"offsets": {
+				"from": 658660,
+				"to": 659660
+			},
+			"text": " Are you here?"
+		},
+		{
+			"timestamps": {
+				"from": "00:10:59,660",
+				"to": "00:11:01,660"
+			},
+			"offsets": {
+				"from": 659660,
+				"to": 661660
+			},
+			"text": " Spear heavy?"
+		},
+		{
+			"timestamps": {
+				"from": "00:11:13,660",
+				"to": "00:11:20,660"
+			},
+			"offsets": {
+				"from": 673660,
+				"to": 680660
+			},
+			"text": " I'm dropping down main floor."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:20,660",
+				"to": "00:11:29,660"
+			},
+			"offsets": {
+				"from": 680660,
+				"to": 689660
+			},
+			"text": " I headshot at him."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:29,660",
+				"to": "00:11:44,660"
+			},
+			"offsets": {
+				"from": 689660,
+				"to": 704660
+			},
+			"text": " As you can see there, the value that you can get out of frag when it comes to stalling as a light is really really nice."
+		},
+		{
+			"timestamps": {
+				"from": "00:11:44,660",
+				"to": "00:12:01,660"
+			},
+			"offsets": {
+				"from": 704660,
+				"to": 721660
+			},
+			"text": " Especially since you don't have this really quick DPS that you would with a lot of other weapons."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:01,660",
+				"to": "00:12:02,660"
+			},
+			"offsets": {
+				"from": 721660,
+				"to": 722660
+			},
+			"text": " The bow is slower."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:02,660",
+				"to": "00:12:10,660"
+			},
+			"offsets": {
+				"from": 722660,
+				"to": 730660
+			},
+			"text": " So being able to put out this much damage really really quickly with a bow shot and a frag grenade is really really good."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:10,660",
+				"to": "00:12:12,660"
+			},
+			"offsets": {
+				"from": 730660,
+				"to": 732660
+			},
+			"text": " And you'll probably see it another time within this match."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:12,660",
+				"to": "00:12:24,660"
+			},
+			"offsets": {
+				"from": 732660,
+				"to": 744660
+			},
+			"text": " We still have time to get six."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:24,660",
+				"to": "00:12:25,660"
+			},
+			"offsets": {
+				"from": 744660,
+				"to": 745660
+			},
+			"text": " Yep."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:25,660",
+				"to": "00:12:40,660"
+			},
+			"offsets": {
+				"from": 745660,
+				"to": 760660
+			},
+			"text": " There's one on purple."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:40,660",
+				"to": "00:12:41,660"
+			},
+			"offsets": {
+				"from": 760660,
+				"to": 761660
+			},
+			"text": " There's one on purple."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:41,660",
+				"to": "00:12:42,660"
+			},
+			"offsets": {
+				"from": 761660,
+				"to": 762660
+			},
+			"text": " There's one on purple."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:42,660",
+				"to": "00:12:43,660"
+			},
+			"offsets": {
+				"from": 762660,
+				"to": 763660
+			},
+			"text": " There's one on purple."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:43,660",
+				"to": "00:12:47,660"
+			},
+			"offsets": {
+				"from": 763660,
+				"to": 767660
+			},
+			"text": " There's one pink that was over here."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:47,660",
+				"to": "00:12:48,660"
+			},
+			"offsets": {
+				"from": 767660,
+				"to": 768660
+			},
+			"text": " Pink right here."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:48,660",
+				"to": "00:12:49,660"
+			},
+			"offsets": {
+				"from": 768660,
+				"to": 769660
+			},
+			"text": " Pink right here."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:49,660",
+				"to": "00:12:50,660"
+			},
+			"offsets": {
+				"from": 769660,
+				"to": 770660
+			},
+			"text": " Pink right here."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:50,660",
+				"to": "00:12:51,660"
+			},
+			"offsets": {
+				"from": 770660,
+				"to": 771660
+			},
+			"text": " Yeah."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:51,660",
+				"to": "00:12:51,660"
+			},
+			"offsets": {
+				"from": 771660,
+				"to": 771660
+			},
+			"text": " One dead one dead."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:51,660",
+				"to": "00:12:51,660"
+			},
+			"offsets": {
+				"from": 771660,
+				"to": 771660
+			},
+			"text": " Go go go go."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:51,660",
+				"to": "00:12:52,660"
+			},
+			"offsets": {
+				"from": 771660,
+				"to": 772660
+			},
+			"text": " Hey pink."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:52,660",
+				"to": "00:12:52,660"
+			},
+			"offsets": {
+				"from": 772660,
+				"to": 772660
+			},
+			"text": " Pink spear coming up Zephy."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:52,660",
+				"to": "00:12:53,660"
+			},
+			"offsets": {
+				"from": 772660,
+				"to": 773660
+			},
+			"text": " He's 2 HP."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:53,660",
+				"to": "00:12:54,660"
+			},
+			"offsets": {
+				"from": 773660,
+				"to": 774660
+			},
+			"text": " Nice."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:54,660",
+				"to": "00:12:55,660"
+			},
+			"offsets": {
+				"from": 774660,
+				"to": 775660
+			},
+			"text": " Nice."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:55,660",
+				"to": "00:12:55,660"
+			},
+			"offsets": {
+				"from": 775660,
+				"to": 775660
+			},
+			"text": " Nice."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:55,660",
+				"to": "00:12:56,660"
+			},
+			"offsets": {
+				"from": 775660,
+				"to": 776660
+			},
+			"text": " Nice."
+		},
+		{
+			"timestamps": {
+				"from": "00:12:56,660",
+				"to": "00:12:56,660"
+			},
+			"offsets": {
+				"from": 776660,
+				"to": 776660
+			},
+			"text": " Nice."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:24,660",
+				"to": "00:13:32,600"
+			},
+			"offsets": {
+				"from": 804660,
+				"to": 812600
+			},
+			"text": " Porn is on point."
+		},
+		{
+			"timestamps": {
+				"from": "00:13:54,660",
+				"to": "00:14:23,220"
+			},
+			"offsets": {
+				"from": 834660,
+				"to": 863220
+			},
+			"text": " Nice bro, nice."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:24,660",
+				"to": "00:14:34,320"
+			},
+			"offsets": {
+				"from": 864660,
+				"to": 874320
+			},
+			"text": " Holy shit."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:34,320",
+				"to": "00:14:37,060"
+			},
+			"offsets": {
+				"from": 874320,
+				"to": 877060
+			},
+			"text": " Holy shit."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:37,060",
+				"to": "00:14:43,160"
+			},
+			"offsets": {
+				"from": 877060,
+				"to": 883160
+			},
+			"text": " Am I insane or what?"
+		},
+		{
+			"timestamps": {
+				"from": "00:14:43,160",
+				"to": "00:14:47,900"
+			},
+			"offsets": {
+				"from": 883160,
+				"to": 887900
+			},
+			"text": " Like, that was insane."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:47,900",
+				"to": "00:14:51,960"
+			},
+			"offsets": {
+				"from": 887900,
+				"to": 891960
+			},
+			"text": " I just popped the fuck off."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:51,960",
+				"to": "00:14:54,340"
+			},
+			"offsets": {
+				"from": 891960,
+				"to": 894340
+			},
+			"text": " That was crazy bro."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:54,340",
+				"to": "00:14:56,960"
+			},
+			"offsets": {
+				"from": 894340,
+				"to": 896960
+			},
+			"text": " That might be one of my best clips of the season."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:56,960",
+				"to": "00:14:59,580"
+			},
+			"offsets": {
+				"from": 896960,
+				"to": 899580
+			},
+			"text": " Actually, holy."
+		},
+		{
+			"timestamps": {
+				"from": "00:14:59,580",
+				"to": "00:15:00,200"
+			},
+			"offsets": {
+				"from": 899580,
+				"to": 900200
+			},
+			"text": " Holy shit."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:00,200",
+				"to": "00:15:02,200"
+			},
+			"offsets": {
+				"from": 900200,
+				"to": 902200
+			},
+			"text": " In the upcoming season."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:02,200",
+				"to": "00:15:04,820"
+			},
+			"offsets": {
+				"from": 902200,
+				"to": 904820
+			},
+			"text": " Fifteen thousand will win."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:04,820",
+				"to": "00:15:06,820"
+			},
+			"offsets": {
+				"from": 904820,
+				"to": 906820
+			},
+			"text": " How's that for a thrill, Scotty?"
+		},
+		{
+			"timestamps": {
+				"from": "00:15:06,820",
+				"to": "00:15:11,440"
+			},
+			"offsets": {
+				"from": 906820,
+				"to": 911440
+			},
+			"text": " I expect this round to transcend realities just like our sponsor is Salt."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:11,440",
+				"to": "00:15:15,060"
+			},
+			"offsets": {
+				"from": 911440,
+				"to": 915060
+			},
+			"text": " A key play from the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:15,060",
+				"to": "00:15:17,060"
+			},
+			"offsets": {
+				"from": 915060,
+				"to": 917060
+			},
+			"text": " They're opening vault one."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:17,060",
+				"to": "00:15:22,680"
+			},
+			"offsets": {
+				"from": 917060,
+				"to": 922680
+			},
+			"text": " A key play from the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:22,680",
+				"to": "00:15:25,300"
+			},
+			"offsets": {
+				"from": 922680,
+				"to": 925300
+			},
+			"text": " \"The enemy's in the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:25,300",
+				"to": "00:15:28,300"
+			},
+			"offsets": {
+				"from": 925300,
+				"to": 928300
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:28,300",
+				"to": "00:15:29,300"
+			},
+			"offsets": {
+				"from": 928300,
+				"to": 929300
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:29,300",
+				"to": "00:15:30,300"
+			},
+			"offsets": {
+				"from": 929300,
+				"to": 930300
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:30,300",
+				"to": "00:15:31,300"
+			},
+			"offsets": {
+				"from": 930300,
+				"to": 931300
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:31,300",
+				"to": "00:15:32,300"
+			},
+			"offsets": {
+				"from": 931300,
+				"to": 932300
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:32,300",
+				"to": "00:15:33,300"
+			},
+			"offsets": {
+				"from": 932300,
+				"to": 933300
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:33,300",
+				"to": "00:15:34,300"
+			},
+			"offsets": {
+				"from": 933300,
+				"to": 934300
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:34,300",
+				"to": "00:15:35,300"
+			},
+			"offsets": {
+				"from": 934300,
+				"to": 935300
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:35,300",
+				"to": "00:15:35,920"
+			},
+			"offsets": {
+				"from": 935300,
+				"to": 935920
+			},
+			"text": " I'm going to go to the low notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:35,920",
+				"to": "00:15:39,920"
+			},
+			"offsets": {
+				"from": 935920,
+				"to": 939920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:39,920",
+				"to": "00:15:40,920"
+			},
+			"offsets": {
+				"from": 939920,
+				"to": 940920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:40,920",
+				"to": "00:15:41,920"
+			},
+			"offsets": {
+				"from": 940920,
+				"to": 941920
+			},
+			"text": " I'm going to go to the low notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:41,920",
+				"to": "00:15:42,920"
+			},
+			"offsets": {
+				"from": 941920,
+				"to": 942920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:42,920",
+				"to": "00:15:43,920"
+			},
+			"offsets": {
+				"from": 942920,
+				"to": 943920
+			},
+			"text": " I'm going to go to the low notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:43,920",
+				"to": "00:15:44,920"
+			},
+			"offsets": {
+				"from": 943920,
+				"to": 944920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:44,920",
+				"to": "00:15:45,920"
+			},
+			"offsets": {
+				"from": 944920,
+				"to": 945920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:45,920",
+				"to": "00:15:46,920"
+			},
+			"offsets": {
+				"from": 945920,
+				"to": 946920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:46,920",
+				"to": "00:15:47,920"
+			},
+			"offsets": {
+				"from": 946920,
+				"to": 947920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:47,920",
+				"to": "00:15:48,920"
+			},
+			"offsets": {
+				"from": 947920,
+				"to": 948920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:48,920",
+				"to": "00:15:49,920"
+			},
+			"offsets": {
+				"from": 948920,
+				"to": 949920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:49,920",
+				"to": "00:15:50,920"
+			},
+			"offsets": {
+				"from": 949920,
+				"to": 950920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:50,920",
+				"to": "00:15:51,920"
+			},
+			"offsets": {
+				"from": 950920,
+				"to": 951920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:51,920",
+				"to": "00:15:53,920"
+			},
+			"offsets": {
+				"from": 951920,
+				"to": 953920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:53,920",
+				"to": "00:15:54,920"
+			},
+			"offsets": {
+				"from": 953920,
+				"to": 954920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:54,920",
+				"to": "00:15:55,920"
+			},
+			"offsets": {
+				"from": 954920,
+				"to": 955920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:55,920",
+				"to": "00:15:56,920"
+			},
+			"offsets": {
+				"from": 955920,
+				"to": 956920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:56,920",
+				"to": "00:15:57,920"
+			},
+			"offsets": {
+				"from": 956920,
+				"to": 957920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:57,920",
+				"to": "00:15:58,920"
+			},
+			"offsets": {
+				"from": 957920,
+				"to": 958920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:58,920",
+				"to": "00:15:59,920"
+			},
+			"offsets": {
+				"from": 958920,
+				"to": 959920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:15:59,920",
+				"to": "00:16:01,920"
+			},
+			"offsets": {
+				"from": 959920,
+				"to": 961920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:01,920",
+				"to": "00:16:02,920"
+			},
+			"offsets": {
+				"from": 961920,
+				"to": 962920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:02,920",
+				"to": "00:16:03,920"
+			},
+			"offsets": {
+				"from": 962920,
+				"to": 963920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:03,920",
+				"to": "00:16:04,920"
+			},
+			"offsets": {
+				"from": 963920,
+				"to": 964920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:04,920",
+				"to": "00:16:05,920"
+			},
+			"offsets": {
+				"from": 964920,
+				"to": 965920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:05,920",
+				"to": "00:16:06,920"
+			},
+			"offsets": {
+				"from": 965920,
+				"to": 966920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:06,920",
+				"to": "00:16:07,920"
+			},
+			"offsets": {
+				"from": 966920,
+				"to": 967920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:07,920",
+				"to": "00:16:08,920"
+			},
+			"offsets": {
+				"from": 967920,
+				"to": 968920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:08,920",
+				"to": "00:16:09,920"
+			},
+			"offsets": {
+				"from": 968920,
+				"to": 969920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:09,920",
+				"to": "00:16:10,920"
+			},
+			"offsets": {
+				"from": 969920,
+				"to": 970920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:10,920",
+				"to": "00:16:11,920"
+			},
+			"offsets": {
+				"from": 970920,
+				"to": 971920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:11,920",
+				"to": "00:16:12,920"
+			},
+			"offsets": {
+				"from": 971920,
+				"to": 972920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:12,920",
+				"to": "00:16:13,920"
+			},
+			"offsets": {
+				"from": 972920,
+				"to": 973920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:13,920",
+				"to": "00:16:14,920"
+			},
+			"offsets": {
+				"from": 973920,
+				"to": 974920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:14,920",
+				"to": "00:16:15,920"
+			},
+			"offsets": {
+				"from": 974920,
+				"to": 975920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:15,920",
+				"to": "00:16:16,920"
+			},
+			"offsets": {
+				"from": 975920,
+				"to": 976920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:16,920",
+				"to": "00:16:17,920"
+			},
+			"offsets": {
+				"from": 976920,
+				"to": 977920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:17,920",
+				"to": "00:16:18,920"
+			},
+			"offsets": {
+				"from": 977920,
+				"to": 978920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:18,920",
+				"to": "00:16:19,920"
+			},
+			"offsets": {
+				"from": 978920,
+				"to": 979920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:19,920",
+				"to": "00:16:20,920"
+			},
+			"offsets": {
+				"from": 979920,
+				"to": 980920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:20,920",
+				"to": "00:16:21,920"
+			},
+			"offsets": {
+				"from": 980920,
+				"to": 981920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:21,920",
+				"to": "00:16:22,920"
+			},
+			"offsets": {
+				"from": 981920,
+				"to": 982920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:22,920",
+				"to": "00:16:23,920"
+			},
+			"offsets": {
+				"from": 982920,
+				"to": 983920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:23,920",
+				"to": "00:16:24,920"
+			},
+			"offsets": {
+				"from": 983920,
+				"to": 984920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:24,920",
+				"to": "00:16:25,920"
+			},
+			"offsets": {
+				"from": 984920,
+				"to": 985920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:25,920",
+				"to": "00:16:26,920"
+			},
+			"offsets": {
+				"from": 985920,
+				"to": 986920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:26,920",
+				"to": "00:16:27,920"
+			},
+			"offsets": {
+				"from": 986920,
+				"to": 987920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:27,920",
+				"to": "00:16:28,920"
+			},
+			"offsets": {
+				"from": 987920,
+				"to": 988920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:28,920",
+				"to": "00:16:29,920"
+			},
+			"offsets": {
+				"from": 988920,
+				"to": 989920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:29,920",
+				"to": "00:16:30,920"
+			},
+			"offsets": {
+				"from": 989920,
+				"to": 990920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:30,920",
+				"to": "00:16:31,920"
+			},
+			"offsets": {
+				"from": 990920,
+				"to": 991920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:31,920",
+				"to": "00:16:32,920"
+			},
+			"offsets": {
+				"from": 991920,
+				"to": 992920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:32,920",
+				"to": "00:16:33,920"
+			},
+			"offsets": {
+				"from": 992920,
+				"to": 993920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:33,920",
+				"to": "00:16:34,920"
+			},
+			"offsets": {
+				"from": 993920,
+				"to": 994920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:34,920",
+				"to": "00:16:35,920"
+			},
+			"offsets": {
+				"from": 994920,
+				"to": 995920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:35,920",
+				"to": "00:16:36,920"
+			},
+			"offsets": {
+				"from": 995920,
+				"to": 996920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:36,920",
+				"to": "00:16:38,920"
+			},
+			"offsets": {
+				"from": 996920,
+				"to": 998920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:38,920",
+				"to": "00:16:39,920"
+			},
+			"offsets": {
+				"from": 998920,
+				"to": 999920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:39,920",
+				"to": "00:16:40,920"
+			},
+			"offsets": {
+				"from": 999920,
+				"to": 1000920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:40,920",
+				"to": "00:16:41,920"
+			},
+			"offsets": {
+				"from": 1000920,
+				"to": 1001920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:41,920",
+				"to": "00:16:42,920"
+			},
+			"offsets": {
+				"from": 1001920,
+				"to": 1002920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:42,920",
+				"to": "00:16:43,920"
+			},
+			"offsets": {
+				"from": 1002920,
+				"to": 1003920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:43,920",
+				"to": "00:16:44,920"
+			},
+			"offsets": {
+				"from": 1003920,
+				"to": 1004920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:44,920",
+				"to": "00:16:45,920"
+			},
+			"offsets": {
+				"from": 1004920,
+				"to": 1005920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:45,920",
+				"to": "00:16:46,920"
+			},
+			"offsets": {
+				"from": 1005920,
+				"to": 1006920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:46,920",
+				"to": "00:16:47,920"
+			},
+			"offsets": {
+				"from": 1006920,
+				"to": 1007920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:47,920",
+				"to": "00:16:48,920"
+			},
+			"offsets": {
+				"from": 1007920,
+				"to": 1008920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:48,920",
+				"to": "00:16:49,920"
+			},
+			"offsets": {
+				"from": 1008920,
+				"to": 1009920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:49,920",
+				"to": "00:16:50,920"
+			},
+			"offsets": {
+				"from": 1009920,
+				"to": 1010920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:50,920",
+				"to": "00:16:51,920"
+			},
+			"offsets": {
+				"from": 1010920,
+				"to": 1011920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:51,920",
+				"to": "00:16:52,920"
+			},
+			"offsets": {
+				"from": 1011920,
+				"to": 1012920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:52,920",
+				"to": "00:16:53,920"
+			},
+			"offsets": {
+				"from": 1012920,
+				"to": 1013920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:53,920",
+				"to": "00:16:55,920"
+			},
+			"offsets": {
+				"from": 1013920,
+				"to": 1015920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:55,920",
+				"to": "00:16:56,920"
+			},
+			"offsets": {
+				"from": 1015920,
+				"to": 1016920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:56,920",
+				"to": "00:16:57,920"
+			},
+			"offsets": {
+				"from": 1016920,
+				"to": 1017920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:57,920",
+				"to": "00:16:58,920"
+			},
+			"offsets": {
+				"from": 1017920,
+				"to": 1018920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:58,920",
+				"to": "00:16:59,920"
+			},
+			"offsets": {
+				"from": 1018920,
+				"to": 1019920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:16:59,920",
+				"to": "00:17:00,920"
+			},
+			"offsets": {
+				"from": 1019920,
+				"to": 1020920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:00,920",
+				"to": "00:17:01,920"
+			},
+			"offsets": {
+				"from": 1020920,
+				"to": 1021920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:01,920",
+				"to": "00:17:02,920"
+			},
+			"offsets": {
+				"from": 1021920,
+				"to": 1022920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:02,920",
+				"to": "00:17:03,920"
+			},
+			"offsets": {
+				"from": 1022920,
+				"to": 1023920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:03,920",
+				"to": "00:17:04,920"
+			},
+			"offsets": {
+				"from": 1023920,
+				"to": 1024920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:04,920",
+				"to": "00:17:05,920"
+			},
+			"offsets": {
+				"from": 1024920,
+				"to": 1025920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:05,920",
+				"to": "00:17:06,920"
+			},
+			"offsets": {
+				"from": 1025920,
+				"to": 1026920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:06,920",
+				"to": "00:17:07,920"
+			},
+			"offsets": {
+				"from": 1026920,
+				"to": 1027920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:07,920",
+				"to": "00:17:08,920"
+			},
+			"offsets": {
+				"from": 1027920,
+				"to": 1028920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:08,920",
+				"to": "00:17:09,920"
+			},
+			"offsets": {
+				"from": 1028920,
+				"to": 1029920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:09,920",
+				"to": "00:17:10,920"
+			},
+			"offsets": {
+				"from": 1029920,
+				"to": 1030920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:10,920",
+				"to": "00:17:11,920"
+			},
+			"offsets": {
+				"from": 1030920,
+				"to": 1031920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:11,920",
+				"to": "00:17:12,920"
+			},
+			"offsets": {
+				"from": 1031920,
+				"to": 1032920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:12,920",
+				"to": "00:17:13,920"
+			},
+			"offsets": {
+				"from": 1032920,
+				"to": 1033920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:13,920",
+				"to": "00:17:14,920"
+			},
+			"offsets": {
+				"from": 1033920,
+				"to": 1034920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:14,920",
+				"to": "00:17:15,920"
+			},
+			"offsets": {
+				"from": 1034920,
+				"to": 1035920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:15,920",
+				"to": "00:17:16,920"
+			},
+			"offsets": {
+				"from": 1035920,
+				"to": 1036920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:16,920",
+				"to": "00:17:17,920"
+			},
+			"offsets": {
+				"from": 1036920,
+				"to": 1037920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:17,920",
+				"to": "00:17:18,920"
+			},
+			"offsets": {
+				"from": 1037920,
+				"to": 1038920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:18,920",
+				"to": "00:17:19,920"
+			},
+			"offsets": {
+				"from": 1038920,
+				"to": 1039920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:19,920",
+				"to": "00:17:20,920"
+			},
+			"offsets": {
+				"from": 1039920,
+				"to": 1040920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:20,920",
+				"to": "00:17:21,920"
+			},
+			"offsets": {
+				"from": 1040920,
+				"to": 1041920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:21,920",
+				"to": "00:17:22,920"
+			},
+			"offsets": {
+				"from": 1041920,
+				"to": 1042920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:22,920",
+				"to": "00:17:23,920"
+			},
+			"offsets": {
+				"from": 1042920,
+				"to": 1043920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:23,920",
+				"to": "00:17:24,920"
+			},
+			"offsets": {
+				"from": 1043920,
+				"to": 1044920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:24,920",
+				"to": "00:17:25,920"
+			},
+			"offsets": {
+				"from": 1044920,
+				"to": 1045920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:25,920",
+				"to": "00:17:26,920"
+			},
+			"offsets": {
+				"from": 1045920,
+				"to": 1046920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:26,920",
+				"to": "00:17:27,920"
+			},
+			"offsets": {
+				"from": 1046920,
+				"to": 1047920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:27,920",
+				"to": "00:17:28,920"
+			},
+			"offsets": {
+				"from": 1047920,
+				"to": 1048920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:28,920",
+				"to": "00:17:29,920"
+			},
+			"offsets": {
+				"from": 1048920,
+				"to": 1049920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:29,920",
+				"to": "00:17:30,920"
+			},
+			"offsets": {
+				"from": 1049920,
+				"to": 1050920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:30,920",
+				"to": "00:17:31,920"
+			},
+			"offsets": {
+				"from": 1050920,
+				"to": 1051920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:31,920",
+				"to": "00:17:32,920"
+			},
+			"offsets": {
+				"from": 1051920,
+				"to": 1052920
+			},
+			"text": " I'm going to go to the high notes."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:32,920",
+				"to": "00:17:52,920"
+			},
+			"offsets": {
+				"from": 1052920,
+				"to": 1072920
+			},
+			"text": " That's like a big reason why I don't like raw dog on my mouse pad even if it's claw."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:52,920",
+				"to": "00:17:55,920"
+			},
+			"offsets": {
+				"from": 1072920,
+				"to": 1075920
+			},
+			"text": " I'm going to drop the cache."
+		},
+		{
+			"timestamps": {
+				"from": "00:17:55,920",
+				"to": "00:18:10,920"
+			},
+			"offsets": {
+				"from": 1075920,
+				"to": 1090920
+			},
+			"text": " Now, this is one of the very big reasons why I love bringing breach charge, especially in solo queue."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:10,920",
+				"to": "00:18:13,920"
+			},
+			"offsets": {
+				"from": 1090920,
+				"to": 1093920
+			},
+			"text": " Because as you can see here, I was able to drop the cache out two floors."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:13,920",
+				"to": "00:18:16,920"
+			},
+			"offsets": {
+				"from": 1093920,
+				"to": 1096920
+			},
+			"text": " And there's still more floors to go if I want to keep dropping it."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:16,920",
+				"to": "00:18:19,920"
+			},
+			"offsets": {
+				"from": 1096920,
+				"to": 1099920
+			},
+			"text": " And as you can see here, my one teammate gets picked off."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:19,920",
+				"to": "00:18:23,920"
+			},
+			"offsets": {
+				"from": 1099920,
+				"to": 1103920
+			},
+			"text": " So instead of going for a fight, instead of getting picked, I'm just simply waiting for him to coin."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:23,920",
+				"to": "00:18:25,920"
+			},
+			"offsets": {
+				"from": 1103920,
+				"to": 1105920
+			},
+			"text": " But again, I can drop it even further."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:25,920",
+				"to": "00:18:30,920"
+			},
+			"offsets": {
+				"from": 1105920,
+				"to": 1110920
+			},
+			"text": " I can bring it into the server room and we can set up for a play here, which is what I intend to do."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:44,920",
+				"to": "00:18:46,920"
+			},
+			"offsets": {
+				"from": 1124920,
+				"to": 1126920
+			},
+			"text": " I'm going to drop it to bottom floor here."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:46,920",
+				"to": "00:18:47,920"
+			},
+			"offsets": {
+				"from": 1126920,
+				"to": 1127920
+			},
+			"text": " Just get to us right away."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:47,920",
+				"to": "00:18:48,920"
+			},
+			"offsets": {
+				"from": 1127920,
+				"to": 1128920
+			},
+			"text": " I'm going to drop him."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:48,920",
+				"to": "00:18:49,920"
+			},
+			"offsets": {
+				"from": 1128920,
+				"to": 1129920
+			},
+			"text": " We instantly throw goo."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:49,920",
+				"to": "00:18:50,920"
+			},
+			"offsets": {
+				"from": 1129920,
+				"to": 1130920
+			},
+			"text": " Go for his steal."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:50,920",
+				"to": "00:18:51,920"
+			},
+			"offsets": {
+				"from": 1130920,
+				"to": 1131920
+			},
+			"text": " I have a gateway that goes to like fourth floor."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:51,920",
+				"to": "00:18:52,920"
+			},
+			"offsets": {
+				"from": 1131920,
+				"to": 1132920
+			},
+			"text": " Ready?"
+		},
+		{
+			"timestamps": {
+				"from": "00:18:52,920",
+				"to": "00:18:53,920"
+			},
+			"offsets": {
+				"from": 1132920,
+				"to": 1133920
+			},
+			"text": " Go, go."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:53,920",
+				"to": "00:18:54,920"
+			},
+			"offsets": {
+				"from": 1133920,
+				"to": 1134920
+			},
+			"text": " Goo, goo it off."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:54,920",
+				"to": "00:18:55,920"
+			},
+			"offsets": {
+				"from": 1134920,
+				"to": 1135920
+			},
+			"text": " Goo it off."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:55,920",
+				"to": "00:18:56,920"
+			},
+			"offsets": {
+				"from": 1135920,
+				"to": 1136920
+			},
+			"text": " I don't have goo."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:56,920",
+				"to": "00:18:57,920"
+			},
+			"offsets": {
+				"from": 1136920,
+				"to": 1137920
+			},
+			"text": " I don't have goo."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:57,920",
+				"to": "00:18:58,920"
+			},
+			"offsets": {
+				"from": 1137920,
+				"to": 1138920
+			},
+			"text": " I don't have goo."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:58,920",
+				"to": "00:18:58,920"
+			},
+			"offsets": {
+				"from": 1138920,
+				"to": 1138920
+			},
+			"text": " I don't have goo."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:58,920",
+				"to": "00:18:59,920"
+			},
+			"offsets": {
+				"from": 1138920,
+				"to": 1139920
+			},
+			"text": " I don't have goo."
+		},
+		{
+			"timestamps": {
+				"from": "00:18:59,920",
+				"to": "00:19:00,920"
+			},
+			"offsets": {
+				"from": 1139920,
+				"to": 1140920
+			},
+			"text": " I'm dead."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:00,920",
+				"to": "00:19:01,920"
+			},
+			"offsets": {
+				"from": 1140920,
+				"to": 1141920
+			},
+			"text": " I'm dead."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:01,920",
+				"to": "00:19:02,920"
+			},
+			"offsets": {
+				"from": 1141920,
+				"to": 1142920
+			},
+			"text": " I'm dead."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:02,920",
+				"to": "00:19:03,920"
+			},
+			"offsets": {
+				"from": 1142920,
+				"to": 1143920
+			},
+			"text": " I'm dead."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:03,920",
+				"to": "00:19:04,920"
+			},
+			"offsets": {
+				"from": 1143920,
+				"to": 1144920
+			},
+			"text": " I'm dead."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:04,920",
+				"to": "00:19:05,920"
+			},
+			"offsets": {
+				"from": 1144920,
+				"to": 1145920
+			},
+			"text": " Last life on doorway."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:05,920",
+				"to": "00:19:06,920"
+			},
+			"offsets": {
+				"from": 1145920,
+				"to": 1146920
+			},
+			"text": " Doorway."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:06,920",
+				"to": "00:19:07,920"
+			},
+			"offsets": {
+				"from": 1146920,
+				"to": 1147920
+			},
+			"text": " I'm dead."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:07,920",
+				"to": "00:19:07,920"
+			},
+			"offsets": {
+				"from": 1147920,
+				"to": 1147920
+			},
+			"text": " I'm dead."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:07,920",
+				"to": "00:19:07,920"
+			},
+			"offsets": {
+				"from": 1147920,
+				"to": 1147920
+			},
+			"text": " I'm dead."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:07,920",
+				"to": "00:19:08,920"
+			},
+			"offsets": {
+				"from": 1147920,
+				"to": 1148920
+			},
+			"text": " I'm dead."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:08,920",
+				"to": "00:19:09,920"
+			},
+			"offsets": {
+				"from": 1148920,
+				"to": 1149920
+			},
+			"text": " I'm dead."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:09,920",
+				"to": "00:19:10,920"
+			},
+			"offsets": {
+				"from": 1149920,
+				"to": 1150920
+			},
+			"text": " I'm dead."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:10,920",
+				"to": "00:19:11,920"
+			},
+			"offsets": {
+				"from": 1150920,
+				"to": 1151920
+			},
+			"text": " I'm dead."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:11,920",
+				"to": "00:19:12,920"
+			},
+			"offsets": {
+				"from": 1151920,
+				"to": 1152920
+			},
+			"text": " I'm dead."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:12,920",
+				"to": "00:19:13,920"
+			},
+			"offsets": {
+				"from": 1152920,
+				"to": 1153920
+			},
+			"text": " I'm dead."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:13,920",
+				"to": "00:19:14,920"
+			},
+			"offsets": {
+				"from": 1153920,
+				"to": 1154920
+			},
+			"text": " I'm dead."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:14,920",
+				"to": "00:19:15,920"
+			},
+			"offsets": {
+				"from": 1154920,
+				"to": 1155920
+			},
+			"text": " Last life on doorway."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:15,920",
+				"to": "00:19:16,920"
+			},
+			"offsets": {
+				"from": 1155920,
+				"to": 1156920
+			},
+			"text": " Doorway."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:16,920",
+				"to": "00:19:20,680"
+			},
+			"offsets": {
+				"from": 1156920,
+				"to": 1160680
+			},
+			"text": " Last life on the way, the way."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:46,920",
+				"to": "00:19:49,320"
+			},
+			"offsets": {
+				"from": 1186920,
+				"to": 1189320
+			},
+			"text": " You can also come check me out live on Twitch."
+		},
+		{
+			"timestamps": {
+				"from": "00:19:49,320",
+				"to": "00:19:52,080"
+			},
+			"offsets": {
+				"from": 1189320,
+				"to": 1192080
+			},
+			"text": " Now go enjoy the bow, and I will see you in the finals."
+		}
+	]
+}

@@ -6086,7 +6086,10 @@
             "x": 3228.6,
             "y": 3414.5
           },
-          "children": []
+          "children": [],
+          "photos": [
+            "mxzl6g9osrufy.jpg"
+          ]
         },
         {
           "id": "mwv686rzor92q",
@@ -6138,7 +6141,10 @@
             "x": 2348.2,
             "y": 1327
           },
-          "children": []
+          "children": [],
+          "photos": [
+            "mxzl1jb097gol.jpg"
+          ]
         },
         {
           "id": "mwv686rz6jac8",
@@ -6151,7 +6157,10 @@
             "x": 2062.4,
             "y": 2227.1
           },
-          "children": []
+          "children": [],
+          "photos": [
+            "mxzliu80myt8r.jpg"
+          ]
         },
         {
           "id": "mwv686rzxy7pf",
@@ -6164,7 +6173,10 @@
             "x": 1984.1,
             "y": 3504
           },
-          "children": []
+          "children": [],
+          "photos": [
+            "mxzl411ja9q4z.jpg"
+          ]
         },
         {
           "id": "mwv686rzbeeeq",
@@ -6203,7 +6215,10 @@
             "x": 1499,
             "y": 1854.4
           },
-          "children": []
+          "children": [],
+          "photos": [
+            "mxzl3mflrmtzr.jpg"
+          ]
         },
         {
           "id": "mwv686rzecn5d",
@@ -6307,7 +6322,10 @@
             "x": 744.6,
             "y": 3435.9
           },
-          "children": []
+          "children": [],
+          "photos": [
+            "mxzl5iz627vx3.jpg"
+          ]
         },
         {
           "id": "mwv686rzjxtim",
@@ -12004,7 +12022,10 @@
             "x": 2315.6,
             "y": 3605.4
           },
-          "children": []
+          "children": [],
+          "photos": [
+            "mxzknqcxegt76.jpg"
+          ]
         },
         {
           "id": "mwv686hfr9e3k",
@@ -21369,7 +21390,10 @@
             "x": 2244.6,
             "y": 1391.8
           },
-          "children": []
+          "children": [],
+          "photos": [
+            "mxzk7x33m0doq.jpg"
+          ]
         },
         {
           "id": "mwv686y6benb0",
@@ -22236,6 +22260,19 @@
           "gridPos": {
             "x": 4102.6,
             "y": 1134.4
+          }
+        },
+        {
+          "id": "mxzka4wtkib3i",
+          "type": "cashout_station",
+          "imagePos": {
+            "x": 1522.6,
+            "y": 939.5
+          },
+          "children": [],
+          "gridPos": {
+            "x": 1727.8,
+            "y": 2529.8
           }
         }
       ],
@@ -35556,7 +35593,7 @@
       "authorUrl": "https://www.youtube.com/@lycommit",
       "creator": "lycommit",
       "duration": 42899.6,
-      "map": "Fortune Stadium.webp",
+      "map": "Nozomi-Citadel.webp",
       "timestamps": [
         {
           "id": "mx5mex5700gbc",
@@ -37155,7 +37192,6 @@
           "t": 7264,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Nozomi-Citadel.webp",
           "end": 7277,
           "why": "near station ($8000 marker 27 m; their + gone at completion)",
           "predicted": {
@@ -37169,6 +37205,10 @@
               "x": 3320,
               "y": 3060
             }
+          },
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmkanzy6ng7o"
           }
         },
         {
@@ -37281,7 +37321,6 @@
           "t": 7588,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Nozomi-Citadel.webp",
           "end": 7638,
           "why": "near station ($18000 marker 15 m; their + gone ~7675)",
           "cut": {
@@ -37299,6 +37338,10 @@
               "x": 700,
               "y": 2100
             }
+          },
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo3vwfnr5oim"
           }
         },
         {
@@ -37329,8 +37372,6 @@
           "id": "mx5mex571ijuc",
           "t": 7663,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Nozomi-Citadel.webp",
           "predicted": {
             "map": "Nozomi-Citadel.webp",
             "poi": "mwo3tltwv95nf",
@@ -37342,11 +37383,14 @@
               "x": 1640,
               "y": 1450
             }
+          },
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo3tltwv95nf"
           }
         },
         {
           "tag": "cashout_attack",
-          "map": "Nozomi-Citadel.webp",
           "text": "Cashout Attack",
           "id": "mxs89y1d002baea",
           "t": 7663,
@@ -37367,6 +37411,13 @@
               "x": 700,
               "y": 2100
             }
+          },
+          "howFound": {
+            "note": "this is not an attack. \nnot much time is left to do anything"
+          },
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo3vwfnr5oim"
           }
         },
         {
@@ -37469,7 +37520,6 @@
           "t": 7928,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Nozomi-Citadel.webp",
           "end": 7934,
           "why": "near station ($8000 marker 10 m; second cashout)",
           "predicted": {
@@ -37479,6 +37529,10 @@
             "by": "claude",
             "made": 1797892091919,
             "chain": "mx79brwg143a27d"
+          },
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mxh294ig6umw1"
           }
         },
         {
@@ -37532,7 +37586,6 @@
           "t": 7955,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Nozomi-Citadel.webp",
           "end": 7979,
           "why": "after steal (their + gone at completion ~7979)",
           "predicted": {
@@ -37542,6 +37595,10 @@
             "by": "claude",
             "made": 1797892091919,
             "chain": "mx79brwg143a27d"
+          },
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mxh294ig6umw1"
           }
         },
         {
@@ -37697,7 +37754,6 @@
           "t": 8338,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Nozomi-Citadel.webp",
           "end": 8400,
           "why": "after steal (thief not visible: rows 3-4 covered)",
           "predicted": {
@@ -37707,6 +37763,10 @@
             "by": "claude",
             "made": 1797892091919,
             "chain": "mx79brwg1545ed7"
+          },
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mxh2bctyb9vng"
           }
         },
         {
@@ -45878,7 +45938,6 @@
           "t": 33757,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Nozomi-Citadel.webp",
           "end": 33781,
           "why": "after steal",
           "cut": {
@@ -45892,14 +45951,16 @@
             "by": "claude",
             "made": 1797892091919,
             "chain": "mx79brwg7600a1d"
+          },
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmkanzy6ng7o"
           }
         },
         {
           "id": "mxxu4wv50059adb",
           "t": 33757,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Nozomi-Citadel.webp",
           "why": "coin-in",
           "coin": {
             "died": 33740
@@ -45915,6 +45976,10 @@
               "x": 2290,
               "y": 3620
             }
+          },
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwv686hfthjbd"
           }
         },
         {
@@ -46041,7 +46106,6 @@
           "t": 34085,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Nozomi-Citadel.webp",
           "end": 34138,
           "why": "near station",
           "predicted": {
@@ -46051,6 +46115,10 @@
             "by": "claude",
             "made": 1797892091919,
             "chain": "mx79brwg7724f6e"
+          },
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmksxftqlpfn"
           }
         },
         {
@@ -46098,7 +46166,6 @@
           "t": 34181,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Nozomi-Citadel.webp",
           "end": 34193,
           "why": "after steal",
           "predicted": {
@@ -46108,6 +46175,10 @@
             "by": "claude",
             "made": 1797892091919,
             "chain": "mx79brwg7724f6e"
+          },
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmksxftqlpfn"
           }
         },
         {
@@ -48796,7 +48867,7 @@
       "author": "Perzzon",
       "authorUrl": "https://www.twitch.tv/perzzon",
       "creator": "perzzon",
-      "map": "SYS-HORIZON.webp",
+      "map": "Fortune Stadium.webp",
       "duration": 28989.8,
       "timestamps": [
         {
@@ -49969,7 +50040,6 @@
           "t": 3877,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fortune Stadium.webp",
           "end": 3911,
           "why": "1 other bar (final)",
           "cut": {
@@ -49983,6 +50053,10 @@
             "by": "claude",
             "made": 1797892091916,
             "chain": "mx796bn906940bd"
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mxfjjkigjjh34"
           }
         },
         {
@@ -50069,7 +50143,6 @@
           "t": 3960,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fortune Stadium.webp",
           "end": 3970,
           "why": "after steal",
           "predicted": {
@@ -50079,6 +50152,10 @@
             "by": "claude",
             "made": 1797892091916,
             "chain": "mx796bn907394e4"
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mxfjjkigjjh34"
           }
         },
         {
@@ -50191,7 +50268,6 @@
           "t": 4157,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fortune Stadium.webp",
           "end": 4190,
           "why": "after steal",
           "cut": {
@@ -50205,14 +50281,16 @@
             "by": "claude",
             "made": 1797892091917,
             "chain": "mx796bn90817763"
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwjx3svb7dojq"
           }
         },
         {
           "id": "mxxu4wuw00223b6",
           "t": 4157,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fortune Stadium.webp",
           "why": "coin-in",
           "coin": {
             "died": 4125
@@ -50228,6 +50306,10 @@
               "x": 2010,
               "y": 3530
             }
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwv686rzxy7pf"
           }
         },
         {
@@ -54871,13 +54953,44 @@
           ]
         },
         {
+          "id": "mxzkvcdg001d9fb",
+          "t": 18084,
+          "text": "Spawn",
+          "pending": "spawn",
+          "map": "Monaco.webp",
+          "why": "coin-in",
+          "coin": {
+            "died": 18068
+          },
+          "predicted": {
+            "map": "Monaco.webp",
+            "poi": "mwv686y6m3xe8",
+            "why": "Coin-in 3 s before the Attack (our S22 box B stolen at 5:01:27): the Attack's spawn. In the world at 5:01:24.5 (wireframe) with teammate ZyllmTv 8 m away; 5:01:25.5 a reddish dirt path with a rock wall on the right and a curved yellow-floored walkway with white rails up-left (like Cliffside's walkway at 5:08:30); 5:01:26 dirt path among olive trees, low stone walls, a lamp post, B (yellow, digits unreadable) ahead; A pinned left 145 m all along (pink's box, station unknown: not usable). No compass digits until 5:01:33 (fog). 5:01:28 B ~53 m (blurry) on a low red-tile roof, 5:01:30 B CASHOUT $8000 50 m right of centre at a yellow-kerbed roundabout with a palm and the Cathedral's arched stone front on the LEFT: I place that at the yellow oval south of the Cathedral (2775, 976 [you: Mato 0:40:11 landmark]); S22 from there is 654 units = 47 m at 14 u/m (59 m at 11). Then a jump pad onto Villas roofs facing ~78-84 (compass E, 5:01:34-5:01:38) and the raised road at (3538, 1270) facing ~218, B 20 m at 5:01:40 [you: Perzzon 5:01:40 photo], which fits the route. Spawn: within ~30-40 m (5.5 s) of the oval and ~50-75 m from S22. sp16 (2345, 951): 33 m W of the oval at 14 u/m, B 77 m at landing (a bit far for the ~53 m read at +3 s), east-facing run matches B ahead the whole time; Cliffside-like walkway in the first frame. sp13 (3033, 409, Park): B 52 m (fits the flat 53 -> 50 readings) but 44 m from the oval (8 m/s). sp12 (3065, 1036): S22 only 26-33 m away, against >= 50 m read: FAIL at both 11 and 14. No compass and no second usable marker: guess (sp16 vs sp13 a coin flip)",
+            "by": "claude",
+            "made": 1797997806615,
+            "runnerUp": "mwv686y6vs0s7",
+            "at": {
+              "x": 2450,
+              "y": 930
+            }
+          }
+        },
+        {
           "id": "mx796bn9355eaf6",
           "t": 18087,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
           "map": "Monaco.webp",
           "end": 18115,
-          "why": "after steal"
+          "why": "after steal",
+          "predicted": {
+            "map": "Monaco.webp",
+            "poi": "mxdr711hxy9z5",
+            "why": "Ends in our steal: the Defend at 05:01:55, which you linked to Cashout Station 22. The Defend before it (stolen) is there too. Sure.",
+            "by": "claude",
+            "made": 1797996895977,
+            "chain": "mx796bn935809f4"
+          }
         },
         {
           "id": "mx796bn93562b19",
@@ -54992,13 +55105,43 @@
           ]
         },
         {
+          "id": "mxzkvcdg002899f",
+          "t": 18294,
+          "text": "Spawn",
+          "pending": "spawn",
+          "map": "Monaco.webp",
+          "why": "coin-in",
+          "coin": {
+            "died": 18277
+          },
+          "predicted": {
+            "map": "Monaco.webp",
+            "poi": "mwv686y6vymhh",
+            "why": "Coin-in 3 s before the Attack (our S31 box D stolen at 5:04:57): the Attack's spawn. Lands inside a yellow-beamed concrete construction building with stairs and THE FINALS barriers (Construction zone look). 5:04:55.5 compass ~120, D CASHOUT $12000 75 m left of centre (-536 px), C pinned left 104 m (pink's box, unknown station); 5:04:56.5 up the stairs; 5:04:58.5-5:04:59 compass ~56 (E 75 px right of centre), D CASHOUT $12000 73 m just right of centre / dead centre, C 115 m left; FOV ~130 reconciles the two D bearings at ~60-70. Then a jump pad: at 5:05:02 the user's spot (3871, 2032) facing NE, D 41 m [you: Perzzon 5:05:02 photo] (high mid-jump). Fit: S31 (4223, 2233) back 75 m along ~245: at 14 u/m (the MatoTM 0:24:18 sp18 -> S1 long pair: 1335 units / 95 m) it lands at ~(3270, 1790), 9 m from sp10; sp10 -> S31 = 1135 units = 81 m at 14 (75 read, PASS), bearing 68 (PASS). At 11 u/m (the answers' figure) sp10 is 103 m (37 % long, FAIL) and the fit is ~(3540, 1870), ~35 m E of sp10 by the S12 construction building; at 9.9 (the 5:05:02 user pair, but read from high up) farther still. It FAILs only at the short-reading scale, so not a FAIL; sp10 also sits in the Construction yard the frames show. Runner-up none at (3540, 1870) (if Monaco's scale is ~11 for this). likely",
+            "by": "claude",
+            "made": 1797997806615,
+            "at": {
+              "x": 3270,
+              "y": 1790
+            }
+          }
+        },
+        {
           "id": "mx796bn93637d54",
           "t": 18297,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
           "map": "Monaco.webp",
           "end": 18321,
-          "why": "after steal"
+          "why": "after steal",
+          "predicted": {
+            "map": "Monaco.webp",
+            "poi": "mxfaop93bqzql",
+            "why": "Ends in our steal: the Defend at 05:05:21, which you linked to Cashout Station 31. The Defend before it (stolen) is there too. Sure.",
+            "by": "claude",
+            "made": 1797996895977,
+            "chain": "mx796bn93654a70"
+          }
         },
         {
           "id": "mx796bn9364c0ad",
@@ -55069,7 +55212,19 @@
           "tag": "cashout_attack",
           "map": "Monaco.webp",
           "end": 18514,
-          "why": "near station"
+          "why": "near station",
+          "predicted": {
+            "map": "Monaco.webp",
+            "poi": "mxb3hqvh7f6r4",
+            "why": "Not-attack check first: 19 s at the match's end, but it IS an attack: 5:07:55 the creator GETTING REVIVED; 5:08:05 inside the Cathedral nave (stained-glass windows), A CASHOUT 64 m lower-left; 5:08:15 (round clock 0:18) high on the cliff top over the sea, A CASHOUT $36000 54 m ahead and below; 5:08:20-5:08:25 in a rock-walled tunnel with lanterns, A CASHOUT $36000 ahead, fighting a purple-team player; 5:08:28 the yellow box 6 m ahead in the cave (A 6m), ELIMINATED KARTOFFELPUE; 5:08:30 on the yellow-floored cliff walkway with the railing / sea on the left and the rock wall on the right, A 14 m; 5:08:34 QUALIFIED. The scoreboard row with + $36,000 went orange -> purple at ~5:08:20 (purple stole it; we're the blue $40,000 row with no + of our own), so we were attacking the A box. The only cave in the map's knowledge is S14's (Cliffside: 'in the cave area by the southern cliffs; the blue mesh wall on the left on the way' [you: Mato 0:40:11, 0:40:19]): the walkway with the railing on the left at 5:08:30 matches. Cross-check: 5:08:05's A 64 m from the Cathedral's south nave (S15's end wall, ~2785, 1288) -> S14 is 911 units = 65 m at 14 u/m (83 m at 11): PASS at the long-reading scale (14.1 from the MatoTM 0:24:18 sp18 -> S1 pair), FAIL-ish at 11, and the nave's exact spot is assumed. Runner-up S4 (Cliffside's other icon, a Suspended Structures container; this round is Standard Issue, so unlikely). sure (box in view at 6 m in S14's user-described cave)",
+            "by": "claude",
+            "made": 1797997806454,
+            "runnerUp": "mwqsboynsyny9",
+            "at": {
+              "x": 2184,
+              "y": 603
+            }
+          }
         },
         {
           "id": "mx5ngv2c2008ac5",
@@ -58415,7 +58570,7 @@
       "author": "Appoh",
       "authorUrl": "https://www.twitch.tv/appoh",
       "creator": "appoh",
-      "map": "Galaxy Estates.webp",
+      "map": "Fortune Stadium.webp",
       "duration": 25720,
       "timestamps": [
         {
@@ -58973,7 +59128,6 @@
           "t": 1317,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fortune Stadium.webp",
           "end": 1337,
           "why": "after steal",
           "predicted": {
@@ -58983,6 +59137,10 @@
             "by": "claude",
             "made": 1797892091922,
             "chain": "mx77yhrw0285288"
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwk5n19xqo17k"
           }
         },
         {
@@ -59008,7 +59166,8 @@
             "by": "claude",
             "made": 1797893427972,
             "notAttack": true
-          }
+          },
+          "verdict": "not_attack"
         },
         {
           "id": "mx77yhrw0326b22",
@@ -59047,7 +59206,6 @@
           "t": 1407,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fortune Stadium.webp",
           "end": 1470,
           "why": "after steal",
           "predicted": {
@@ -59057,6 +59215,10 @@
             "by": "claude",
             "made": 1797892091923,
             "chain": "mx77yhrw0386238"
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mxf8o6jbn5snu"
           }
         },
         {
@@ -59120,7 +59282,6 @@
           "t": 1531,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fortune Stadium.webp",
           "end": 1570,
           "why": "near station",
           "predicted": {
@@ -59134,6 +59295,10 @@
               "x": 1915,
               "y": 4700
             }
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwjx3svb7dojq"
           }
         },
         {
@@ -61867,8 +62032,6 @@
           "id": "mx5o0e9z138b9c6",
           "t": 10846,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fortune Stadium.webp",
           "predicted": {
             "map": "Fortune Stadium.webp",
             "poi": "mwv686rzxdx9y",
@@ -61880,6 +62043,10 @@
               "x": 3120,
               "y": 3380
             }
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwv686rzxdx9y"
           }
         },
         {
@@ -61887,7 +62054,6 @@
           "t": 10856,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fortune Stadium.webp",
           "end": 10898,
           "why": "2+ other bars",
           "predicted": {
@@ -61897,6 +62063,10 @@
             "by": "claude",
             "made": 1797892091922,
             "chain": "mx77yhrw1897430"
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mxfjxq3fz8yb8"
           }
         },
         {
@@ -61953,7 +62123,6 @@
           "t": 10947,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fortune Stadium.webp",
           "end": 10986,
           "why": "near station (26 m down to 12 m)",
           "predicted": {
@@ -61967,6 +62136,35 @@
               "x": 500,
               "y": 2290
             }
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwjwlz3lo7d7m"
+          }
+        },
+        {
+          "id": "mxxuatjl0039b9e",
+          "t": 11012,
+          "text": "Spawn",
+          "why": "coin-in",
+          "coin": {
+            "died": 10980
+          },
+          "predicted": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwv686rz6jac8",
+            "why": "Creator's coin-in (died ~3:03:00 at the S1 fight). First frames 3:03:32-3:03:33: an orange-and-white Holtow interior, orange floor with big white HOLTOW lettering, bare concrete walls with pipes, an orange window frame (Sector 1 / 3 look [you: Appoh 0:11:47 'orange = Sector 1 or 3']); marker B CASHOUT $18000 (purple's row, a station nobody linked) 158-161 m pinned left, so no fit from it; vault 6 40 m (not used); compass unreadable in every landing frame. By 3:03:36 we're on a THE FINALS chevron jump pad over a gap, launched E, and at 3:03:38 we're on Sector 2's teal court under the orange ENGIMO lettering on glass, the user's 3:03:57 court spot (2634, 2489) [you: photo 2937768620_030357]. 4-6 s from an orange Sector 1 interior to a pad onto the court = Sector 1's east edge facing Sector 2 (the pad triangles at ~(2194, 2359) are [mine]). sp14 (2062, 2227, Sector 1) is ~12 m from that pad; sp12 (2492, 2240, no zone, on Sector 2's west edge) would need no pad to reach the court and isn't orange; sp6 / sp17 are 35-40 m from any pad. The spawn is 29 s before our 3:04:01 plug-in at S17 (user-linked) and 39 s before the 3:04:11 'after steal' Attack: we went straight for S17 (a teammate had the vault box), so it is that Attack's spawn only through our own Defend. zone only (no marker reading on a linked station from the landing).",
+            "by": "claude",
+            "made": 1797893585263,
+            "runnerUp": "mwv686rzygg06",
+            "at": {
+              "x": 2080,
+              "y": 2240
+            }
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwv686rz6jac8"
           }
         },
         {
@@ -62028,7 +62226,6 @@
           "t": 11051,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fortune Stadium.webp",
           "end": 11065,
           "why": "after steal",
           "predicted": {
@@ -62038,6 +62235,10 @@
             "by": "claude",
             "made": 1797892091922,
             "chain": "mx77yhrw1975102"
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mxfjzpbke77f7"
           }
         },
         {
@@ -62077,7 +62278,6 @@
           "t": 11085,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fortune Stadium.webp",
           "end": 11171,
           "why": "after steal",
           "cut": {
@@ -62091,6 +62291,35 @@
             "by": "claude",
             "made": 1797892091922,
             "chain": "mx77yhrw1975102"
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mxfjzpbke77f7"
+          }
+        },
+        {
+          "id": "mxxuatjl004d68a",
+          "t": 11085,
+          "text": "Spawn",
+          "why": "coin-in",
+          "coin": {
+            "died": 11068
+          },
+          "predicted": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwk4slclr94ui",
+            "why": "Creator's coin-in, the same second as the 3:04:45 'after steal' Attack (S17 by the chain from the user-linked Defend): the Attack's spawn. Landing 3:04:46-3:04:47: an outdoor teal track with white lane lines along a white concrete wall and louvred glass (Sector 2's east-edge look, as at 3:00:47), facing ~357-002 (N read on the compass), A CASHOUT $18000 (pink's +$18,000 = our S17 box they stole back) ~40 m (digits blurred: 40 or 48) at 200-245 px left of centre -> ~333 at FOV ~130 (~343 at 100). Fit: S17 (2877, 2747) + 40 m back along ~153 lands (3150-3175, 2160-2215). sp3 (3212, 1989): S17 at 336, 829 u = 51 m at 16.4 / 56 m at 14.9: bearing PASS (3-9 deg), distance 40 vs ~50 one to two seconds after landing: PASS if the digits are 48, borderline if 40; 12-16 m from the fit. sp8 (3237, 2436): S17 at 311, 29-32 m: bearing 22-34 deg off: FAIL; distance 25-38 % short of 40. sp10 (2864, 2399): S17 due N (0-5 deg, 23 m): bearing FAIL at FOV 130, distance FAIL. likely.",
+            "by": "claude",
+            "made": 1797893585264,
+            "runnerUp": "mwv686rzxxhe9",
+            "at": {
+              "x": 3170,
+              "y": 2170
+            }
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwk4slclr94ui"
           }
         },
         {
@@ -65112,14 +65341,34 @@
           "tag": "cashout_attack",
           "map": "Galaxy Estates.webp",
           "end": 22041,
-          "why": "after steal"
+          "why": "after steal",
+          "predicted": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mxdqxd154z5fc",
+            "why": "After steal: our Defend at 06:05:11, which you linked to Cashout Station 15, was stolen as this Attack starts: the thief's box is there. But we were wiped at 06:07:00: after the respawn we may have gone for another cashout. Likely; check the first attempt.",
+            "by": "claude",
+            "made": 1797997092982,
+            "chain": "mx77yhrw396d6f6"
+          }
         },
         {
           "id": "mx5o0e9z27030c3",
           "t": 22046,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Galaxy Estates.webp"
+          "map": "Galaxy Estates.webp",
+          "predicted": {
+            "map": "Galaxy Estates.webp",
+            "poi": null,
+            "why": "Team respawn after our 6:07:00 wipe (free camera TEAM RESPAWNING IN 2 at 6:07:24; materialising at 6:07:26, compass ~272, B ?2 m (22 or 32, blurred) on the left at x~290, not edge-pinned, so ~225-240; VAULT 5 headline 108 m pinned at centre: distance only). On the ground 6:07:28 facing ~205 on a front lawn with a white picket fence and a siding house on the right, the orange-lettered east road on the left; 6:07:30 B 14 m right, 6:07:32 B 9 m high up-right (the box is in S4's house), 6:07:36 we have passed it heading S, boundary wall on the left. Fit (scale: map.md 9.8 u/m long / 8.8 short; no confirmed long pair in this match, the readings are short so 8.8-9.8 both tried): back from S4 (4227, 1475) along ~45-55 by 22-32 m at drop-in and ~30 by 14 m at +4 s, about (4330-4450, 1600-1730), centre ~(4350, 1650). sp24 (4050, 1548) is ~33 m (320 u) W of the fit: S4 from it is 192 u (20-22 m, distance PASS) but at 112 (ESE), bearing/side FAIL (the marker would be behind-left at the drop-in and left at 6:07:30, it was left-front then right). No other icon within ~45 m (sp22 (4079, 2018) 48 m N, S4 at 165 from it, FAIL; sp23 / sp5 farther). The look (roadside lawn on the east boundary) also differs from sp24's linked drop-in (impieux 3:33:34: backyards with a COMETA brick wall, facing N). So a missing icon on the east edge, NNE of S4, by the boundary; runner-up sp24. Not this Attack's spawn in the attempt sense: 'Let's move to Vault 5' at 6:07:30, we ran S past S4 to vault 5 by the rocks (56 m at 6:07:36, 'grabbed a cash box' 6:08:06), the box went to S4 (Team Started Cashout 6:08:09), was stolen, and the 6:08:33 Attack is us taking it back. likely",
+            "by": "claude",
+            "made": 1797997435384,
+            "runnerUp": "mx9uwuajikma4",
+            "at": {
+              "x": 4350,
+              "y": 1650
+            }
+          }
         },
         {
           "id": "mx77yhrw39922d2",
@@ -65170,7 +65419,15 @@
           "tag": "cashout_attack",
           "map": "Galaxy Estates.webp",
           "end": 22152,
-          "why": "after steal"
+          "why": "after steal",
+          "predicted": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr1vruo2xfte",
+            "why": "Ends in our steal: the Defend at 06:09:12, which you linked to Cashout Station 4. The Defend before it (stolen) is there too. Sure.",
+            "by": "claude",
+            "made": 1797997092982,
+            "chain": "mx77yhrw403776f"
+          }
         },
         {
           "id": "mx77yhrw402a077",
@@ -65423,6 +65680,26 @@
           "photos": [
             "mxfb7tbo4z421.jpg"
           ]
+        },
+        {
+          "id": "mxxl1pus001349e",
+          "t": 22702,
+          "text": "Spawn",
+          "map": "Galaxy Estates.webp",
+          "why": "coin-in",
+          "coin": {
+            "died": 22685
+          },
+          "link": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mx9uvikn1f9md"
+          },
+          "howFound": {
+            "moments": [
+              22702
+            ],
+            "note": "From your note on the 6:18:23 Attack: \"this coin in spawn at spawn 18 should be linked with this cashout attack.\""
+          }
         },
         {
           "id": "mx77yhrw4123610",
@@ -66656,72 +66933,6 @@
           "t": 25587,
           "text": "Finish",
           "result": "2nd place"
-        },
-        {
-          "id": "mxxl1pus001349e",
-          "t": 22702,
-          "text": "Spawn",
-          "map": "Galaxy Estates.webp",
-          "why": "coin-in",
-          "coin": {
-            "died": 22685
-          },
-          "link": {
-            "map": "Galaxy Estates.webp",
-            "poi": "mx9uvikn1f9md"
-          },
-          "howFound": {
-            "moments": [
-              22702
-            ],
-            "note": "From your note on the 6:18:23 Attack: \"this coin in spawn at spawn 18 should be linked with this cashout attack.\""
-          }
-        },
-        {
-          "id": "mxxuatjl0039b9e",
-          "t": 11012,
-          "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fortune Stadium.webp",
-          "why": "coin-in",
-          "coin": {
-            "died": 10980
-          },
-          "predicted": {
-            "map": "Fortune Stadium.webp",
-            "poi": "mwv686rz6jac8",
-            "why": "Creator's coin-in (died ~3:03:00 at the S1 fight). First frames 3:03:32-3:03:33: an orange-and-white Holtow interior, orange floor with big white HOLTOW lettering, bare concrete walls with pipes, an orange window frame (Sector 1 / 3 look [you: Appoh 0:11:47 'orange = Sector 1 or 3']); marker B CASHOUT $18000 (purple's row, a station nobody linked) 158-161 m pinned left, so no fit from it; vault 6 40 m (not used); compass unreadable in every landing frame. By 3:03:36 we're on a THE FINALS chevron jump pad over a gap, launched E, and at 3:03:38 we're on Sector 2's teal court under the orange ENGIMO lettering on glass, the user's 3:03:57 court spot (2634, 2489) [you: photo 2937768620_030357]. 4-6 s from an orange Sector 1 interior to a pad onto the court = Sector 1's east edge facing Sector 2 (the pad triangles at ~(2194, 2359) are [mine]). sp14 (2062, 2227, Sector 1) is ~12 m from that pad; sp12 (2492, 2240, no zone, on Sector 2's west edge) would need no pad to reach the court and isn't orange; sp6 / sp17 are 35-40 m from any pad. The spawn is 29 s before our 3:04:01 plug-in at S17 (user-linked) and 39 s before the 3:04:11 'after steal' Attack: we went straight for S17 (a teammate had the vault box), so it is that Attack's spawn only through our own Defend. zone only (no marker reading on a linked station from the landing).",
-            "by": "claude",
-            "made": 1797893585263,
-            "runnerUp": "mwv686rzygg06",
-            "at": {
-              "x": 2080,
-              "y": 2240
-            }
-          }
-        },
-        {
-          "id": "mxxuatjl004d68a",
-          "t": 11085,
-          "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fortune Stadium.webp",
-          "why": "coin-in",
-          "coin": {
-            "died": 11068
-          },
-          "predicted": {
-            "map": "Fortune Stadium.webp",
-            "poi": "mwk4slclr94ui",
-            "why": "Creator's coin-in, the same second as the 3:04:45 'after steal' Attack (S17 by the chain from the user-linked Defend): the Attack's spawn. Landing 3:04:46-3:04:47: an outdoor teal track with white lane lines along a white concrete wall and louvred glass (Sector 2's east-edge look, as at 3:00:47), facing ~357-002 (N read on the compass), A CASHOUT $18000 (pink's +$18,000 = our S17 box they stole back) ~40 m (digits blurred: 40 or 48) at 200-245 px left of centre -> ~333 at FOV ~130 (~343 at 100). Fit: S17 (2877, 2747) + 40 m back along ~153 lands (3150-3175, 2160-2215). sp3 (3212, 1989): S17 at 336, 829 u = 51 m at 16.4 / 56 m at 14.9: bearing PASS (3-9 deg), distance 40 vs ~50 one to two seconds after landing: PASS if the digits are 48, borderline if 40; 12-16 m from the fit. sp8 (3237, 2436): S17 at 311, 29-32 m: bearing 22-34 deg off: FAIL; distance 25-38 % short of 40. sp10 (2864, 2399): S17 due N (0-5 deg, 23 m): bearing FAIL at FOV 130, distance FAIL. likely.",
-            "by": "claude",
-            "made": 1797893585264,
-            "runnerUp": "mwv686rzxxhe9",
-            "at": {
-              "x": 3170,
-              "y": 2170
-            }
-          }
         }
       ]
     },
@@ -66732,7 +66943,7 @@
       "author": "impieux",
       "authorUrl": "https://www.twitch.tv/impieux",
       "creator": "impieux",
-      "map": "SYS-HORIZON.webp",
+      "map": "Fortune Stadium.webp",
       "duration": 26425.3,
       "timestamps": [
         {
@@ -67109,13 +67320,44 @@
           "why": "scoreboard"
         },
         {
+          "id": "mxzl0ecq0019278",
+          "t": 946,
+          "text": "Spawn",
+          "pending": "spawn",
+          "map": "Monaco.webp",
+          "why": "coin-in",
+          "coin": {
+            "died": 928
+          },
+          "predicted": {
+            "map": "Monaco.webp",
+            "poi": "mwv686y65go3r",
+            "why": "Coin-in (died 0:15:28, credits screen, back at 0:15:46 alone with blue shards; teammates Skips 20 m, Jow 77-88 m). It starts the 0:16:12 Attack: from it we ran straight E to C, which reads 42 m in the hanging container at 0:16:15 and is stolen at 0:16:46 (Defend linked S24), so C = S24; D = S2 (the 0:18:19 Defend, linked). Look at +0.5-1 s (facing 199-202): a street corner by a yellow house with shutters, trees and a lamp post, a curving yellow-kerbed road, the arena's big yellow MONACO wall with a character billboard ahead-right (~255 deg), then at +4 s a narrow paved alley E between yellow and cream houses with a light arch: the Shopping District's west / Royal Plaza's east edge. No user photo for sp20 / sp22. FOV calibrated from vault 4's marker across a turn (0:15:49.5 facing 152 at -46 px, 0:15:50.5 facing 109 at +376 px): ~127 deg. Readings at 0:15:50 (facing 118): C 193 m at -225 px -> ~93 deg; D 238-241 m at ~134 deg (two frames agree). Scale 12.2 u/m from this match's linked sp1 0:13:22 -> S20 (B 119 m on the ground, 1457 units). Distances alone at 12.2 put us at (1880, 2441); the bearings from there are 96 / 136 (read 93 / 134: PASS); bearing fits give (1833, 2330). Walked back ~8-10 m (we stood at the corner 3 s, vault distance 184 -> 182 m, then ran E) -> spawn ~(1770, 2440) +-20 m. Icons: sp22 (1716, 2752) ~26 m (C 211 / D 266 m predicted vs 193 / 238 read after ~10 m E: 8-12 % long, inside the slack; at 13 u/m the fit is 14 m from it); sp20 (2049, 2678) ~30 m (C 183 / D 244: D fits, but C reads longer than from the icon although we had moved toward C: FAIL-ish); sp19 (2164, 1886) ~45 m (D 190 m, FAIL); sp15 69 m FAIL. sp22 and sp20 are 28 m apart, under the ~40 m that markers split; no photo to decide. Both fits sit ~25-30 m from either icon, so a missing icon near (1770-1880, 2400-2440) (east of Royal Plaza, by the grad 0:24:47 roof) is possible. Guess. [check: the pick is ~26 m from the estimated spot; nearest icon Spawn 22 ~26 m]",
+            "by": "claude",
+            "made": 1797997665654,
+            "runnerUp": "mwv686y67lwk8",
+            "at": {
+              "x": 1770,
+              "y": 2440
+            }
+          }
+        },
+        {
           "id": "mx9pn2sp03039a6",
           "t": 972,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
           "map": "Monaco.webp",
           "end": 1006,
-          "why": "2+ other bars"
+          "why": "2+ other bars",
+          "predicted": {
+            "map": "Monaco.webp",
+            "poi": "mxdrjo1etbm2j",
+            "why": "Ends in our steal: the Defend at 00:16:46, which you linked to Cashout Station 24. Sure.",
+            "by": "claude",
+            "made": 1797997092985,
+            "chain": "mx9pn2sp0323770"
+          }
         },
         {
           "id": "mx9pn2sp0318125",
@@ -67190,7 +67432,15 @@
           "tag": "cashout_attack",
           "map": "Monaco.webp",
           "end": 1098,
-          "why": "near station"
+          "why": "near station",
+          "predicted": {
+            "map": "Monaco.webp",
+            "poi": "mwqrs92a7cp4q",
+            "why": "Ends in our steal: the Defend at 00:18:19, which you linked to Cashout Station 2. Sure.",
+            "by": "claude",
+            "made": 1797997092985,
+            "chain": "mx9pn2sp038b400"
+          }
         },
         {
           "id": "mx9pn2sp037eb83",
@@ -67257,7 +67507,19 @@
           "tag": "cashout_attack",
           "map": "Monaco.webp",
           "end": 1257,
-          "why": "near station"
+          "why": "near station",
+          "predicted": {
+            "map": "Monaco.webp",
+            "poi": "mwqs3nqmxpwzo",
+            "why": "Real Attack (2 min, fighting at the box). Target: scoreboard row 2 '+ $18,000' (0:18:58 pink, 0:19:13-0:19:38 purple: it changed hands, then '+ $36,000' from ~0:20:18, as the Start note says); its marker is A 'CASHOUT $18000' (0:19:28 73 m, 0:19:38 15 m, 0:19:58 28 m, 0:20:28 '$36000' 24 m). B (116-164 m) is another cashout, never approached. No spawn: we were already out after our S2 steal (0:18:19) and the vault (0:18:31). Route: 0:19:16 over the Cathedral's rose-window front heading E then turning, A 130 m in the bottom band (behind); 0:19:20-0:19:40 compass 309-322 then 300-359, A 89 -> 73 -> 15 m ahead. 0:19:40-0:19:42: A 14-15 m on a yellow/black hanging structure right above the Royal Plaza ring (the ring's cylinder and curved MONACO walls under it); 0:19:48 on the plaza by an old cannon; 0:19:54 a zipline/ATTACH at the curved MONACO wall; 0:19:58-0:20:38 inside the structure: concrete stairs, yellow walls, open concrete roof, A 21-33 m; 0:20:48 on the structure looking ~95 deg down, A 26 m below (box knocked down or the structure dropped: still its station). Royal Plaza by the user's tells (ring, curved MONACO walls, cannons: S16 photo Mato 1:56:56) and a suspended box there = S3, the only suspended icon in Royal Plaza ('on a suspended structure by the large LED wall', Mato 2:16:55 photo: same yellow hanging box over the curved MONACO wall). No spot placed with a marker reading, so no PASS/FAIL distance check; S16 (ground, by the cylinder) is 9 m from S3 = the same station to the user, so the runner-up is S23 (Royal Plaza NE, a hanging box seen from the east roofs, ~45 m away). Scale 12.2 u/m (this match's sp1 0:13:22 -> S20 B 119 m). Likely.",
+            "by": "claude",
+            "made": 1797997665491,
+            "runnerUp": "mxdral3z4bslm",
+            "at": {
+              "x": 1005,
+              "y": 2525
+            }
+          }
         },
         {
           "id": "mx9pn2sp042fc90",
@@ -73152,7 +73414,15 @@
             "from": 18306,
             "n": 2
           },
-          "why": "2+ other bars; attempt 2, after our wipe"
+          "why": "2+ other bars; attempt 2, after our wipe",
+          "predicted": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr4496fhygck",
+            "why": "Ends in our steal: the Defend at 05:06:23, which you linked to Cashout Station 8. Sure.",
+            "by": "claude",
+            "made": 1797996895969,
+            "chain": "mx9pn2sp51288ff"
+          }
         },
         {
           "id": "mx9pn2sp5109f7f",
@@ -74658,7 +74928,6 @@
           "t": 23143,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fortune Stadium.webp",
           "end": 23158,
           "why": "2+ other bars",
           "predicted": {
@@ -74668,6 +74937,10 @@
             "by": "claude",
             "made": 1797892091922,
             "chain": "mx9pn2sp631eb79"
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwmlshu73gywh"
           }
         },
         {
@@ -74715,8 +74988,6 @@
           "id": "mxxu846w0013e6d",
           "t": 23188,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fortune Stadium.webp",
           "why": "coin-in",
           "coin": {
             "died": 23171
@@ -74732,6 +75003,10 @@
               "x": 1570,
               "y": 2320
             }
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwk6t5k2lgn3n"
           }
         },
         {
@@ -74739,7 +75014,6 @@
           "t": 23192,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fortune Stadium.webp",
           "end": 23252,
           "why": "after steal",
           "cut": {
@@ -74753,6 +75027,10 @@
             "by": "claude",
             "made": 1797892091922,
             "chain": "mx9pn2sp631eb79"
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwmlshu73gywh"
           }
         },
         {
@@ -74775,8 +75053,6 @@
           "id": "mx9pn2sp635e1a7",
           "t": 23278,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fortune Stadium.webp",
           "predicted": {
             "map": "Fortune Stadium.webp",
             "poi": "mwv686rz8wbln",
@@ -74788,6 +75064,10 @@
               "x": 2320,
               "y": 1260
             }
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwv686rz8wbln"
           }
         },
         {
@@ -74795,7 +75075,6 @@
           "t": 23320,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fortune Stadium.webp",
           "end": 23397,
           "why": "2+ other bars",
           "predicted": {
@@ -74805,6 +75084,10 @@
             "by": "claude",
             "made": 1797892091922,
             "chain": "mx9pn2sp6390697"
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mxfaizjv8uuak"
           }
         },
         {
@@ -74874,7 +75157,6 @@
           "t": 23417,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fortune Stadium.webp",
           "end": 23451,
           "why": "near station",
           "predicted": {
@@ -74888,6 +75170,10 @@
               "x": 520,
               "y": 2380
             }
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwjwlz3lo7d7m"
           }
         },
         {
@@ -74999,14 +75285,13 @@
             "by": "claude",
             "made": 1797893726800,
             "notAttack": true
-          }
+          },
+          "verdict": "not_attack"
         },
         {
           "id": "mx9pn2sp6507abf",
           "t": 23710,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fortune Stadium.webp",
           "predicted": {
             "map": "Fortune Stadium.webp",
             "poi": "mwv686rzhpflf",
@@ -75018,6 +75303,10 @@
               "x": 1470,
               "y": 1790
             }
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwv686rzhpflf"
           }
         },
         {
@@ -75040,8 +75329,6 @@
           "id": "mx9pn2sp653ba8d",
           "t": 23806,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fortune Stadium.webp",
           "predicted": {
             "map": "Fortune Stadium.webp",
             "poi": "mwv686rzxy7pf",
@@ -75053,6 +75340,10 @@
               "x": 2000,
               "y": 3480
             }
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwv686rzxy7pf"
           }
         },
         {
@@ -75060,7 +75351,6 @@
           "t": 23818,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fortune Stadium.webp",
           "end": 23879,
           "why": "1 other bar (final)",
           "predicted": {
@@ -75070,6 +75360,10 @@
             "by": "claude",
             "made": 1797892091921,
             "chain": "mx9pn2sp6571ca0"
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mx6lpfzu7ogz2"
           }
         },
         {
@@ -75149,7 +75443,6 @@
           "t": 24026,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Fortune Stadium.webp",
           "end": 24066,
           "why": "1 other bar (final)",
           "cut": {
@@ -75167,14 +75460,16 @@
               "x": 1920,
               "y": 4690
             }
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwjx3svb7dojq"
           }
         },
         {
           "id": "mx9pn2sp66361bb",
           "t": 24026,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fortune Stadium.webp",
           "predicted": {
             "map": "Fortune Stadium.webp",
             "poi": "mwv686rzx7okt",
@@ -75186,6 +75481,10 @@
               "x": 850,
               "y": 3300
             }
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwv686rzx7okt"
           }
         },
         {
@@ -75200,8 +75499,6 @@
           "id": "mx9pn2sp665544d",
           "t": 24091,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Fortune Stadium.webp",
           "predicted": {
             "map": "Fortune Stadium.webp",
             "poi": "mwv686rzxdx9y",
@@ -75213,11 +75510,14 @@
               "x": 3200,
               "y": 3400
             }
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwv686rzxdx9y"
           }
         },
         {
           "tag": "cashout_attack",
-          "map": "Fortune Stadium.webp",
           "text": "Cashout Attack",
           "id": "mxs89y2i00770de",
           "t": 24091,
@@ -75238,6 +75538,10 @@
               "x": 1920,
               "y": 4690
             }
+          },
+          "link": {
+            "map": "Fortune Stadium.webp",
+            "poi": "mwjx3svb7dojq"
           }
         },
         {
@@ -77953,6 +78257,18 @@
           "cut": {
             "from": 5243,
             "n": 1
+          },
+          "predicted": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mxdt5k6wvh62r",
+            "why": "Not a walk-off after our S16 Complete (1:27:20): from 1:27:03 we head for D (D 213 m ahead, Gateway thrown), we're in a speed tube at 1:27:18 (D 129 m), then Cosmo Physique (1:27:23 a teal room with a wood floor and black slat ceiling, D 75 m; 1:27:33 a white roof by a COMETA-framed door, D 24 m dead ahead at 54; 1:27:38 down a ruined concrete stairwell, D 13 m at ~33, purple enemies); we die at 1:27:50 (D 24 m) and are wiped 1:27:54. The box was never in view. Scale: 9.8 u/m (map.md long readings), and the match's own reading agrees: grey D (the same letter before pink claimed it) 254 m from the user's confirmed S16 spot (1813, 1345) at ~48 (x 1290, FOV 125) gives (3663, 3011): S18 256 m at 49 (9.9 u/m) PASS; S14 251 m at 40 (9.7 u/m) PASS on distance, 8 off on the bearing (not a FAIL with an assumed FOV); S23 208 m (needs 8.0 u/m) FAIL; S13 66 bearing FAIL. Cross-checks at 9.8, each spot back-projected from D's bearing and distance and tested against a confirmed marker: C (our S16) 140 m at 1:27:18: S18 -7 m, S14 -6 m, S23 -51 m FAIL, S13 -27 m FAIL (and C on the wrong side for S13 / S17); grey B 218 / 236 / 255 m at 1:27:23 / 28 / 33 (B = S11: the same letter was pink's B $18000 at S11, linked, at 1:29:20): S18 -1 / +4 / +3 m PASS, S14 +15 / +18 / +13 m (6-8 % long); C 41 m at 1:27:03: S18 +17, S14 +3 (a short reading). S18 and S14 are 39 m apart, and long readings can't really split them; the 1:25:16 bearing and the B fits lean S18, the 1:27:03 / 1:27:18 bearings lean S14. Runner-up S14. Zone (Cosmo Physique NE / E wing) likely; station: zone only.",
+            "by": "claude",
+            "made": 1797998019273,
+            "runnerUp": "mxdler89o58k0",
+            "at": {
+              "x": 3660,
+              "y": 3010
+            }
           }
         },
         {
@@ -78005,6 +78321,14 @@
           "cut": {
             "from": 5346,
             "n": 1
+          },
+          "predicted": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mx9vr5e3vpsyq",
+            "why": "Ends in our steal: the Defend at 01:30:00, which you linked to Cashout Station 11. Sure.",
+            "by": "claude",
+            "made": 1797996895972,
+            "chain": "mx9psgge143359f"
           }
         },
         {
@@ -78012,7 +78336,19 @@
           "t": 5358,
           "text": "Spawn",
           "pending": "spawn",
-          "map": "Galaxy Estates.webp"
+          "map": "Galaxy Estates.webp",
+          "predicted": {
+            "map": "Galaxy Estates.webp",
+            "poi": null,
+            "why": "Team respawn after our 1:28:52 wipe (TEAM RESPAWNING IN 1 at 1:29:18); the chain Attack's spawn (it starts at the respawn and we ran straight W to pink's B $18000, stolen at 1:30:00 = the S11 Defend the user linked). On the ground at 1:29:20 (spawn-in shards, CASHOUT STATION headline) in a villa room: brown carpet, dark wood-slat ceiling, a black/red concentric-circle picture on the left wall, a framed red-dot painting on the right, glass doors, a potted plant; 1:29:22 the same room (fireplace, orange sofa); 1:29:24 out past a white picket fence and hedges heading W. No user spawn photo shows this room; it is the S10 villa's look in map.md ([mine], the room the S10 Defend was predicted from). Readings (FOV 125): 1:29:20 facing ~263, B 87 m at ~261 (near centre), A 214 m at ~310; 1:29:22 B 74 m at ~259; 1:29:24 B 61 m at ~264; 1:29:26 B 49 m (a steady ~6.5 m/s run, so 1:29:20 is the drop-in). B = S11 (linked) 87 m at 9.8 u/m (this match's scale from the user's S16 spot) puts us at (3255, 715), ~6 m from the S10 icon, inside the Nova Villas east building. Icons: sp4 (3562, 784) 32 m off: S11 would read 119 m (needs 13.4 u/m, +37 %) FAIL; sp15 (2853, 769) 42 m off: 49 m FAIL; sp1 / sp25 121 / 135 m FAIL. A (predicted S9, not linked) 219 m from the fit vs 214 read, 236 m from sp4. sp4 is in the same building's east wing, hence the runner-up. Likely.",
+            "by": "claude",
+            "made": 1797998019446,
+            "runnerUp": "mwmn0ltjnnm4d",
+            "at": {
+              "x": 3255,
+              "y": 715
+            }
+          }
         },
         {
           "id": "mx9psgge14187b8",
@@ -78077,7 +78413,19 @@
           "tag": "cashout_attack",
           "map": "Galaxy Estates.webp",
           "end": 5475,
-          "why": "near station (fighting near the $18000 cashout)"
+          "why": "near station (fighting near the $18000 cashout)",
+          "predicted": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mx9u5c557k4mk",
+            "why": "An Attack, not a walk-off from our S11 Complete: from 1:30:28 we look and move NNW at A (155 m), a Gateway at 1:30:43 (A 112 m), A 69 m at 1:30:48, then 1:30:53-1:31:15 a fight in orange rooms with big white 'THE FINALS' wall letters, a white tile ceiling and an orange/white triangle carpet, A 13-15 m (below / beyond walls) the whole time; we wipe The High Notes at 1:31:00 and kill purple's ItsSleven at 1:31:15. 27 s at the box, ending 3 s before the Finish: flag it to the user if 'too short' covers the round's last seconds. Placing (scale 9.8, as the D reading from the user's S16 spot gave in this match): at the S11 box (1:30:00) A reads 178 m (pinned: distance only): S9 185 m PASS (+4 %), S6 149 m FAIL (-16 %, needs 8.2 u/m), S2 146 m FAIL (-18 %), S8 111 m FAIL. Bearings from spots placed on B (S11) at 1:29:20-26 (B 87 / 61 / 49 m) and 1:30:28-38 (B 34 / 34 / 30 m behind-left): A 214 / 203 / 197 / 155 / 156 / 152 m at ~310 / 316 / 324 / 318 / 328 / 333: S9 +5..+16 m (3-10 %), +2..+7 (one +13); S6 -15..-24 m (8-14 % short), -3..-12; S2 -23..-35 m FAIL. All six put A ~171 m at ~339 from S11, (1820, 2215), 7 m from S9. The Gateway chain (1:30:43: Astral Port's saucer tower just left of A, A beyond it) agrees to ~20 m. S9 and S6 are 43 m apart: at 8.8 u/m S6 would fit, so the call rests on the scale; runner-up S6 (the gravity-beam station, S2 the same to the user). The fight rooms don't match a user-given look (S9's entry is the ball dome over it, not seen). Likely.",
+            "by": "claude",
+            "made": 1797998019273,
+            "runnerUp": "mwr3iy56f4x8j",
+            "at": {
+              "x": 1820,
+              "y": 2215
+            }
+          }
         },
         {
           "id": "mx9psgge146d383",
@@ -78194,7 +78542,15 @@
           "tag": "cashout_attack",
           "map": "Galaxy Estates.webp",
           "end": 5858,
-          "why": "2+ other bars"
+          "why": "2+ other bars",
+          "predicted": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mwr4496fhygck",
+            "why": "Ends in our steal: the Defend at 01:37:38, which you linked to Cashout Station 8. Sure.",
+            "by": "claude",
+            "made": 1797997092983,
+            "chain": "mx9psgge159b01c"
+          }
         },
         {
           "id": "mx9psgge157fa8e",
@@ -78291,7 +78647,15 @@
           "tag": "cashout_attack",
           "map": "Galaxy Estates.webp",
           "end": 6155,
-          "why": "after steal"
+          "why": "after steal",
+          "predicted": {
+            "map": "Galaxy Estates.webp",
+            "poi": "mx9vr5e3vpsyq",
+            "why": "After steal: our Defend at 01:40:07, which you linked to Cashout Station 11, was stolen as this Attack starts: the thief's box is there. Sure.",
+            "by": "claude",
+            "made": 1797997092983,
+            "chain": "mx9psgge164bd4d"
+          }
         },
         {
           "id": "mx9psgge1667ce0",
@@ -84756,7 +85120,7 @@
       "author": "MatoTM",
       "authorUrl": "https://www.twitch.tv/matotm",
       "creator": "matotm",
-      "map": "Skyway Stadium.webp",
+      "map": "Nozomi-Citadel.webp",
       "duration": 11371,
       "timestamps": [
         {
@@ -84803,8 +85167,6 @@
           "id": "mx9pxbha00493af",
           "t": 1458,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Monaco.webp",
           "predicted": {
             "map": "Monaco.webp",
             "poi": "mwv686y6m3xe8",
@@ -84816,6 +85178,10 @@
               "x": 2180,
               "y": 1030
             }
+          },
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwv686y6wf8a7"
           }
         },
         {
@@ -84823,7 +85189,6 @@
           "t": 1463,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Monaco.webp",
           "end": 1521,
           "why": "2+ other bars",
           "predicted": {
@@ -84837,6 +85202,10 @@
               "x": 960,
               "y": 1100
             }
+          },
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqrcbzwwf55k"
           }
         },
         {
@@ -84862,6 +85231,10 @@
               "x": 960,
               "y": 1100
             }
+          },
+          "verdict": "not_attack",
+          "howFound": {
+            "note": "too short"
           }
         },
         {
@@ -84991,7 +85364,6 @@
           "t": 1741,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Monaco.webp",
           "end": 1754,
           "why": "near station (frames: marker 41m then 14m)",
           "predicted": {
@@ -85005,7 +85377,21 @@
               "x": 1700,
               "y": 2350
             }
-          }
+          },
+          "verdict": "not_attack",
+          "howFound": {
+            "moments": [
+              1749
+            ],
+            "note": "00:29:09 player location x 1820, y 2646 facing west (274°)\nsuspended structure fell down"
+          },
+          "link": {
+            "map": "Monaco.webp",
+            "poi": "mwqs3nqmxpwzo"
+          },
+          "photos": [
+            "mxzkashmj1ju7.jpg"
+          ]
         },
         {
           "id": "mx9pxbha0179005",
@@ -85084,6 +85470,10 @@
             "by": "claude",
             "made": 1797892091926,
             "chain": "mx9pxbha018acbd"
+          },
+          "verdict": "not_attack",
+          "howFound": {
+            "note": "too short until cashout complete"
           }
         },
         {
@@ -88624,6 +89014,10 @@
             "by": "claude",
             "made": 1797892091925,
             "chain": "mx9pxbha244c71f"
+          },
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmkanzy6ng7o"
           }
         },
         {
@@ -88668,7 +89062,6 @@
           "t": 9308,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Nozomi-Citadel.webp",
           "end": 9347,
           "why": "after steal",
           "predicted": {
@@ -88678,6 +89071,10 @@
             "by": "claude",
             "made": 1797892091925,
             "chain": "mx9pxbha244c71f"
+          },
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmkanzy6ng7o"
           }
         },
         {
@@ -88757,7 +89154,6 @@
           "t": 9421,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Nozomi-Citadel.webp",
           "end": 9459,
           "why": "2+ other bars",
           "cut": {
@@ -88775,6 +89171,10 @@
               "x": 1688,
               "y": 4193
             }
+          },
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmksxftqlpfn"
           }
         },
         {
@@ -88811,7 +89211,6 @@
         },
         {
           "tag": "cashout_attack",
-          "map": "Nozomi-Citadel.webp",
           "text": "Cashout Attack",
           "id": "mxs89y35008389d",
           "t": 9485,
@@ -88832,6 +89231,10 @@
               "x": 1332,
               "y": 4129
             }
+          },
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwmksxftqlpfn"
           }
         },
         {
@@ -88928,6 +89331,10 @@
             "by": "claude",
             "made": 1797892091925,
             "chain": "mx9pxbha260237d"
+          },
+          "link": {
+            "map": "Nozomi-Citadel.webp",
+            "poi": "mwo3vwfnr5oim"
           }
         },
         {

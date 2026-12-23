@@ -68,6 +68,9 @@ Trust only `[you: …]` and `[data]` entries.
    matches it from the same side. **An assumed spawn can't vouch for an assumed station**, or the
    reverse: a spawn fitted from a predicted station's marker is assumed, and a station read from
    an assumed spawn needs a second placing (step 5). [r2: 2955123035 0:49:58, 0:51:18]
+   **A bearing FAIL needs a calibrated FOV**: with the FOV assumed, a screen offset reads
+   ~0.6–0.7 of the real angle (`maps/Kyoto/map.md` → Scale); a candidate off by ≤ 20° on the
+   screen-edge side isn't a FAIL. [b1: MatoTM 0:24:18 Monaco, sp18 failed on bearing, the answer]
    **A pick needs the look too**: when the drop-in doesn't look like the icon's photo and only
    one marker's distance places you, answer "none" at your fit, not the nearest icon on that
    circle; two drop-ins that look different can't both be one icon. [b1: luiboolin 3:46:20 and
@@ -126,7 +129,12 @@ Trust only `[you: …]` and `[data]` entries.
    spectating, the team never within ~70 m of the box) and 2954092041 0:49:21 (3 s, right before
    our own Defend: the plug-in, not an attack). Signs: under ~10 s and ending as our Defend
    starts; the creator dead for most of it; no frame with us moving toward or fighting at anyone's
-   box (we roam, open a vault, defend our own). **But going back for our own box while an enemy
+   box (we roam, open a vault, defend our own). **Under 10 s, 6 of 9 the user reviewed were
+   not attacks** ("too short": the last seconds before our wipe, or after a steal up to the
+   Cashout Complete / the match's end); flag one unless a frame shows us fighting at the box
+   [you: b1, MatoTM 0:25:26 (4 s), 0:33:10 (6 s) Monaco]. Nor is a respawn's last ~15 s before
+   the match's Finish: "not much time is left to do anything" [you: b1, commit 2:07:43 Nozomi]. One that starts at our own Cashout
+   Complete is usually us walking off to the next thing [you: MatoTM 0:29:01]. **But going back for our own box while an enemy
    steals it is an Attack** on our own station [you: r4, carnifex 3:50:27 Fangwai: S26]. Then give `"station": "none"` with
    `"not_attack": true` and say why: `attack.py apply` writes it as a "not an attack?" prediction,
    which the user confirms with the app's "✗ Not an attack".

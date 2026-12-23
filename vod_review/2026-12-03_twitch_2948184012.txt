@@ -27,6 +27,7 @@
 0:14:23 Team Stole a Cashout
 0:14:23 Cashout Defend
 0:15:29 Cashout Complete
+0:15:46 Spawn
 0:16:12 Cashout Attack
 0:16:46 Team Stole a Cashout
 0:16:46 Cashout Defend

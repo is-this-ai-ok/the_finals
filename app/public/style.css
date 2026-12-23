@@ -832,7 +832,7 @@ body[data-view="drills"] #sidebar > section { display: none; }
 #draft-end-wrap { color: var(--muted); white-space: nowrap; }
 
 /* Drills view, styled after THE FINALS' end-of-round summary. */
-#drills-view, #matches-view, #shorts-view {
+#drills-view, #coaches-view, #matches-view, #shorts-view {
   flex: 1;
   overflow-y: auto;
   padding: 40px 32px 60px;
@@ -1304,3 +1304,28 @@ body.remote #vod-video { display: none; }
 #pred-list li.pred-spawn { background: rgba(126, 224, 129, .10); box-shadow: inset 3px 0 0 #7ee081; }
 #pred-list li.pred-attack { background: rgba(255, 171, 64, .10); box-shadow: inset 3px 0 0 #ffab40; }
 #pred-list li.selected { background: rgba(245, 197, 24, .15); }
+
+/* Coaches view: lessons as fx rows; a lesson opens into its text and sources (each plays in place). */
+.cg-tabs { flex-wrap: wrap; }
+.cg-intro { margin: 0 0 14px; text-align: center; color: var(--fx-muted); font: 16px/1.4 var(--fx-font); letter-spacing: .03em; }
+#cg-rows { display: flex; flex-direction: column; gap: 3px; }
+.cg-lesson .fx-name { white-space: normal; line-height: 1.1; padding: 8px 0; }
+.cg-detail { padding: 4px 26px 20px; font: 16px/1.5 system-ui, sans-serif; color: #e8e4f8; }
+.cg-detail h3 { margin: 16px 0 6px; font: 700 16px var(--fx-font); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+.cg-detail ul { margin: 0; padding-left: 20px; }
+.cg-detail li { margin: 3px 0; }
+.cg-why { margin: 6px 0 0; font-size: 17px; }
+.cg-short { margin: 12px 0 0; padding: 8px 12px; border-left: 3px solid var(--danger); background: rgba(255, 255, 255, .04); }
+.cg-src { display: grid; grid-template-columns: 96px 1fr; gap: 4px 12px; padding: 8px 0; border-top: 1px solid var(--fx-line); }
+.cg-play { align-self: start; padding: 5px 0; border: 1px solid var(--fx-line); border-radius: 3px; background: rgba(20, 16, 38, .7); color: #fff; font: 700 15px var(--fx-font); letter-spacing: .05em; }
+.cg-src.playing .cg-play { background: #fff; color: #16122a; }
+.cg-src-head { font-size: 13px; color: var(--fx-muted); }
+.cg-src-head b { color: #fff; }
+.cg-src-head a { margin-left: 6px; color: var(--accent); }
+.cg-src q { display: block; margin-top: 3px; font-style: italic; }
+.cg-note { margin-top: 2px; font-size: 14px; color: var(--fx-muted); }
+.cg-src iframe { grid-column: 1 / -1; width: 100%; aspect-ratio: 16 / 9; border: 0; margin-top: 6px; }
+.cg-coach { padding: 12px 18px; background: var(--fx-row); font: 15px/1.4 system-ui, sans-serif; color: #e8e4f8; }
+.cg-coach a { font: 700 22px var(--fx-font); letter-spacing: .04em; text-transform: uppercase; color: #fff; }
+.cg-coach p { margin: 4px 0; }
+.cg-count { color: var(--fx-muted); font-size: 13px; }
