@@ -1,0 +1,71 @@
+{
+  "key": "2026-11-22_twitch_2937768620.mp4",
+  "creator": "appoh",
+  "defend": [6759, 6888],
+  "variant": "Standard Issue",
+  "round": "Round 1 (Knockout Round 1, Ranked Cashout)",
+  "rank": "Ruby",
+  "arrival": {
+    "wipe": 6721,
+    "clips": [
+      { "t": 6743.0, "end": 6749.0, "what": "Appoh (Heavy, KS-23) runs across a green-turf roof facing SSE and jumps onto the blue Construction block; the cashout marker sits on the block with the crane behind it" },
+      { "t": 6749.0, "end": 6756.0, "what": "inside the blue bare-concrete rooms, facing south: the marker through a long window opening onto the next blue room" }
+    ]
+  },
+  "shots": [
+    { "t": 6746.0, "what": "the blue Construction block with scaffold railings, the crane right behind the station; the yellow Market buildings below on the right",
+      "marks": [
+        { "type": "ring", "c": [986, 472], "rx": 60, "ry": 60, "color": "#f5c518" },
+        { "type": "poly", "pts": [[690, 90], [760, 90], [770, 470], [700, 470]], "color": "#c06bff" },
+        { "type": "box", "a": [630, 460], "b": [900, 720], "color": "#c06bff" },
+        { "type": "ring", "c": [1250, 640], "rx": 120, "ry": 110, "color": "#ff6b81" }
+      ] },
+    { "t": 6762.0, "what": "the station room: the box set by a blue wall with white chevrons, big windows on the right looking down onto the Market",
+      "marks": [
+        { "type": "ring", "c": [1080, 630], "rx": 130, "ry": 110, "color": "#f5c518" },
+        { "type": "box", "a": [780, 100], "b": [1110, 520], "color": "#c06bff" },
+        { "type": "poly", "pts": [[1200, 40], [1390, 40], [1390, 520], [1220, 560]], "color": "#c06bff" }
+      ] }
+  ],
+  "position": {
+    "grid": [4185, 1760],
+    "facing": 0,
+    "view": [4185, 2050],
+    "where": "on the flat blue roof right above the station room, behind a wooden pallet, looking north over the Construction rooftops toward the crane",
+    "how": "shoots a hole in the station room's ceiling with the KS-23 and climbs straight up onto the roof",
+    "reached": 6768.0,
+    "sure": "likely",
+    "why": "The marker reads 7-11 m below/ahead on the roof (6832, 6849) and the hole he made is right over the box, so the spot is the station's own grid point, one floor up. Compass reads N (0-15 deg) at 6776-6786 and the crane/SKYWAY STADIUM stand are ahead; the Market (south) is behind. Compass is unreadable against the sky at 6772-6775."
+  },
+  "setup": [
+    { "t": 6760.0, "end": 6772.5, "what": "Appoh drops the box by the chevron wall, blasts open the ceiling with the KS-23 and climbs onto the roof above, ending crouched behind a pallet looking north" }
+  ],
+  "lessons": [
+    "Hold the roof above",
+    "Shoot your own way up",
+    "Watch the north rooftops",
+    "Mine the station room"
+  ],
+  "enemies": [
+    { "seen": 6772.5, "t": 6776.5, "end": 6785.5, "from": "north", "fromGrid": [4185, 2030], "route": "across the Construction rooftops from the block to the north, dropping onto the station roof",
+      "outcome": "kill", "killEnd": false,
+      "what": "Live Wires push onto the roof (a Heavy behind a mesh shield right in front of Appoh); Appoh fights them in the smoke and gets ELIMINATED ElectricPeak at 6785.0 (centre banner; no kill-feed row visible). First sight 6772.5: a figure in a doorway on the north block, damage from 6773.5" },
+    { "seen": 6789.0, "t": 6799.5, "end": 6808.5, "from": "north", "fromGrid": [4185, 2030], "route": "the lower blue block north of the station roof, then back along a catwalk between towers",
+      "outcome": "kill", "killEnd": true,
+      "what": "Appoh shoots KeenGold below to the north (hit marker 6789) and chases him ~40 m north (marker 39-44 m) along a catwalk; kills him at 6807.5, kill-feed row Appoh > KeenGold and TEAM WIPE at 6808. Teammate Bio19K killed TacticalJudge at ~6800. The chase leaves the station far behind" },
+    { "seen": 6869.5, "t": 6867.5, "end": 6874.5, "from": "east", "fromGrid": [4295, 1760], "route": "breaks into the station room from the east side (walls/ceiling blown in)",
+      "outcome": "kill", "killEnd": true,
+      "what": "Back inside the station room, an explosion at 6869.5 (Appoh's explosive mine, TRAP TRIGGERED); ElectricPeak (respawned) rushes in red-outlined at 6872.5 while Appoh faces E (compass 70-105); KS-23 finishes him, kill-feed row Appoh > ElectricPeak at 6873.5" }
+  ],
+  "outro": [
+    { "t": 6874.5, "end": 6889.0, "what": "Appoh holds the station room after the mine kill, throws goo, the cashout completes at 6888 (CASHOUT COMPLETE, window view over the Market)" }
+  ],
+  "other": [
+    { "t": 6771.0, "end": 6777.0, "what": "first contact: Appoh behind the pallet on the roof spots a figure on the north block, takes damage, then a Heavy with a mesh shield is on him" },
+    { "t": 6786.0, "end": 6792.5, "what": "after the first kill, Appoh fires from the roof edge at an enemy on the lower block to the north (HALFTIME banner at 6791-6793)" },
+    { "t": 6822.0, "end": 6835.0, "what": "back on the station roof with teammates: drops an explosive mine and a healing emitter by the holes over the box (APPOH DEFEND CASHOUT 5 text in the stadium)" },
+    { "t": 6843.0, "end": 6850.0, "what": "on the roof, shooting north into a smoke cloud toward the crane; teammate calls 'Danger: Gateway', a red enemy ping 28 m north (no enemy clearly visible)" },
+    { "t": 6856.0, "end": 6867.5, "what": "inside the station room, Appoh throws explosive mines around the box and the openings" }
+  ],
+  "notes": "Appoh redeployed just before (falling-in frames 6718-6730), so the arrival starts at ~6740. Facecam and keyboard cam overlay on the right (x ~1480-1910, y ~355-770 in VOD px), outside the 4:5 crop. Rank badge is red (52,479) on the scoreboard at 6736 -> Ruby. Enemy 2 is a 40 m chase away from the station: good action, weak as a defend lesson. Enemy 3's direction is from the compass only; the room is blown open on several sides. 6814-6856 has teammates (dark outfits) on the roof, not enemies. The purple CASHOUT! at 6884 is another team's."
+}

@@ -1,0 +1,60 @@
+{
+  "key": "2026-12-16_twitch_2959963210.mp4",
+  "creator": "aztracttv",
+  "defend": [29475, 29605],
+  "variant": "Standard Issue",
+  "round": "Round 1",
+  "rank": "unknown",
+  "arrival": {
+    "wipe": null,
+    "clips": [
+      { "t": 29492.0, "end": 29494.5, "what": "Az is back in after a coin revive (HALFTIME on screen), in a blue-painted bare-concrete room with exposed beams and a wide concrete stair. The cashout's D marker is 24 m off-screen to the left, so the box isn't in this room" },
+      { "t": 29494.5, "end": 29499.0, "what": "straight up the blue crane's lattice mast and out onto its jib in about 2 s, then the Residential / Market roofs and the SKYWAY STADIUM wall open up below, the D marker 15 m below" }
+    ]
+  },
+  "shots": [
+    { "t": 29493.5, "what": "the blue concrete room under the crane: a wide concrete stair up to the light, blue columns and exposed beams",
+      "marks": [
+        { "type": "box", "a": [740, 440], "b": [1160, 690], "color": "#c06bff" },
+        { "type": "ring", "c": [700, 530], "rx": 40, "ry": 95, "color": "#c06bff" }
+      ] },
+    { "t": 29514.0, "what": "from the crane's jib walkway: the yellow Hotel De Sable (by S24) and the red-tile Residential roofs right below, open air between the crane and the roofs",
+      "marks": [
+        { "type": "ring", "c": [1110, 480], "rx": 90, "ry": 55, "color": "#c06bff" },
+        { "type": "ring", "c": [790, 620], "rx": 240, "ry": 110, "color": "#ff6b81" }
+      ] }
+  ],
+  "position": {
+    "grid": [3930, 1650],
+    "facing": 200,
+    "view": [3800, 1250],
+    "where": "on the blue crane's jib walkway over Construction's SW corner, high above the station, looking south over the Residential / Market roofs toward the SKYWAY STADIUM wall",
+    "how": "from the blue concrete room up the crane mast onto the jib in about 2 s (29494 at its foot, 29496 high on the mast). Probably a teammate's gateway: Sly pinged 'Gateway here!' at 29476, and Az's own Gateway count dropped from 2 to 1 at 29495. That isn't proven",
+    "reached": 29498.0,
+    "sure": "likely",
+    "why": "On the crane: sure, every frame from 29496 to 29600 is on its blue jib or mast. The grid spot is worked out, not read. The D marker said 15 to 35 m (about 170 to 390 u at 11.1 u/m) and the jib on stations.jpg runs WNW from about (4171, 1574) toward (3336, 1808), so about 26 m along it is (3930, 1650). The compass is hidden under the stream's top overlay bar, so the facing comes from landmarks: at 29514 the Business Office towers are ahead and Hotel De Sable is on the left (facing N); in the shooting views the stadium wall is ahead and the hotel is on the right (facing about S/SSW). Some views put the D marker ahead-below while he faces SW, which doesn't fully fit S6's icon at (4185, 1753). The box could sit a little off the icon, or the marker clamps when he looks down"
+  },
+  "setup": [
+    { "t": 29494.0, "end": 29501.0, "what": "Az goes from the blue concrete room up the crane mast onto the jib and turns to look south over the roofs, the D marker 15 m below" }
+  ],
+  "lessons": ["Get high on the crane", "Watch the southern rooftops", "Use the gateway to climb"],
+  "enemies": [
+    { "seen": 29501.5, "t": 29499.5, "end": 29504.0, "from": "south", "fromGrid": [3800, 1300],
+      "route": "on the red-tile rooftops south of the crane (Residential's SE / Market's north edge)",
+      "outcome": "kill", "killEnd": false,
+      "what": "Bullet sparks hit the jib and a red damage arrow points ahead (175 hp down to 163, then 114). Az aims down sights at a purple-team player on a rooftop below the stadium wall and lands hit markers. 'ASSIST INCOGNITO +100' pops at 29503 and 'GRAD DEFEND CASHOUT 5' comes up just after, so Grad got the kill with Az's assist. The kill-feed row is too small to read, so this ends on the assist popup, not a feed row" },
+    { "seen": 29598.5, "t": 29596.0, "end": 29600.5, "from": "south", "fromGrid": [3750, 1350],
+      "route": "on the rooftops south of the crane, the same side as the first",
+      "outcome": "we died", "killEnd": false,
+      "what": "Two pink-team markers show over the roofs below the stadium wall. One is spotted (eye icon) with a health bar and red damage numbers. An explosion goes off on Az on the jib: 'ELIMINATED BY SACAKISSESAB' at about 29600.5. The cashout completes about 4 s later while he spectates" }
+  ],
+  "outro": [
+    { "t": 29586.0, "end": 29600.5, "what": "Late in the Defend: Az on top of the crane by the mast, looking south down the jib at the roofs and the stadium wall. He is killed by an explosion from the south at 29600.5 and the cashout completes at 29604 to 29605 (CASHOUT! on the spectate screen)" }
+  ],
+  "other": [
+    { "t": 29508.0, "end": 29516.0, "what": "Az turns on the jib from the southern roofs to the north: the blue Construction scaffold below and the white Business Office towers behind, Hotel De Sable on the left" },
+    { "t": 29560.0, "end": 29572.0, "what": "Az walks out along the crane's narrow jib track toward its tip, Hotel De Sable on the left and the Korean-signed Business Office towers on the right, his teammates' icons ahead" },
+    { "t": 29576.0, "end": 29586.0, "what": "Az comes back along the jib to the mast and the scaffold top, the blue Construction structure below" }
+  ],
+  "notes": "Az died in Residential at about 29476 (ELIMINATED, the Defend had just started), spectated until 29491, then came back on a coin revive ('Az me coin') at 29492. So there is no run-in after an enemy wipe: the team took the vault to S6 while he was dead (vault opened 29445), and arrival.wipe is null. The stream has a DualShock controller overlay at the bottom centre (about x 730-1160, y 850-1080 in VOD px) and a purple Discord/Twitch/YouTube bar over the top centre that hides the compass, so all facings come from landmarks. No rank badge is in the top-left HUD (team list only), so rank is unknown. From 29504 to 29596, sampled every 2 s, there were no enemies: Az only moved along the jib. The station box itself is never clearly in view; the D marker (15-35 m, below) is the only tie to the cashout. Times are VOD seconds; prep.py frames and a direct ffmpeg seek differ by less than 0.5 s."
+}

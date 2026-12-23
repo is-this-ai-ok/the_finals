@@ -1,0 +1,38 @@
+{
+  "key": "2026-12-03_twitch_2948315636.mp4",
+  "creator": "matotm",
+  "defend": [8629, 8633],
+  "variant": "Standard Issue",
+  "round": "Round 1",
+  "rank": "unknown",
+  "arrival": {
+    "wipe": 8625,
+    "clips": [
+      { "t": 8613.5, "end": 8616.0, "what": "MatoTM comes over the blue Construction scaffold; the blue concrete block with the wide stairs opens up below, the station's A marker (CASHOUT $8000) above it at 8615" }
+    ]
+  },
+  "shots": [
+    { "t": 8615.0, "what": "S6 from the north-west edge of Construction: the blue bare-concrete block, its wide stairs and the A marker on the station",
+      "marks": [
+        { "type": "ring", "c": [1054, 510], "rx": 60, "ry": 60, "color": "#f5c518" },
+        { "type": "poly", "pts": [[860, 680], [960, 670], [1000, 860], [880, 880]], "color": "#c06bff" }
+      ] }
+  ],
+  "position": {
+    "grid": [4160, 1760], "facing": 0, "view": [3980, 1750],
+    "where": "not a hold: on the flat terrace outside the station room, leaving the station",
+    "how": "walked out of the station room after the team wipe; jumped off the block toward the vaults at about 8632",
+    "reached": 8629.0, "sure": "guess",
+    "why": "The steal lands at 8629 with about 4 s left on the cashout. MatoTM is already out of the room on the terrace (8629-8631) and drops off the Construction block over THE FINALS road at 8633 as it completes. No defend position was taken; the grid is only near the station."
+  },
+  "setup": [],
+  "lessons": [],
+  "enemies": [],
+  "outro": [
+    { "t": 8626.0, "end": 8634.0, "what": "after the team wipe in the blue rooms, MatoTM walks out past the station room door (CASHOUT!, TEAM STOLE A CASHOUT at 8629), then jumps off the block as CASHOUT COMPLETE pops (8633); the team heads for the vaults" }
+  ],
+  "other": [
+    { "t": 8617.0, "end": 8626.5, "what": "the steal fight (attack, before the Defend): inside the blue concrete rooms by the station, gas/smoke, MatoTM down to 31 HP, kill feed ELIMINATED ATLASJACKSON41 at 8626 and TEAM WIPE at 8627. Good S6 interior footage, but it is an attack, not a defend" }
+  ],
+  "notes": "Effectively no Defend: the team wiped the defenders at about 8625-8627, stole at 8629 and the cashout completed at 8633 (4 s). No enemies seen during the Defend, no setup, no lessons. No rank badge visible (top left shows team cash only). Chat overlay on the left middle (x about 0-620 VOD px, y about 480-620) and a Dread team-member card below it; FPS/perf overlay top right. Useful only for the arrival clip/shot of the station and as alternates."
+}

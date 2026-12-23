@@ -1,0 +1,561 @@
+{
+  "id": "mxzimxzlkgfvv",
+  "title": "Defensive position at Skyway Stadium Cashout Station 6",
+  "map": "Skyway Stadium.webp",
+  "poi": "mwbmg6ra3z7f6",
+  "made": "2026-12-22",
+  "by": "claude",
+  "drafted": "2026-12-23T02:31:23.513Z",
+  "description": "Draft by short-prep (2026-12-22). Players: appoh (Ruby), impieux (Ruby), perzzon (Ruby, Top 500). All Standard Issue.\nLesson 1: get on the roof above the station (appoh shoots a hole and climbs up, impieux goes up onto the block, perzzon comes in off the crane over the roof).\nLesson 2: keep a hole over the box and drop down to finish (impieux drops through the roof for the kill; appoh drops back into the room and mines it).\nEnemy directions: south (the Market, below) and north (the Construction rooftops). West (the doorway) is in the alternates.\nUnsure: impieux's spot is a guess (somewhere on the block's SE roof edge); impieux's cut times may be ~0.5 s early; appoh's first north kill shows only the centre banner, no kill-feed row. aztracttv (rank unknown, controller overlay in the crop) and matotm (rank unknown, not a real Defend) are alternates only.",
+  "music": "shorts/music/008-Transcending Realities.mp3",
+  "items": [
+    {
+      "kind": "scene",
+      "text": "Show skyway stadium map and zoom into station 6",
+      "say": "How do top players defend this cashout? Skyway Stadium, Construction.",
+      "id": "mxzinq7t1949k"
+    },
+    {
+      "kind": "clip",
+      "file": "2026-11-22_twitch_2937768620.mp4",
+      "t": 6743,
+      "end": 6746,
+      "text": "location",
+      "say": "Noticeable features of this cashout are the blue concrete block under the crane...",
+      "id": "mxzinq7vq1twb"
+    },
+    {
+      "kind": "shot",
+      "file": "2026-11-22_twitch_2937768620.mp4",
+      "t": 6746,
+      "text": "",
+      "say": "with the open Market right below it.",
+      "marks": [
+        {
+          "type": "ring",
+          "c": [
+            1066,
+            470
+          ],
+          "rx": 60,
+          "ry": 60,
+          "color": "#f5c518",
+          "id": "mxzinqf3ebtmj"
+        },
+        {
+          "type": "poly",
+          "pts": [
+            [
+              690,
+              90
+            ],
+            [
+              760,
+              90
+            ],
+            [
+              770,
+              470
+            ],
+            [
+              700,
+              470
+            ]
+          ],
+          "color": "#c06bff",
+          "id": "mxzinqf5l2sun"
+        },
+        {
+          "type": "box",
+          "a": [
+            630,
+            460
+          ],
+          "b": [
+            900,
+            720
+          ],
+          "color": "#c06bff",
+          "id": "mxzinqf7hdpdc"
+        },
+        {
+          "type": "ring",
+          "c": [
+            1250,
+            640
+          ],
+          "rx": 120,
+          "ry": 110,
+          "color": "#ff6b81",
+          "id": "mxzinqfaf9myb"
+        }
+      ],
+      "id": "mxzinq7y2e38e",
+      "photo": "mxzinq80abqcu.jpg",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "kind": "clip",
+      "file": "2026-11-22_twitch_2937768620.mp4",
+      "t": 6749,
+      "end": 6756,
+      "text": "location",
+      "say": "Inside, it's bare concrete rooms...",
+      "id": "mxzinqfcqsolv"
+    },
+    {
+      "kind": "shot",
+      "file": "2026-11-22_twitch_2937768620.mp4",
+      "t": 6756,
+      "text": "",
+      "say": "and the box sits in a bare blue room, by a big window.",
+      "marks": [
+        {
+          "type": "ring",
+          "c": [
+            870,
+            380
+          ],
+          "rx": 70,
+          "ry": 90,
+          "color": "#f5c518",
+          "id": "mxzinqm6oz9q7"
+        },
+        {
+          "type": "box",
+          "a": [
+            1090,
+            160
+          ],
+          "b": [
+            1270,
+            490
+          ],
+          "color": "#c06bff",
+          "id": "mxzinqm8fklzy"
+        },
+        {
+          "type": "poly",
+          "pts": [
+            [
+              600,
+              260
+            ],
+            [
+              760,
+              280
+            ],
+            [
+              760,
+              420
+            ],
+            [
+              600,
+              400
+            ]
+          ],
+          "color": "#c06bff",
+          "id": "mxzinqmboz0ce"
+        }
+      ],
+      "id": "mxzinqffrsvb1",
+      "photo": "mxzinqfhc2opu.jpg",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "kind": "map",
+      "text": "where it is: the Construction block under the crane, the Market below to the south",
+      "say": "This is how it looks on the map. Right under the crane, with the open Market to the south.",
+      "marks": [
+        {
+          "type": "box",
+          "a": [
+            1422.0,
+            27.0
+          ],
+          "b": [
+            1482.0,
+            -30.0
+          ],
+          "color": "#f5c518",
+          "id": "mxzinqmgbxc4i"
+        },
+        {
+          "type": "poly",
+          "pts": [
+            [
+              1327.0,
+              112.0
+            ],
+            [
+              1587.0,
+              112.0
+            ],
+            [
+              1587.0,
+              -128.0
+            ],
+            [
+              1327.0,
+              -128.0
+            ]
+          ],
+          "color": "#c06bff",
+          "id": "mxzinqmjy5ghx"
+        },
+        {
+          "type": "route",
+          "pts": [
+            [
+              1438.0,
+              178.0
+            ],
+            [
+              1017.0,
+              62.0
+            ],
+            [
+              603.0,
+              -56.0
+            ]
+          ],
+          "color": "#c06bff",
+          "id": "mxzinqml9ple1"
+        },
+        {
+          "type": "poly",
+          "pts": [
+            [
+              1347.0,
+              412.0
+            ],
+            [
+              1647.0,
+              412.0
+            ],
+            [
+              1647.0,
+              232.0
+            ],
+            [
+              1347.0,
+              232.0
+            ]
+          ],
+          "color": "#ff6b81",
+          "id": "mxzinqmo3egi4"
+        }
+      ],
+      "id": "mxzinqmdtv7ju"
+    },
+    {
+      "kind": "scene",
+      "text": "show logo and name of players in this short",
+      "say": "Let's learn from Appoh, Impieux and Perzzon and see how they defend.",
+      "id": "mxzinqmqp6crp"
+    },
+    {
+      "kind": "clip",
+      "file": "2026-12-03_twitch_2948184012.mp4",
+      "t": 7519,
+      "end": 7524,
+      "text": "use behind the players card",
+      "say": "(silent)",
+      "id": "mxzinqmtg4222"
+    },
+    {
+      "kind": "clip",
+      "file": "2026-11-22_twitch_2937768620.mp4",
+      "t": 6760,
+      "end": 6772.5,
+      "text": "defend position",
+      "say": "Lesson one: get on the roof above the station.\nAppoh shoots a hole in the ceiling and climbs straight up.",
+      "id": "mxzinqmvkr8mv"
+    },
+    {
+      "kind": "clip",
+      "file": "2026-12-03_twitch_2948184012.mp4",
+      "t": 7518.5,
+      "end": 7527,
+      "text": "defend position",
+      "say": "Impieux goes up onto the block and looks down at the Market.",
+      "id": "mxzinqmyduq2b"
+    },
+    {
+      "kind": "clip",
+      "file": "2026-12-14_twitch_2958437039.mp4",
+      "t": 18198,
+      "end": 18210,
+      "text": "defend position",
+      "say": "Perzzon walks down the crane onto the roof and drops in through a hole.",
+      "id": "mxzinqn08u71y"
+    },
+    {
+      "kind": "map",
+      "text": "defend positions + enemy routes",
+      "say": "All three got on top of the station. Enemies will come from the south and the north. Let's see how enemies come from the south.",
+      "marks": [
+        {
+          "type": "box",
+          "a": [
+            1422.0,
+            27.0
+          ],
+          "b": [
+            1482.0,
+            -30.0
+          ],
+          "color": "#f5c518",
+          "id": "mxzinqn5pmt02"
+        },
+        {
+          "type": "cone",
+          "c": [
+            1452.0,
+            -8.0
+          ],
+          "to": [
+            1452.0,
+            -298.0
+          ],
+          "color": "#c06bff",
+          "id": "mxzinqn875e10"
+        },
+        {
+          "type": "cone",
+          "c": [
+            1597.0,
+            152.0
+          ],
+          "to": [
+            1447.0,
+            402.0
+          ],
+          "color": "#c06bff",
+          "id": "mxzinqnbyrqno"
+        },
+        {
+          "type": "cone",
+          "c": [
+            1452.0,
+            -3.0
+          ],
+          "to": [
+            1427.0,
+            62.0
+          ],
+          "color": "#c06bff",
+          "id": "mxzinqnd0jco7"
+        },
+        {
+          "type": "arrow",
+          "a": [
+            1497.0,
+            372.0
+          ],
+          "b": [
+            1457.0,
+            52.0
+          ],
+          "color": "#f5c518",
+          "id": "mxzinqng62cxu"
+        },
+        {
+          "type": "arrow",
+          "a": [
+            1452.0,
+            -278.0
+          ],
+          "b": [
+            1452.0,
+            -48.0
+          ],
+          "color": "#f5c518",
+          "id": "mxzinqniqr3lh"
+        },
+        {
+          "type": "arrow",
+          "a": [
+            1267.0,
+            32.0
+          ],
+          "b": [
+            1407.0,
+            2.0
+          ],
+          "color": "#ff6b81",
+          "id": "mxzinqnl0fzq9"
+        }
+      ],
+      "id": "mxzinqn3kqoim"
+    },
+    {
+      "kind": "clip",
+      "file": "2026-12-03_twitch_2948184012.mp4",
+      "t": 7547.5,
+      "end": 7555,
+      "text": "enemy from south\nshow kill feed at the end",
+      "say": "(silent)",
+      "id": "mxzinqnnf3p8k"
+    },
+    {
+      "kind": "clip",
+      "file": "2026-12-03_twitch_2948184012.mp4",
+      "t": 7599,
+      "end": 7609,
+      "text": "enemy from south (below)\nsonar, then shoots down\nshow kill feed at the end",
+      "say": "(silent)",
+      "id": "mxzinqnqwwakx"
+    },
+    {
+      "kind": "map",
+      "text": "same as the previous map but highlight the arrow coming from the north",
+      "say": "Now from the north. Lesson two: keep a hole over the box, so you can drop down on them.",
+      "marks": [],
+      "id": "mxzinqnsrkx95"
+    },
+    {
+      "kind": "clip",
+      "file": "2026-11-22_twitch_2937768620.mp4",
+      "t": 6776.5,
+      "end": 6785.5,
+      "text": "enemy from north\nonly the centre ELIMINATED banner, no kill-feed row",
+      "say": "(silent)",
+      "id": "mxzinqnvbi4ry"
+    },
+    {
+      "kind": "clip",
+      "file": "2026-12-03_twitch_2948184012.mp4",
+      "t": 7618.5,
+      "end": 7624.5,
+      "text": "enemy from north (floor below)\ndrops through the roof hole\nshow kill feed at the end",
+      "say": "(silent)",
+      "id": "mxzinqnxggxe4"
+    },
+    {
+      "kind": "clip",
+      "file": "2026-11-22_twitch_2937768620.mp4",
+      "t": 6869,
+      "end": 6889,
+      "text": "outro\nmine kill in the station room, then CASHOUT COMPLETE",
+      "say": "Next match in Skyway Stadium, try these two lessons. One, get on the roof above the station. Two, keep a hole over the box and drop down to finish. Tell me in the comments which map you struggle to defend.",
+      "id": "mxzinqo0hywvt"
+    },
+    {
+      "kind": "clip",
+      "skip": true,
+      "file": "2026-11-22_twitch_2937768620.mp4",
+      "t": 18335.5,
+      "end": 18340.5,
+      "text": "alt: enemy from west (doorway), appoh double kill, kill feed + team wipe",
+      "say": "(silent)",
+      "id": "mxzinqo25pvm1"
+    },
+    {
+      "kind": "clip",
+      "skip": true,
+      "file": "2026-12-03_twitch_2948184012.mp4",
+      "t": 7611.5,
+      "end": 7617,
+      "text": "alt: enemy from west (crane side), no kill",
+      "say": "(silent)",
+      "id": "mxzinqo5nj25w"
+    },
+    {
+      "kind": "clip",
+      "skip": true,
+      "file": "2026-12-03_twitch_2948184012.mp4",
+      "t": 7532.5,
+      "end": 7538.5,
+      "text": "alt: enemy from south (Market plaza below), they left",
+      "say": "(silent)",
+      "id": "mxzinqo8tbl2p"
+    },
+    {
+      "kind": "clip",
+      "skip": true,
+      "file": "2026-12-03_twitch_2948184012.mp4",
+      "t": 7642.5,
+      "end": 7648,
+      "text": "alt: enemy from north-west (lower walkway), kill feed, then CASHOUT COMPLETE",
+      "say": "(silent)",
+      "id": "mxzinqoas6nzb"
+    },
+    {
+      "kind": "clip",
+      "skip": true,
+      "file": "2026-12-03_twitch_2948184012.mp4",
+      "t": 7633,
+      "end": 7648.5,
+      "text": "alt outro: impieux crosses the roof, drops down, team kill, CASHOUT COMPLETE",
+      "say": "",
+      "id": "mxzinqoda4lyf"
+    },
+    {
+      "kind": "clip",
+      "skip": true,
+      "file": "2026-11-22_twitch_2937768620.mp4",
+      "t": 6799.5,
+      "end": 6808.5,
+      "text": "alt: enemy from north, appoh chases 40 m away and wipes the team (leaves the station)",
+      "say": "(silent)",
+      "id": "mxzinqoffpgov"
+    },
+    {
+      "kind": "clip",
+      "skip": true,
+      "file": "2026-11-22_twitch_2937768620.mp4",
+      "t": 6822,
+      "end": 6835,
+      "text": "alt: appoh mines the roof holes over the box",
+      "say": "",
+      "id": "mxzinqoi8tx1q"
+    },
+    {
+      "kind": "clip",
+      "skip": true,
+      "file": "2026-12-14_twitch_2958437039.mp4",
+      "t": 18224.5,
+      "end": 18230,
+      "text": "alt: enemy below (SSW) through the floor gap, no kill",
+      "say": "(silent)",
+      "id": "mxzinqok6dsyq"
+    },
+    {
+      "kind": "clip",
+      "skip": true,
+      "file": "2026-12-16_twitch_2959963210.mp4",
+      "t": 20220.5,
+      "end": 20230.5,
+      "text": "alt: aztracttv (rank unknown, High Rise) enemy from south (Market), kill; controller overlay bottom centre",
+      "say": "(silent)",
+      "id": "mxzinqon5lqj9"
+    },
+    {
+      "kind": "clip",
+      "skip": true,
+      "file": "2026-12-16_twitch_2959963210.mp4",
+      "t": 29494.5,
+      "end": 29501,
+      "text": "alt: aztracttv (rank unknown) up the crane onto the jib, looks south; controller overlay",
+      "say": "",
+      "id": "mxzinqop7fn5n"
+    },
+    {
+      "kind": "clip",
+      "skip": true,
+      "file": "2026-12-03_twitch_2948315636.mp4",
+      "t": 8613.5,
+      "end": 8616,
+      "text": "alt location: matotm (rank unknown) over the scaffold, the block with wide stairs",
+      "say": "",
+      "id": "mxzinqos1jc9q"
+    }
+  ]
+}

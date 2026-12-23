@@ -1,0 +1,59 @@
+{
+  "key": "2026-12-16_twitch_2959963210.mp4",
+  "creator": "aztracttv",
+  "defend": [20124, 20244],
+  "variant": "High Rise",
+  "round": "Final",
+  "rank": "unknown",
+  "arrival": {
+    "wipe": null,
+    "clips": [
+      { "t": 20117.0, "end": 20124.0, "what": "Az carries the vault over the Market's red roofs (SKYWAY STADIUM banner, crane ahead) into a dark blue concrete room and drops it in the station; no enemy wipe before, the team brought the vault here themselves" }
+    ]
+  },
+  "shots": [
+    { "t": 20123.0, "what": "the station room: dark blue bare-concrete room with exposed beams, a lit doorway on the far wall, the station under the B marker", "marks": [
+      { "type": "ring", "c": [980, 520], "rx": 70, "ry": 70, "color": "#f5c518" },
+      { "type": "box", "a": [1100, 420], "b": [1240, 620], "color": "#c06bff" }
+    ] },
+    { "t": 20137.0, "what": "from the high blue roof east of the station: the station 30 m ahead under the crane, a lumber stack in front, the open roof terraces between", "marks": [
+      { "type": "ring", "c": [836, 584], "rx": 70, "ry": 60, "color": "#f5c518" },
+      { "type": "poly", "pts": [[1060, 200], [1110, 200], [1110, 520], [1060, 520]], "color": "#c06bff" },
+      { "type": "ring", "c": [1000, 740], "rx": 110, "ry": 60, "color": "#c06bff" },
+      { "type": "poly", "pts": [[560, 560], [760, 560], [760, 760], [560, 760]], "color": "#ff6b81" }
+    ] }
+  ],
+  "position": {
+    "grid": [4450, 1700],
+    "facing": 270,
+    "view": [4185, 1720],
+    "where": "on the top roof of the Construction block, about 25-30 m east of the station; open blue roof terraces with lumber stacks, the drop to the Market on the south side",
+    "how": "places a jump pad by the station and launches straight up onto the roof (20125), then walks up to the higher east roof",
+    "reached": 20137.0,
+    "sure": "guess",
+    "why": "Compass mostly hidden under the stream's top bar; at 20137 the W tick is just left of centre with the station marker at 30 m slightly left of centre, and at 20150 (facing ~260) the station is 29 m to the front-right with the Market below on the left. Scale 11.1 units/m, a bit shortened for the height. x 4450 is east of map.md's Construction range (3800-4300), so it may be closer than this."
+  },
+  "setup": [
+    { "t": 20124.0, "end": 20137.0, "what": "Az drops the vault, jump-pads up out of the station room onto the blue roof and walks up to the high east roof, turning to look back at the station under the crane" }
+  ],
+  "lessons": ["Jump pad onto the roof", "Hold the high roof", "Watch the Market side", "Come down when contested"],
+  "enemies": [
+    { "seen": 20158.0, "t": 20157.0, "end": 20172.0, "from": "at the station (route not seen)", "fromGrid": [4185, 1753],
+      "route": "already in the station room when SodaSauced calls 'Warning: Contestant!' at 20158; Az drops back down from the roof and walks into them at the station door",
+      "outcome": "we died", "killEnd": false,
+      "what": "Az runs back along the roof toward the station (ping 41 m, contest warning), throws a glitch grenade at the doorway (20164), meets a glitched enemy at 7 m (20166, purple bars), takes 250 to 74 in two seconds, goo-grenades and falls off the edge, eliminated about 20172. The team wipes the enemy at 20181 while Az spectates. Best cut 20163-20171 (8 s)." },
+    { "seen": 20216.0, "t": 20220.5, "end": 20230.5, "from": "south (the Market)", "fromGrid": [4250, 1450],
+      "route": "from the Market streets below, climbing the south wall of the Construction block behind a broken concrete slab",
+      "outcome": "kill", "killEnd": true,
+      "what": "Back on the roof's south edge, Az sees an enemy pinged 32 m down in the Market by the yellow house (20216), glitches him behind the broken slab (20220 'Glitched opponent'), trades shots around the rock and finishes him with the revolver: 103 at 20229.0, 'Eliminated ALTAY' at 20229.5." }
+  ],
+  "outro": [
+    { "t": 20229.0, "end": 20246.0, "what": "Az gets the kill on the south edge, smokes, drops off the roof down into the Market's red-roof houses and is inside a cream house when 'CASHOUT!' pops (20244)" }
+  ],
+  "other": [
+    { "t": 20137.0, "end": 20150.0, "what": "Az patrols the high roof's east and south edges, looking down at the Market with the station 29 m away; good card background" },
+    { "t": 20192.0, "end": 20206.0, "what": "after the revive Az picks up his jump pad and walks the roof terraces back toward the station (17-19 m), teammates on the ledges" },
+    { "t": 20214.0, "end": 20220.0, "what": "south roof edge over the Market: a destructible wall, a glitch grenade thrown, the enemy pinged by the yellow house below" }
+  ],
+  "notes": "No enemy wipe before the Defend: the team carried the vault to S6 themselves (deposit 20124). A PS controller overlay sits bottom centre (VOD x ~730-1160, y ~850-1070) and a purple stream bar along the top hides most of the compass, so facings are rough. No rank badge (Final round lobby). Az spectates from about 20172 to 20192 (killed, then revived); the team_wipe_enemy at 20181 happened while spectating. The first enemy's approach route wasn't seen, only them at the station. The 05:37:37 wipe (20257) is after the cashout."
+}

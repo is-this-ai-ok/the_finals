@@ -1,0 +1,61 @@
+{
+  "key": "2026-11-22_twitch_2937768620.mp4",
+  "creator": "appoh",
+  "defend": [18333.0, 18347.0],
+  "variant": "Standard Issue",
+  "round": "Knockout Round 2 (Ranked Cashout scoreboard at 18341.0)",
+  "rank": "Ruby",
+  "arrival": {
+    "wipe": 18325.0,
+    "clips": [
+      { "t": 18313.0, "end": 18318.0, "what": "walks west through the blue bare-concrete floor, Cashout marker 4 m ahead behind a square blue column, stairs and window light at the back (pre-steal: the Vogues hold it)" },
+      { "t": 18335.5, "end": 18338.0, "what": "right after the steal: facing west down the long blue floor under exposed beams, station marker 12-13 m ahead by a blue column, the open south side on the right" }
+    ]
+  },
+  "shots": [
+    { "t": 18315.0, "what": "the station room: square blue column with the Cashout behind it, stairs at the back",
+      "marks": [
+        { "type": "ring", "c": [1132, 520], "rx": 60, "ry": 60, "color": "#f5c518" },
+        { "type": "box", "a": [1040, 300], "b": [1120, 600], "color": "#c06bff" },
+        { "type": "ring", "c": [830, 510], "rx": 70, "ry": 55, "color": "#c06bff" }
+      ] },
+    { "t": 18348.0, "what": "the view south from the top of the stairs: the Market's yellow arches and cream houses, open street below",
+      "marks": [
+        { "type": "ring", "c": [640, 520], "rx": 100, "ry": 130, "color": "#c06bff" },
+        { "type": "ring", "c": [1020, 380], "rx": 60, "ry": 110, "color": "#c06bff" },
+        { "type": "ring", "c": [1060, 580], "rx": 200, "ry": 90, "color": "#ff6b81" }
+      ] }
+  ],
+  "position": {
+    "grid": [4320, 1765],
+    "facing": 265,
+    "view": [4080, 1725],
+    "where": "on the station's floor, ~12 m east of the box, looking west along the blue floor at the box and the west doorway",
+    "how": "already on the floor after the steal fight; no climb",
+    "reached": 18336.0,
+    "sure": "likely",
+    "why": "station marker 12-13 m dead ahead with the compass at ~265 (W) at 18337.0; scale ~11 u/m. Same floor as the box, not a high spot"
+  },
+  "setup": [
+    { "t": 18342.5, "end": 18349.0, "what": "after the team wipe Appoh turns south and runs up the wide concrete stairs to the opening over the Market (the Cashout completes at 18347.0). Not a real hold, it's post-wipe; under 7 s" }
+  ],
+  "lessons": [
+    "Stay on the box after stealing",
+    "Watch the west doorway",
+    "Shotgun the stealers up close"
+  ],
+  "enemies": [
+    { "seen": 18337.5, "t": 18335.5, "end": 18340.5, "from": "west", "fromGrid": [4080, 1725],
+      "route": "through the doorway in the blue west wall of the station floor",
+      "outcome": "kill", "killEnd": true,
+      "what": "two Overdogs (CommittedToRuby, ThirdPartyCEO) come in from the west door to steal it back; Appoh (BFR Titan shotgun) gets STEAL INTERRUPTED at 18338.5 and kills both; kill-feed rows Appoh > CommittedToRuby (by 18337.5) and Appoh > ThirdPartyCEO plus The Boundless > The Overdogs team wipe by 18340.5. Teammate ZESTYmoose killed EDWANDO at ~18333 (feed)" }
+  ],
+  "outro": [
+    { "t": 18336.0, "end": 18349.0, "what": "the steal holds: two kills at the west door, team wipe on the Overdogs, up the stairs, CASHOUT! over the Market at 18347.0" }
+  ],
+  "other": [
+    { "t": 18319.0, "end": 18333.5, "what": "the steal fight itself: mesh shield and dome on the box, TEAM STOLE A CASHOUT at 18333.0 (heavy effects, hard to read)" },
+    { "t": 18300.0, "end": 18305.0, "what": "walking the blue corridor toward the station before the fight, window light on the right" }
+  ],
+  "notes": "Very short Defend (14 s): our team (The Boundless) wiped the Vogues at 18325.0 (feed), stole at 18333.0, then the Overdogs tried to steal back from the west and Appoh killed two; wipe 18340.5, complete 18347.0. No setup phase to speak of. Rank: no badge in the HUD top left; the scoreboard (18341.0, Ranked Cashout) shows a red Ruby badge with 52,079 next to APPOH. The kill-feed and banner order for the two kills is muddled (CommittedToRuby's row appears by 18337.5 but his ELIMINATED banner at 18340.0), so which kill is which isn't sure; both are Appoh's. Facecam overlay top right (x ~1480-1900, y ~360-770 VOD px), outside the 4:5 crop; 'Subs 68/100' text with it."
+}

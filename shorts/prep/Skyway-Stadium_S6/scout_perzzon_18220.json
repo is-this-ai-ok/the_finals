@@ -1,0 +1,53 @@
+{
+  "key": "2026-12-14_twitch_2958437039.mp4",
+  "creator": "perzzon",
+  "defend": [18220, 18257],
+  "variant": "Standard Issue",
+  "round": "Round 1",
+  "rank": "Ruby",
+  "arrival": {
+    "wipe": null,
+    "clips": [
+      { "t": 18196.0, "end": 18205.0, "what": "Right after their previous cashout completes, Perzzon walks down the blue crane's boom straight onto the blue scaffold block holding S6; the station marker is in the block, the SKYWAY STADIUM wall behind, red-tile Market roofs on the right. Enemies are still on the station (he hits one for 95 at 18203)." },
+      { "t": 18205.0, "end": 18210.0, "what": "Off the boom onto the block's blue roof and over to a blown hole: the CASHOUT marker 8 m below through the hole (18209)." }
+    ]
+  },
+  "shots": [
+    { "t": 18205.0, "what": "Coming off the crane boom: S6 is in the open blue scaffold block, grey ramps with railings on its top, the crane boom leads straight in", "marks": [
+      { "type": "ring", "c": [808, 580], "rx": 90, "ry": 70, "color": "#f5c518" },
+      { "type": "poly", "pts": [[1070, 390], [1150, 350], [1390, 600], [1260, 690]], "color": "#c06bff" },
+      { "type": "arrow", "a": [1000, 1000], "b": [1130, 480], "color": "#c06bff" }
+    ] },
+    { "t": 18209.0, "what": "The blown hole in the block's blue roof, the cashout 8 m below it", "marks": [
+      { "type": "ring", "c": [1005, 570], "rx": 110, "ry": 90, "color": "#f5c518" }
+    ] }
+  ],
+  "position": {
+    "grid": [4185, 1755],
+    "facing": 200,
+    "view": [4160, 1690],
+    "where": "inside the blue scaffold block of Construction, on the floor with the station, by an opening down to the lower floor",
+    "how": "walked the crane's boom onto the block's roof, dropped through a blown hole to the station and stole it",
+    "reached": 18220.0,
+    "sure": "likely",
+    "why": "The CASHOUT marker stays 2-8 m away the whole fight (18219 steal prompt, 18232.5 at 2 m, 18233.5 at 6 m), so he is at the station's grid spot; the exact floor isn't measurable. Compass about 200 (SSW, looking down) when he spots the enemy at 18226, about 240 at 18228, N at 18235.5."
+  },
+  "setup": [
+    { "t": 18220.0, "end": 18226.0, "what": "After the steal (CASHOUT STOLEN at 18221) Perzzon stays in the blue block, switches to the RPG and turns to the openings; enemy recon shows DETECTED at 18224. Short, not a real set-up: he is in the fight within 6 s." }
+  ],
+  "lessons": [
+    "Walk the crane onto the block",
+    "Drop in through the roof",
+    "Watch the floor below"
+  ],
+  "enemies": [
+    { "seen": 18226.0, "t": 18224.5, "end": 18230.0, "from": "below (SSW)", "fromGrid": [4175, 1735], "route": "the lower floor of the blue block, seen through the opening in the floor", "outcome": "trade", "killEnd": false, "what": "Looking down (compass ~200) through the gap in the floor, an enemy on the lower floor; Perzzon hits him for 142 with the BFR Titan at 18226.5, then takes damage (325 to 195 by 18228.5). No kill." },
+    { "seen": 18232.5, "t": 18230.0, "end": 18236.5, "from": "inside the block (north side)", "fromGrid": [4185, 1770], "route": "the block's lower floor by the station, in smoke", "outcome": "we died", "killEnd": false, "what": "Fight in smoke and dust around the station (marker 2-6 m): RPG, then BFR hits (110, 42) on an enemy facing N, Perzzon drops to 16 HP and is eliminated by Reux at 18236.0 (ELIMINATED BY: REUX)." }
+  ],
+  "outro": [],
+  "other": [
+    { "t": 18242.0, "end": 18248.0, "what": "SPECTATING teammate Fastjudge inside the block: he eliminates pickme_zetn1k (ELIMINATED banner at 18247). Not Perzzon's own view." },
+    { "t": 18250.0, "end": 18258.0, "what": "TEAM WIPED (18250) then free camera over the crane; the cashout still completes for Perzzon's team at 18257 (score $15,500 + $8,000 to $21,600). Spectate / free-camera footage, not usable as an outro clip." }
+  ],
+  "notes": "This Defend begins with Perzzon's own steal (team_stole_cashout at 18220), not after an enemy wipe: the defending enemies were still in the block, so the Defend is one continuous fight. Perzzon dies at 18236 (16 s in); 18237-18249 spectating Fastjudge, 18250 team wiped, free camera to the end; the cashout completed for our team at 18257 regardless. No outro from his POV. Red 'missmadamprincess Happ ymonday' text at the right is stream chat, not a kill-feed row. Stream overlays: FPS/perf bar along the top, a sponsor banner at right (x ~1530-1890, y ~670-740 VOD px), webcam-free. The 18200 compass is washed out by the stadium lights; the crane boom approach is the strong material here (arrival + shot), the enemy clips are chaotic (smoke, dust)."
+}

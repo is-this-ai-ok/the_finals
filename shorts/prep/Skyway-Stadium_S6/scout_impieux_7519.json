@@ -1,0 +1,81 @@
+{
+  "key": "2026-12-03_twitch_2948184012.mp4",
+  "creator": "impieux",
+  "defend": [7519, 7648],
+  "variant": "Standard Issue",
+  "round": "Round 1 (Ranked Cashout, Knockout Round 1, 4 teams; scoreboard at 7568)",
+  "rank": "Ruby",
+  "arrival": {
+    "wipe": null,
+    "clips": [
+      { "t": 7512.5, "end": 7518.5, "what": "teammates open a Market building, impieux picks up cashbox 5 next to his own Gateway, walks through it and comes out inside Construction's blue concrete block, carries the box up the steps and plugs it in (CASHOUT STARTED at 7518)" }
+    ]
+  },
+  "shots": [
+    { "t": 7517.0, "what": "the station: a yellow cashout box against the wall of a dark teal concrete room, a bare concrete ceiling above",
+      "marks": [ { "type": "ring", "c": [920, 590], "rx": 90, "ry": 150, "color": "#f5c518" } ] },
+    { "t": 7518.0, "what": "the room around the station: open to the sky, bare blue steel beams and columns, a window in the far wall",
+      "marks": [ { "type": "poly", "pts": [[1000, 220], [1070, 220], [1070, 560], [1000, 560]], "color": "#c06bff" },
+                 { "type": "box", "a": [700, 380], "b": [800, 470], "color": "#c06bff" } ] },
+    { "t": 7524.0, "what": "the view south from the top of the block: the Market right below, the white building with the big anime poster and the plaza in front of it",
+      "marks": [ { "type": "box", "a": [1190, 520], "b": [1380, 720], "color": "#c06bff" },
+                 { "type": "ring", "c": [1060, 800], "rx": 140, "ry": 70, "color": "#ff6b81" } ] }
+  ],
+  "position": {
+    "grid": [4330, 1600],
+    "facing": 211,
+    "view": [4180, 1350],
+    "where": "on the top of Construction's blue concrete block above the station, its south-east edge, looking down on the Market's poster plaza; later he walks the whole roof (over the station, its NW side, the west edge toward the crane)",
+    "how": "from the station room straight up onto the block's top (7519-7520), then walks south along it to the edge",
+    "reached": 7524.0,
+    "sure": "guess",
+    "why": "facing read from the compass at 7526 (~211), 7532 (~228), 7534 (~214); the station marker is 27 m behind-right at 7534 and 24 m ahead at 7539 facing ~317, so he stood ~22-25 m SE of the station (height included). That puts him east of the Construction outline on stations.jpg, so the grid is a guess; the view (Market right below to the south) is sure."
+  },
+  "setup": [
+    { "t": 7518.5, "end": 7527.0, "what": "impieux plugs in, goes up out of the station room onto the top of the blue block and walks to its south edge, then looks down at the Market and the poster building" },
+    { "t": 7539.0, "end": 7549.5, "what": "impieux walks back north-west across the roof right over the station (marker 7 m below at 7545) and turns to face it from its other side" }
+  ],
+  "lessons": [
+    "Gateway the box in",
+    "Hold the roof above",
+    "Watch the Market below",
+    "Sonar before they push",
+    "Drop down to finish"
+  ],
+  "enemies": [
+    { "seen": 7534.0, "t": 7532.5, "end": 7538.5, "from": "south", "fromGrid": [4230, 1380],
+      "route": "in the Market below, on the plaza / roofs by the anime poster building",
+      "outcome": "they left", "killEnd": false,
+      "what": "pink team (Shinigami...) pinged in the plaza 43-52 m below; impieux shoots down from the edge (16 damage at 7537) and turns back to the station" },
+    { "seen": 7549.5, "t": 7547.5, "end": 7555.0, "from": "south-east", "fromGrid": [4200, 1675],
+      "route": "on the blue roof on the far side of the station, behind a dome shield",
+      "outcome": "kill", "killEnd": true,
+      "what": "purple womanrespecter on the roof 16 m away across the station (compass ~129); impieux hits him through his dome, ASSIST womanrespecter at 7554, kill-feed row WildLoss > womanrespecter" },
+    { "seen": 7601.0, "t": 7599.0, "end": 7609.0, "from": "south-west, below", "fromGrid": [4120, 1680],
+      "route": "climbing in from below the roof's south-west side",
+      "outcome": "kill", "killEnd": true,
+      "what": "impieux throws a sonar grenade (7599), it shows purple ChippedPerk 15 m below (compass ~227), he shoots down at him; ASSIST ChippedPerk at 7608 (a teammate's kill)" },
+    { "seen": 7613.0, "t": 7611.5, "end": 7617.0, "from": "west", "fromGrid": [4000, 1720],
+      "route": "from the crane / Residential side to the west",
+      "outcome": "they left", "killEnd": false,
+      "what": "facing west (~255) under the crane's jib, impieux hits a purple player (8, then 56 damage) across the gap; no kill" },
+    { "seen": 7622.0, "t": 7618.5, "end": 7624.5, "from": "north, lower floor", "fromGrid": [4185, 1900],
+      "route": "the corridor on the floor below the roof, north of the station",
+      "outcome": "kill", "killEnd": true,
+      "what": "xXtilinXx downs WildLoss on the floor below; impieux drops through a hole in the roof, faces NNE (~31) and kills him in his dome: ELIMINATED xXtilinXx, kill-feed row Impieux > xXtilinXx at 7623" },
+    { "seen": 7645.0, "t": 7642.5, "end": 7648.0, "from": "north-west, lower walkway", "fromGrid": [4100, 1830],
+      "route": "the outside walkway along the block's lower floor",
+      "outcome": "kill", "killEnd": true,
+      "what": "purple womanrespecter back again, inside a dome on the walkway (compass ~305-322); impieux and WildLoss shoot him, kill-feed row WildLoss > womanrespecter at 7646, then CASHOUT COMPLETE at 7648" }
+  ],
+  "outro": [
+    { "t": 7633.0, "end": 7648.5, "what": "impieux crosses the roof over the station, drops to the lower walkways, the team kills the last purple player in his dome and the cashout completes (7648)" }
+  ],
+  "other": [
+    { "t": 7495.0, "end": 7503.0, "what": "before the Defend: fight on the Market streets and roofs, a kill (skull) from the red-tile roof" },
+    { "t": 7556.0, "end": 7563.5, "what": "on the beams above the station, impieux sprays toward the crane side and takes 69 damage (175 to 106) from an enemy not visible in frame" },
+    { "t": 7577.0, "end": 7586.0, "what": "impieux walks the roof edges: the chevron-painted container, THE FINALS lettering on the ground below, the Market poster building" },
+    { "t": 7519.0, "end": 7524.0, "what": "station room to roof: open-sky room with blue beams, then the top of the block (card background)" }
+  ],
+  "notes": "Knockout Round 1 of Ranked Cashout with 4 teams and two cashouts at once (the other is marked B/6, ~160 m away); stadium screens show other teams' banners (WILDLOSS DEFEND CASHOUT 3, PURE_DANK DEFEND CASHOUT 6), which are celebrations, not our station's number. No enemy wipe freed the station: our team wiped at 7448, then brought cashbox 5 in through impieux's own Gateway. Rank: the HUD's top left shows a team ranking, not a badge; the scoreboard (7568) shows a red Ruby badge next to IMPIEUX (54,647). Stream overlay: facecam + PS controller overlay over the top-left team list, Twitch chat over the kill feed (kill-feed rows partly hidden). Compass is often unreadable against the bright stadium; facings are from the frames where it could be read. The prep frames seem ~0.5 s later than their file names (the round timer flips at direct seek 7560.3 but between files 7559 and 7560), so cut times may need a half-second nudge. Position grid is a guess (see why)."
+}
