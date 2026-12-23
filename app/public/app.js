@@ -4985,7 +4985,7 @@ function pendingPredictions() {
 }
 
 // The Spawns an Attack's attempts started from, as attack.py's `attempts`: the last Spawn up to 90 s
-// before it with no wipe of ours (and no other phase ending) in between, unless we were dead when it
+// before it (not the match's drop-in) with no wipe of ours (and no other phase ending) in between, unless we were dead when it
 // started, then each Spawn during it. Often none: we were already out on the map.
 function attackSpawns(file, a) {
   const ts = vodEntry(file)?.timestamps || [];
@@ -4998,9 +4998,11 @@ function attackSpawns(file, a) {
   // A spawn while our Defend runs was to defend it, unless within 5 s of the Attack (the box being stolen as we spawned).
   const defends = ts.filter((x) => x.tag === 'cashout_defend' && x.end != null);
   const inDefend = (s) => a.t - s.t > 5 && defends.some((d) => d.t <= s.t && s.t < d.end);
+  // The match's first Spawn is the drop-in: we go for a vault first, so it's never an Attack's (the user, 2026-12-22).
+  const dropIn = start && ts.filter((x) => isSpawnTs(x) && x.t >= start.t).sort((x, y) => x.t - y.t)[0];
   let first = null;
   for (const s of spawns) {
-    if (s.t <= a.t && !wipes.some((w) => s.t < w && w <= a.t) && !phaseEnds.some((e) => s.t < e && e < a.t - 3) && !inDefend(s)) first = s;
+    if (s.t <= a.t && s !== dropIn && !wipes.some((w) => s.t < w && w <= a.t) && !phaseEnds.some((e) => s.t < e && e < a.t - 3) && !inDefend(s)) first = s;
   }
   const lastWipe = Math.max(...wipes.filter((w) => w <= a.t), -Infinity);
   // Or the creator dead (a coin-in during it, `coin.died` before its start).

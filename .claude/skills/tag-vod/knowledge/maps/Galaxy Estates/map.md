@@ -116,7 +116,16 @@ over ~50 m, 8.8 for short ones. [data; you: the links]
   `mxxtvbs9b2qr7.jpg`; predicted right] Not the 6:17:22 Attack's spawn: "player's team still has
   control of the cashout and the player is coming back" [you].
 
-Spawn predictions here: 5 right of 6 (r5b: sp7 right, sp17 runner-up) (carnifex Final 1:44:01; r5 sp27 ×2 "none", sp24) [data].
+- **sp28 (2128, 2146), Astral Port east, ~10–20 m NE of S2** (new icon, 2026-12-22): a team
+  respawn inside a big hall with a green carpet, an X of escalators, orange walls with grey 'C1'
+  lettering, a wood-slat ceiling and an orange oval door on the right; facing ~105°: A (S20) 79 m
+  at ~89°, then out onto the ring road at a THE FINALS jump pad. [you: carnifex 5:49:59, photo
+  `mxzimczn1ocft.jpg`; predicted "none" right, ✕ ~2 m]
+- **sp11 (1899, 2570)**: a white indoor hall with orange floor stripes and a grey shutter, then
+  out under a white canopy with bike racks; A (S15) 84 m at ~60–64°. [you: carnifex 6:01:26;
+  predicted right, ✕ ~16 m; no photo]
+
+Spawn predictions here: 7 right of 8 (b1: sp28 "none", sp11) (carnifex Final 1:44:01; r5 sp27 ×2 "none", sp24; r5b sp7 right, sp17 runner-up) [data].
 
 
 ## Mistakes made here (Claude's predictions, reviewed 2026-12-07)
@@ -226,6 +235,15 @@ times]
 - **Coin-ins**: Appoh 6:18:22 (sp18, before the S18 Attack), carnifex 6:13:05 (the S21 Attack;
   the creator was spectating from 6:12:34, so the Attack now starts at the coin-in) and 6:16:48
   (during the S7 Defend, the S7 Attack's spawn). [you: Appoh 6:18:22; data: `spawn.py coins`]
+
+## Review 2026-12-22: Attack round b1 (carnifex 5:48:39 R1, 6:00:21 R2, the Final's 6:07:28)
+
+- **Stations 4 of 4, spawns 2 of 2.** 5:49:59 (S20) and 6:01:26 (S15) from the chain (ends in our
+  steal); 5:54:55 S19 from frames (the D $12,000 marker from W of Eden Dome; runner-up S16, ✕
+  ~16 m) and 6:07:28 S4 (the only + on the board, pink's $18,000; ✕ ~4 m). [you; data]
+- **sp28 is new**: every icon failed A's 79 m by 28 m+ at either scale (8.8 / 9.8), so "none"
+  at the fit, 2 m from where the user put it. One marker on a linked station plus the route
+  frames agreeing was enough. [data]
 
 ## To check [mine]
 

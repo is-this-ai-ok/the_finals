@@ -30,7 +30,8 @@ chain: the station from a Defend the user linked (never from a predicted one: th
 attempts: an Attack cut at our team wipes and the creator's coin-ins (`spawn.py coins`; the user,
   2026-12-21). Each attempt starts at the Attack's start or at the Spawn after a wipe or a coin-in;
   the one before a coin-in ends at the creator's death. The first one's spawn is the last Spawn up to SPAWN_BEFORE s before the
-  start with no wipe of ours in between (we spawned and went for it), else none (we were already
+  start with no wipe of ours in between (we spawned and went for it; never the match's drop-in:
+  we go for a vault first), else none (we were already
   out on the map), or the coin-in when the creator was dead as it started. Each ends in our wipe,
   the creator's death, our steal, or the Attack's end.
 
@@ -141,9 +142,13 @@ def attempts(ts, a):
     # A spawn while our Defend runs was to defend it, not this Attack's, unless the box was being stolen
     # as we spawned (the user: carnifex 6:16:49 Galaxy "coming back" vs Appoh 6:18:22, 1 s before the steal).
     defends = [(x['t'], x['end']) for x in ts if x.get('tag') == 'cashout_defend' and x.get('end') is not None]
+    # The match's first Spawn is the drop-in: we go for a vault first, so it's never an Attack's
+    # (the user, 2026-12-22, luiboolin 3:43:15 Kyoto).
+    match_t = max((x['t'] for x in ts if x.get('text') == 'Start' and x['t'] <= a['t']), default=None)
+    drop_in = next((x for x in sorted(ts, key=lambda x: x['t']) if is_spawn(x) and match_t is not None and x['t'] >= match_t), None)
     first = None
     for s in spawns:
-        if (s['t'] <= a['t'] and not any(s['t'] < w <= a['t'] for w in wipes)
+        if (s['t'] <= a['t'] and s is not drop_in and not any(s['t'] < w <= a['t'] for w in wipes)
                 and not any(s['t'] < e < a['t'] - NEAR for e in phase_ends)
                 and not (a['t'] - s['t'] > IN_DEFEND and any(d0 <= s['t'] < d1 for d0, d1 in defends))):
             first = s

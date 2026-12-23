@@ -444,6 +444,9 @@ station; the station first, then the spawn. [you: 2026-12-17]
   marks them "✗ Not an attack". [you: 2026-12-18, Las Vegas r2]
 - **A spawn before the Attack's start isn't always its spawn**: after the drop-in we may go for a
   vault first. [you: 2026-12-18, 2955123035 0:49:58]
+- **The match's drop-in is never an Attack's spawn**: "start of match spawn should never be linked
+  with a cashout attack. first thing is to go to the vault then cashout attack". `attempts` (and
+  the app's Attack form) leave it out. [you: 2026-12-22, luiboolin 3:43:15 / 3:44:37 Kyoto]
 - **Looks repeat; geometry decides**: the misses of r2 were a mural hall matched to a user photo of
   another station (it was a new icon), a tie broken by an assumed spawn (the spawn was a new
   icon), and two stations 14 m apart. Low-confidence calls from the zone's look were 5 of 5.

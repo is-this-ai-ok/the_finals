@@ -44,7 +44,8 @@ Trust only `[you: …]` and `[data]` entries.
    **Is that spawn the Attack's?** One that starts the Attack (the respawn, same second) is. One
    during our own Defend more than ~5 s before the steal isn't (we came back to defend; `attempts`
    leaves it out) [you: carnifex 6:16:49 Galaxy, 2026-12-21]. One
-   *before* the start (the match start, or a respawn up to 90 s earlier) is only if the frames
+   The match's drop-in never is: we go for a vault first [you: 2026-12-22, luiboolin 3:43:15 Kyoto].
+   A respawn up to 90 s *before* the start is only if the frames
    between show us heading straight for this cashout; we often went for a vault, a fight or our
    own box first [you: 2026-12-18, 2955123035 0:49:58 "going toward a vault", 2952256378 0:39:24].
    Then still predict that Spawn (it's a Spawn either way), but give the Attack
@@ -67,6 +68,10 @@ Trust only `[you: …]` and `[data]` entries.
    matches it from the same side. **An assumed spawn can't vouch for an assumed station**, or the
    reverse: a spawn fitted from a predicted station's marker is assumed, and a station read from
    an assumed spawn needs a second placing (step 5). [r2: 2955123035 0:49:58, 0:51:18]
+   **A pick needs the look too**: when the drop-in doesn't look like the icon's photo and only
+   one marker's distance places you, answer "none" at your fit, not the nearest icon on that
+   circle; two drop-ins that look different can't both be one icon. [b1: luiboolin 3:46:20 and
+   3:48:39 Kyoto, both given sp1; new sp6 18 m and sp8 54 m away]
 5. **Then the station from there:** the target marker's distance and bearing in a frame where
    you're placed (the drop-in, or later frames placed again from a landmark), as station-predictor
    step 5. When the anchor is assumed, place yourself again from a frame ≥ 10 s later with the
@@ -75,6 +80,10 @@ Trust only `[you: …]` and `[data]` entries.
    cross-check against another *predicted* station counts only when it fails the runner-up.
    Prefer the frame where the marker is nearest (≤ 25 m: the approach's end, the STEAL
    prompt, the fight at the box) and cross-check against the spawn frame; write PASS / FAIL.
+   **Two candidates under ~45 m apart are never split by long readings**: a 10 % scale error on
+   200 m is 20 m. Look for the shortest reading from a spot you can place (any attempt of the same
+   cashout) before trilaterating. [b1: luiboolin 3:46:50 Kyoto, B from 222 / 210 m at 2.9 u/m
+   came out S1; the 41 m reading at 3:47:00 from the fence said S4, the answer]
    **We may never see the box** (wiped on the way, a teammate went in): then the marker from
    the placed spawn alone gives it, at most "likely" with two attempts or two markers agreeing,
    else "guess".

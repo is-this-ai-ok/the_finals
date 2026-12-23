@@ -25587,6 +25587,38 @@
           "photos": [
             "mxzj6e8ncko0z.jpg"
           ]
+        },
+        {
+          "id": "mxzk1kvm6v6hn",
+          "type": "spawn",
+          "imagePos": {
+            "x": 866.1,
+            "y": 831.2
+          },
+          "children": [],
+          "gridPos": {
+            "x": 1200.4,
+            "y": 653.3
+          },
+          "photos": [
+            "mxzk1mt3d41ms.jpg"
+          ]
+        },
+        {
+          "id": "mxzk28hji4wqa",
+          "type": "spawn",
+          "imagePos": {
+            "x": 1025,
+            "y": 601.6
+          },
+          "children": [],
+          "gridPos": {
+            "x": 1157.6,
+            "y": 929.3
+          },
+          "photos": [
+            "mxzk2b3cjqnho.jpg"
+          ]
         }
       ],
       "distanceRefs": [],
@@ -76260,7 +76292,7 @@
       "author": "carnifexGG",
       "authorUrl": "https://www.twitch.tv/carnifexgg",
       "creator": "carnifexgg",
-      "map": "Galaxy Estates.webp",
+      "map": "Kyoto.webp",
       "duration": 25443.7,
       "timestamps": [
         {
@@ -77403,7 +77435,6 @@
           "t": 3631,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Kyoto.webp",
           "end": 3652,
           "why": "2+ other bars",
           "predicted": {
@@ -77413,6 +77444,10 @@
             "by": "claude",
             "made": 1797892091924,
             "chain": "mx9psgge097ef5a"
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxh1rqz5tgj00"
           }
         },
         {
@@ -77474,7 +77509,6 @@
           "t": 3672,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Kyoto.webp",
           "end": 3708,
           "why": "near station (second $12000 cashout, 24 m)",
           "predicted": {
@@ -77484,6 +77518,10 @@
             "by": "claude",
             "made": 1797892091924,
             "chain": "mx9psgge1016a49"
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxgptqppuws5c"
           }
         },
         {
@@ -77554,6 +77592,10 @@
             "by": "claude",
             "made": 1797892091924,
             "chain": "mx9psgge1016a49"
+          },
+          "verdict": "not_attack",
+          "howFound": {
+            "note": "never actually go fight at the station"
           }
         },
         {
@@ -89784,7 +89826,7 @@
       "author": "digcron",
       "authorUrl": "https://www.twitch.tv/digcron",
       "creator": "digcron",
-      "map": "SYS-HORIZON.webp",
+      "map": "Kyoto.webp",
       "duration": 14431,
       "timestamps": [
         {
@@ -93692,8 +93734,6 @@
           "id": "mxhbqtsm3425452",
           "t": 13241,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Kyoto.webp",
           "predicted": {
             "map": "Kyoto.webp",
             "poi": "mxxtqb2kvj131",
@@ -93704,6 +93744,10 @@
               "x": 1069,
               "y": 554
             }
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxzivnil0u3vk"
           }
         },
         {
@@ -93719,7 +93763,6 @@
           "t": 13307,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Kyoto.webp",
           "end": 13409,
           "why": "near station, single bar (checked)",
           "cut": {
@@ -93736,6 +93779,10 @@
               "x": 680,
               "y": 975
             }
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxh1rqz5tgj00"
           }
         },
         {
@@ -93758,8 +93805,6 @@
           "id": "mxhbqtsm347ec15",
           "t": 13435,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Kyoto.webp",
           "predicted": {
             "map": "Kyoto.webp",
             "poi": "mxxtqb2kvj131",
@@ -93770,6 +93815,10 @@
               "x": 1110,
               "y": 580
             }
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxzk1kvm6v6hn"
           }
         },
         {
@@ -93785,7 +93834,6 @@
           "t": 13482,
           "text": "Cashout Attack",
           "tag": "cashout_attack",
-          "map": "Kyoto.webp",
           "end": 13515,
           "why": "near station (checked; ended when that $12,000 cashout went)",
           "cut": {
@@ -93803,6 +93851,10 @@
               "x": 680,
               "y": 530
             }
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxh0te73hnkwu"
           }
         },
         {
@@ -93817,8 +93869,6 @@
           "id": "mxhbqtsm351286d",
           "t": 13541,
           "text": "Spawn",
-          "pending": "spawn",
-          "map": "Kyoto.webp",
           "predicted": {
             "map": "Kyoto.webp",
             "poi": "mxxto0r82h5tm",
@@ -93829,11 +93879,14 @@
               "x": 1050,
               "y": 1030
             }
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxzk28hji4wqa"
           }
         },
         {
           "tag": "cashout_attack",
-          "map": "Kyoto.webp",
           "text": "Cashout Attack",
           "id": "mxs89y3800449ed",
           "t": 13541,
@@ -93854,6 +93907,10 @@
               "x": 690,
               "y": 540
             }
+          },
+          "link": {
+            "map": "Kyoto.webp",
+            "poi": "mxh0te73hnkwu"
           }
         },
         {

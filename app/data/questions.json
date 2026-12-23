@@ -2520,6 +2520,62 @@
       "answer": "",
       "status": "open",
       "created": 1797930872219
+    },
+    {
+      "id": "mzomqnp8enf8kmo",
+      "title": "Kyoto: luiboolin 3:47:46, the B Attack linked to S1, but 3:46:50 (same cashout) to S4?",
+      "map": "Kyoto.webp",
+      "body": "Both attempts go for the same B cashout ($25,000, inside its 120 s), and a ground box can't move, so one of the two links is probably off. Everything I can measure says S4: your 3:47:02 note (you at the fence, facing W, B 41 m ahead) is S4's own reference view, and B's long readings from sp5, sp2, sp6 and sp8 (222 / 210 / 106 / 99 m) all fit S4 at one scale (2.55-2.75 u/m), S1 at none (3.05-3.65). At 3:47:46 B reads 33 m dead ahead facing 325: if B is S4, we dropped in about where the green point is, ~65 m from where sp7 sits now. Is 3:47:46 really S1 (then which box did we attack?), or should it be S4, and is sp7 where you meant it?",
+      "points": [
+        {
+          "x": 542,
+          "y": 832,
+          "label": "S4 (3:46:50 linked)"
+        },
+        {
+          "x": 436,
+          "y": 845,
+          "label": "S1 (3:47:46 linked)"
+        },
+        {
+          "x": 483,
+          "y": 629,
+          "label": "sp7 (3:47:46 drop-in, new)"
+        },
+        {
+          "x": 629,
+          "y": 884,
+          "label": "your 3:47:02 spot, B 41 m W"
+        },
+        {
+          "x": 594,
+          "y": 758,
+          "label": "3:47:46 drop-in if B is S4 (33 m at 325°)"
+        }
+      ],
+      "timestamps": [
+        {
+          "id": "mzwujc0d6zf3n3s",
+          "vod": "2026-12-10_twitch_2955123035.mp4",
+          "t": 13622.0,
+          "label": "3:47:02 your note: B 41 m W"
+        },
+        {
+          "id": "mzelw7jt4shrmfs",
+          "vod": "2026-12-10_twitch_2955123035.mp4",
+          "t": 13666.5,
+          "label": "3:47:46 drop-in, B 33 m"
+        },
+        {
+          "id": "mzytbnoh93tbzm4",
+          "vod": "2026-12-10_twitch_2955123035.mp4",
+          "t": 13676.0,
+          "label": "3:47:56 B 34 m dead ahead, facing 325"
+        }
+      ],
+      "answer": "",
+      "status": "open",
+      "created": 1797995207781
     }
   ]
 }
